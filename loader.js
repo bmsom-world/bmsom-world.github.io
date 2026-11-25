@@ -1,0 +1,96 @@
+/* BMSOM World fast-site loader.
+   Shows the copy of the page saved on this device right away, then checks
+   Apps Script in the background for a newer version (used on the next visit).
+   On a first visit it downloads the page once, saves it, and shows it. */
+(function () {
+  'use strict';
+  var CACHE_NAME = 'bmsom-page-v1';
+  var CACHE_KEY = 'bmsom-page-cache';
+
+  function openCache() {
+    try { return window.caches ? caches.open(CACHE_NAME) : Promise.resolve(null); }
+    catch (e) { return Promise.resolve(null); }
+  }
+
+  function readCached() {
+    return openCache().then(function (cache) {
+      if (!cache) return null;
+      return cache.match(CACHE_KEY).then(function (res) {
+        if (!res) return null;
+        var hash = res.headers.get('x-bmsom-hash') || '';
+        return res.text().then(function (html) { return html ? { hash: hash, html: html } : null; });
+      });
+    }).catch(function () { return null; });
+  }
+
+  function saveCached(hash, html) {
+    return openCache().then(function (cache) {
+      if (!cache) return;
+      return cache.put(CACHE_KEY, new Response(html, {
+        headers: { 'Content-Type': 'text/html;charset=utf-8', 'x-bmsom-hash': hash }
+      }));
+    }).catch(function () {});
+  }
+
+  function fetchFresh(knownHash) {
+    return window.__bmsomCallServer('getBmsomPageBundle', [knownHash || '']);
+  }
+
+  function render(html, hash, checkForUpdate) {
+    var inject = '<script src="bridge.js"><\/script>' +
+      '<script>window.__BMSOM_PAGE_HASH=' + JSON.stringify(hash) + ';<\/script>';
+    if (checkForUpdate) {
+      inject += '<script>addEventListener("load",function(){setTimeout(function(){' +
+        'window.__bmsomCheckForUpdate&&window.__bmsomCheckForUpdate();},5000);});<\/script>' +
+        '<script src="loader.js" data-role="updater"><\/script>';
+    }
+    var out = /<head[^>]*>/i.test(html)
+      ? html.replace(/<head[^>]*>/i, function (m) { return m + inject; })
+      : inject + html;
+    document.open();
+    document.write(out);
+    document.close();
+  }
+
+  function showStatus(text) {
+    var el = document.getElementById('bmsom-boot-status');
+    if (el) el.textContent = text;
+  }
+
+  // When loaded again inside the rendered page, only provide the update check.
+  var me = document.currentScript;
+  if (me && me.getAttribute('data-role') === 'updater') {
+    window.__bmsomCheckForUpdate = function () {
+      var known = window.__BMSOM_PAGE_HASH || '';
+      fetchFresh(known).then(function (res) {
+        if (!res || res.unchanged || !res.html) return;
+        return saveCached(res.hash, res.html).then(function () {
+          var t = document.createElement('div');
+          t.textContent = 'The site was updated. Reload to get the new version.';
+          t.setAttribute('role', 'status');
+          t.style.cssText = 'position:fixed;left:50%;bottom:18px;transform:translateX(-50%);' +
+            'background:#222;color:#fff;padding:10px 16px;border-radius:10px;font:14px system-ui,sans-serif;' +
+            'z-index:2147483647;box-shadow:0 4px 18px rgba(0,0,0,.3);cursor:pointer';
+          t.onclick = function () { location.reload(); };
+          document.body.appendChild(t);
+          setTimeout(function () { t.remove(); }, 12000);
+        });
+      }).catch(function () {});
+    };
+    return;
+  }
+
+  readCached().then(function (cached) {
+    if (cached) {
+      render(cached.html, cached.hash, true);
+      return;
+    }
+    showStatus('Loading BMSOM World for the first time…');
+    return fetchFresh('').then(function (res) {
+      if (!res || !res.html) throw new Error('The server sent an empty page.');
+      return saveCached(res.hash, res.html).then(function () { render(res.html, res.hash, false); });
+    });
+  }).catch(function (err) {
+    showStatus('Could not load BMSOM World: ' + ((err && err.message) || err) + '. Check your connection and reload.');
+  });
+})();
