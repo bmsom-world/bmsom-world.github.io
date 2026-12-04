@@ -13,10 +13,26 @@
     { id: 'micro', name: 'micro', blurb: 'bugs, drugs, and gram stains.', c1: '#3fa7d6', c2: '#0d2f45' },
     { id: 'pedia', name: 'pedia', blurb: 'little patients, big milestones.', c1: '#e05f8c', c2: '#4a0f2a' },
     { id: 'ob', name: 'ob-gyn', blurb: 'trimesters on repeat.', c1: '#9b6bd3', c2: '#2c1450' },
+    { id: 'med1', name: 'medicine 1', blurb: 'rounds, differentials, and clinical reasoning.', c1: '#d9a441', c2: '#4a3510' },
+    { id: 'clinpath', name: 'clin path', blurb: 'labs, smears, and what the numbers mean.', c1: '#d65d6c', c2: '#4a1520' },
+    { id: 'prev2', name: 'prev med 2', blurb: 'populations, prevention, and public health.', c1: '#4cc2a8', c2: '#0d3a30' },
+    { id: 'neuro2', name: 'neuro 2', blurb: 'tracts, lesions, and localizing the problem.', c1: '#7aa2f7', c2: '#16254d' },
     { id: 'psych', name: 'psych', blurb: 'for the overthinkers.', c1: '#5b7be0', c2: '#141f4d' }
   ];
   var SUB = {}; SUBJECTS.forEach(function (s) { SUB[s.id] = s; });
   var MAX_MB = 30;
+  /* Lecture playlists on YouTube. Played through YouTube's own embedded player (docked above the bar). */
+  var YTL = { pharma: 'PLQpaUvItHqRI', patho: 'PLQpy1DREn0to', micro: 'PLAvd8bT-fPag', pedia: 'PLaPnHwtmfgMo', ob: 'PLfh2BS1fx6MI',
+             med1: 'PLITYrcy5usJY', clinpath: 'PLR-rvDDsyDH8', prev2: 'PLBmt1voVgUqE', neuro2: 'PLIHMltIKjEhU' };
+  var ytCache = {}, ytBusy = {};
+  function ytData(sub) { return ytCache[sub] || (ytCache[sub] = lsGet('bmw-yt-' + sub, null)); }
+  function ytTracks(sub) {
+    var c = ytData(sub); if (!c || !c.ids || !c.ids.length) return [ytSong(sub)];
+    return c.ids.map(function (v, i) {
+      return { id: 'yt:' + sub + ':' + i, subject: sub, title: (c.t && c.t[v]) || ('video ' + (i + 1)), note: 'lecture video', yt: YTL[sub], ytIndex: i, ytv: v, added: 'x' };
+    });
+  }
+  function ytSong(sub) { return { id: 'yt:' + sub, subject: sub, title: (SUB[sub] ? SUB[sub].name : sub) + ' lectures', note: 'youtube lecture playlist', yt: YTL[sub], added: 'x' }; }
 
   /* ---------- state ---------- */
   var LS = 'bmw-radio-state', LS_SONGS = 'bmw-radio-songs', LS_KEY = 'bmw-radio-key';
@@ -52,8 +68,13 @@
     return fetched;
   }
   function srcFor(s) { return s.src || s.url || 'https://drive.google.com/uc?export=download&id=' + encodeURIComponent(s.id); }
-  function inTab(id) { return songs.filter(function (s) { return s.subject === id; }); }
-  function byId(id) { for (var i = 0; i < songs.length; i++) if (songs[i].id === id) return songs[i]; return null; }
+  function inTab(id) { var l = songs.filter(function (s) { return s.subject === id; }); return YTL[id] ? ytTracks(id).concat(l) : l; }
+  function byId(id) { if (typeof id === 'string' && id.indexOf('yt:') === 0) {
+      var pr = id.split(':'), sb = pr[1];
+      if (!YTL[sb]) return null;
+      if (pr.length === 3) { var tr = ytTracks(sb); for (var q = 0; q < tr.length; q++) if (tr[q].id === id) return tr[q]; return null; }
+      return ytSong(sb);
+    } for (var i = 0; i < songs.length; i++) if (songs[i].id === id) return songs[i]; return null; }
 
   /* ---------- player ---------- */
   function ensureAudio() {
@@ -77,6 +98,7 @@
      Signed-in Spotify users hear full tracks; everyone else gets 30-second previews. */
   var spBox = null, spUri = '';
   function showSpotify(s) {
+    hideYT();
     if (!spBox) {
       spBox = document.createElement('div'); spBox.className = 'bmw-sp'; root.appendChild(spBox);
       spBox.addEventListener('click', function (e) { if (e.target.closest('[data-a=spclose]')) { hideSpotify(); cur = null; saveState(); render(); } });
@@ -90,9 +112,91 @@
     }
     spBox.style.height = h + 'px'; spBox.hidden = false;
   }
-  function hideSpotify() { if (spBox) { spBox.hidden = true; spBox.innerHTML = ''; spUri = ''; } }
+  function hideSpotify() { hideYT(); if (spBox) { spBox.hidden = true; spBox.innerHTML = ''; spUri = ''; } }
+  /* ---- YouTube lecture playlists (IFrame Player API; keeps playing while you move around the site) ---- */
+  var ytBox = null, ytp = null, ytReady = false, ytState = -1, ytList = '', ytApi = null;
+  function ytLoadApi() {
+    if (ytApi) return ytApi;
+    ytApi = new Promise(function (ok, no) {
+      if (window.YT && window.YT.Player) return ok();
+      var t = document.createElement('script'); t.src = 'https://www.youtube.com/iframe_api'; t.onerror = no; document.head.appendChild(t);
+      var n = 0, iv = setInterval(function () { if (window.YT && window.YT.Player) { clearInterval(iv); ok(); } else if (++n > 300) { clearInterval(iv); no(); } }, 100);
+    });
+    ytApi.catch(function () { ytApi = null; });
+    return ytApi;
+  }
+  function ytEnsure(sub) {
+    if (!YTL[sub] || ytBusy[sub]) return; ytBusy[sub] = 1;
+    function paint() { if (page && !page.hidden && !panel && tab === sub) renderPage(); }
+    function titles(c) {
+      var todo = c.ids.filter(function (v) { return !(c.t && c.t[v]); }), n = 0, run = 0;
+      if (!todo.length) return;
+      function next() {
+        if (n >= todo.length) { if (!run) { lsSet('bmw-yt-' + sub, c); paint(); } return; }
+        var v = todo[n++]; run++;
+        fetch('https://www.youtube.com/oembed?format=json&url=' + encodeURIComponent('https://www.youtube.com/watch?v=' + v))
+          .then(function (r) { return r.ok ? r.json() : null; }).catch(function () { return null; })
+          .then(function (d) { run--; if (d && d.title) c.t[v] = d.title; if (n % 6 === 0) { lsSet('bmw-yt-' + sub, c); paint(); } next(); });
+      }
+      for (var k = 0; k < 6; k++) next();
+    }
+    ytLoadApi().then(function () {
+      var holder = document.createElement('div'); holder.style.cssText = 'position:fixed;left:-9999px;top:0;width:200px;height:120px;pointer-events:none';
+      var inner = document.createElement('div'); holder.appendChild(inner); document.body.appendChild(holder);
+      var pl = new YT.Player(inner, { width: 200, height: 120, events: { onReady: function () {
+        pl.cuePlaylist({ listType: 'playlist', list: YTL[sub] });
+        var tries = 0, iv = setInterval(function () {
+          var ids = []; try { ids = pl.getPlaylist() || []; } catch (e) {}
+          if (ids.length || ++tries > 40) {
+            clearInterval(iv); try { pl.destroy(); } catch (e) {} holder.remove();
+            if (!ids.length) { ytBusy[sub] = 0; return; }
+            var old = ytData(sub) || {}, c = { ids: ids, t: old.t || {} };
+            ytCache[sub] = c; lsSet('bmw-yt-' + sub, c); paint(); titles(c);
+          }
+        }, 250);
+      } } });
+    }).catch(function () { ytBusy[sub] = 0; });
+  }
+  function ytPlaying() { return !!(cur && cur.yt && ytState === 1); }
+  function hideYT() {
+    try { if (ytp && ytp.destroy) ytp.destroy(); } catch (e) {}
+    ytp = null; ytReady = false; ytState = -1; ytList = '';
+    if (ytBox) { ytBox.hidden = true; ytBox.innerHTML = ''; }
+  }
+  function ytTitle() { try { var d = ytp.getVideoData(); return d && d.title || ''; } catch (e) { return ''; } }
+  function showYT(s) {
+    if (ytp && ytReady && ytList === s.yt && ytBox && !ytBox.hidden) { try { if (s.ytIndex != null) ytp.playVideoAt(s.ytIndex); else ytp.playVideo(); } catch (e) {} return; }
+    hideSpotify();
+    if (!ytBox) {
+      ytBox = document.createElement('div'); ytBox.className = 'bmw-sp bmw-yt'; root.appendChild(ytBox);
+      ytBox.addEventListener('click', function (e) { if (e.target.closest('[data-a=ytclose]')) { hideYT(); cur = null; saveState(); render(); } });
+    }
+    ytList = s.yt;
+    ytBox.innerHTML = '<button class="ic" data-a="ytclose" title="Close player" aria-label="Close player">' + I.close + '</button><div id="bmw-ytp"></div>';
+    ytBox.hidden = false;
+    if (bar) bar.classList.add('loading');
+    ytLoadApi().then(function () {
+      if (ytList !== s.yt) return;
+      ytp = new YT.Player('bmw-ytp', { width: '100%', height: '100%',
+        playerVars: { listType: 'playlist', list: s.yt, autoplay: 1, playsinline: 1, rel: 0, modestbranding: 1 },
+        events: {
+          onReady: function () { ytReady = true; try { var v = audio ? audio.volume : 1; ytp.setVolume(Math.round(v * 100)); if (s.ytIndex) ytp.playVideoAt(s.ytIndex); else ytp.playVideo(); } catch (e) {} },
+          onStateChange: function (e) {
+            ytState = e.data; if (bar) bar.classList.toggle('loading', e.data === 3);
+            if (e.data === 1 && cur && cur.yt) { try { var ix = ytp.getPlaylistIndex(); if (ix >= 0 && cur.ytIndex !== ix) { var nx = byId('yt:' + cur.subject + ':' + ix); if (nx) { cur = nx; saveState(); } } } catch (er) {} if (page && !page.hidden && !panel) renderPage(); }
+            render(); },
+          onError: function () { if (bar) bar.classList.remove('loading'); toast('that video can’t be played here — skipping.'); try { ytp.nextVideo(); } catch (e) {} }
+        } });
+    }).catch(function () { if (bar) bar.classList.remove('loading'); toast('couldn’t reach YouTube. check your connection.'); });
+  }
+  function ytCmd(c) { if (!ytp || !ytReady) return false; try { if (c === 'toggle') { if (ytState === 1) ytp.pauseVideo(); else ytp.playVideo(); } else if (c === 'next') ytp.nextVideo(); else if (c === 'prev') ytp.previousVideo(); else if (c === 'play') ytp.playVideo(); else if (c === 'pause') ytp.pauseVideo(); } catch (e) { return false; } return true; }
   function load(s, autoplay, startAt) {
     ensureAudio(); var my = ++loadToken;
+    if (s.yt) {
+      audio.pause(); cur = s; needsLoad = false;
+      if (autoplay) showYT(s); else { hideYT(); needsLoad = true; }
+      setMediaSession(); saveState(); render(); return;
+    }
     if (s.spotify) {
       audio.pause(); cur = s; needsLoad = false;
       if (autoplay) showSpotify(s); else needsLoad = true;
@@ -125,11 +229,13 @@
   function toggle() {
     if (!cur) { openPage(); return; }
     ensureAudio(); if (needsLoad) { load(cur, true, pendingAt); return; }
+    if (cur.yt) { if (!ytp || !ytBox || ytBox.hidden) showYT(cur); else ytCmd('toggle'); return; }
     if (cur.spotify) { if (!spBox || spBox.hidden) showSpotify(cur); else toast('use the spotify player above the bar to play or pause.'); return; }
     if (audio.paused) audio.play().catch(function () {}); else audio.pause();
   }
   function step(dir, auto) {
     if (!cur) return;
+    if (cur.yt && ytp) { ytCmd(dir > 0 ? 'next' : 'prev'); return; }
     var l = inTab(cur.subject); if (!l.length) return;
     var i = -1; for (var k = 0; k < l.length; k++) if (l[k].id === cur.id) i = k;
     var j;
@@ -137,13 +243,13 @@
     else { j = i + dir; if (j >= l.length) { if (auto && repeat === 'off') { audio.pause(); return; } j = 0; } if (j < 0) j = l.length - 1; }
     load(l[j], true);
   }
-  function prev() { if (audio && audio.currentTime > 3) { audio.currentTime = 0; return; } step(-1); }
+  function prev() { if (cur && cur.yt) { step(-1); return; } if (audio && audio.currentTime > 3) { audio.currentTime = 0; return; } step(-1); }
   function setMediaSession() {
     if (!('mediaSession' in navigator) || !cur) return;
     try {
       navigator.mediaSession.metadata = new MediaMetadata({ title: cur.title, artist: 'bmsom radio', album: SUB[cur.subject].name });
-      navigator.mediaSession.setActionHandler('play', function () { audio.play(); });
-      navigator.mediaSession.setActionHandler('pause', function () { audio.pause(); });
+      navigator.mediaSession.setActionHandler('play', function () { if (cur && cur.yt) ytCmd('play'); else audio.play(); });
+      navigator.mediaSession.setActionHandler('pause', function () { if (cur && cur.yt) ytCmd('pause'); else audio.pause(); });
       navigator.mediaSession.setActionHandler('nexttrack', function () { step(1); });
       navigator.mediaSession.setActionHandler('previoustrack', prev);
     } catch (e) {}
@@ -168,6 +274,7 @@
 '.bmw-sp{position:fixed;right:12px;bottom:76px;width:min(420px,calc(100vw - 24px));z-index:2147483001;border-radius:12px;overflow:hidden;box-shadow:0 8px 28px rgba(0,0,0,.45);background:#121212}' +
 '#bmw-radio .bmw-sp .ic{position:absolute;top:4px;right:4px;z-index:2;width:26px;height:26px;background:rgba(0,0,0,.6);color:#fff}#bmw-radio .bmw-sp .ic svg{width:14px!important;height:14px!important}' +
 '.bmw-sp iframe{display:block;border:0}' +
+'.bmw-yt{width:min(360px,calc(100vw - 24px));aspect-ratio:16/9}.bmw-yt #bmw-ytp,.bmw-yt iframe{width:100%;height:100%}' +
 '.bmw-bar.sp .bmw-seek,.bmw-bar.sp .x-shuf,.bmw-bar.sp .x-rep,.bmw-bar.sp .vol{visibility:hidden}' +
 '.bmw-spb{font-style:normal;font-size:10px;font-weight:700;color:#000;background:#1db954;border-radius:8px;padding:1px 6px;margin-right:6px}' +
 '.bmw-bar.loading .play{opacity:.5;animation:bmwpulse 1s ease-in-out infinite}@keyframes bmwpulse{50%{opacity:.25}}' +
@@ -300,7 +407,7 @@
     var seek = bar.querySelector('.bmw-seek input');
     seek.addEventListener('input', function () { if (audio && audio.duration) audio.currentTime = seek.value / 1000 * audio.duration; });
     var vol = bar.querySelector('input.vol');
-    vol.addEventListener('input', function () { ensureAudio().volume = vol.value / 100; saveState(); });
+    vol.addEventListener('input', function () { ensureAudio().volume = vol.value / 100; try { if (ytp && ytReady) ytp.setVolume(+vol.value); } catch (e) {} saveState(); });
     document.addEventListener('keydown', function (e) { if (e.key === 'Escape' && page && !page.hidden) closePage(); });
     window.addEventListener('pagehide', saveState);
     setInterval(function () { if (audio && !audio.paused) saveState(); }, 5000);
@@ -316,16 +423,16 @@
 
   function render() {
     if (!built) return;
-    var has = !!cur, playing = !!(audio && !audio.paused);
+    var has = !!cur, playing = !!(audio && !audio.paused) || ytPlaying();
     launcher.hidden = has || !!(page && !page.hidden);
     bar.hidden = !has;
     bar.classList.toggle('min', mini);
-    bar.classList.toggle('sp', !!(cur && cur.spotify));
+    bar.classList.toggle('sp', !!(cur && (cur.spotify || cur.yt)));
     document.body.style.paddingBottom = has && !mini ? '68px' : '';
     if (has) {
-      var art = bar.querySelector('.bmw-art'); art.setAttribute('style', cur.spotify ? 'background:#1db954' : artStyle(cur)); art.innerHTML = cur.spotify ? I.sp : I.note;
-      bar.querySelector('.tt b').textContent = cur.title;
-      bar.querySelector('.tt span').textContent = (cur.spotify ? 'spotify · ' : '') + (SUB[cur.subject] || {}).name + (cur.note ? ' · ' + cur.note : '');
+      var art = bar.querySelector('.bmw-art'); art.setAttribute('style', cur.yt ? 'background:#e62117' : cur.spotify ? 'background:#1db954' : artStyle(cur)); art.innerHTML = cur.spotify ? I.sp : I.note;
+      bar.querySelector('.tt b').textContent = (cur.yt && ytTitle()) || cur.title;
+      bar.querySelector('.tt span').textContent = (cur.yt ? 'youtube · ' : cur.spotify ? 'spotify · ' : '') + (SUB[cur.subject] || {}).name + (cur.note ? ' · ' + cur.note : '');
       bar.querySelector('[data-a=toggle]').innerHTML = playing && !cur.spotify ? I.pause : I.play;
       bar.querySelector('[data-a=shuf]').classList.toggle('on', shuffle);
       var r = bar.querySelector('[data-a=rep]'); r.classList.toggle('on', repeat !== 'off'); r.title = 'Repeat: ' + repeat;
@@ -352,7 +459,8 @@
 
   function renderPage() {
     if (busy) return; // don't wipe a form mid-upload
-    var S = SUB[tab], list = inTab(tab), playing = audio && !audio.paused;
+    if (YTL[tab]) ytEnsure(tab);
+    var S = SUB[tab], list = inTab(tab), playing = (audio && !audio.paused) || ytPlaying();
     var subs = SUBJECTS.map(function (s) {
       return '<button class="sub' + (s.id === tab ? ' on' : '') + '" data-a="tab" data-id="' + s.id + '">' + esc(s.name) + '<small>' + inTab(s.id).length + '</small></button>';
     }).join('');
@@ -360,7 +468,7 @@
       var isCur = cur && cur.id === s.id;
       return '<div class="bmw-row' + (isCur ? ' cur' : '') + '" data-id="' + esc(s.id) + '">' +
         '<div class="num">' + (isCur && playing ? '♪' : (i + 1)) + '</div>' +
-        '<div class="t"><b>' + esc(s.title) + '</b><span>' + (s.spotify ? '<i class="bmw-spb">spotify ' + esc(s.spotify.split('/')[0]) + '</i>' : '') + esc(s.note || (s.spotify ? '' : ' ')) + '</span></div>' +
+        '<div class="t"><b>' + esc(s.title) + '</b><span>' + (s.yt ? '<i class="bmw-spb" style="background:#e62117;color:#fff">youtube</i>' : '') + (s.spotify ? '<i class="bmw-spb">spotify ' + esc(s.spotify.split('/')[0]) + '</i>' : '') + esc(s.note || (s.spotify ? '' : ' ')) + '</span></div>' +
         '<div class="when">' + esc(ago(s.added)) + '</div>' +
         (key ? '<div class="own">' +
           '<button class="ic" data-a="up" title="Move up">' + I.up + '</button>' +
@@ -427,10 +535,11 @@
     else if (k === 'unlock') { panel = 'unlock'; renderPage(); }
     else if (k === 'cancel') { panel = null; renderPage(); }
     else if (k === 'lock') { key = null; lsSet(LS_KEY, null); panel = null; renderPage(); }
-    else if (k === 'edit') { panel = 'edit:' + id; renderPage(); }
+    else if (k === 'edit') { if (String(id).indexOf('yt:') === 0) { toast('that’s a built-in youtube playlist.'); return; } panel = 'edit:' + id; renderPage(); }
     else if (k === 'up' || k === 'down') move(id, k === 'up' ? -1 : 1);
     else if (k === 'del') {
       var s = byId(id); if (!s) return;
+      if (s.yt) { toast('that’s a built-in youtube playlist.'); return; }
       if (a.getAttribute('data-sure') !== '1') { a.setAttribute('data-sure', '1'); a.style.color = '#c0392b'; a.title = 'Click again to remove'; toast('click the bin again to remove “' + s.title + '” for everyone.'); return; }
       if (cur && cur.id === id) { audio.pause(); audio.removeAttribute('src'); hideSpotify(); cur = null; saveState(); }
       songs = songs.filter(function (x) { return x.id !== id; }); render();
@@ -438,7 +547,8 @@
     }
   }
   function move(id, dir) {
-    var l = inTab(tab).map(function (s) { return s.id; }), i = l.indexOf(id), j = i + dir;
+    if (String(id).indexOf('yt:') === 0) return;
+    var l = inTab(tab).filter(function (s) { return !s.yt; }).map(function (s) { return s.id; }), i = l.indexOf(id), j = i + dir;
     if (i < 0 || j < 0 || j >= l.length) return;
     l.splice(j, 0, l.splice(i, 1)[0]);
     var others = songs.filter(function (s) { return s.subject !== tab; });
