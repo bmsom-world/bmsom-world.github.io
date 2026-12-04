@@ -69,25 +69,10 @@
     return audio;
   }
   var loadToken = 0, blobUrl = null, needsLoad = false, pendingAt = 0;
-  // Suno's CDN refuses plain <audio> requests but allows fetch(), so Suno tracks are
-  // downloaded first and played from a blob. Other tracks stream directly.
-  function resolveSrc(s) {
-    if (String(s.id).indexOf('suno-') !== 0) return Promise.resolve(srcFor(s));
-    var u = s.id.slice(5), c = ['https://d2lwuy8qc234o3.cloudfront.net/1/clip/' + u + '.m4a', 'https://cdn1.suno.ai/' + u + '.mp3'];
-    function attempt(i) {
-      if (i >= c.length) return Promise.reject(new Error('suno'));
-      return fetch(c[i], { credentials: 'omit' }).then(function (r) { if (!r.ok) throw new Error(r.status); return r.blob(); })
-        .then(function (b) { return URL.createObjectURL(b); }).catch(function () { return attempt(i + 1); });
-    }
-    return attempt(0);
-  }
+  function resolveSrc(s) { return Promise.resolve(srcFor(s)); }
+  var SUNO_MSG = 'suno links can’t play outside suno — on suno, open the song → ⋯ → download → mp3, then upload that file here.';
   function load(s, autoplay, startAt) {
     ensureAudio(); cur = s; var my = ++loadToken;
-    if (!autoplay && String(s.id).indexOf('suno-') === 0) {
-      // restoring after a reload: don't download until play is pressed
-      needsLoad = true; pendingAt = startAt || 0; audio.removeAttribute('src');
-      setMediaSession(); saveState(); render(); return;
-    }
     needsLoad = false;
     if (bar) bar.classList.add('loading');
     audio.pause();
@@ -102,7 +87,7 @@
     }).catch(function () {
       if (my !== loadToken) return;
       if (bar) bar.classList.remove('loading');
-      toast('couldn’t play “' + s.title + '”. if it’s a suno link, make sure the song is public.');
+      toast('couldn’t play “' + s.title + '”.');
     });
   }
   function playId(id) { var s = byId(id); if (!s) return; if (cur && cur.id === id) return toggle(); load(s, true); }
@@ -361,9 +346,9 @@
         '<span class="hint">only needed on devices you upload from.</span></div></form>';
     } else if (panel === 'add') {
       form = '<form class="bmw-panel" data-f="add"><h3>add a track</h3><div class="grid">' +
-        '<label class="full">paste a link (suno, google drive, or an mp3 link)<input name="url" type="url" placeholder="https://suno.com/s/…"></label>' +
-        '<label class="full">or upload a file (mp3, m4a, wav · up to ' + MAX_MB + ' mb)<input name="file" type="file" accept="audio/*"></label>' +
-        '<label>title<input name="title" maxlength="120" placeholder="optional for suno links"></label>' +
+        '<label class="full">upload a file (mp3, m4a, wav · up to ' + MAX_MB + ' mb) — made it on suno? download the mp3 there first<input name="file" type="file" accept="audio/*"></label>' +
+        '<label class="full">or paste a link (google drive or a direct mp3 link)<input name="url" type="url" placeholder="https://drive.google.com/file/d/…"></label>' +
+        '<label>title<input name="title" maxlength="120" placeholder="give it a name"></label>' +
         '<label>playlist<select name="subject">' + opts + '</select></label>' +
         '<label class="full">little note (optional)<input name="note" maxlength="140" placeholder="e.g. the diuretics one"></label></div>' +
         '<div class="row"><button class="bmw-btn dark" type="submit">add for everyone</button><button class="bmw-btn" type="button" data-a="cancel">cancel</button>' +
@@ -440,6 +425,7 @@
         .then(function () { panel = null; refresh(true); toast('saved.'); }).catch(function (err) { toast(err.message); });
     } else if (kind === 'add') {
       var file = f.file.files && f.file.files[0], url = f.url.value.trim();
+      if (url && /suno\.(com|ai)/i.test(url)) { toast(SUNO_MSG); return; }
       if (url) {
         var lb = f.querySelector('[type=submit]');
         busy = true; lb.disabled = true; lb.textContent = 'adding…';
