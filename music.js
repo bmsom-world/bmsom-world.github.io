@@ -46,7 +46,7 @@
     if (fetched && !force) return fetched;
     fetched = call('list').then(function (list) {
       songs = Array.isArray(list) ? list : []; lsSet(LS_SONGS, songs);
-      if (cur && !byId(cur.id)) { if (audio) { audio.pause(); audio.removeAttribute('src'); } cur = null; needsLoad = false; saveState(); }
+      if (cur && !byId(cur.id)) { if (audio) { audio.pause(); audio.removeAttribute('src'); } hideSpotify(); cur = null; needsLoad = false; saveState(); }
       render(); return songs;
     }).catch(function (e) { fetched = null; toast('couldn’t load the playlist — ' + e.message); });
     return fetched;
@@ -73,8 +73,32 @@
   var loadToken = 0, blobUrl = null, needsLoad = false, pendingAt = 0;
   function resolveSrc(s) { return Promise.resolve(srcFor(s)); }
   var SUNO_MSG = 'suno links can’t play outside suno — on suno, open the song → ⋯ → download → mp3, then upload that file here.';
+  /* Spotify can't be streamed into <audio>; it plays in Spotify's own embed, docked above the bar.
+     Signed-in Spotify users hear full tracks; everyone else gets 30-second previews. */
+  var spBox = null, spUri = '';
+  function showSpotify(s) {
+    if (!spBox) {
+      spBox = document.createElement('div'); spBox.className = 'bmw-sp'; root.appendChild(spBox);
+      spBox.addEventListener('click', function (e) { if (e.target.closest('[data-a=spclose]')) { hideSpotify(); cur = null; saveState(); render(); } });
+    }
+    var kind = s.spotify.split('/')[0], h = kind === 'track' || kind === 'episode' ? 80 : 152;
+    if (spUri !== s.spotify) {
+      spUri = s.spotify;
+      spBox.innerHTML = '<button class="ic" data-a="spclose" title="Close Spotify player" aria-label="Close Spotify player">' + I.close + '</button>' +
+        '<iframe title="Spotify player" src="https://open.spotify.com/embed/' + s.spotify + '?theme=0" width="100%" height="' + h + '" frameborder="0" ' +
+        'allow="autoplay; clipboard-write; encrypted-media; fullscreen; picture-in-picture" loading="lazy"></iframe>';
+    }
+    spBox.style.height = h + 'px'; spBox.hidden = false;
+  }
+  function hideSpotify() { if (spBox) { spBox.hidden = true; spBox.innerHTML = ''; spUri = ''; } }
   function load(s, autoplay, startAt) {
-    ensureAudio(); cur = s; var my = ++loadToken;
+    ensureAudio(); var my = ++loadToken;
+    if (s.spotify) {
+      audio.pause(); cur = s; needsLoad = false;
+      if (autoplay) showSpotify(s); else needsLoad = true;
+      setMediaSession(); saveState(); render(); return;
+    }
+    hideSpotify(); cur = s;
     needsLoad = false;
     if (bar) bar.classList.add('loading');
     audio.pause();
@@ -101,6 +125,7 @@
   function toggle() {
     if (!cur) { openPage(); return; }
     ensureAudio(); if (needsLoad) { load(cur, true, pendingAt); return; }
+    if (cur.spotify) { if (!spBox || spBox.hidden) showSpotify(cur); else toast('use the spotify player above the bar to play or pause.'); return; }
     if (audio.paused) audio.play().catch(function () {}); else audio.pause();
   }
   function step(dir, auto) {
@@ -140,6 +165,11 @@
 '.bmw-bar{position:fixed;left:0;right:0;bottom:0;z-index:2147483000;height:68px;background:#181818;border-top:1px solid #282828;display:grid;grid-template-columns:minmax(0,1fr) auto minmax(0,1fr);align-items:center;gap:10px;padding:0 12px}' +
 '.bmw-bar .now{display:flex;align-items:center;gap:10px;min-width:0;cursor:pointer}' +
 '.bmw-art{flex:none;width:46px;height:46px;border-radius:4px;display:flex;align-items:center;justify-content:center;color:#fff}' +
+'.bmw-sp{position:fixed;right:12px;bottom:76px;width:min(420px,calc(100vw - 24px));z-index:2147483001;border-radius:12px;overflow:hidden;box-shadow:0 8px 28px rgba(0,0,0,.45);background:#121212}' +
+'#bmw-radio .bmw-sp .ic{position:absolute;top:4px;right:4px;z-index:2;width:26px;height:26px;background:rgba(0,0,0,.6);color:#fff}#bmw-radio .bmw-sp .ic svg{width:14px!important;height:14px!important}' +
+'.bmw-sp iframe{display:block;border:0}' +
+'.bmw-bar.sp .bmw-seek,.bmw-bar.sp .x-shuf,.bmw-bar.sp .x-rep,.bmw-bar.sp .vol{visibility:hidden}' +
+'.bmw-spb{font-style:normal;font-size:10px;font-weight:700;color:#000;background:#1db954;border-radius:8px;padding:1px 6px;margin-right:6px}' +
 '.bmw-bar.loading .play{opacity:.5;animation:bmwpulse 1s ease-in-out infinite}@keyframes bmwpulse{50%{opacity:.25}}' +
 '.bmw-bar .tt{min-width:0}.bmw-bar .tt b{display:block;white-space:nowrap;overflow:hidden;text-overflow:ellipsis;font-weight:600}' +
 '.bmw-bar .tt span{display:block;color:var(--mu);font-size:12px;white-space:nowrap;overflow:hidden;text-overflow:ellipsis}' +
@@ -216,6 +246,7 @@
     expand: '<svg viewBox="0 0 24 24"><path d="M4 4h7v2H6v5H4zm16 16h-7v-2h5v-5h2z"/></svg>',
     close: '<svg viewBox="0 0 24 24"><path d="M6.4 5 12 10.6 17.6 5 19 6.4 13.4 12l5.6 5.6-1.4 1.4-5.6-5.6L6.4 19 5 17.6l5.6-5.6L5 6.4z"/></svg>',
     note: '<svg viewBox="0 0 24 24"><path d="M12 3v10.6A4 4 0 1 0 14 17V7h5V3z"/></svg>',
+    sp: '<svg viewBox="0 0 24 24"><path d="M12 2a10 10 0 1 0 0 20 10 10 0 0 0 0-20zm4.6 14.4a.6.6 0 0 1-.9.2c-2.4-1.5-5.4-1.8-9-1a.6.6 0 1 1-.3-1.2c3.9-.9 7.3-.5 10 1.1.3.2.4.6.2.9zm1.2-2.7a.8.8 0 0 1-1.1.3c-2.7-1.7-6.9-2.2-10.1-1.2a.8.8 0 0 1-.5-1.5c3.7-1.1 8.3-.6 11.4 1.3.4.2.5.7.3 1.1zm.1-2.8C14.7 9 9.4 8.8 6.3 9.7a.9.9 0 1 1-.5-1.8c3.5-1.1 9.4-.9 13.1 1.3a.9.9 0 1 1-1 1.7z"/></svg>',
     up: '<svg viewBox="0 0 24 24"><path d="M12 6l6 6-1.4 1.4-3.6-3.6V19h-2V9.8l-3.6 3.6L6 12z"/></svg>',
     down: '<svg viewBox="0 0 24 24"><path d="M12 18l-6-6 1.4-1.4 3.6 3.6V5h2v9.2l3.6-3.6L18 12z"/></svg>',
     edit: '<svg viewBox="0 0 24 24"><path d="M4 17.2V20h2.8l8.3-8.3-2.8-2.8zM19.7 7.3a1 1 0 0 0 0-1.4l-1.6-1.6a1 1 0 0 0-1.4 0l-1.3 1.3 2.8 2.8z"/></svg>',
@@ -289,12 +320,13 @@
     launcher.hidden = has || !!(page && !page.hidden);
     bar.hidden = !has;
     bar.classList.toggle('min', mini);
+    bar.classList.toggle('sp', !!(cur && cur.spotify));
     document.body.style.paddingBottom = has && !mini ? '68px' : '';
     if (has) {
-      var art = bar.querySelector('.bmw-art'); art.setAttribute('style', artStyle(cur)); art.innerHTML = I.note;
+      var art = bar.querySelector('.bmw-art'); art.setAttribute('style', cur.spotify ? 'background:#1db954' : artStyle(cur)); art.innerHTML = cur.spotify ? I.sp : I.note;
       bar.querySelector('.tt b').textContent = cur.title;
-      bar.querySelector('.tt span').textContent = (SUB[cur.subject] || {}).name + (cur.note ? ' · ' + cur.note : '');
-      bar.querySelector('[data-a=toggle]').innerHTML = playing ? I.pause : I.play;
+      bar.querySelector('.tt span').textContent = (cur.spotify ? 'spotify · ' : '') + (SUB[cur.subject] || {}).name + (cur.note ? ' · ' + cur.note : '');
+      bar.querySelector('[data-a=toggle]').innerHTML = playing && !cur.spotify ? I.pause : I.play;
       bar.querySelector('[data-a=shuf]').classList.toggle('on', shuffle);
       var r = bar.querySelector('[data-a=rep]'); r.classList.toggle('on', repeat !== 'off'); r.title = 'Repeat: ' + repeat;
       bar.querySelector('[data-a=mini]').innerHTML = mini ? I.expand : I.min;
@@ -328,7 +360,7 @@
       var isCur = cur && cur.id === s.id;
       return '<div class="bmw-row' + (isCur ? ' cur' : '') + '" data-id="' + esc(s.id) + '">' +
         '<div class="num">' + (isCur && playing ? '♪' : (i + 1)) + '</div>' +
-        '<div class="t"><b>' + esc(s.title) + '</b><span>' + esc(s.note || ' ') + '</span></div>' +
+        '<div class="t"><b>' + esc(s.title) + '</b><span>' + (s.spotify ? '<i class="bmw-spb">spotify ' + esc(s.spotify.split('/')[0]) + '</i>' : '') + esc(s.note || (s.spotify ? '' : ' ')) + '</span></div>' +
         '<div class="when">' + esc(ago(s.added)) + '</div>' +
         (key ? '<div class="own">' +
           '<button class="ic" data-a="up" title="Move up">' + I.up + '</button>' +
@@ -349,8 +381,8 @@
     } else if (panel === 'add') {
       form = '<form class="bmw-panel" data-f="add"><h3>add a track</h3><div class="grid">' +
         '<label class="full">upload a file (mp3, m4a, wav · up to ' + MAX_MB + ' mb) — made it on suno? download the mp3 there first<input name="file" type="file" accept="audio/*"></label>' +
-        '<label class="full">or paste a link (google drive or a direct mp3 link)<input name="url" type="url" placeholder="https://drive.google.com/file/d/…"></label>' +
-        '<label>title<input name="title" maxlength="120" placeholder="give it a name"></label>' +
+        '<label class="full">or paste a link (spotify song or playlist, google drive, or a direct mp3 link)<input name="url" type="text" inputmode="url" placeholder="https://open.spotify.com/playlist/…"></label>' +
+        '<label>title<input name="title" maxlength="120" placeholder="optional for spotify links"></label>' +
         '<label>playlist<select name="subject">' + opts + '</select></label>' +
         '<label class="full">little note (optional)<input name="note" maxlength="140" placeholder="e.g. the diuretics one"></label></div>' +
         '<div class="row"><button class="bmw-btn dark" type="submit">add for everyone</button><button class="bmw-btn" type="button" data-a="cancel">cancel</button>' +
@@ -400,7 +432,7 @@
     else if (k === 'del') {
       var s = byId(id); if (!s) return;
       if (a.getAttribute('data-sure') !== '1') { a.setAttribute('data-sure', '1'); a.style.color = '#c0392b'; a.title = 'Click again to remove'; toast('click the bin again to remove “' + s.title + '” for everyone.'); return; }
-      if (cur && cur.id === id) { audio.pause(); audio.removeAttribute('src'); cur = null; saveState(); }
+      if (cur && cur.id === id) { audio.pause(); audio.removeAttribute('src'); hideSpotify(); cur = null; saveState(); }
       songs = songs.filter(function (x) { return x.id !== id; }); render();
       call('remove', { key: key, id: id }).then(function () { refresh(true); toast('removed.'); }).catch(function (err) { toast(err.message); refresh(true); });
     }
