@@ -192,14 +192,14 @@
   var CSS = '' +
 '#bmw-radio{--g:#1db954;--bg:#121212;--bg2:#181818;--bg3:#282828;--tx:#fff;--mu:#b3b3b3;font:14px/1.4 system-ui,-apple-system,"Segoe UI",sans-serif;color:var(--tx)}' +
 '#bmw-radio *{box-sizing:border-box}#bmw-radio [hidden]{display:none!important}' +
-':where(#bmw-radio button){font:inherit;color:inherit;background:none;border:0;cursor:pointer;padding:0}' +
+'#bmw-radio button{font:inherit;color:inherit;background:none;border:0;cursor:pointer;padding:0;margin:0;min-width:0;min-height:0;width:auto;height:auto;box-shadow:none;text-transform:none;letter-spacing:normal;line-height:inherit}#bmw-radio svg{flex:none}' +
 '#bmw-radio .ic{display:inline-flex;align-items:center;justify-content:center;width:34px;height:34px;border-radius:50%;color:var(--mu)}' +
 '#bmw-radio .ic:hover{color:var(--tx)}#bmw-radio .ic.on{color:var(--g)}' +
 '#bmw-radio .play{width:38px;height:38px;border-radius:50%;background:#fff;color:#000;display:inline-flex;align-items:center;justify-content:center}' +
 '#bmw-radio .play:hover{transform:scale(1.05)}' +
 '#bmw-radio svg{width:18px!important;height:18px!important;fill:currentColor;display:block}' +
 '#bmw-radio h1,#bmw-radio h2{font-family:inherit!important;color:#fff!important;background:none!important;-webkit-text-fill-color:#fff!important;text-shadow:none!important;text-transform:none!important}' +
-'.bmw-launch{position:fixed;left:16px;bottom:16px;z-index:2147483000;width:46px;height:46px;border-radius:50%;background:#121212!important;color:#1db954!important;box-shadow:0 4px 16px rgba(0,0,0,.35);display:flex;align-items:center;justify-content:center}' +
+'#bmw-radio .bmw-launch{position:fixed;left:16px;bottom:16px;z-index:2147483000;width:46px;height:46px;border-radius:50%;background:#121212!important;color:#1db954!important;box-shadow:0 4px 16px rgba(0,0,0,.35);display:flex;align-items:center;justify-content:center}' +
 '#bmw-radio .bmw-launch svg{width:22px!important;height:22px!important}' +
 '.bmw-bar{position:fixed;left:0;right:0;bottom:0;z-index:2147483000;height:68px;background:#181818;border-top:1px solid #282828;display:grid;grid-template-columns:minmax(0,1fr) auto minmax(0,1fr);align-items:center;gap:10px;padding:0 12px}' +
 '.bmw-bar .now{display:flex;align-items:center;gap:10px;min-width:0;cursor:pointer}' +
@@ -223,8 +223,8 @@
 '.bmw-page{position:fixed;inset:0;z-index:2147482999;background:#121212;display:grid;grid-template-columns:230px minmax(0,1fr)}.bmw-page.withbar{padding-bottom:68px}' +
 '.bmw-side{background:#000;padding:18px 10px;overflow:auto}' +
 '.bmw-side h2{font-size:15px;margin:4px 10px 14px;display:flex;align-items:center;gap:8px}' +
-'.bmw-side .sub{display:block;width:100%;text-align:left;padding:9px 10px;border-radius:6px;color:var(--mu);font-weight:600}' +
-'.bmw-side .sub.on{background:#282828;color:#fff}' +
+'#bmw-radio .bmw-side .sub{display:block;width:100%;text-align:left;padding:9px 10px;border-radius:6px;color:var(--mu);font-weight:600}' +
+'#bmw-radio .bmw-side .sub.on{background:#282828;color:#fff}' +
 '.bmw-side .sub[disabled]{opacity:.45;cursor:default}' +
 '.bmw-side .sub small{font-weight:400;font-size:11px;margin-left:6px}' +
 '.bmw-main{overflow:auto;position:relative}' +
@@ -235,9 +235,9 @@
 '.bmw-hero h1{font-size:clamp(28px,5vw,64px);margin:4px 0 8px;line-height:1;letter-spacing:-.02em}' +
 '.bmw-hero p{margin:0;color:#ddd}' +
 '.bmw-tools{display:flex;align-items:center;gap:14px;padding:18px 28px}' +
-'.bmw-tools .big{width:54px;height:54px;border-radius:50%;background:var(--g);color:#000;display:inline-flex;align-items:center;justify-content:center}' +
+'#bmw-radio .bmw-tools .big{width:54px;height:54px;border-radius:50%;background:var(--g);color:#000;display:inline-flex;align-items:center;justify-content:center}' +
 '#bmw-radio .bmw-tools .big svg{width:24px!important;height:24px!important}' +
-'.bmw-close{position:absolute;top:14px;right:16px;width:36px;height:36px;border-radius:50%;background:rgba(0,0,0,.55)!important;display:flex;align-items:center;justify-content:center;z-index:2}' +
+'#bmw-radio .bmw-close{position:absolute;top:14px;right:16px;width:36px;height:36px;border-radius:50%;background:rgba(0,0,0,.55)!important;display:flex;align-items:center;justify-content:center;z-index:2}' +
 '.bmw-table{padding:0 20px 30px}' +
 '.bmw-row{display:grid;grid-template-columns:44px minmax(0,1fr) 90px 180px;align-items:center;gap:10px;padding:8px 8px;border-radius:6px}' +
 '.bmw-row:hover{background:#2a2a2a}' +
@@ -251,7 +251,7 @@
 '.bmw-row .lec span{color:var(--mu);font-size:12px;display:block;white-space:nowrap;overflow:hidden;text-overflow:ellipsis}' +
 '.bmw-row .sh{color:var(--mu);font-size:12px}' +
 '.bmw-row .act{display:flex;gap:6px;justify-content:flex-end}' +
-'.bmw-pill{border:1px solid #535353!important;border-radius:16px!important;padding:5px 12px!important;font-size:12px!important;font-weight:600;color:#fff}' +
+'#bmw-radio .bmw-pill{border:1px solid #535353!important;border-radius:16px!important;padding:5px 12px!important;font-size:12px!important;font-weight:600;color:#fff}' +
 '.bmw-pill:hover{border-color:#fff!important}' +
 '.bmw-row.empty .lec b{color:#9a9a9a}' +
 '.bmw-help{margin:6px 28px 28px;padding:14px 16px;background:#1a1a1a;border-radius:8px;color:var(--mu);font-size:13px}' +
