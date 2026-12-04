@@ -36,6 +36,7 @@
 
   function render(html, hash, checkForUpdate) {
     var inject = '<script src="bridge.js"><\/script>' +
+      '<script src="/music.js" defer><\/script>' +
       '<script>window.__BMSOM_PAGE_HASH=' + JSON.stringify(hash) + ';<\/script>';
     if (checkForUpdate) {
       inject += '<script>addEventListener("load",function(){setTimeout(function(){' +
