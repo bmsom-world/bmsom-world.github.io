@@ -45,7 +45,9 @@
   function refresh(force) {
     if (fetched && !force) return fetched;
     fetched = call('list').then(function (list) {
-      songs = Array.isArray(list) ? list : []; lsSet(LS_SONGS, songs); render(); return songs;
+      songs = Array.isArray(list) ? list : []; lsSet(LS_SONGS, songs);
+      if (cur && !byId(cur.id)) { if (audio) { audio.pause(); audio.removeAttribute('src'); } cur = null; needsLoad = false; saveState(); }
+      render(); return songs;
     }).catch(function (e) { fetched = null; toast('couldn’t load the playlist — ' + e.message); });
     return fetched;
   }
@@ -458,6 +460,7 @@
     shuffle = !!st.shuffle; repeat = st.repeat || 'all'; mini = !!st.mini; if (SUB[st.tab]) tab = st.tab;
     if (st.id) { var s = byId(st.id); if (s) load(s, false, st.t || 0); }
     render();
+    if (st.id) refresh();
   }
 
   window.BMWRadio = { open: openPage, close: closePage, toggle: toggle, next: function () { step(1); }, prev: prev };
