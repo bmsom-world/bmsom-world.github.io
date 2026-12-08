@@ -34,7 +34,15 @@
     return window.__bmsomCallServer('getBmsomPageBundle', [knownHash || '']);
   }
 
+  // Older Apps Script bundles only render one level of nested note bullets.
+  function supportNestedNoteBullets(html) {
+    var oldRenderer = "else if(type==='bullets'||type==='numbered'){var list=el(type==='bullets'?'ul':'ol');(c.items||[]).forEach(function(v){var item=el('li');if(v&&Array.isArray(v.children)){var label=el('strong');rich(label,v.label);item.appendChild(label);var nested=el('ul');v.children.forEach(function(text){var detail=el('li');rich(detail,text);nested.appendChild(detail);});item.appendChild(nested);}else rich(item,v);list.appendChild(item);});root.appendChild(list);}";
+    var newRenderer = "else if(type==='bullets'||type==='numbered'){\n   function appendItems(list, values){\n    values.forEach(function(value){\n     var item=el('li');\n     if(value && Array.isArray(value.children)){\n      var label=el('strong');\n      rich(label,value.label);\n      item.appendChild(label);\n      var nested=el('ul');\n      appendItems(nested,value.children);\n      item.appendChild(nested);\n     }else{\n      rich(item,value && typeof value==='object' && !Array.isArray(value) ? [value] : value);\n     }\n     list.appendChild(item);\n    });\n   }\n   var list=el(type==='bullets'?'ul':'ol');\n   appendItems(list,c.items||[]);\n   root.appendChild(list);\n  }";
+    return html.replace(oldRenderer, function () { return newRenderer; });
+  }
+
   function render(html, hash, checkForUpdate) {
+    html = supportNestedNoteBullets(html);
     var inject = '<script src="bridge.js"><\/script>' +
       '<script src="/music.js" defer><\/script>' +
       '<script src="/microbiology-reviewer-link.js?v=samplex" defer><\/script>' +
