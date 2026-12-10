@@ -23,9 +23,9 @@
     '.nrOn{--nrFs:14.5px}',
     '.nrBar{position:sticky;top:0;z-index:30;margin:0 0 12px;background:color-mix(in srgb,var(--bg,#fffaf4) 92%,transparent);backdrop-filter:blur(8px);-webkit-backdrop-filter:blur(8px);border:1px solid var(--line);border-radius:14px;padding:8px;box-shadow:0 6px 18px rgba(0,0,0,.08)}',
     '.nrRow{display:flex;gap:6px;align-items:center;flex-wrap:wrap}',
-    '.nrFind{flex:1 1 220px;display:flex;align-items:center;gap:4px;background:var(--card);border:1px solid var(--line);border-radius:10px;padding:0 4px 0 10px;min-width:0}',
+    '.nrBar .nrFind{flex:1 1 220px!important;display:flex!important;width:auto!important;margin:0!important;align-items:center;gap:4px;background:var(--card);border:1px solid var(--line);border-radius:10px;padding:0 4px 0 10px;min-width:0}',
     '.nrFind:focus-within{border-color:var(--c);box-shadow:0 0 0 3px color-mix(in srgb,var(--c) 18%,transparent)}',
-    '.nrFind input{flex:1;min-width:0;border:0!important;background:transparent!important;color:var(--ink)!important;font:inherit;font-size:13.5px;padding:8px 0!important;margin:0!important;outline:0;box-shadow:none!important;width:auto!important}',
+    '.nrBar .nrFind input[type=search]{flex:1 1 auto!important;min-width:0!important;max-width:none!important;border:0!important;border-radius:0!important;background:transparent!important;background-color:transparent!important;color:var(--ink)!important;font:inherit;font-size:13.5px!important;padding:8px 0!important;margin:0!important;outline:0!important;box-shadow:none!important;width:auto!important;height:auto!important;min-height:0!important;-webkit-appearance:none!important;appearance:none!important;display:block!important}',
     '.nrFind .nrCnt{font-size:11.5px;color:var(--mute);white-space:nowrap;font-variant-numeric:tabular-nums}',
     '.nrB{appearance:none;border:1px solid var(--line);background:var(--card);color:var(--ink);border-radius:9px;padding:6px 10px;font:700 12.5px/1.2 system-ui,sans-serif;cursor:pointer;width:auto!important;display:inline-flex;align-items:center;gap:5px;white-space:nowrap;margin:0}',
     '.nrB:hover{border-color:var(--c);color:var(--c)}',
@@ -121,11 +121,11 @@
     var bar = h('div', 'nrBar');
     bar.innerHTML =
       '<div class="nrRow">' +
-        '<label class="nrFind" title="Find in notes (press /)"><span aria-hidden="true">&#128269;</span>' +
+        '<div class="nrFind" title="Find in notes (press /)"><span aria-hidden="true">&#128269;</span>' +
           '<input type="search" placeholder="Find in these notes" aria-label="Find in notes" enterkeyhint="search">' +
           '<span class="nrCnt"></span>' +
           '<button type="button" class="nrB ic nrUp" title="Previous match (Shift+Enter)" aria-label="Previous match">&#8593;</button>' +
-          '<button type="button" class="nrB ic nrDn" title="Next match (Enter)" aria-label="Next match">&#8595;</button></label>' +
+          '<button type="button" class="nrB ic nrDn" title="Next match (Enter)" aria-label="Next match">&#8595;</button></div>' +
         '<button type="button" class="nrB nrSecs" title="Sections"><span>&#9776;</span><span class="lb">Sections</span></button>' +
         (secs.some(isDet) ? '<button type="button" class="nrB nrAll" title="Open or close every section"><span>&#8597;</span><span class="lb">Open all</span></button>' : '') +
         '<span class="nrSize" role="group" aria-label="Text size"><button type="button" class="nrB ic nrSm" title="Smaller text">A&#8722;</button><button type="button" class="nrB ic nrLg" title="Larger text">A+</button></span>' +
