@@ -18,97 +18,107 @@
 
   /* ---------- styles (site look: navy panels, gold trim, Cinzel + DM Sans) ---------- */
   var css = [
-    '#sxHub{--n0:#0f161f;--n1:#17232a;--n2:#1d2b33;--n3:#22323b;--gold:#ad8a4f;--gold2:#e1c18a;--gold3:#f3dfbc;--cream:#eedfc6;--mute:#a99d88;--line:rgba(211,174,109,.28);--ok:#3f8f5e;--ok1:rgba(63,143,94,.18);--bad:#b34b4b;--bad1:rgba(179,75,75,.18);color:var(--cream);font:16px/1.55 "DM Sans",Nunito,sans-serif;margin:0 0 18px}',
+    /* Matches the UWorld-style samplex quiz: same panels, choice rows,
+       letter badges and inline per-choice rationales, light and dark. */
+    '#sxHub{--p:#ffffff;--p2:#f6f8fb;--ink:#111827;--mute:#44566c;--line:#d8e0e9;--line2:#9fb3d2;--blue:#2a6db0;--blue2:#34539b;--navy:#0f2f57;--soft:#eef4ff;--lbg:#e8efff;--lbd:#b9cdf0;--lfg:#2a4f8f;--okb:#8dd6ae;--okg:#f1fff7;--okl:#dcfce7;--okt:#166534;--okln:#45c97a;--okrb:#eafaf0;--okrt:#1d6b40;--badb:#ef9eae;--badg:#fff3f5;--badl:#fee2e2;--badt:#991b1b;--badln:#e05566;--badrb:#fdeef1;--badrt:#9c3346;--nrb:#f4f6f9;--nrt:#52606d;--nrl:#c7cfd9;--chipb:#eaf6ef;--chipt:#2f6b4c;--chipl:#bcdfca;color:var(--ink);font:15px/1.5 Arial,Helvetica,sans-serif;display:block;margin:0 0 16px}',
+    'body.darkMode #sxHub{--p:#15143c;--p2:#191b20;--ink:#edefff;--mute:#b8bdc8;--line:#454367;--line2:#454367;--blue:#73a8ff;--blue2:#73a8ff;--navy:#0a092d;--soft:#1d1c4d;--lbg:rgba(77,141,255,.16);--lbd:rgba(77,141,255,.28);--lfg:#73a8ff;--okb:#68b7a2;--okg:#173b37;--okl:#dcfce7;--okt:#166534;--okln:#45c97a;--okrb:#133224;--okrt:#baf0cf;--badb:#cc8396;--badg:#422437;--badl:#fee2e2;--badt:#991b1b;--badln:#ff6675;--badrb:#3a1d24;--badrt:#ffc7cd;--nrb:#191b20;--nrt:#b8bdc8;--nrl:#444851;--chipb:#15392a;--chipt:#aee8c5;--chipl:#376f54}',
     '#sxHub *{box-sizing:border-box;min-width:0}',
     '#sxHub button{font:inherit;color:inherit;cursor:pointer;width:auto;display:inline-block;margin:0;text-transform:none;letter-spacing:normal}',
-    '#sxHub button:focus-visible,#sxHub input:focus-visible,#sxHub select:focus-visible{outline:2px solid var(--gold2);outline-offset:2px}',
-    '.sxEntry{display:flex;align-items:center;gap:14px;width:100%;text-align:left;margin:14px 0 4px;padding:14px 16px;border:1px solid #ad8a4f;border-radius:3px;background:linear-gradient(135deg,#302617,#1d2b33);color:#f5ddb3;cursor:pointer;box-shadow:inset 0 0 0 1px rgba(255,255,255,.03)}',
-    '.sxEntry:hover{background:linear-gradient(135deg,#3a2e1b,#22323b)}',
-    '.sxEntry[hidden],#sxHub [hidden]{display:none!important}',
-    '.sxEntry .sxGlyph{flex:none;width:40px;height:40px;border-radius:50%;display:grid;place-items:center;border:1px solid #ad8a4f;color:#e1c18a;font-size:18px}',
-    '.sxEntry b{display:block;font:500 19px/1.2 Cinzel,serif;color:#f3dfbc;letter-spacing:.02em}',
-    '.sxEntry small{display:block;color:#c9b48f;font-size:13px;margin-top:3px}',
-    '.sxEntry .sxGo{margin-left:auto;color:#e1c18a;font-size:20px}',
-    '#sxHub .sxHead{display:grid;grid-template-columns:minmax(0,1fr) auto;border:1px solid var(--gold);background:var(--n1);border-radius:3px;overflow:hidden}',
-    '#sxHub .sxHL{padding:16px 18px}',
-    '#sxHub .sxHL .sxTitle{margin:0;font:500 clamp(20px,3vw,28px)/1.15 Cinzel,serif;color:var(--gold3)}',
-    '#sxHub .sxHL p{margin:5px 0 0;color:var(--mute);font-size:13px}',
-    '#sxHub .sxBand{background:linear-gradient(135deg,#302617,#5a4422 70%,#ad8a4f);color:#f5ddb3;font:600 clamp(26px,5vw,40px)/1 Cinzel,serif;letter-spacing:.06em;display:grid;place-items:center;padding:0 24px;min-width:130px}',
-    '#sxHub .sxBar{display:flex;flex-wrap:wrap;gap:8px;align-items:center;justify-content:space-between;margin:10px 0 0}',
+    '#sxHub [hidden]{display:none!important}',
+    '#sxHub button:focus-visible,#sxHub input:focus-visible,#sxHub select:focus-visible{outline:2px solid var(--blue);outline-offset:2px}',
+    '#sxHub .sxHead{display:grid;grid-template-columns:minmax(0,1fr) auto;border:1px solid var(--line);background:var(--p);border-radius:6px;overflow:hidden}',
+    '#sxHub .sxHL{padding:14px 16px}',
+    '#sxHub .sxHL .sxTitle{margin:0;font:700 clamp(18px,2.6vw,23px)/1.2 Arial,Helvetica,sans-serif;color:var(--ink);letter-spacing:-.2px}',
+    '#sxHub .sxHL p{margin:4px 0 0;color:var(--mute);font-size:12.5px}',
+    '#sxHub .sxBand{background:linear-gradient(135deg,var(--navy),var(--blue2));color:#fff;font:900 clamp(20px,4vw,30px)/1 Arial,Helvetica,sans-serif;letter-spacing:.04em;display:grid;place-items:center;padding:0 20px;min-width:118px}',
+    '#sxHub .sxBar{display:flex;flex-wrap:wrap;gap:8px;align-items:center;justify-content:space-between;margin:9px 0 0}',
     '#sxHub .sxBar .sxBtns{display:flex;flex-wrap:wrap;gap:8px}',
-    '#sxHub .sxPill{background:#302617;border:1px solid var(--gold);color:#f5ddb3;border-radius:3px;padding:7px 14px;font-weight:700;font-size:14px}',
-    '#sxHub .sxPill small{font-weight:500;opacity:.8;margin-left:6px}',
-    '#sxHub .sxBtn{border:1px solid var(--line);background:var(--n3);color:#f0dcb8;border-radius:3px;padding:8px 13px;font-weight:700;font-size:14px;min-height:40px}',
-    '#sxHub .sxBtn:hover{border-color:var(--gold)}',
-    '#sxHub .sxBtn.s-on{background:#302617;border-color:var(--gold);color:#f5ddb3}',
-    '#sxHub .sxTabs{display:flex;gap:8px;margin:14px 0 10px;flex-wrap:wrap}',
-    '#sxHub .sxTab{display:block;flex:1 1 140px;border:1px solid var(--line);background:var(--n1);border-radius:3px;padding:10px 12px;font:600 15px Cinzel,serif;color:var(--gold2);min-height:46px}',
-    '#sxHub .sxTab[aria-selected=true]{background:#302617;border-color:var(--gold);color:#f5ddb3}',
-    '#sxHub .sxFilters{background:var(--n1);border:1px solid var(--line);border-radius:3px;padding:8px 12px}',
+    '#sxHub .sxPill{background:var(--lbg);border:1px solid var(--lbd);color:var(--lfg);border-radius:4px;padding:7px 13px;font-weight:700;font-size:13.5px}',
+    '#sxHub .sxPill small{font-weight:500;opacity:.8;margin-left:6px;color:var(--mute)}',
+    '#sxHub .sxBtn{border:1px solid var(--line);background:var(--p);color:var(--ink);border-radius:4px;padding:8px 13px;font-weight:700;font-size:13px;min-height:38px}',
+    '#sxHub .sxBtn:hover{border-color:var(--blue);color:var(--blue)}',
+    '#sxHub .sxBtn.s-on{background:var(--lbg);border-color:var(--lbd);color:var(--lfg)}',
+    '#sxHub .sxTabs{display:flex;gap:6px;margin:12px 0 9px;flex-wrap:wrap}',
+    '#sxHub .sxTab{display:block;flex:1 1 140px;border:1px solid var(--line);background:var(--p);border-radius:4px 4px 0 0;padding:9px 11px;font:700 13.5px Arial,Helvetica,sans-serif;color:var(--mute);min-height:42px}',
+    '#sxHub .sxTab[aria-selected=true]{background:var(--lbg);border-color:var(--lbd);color:var(--lfg);box-shadow:inset 0 -3px 0 var(--blue)}',
+    '#sxHub .sxFilters{background:var(--p);border:1px solid var(--line);border-radius:6px;padding:6px 12px}',
     '#sxHub .sxRow{display:flex;gap:10px;align-items:flex-start;padding:6px 0}',
     '#sxHub .sxRow+.sxRow{border-top:1px dashed var(--line)}',
-    '#sxHub .sxLab{flex:none;width:62px;font:600 11.5px Cinzel,serif;color:var(--gold2);padding-top:7px;letter-spacing:.04em}',
+    '#sxHub .sxLab{flex:none;width:64px;font:700 10.5px Arial,Helvetica,sans-serif;color:var(--mute);padding-top:8px;letter-spacing:.06em;text-transform:uppercase}',
     '#sxHub .sxChips{display:flex;flex-wrap:wrap;gap:6px;flex:1}',
-    '#sxHub .sxChip{line-height:1.3;border:1px solid var(--line);border-radius:3px;padding:5px 10px;font-size:13px;font-weight:600;background:var(--n2);color:var(--cream);min-height:32px}',
-    '#sxHub .sxChip b{font-weight:700;margin-left:6px;color:var(--gold2);opacity:.85}',
-    '#sxHub .sxChip.s-on{background:#302617;border-color:var(--gold);color:#f5ddb3}',
-    '#sxHub .sxChip.s-zero{opacity:.45}',
+    '#sxHub .sxChip{line-height:1.3;border:1px solid var(--line);border-radius:4px;padding:5px 10px;font-size:12px;font-weight:700;background:var(--p2);color:var(--ink);min-height:30px}',
+    '#sxHub .sxChip b{font-weight:700;margin-left:6px;color:var(--mute)}',
+    '#sxHub .sxChip.s-on{background:var(--lbg);border-color:var(--lbd);color:var(--lfg)}#sxHub .sxChip.s-on b{color:var(--lfg)}',
+    '#sxHub .sxChip.s-zero{opacity:.42}',
     '#sxHub .sxSearch{display:flex;gap:8px;flex:1;flex-wrap:wrap}',
-    '#sxHub .sxSearch input,#sxHub .sxSearch select,#sxHub .sxIdIn{flex:1 1 220px;background:var(--n0);border:1px solid var(--line);color:var(--cream);border-radius:3px;padding:8px 10px;font:600 14px Nunito,sans-serif;min-height:38px}',
+    '#sxHub .sxSearch input,#sxHub .sxSearch select,#sxHub .sxIdIn{flex:1 1 220px;background:var(--p);border:1px solid var(--line);color:var(--ink);border-radius:4px;padding:8px 10px;font:500 13.5px Arial,Helvetica,sans-serif;min-height:38px}',
     '#sxHub .sxSearch select{flex:1 1 260px}',
-    '@media(max-width:640px){#sxHub .sxHead{grid-template-columns:1fr}#sxHub .sxBand{order:-1;padding:10px;min-width:0}#sxHub .sxChips{flex-wrap:nowrap;overflow-x:auto;padding-bottom:4px}#sxHub .sxChip{flex:none;white-space:nowrap}#sxHub .sxLab{width:50px}}',
-    '#sxHub .sxCard{background:var(--n1);border:1px solid var(--gold);border-radius:3px;margin:14px 0;padding:18px clamp(14px,3vw,26px) 20px}',
+    '@media(max-width:640px){#sxHub .sxHead{grid-template-columns:1fr}#sxHub .sxBand{order:-1;padding:9px;min-width:0}#sxHub .sxChips{flex-wrap:nowrap;overflow-x:auto;padding-bottom:4px}#sxHub .sxChip{flex:none;white-space:nowrap}#sxHub .sxLab{width:52px}}',
+    '#sxHub .sxCard{background:var(--p);border:1px solid var(--line);border-radius:6px;margin:12px 0;padding:16px clamp(13px,3vw,22px) 18px}',
     '#sxHub .sxTags{display:flex;flex-wrap:wrap;gap:6px;margin-bottom:12px;align-items:center}',
-    '#sxHub .sxTag{font-size:12px;font-weight:700;border-radius:3px;padding:3px 8px;border:1px solid var(--line);background:var(--n2);color:var(--cream)}',
-    '#sxHub .sxTag.s-yr{background:#302617;border-color:var(--gold);color:#f5ddb3}',
-    '#sxHub .sxTag.s-ty{color:#9cc8f5;border-color:rgba(156,200,245,.35)}',
-    '#sxHub .sxTag.s-hy{color:#f5c542;border-color:rgba(245,197,66,.45)}',
-    '#sxHub .sxStar{margin-left:auto;border:1px solid var(--line);background:var(--n2);border-radius:3px;padding:4px 10px;font-size:13px;font-weight:700;color:var(--gold2)}',
-    '#sxHub .sxStar.s-on{background:#302617;border-color:var(--gold);color:#f5c542}',
-    '#sxHub .sxQ{font-size:clamp(16px,2.2vw,18px);font-weight:600;line-height:1.55;margin:0 0 14px;color:#f4ead8}',
-    '#sxHub .sxQ .sxN{font:600 1em Cinzel,serif;color:var(--gold2);margin-right:8px}',
-    '#sxHub .sxFig{margin:6px 0 14px}#sxHub .sxFig img,#sxHub .sxCut img{max-width:100%;border-radius:3px;border:1px solid var(--line);background:#fff;display:block}',
-    '#sxHub .sxOpts{display:grid;gap:9px}',
-    '#sxHub .sxOpt{display:flex !important;gap:12px;align-items:center;text-align:left;border:1px solid var(--line);background:var(--n2);border-radius:3px;padding:10px 12px;min-height:50px;width:100%}',
-    '#sxHub .sxOpt:hover:not(:disabled){border-color:var(--gold);background:var(--n3)}',
-    '#sxHub .sxOpt .s-L{flex:none;width:32px;height:32px;border-radius:50%;display:grid;place-items:center;font:600 14px Cinzel,serif;border:1px solid var(--gold);color:var(--gold2)}',
+    '#sxHub .sxTag{font-size:11px;font-weight:700;border-radius:4px;padding:5px 7px;border:1px solid var(--line);background:var(--p2);color:var(--mute)}',
+    '#sxHub .sxTag.s-yr{background:var(--chipb);border-color:var(--chipl);color:var(--chipt)}',
+    '#sxHub .sxTag.s-ty{background:var(--lbg);border-color:var(--lbd);color:var(--lfg)}',
+    '#sxHub .sxTag.s-hy{color:#b07c00;border-color:#e2c37a;background:#fff8e4}',
+    'body.darkMode #sxHub .sxTag.s-hy{color:#f0cd6a;background:#3a2f12;border-color:#6d5a24}',
+    '#sxHub .sxStar{margin-left:auto;border:1px solid var(--line);background:var(--p2);border-radius:4px;padding:5px 10px;font-size:12px;font-weight:700;color:var(--mute)}',
+    '#sxHub .sxStar.s-on{background:#fff8e4;border-color:#e2c37a;color:#b07c00}',
+    'body.darkMode #sxHub .sxStar.s-on{background:#3a2f12;border-color:#6d5a24;color:#f0cd6a}',
+    '#sxHub .sxQ{font:500 17px/1.55 Arial,Helvetica,sans-serif;margin:0 0 14px;color:var(--ink);overflow-wrap:anywhere}',
+    '#sxHub .sxQ .sxN{font-weight:900;color:var(--blue);margin-right:8px}',
+    '#sxHub .sxFig{margin:6px 0 13px}#sxHub .sxFig img,#sxHub .sxCut img{max-width:100%;border-radius:4px;border:1px solid var(--line);background:#fff;display:block}',
+    '#sxHub .sxOpts{display:block}',
+    '#sxHub .sxBlock{margin-bottom:8px}',
+    '#sxHub .sxOpt{display:flex !important;gap:12px;align-items:center;text-align:left;border:1px solid var(--line2);background:var(--p);border-radius:2px;padding:11px 13px;min-height:44px;width:100%;font:700 16px/1.4 Arial,Helvetica,sans-serif;color:var(--ink)}',
+    '#sxHub .sxOpt:hover:not(:disabled){background:var(--soft);border-color:var(--blue)}',
+    '#sxHub .sxOpt .s-L{flex:none;width:34px;height:34px;border-radius:3px;display:grid;place-items:center;font:900 16px Arial,Helvetica,sans-serif;background:var(--lbg);border:1px solid var(--lbd);color:var(--lfg)}',
     '#sxHub .sxOpt:disabled{cursor:default}',
-    '#sxHub .sxOpt.s-ok{border-color:var(--ok);background:var(--ok1)}#sxHub .sxOpt.s-ok .s-L{background:var(--ok);border-color:var(--ok);color:#fff}',
-    '#sxHub .sxOpt.s-bad{border-color:var(--bad);background:var(--bad1)}#sxHub .sxOpt.s-bad .s-L{background:var(--bad);border-color:var(--bad);color:#fff}',
-    '#sxHub .sxOpt.s-dim{opacity:.6}#sxHub .sxOpt.s-out{opacity:.45;text-decoration:line-through}',
+    '#sxHub .sxOpt.s-ok{border-color:var(--okb);background:var(--okg)}#sxHub .sxOpt.s-ok .s-L{background:var(--okl);border-color:var(--okl);color:var(--okt)}',
+    '#sxHub .sxOpt.s-bad{border-color:var(--badb);background:var(--badg)}#sxHub .sxOpt.s-bad .s-L{background:var(--badl);border-color:var(--badl);color:var(--badt)}',
+    '#sxHub .sxOpt.s-dim{opacity:.85}#sxHub .sxOpt.s-out{opacity:.45;text-decoration:line-through}',
+    /* inline per-choice rationale, directly under its own choice */
+    '#sxHub .sxWhy{border-left:4px solid var(--nrl);border-radius:0 0 12px 12px;background:var(--nrb);color:var(--nrt);margin:0 14px 0 58px;padding:10px 14px 12px;font:400 14px/1.5 Arial,Helvetica,sans-serif}',
+    '#sxHub .sxWhy .s-h{font-weight:700;margin-right:6px}',
+    '#sxHub .sxBlock.s-key .sxWhy{border-left-color:var(--okln);background:var(--okrb);color:var(--okrt)}',
+    '#sxHub .sxBlock.s-pick .sxWhy{border-left-color:var(--badln);background:var(--badrb);color:var(--badrt)}',
+    '#sxHub .sxCut{margin-top:8px}',
     '#sxHub .sxIdRow{display:flex;gap:8px;flex-wrap:wrap}',
     '#sxHub .sxHints{margin-top:12px;display:flex;flex-wrap:wrap;gap:8px;align-items:flex-start}',
-    '#sxHub .sxHint{flex:1 1 100%;background:var(--n2);border-left:3px solid var(--gold);border-radius:3px;padding:8px 12px;font-size:14px}',
-    '#sxHub .sxHint b{color:var(--gold2)}',
-    '#sxHub .sxFb{margin-top:14px;border-radius:3px;padding:14px 16px;border:1px solid}',
-    '#sxHub .sxFb.s-ok{background:var(--ok1);border-color:var(--ok)}#sxHub .sxFb.s-bad{background:var(--bad1);border-color:var(--bad)}',
-    '#sxHub .sxVd{font-weight:800;margin-bottom:6px}#sxHub .sxFb.s-ok .sxVd{color:#8be0ac}#sxHub .sxFb.s-bad .sxVd{color:#ffadb3}',
-    '#sxHub .sxAns{font-weight:700;margin-bottom:10px}',
-    '#sxHub .sxRats{display:grid;gap:8px}',
-    '#sxHub .sxRat{background:var(--n1);border:1px solid var(--line);border-radius:3px;padding:9px 12px;font-size:14.5px}',
-    '#sxHub .sxRat.s-key{border-color:var(--ok)}#sxHub .sxRat.s-pick{border-color:var(--bad)}',
-    '#sxHub .sxRat .s-h{font-weight:800;color:var(--gold2);margin-right:6px}#sxHub .sxRat.s-key .s-h{color:#8be0ac}',
-    '#sxHub .sxCut{margin-top:8px}',
-    '#sxHub .sxXp{margin-top:10px;font-size:14.5px;background:var(--n1);border:1px solid var(--line);border-radius:3px;padding:10px 12px}',
-    '#sxHub .sxXp summary{cursor:pointer;font-weight:700;color:var(--gold2)}',
-    '#sxHub .sxSrc{margin-top:10px;padding-top:8px;border-top:1px dashed var(--line);font-size:12.5px;color:var(--mute);font-style:italic}',
-    '#sxHub .sxNav{display:flex;align-items:center;justify-content:space-between;gap:10px;margin-top:16px}',
-    '#sxHub .sxNb{border:1px solid var(--gold);background:#302617;color:#f5ddb3;border-radius:3px;padding:10px 18px;font-weight:700;min-height:44px}',
+    '#sxHub .sxHint{flex:1 1 100%;background:var(--p2);border-left:4px solid var(--blue);border-radius:0 8px 8px 0;padding:9px 13px;font-size:14px;color:var(--ink)}',
+    '#sxHub .sxHint b{color:var(--blue)}',
+    '#sxHub .sxFb{margin-top:13px;border-radius:6px;padding:11px 14px;border:1px solid}',
+    '#sxHub .sxFb.s-ok{background:var(--okg);border-color:var(--okb)}#sxHub .sxFb.s-bad{background:var(--badg);border-color:var(--badb)}',
+    '#sxHub .sxVd{font-weight:900;font-size:14.5px;color:var(--ink)}',
+    '#sxHub .sxAns{font-weight:700;margin-top:6px;color:var(--ink)}',
+    '#sxHub .sxRat{margin-top:8px;font-size:14px;color:var(--ink)}#sxHub .sxRat .s-h{font-weight:700;color:var(--mute);margin-right:6px}',
+    '#sxHub .sxXp{margin-top:10px;font-size:14px;background:var(--p2);border:1px solid var(--line);border-radius:6px;padding:10px 12px;color:var(--ink)}',
+    '#sxHub .sxXp summary{cursor:pointer;font-weight:700;color:var(--blue)}',
+    '#sxHub .sxNav{display:flex;align-items:center;justify-content:space-between;gap:10px;margin-top:14px}',
+    '#sxHub .sxNb{border:1px solid var(--blue2);background:var(--blue2);color:#fff;border-radius:4px;padding:9px 18px;font-weight:700;min-height:42px}',
+    '#sxHub .sxNb:hover:not(:disabled){filter:brightness(1.1)}',
     '#sxHub .sxNb:disabled{opacity:.35;cursor:default}',
-    '#sxHub .sxCtr{font-weight:700;color:var(--mute);font-size:14px}',
-    '#sxHub .sxEmpty{text-align:center;color:var(--mute);padding:30px 0}',
-    '#sxHub .sxGridBox{background:var(--n1);border:1px solid var(--line);border-radius:3px;padding:12px}',
-    '#sxHub .sxGh{display:flex;justify-content:space-between;font-size:13px;color:var(--mute);font-weight:600;margin-bottom:8px}',
-    '#sxHub .sxGrid{display:grid;grid-template-columns:repeat(auto-fill,minmax(38px,1fr));gap:5px;max-height:260px;overflow-y:auto;overflow-x:hidden;padding:2px;background:transparent;scrollbar-color:var(--gold) var(--n1);scrollbar-width:thin}',
-    '#sxHub .sxSq{width:100%;padding:0;line-height:32px;text-align:center;border:1px solid var(--line);background:var(--n2);border-radius:3px;height:34px;font-size:12px;font-weight:700;color:var(--mute)}',
-    '#sxHub .sxSq.s-ok{background:var(--ok);border-color:var(--ok);color:#fff}#sxHub .sxSq.s-bad{background:var(--bad);border-color:var(--bad);color:#fff}',
-    '#sxHub .sxSq.s-st{box-shadow:inset 0 -3px 0 #f5c542}',
-    '#sxHub .sxSq.s-cur{outline:2px solid var(--gold2);outline-offset:1px;color:var(--cream)}',
-    '#sxHub .sxLegend{margin:14px 0 4px;background:var(--n1);border:1px solid var(--line);border-radius:3px;padding:12px 14px;font-size:13px;color:var(--mute);display:grid;gap:6px}',
-    '#sxHub .sxLegend kbd{font:600 12px "DM Sans",sans-serif;border:1px solid var(--line);border-bottom-width:2px;border-radius:3px;padding:1px 6px;color:var(--cream);background:var(--n2)}',
-    '#sxHub strong{color:#fff;font-weight:800}#sxHub u{text-underline-offset:3px}',
-    '#sxHub .k-red{color:#ff9b9b}#sxHub .k-green{color:#8be0ac}#sxHub .k-blue{color:#9cc8f5}#sxHub .k-purple{color:#cfa8ff}#sxHub .k-orange{color:#ffb878}#sxHub .k-gold{color:#f5c542}',
-    '#sxHub .sxLoad{background:var(--n1);border:1px solid var(--line);border-radius:3px;padding:26px;text-align:center;color:var(--mute);margin-top:14px}',
+    '#sxHub .sxCtr{font-weight:700;color:var(--mute);font-size:13.5px}',
+    '#sxHub .sxEmpty{text-align:center;color:var(--mute);padding:28px 0}',
+    '#sxHub .sxGridBox{background:var(--p);border:1px solid var(--line);border-radius:6px;padding:11px}',
+    '#sxHub .sxGh{display:flex;justify-content:space-between;font-size:12.5px;color:var(--mute);font-weight:700;margin-bottom:8px}',
+    '#sxHub .sxGrid{display:grid;grid-template-columns:repeat(auto-fill,minmax(36px,1fr));gap:5px;max-height:240px;overflow-y:auto;overflow-x:hidden;padding:2px;scrollbar-color:var(--line2) var(--p);scrollbar-width:thin}',
+    '#sxHub .sxSq{width:100%;padding:0;line-height:30px;text-align:center;border:1px solid var(--line);background:var(--p2);border-radius:3px;height:32px;font-size:11.5px;font-weight:700;color:var(--mute)}',
+    '#sxHub .sxSq.s-ok{background:#2f855a;border-color:#2f855a;color:#fff}#sxHub .sxSq.s-bad{background:#c2414b;border-color:#c2414b;color:#fff}',
+    '#sxHub .sxSq.s-st{box-shadow:inset 0 -3px 0 #e0a92a}',
+    '#sxHub .sxSq.s-cur{outline:2px solid var(--blue);outline-offset:1px;color:var(--blue)}',
+    '#sxHub .sxLegend{margin:12px 0 4px;background:var(--p);border:1px solid var(--line);border-radius:6px;padding:11px 13px;font-size:12.5px;color:var(--mute);display:grid;gap:5px}',
+    '#sxHub .sxLegend kbd{font:700 11.5px Arial,sans-serif;border:1px solid var(--line);border-bottom-width:2px;border-radius:3px;padding:1px 6px;color:var(--ink);background:var(--p2)}',
+    '#sxHub strong{font-weight:700;color:var(--ink)}#sxHub u{text-underline-offset:3px}',
+    '#sxHub .k-red{color:#c2414b}#sxHub .k-green{color:#2f855a}#sxHub .k-blue{color:#2a6db0}#sxHub .k-purple{color:#7a4fbd}#sxHub .k-orange{color:#b86a16}#sxHub .k-gold{color:#9a7a12}',
+    'body.darkMode #sxHub .k-red{color:#ff9b9b}body.darkMode #sxHub .k-green{color:#8be0ac}body.darkMode #sxHub .k-blue{color:#9cc8f5}body.darkMode #sxHub .k-purple{color:#cfa8ff}body.darkMode #sxHub .k-orange{color:#ffb878}body.darkMode #sxHub .k-gold{color:#f5c542}',
+    '#sxHub .sxLoad{background:var(--p);border:1px solid var(--line);border-radius:6px;padding:24px;text-align:center;color:var(--mute);margin-top:12px}',
+    /* home page: Pharmacology finals launcher above the Year 2 subjects */
+    '.sxHome{display:flex;align-items:center;gap:13px;width:100%;text-align:left;margin:0 0 14px;padding:13px 16px;border:1px solid #34539b;border-radius:6px;background:linear-gradient(135deg,#0f2f57,#34539b);color:#fff;cursor:pointer;font:15px/1.4 Arial,Helvetica,sans-serif}',
+    '.sxHome:hover{filter:brightness(1.12)}',
+    '.sxHome .sxGlyph{flex:none;width:38px;height:38px;border-radius:50%;display:grid;place-items:center;border:1px solid rgba(255,255,255,.45);font-size:17px}',
+    '.sxHome b{display:block;font-size:17px;font-weight:700}',
+    '.sxHome small{display:block;color:rgba(255,255,255,.82);font-size:12.5px;margin-top:2px}',
+    '.sxHome .sxGo{margin-left:auto;font-size:19px}',
     '@media (prefers-reduced-motion:reduce){#sxHub *{transition:none!important;animation:none!important}}'
   ].join('\n');
   var style = document.createElement('style');
@@ -155,13 +165,23 @@
   }
   var SRC = { SAMPLEX: 'Original samplex', MODIFIED_SAMPLEX: 'Modified samplex', SBR: 'SBR', TRANS_GENERATED: 'Trans-generated' };
   var CASE_RE = /\b(case|pertains? to|refer to the following|for (items|nos?\.?|numbers|questions)\s*\d|questions?\s*\d+\s*(-|–|to)\s*\d+|nos?\.\s*\d+\s*(-|–|to)\s*\d+)/i;
-  function yearOf(q) {
-    var y = String(q.batchYear || '').trim();
-    if (y && y.length <= 12) return y;
-    var m = String(q.samplexBatch || q.sourceYearBatch || '').match(/\b(19|20)\d{2}\b/);
-    return m ? m[0] : 'Year unknown';
+  /* Batch years only. Anything that is not a single plausible batch year
+     (the academic-year ranges, page numbers and exam dates that some older
+     rows still carry) is shown as "Batch unknown" rather than as a year. */
+  var BATCH_MIN = 2005, BATCH_MAX = 2035;
+  function batchFrom(text) {
+    var s = String(text == null ? '' : text);
+    var only = s.match(/^\s*B?\s*((?:19|20)\d{2})\s*$/);
+    var m = only || s.match(/\bB\s?((?:19|20)\d{2})\b/) || s.match(/\bBatch\s*((?:19|20)\d{2})\b/i);
+    if (!m) return 0;
+    var n = +m[1];
+    return n >= BATCH_MIN && n <= BATCH_MAX ? n : 0;
   }
-  function yearRank(y) { var m = String(y).match(/\d{4}/); return m ? +m[0] - (/\d{4}\D+\d{4}|≤/.test(y) ? 0.5 : 0) : -1; }
+  function yearOf(q) {
+    var n = batchFrom(q.batchYear) || batchFrom(q.samplexBatch) || batchFrom(q.sourceYearBatch);
+    return n ? 'Batch ' + n : 'Batch unknown';
+  }
+  function yearRank(y) { var m = String(y).match(/\d{4}/); return m ? +m[0] : -1; }
   function shiftOf(q) { var s = String(q.shifting || ''); return s === '1' ? '1st shifting' : s === '2' ? '2nd shifting' : 'Other'; }
 
   function prep(raw, i) {
@@ -316,7 +336,8 @@
       order.map(function (v) {
         var n = counts[v] || 0, on = sel.indexOf(v) >= 0;
         if (!n && !on) return '';
-        return '<button class="sxChip ' + (on ? 's-on' : '') + '" data-k="' + key + '" data-v="' + esc(v) + '">' + esc(v) + '<b>' + n + '</b></button>';
+        var txt = key === 'yr' ? String(v).replace(/^Batch /, '') : v;
+        return '<button class="sxChip ' + (on ? 's-on' : '') + '" data-k="' + key + '" data-v="' + esc(v) + '">' + esc(txt) + '<b>' + n + '</b></button>';
       }).join('') + '</div></div>';
   }
   function moreRow() {
@@ -347,7 +368,7 @@
   }
   function renderFilters() {
     var rows = {
-      as: chipRow('Exam', 'as', EXO), yr: chipRow('Year', 'yr', YRO), sh: chipRow('Shift', 'sh', ['1st shifting', '2nd shifting', 'Other']),
+      as: chipRow('Exam', 'as', EXO), yr: chipRow('Batch', 'yr', YRO), sh: chipRow('Shift', 'sh', ['1st shifting', '2nd shifting', 'Other']),
       tp: chipRow('Lesson', 'tp', TPO), ty: chipRow('Type', 'ty', TYPE_ORDER),
       src: chipRow('Source', 'src', ['Original samplex', 'Modified samplex', 'SBR', 'Trans-generated', 'Other'])
     };
@@ -406,11 +427,22 @@
     if (q.open) {
       if (!x) html += '<div class="sxIdRow"><input class="sxIdIn" id="sxIdIn" placeholder="Type your answer" autocomplete="off"><button class="sxNb" id="sxIdGo">Check</button><button class="sxBtn" id="sxIdShow">Show answer</button></div>';
     } else {
+      /* Each choice carries its own rationale directly underneath once answered. */
       html += '<div class="sxOpts">' + q.letters.map(function (l) {
-        var cl = '';
-        if (x) cl = l === q.key ? 's-ok' : (l === x.p ? 's-bad' : 's-dim');
+        var cl = '', bl = '';
+        if (x) { cl = l === q.key ? 's-ok' : (l === x.p ? 's-bad' : 's-dim'); bl = l === q.key ? 's-key' : (l === x.p ? 's-pick' : ''); }
         else if (h >= 2 && l === out) cl = 's-out';
-        return '<button class="sxOpt ' + cl + '" data-l="' + l + '" ' + (x ? 'disabled' : '') + '><span class="s-L">' + l + '</span><span>' + rich(r.choices[l]) + '</span></button>';
+        var why = '';
+        if (x) {
+          var rt = r.choiceRationales && r.choiceRationales[l];
+          if (plain(rt) || q.cut[l]) {
+            why = '<div class="sxWhy">' + rich(rt || '') +
+              (q.cut[l] ? '<div class="sxCut">' + img(q.cut[l], 'Reference for choice ' + l) + '</div>' : '') + '</div>';
+          }
+        }
+        return '<div class="sxBlock ' + bl + '">' +
+          '<button class="sxOpt ' + cl + '" data-l="' + l + '" ' + (x ? 'disabled' : '') + '><span class="s-L">' + l + '</span><span>' + rich(r.choices[l]) + '</span></button>' +
+          why + '</div>';
       }).join('') + '</div>';
     }
     html += '<div class="sxHints">';
@@ -429,25 +461,17 @@
     }
     html += '</div>';
     if (x) {
-      html += '<div class="sxFb ' + (x.ok ? 's-ok' : 's-bad') + '"><div class="sxVd">' + (x.ok ? '✔ Correct!' : (q.open ? '✘ Not quite.' : '✘ Not quite. You picked ' + esc(x.p) + '.')) + '</div>';
+      html += '<div class="sxFb ' + (x.ok ? 's-ok' : 's-bad') + '"><div class="sxVd">' + (x.ok ? '✔ Correct' : (q.open ? '✘ Not quite.' : '✘ Not quite — you picked ' + esc(x.p) + '.')) + '</div>';
       if (q.open) {
         html += '<div class="sxAns">Answer: ' + rich(r.correctAnswer || r.correctAnswerText) + '</div>' +
           (x.p ? '<div class="sxRat"><span class="s-h">You wrote:</span>' + esc(x.p) + '</div>' : '') +
           (!x.ok ? '<div style="margin-top:8px"><button class="sxBtn" id="sxCountOk">I was right — count it</button></div>' : '');
         if (plain(r.rationale)) html += '<div class="sxXp">' + rich(r.rationale) + '</div>';
       } else {
-        html += '<div class="sxAns">Answer: ' + esc(q.key) + '. ' + rich(r.choices[q.key] || r.correctAnswerText || '') + '</div><div class="sxRats">' +
-          q.letters.map(function (l) {
-            var rt = r.choiceRationales && r.choiceRationales[l];
-            return '<div class="sxRat ' + (l === q.key ? 's-key' : (l === x.p ? 's-pick' : '')) + '"><span class="s-h">' + l + '.</span>' + rich(rt || '') +
-              (q.cut[l] ? '<div class="sxCut">' + img(q.cut[l], 'Cutout for choice ' + l) + '</div>' : '') + '</div>';
-          }).join('') + '</div>';
-        if (plain(r.rationale) && plain(r.rationale).length > 40) html += '<details class="sxXp"><summary>Full rationale</summary>' + rich(r.rationale) + '</details>';
+        html += '<div class="sxAns">Answer: ' + esc(q.key) + '. ' + rich(r.choices[q.key] || r.correctAnswerText || '') + '</div>';
       }
-      var pv = String(r.provenanceDisplay || ''), stt = String(r.sourceTitle || '');
-      var src = [/[a-z]/.test(pv) ? pv : (/[a-z]/.test(stt) ? stt : (q.ex || '')), r.sourcePage ? 'p. ' + r.sourcePage : ''].filter(Boolean).join(' · ');
-      if (src) html += '<div class="sxSrc">📖 ' + esc(src) + '</div>';
       html += '</div>';
+      if (!q.open && plain(r.rationale) && plain(r.rationale).length > 40) html += '<details class="sxXp"><summary>Full rationale</summary>' + rich(r.rationale) + '</details>';
     }
     html += '<div class="sxNav"><button class="sxNb" id="sxPrev" ' + (idx ? '' : 'disabled') + '>← Prev</button><span class="sxCtr">' + (idx + 1) + ' of ' + view.length + '</span><button class="sxNb" id="sxNext" ' + (idx < view.length - 1 ? '' : 'disabled') + '>Next →</button></div>';
     el.innerHTML = html;
@@ -469,6 +493,7 @@
   function hint() { var q = view[idx]; if (!q || S.ans[q.id]) return; S.hint[q.id] = Math.min(2, (S.hint[q.id] || 0) + 1); soft(); }
 
   /* ---------- page shell ---------- */
+  var PREPPED = {};
   function subjectName() { var t = $('#topicListTitle'); return t ? t.textContent.trim() : SUBJ; }
   function shell() {
     var sec = document.createElement('section');
@@ -476,16 +501,16 @@
     sec.innerHTML =
       '<div class="sxHead"><div class="sxHL"><div class="sxTitle" role="heading" aria-level="2">Samplex Hub · ' + esc(subjectName()) + '</div><p id="sxSub">Loading…</p></div><div class="sxBand">' + esc(SUBJ) + '</div></div>' +
       '<div class="sxBar"><div class="sxPill" id="sxScore">0 / 0 correct</div><div class="sxBtns">' +
-      '<button class="sxBtn" id="sxShuffle">🔀 Shuffle</button><button class="sxBtn" id="sxReset">Reset answers in view</button><button class="sxBtn" id="sxBack">← Lessons</button></div></div>' +
-      '<div class="sxTabs" role="tablist"><button class="sxTab" role="tab" data-tab="year">📅 By exam year</button><button class="sxTab" role="tab" data-tab="type">🧩 By question type</button><button class="sxTab" role="tab" data-tab="exam">📝 By assessment</button><button class="sxTab" role="tab" data-tab="case">🩺 Case analysis</button></div>' +
+      '<button class="sxBtn" id="sxShuffle">🔀 Shuffle</button><button class="sxBtn" id="sxReset">Reset answers in view</button><button class="sxBtn" id="sxToLessons">Lessons ↓</button></div></div>' +
+      '<div class="sxTabs" role="tablist"><button class="sxTab" role="tab" data-tab="year">📅 By batch</button><button class="sxTab" role="tab" data-tab="type">🧩 By question type</button><button class="sxTab" role="tab" data-tab="exam">📝 By assessment</button><button class="sxTab" role="tab" data-tab="case">🩺 Case analysis</button></div>' +
       '<div class="sxFilters" id="sxFilters"><div class="sxLoad" id="sxLoad" style="margin:0">Loading questions…</div></div>' +
       '<section class="sxCard" id="sxCard" aria-live="polite"></section>' +
       '<section class="sxGridBox"><div class="sxGh"><span>Jump to a question</span><span id="sxGstat"></span></div><div class="sxGrid" id="sxGrid"></div></section>' +
-      '<section class="sxLegend"><div><b style="color:var(--cream)">Shortcuts:</b> <kbd>A</kbd>–<kbd>E</kbd> answer · <kbd>←</kbd> <kbd>→</kbd> previous / next · <kbd>H</kbd> hint · <kbd>S</kbd> star · True/False: <kbd>A</kbd> = True, <kbd>B</kbd> = False</div>' +
+      '<section class="sxLegend"><div><b style="color:var(--ink)">Shortcuts:</b> <kbd>A</kbd>–<kbd>E</kbd> answer · <kbd>←</kbd> <kbd>→</kbd> previous / next · <kbd>H</kbd> hint · <kbd>S</kbd> star · True/False: <kbd>A</kbd> = True, <kbd>B</kbd> = False</div>' +
       '<div>Your answers and stars are saved in this browser, so reloading keeps your progress.</div></section>';
     return sec;
   }
-  function siblingsOf(panel) { return Array.prototype.filter.call(panel.children, function (c) { return c.id !== 'sxHub' && !c.classList.contains('studyPanelHeader') && !c.classList.contains('sxEntry'); }); }
+  /* The hub lives permanently at the top of the subject page, above the lessons. */
   function openHub() {
     var panel = $('#topicListStep'); if (!panel) return;
     SUBJ = String(window.currentTopicSubject || '').trim(); if (!SUBJ) return;
@@ -494,17 +519,19 @@
     var sec = shell();
     var head = $('.studyPanelHeader', panel);
     if (head) head.after(sec); else panel.insertBefore(sec, panel.firstChild);
-    siblingsOf(panel).forEach(function (c) { c.dataset.sxHidden = c.style.display || '-'; c.style.display = 'none'; });
-    var entry = $('.sxEntry', panel); if (entry) entry.hidden = true;
     mounted = { subj: SUBJ, sec: sec };
-    sec.scrollIntoView({ block: 'start' });
     loading = true;
-    loadSubject(SUBJ, function (n) {
-      var l = $('#sxLoad'); if (l) l.textContent = n ? 'Loading questions… ' + n : 'Loading questions…';
-    }).then(function (rows) {
+    /* Let the lesson list paint first; the hub fills itself in a moment. */
+    var idle = window.requestIdleCallback || function (f) { return setTimeout(f, 60); };
+    new Promise(function (go) { idle(function () { go(); }, { timeout: 600 }); }).then(function () {
+      if (PREPPED[SUBJ]) return PREPPED[SUBJ];
+      return loadSubject(SUBJ, function (n) {
+        var l = $('#sxLoad'); if (l) l.textContent = n ? 'Loading questions… ' + n : 'Loading questions…';
+      }).then(function (rows) { return (PREPPED[SUBJ] = rows.map(prep)); });
+    }).then(function (prepped) {
       loading = false;
       if (!mounted || mounted.subj !== SUBJ) return;
-      D = rows.map(prep);
+      D = prepped.slice();
       D.sort(function (a, b) { return yearRank(b.yr) - yearRank(a.yr) || (a.ex < b.ex ? -1 : a.ex > b.ex ? 1 : 0) || (a.id < b.id ? -1 : a.id > b.id ? 1 : 0); });
       D.forEach(function (q, i) { q.o = i; q.as = (q.ex || 'Unlabeled assessment') + (yearRank(q.yr) > 0 ? ' — ' + q.yr : ''); });
       var tc = {}, yc = {}, ec = {}, ey = {};
@@ -513,9 +540,10 @@
       YRO = Object.keys(yc).sort(function (a, b) { return yearRank(b) - yearRank(a) || (a < b ? -1 : 1); });
       EXO = Object.keys(ec).sort(function (a, b) { return ey[b] - ey[a] || (a < b ? -1 : a > b ? 1 : 0); });
       var yrs = YRO.filter(function (y) { return yearRank(y) > 0; });
-      $('#sxSub').textContent = D.length ? (D.length.toLocaleString() + ' questions · ' + TPO.length + ' lessons · ' + EXO.length + ' assessments' + (yrs.length ? ' · Batches ' + Math.ceil(yearRank(yrs[yrs.length - 1])) + '–' + Math.ceil(yearRank(yrs[0])) : '')) : 'No questions yet for this subject.';
+      $('#sxSub').textContent = D.length ? (D.length.toLocaleString() + ' questions · ' + TPO.length + ' lessons · ' + EXO.length + ' assessments' + (yrs.length ? ' · Batches ' + yearRank(yrs[yrs.length - 1]) + '–' + yearRank(yrs[0]) : '')) : 'No questions yet for this subject.';
       if (!D.length) { $('#sxFilters').innerHTML = '<div class="sxEmpty">This subject has no published samplex questions yet.</div>'; return; }
       all();
+      applyPending();
     }).catch(function () {
       loading = false;
       var f = $('#sxFilters'); if (f) f.innerHTML = '<div class="sxEmpty">Could not load the questions. Please reload the page.</div>';
@@ -523,40 +551,54 @@
   }
   function closeHub(silent) {
     if (!mounted) return;
-    var panel = $('#topicListStep');
     if (mounted.sec && mounted.sec.parentNode) mounted.sec.remove();
-    if (panel) Array.prototype.forEach.call(panel.children, function (c) {
-      if (c.dataset && c.dataset.sxHidden != null) { c.style.display = c.dataset.sxHidden === '-' ? '' : c.dataset.sxHidden; delete c.dataset.sxHidden; }
-    });
-    var entry = panel && $('.sxEntry', panel); if (entry) entry.hidden = false;
     mounted = null; D = []; view = [];
-    if (!silent && panel) panel.scrollIntoView({ block: 'start' });
   }
-
-  /* ---------- entry card on every subject page ---------- */
+  /* A focus handed over from the home page (for example "Pharma finals"). */
+  function applyPending() {
+    var p = window.__bmsomSamplexFocus;
+    if (!p || !mounted || p.subject !== mounted.subj) return;
+    window.__bmsomSamplexFocus = null;
+    if (p.kind === 'exam') {
+      var hits = EXO.filter(function (e) { return /\bfinals?\b/i.test(e); });
+      if (hits.length) { S.tab = 'exam'; S.f = { as: hits, yr: [], sh: [], tp: [], ty: [], src: [], more: [] }; S.qx = ''; all(); }
+    }
+    if (mounted.sec) mounted.sec.scrollIntoView({ block: 'start' });
+  }
+  /* Keep exactly one hub mounted, matching the subject page that is open. */
   function syncEntry() {
     var panel = $('#topicListStep');
-    if (!panel) return;
+    if (!panel) { if (mounted) closeHub(true); return; }
+    var stale = $('.sxEntry', panel); if (stale) stale.remove();
     var subj = String(window.currentTopicSubject || '').trim();
-    if (mounted && mounted.subj !== subj) closeHub(true);
-    var entry = $('.sxEntry', panel);
-    if (!subj) { if (entry) entry.remove(); return; }
-    if (!entry) {
-      entry = document.createElement('button');
-      entry.type = 'button';
-      entry.className = 'sxEntry';
-      entry.innerHTML = '<span class="sxGlyph" aria-hidden="true">✦</span><span><b>Samplex Hub</b><small></small></span><span class="sxGo" aria-hidden="true">›</span>';
-      entry.addEventListener('click', openHub);
+    if (!subj) { if (mounted) closeHub(true); return; }
+    if (mounted && mounted.subj === subj && mounted.sec.isConnected) {
       var head = $('.studyPanelHeader', panel);
-      if (head) head.after(entry); else panel.insertBefore(entry, panel.firstChild);
+      if (head && head.nextElementSibling !== mounted.sec) head.after(mounted.sec);
+      return;
     }
-    var label = 'Every past exam question · by year, type and case · hints, per-choice ratios and progress';
-    var sm = $('small', entry); if (sm.textContent !== label) sm.textContent = label;
-    if (entry.dataset.subj !== subj) entry.dataset.subj = subj;
-    var want = !!mounted;
-    if (entry.hidden !== want) entry.hidden = want;
+    openHub();
   }
-
+  /* Home page: a Pharmacology finals launcher above the Year 2 subjects. */
+  function syncHome() {
+    var grid = document.getElementById('homeSubjectGrid');
+    if (!grid || !grid.offsetParent) return;
+    var card = grid.parentElement.querySelector('.sxHome');
+    if (!grid.querySelector('.studySubjectCard[data-subject="PHARMA"]')) { if (card) card.remove(); return; }
+    if (card) return;
+    card = document.createElement('button');
+    card.type = 'button';
+    card.className = 'sxHome';
+    card.innerHTML = '<span class="sxGlyph" aria-hidden="true">⚗</span><span><b>Pharmacology — Finals Samplex</b>' +
+      '<small>Every past finals question, in the samplex hub</small></span><span class="sxGo" aria-hidden="true">›</span>';
+    card.addEventListener('click', function () {
+      window.__bmsomSamplexFocus = { subject: 'PHARMA', kind: 'exam' };
+      var tile = grid.querySelector('.studySubjectCard[data-subject="PHARMA"]');
+      if (tile) tile.click();
+      setTimeout(function () { syncEntry(); applyPending(); }, 400);
+    });
+    grid.parentElement.insertBefore(card, grid);
+  }
   document.addEventListener('click', function (e) {
     if (!mounted) return;
     var t = e.target.closest && e.target.closest('#sxHub button');
@@ -579,7 +621,7 @@
       case 'sxStarBtn': var qs = view[idx]; if (qs) { if (S.star[qs.id]) delete S.star[qs.id]; else S.star[qs.id] = 1; soft(); } break;
       case 'sxShuffle': S.shuffle = S.shuffle ? 0 : (Date.now() % 100000) + 1; all(); break;
       case 'sxReset': view.forEach(function (q) { delete S.ans[q.id]; delete S.hint[q.id]; }); all(); break;
-      case 'sxBack': closeHub(false); break;
+      case 'sxToLessons': var tl = document.getElementById('topicList'); if (tl) tl.scrollIntoView({ block: 'start', behavior: 'smooth' }); break;
     }
   });
   var qxT = 0;
@@ -607,7 +649,7 @@
 
   function start() {
     var panel = $('#topicListStep');
-    if (!panel) { setTimeout(start, 500); return; }
+    if (!panel) { syncHome(); setTimeout(start, 500); return; }
     var pending = false;
     var obs = new MutationObserver(function () {
       if (pending) return; pending = true;
@@ -617,7 +659,8 @@
     var title = $('#topicListTitle');
     if (title) obs.observe(title, { childList: true, characterData: true, subtree: true });
     syncEntry();
-    setInterval(syncEntry, 1500);
+    setInterval(function () { syncEntry(); syncHome(); }, 1500);
+    syncHome();
   }
   if (document.readyState === 'loading') document.addEventListener('DOMContentLoaded', start); else start();
 })();
