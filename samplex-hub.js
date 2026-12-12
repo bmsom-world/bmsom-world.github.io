@@ -577,8 +577,11 @@
         var m = f.more[i];
         if (m === 'High-yield ★' && !q.hy) return false;
         if (m === 'Starred' && !S.star[q.id]) return false;
-        if (m === 'Unanswered' && a) return false;
-        if (m === 'Wrong' && !(a && !a.ok)) return false;
+        /* Answered and wrong mean answered anywhere, not just in this view:
+           S.h carries the shared record, so a question done from a lesson
+           samplex button is not offered again here as unanswered. */
+        if (m === 'Unanswered' && (a || (S.h[q.id] && S.h[q.id].n))) return false;
+        if (m === 'Wrong' && !(a ? !a.ok : (S.h[q.id] && S.h[q.id].n && !S.h[q.id].l))) return false;
         if (m === 'Missed 2+' && !(S.h[q.id] && S.h[q.id].w >= 2)) return false;
       }
     }
@@ -642,8 +645,8 @@
       var a = S.ans[q.id], h = S.h[q.id];
       if (q.hy) counts['High-yield ★']++;
       if (S.star[q.id]) counts.Starred++;
-      if (!a) counts.Unanswered++;
-      if (a && !a.ok) counts.Wrong++;
+      if (!a && !(h && h.n)) counts.Unanswered++;
+      if (a ? !a.ok : (h && h.n && !h.l)) counts.Wrong++;
       if (h && h.w >= 2) counts['Missed 2+']++;
     });
     return '<div class="sxRow"><span class="sxLab">Focus</span><div class="sxChips">' + opts.map(function (v) {
