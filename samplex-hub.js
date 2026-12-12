@@ -705,7 +705,17 @@
     }).join('') + '</select></label>';
   }
 
-  function subjectName() { var t = $('#topicListTitle'); return t ? t.textContent.trim() : SUBJ; }
+  function subjectName() {
+    /* On a subject page the page's own heading is the best name. On the home
+       page that heading reads "Topics", so fall back to the subject list. */
+    var panel = document.getElementById('topicListStep');
+    if (panel && panel.offsetParent) {
+      var t = $('#topicListTitle');
+      if (t && t.textContent.trim()) return t.textContent.trim();
+    }
+    var hit = subjectList().filter(function (x) { return x.code === SUBJ; })[0];
+    return (hit && hit.name) || SUBJ;
+  }
   function shell() {
     var sec = document.createElement('section');
     sec.id = 'sxHub';
