@@ -443,6 +443,124 @@
     saveT = setTimeout(function () { try { localStorage.setItem(STORE_KEY + SUBJ, JSON.stringify(S)); } catch (e) {} }, 250);
   }
 
+  /* ---------- shared answer history ----------
+     The hub is not a separate scorebook. Every answer here goes into
+     USER_REVIEW_LOG, the same table the per-lesson samplex buttons write to,
+     and the hub seeds itself from that table when a subject opens. So a
+     question answered in a lesson already counts as answered in the hub, and
+     an answer given here shows up in lesson mastery, mistakes and dues.
+
+     localStorage stays as the outbox, not as the record: unsent attempts
+     survive a reload or a lost connection and are flushed on the next chance. */
+  var OUT_KEY = 'bmsom-samplex-hub-outbox-';
+  var sending = false, histLoaded = {};
+
+  function bridge() {
+    try {
+      if (typeof google === 'undefined' || !google.script || !google.script.run) return null;
+      if (typeof authToken === 'undefined' || !authToken) return null;
+      return google.script.run;
+    } catch (e) { return null; }
+  }
+  function token() { try { return authToken; } catch (e) { return ''; } }
+
+  function outbox(subj) {
+    try { return JSON.parse(localStorage.getItem(OUT_KEY + subj) || '[]') || []; } catch (e) { return []; }
+  }
+  function setOutbox(subj, list) {
+    try { localStorage.setItem(OUT_KEY + subj, JSON.stringify(list)); } catch (e) {}
+  }
+
+  /* Fold one server record into the local one. The server is authoritative for
+     anything it already knows; local-only attempts that have not been sent yet
+     are layered back on top by replayOutbox. */
+  function seedHistory(subj) {
+    if (histLoaded[subj]) return;
+    var run = bridge(); if (!run) return;
+    histLoaded[subj] = 1;
+    run.withSuccessHandler(function (res) {
+      if (!res || !res.history || !mounted || mounted.subj !== subj) return;
+      var n = 0;
+      Object.keys(res.history).forEach(function (id) {
+        var r = res.history[id];
+        if (!r || !r.n) return;
+        var cur = S.h[id];
+        /* Keep whichever record has seen more attempts, so a reload never
+           loses ground and a lesson answer is never overwritten by a stale
+           local copy. */
+        if (!cur || r.n >= cur.n) { S.h[id] = { n: r.n, w: r.w, f: r.f, l: r.l }; n++; }
+      });
+      replayOutbox(subj);
+      if (n) { save(); if (S.tab === 'stats') renderStats(); renderGrid(); scoreView(); }
+    }).withFailureHandler(function () { histLoaded[subj] = 0; })
+      .getSamplexHubHistory({ subject: subj, authToken: token() });
+  }
+
+  /* Attempts waiting to be sent still count locally, so the screen never
+     disagrees with what the student just did. */
+  function replayOutbox(subj) {
+    outbox(subj).forEach(function (a) {
+      var h = S.h[a.questionId] || (S.h[a.questionId] = { n: 0, w: 0, f: 0, l: 0 });
+      if (!h.n) h.f = a.ok ? 1 : 0;
+      h.n++; if (!a.ok) h.w++; h.l = a.ok ? 1 : 0;
+    });
+  }
+
+  function queueAttempt(q, picked, ok, startedAt) {
+    if (!SUBJ) return;
+    var list = outbox(SUBJ);
+    list.push({
+      /* Stable per-attempt id. The commit id of a batch is derived from its
+         first attempt, so if a reply is lost and the batch goes out again the
+         server recognizes it and records nothing twice. */
+      cid: String(Date.now()).slice(-9) + '-' + Math.random().toString(36).slice(2, 8),
+      questionId: q.id,
+      targetId: (q.raw && q.raw.targetId) || q.id,
+      selected: picked,
+      ok: !!ok,
+      responseTimeSec: Math.max(0, Math.round((Date.now() - (startedAt || Date.now())) / 1000)),
+      answeredAt: new Date().toISOString()
+    });
+    setOutbox(SUBJ, list);
+    flushSoon();
+  }
+
+  var flushT = 0;
+  function flushSoon() { clearTimeout(flushT); flushT = setTimeout(flush, 4000); }
+
+  /* One commit id per batch: if the reply is lost and the batch is retried,
+     the server recognizes the id and records nothing a second time. */
+  function flush(sync) {
+    if (sending || !SUBJ) return;
+    var list = outbox(SUBJ); if (!list.length) return;
+    var run = bridge(); if (!run) return;
+    var batch = list.slice(0, 500);
+    var stamp = String(batch[0].cid || (Date.now() + '-x'));
+    /* The server's id pattern allows letters, digits and hyphens only. */
+    var sid = 'HUB-' + String(SUBJ).replace(/[^A-Za-z0-9]/g, '') + '-' + stamp;
+    sending = true;
+    run.withSuccessHandler(function () {
+      sending = false;
+      setOutbox(SUBJ, outbox(SUBJ).slice(batch.length));
+      if (outbox(SUBJ).length) flushSoon();
+    }).withFailureHandler(function () {
+      /* Keep the attempts; they go out on the next answer, round close or visit. */
+      sending = false;
+    }).commitSamplexHubRound({
+      subject: SUBJ, sessionId: sid, clientCommitId: 'HUB-' + stamp,
+      attempts: batch.map(function (a) {
+        return { questionId: a.questionId, targetId: a.targetId, selected: a.selected,
+                 responseTimeSec: a.responseTimeSec, answeredAt: a.answeredAt };
+      }),
+      authToken: token()
+    });
+  }
+  /* Last chance to send before the tab goes away. */
+  try {
+    window.addEventListener('visibilitychange', function () { if (document.hidden) flush(); });
+    window.addEventListener('pagehide', function () { flush(); });
+  } catch (e) {}
+
   function pass(q, skip) {
     var f = S.f;
     if (S.tab === 'case' && !q.isCase) return false;
@@ -571,6 +689,7 @@
     view.forEach(function (q) { var a = S.ans[q.id]; if (a) { n++; if (a.ok) c++; } });
     if (!n) return;
     S.rounds = (S.rounds || []).concat([{ t: Date.now(), n: n, c: c }]).slice(-24);
+    flush();
   }
   function masteryOf(list) {
     var mastered = 0, seen = 0, firstOk = 0, firstN = 0, stuck = 0;
@@ -811,6 +930,9 @@
     el.innerHTML = html;
     var inp = $('#sxIdIn'); if (inp && document.activeElement && document.activeElement.closest && document.activeElement.closest('#sxHub')) inp.focus({ preventScroll: true });
   }
+  /* When the current card was first shown, so an attempt can carry a response
+     time comparable to the one the lesson quiz records. */
+  var shownAt = Date.now();
   function all() { computeView(); renderFilters(); renderCard(); renderGrid(); scoreView(); save(); }
   function soft() { renderCard(); renderGrid(); scoreView(); save(); }
   /* Every attempt is folded into a small per-question record:
@@ -825,16 +947,16 @@
   function answer(l) {
     var q = view[idx]; if (!q || S.ans[q.id] || q.open || q.letters.indexOf(l) < 0) return;
     var ok = l === q.key;
-    S.ans[q.id] = { p: l, ok: ok }; record(q, ok); soft();
+    S.ans[q.id] = { p: l, ok: ok }; record(q, ok); queueAttempt(q, l, ok, shownAt); soft();
   }
   function answerTyped(show) {
     var q = view[idx]; if (!q || S.ans[q.id] || !q.open) return;
     var v = show ? '' : (($('#sxIdIn') || {}).value || '').trim();
     if (!show && !v) return;
     var ok = !show && checkTyped(q, v);
-    S.ans[q.id] = { p: v, ok: ok }; record(q, ok); soft();
+    S.ans[q.id] = { p: v, ok: ok }; record(q, ok); queueAttempt(q, v, ok, shownAt); soft();
   }
-  function go(d) { var n = idx + d; if (n < 0 || n >= view.length) return; idx = n; soft(); $('#sxCard').scrollIntoView({ block: 'nearest' }); }
+  function go(d) { var n = idx + d; if (n < 0 || n >= view.length) return; idx = n; shownAt = Date.now(); soft(); $('#sxCard').scrollIntoView({ block: 'nearest' }); }
   function hint() { var q = view[idx]; if (!q || S.ans[q.id]) return; S.hint[q.id] = Math.min(2, (S.hint[q.id] || 0) + 1); soft(); }
 
   /* ---------- page shell ---------- */
@@ -930,6 +1052,9 @@
         if (b === 'Source not recorded') return -1;
         return fc[b] - fc[a] || (a < b ? -1 : 1);
       });
+      /* Pull this subject's answers out of the shared log, so what the student
+         did from the lesson samplex buttons is already here. */
+      seedHistory(subj);
       var yrs = YRO.filter(function (y) { return yearRank(y) > 0; });
       $('#sxSub').textContent = D.length ? (D.length.toLocaleString() + ' questions · ' + TPO.length + ' lessons · ' + EXO.length + ' assessments' + (yrs.length ? ' · Batches ' + yearRank(yrs[yrs.length - 1]) + '–' + yearRank(yrs[0]) : '')) : 'No questions yet for this subject.';
       if (!D.length) { $('#sxFilters').innerHTML = '<div class="sxEmpty">This subject has no published samplex questions yet.</div>'; return; }
