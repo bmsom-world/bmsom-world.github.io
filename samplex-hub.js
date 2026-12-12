@@ -60,6 +60,7 @@
     '#sxHub .sxTag.s-yr{background:var(--chipb);border-color:var(--chipl);color:var(--chipt)}',
     '#sxHub .sxTag.s-ty{background:var(--lbg);border-color:var(--lbd);color:var(--lfg)}',
     '#sxHub .sxTag.s-hy{color:#b07c00;border-color:#e2c37a;background:#fff8e4}',
+    '#sxHub .sxTag.s-sf{font-weight:600;opacity:.85;max-width:300px;overflow:hidden;text-overflow:ellipsis;white-space:nowrap}',
     'body.darkMode #sxHub .sxTag.s-hy{color:#f0cd6a;background:#3a2f12;border-color:#6d5a24}',
     '#sxHub .sxStar{margin-left:auto;border:1px solid var(--line);background:var(--p2);border-radius:4px;padding:5px 10px;font-size:12px;font-weight:700;color:var(--mute)}',
     '#sxHub .sxStar.s-on{background:#fff8e4;border-color:#e2c37a;color:#b07c00}',
@@ -281,6 +282,19 @@
     return keep.sort().slice(0, 10).join(' ');
   }
 
+  /* The file a question was transcribed from. Titles arrive as raw filenames,
+     so the extension and the "compressed"/"done" bookkeeping are trimmed and
+     the variants of one scan collapse to a single entry. */
+  function sourceFile(t) {
+    var s = String(t == null ? '' : t).replace(/\s+/g, ' ').trim();
+    if (!s) return 'Source not recorded';
+    s = s.replace(/^\[\s*(done|inc|incomplete|wip|ok|new|dup)\s*\]\s*/i, '');
+    s = s.replace(/\.(pdf|docx?|jpe?g|png|xlsx?|csv|txt)$/i, '');
+    s = s.replace(/[\s_-]*\b(compressed|compiled copy|copy|final|v\d+ copy)\b\s*$/i, '');
+    s = s.replace(/[\s_]+$/, '');
+    return s || 'Source not recorded';
+  }
+
   function prep(raw, i) {
     var q = raw;
     var letters = ['A', 'B', 'C', 'D', 'E'].filter(function (l) { return q.choices && String(q.choices[l] || '').trim(); });
@@ -308,6 +322,7 @@
       id: String(q.id), raw: q, o: i, ty: ty, open: open, letters: letters, key: key,
       yr: yearOf(q), sh: shiftOf(q), tp: String(q.lessonLabel || q.topic || q.lectureLabel || 'Unsorted').trim(),
       src: SRC[String(q.questionBankCategory || '').toUpperCase()] || 'Other',
+      sf: sourceFile(q.sourceTitle || q.sourceFile || q.sourceId),
       exRaw: String(q.assessmentLabel || q.examPeriod || q.examType || '').trim(),
       ex: examLabel(q.assessmentLabel || q.examPeriod || q.examType),
       as: '',
@@ -367,9 +382,9 @@
 
   /* ---------- state ---------- */
   var SUBJ = '', D = [], view = [], idx = 0, S = null, mounted = null, loading = false;
-  var TPO = [], YRO = [], EXO = [];
+  var TPO = [], YRO = [], EXO = [], SFO = [];
   function blankState() {
-    return { tab: 'year', f: { as: [], yr: [], sh: [], tp: [], ty: [], src: [], more: [] }, qx: '', ans: {}, hint: {}, star: {}, pos: {}, shuffle: 0, h: {}, rounds: [] };
+    return { tab: 'year', f: { as: [], yr: [], sh: [], tp: [], ty: [], src: [], sf: [], more: [] }, qx: '', ans: {}, hint: {}, star: {}, pos: {}, shuffle: 0, h: {}, rounds: [] };
   }
   function loadState() {
     S = blankState();
@@ -393,6 +408,7 @@
     if (skip !== 'tp' && f.tp.length && f.tp.indexOf(q.tp) < 0) return false;
     if (skip !== 'ty' && f.ty.length && f.ty.indexOf(q.ty) < 0) return false;
     if (skip !== 'src' && f.src.length && f.src.indexOf(q.src) < 0) return false;
+    if (skip !== 'sf' && f.sf.length && f.sf.indexOf(q.sf) < 0) return false;
     if (skip !== 'more' && f.more.length) {
       var a = S.ans[q.id];
       for (var i = 0; i < f.more.length; i++) {
@@ -487,12 +503,13 @@
     var rows = {
       as: chipRow('Exam', 'as', EXO), yr: chipRow('Batch', 'yr', YRO), sh: chipRow('Shift', 'sh', ['1st shifting', '2nd shifting', 'Other']),
       tp: chipRow('Lesson', 'tp', TPO), ty: chipRow('Type', 'ty', TYPE_ORDER),
-      src: chipRow('Source', 'src', ['Original samplex', 'Modified samplex', 'SBR', 'Trans-generated', 'Other'])
+      src: chipRow('Source', 'src', ['Original samplex', 'Modified samplex', 'SBR', 'Trans-generated', 'Other']),
+      sf: chipRow('Source file', 'sf', SFO)
     };
-    var order = S.tab === 'type' ? ['ty', 'yr', 'sh', 'tp', 'src'] : S.tab === 'case' ? ['yr', 'sh', 'tp', 'src'] : S.tab === 'exam' ? ['yr', 'as', 'sh', 'ty', 'src'] : ['yr', 'sh', 'tp', 'ty', 'src'];
+    var order = S.tab === 'type' ? ['ty', 'yr', 'sh', 'tp', 'sf', 'src'] : S.tab === 'case' ? ['yr', 'sh', 'tp', 'sf', 'src'] : S.tab === 'exam' ? ['yr', 'as', 'sh', 'ty', 'sf', 'src'] : ['yr', 'sh', 'tp', 'ty', 'sf', 'src'];
     var focused = document.activeElement && document.activeElement.id;
     if (S.tab === 'stats') $('#sxFilters').innerHTML = chipRow('Lesson', 'tp', TPO) + chipRow('Batch', 'yr', YRO);
-    else if (S.tab === 'trend') $('#sxFilters').innerHTML = chipRow('Batch', 'yr', YRO) + chipRow('Shift', 'sh', ['1st shifting', '2nd shifting', 'Other']) + chipRow('Exam', 'as', EXO) + searchRow();
+    else if (S.tab === 'trend') $('#sxFilters').innerHTML = chipRow('Batch', 'yr', YRO) + chipRow('Shift', 'sh', ['1st shifting', '2nd shifting', 'Other']) + chipRow('Exam', 'as', EXO) + chipRow('Source file', 'sf', SFO) + searchRow();
     else $('#sxFilters').innerHTML = order.map(function (k) { return rows[k]; }).join('') + moreRow() + searchRow();
     Array.prototype.forEach.call(document.querySelectorAll('#sxHub .sxTab'), function (t) { t.setAttribute('aria-selected', String(t.dataset.tab === S.tab)); });
     if (focused === 'sxQx') { var i = $('#sxQx'); i.focus(); i.setSelectionRange(i.value.length, i.value.length); }
@@ -684,7 +701,9 @@
     S.pos[posKey()] = q.id;
     var out = q.open ? '' : eliminated(q);
     var html = '<div class="sxTags"><span class="sxTag s-yr">' + esc(q.yr) + '</span><span class="sxTag s-ty">' + esc(q.ty) + '</span><span class="sxTag">' + esc(q.tp) + '</span>' +
-      (q.ex ? '<span class="sxTag" title="' + esc(q.exRaw || q.ex) + '">' + esc(q.as) + '</span>' : '') + (q.hy ? '<span class="sxTag s-hy">★ High-yield</span>' : '') +
+      (q.ex ? '<span class="sxTag" title="' + esc(q.exRaw || q.ex) + '">' + esc(q.as) + '</span>' : '') +
+      (q.sf && q.sf !== 'Source not recorded' ? '<span class="sxTag s-sf" title="Source file: ' + esc(String(q.raw.sourceTitle || q.sf)) + '">\uD83D\uDCC4 ' + esc(q.sf.length > 38 ? q.sf.slice(0, 36) + '…' : q.sf) + '</span>' : '') +
+      (q.hy ? '<span class="sxTag s-hy">★ High-yield</span>' : '') +
       '<button class="sxStar ' + (S.star[q.id] ? 's-on' : '') + '" id="sxStarBtn" aria-pressed="' + !!S.star[q.id] + '">' + (S.star[q.id] ? '★ Starred' : '☆ Star') + '</button></div>' +
       '<div class="sxQ"><span class="sxN">' + (idx + 1) + '.</span>' + rich(r.stem) + '</div>' +
       (q.fig.length ? '<div class="sxFig">' + q.fig.map(function (f) { return img(f, 'Question figure'); }).join('') + '</div>' : '');
@@ -850,11 +869,16 @@
       D = prepped.slice();
       D.sort(function (a, b) { return yearRank(b.yr) - yearRank(a.yr) || (a.ex < b.ex ? -1 : a.ex > b.ex ? 1 : 0) || (a.id < b.id ? -1 : a.id > b.id ? 1 : 0); });
       D.forEach(function (q, i) { q.o = i; q.as = (q.ex || 'Unlabeled assessment') + (yearRank(q.yr) > 0 ? ' — ' + q.yr : ''); });
-      var tc = {}, yc = {}, ec = {}, ey = {};
-      D.forEach(function (q) { tc[q.tp] = (tc[q.tp] || 0) + 1; yc[q.yr] = 1; ec[q.as] = (ec[q.as] || 0) + 1; ey[q.as] = yearRank(q.yr); });
+      var tc = {}, yc = {}, ec = {}, ey = {}, fc = {};
+      D.forEach(function (q) { tc[q.tp] = (tc[q.tp] || 0) + 1; yc[q.yr] = 1; ec[q.as] = (ec[q.as] || 0) + 1; ey[q.as] = yearRank(q.yr); fc[q.sf] = (fc[q.sf] || 0) + 1; });
       TPO = Object.keys(tc).sort(function (a, b) { var na = parseInt(a, 10), nb = parseInt(b, 10); return (isNaN(na) ? 999 : na) - (isNaN(nb) ? 999 : nb) || tc[b] - tc[a] || (a < b ? -1 : 1); });
       YRO = Object.keys(yc).sort(function (a, b) { return yearRank(b) - yearRank(a) || (a < b ? -1 : 1); });
       EXO = Object.keys(ec).sort(function (a, b) { return ey[b] - ey[a] || (a < b ? -1 : a > b ? 1 : 0); });
+      SFO = Object.keys(fc).sort(function (a, b) {
+        if (a === 'Source not recorded') return 1;
+        if (b === 'Source not recorded') return -1;
+        return fc[b] - fc[a] || (a < b ? -1 : 1);
+      });
       var yrs = YRO.filter(function (y) { return yearRank(y) > 0; });
       $('#sxSub').textContent = D.length ? (D.length.toLocaleString() + ' questions · ' + TPO.length + ' lessons · ' + EXO.length + ' assessments' + (yrs.length ? ' · Batches ' + yearRank(yrs[yrs.length - 1]) + '–' + yearRank(yrs[0]) : '')) : 'No questions yet for this subject.';
       if (!D.length) { $('#sxFilters').innerHTML = '<div class="sxEmpty">This subject has no published samplex questions yet.</div>'; return; }
@@ -972,7 +996,7 @@
       S.tab = 'year'; computeView();
       var at = -1;
       for (var ri = 0; ri < view.length; ri++) { if (view[ri].id === want) { at = ri; break; } }
-      if (at < 0) { S.f = { as: [], yr: [], sh: [], tp: [], ty: [], src: [], more: [] }; S.qx = ''; computeView();
+      if (at < 0) { S.f = { as: [], yr: [], sh: [], tp: [], ty: [], src: [], sf: [], more: [] }; S.qx = ''; computeView();
         for (var rj = 0; rj < view.length; rj++) { if (view[rj].id === want) { at = rj; break; } } }
       idx = Math.max(0, at);
       renderFilters(); renderCard(); renderGrid(); scoreView(); save();
@@ -999,7 +1023,7 @@
       case 'sxDrill':
         closeRound();
         S.tab = 'year';
-        S.f = { as: [], yr: [], sh: [], tp: S.f.tp.slice(), ty: [], src: [], more: ['Missed 2+'] };
+        S.f = { as: [], yr: [], sh: [], tp: S.f.tp.slice(), ty: [], src: [], sf: [], more: ['Missed 2+'] };
         S.qx = '';
         view.forEach(function (q) { delete S.ans[q.id]; delete S.hint[q.id]; });
         D.forEach(function (q) { if (S.h[q.id] && S.h[q.id].w >= 2) { delete S.ans[q.id]; delete S.hint[q.id]; } });
