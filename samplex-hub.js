@@ -202,7 +202,45 @@
     if (/IDENTIF/.test(t) || f === 'IDENTIFICATION') return 'Identification';
     return 'Multiple Choice';
   }
-  var SRC = { SAMPLEX: 'Original samplex', MODIFIED_SAMPLEX: 'Modified samplex', SBR: 'SBR', TRANS_GENERATED: 'Trans-generated' };
+  var SRC = {
+    SAMPLEX: 'Original samplex',
+    ORIGINAL_SAMPLEX: 'Original samplex',
+    MODIFIED_SAMPLEX: 'Modified samplex',
+    AUTHENTIC_EXAM_SOURCE_ARCHIVE: 'Authentic exam archive',
+    AUTHENTIC_SAMPLEX_ARCHIVE__HANDMARKED_KEY: 'Authentic exam archive',
+    AUTHENTIC_SAMPLEX_ARCHIVE__COMPILED_KEY: 'Authentic exam archive'
+  };
+  /* The hub is a samplex browser, so it carries only questions that came off a
+     real past paper - original or modified samplex - and never the generated
+     banks (trans-derived, book-derived, SBR, HOTS, previous test banks). Those
+     still serve in the lessons; they simply are not samplex. Categories are
+     listed explicitly rather than pattern-matched, because names such as
+     SAMPLEX_BASED_RATIO_REVIEWER read as samplex but are generated. */
+  var SAMPLEX_CAT = {
+    SAMPLEX: 1, ORIGINAL_SAMPLEX: 1, MODIFIED_SAMPLEX: 1,
+    AUTHENTIC_EXAM_SOURCE_ARCHIVE: 1,
+    AUTHENTIC_SAMPLEX_ARCHIVE__HANDMARKED_KEY: 1,
+    AUTHENTIC_SAMPLEX_ARCHIVE__COMPILED_KEY: 1
+  };
+  var GENERATED_CAT = {
+    TRANS_GENERATED: 1, BOOK_GENERATED: 1, SBR: 1, HOTS: 1,
+    PREVIOUS_GENERATED_TEST_BANK: 1, SAMPLEX_BASED_RATIO_REVIEWER: 1,
+    POST_LEC_QUIZ: 1, RECALL_NOTES: 1, SOURCE_EXTRACTION_ARTIFACT: 1
+  };
+  var GENERATED_TABLE = { GENERATED_QUESTIONS: 1, ROLI_MINIWORLD_SOURCE: 1 };
+  /* True when a row came off a real past paper. Rows whose category is blank or
+     unrecognized fall back to the table they were read from, and an unknown
+     table is kept rather than dropped, so authentic items are never hidden by
+     a label this list has not seen yet. */
+  function isSamplex(q) {
+    var cat = String(q && q.questionBankCategory || '').trim().toUpperCase();
+    if (SAMPLEX_CAT[cat]) return true;
+    if (GENERATED_CAT[cat]) return false;
+    var tbl = String(q && q.sourceTable || '').trim().toUpperCase();
+    if (GENERATED_TABLE[tbl]) return false;
+    if (String(q && q.sbrFlag) === 'true' || q && q.sbrFlag === true) return false;
+    return true;
+  }
   var CASE_RE = /\b(case|pertains? to|refer to the following|for (items|nos?\.?|numbers|questions)\s*\d|questions?\s*\d+\s*(-|–|to)\s*\d+|nos?\.\s*\d+\s*(-|–|to)\s*\d+)/i;
   /* Batch years only. Anything that is not a single plausible batch year
      (the academic-year ranges, page numbers and exam dates that some older
@@ -516,7 +554,7 @@
     var rows = {
       as: chipRow('Exam', 'as', EXO), yr: chipRow('Batch', 'yr', YRO), sh: chipRow('Shift', 'sh', ['1st shifting', '2nd shifting', 'Other']),
       tp: chipRow('Lesson', 'tp', TPO), ty: chipRow('Type', 'ty', TYPE_ORDER),
-      src: chipRow('Source', 'src', ['Original samplex', 'Modified samplex', 'SBR', 'Trans-generated', 'Other']),
+      src: chipRow('Source', 'src', ['Original samplex', 'Modified samplex', 'Authentic exam archive', 'Other']),
       sf: chipRow('Source file', 'sf', SFO)
     };
     var order = S.tab === 'type' ? ['ty', 'yr', 'sh', 'tp', 'sf', 'src'] : S.tab === 'case' ? ['yr', 'sh', 'tp', 'sf', 'src'] : S.tab === 'exam' ? ['yr', 'as', 'sh', 'ty', 'sf', 'src'] : ['yr', 'sh', 'tp', 'ty', 'sf', 'src'];
@@ -875,7 +913,7 @@
       if (PREPPED[subj]) return PREPPED[subj];
       return loadSubject(subj, function (n) {
         var l = $('#sxLoad'); if (l) l.textContent = n ? 'Loading questions… ' + n : 'Loading questions…';
-      }).then(function (rows) { return (PREPPED[subj] = rows.map(prep)); });
+      }).then(function (rows) { return (PREPPED[subj] = rows.filter(isSamplex).map(prep)); });
     }).then(function (prepped) {
       loading = false;
       if (!mounted || mounted.subj !== subj) return;
