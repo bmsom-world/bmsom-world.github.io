@@ -490,14 +490,21 @@
     }).join('') + '</div></div>';
   }
   function searchRow() {
-    var exCounts = {};
+    var exCounts = {}, sfCounts = {};
     D.forEach(function (q) { if (pass(q, 'as')) exCounts[q.as] = (exCounts[q.as] || 0) + 1; });
+    D.forEach(function (q) { if (pass(q, 'sf')) sfCounts[q.sf] = (sfCounts[q.sf] || 0) + 1; });
     var one = S.f.as.length === 1 ? S.f.as[0] : '';
+    var oneSf = S.f.sf.length === 1 ? S.f.sf[0] : '';
     return '<div class="sxRow"><span class="sxLab">Find</span><div class="sxSearch">' +
       '<input type="search" id="sxQx" placeholder="Search question or choice text" value="' + esc(S.qx) + '">' +
       (S.tab === 'exam' ? '' : '<select id="sxEx" aria-label="Assessment"><option value="">All assessments</option>' +
       EXO.filter(function (e) { return exCounts[e] || e === one; }).map(function (e) { return '<option value="' + esc(e) + '"' + (one === e ? ' selected' : '') + '>' + esc(e) + ' (' + (exCounts[e] || 0) + ')</option>'; }).join('') +
-      '</select>') + '</div></div>';
+      '</select>') +
+      /* Subjects carry hundreds of source files, far too many for chips, so the
+         full list lives in a dropdown and the chip row shows only the busiest. */
+      (SFO.length > CHIP_CAP ? '<select id="sxSf" aria-label="Source file"><option value="">All source files</option>' +
+        SFO.filter(function (e) { return sfCounts[e] || e === oneSf; }).map(function (e) { return '<option value="' + esc(e) + '"' + (oneSf === e ? ' selected' : '') + '>' + esc(e) + ' (' + (sfCounts[e] || 0) + ')</option>'; }).join('') +
+        '</select>' : '') + '</div></div>';
   }
   function renderFilters() {
     var rows = {
@@ -1043,6 +1050,7 @@
     if (!mounted || !e.target) return;
     if (e.target.id === 'sxEx') { S.f.as = e.target.value ? [e.target.value] : []; all(); }
     if (e.target.id === 'sxSubj') { switchSubject(e.target.value); }
+    if (e.target.id === 'sxSf') { S.f.sf = e.target.value ? [e.target.value] : []; all(); }
   });
   document.addEventListener('keydown', function (e) {
     if (!mounted || !view.length || e.metaKey || e.ctrlKey || e.altKey) return;
