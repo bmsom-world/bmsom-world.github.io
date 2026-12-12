@@ -147,6 +147,14 @@
     '#sxHub .sxBar i{display:block;height:100%;background:var(--gold,#c9a84a)}',
     '#sxHub .sxBarN{text-align:right;color:var(--dim);font-variant-numeric:tabular-nums}',
     '#sxHub .sxBtn.s-go{margin-top:10px}',
+    '#sxHub .sxBarsWide li{grid-template-columns:1fr 150px 46px 40px}',
+    '#sxHub .sxReps{list-style:none;margin:8px 0 0;padding:0;display:grid;gap:6px}',
+    '#sxHub .sxRep{width:100%;display:grid;grid-template-columns:38px 1fr 110px 150px;align-items:center;gap:10px;text-align:left;padding:8px 10px;border:1px solid var(--line);border-radius:5px;background:var(--p2);color:var(--ink);font:inherit;font-size:12.5px;cursor:pointer}',
+    '#sxHub .sxRep:hover{border-color:var(--gold,#c9a84a)}',
+    '#sxHub .sxRepN{font-weight:800;color:var(--gold,#c9a84a)}',
+    '#sxHub .sxRepT{overflow:hidden;text-overflow:ellipsis;white-space:nowrap}',
+    '#sxHub .sxRepY,#sxHub .sxRepL{color:var(--dim);font-size:11.5px;overflow:hidden;text-overflow:ellipsis;white-space:nowrap}',
+    '@media(max-width:640px){#sxHub .sxRep{grid-template-columns:34px 1fr}#sxHub .sxRepY,#sxHub .sxRepL{display:none}#sxHub .sxBarsWide li{grid-template-columns:1fr 84px 42px}#sxHub .sxBarsWide li .sxBarN:last-child{display:none}}',
     '@media(max-width:640px){#sxHub .sxRings{grid-template-columns:1fr}#sxHub .sxStatGrid{grid-template-columns:1fr}}',
     '#sxHub .sxSwap{display:inline-flex;align-items:center;gap:8px;margin-top:10px;font-size:12px;font-weight:700;letter-spacing:.04em;text-transform:uppercase;color:var(--dim)}',
     '#sxHub .sxSwap select{font:inherit;font-size:13px;text-transform:none;letter-spacing:0;padding:6px 10px;border-radius:4px;border:1px solid var(--line);background:var(--p2);color:var(--ink);max-width:260px}'
@@ -255,6 +263,24 @@
     return s.length > 42 ? s.slice(0, 40).trim() + '…' : s;
   }
 
+  /* A concept fingerprint for spotting the same question asked again in a
+     later batch. Stopwords, numbers and patient particulars are dropped, so
+     "a 29-year-old female with asthma" and "a 31-year-old woman with asthma"
+     collapse to the same signature. */
+  var STOP = {};
+  'a an the of to in on for with without and or is are was were be been being this that these those which what who whom whose how why when where from by as at into than then there here it its his her their our your my he she they we you i not no none all any most least best worst following patient case year old years male female man woman boy girl given receives received taking took treated therapy drug agent used use uses using likely most least true false except correct incorrect answer question would should could may might can will shall does did do done has have had'.split(' ').forEach(function (w) { STOP[w] = 1; });
+  function conceptKey(stem) {
+    var words = String(stem || '').toLowerCase().replace(/[^a-z\s]+/g, ' ').split(/\s+/);
+    var seen = {}, keep = [];
+    for (var i = 0; i < words.length; i++) {
+      var w = words[i];
+      if (w.length < 4 || STOP[w] || seen[w]) continue;
+      seen[w] = 1; keep.push(w);
+    }
+    if (keep.length < 4) return '';
+    return keep.sort().slice(0, 10).join(' ');
+  }
+
   function prep(raw, i) {
     var q = raw;
     var letters = ['A', 'B', 'C', 'D', 'E'].filter(function (l) { return q.choices && String(q.choices[l] || '').trim(); });
@@ -287,7 +313,8 @@
       as: '',
       hy: !!q.highYield, isCase: CASE_RE.test(String(q.stem || '')),
       fig: figure.filter(function (v, k, a) { return a.indexOf(v) === k; }).slice(0, 2), cut: choiceCut,
-      search: (plain(q.stem) + ' ' + letters.map(function (l) { return plain(q.choices[l]); }).join(' ')).toLowerCase()
+      search: (plain(q.stem) + ' ' + letters.map(function (l) { return plain(q.choices[l]); }).join(' ')).toLowerCase(),
+      ck: conceptKey(plain(q.stem))
     };
   }
 
@@ -465,6 +492,7 @@
     var order = S.tab === 'type' ? ['ty', 'yr', 'sh', 'tp', 'src'] : S.tab === 'case' ? ['yr', 'sh', 'tp', 'src'] : S.tab === 'exam' ? ['yr', 'as', 'sh', 'ty', 'src'] : ['yr', 'sh', 'tp', 'ty', 'src'];
     var focused = document.activeElement && document.activeElement.id;
     if (S.tab === 'stats') $('#sxFilters').innerHTML = chipRow('Lesson', 'tp', TPO) + chipRow('Batch', 'yr', YRO);
+    else if (S.tab === 'trend') $('#sxFilters').innerHTML = chipRow('Batch', 'yr', YRO) + chipRow('Shift', 'sh', ['1st shifting', '2nd shifting', 'Other']) + chipRow('Exam', 'as', EXO) + searchRow();
     else $('#sxFilters').innerHTML = order.map(function (k) { return rows[k]; }).join('') + moreRow() + searchRow();
     Array.prototype.forEach.call(document.querySelectorAll('#sxHub .sxTab'), function (t) { t.setAttribute('aria-selected', String(t.dataset.tab === S.tab)); });
     if (focused === 'sxQx') { var i = $('#sxQx'); i.focus(); i.setSelectionRange(i.value.length, i.value.length); }
@@ -548,6 +576,67 @@
       '</div>';
     return h + '</div>';
   }
+  /* ---------- trends ---------- */
+  function trendData() {
+    var inView = D.filter(function (q) { return pass(q); });
+    var byTopic = {}, total = 0;
+    inView.forEach(function (q) { byTopic[q.tp] = (byTopic[q.tp] || 0) + 1; total++; });
+    var topics = Object.keys(byTopic).map(function (k) {
+      return { tp: k, n: byTopic[k], pct: total ? 100 * byTopic[k] / total : 0 };
+    }).sort(function (a, b) { return b.n - a.n; });
+
+    /* A concept counts as recurring when the same signature turns up under
+       two or more different batches. */
+    var groups = {};
+    inView.forEach(function (q) {
+      if (!q.ck || yearRank(q.yr) < 0) return;
+      var g = groups[q.ck] || (groups[q.ck] = { ids: [], yrs: {}, tp: q.tp });
+      g.ids.push(q.id); g.yrs[q.yr] = 1;
+    });
+    var repeats = Object.keys(groups).map(function (k) {
+      var g = groups[k];
+      var yrs = Object.keys(g.yrs).sort(function (a, b) { return yearRank(a) - yearRank(b); });
+      return { key: k, ids: g.ids, tp: g.tp, yrs: yrs, n: yrs.length };
+    }).filter(function (g) { return g.n >= 2; }).sort(function (a, b) { return b.n - a.n || b.ids.length - a.ids.length; });
+    return { total: total, topics: topics, repeats: repeats, inView: inView };
+  }
+  function renderTrends() {
+    var t = trendData();
+    if (!t.total) return '<div class="sxStats"><p class="sxNote">No questions match the current filters.</p></div>';
+    var top = t.topics.slice(0, 12);
+    var h = '<div class="sxStats">';
+
+    h += '<div class="sxStatBox"><h4>Topic mix of the questions in view</h4>' +
+      '<p class="sxNote">Filter to one batch or assessment above to see how that paper was actually divided up.</p>' +
+      '<ul class="sxBars sxBarsWide">' + top.map(function (x) {
+        return '<li><span class="sxBarL">' + esc(x.tp) + '</span>' +
+          '<span class="sxBar"><i style="width:' + Math.max(2, Math.round(x.pct)) + '%"></i></span>' +
+          '<span class="sxBarN">' + x.pct.toFixed(x.pct < 10 ? 1 : 0) + '%</span>' +
+          '<span class="sxBarN sxDim">' + x.n + '</span></li>';
+      }).join('') + '</ul>' +
+      (t.topics.length > top.length ? '<p class="sxNote">' + (t.topics.length - top.length) + ' further lesson' + (t.topics.length - top.length === 1 ? '' : 's') + ' below 1 in ' + Math.round(t.total / Math.max(1, top[top.length - 1].n)) + '.</p>' : '') +
+      '</div>';
+
+    h += '<div class="sxStatBox"><h4>Concepts that keep coming back</h4>';
+    if (!t.repeats.length) {
+      h += '<p class="sxNote">Nothing in this view has been asked in two different batches yet. Widen the filters — the whole subject, all batches — and the repeats show up.</p>';
+    } else {
+      h += '<p class="sxNote">' + t.repeats.length.toLocaleString() + ' concept' + (t.repeats.length === 1 ? '' : 's') +
+        ' asked in two or more batches. These are the ones history says to learn first.</p><ul class="sxReps">' +
+        t.repeats.slice(0, 25).map(function (g) {
+          var q = t.inView.filter(function (x) { return x.id === g.ids[0]; })[0];
+          var label = q ? plain(q.raw.stem).replace(/\s+/g, ' ').slice(0, 110) : g.key;
+          return '<li><button class="sxRep" data-rep="' + esc(g.ids[0]) + '">' +
+            '<span class="sxRepN">' + g.n + '\u00d7</span>' +
+            '<span class="sxRepT">' + esc(label) + (label.length >= 110 ? '…' : '') + '</span>' +
+            '<span class="sxRepY">' + esc(g.yrs.map(function (y) { return String(y).replace(/^Batch /, ''); }).join(' · ')) + '</span>' +
+            '<span class="sxRepL">' + esc(g.tp) + '</span></button></li>';
+        }).join('') + '</ul>';
+      if (t.repeats.length > 25) h += '<p class="sxNote">Showing the 25 most repeated.</p>';
+    }
+    h += '</div>';
+    return h + '</div>';
+  }
   function scoreView() {
     var c = 0, a = 0;
     view.forEach(function (q) { var x = S.ans[q.id]; if (x) { a++; if (x.ok) c++; } });
@@ -556,8 +645,9 @@
     $('#sxShuffle').classList.toggle('s-on', !!S.shuffle);
   }
   function renderGrid() {
-    var box = $('#sxHub .sxGridBox'); if (box) box.style.display = S.tab === 'stats' ? 'none' : '';
-    if (S.tab === 'stats') return;
+    var hide = S.tab === 'stats' || S.tab === 'trend';
+    var box = $('#sxHub .sxGridBox'); if (box) box.style.display = hide ? 'none' : '';
+    if (hide) return;
     var g = $('#sxGrid');
     g.innerHTML = view.map(function (q, i) {
       var x = S.ans[q.id];
@@ -587,6 +677,7 @@
   }
   function renderCard() {
     if (S.tab === 'stats') { $('#sxCard').innerHTML = renderStats(); return; }
+    if (S.tab === 'trend') { $('#sxCard').innerHTML = renderTrends(); return; }
     var el = $('#sxCard');
     if (!view.length) { el.innerHTML = '<div class="sxEmpty">No questions match these filters. Tap “All” in a row to widen them.</div>'; return; }
     var q = view[idx], r = q.raw, x = S.ans[q.id], h = S.hint[q.id] || 0;
@@ -723,7 +814,7 @@
       '<div class="sxHead"><div class="sxHL"><div class="sxTitle" role="heading" aria-level="2">Samplex Hub · ' + esc(subjectName()) + '</div><p id="sxSub">Loading…</p>' + subjectSwitcher() + '</div><div class="sxBand">' + esc(SUBJ) + '</div></div>' +
       '<div class="sxBar"><div class="sxPill" id="sxScore">0 / 0 correct</div><div class="sxBtns">' +
       '<button class="sxBtn" id="sxShuffle">🔀 Shuffle</button><button class="sxBtn" id="sxReset">Reset answers in view</button><button class="sxBtn" id="sxToLessons">Lessons ↓</button></div></div>' +
-      '<div class="sxTabs" role="tablist"><button class="sxTab" role="tab" data-tab="year">📅 By batch</button><button class="sxTab" role="tab" data-tab="type">🧩 By question type</button><button class="sxTab" role="tab" data-tab="exam">📝 By assessment</button><button class="sxTab" role="tab" data-tab="case">🩺 Case analysis</button><button class="sxTab" role="tab" data-tab="stats">📊 Progress</button></div>' +
+      '<div class="sxTabs" role="tablist"><button class="sxTab" role="tab" data-tab="year">📅 By batch</button><button class="sxTab" role="tab" data-tab="type">🧩 By question type</button><button class="sxTab" role="tab" data-tab="exam">📝 By assessment</button><button class="sxTab" role="tab" data-tab="case">🩺 Case analysis</button><button class="sxTab" role="tab" data-tab="trend">📈 Exam trends</button><button class="sxTab" role="tab" data-tab="stats">📊 Progress</button></div>' +
       '<div class="sxFilters" id="sxFilters"><div class="sxLoad" id="sxLoad" style="margin:0">Loading questions…</div></div>' +
       '<section class="sxCard" id="sxCard" aria-live="polite"></section>' +
       '<section class="sxGridBox"><div class="sxGh"><span>Jump to a question</span><span id="sxGstat"></span></div><div class="sxGrid" id="sxGrid"></div></section>' +
@@ -876,6 +967,18 @@
     if (!t) return;
     if (t.classList.contains('sxTab')) { S.tab = t.dataset.tab; all(); return; }
     if (t.dataset.more) { chipOpen[t.dataset.more] = !chipOpen[t.dataset.more]; renderFilters(); return; }
+    if (t.dataset.rep) {
+      var want = t.dataset.rep;
+      S.tab = 'year'; computeView();
+      var at = -1;
+      for (var ri = 0; ri < view.length; ri++) { if (view[ri].id === want) { at = ri; break; } }
+      if (at < 0) { S.f = { as: [], yr: [], sh: [], tp: [], ty: [], src: [], more: [] }; S.qx = ''; computeView();
+        for (var rj = 0; rj < view.length; rj++) { if (view[rj].id === want) { at = rj; break; } } }
+      idx = Math.max(0, at);
+      renderFilters(); renderCard(); renderGrid(); scoreView(); save();
+      $('#sxCard').scrollIntoView({ block: 'start' });
+      return;
+    }
     if (t.classList.contains('sxChip')) {
       var k = t.dataset.k, v = t.dataset.v;
       if (!v) S.f[k] = []; else { var a = S.f[k], i = a.indexOf(v); if (i < 0) a.push(v); else a.splice(i, 1); }
@@ -892,6 +995,7 @@
       case 'sxCountOk': var q = view[idx]; if (q && S.ans[q.id]) { S.ans[q.id].ok = true; soft(); } break;
       case 'sxStarBtn': var qs = view[idx]; if (qs) { if (S.star[qs.id]) delete S.star[qs.id]; else S.star[qs.id] = 1; soft(); } break;
       case 'sxShuffle': S.shuffle = S.shuffle ? 0 : (Date.now() % 100000) + 1; all(); break;
+      case '__none__': break;
       case 'sxDrill':
         closeRound();
         S.tab = 'year';
