@@ -122,6 +122,32 @@
     '@media (prefers-reduced-motion:reduce){#sxHub *{transition:none!important;animation:none!important}}',
     '#sxHub .sxMore{opacity:.78;font-style:italic;font-weight:600}',
     '#sxHub.sxHubHome{margin-top:18px}',
+    '#sxHub .sxStats{display:grid;gap:16px}',
+    '#sxHub .sxRings{display:grid;grid-template-columns:repeat(3,minmax(0,1fr));gap:12px}',
+    '#sxHub .sxRing{position:relative;display:grid;justify-items:center;gap:4px;padding:14px 8px;border:1px solid var(--line);border-radius:6px;background:var(--p2)}',
+    '#sxHub .sxRing svg{width:92px;height:92px;transform:rotate(-90deg)}',
+    '#sxHub .sxRingBg{fill:none;stroke:var(--line);stroke-width:8}',
+    '#sxHub .sxRingFg{fill:none;stroke:var(--gold,#c9a84a);stroke-width:8;stroke-linecap:round;transition:stroke-dashoffset .5s ease}',
+    '#sxHub .sxRingT{position:absolute;top:28px;display:grid;justify-items:center;line-height:1.1;pointer-events:none}',
+    '#sxHub .sxRingT b{font-size:21px}',
+    '#sxHub .sxRingT span{font-size:10.5px;letter-spacing:.06em;text-transform:uppercase;color:var(--dim)}',
+    '#sxHub .sxRing small{color:var(--dim);font-size:11.5px;text-align:center}',
+    '#sxHub .sxStatGrid{display:grid;grid-template-columns:repeat(2,minmax(0,1fr));gap:14px}',
+    '#sxHub .sxStatBox{border:1px solid var(--line);border-radius:6px;background:var(--p2);padding:14px}',
+    '#sxHub .sxStatBox h4{margin:0 0 10px;font-size:12px;letter-spacing:.07em;text-transform:uppercase;color:var(--dim)}',
+    '#sxHub .sxNote{margin:0;color:var(--dim);font-size:13px;line-height:1.5}',
+    '#sxHub .sxTbl{width:100%;border-collapse:collapse;font-size:13px}',
+    '#sxHub .sxTbl td{padding:5px 6px;border-top:1px solid var(--line)}',
+    '#sxHub .sxTbl tr:first-child td{border-top:0}',
+    '#sxHub .sxDim{color:var(--dim);text-align:right}',
+    '#sxHub .sxBars{list-style:none;margin:0;padding:0;display:grid;gap:8px}',
+    '#sxHub .sxBars li{display:grid;grid-template-columns:1fr 84px 42px;align-items:center;gap:9px;font-size:12.5px}',
+    '#sxHub .sxBarL{overflow:hidden;text-overflow:ellipsis;white-space:nowrap}',
+    '#sxHub .sxBar{height:7px;border-radius:4px;background:var(--line);overflow:hidden}',
+    '#sxHub .sxBar i{display:block;height:100%;background:var(--gold,#c9a84a)}',
+    '#sxHub .sxBarN{text-align:right;color:var(--dim);font-variant-numeric:tabular-nums}',
+    '#sxHub .sxBtn.s-go{margin-top:10px}',
+    '@media(max-width:640px){#sxHub .sxRings{grid-template-columns:1fr}#sxHub .sxStatGrid{grid-template-columns:1fr}}',
     '#sxHub .sxSwap{display:inline-flex;align-items:center;gap:8px;margin-top:10px;font-size:12px;font-weight:700;letter-spacing:.04em;text-transform:uppercase;color:var(--dim)}',
     '#sxHub .sxSwap select{font:inherit;font-size:13px;text-transform:none;letter-spacing:0;padding:6px 10px;border-radius:4px;border:1px solid var(--line);background:var(--p2);color:var(--ink);max-width:260px}'
   ].join('\n');
@@ -316,7 +342,7 @@
   var SUBJ = '', D = [], view = [], idx = 0, S = null, mounted = null, loading = false;
   var TPO = [], YRO = [], EXO = [];
   function blankState() {
-    return { tab: 'year', f: { as: [], yr: [], sh: [], tp: [], ty: [], src: [], more: [] }, qx: '', ans: {}, hint: {}, star: {}, pos: {}, shuffle: 0 };
+    return { tab: 'year', f: { as: [], yr: [], sh: [], tp: [], ty: [], src: [], more: [] }, qx: '', ans: {}, hint: {}, star: {}, pos: {}, shuffle: 0, h: {}, rounds: [] };
   }
   function loadState() {
     S = blankState();
@@ -348,6 +374,7 @@
         if (m === 'Starred' && !S.star[q.id]) return false;
         if (m === 'Unanswered' && a) return false;
         if (m === 'Wrong' && !(a && !a.ok)) return false;
+        if (m === 'Missed 2+' && !(S.h[q.id] && S.h[q.id].w >= 2)) return false;
       }
     }
     if (S.qx && q.search.indexOf(S.qx.toLowerCase()) < 0) return false;
@@ -403,15 +430,16 @@
       '</div></div>';
   }
   function moreRow() {
-    var opts = ['High-yield ★', 'Starred', 'Unanswered', 'Wrong'];
-    var counts = { 'High-yield ★': 0, Starred: 0, Unanswered: 0, Wrong: 0 };
+    var opts = ['High-yield ★', 'Starred', 'Unanswered', 'Wrong', 'Missed 2+'];
+    var counts = { 'High-yield ★': 0, Starred: 0, Unanswered: 0, Wrong: 0, 'Missed 2+': 0 };
     D.forEach(function (q) {
       if (!pass(q, 'more')) return;
-      var a = S.ans[q.id];
+      var a = S.ans[q.id], h = S.h[q.id];
       if (q.hy) counts['High-yield ★']++;
       if (S.star[q.id]) counts.Starred++;
       if (!a) counts.Unanswered++;
       if (a && !a.ok) counts.Wrong++;
+      if (h && h.w >= 2) counts['Missed 2+']++;
     });
     return '<div class="sxRow"><span class="sxLab">Focus</span><div class="sxChips">' + opts.map(function (v) {
       var on = S.f.more.indexOf(v) >= 0;
@@ -436,18 +464,100 @@
     };
     var order = S.tab === 'type' ? ['ty', 'yr', 'sh', 'tp', 'src'] : S.tab === 'case' ? ['yr', 'sh', 'tp', 'src'] : S.tab === 'exam' ? ['yr', 'as', 'sh', 'ty', 'src'] : ['yr', 'sh', 'tp', 'ty', 'src'];
     var focused = document.activeElement && document.activeElement.id;
-    $('#sxFilters').innerHTML = order.map(function (k) { return rows[k]; }).join('') + moreRow() + searchRow();
+    if (S.tab === 'stats') $('#sxFilters').innerHTML = chipRow('Lesson', 'tp', TPO) + chipRow('Batch', 'yr', YRO);
+    else $('#sxFilters').innerHTML = order.map(function (k) { return rows[k]; }).join('') + moreRow() + searchRow();
     Array.prototype.forEach.call(document.querySelectorAll('#sxHub .sxTab'), function (t) { t.setAttribute('aria-selected', String(t.dataset.tab === S.tab)); });
     if (focused === 'sxQx') { var i = $('#sxQx'); i.focus(); i.setSelectionRange(i.value.length, i.value.length); }
+  }
+  /* ---------- progress ---------- */
+  function closeRound() {
+    var n = 0, c = 0;
+    view.forEach(function (q) { var a = S.ans[q.id]; if (a) { n++; if (a.ok) c++; } });
+    if (!n) return;
+    S.rounds = (S.rounds || []).concat([{ t: Date.now(), n: n, c: c }]).slice(-24);
+  }
+  function masteryOf(list) {
+    var mastered = 0, seen = 0, firstOk = 0, firstN = 0, stuck = 0;
+    list.forEach(function (q) {
+      var h = S.h[q.id];
+      if (!h || !h.n) return;
+      seen++; firstN++; if (h.f) firstOk++;
+      if (h.l) mastered++;
+      if (h.w >= 2) stuck++;
+    });
+    return { total: list.length, seen: seen, mastered: mastered, firstOk: firstOk, firstN: firstN, stuck: stuck };
+  }
+  function ring(pct, label, sub) {
+    var r = 34, circ = 2 * Math.PI * r, off = circ * (1 - Math.max(0, Math.min(100, pct)) / 100);
+    return '<div class="sxRing"><svg viewBox="0 0 80 80" aria-hidden="true">' +
+      '<circle cx="40" cy="40" r="' + r + '" class="sxRingBg"></circle>' +
+      '<circle cx="40" cy="40" r="' + r + '" class="sxRingFg" stroke-dasharray="' + circ.toFixed(1) + '" stroke-dashoffset="' + off.toFixed(1) + '"></circle>' +
+      '</svg><div class="sxRingT"><b>' + Math.round(pct) + '%</b><span>' + esc(label) + '</span></div>' +
+      (sub ? '<small>' + esc(sub) + '</small>' : '') + '</div>';
+  }
+  function renderStats() {
+    var inView = D.filter(function (q) { return pass(q); });
+    var m = masteryOf(inView);
+    var rounds = (S.rounds || []).slice().reverse();
+    /* weak lessons: fewest mastered as a share of what has been attempted */
+    var byLesson = {};
+    inView.forEach(function (q) {
+      var h = S.h[q.id]; if (!h || !h.n) return;
+      var b = byLesson[q.tp] || (byLesson[q.tp] = { n: 0, ok: 0 });
+      b.n++; if (h.l) b.ok++;
+    });
+    var weak = Object.keys(byLesson).map(function (k) {
+      return { tp: k, n: byLesson[k].n, ok: byLesson[k].ok, pct: byLesson[k].ok / byLesson[k].n };
+    }).filter(function (x) { return x.ok < x.n; }).sort(function (a, b) { return a.pct - b.pct || b.n - a.n; }).slice(0, 8);
+
+    var h = '<div class="sxStats">';
+    h += '<div class="sxRings">' +
+      ring(m.total ? 100 * m.mastered / m.total : 0, 'mastered', m.mastered + ' of ' + m.total + ' in view') +
+      ring(m.firstN ? 100 * m.firstOk / m.firstN : 0, 'first try', m.firstOk + ' of ' + m.firstN + ' attempted') +
+      ring(m.total ? 100 * m.seen / m.total : 0, 'covered', m.seen + ' seen, ' + (m.total - m.seen) + ' untouched') +
+      '</div>';
+
+    if (!m.seen) {
+      h += '<p class="sxNote">Answer some questions and this fills in: what you have mastered, what you got right first time, and which lessons are still costing you marks.</p>';
+      return h + '</div>';
+    }
+
+    h += '<div class="sxStatGrid">';
+    h += '<div class="sxStatBox"><h4>Rounds</h4>' + (rounds.length
+      ? '<table class="sxTbl"><tbody>' + rounds.map(function (r, i) {
+          var pct = r.n ? Math.round(100 * r.c / r.n) : 0;
+          return '<tr><td>Round ' + (rounds.length - i) + '</td><td>' + r.c + ' / ' + r.n + '</td><td><b>' + pct + '%</b></td>' +
+            '<td class="sxDim">' + new Date(r.t).toLocaleDateString() + '</td></tr>';
+        }).join('') + '</tbody></table>'
+      : '<p class="sxNote">Finish a pass, then press “Reset answers in view” to close the round and start a fresh one. Each round is listed here.</p>') + '</div>';
+
+    h += '<div class="sxStatBox"><h4>Weak lessons</h4>' + (weak.length
+      ? '<ul class="sxBars">' + weak.map(function (x) {
+          return '<li><span class="sxBarL">' + esc(x.tp) + '</span>' +
+            '<span class="sxBar"><i style="width:' + Math.round(100 * x.pct) + '%"></i></span>' +
+            '<span class="sxBarN">' + x.ok + '/' + x.n + '</span></li>';
+        }).join('') + '</ul>'
+      : '<p class="sxNote">Nothing is lagging — every lesson you have touched is fully mastered.</p>') + '</div>';
+    h += '</div>';
+
+    h += '<div class="sxStatBox"><h4>Persistent mistakes</h4>' +
+      (m.stuck
+        ? '<p class="sxNote">' + m.stuck + ' question' + (m.stuck === 1 ? ' has' : 's have') + ' been missed twice or more. These are the ones worth retesting.</p>' +
+          '<button class="sxBtn s-go" id="sxDrill">Retest these ' + m.stuck + '</button>'
+        : '<p class="sxNote">No question has been missed twice. ' + (m.mastered < m.total ? 'Keep going — ' + (m.total - m.mastered) + ' still to master.' : 'Everything in view is mastered.') + '</p>') +
+      '</div>';
+    return h + '</div>';
   }
   function scoreView() {
     var c = 0, a = 0;
     view.forEach(function (q) { var x = S.ans[q.id]; if (x) { a++; if (x.ok) c++; } });
     $('#sxScore').innerHTML = c + ' / ' + a + ' correct<small>' + a + ' of ' + view.length + ' answered</small>';
-    $('#sxGstat').textContent = a + ' answered · ' + (a ? Math.round(100 * c / a) : 0) + '%';
+    var gs = $('#sxGstat'); if (gs) gs.textContent = a + ' answered · ' + (a ? Math.round(100 * c / a) : 0) + '%';
     $('#sxShuffle').classList.toggle('s-on', !!S.shuffle);
   }
   function renderGrid() {
+    var box = $('#sxHub .sxGridBox'); if (box) box.style.display = S.tab === 'stats' ? 'none' : '';
+    if (S.tab === 'stats') return;
     var g = $('#sxGrid');
     g.innerHTML = view.map(function (q, i) {
       var x = S.ans[q.id];
@@ -476,6 +586,7 @@
     });
   }
   function renderCard() {
+    if (S.tab === 'stats') { $('#sxCard').innerHTML = renderStats(); return; }
     var el = $('#sxCard');
     if (!view.length) { el.innerHTML = '<div class="sxEmpty">No questions match these filters. Tap “All” in a row to widen them.</div>'; return; }
     var q = view[idx], r = q.raw, x = S.ans[q.id], h = S.hint[q.id] || 0;
@@ -541,15 +652,26 @@
   }
   function all() { computeView(); renderFilters(); renderCard(); renderGrid(); scoreView(); save(); }
   function soft() { renderCard(); renderGrid(); scoreView(); save(); }
+  /* Every attempt is folded into a small per-question record:
+     n attempts, w wrong answers, f first attempt correct, l latest correct.
+     Mastery is "latest attempt correct"; first-attempt accuracy is kept
+     separately so retesting cannot flatter the original score. */
+  function record(q, ok) {
+    var h = S.h[q.id] || (S.h[q.id] = { n: 0, w: 0, f: 0, l: 0 });
+    if (!h.n) h.f = ok ? 1 : 0;
+    h.n++; if (!ok) h.w++; h.l = ok ? 1 : 0;
+  }
   function answer(l) {
     var q = view[idx]; if (!q || S.ans[q.id] || q.open || q.letters.indexOf(l) < 0) return;
-    S.ans[q.id] = { p: l, ok: l === q.key }; soft();
+    var ok = l === q.key;
+    S.ans[q.id] = { p: l, ok: ok }; record(q, ok); soft();
   }
   function answerTyped(show) {
     var q = view[idx]; if (!q || S.ans[q.id] || !q.open) return;
     var v = show ? '' : (($('#sxIdIn') || {}).value || '').trim();
     if (!show && !v) return;
-    S.ans[q.id] = { p: v, ok: !show && checkTyped(q, v) }; soft();
+    var ok = !show && checkTyped(q, v);
+    S.ans[q.id] = { p: v, ok: ok }; record(q, ok); soft();
   }
   function go(d) { var n = idx + d; if (n < 0 || n >= view.length) return; idx = n; soft(); $('#sxCard').scrollIntoView({ block: 'nearest' }); }
   function hint() { var q = view[idx]; if (!q || S.ans[q.id]) return; S.hint[q.id] = Math.min(2, (S.hint[q.id] || 0) + 1); soft(); }
@@ -591,7 +713,7 @@
       '<div class="sxHead"><div class="sxHL"><div class="sxTitle" role="heading" aria-level="2">Samplex Hub · ' + esc(subjectName()) + '</div><p id="sxSub">Loading…</p>' + subjectSwitcher() + '</div><div class="sxBand">' + esc(SUBJ) + '</div></div>' +
       '<div class="sxBar"><div class="sxPill" id="sxScore">0 / 0 correct</div><div class="sxBtns">' +
       '<button class="sxBtn" id="sxShuffle">🔀 Shuffle</button><button class="sxBtn" id="sxReset">Reset answers in view</button><button class="sxBtn" id="sxToLessons">Lessons ↓</button></div></div>' +
-      '<div class="sxTabs" role="tablist"><button class="sxTab" role="tab" data-tab="year">📅 By batch</button><button class="sxTab" role="tab" data-tab="type">🧩 By question type</button><button class="sxTab" role="tab" data-tab="exam">📝 By assessment</button><button class="sxTab" role="tab" data-tab="case">🩺 Case analysis</button></div>' +
+      '<div class="sxTabs" role="tablist"><button class="sxTab" role="tab" data-tab="year">📅 By batch</button><button class="sxTab" role="tab" data-tab="type">🧩 By question type</button><button class="sxTab" role="tab" data-tab="exam">📝 By assessment</button><button class="sxTab" role="tab" data-tab="case">🩺 Case analysis</button><button class="sxTab" role="tab" data-tab="stats">📊 Progress</button></div>' +
       '<div class="sxFilters" id="sxFilters"><div class="sxLoad" id="sxLoad" style="margin:0">Loading questions…</div></div>' +
       '<section class="sxCard" id="sxCard" aria-live="polite"></section>' +
       '<section class="sxGridBox"><div class="sxGh"><span>Jump to a question</span><span id="sxGstat"></span></div><div class="sxGrid" id="sxGrid"></div></section>' +
@@ -760,7 +882,17 @@
       case 'sxCountOk': var q = view[idx]; if (q && S.ans[q.id]) { S.ans[q.id].ok = true; soft(); } break;
       case 'sxStarBtn': var qs = view[idx]; if (qs) { if (S.star[qs.id]) delete S.star[qs.id]; else S.star[qs.id] = 1; soft(); } break;
       case 'sxShuffle': S.shuffle = S.shuffle ? 0 : (Date.now() % 100000) + 1; all(); break;
-      case 'sxReset': view.forEach(function (q) { delete S.ans[q.id]; delete S.hint[q.id]; }); all(); break;
+      case 'sxDrill':
+        closeRound();
+        S.tab = 'year';
+        S.f = { as: [], yr: [], sh: [], tp: S.f.tp.slice(), ty: [], src: [], more: ['Missed 2+'] };
+        S.qx = '';
+        view.forEach(function (q) { delete S.ans[q.id]; delete S.hint[q.id]; });
+        D.forEach(function (q) { if (S.h[q.id] && S.h[q.id].w >= 2) { delete S.ans[q.id]; delete S.hint[q.id]; } });
+        idx = 0; all();
+        $('#sxCard').scrollIntoView({ block: 'start' });
+        break;
+      case 'sxReset': closeRound(); view.forEach(function (q) { delete S.ans[q.id]; delete S.hint[q.id]; }); all(); break;
       case 'sxToLessons': var tl = document.getElementById('topicList'); if (tl) tl.scrollIntoView({ block: 'start', behavior: 'smooth' }); break;
     }
   });
