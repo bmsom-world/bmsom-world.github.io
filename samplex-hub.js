@@ -119,7 +119,11 @@
     '.sxHome b{display:block;font-size:17px;font-weight:700}',
     '.sxHome small{display:block;color:rgba(255,255,255,.82);font-size:12.5px;margin-top:2px}',
     '.sxHome .sxGo{margin-left:auto;font-size:19px}',
-    '@media (prefers-reduced-motion:reduce){#sxHub *{transition:none!important;animation:none!important}}'
+    '@media (prefers-reduced-motion:reduce){#sxHub *{transition:none!important;animation:none!important}}',
+    '#sxHub .sxMore{opacity:.78;font-style:italic;font-weight:600}',
+    '#sxHub.sxHubHome{margin-top:18px}',
+    '#sxHub .sxSwap{display:inline-flex;align-items:center;gap:8px;margin-top:10px;font-size:12px;font-weight:700;letter-spacing:.04em;text-transform:uppercase;color:var(--dim)}',
+    '#sxHub .sxSwap select{font:inherit;font-size:13px;text-transform:none;letter-spacing:0;padding:6px 10px;border-radius:4px;border:1px solid var(--line);background:var(--p2);color:var(--ink);max-width:260px}'
   ].join('\n');
   var style = document.createElement('style');
   style.id = 'sxHubStyle';
@@ -168,7 +172,10 @@
   /* Batch years only. Anything that is not a single plausible batch year
      (the academic-year ranges, page numbers and exam dates that some older
      rows still carry) is shown as "Batch unknown" rather than as a year. */
-  var BATCH_MIN = 2005, BATCH_MAX = 2035;
+  /* The newest real cohort is Batch 2029. A wider window let stray years in
+     source pages and IDs (for example "P2030") surface as invented cohorts,
+     so anything past the newest batch now falls through to "Batch unknown". */
+  var BATCH_MIN = 2005, BATCH_MAX = 2029;
   function batchFrom(text) {
     var s = String(text == null ? '' : text);
     var only = s.match(/^\s*B?\s*((?:19|20)\d{2})\s*$/);
@@ -183,6 +190,44 @@
   }
   function yearRank(y) { var m = String(y).match(/\d{4}/); return m ? +m[0] : -1; }
   function shiftOf(q) { var s = String(q.shifting || ''); return s === '1' ? '1st shifting' : s === '2' ? '2nd shifting' : 'Other'; }
+
+  /* Assessment labels arrive in hundreds of spellings of the same few exams
+     ("First Shifting Examination", "1st Shifting Exam", "SHIFTING EXAM 1",
+     "2015 First Shifting Examination Set B Original 120 Q"). The filter row
+     shows one chip per distinct label, so the raw strings make a wall of
+     buttons. examLabel folds them to the handful of real exams; the original
+     string stays on the question and still shows on the card. */
+  var ORD_N = { first: 1, second: 2, third: 3, fourth: 4, fifth: 5, sixth: 6, seventh: 7, eighth: 8, ninth: 9, tenth: 10, eleventh: 11 };
+  var SH_N = { 1: '1st', 2: '2nd', 3: '3rd', 4: '4th' };
+  function examLabel(text) {
+    var s = String(text == null ? '' : text).replace(/\s+/g, ' ').trim();
+    if (!s) return '';
+    var low = s.toLowerCase().replace(/_/g, ' '), m;
+    if (/practical|\bpracs?\b/.test(low)) {
+      m = low.match(/practical exam\w*\s*(\d)|pracs?\s*(\d)/);
+      return 'Practical Exam' + (m ? ' ' + (m[1] || m[2]) : '');
+    }
+    if (/remedial/.test(low)) return 'Remedial Exam';
+    if (/\bfinals?\b/.test(low)) return 'Final Exam';
+    m = low.match(/\bquiz\s*(\d+)/); if (m) return 'Quiz ' + m[1];
+    if (/post[- ]?(lecture )?(quiz|test)/.test(low)) return 'Quiz';
+    m = low.match(/cluster exam\w*\s*(\d+)/) || low.match(/\bce\s*[-_]?\s*(\d+)\b/);
+    if (m && +m[1] >= 1 && +m[1] <= 11) return 'Cluster Exam ' + m[1];
+    m = low.match(/\b(first|second|third|fourth|fifth|sixth|seventh|eighth|ninth|tenth|eleventh)\s+cluster\b/);
+    if (m) return 'Cluster Exam ' + ORD_N[m[1]];
+    m = low.match(/\b(first|second|third|fourth|1st|2nd|3rd|4th)\b[^.]{0,30}?\bshift/);
+    if (!m) m = low.match(/shift\w*\s*(?:exam\w*)?\s*([1-4])\b/);
+    if (m) {
+      var g = m[1], n = ORD_N[g] || { '1st': 1, '2nd': 2, '3rd': 3, '4th': 4, '1': 1, '2': 2, '3': 3, '4': 4 }[g];
+      if (SH_N[n]) return SH_N[n] + ' Shifting Exam';
+    }
+    if (/shifting/.test(low)) return 'Shifting Exam';
+    if (/reviewer|\bsbr\b/.test(low)) return 'Reviewer';
+    if (/quarter|long exam/.test(low)) return 'Long Examination';
+    if (/\bcpc\b/.test(low)) return 'CPC';
+    if (/historical|archiv|unknown|unidentified|unverified|uncertain|original exam|original scan|source exam|comprehensive|recall|fragment|excerpt|department of pathology/.test(low)) return 'Historical / unverified';
+    return s.length > 42 ? s.slice(0, 40).trim() + '…' : s;
+  }
 
   function prep(raw, i) {
     var q = raw;
@@ -211,7 +256,8 @@
       id: String(q.id), raw: q, o: i, ty: ty, open: open, letters: letters, key: key,
       yr: yearOf(q), sh: shiftOf(q), tp: String(q.lessonLabel || q.topic || q.lectureLabel || 'Unsorted').trim(),
       src: SRC[String(q.questionBankCategory || '').toUpperCase()] || 'Other',
-      ex: String(q.assessmentLabel || q.examPeriod || q.examType || '').trim(),
+      exRaw: String(q.assessmentLabel || q.examPeriod || q.examType || '').trim(),
+      ex: examLabel(q.assessmentLabel || q.examPeriod || q.examType),
       as: '',
       hy: !!q.highYield, isCase: CASE_RE.test(String(q.stem || '')),
       fig: figure.filter(function (v, k, a) { return a.indexOf(v) === k; }).slice(0, 2), cut: choiceCut,
@@ -326,19 +372,35 @@
   function posKey() { return S.tab + JSON.stringify(S.f) + '|' + S.qx + '|' + S.shuffle; }
 
   /* ---------- rendering ---------- */
+  /* A filter row shows the busiest chips and hides the tail behind one
+     "+N more" button, so a facet with a long tail stays one line deep. */
+  var CHIP_CAP = 12, chipOpen = {};
   function chipRow(lab, key, order) {
     var counts = {};
     D.forEach(function (q) { if (pass(q, key)) counts[q[key]] = (counts[q[key]] || 0) + 1; });
     var total = 0; Object.keys(counts).forEach(function (k) { total += counts[k]; });
     var sel = S.f[key];
+    var live = order.filter(function (v) { return (counts[v] || 0) > 0 || sel.indexOf(v) >= 0; });
+    var open = !!chipOpen[key];
+    var shown = live, hidden = 0;
+    if (!open && live.length > CHIP_CAP) {
+      var ranked = live.slice().sort(function (a, b) { return (counts[b] || 0) - (counts[a] || 0); }).slice(0, CHIP_CAP);
+      var keep = {};
+      ranked.forEach(function (v) { keep[v] = 1; });
+      sel.forEach(function (v) { keep[v] = 1; });
+      shown = live.filter(function (v) { return keep[v]; });
+      hidden = live.length - shown.length;
+    }
     return '<div class="sxRow"><span class="sxLab">' + lab + '</span><div class="sxChips">' +
       '<button class="sxChip ' + (sel.length ? '' : 's-on') + '" data-k="' + key + '" data-v="">All<b>' + total + '</b></button>' +
-      order.map(function (v) {
+      shown.map(function (v) {
         var n = counts[v] || 0, on = sel.indexOf(v) >= 0;
-        if (!n && !on) return '';
         var txt = key === 'yr' ? String(v).replace(/^Batch /, '') : v;
         return '<button class="sxChip ' + (on ? 's-on' : '') + '" data-k="' + key + '" data-v="' + esc(v) + '">' + esc(txt) + '<b>' + n + '</b></button>';
-      }).join('') + '</div></div>';
+      }).join('') +
+      (hidden ? '<button class="sxChip sxMore" data-more="' + key + '">+' + hidden + ' more</button>' : '') +
+      (open && live.length > CHIP_CAP ? '<button class="sxChip sxMore" data-more="' + key + '">Show fewer</button>' : '') +
+      '</div></div>';
   }
   function moreRow() {
     var opts = ['High-yield ★', 'Starred', 'Unanswered', 'Wrong'];
@@ -420,7 +482,7 @@
     S.pos[posKey()] = q.id;
     var out = q.open ? '' : eliminated(q);
     var html = '<div class="sxTags"><span class="sxTag s-yr">' + esc(q.yr) + '</span><span class="sxTag s-ty">' + esc(q.ty) + '</span><span class="sxTag">' + esc(q.tp) + '</span>' +
-      (q.ex ? '<span class="sxTag">' + esc(q.as) + '</span>' : '') + (q.hy ? '<span class="sxTag s-hy">★ High-yield</span>' : '') +
+      (q.ex ? '<span class="sxTag" title="' + esc(q.exRaw || q.ex) + '">' + esc(q.as) + '</span>' : '') + (q.hy ? '<span class="sxTag s-hy">★ High-yield</span>' : '') +
       '<button class="sxStar ' + (S.star[q.id] ? 's-on' : '') + '" id="sxStarBtn" aria-pressed="' + !!S.star[q.id] + '">' + (S.star[q.id] ? '★ Starred' : '☆ Star') + '</button></div>' +
       '<div class="sxQ"><span class="sxN">' + (idx + 1) + '.</span>' + rich(r.stem) + '</div>' +
       (q.fig.length ? '<div class="sxFig">' + q.fig.map(function (f) { return img(f, 'Question figure'); }).join('') + '</div>' : '');
@@ -494,12 +556,39 @@
 
   /* ---------- page shell ---------- */
   var PREPPED = {};
+  /* Every Year 2 subject the site knows about, for the hub's subject switcher. */
+  function subjectList() {
+    var out = [], seen = {};
+    try {
+      var b = window.bootstrapData && window.bootstrapData.subjects;
+      if (b && b.length) b.forEach(function (x) {
+        var c = String(x.code || '').trim();
+        if (c && !seen[c]) { seen[c] = 1; out.push({ code: c, name: String(x.displayName || c) }); }
+      });
+    } catch (e) {}
+    if (!out.length) {
+      var grid = document.getElementById('homeSubjectGrid');
+      if (grid) Array.prototype.forEach.call(grid.querySelectorAll('.studySubjectCard[data-subject]'), function (t) {
+        var c = String(t.getAttribute('data-subject') || '').trim();
+        if (c && !seen[c]) { seen[c] = 1; out.push({ code: c, name: (t.textContent || c).trim() }); }
+      });
+    }
+    return out;
+  }
+  function subjectSwitcher() {
+    var list = subjectList();
+    if (list.length < 2) return '';
+    return '<label class="sxSwap"><span>Subject</span><select id="sxSubj">' + list.map(function (x) {
+      return '<option value="' + esc(x.code) + '"' + (x.code === SUBJ ? ' selected' : '') + '>' + esc(x.name) + '</option>';
+    }).join('') + '</select></label>';
+  }
+
   function subjectName() { var t = $('#topicListTitle'); return t ? t.textContent.trim() : SUBJ; }
   function shell() {
     var sec = document.createElement('section');
     sec.id = 'sxHub';
     sec.innerHTML =
-      '<div class="sxHead"><div class="sxHL"><div class="sxTitle" role="heading" aria-level="2">Samplex Hub · ' + esc(subjectName()) + '</div><p id="sxSub">Loading…</p></div><div class="sxBand">' + esc(SUBJ) + '</div></div>' +
+      '<div class="sxHead"><div class="sxHL"><div class="sxTitle" role="heading" aria-level="2">Samplex Hub · ' + esc(subjectName()) + '</div><p id="sxSub">Loading…</p>' + subjectSwitcher() + '</div><div class="sxBand">' + esc(SUBJ) + '</div></div>' +
       '<div class="sxBar"><div class="sxPill" id="sxScore">0 / 0 correct</div><div class="sxBtns">' +
       '<button class="sxBtn" id="sxShuffle">🔀 Shuffle</button><button class="sxBtn" id="sxReset">Reset answers in view</button><button class="sxBtn" id="sxToLessons">Lessons ↓</button></div></div>' +
       '<div class="sxTabs" role="tablist"><button class="sxTab" role="tab" data-tab="year">📅 By batch</button><button class="sxTab" role="tab" data-tab="type">🧩 By question type</button><button class="sxTab" role="tab" data-tab="exam">📝 By assessment</button><button class="sxTab" role="tab" data-tab="case">🩺 Case analysis</button></div>' +
@@ -520,17 +609,21 @@
     var head = $('.studyPanelHeader', panel);
     if (head) head.after(sec); else panel.insertBefore(sec, panel.firstChild);
     mounted = { subj: SUBJ, sec: sec };
+    fillHub(SUBJ);
+  }
+  /* Load a subject's pack and render it into the mounted hub. */
+  function fillHub(subj) {
     loading = true;
     /* Let the lesson list paint first; the hub fills itself in a moment. */
     var idle = window.requestIdleCallback || function (f) { return setTimeout(f, 60); };
     new Promise(function (go) { idle(function () { go(); }, { timeout: 600 }); }).then(function () {
-      if (PREPPED[SUBJ]) return PREPPED[SUBJ];
-      return loadSubject(SUBJ, function (n) {
+      if (PREPPED[subj]) return PREPPED[subj];
+      return loadSubject(subj, function (n) {
         var l = $('#sxLoad'); if (l) l.textContent = n ? 'Loading questions… ' + n : 'Loading questions…';
-      }).then(function (rows) { return (PREPPED[SUBJ] = rows.map(prep)); });
+      }).then(function (rows) { return (PREPPED[subj] = rows.map(prep)); });
     }).then(function (prepped) {
       loading = false;
-      if (!mounted || mounted.subj !== SUBJ) return;
+      if (!mounted || mounted.subj !== subj) return;
       D = prepped.slice();
       D.sort(function (a, b) { return yearRank(b.yr) - yearRank(a.yr) || (a.ex < b.ex ? -1 : a.ex > b.ex ? 1 : 0) || (a.id < b.id ? -1 : a.id > b.id ? 1 : 0); });
       D.forEach(function (q, i) { q.o = i; q.as = (q.ex || 'Unlabeled assessment') + (yearRank(q.yr) > 0 ? ' — ' + q.yr : ''); });
@@ -549,9 +642,33 @@
       var f = $('#sxFilters'); if (f) f.innerHTML = '<div class="sxEmpty">Could not load the questions. Please reload the page.</div>';
     });
   }
+  /* Switching subject inside the hub: keep the panel where it is, swap the
+     data. Each subject keeps its own saved answers and filters. */
+  var pinned = '', pinnedPage = '';
+  function switchSubject(code) {
+    code = String(code || '').trim();
+    if (!code || !mounted || code === SUBJ) return;
+    pinned = code;
+    pinnedPage = String(window.currentTopicSubject || '').trim();
+    if (mounted && mounted.home) { try { localStorage.setItem('bmsom-samplex-hub-home', code); } catch (e) {} }
+    SUBJ = code;
+    mounted.subj = code;
+    loadState();
+    var band = $('.sxBand', mounted.sec); if (band) band.textContent = code;
+    var title = $('.sxTitle', mounted.sec);
+    var nice = (subjectList().filter(function (x) { return x.code === code; })[0] || {}).name || code;
+    if (title) title.textContent = 'Samplex Hub · ' + nice;
+    var sub = $('#sxSub', mounted.sec); if (sub) sub.textContent = 'Loading…';
+    $('#sxFilters').innerHTML = '<div class="sxLoad" id="sxLoad" style="margin:0">Loading questions…</div>';
+    $('#sxCard').innerHTML = ''; $('#sxGrid').innerHTML = '';
+    D = []; view = []; idx = 0;
+    fillHub(code);
+  }
+
   function closeHub(silent) {
     if (!mounted) return;
     if (mounted.sec && mounted.sec.parentNode) mounted.sec.remove();
+    if (homeMounted === mounted) homeMounted = null;
     mounted = null; D = []; view = [];
   }
   /* A focus handed over from the home page (for example "Pharma finals"). */
@@ -568,42 +685,65 @@
   /* Keep exactly one hub mounted, matching the subject page that is open. */
   function syncEntry() {
     var panel = $('#topicListStep');
-    if (!panel) { if (mounted) closeHub(true); return; }
+    if (!panel || !panel.offsetParent) {
+      if (mounted && !mounted.home) closeHub(true);
+      return;
+    }
+    if (mounted && mounted.home) { closeHub(true); homeMounted = null; }
     var stale = $('.sxEntry', panel); if (stale) stale.remove();
     var subj = String(window.currentTopicSubject || '').trim();
     if (!subj) { if (mounted) closeHub(true); return; }
+    /* The hub may be showing another subject because the reader picked one in
+       the switcher. Leave that alone until the page itself moves on. */
+    if (mounted && pinned && mounted.subj === pinned && subj === pinnedPage && mounted.sec.isConnected) {
+      var ph = $('.studyPanelHeader', panel);
+      if (ph && ph.nextElementSibling !== mounted.sec) ph.after(mounted.sec);
+      return;
+    }
     if (mounted && mounted.subj === subj && mounted.sec.isConnected) {
       var head = $('.studyPanelHeader', panel);
       if (head && head.nextElementSibling !== mounted.sec) head.after(mounted.sec);
       return;
     }
+    pinned = ''; pinnedPage = '';
     openHub();
   }
-  /* Home page: a Pharmacology finals launcher above the Year 2 subjects. */
+  /* Home page: the full hub, above the Year 2 subjects, with a subject
+     switcher so every Year 2 subject is reachable without leaving home. */
+  var homeMounted = null;
   function syncHome() {
     var grid = document.getElementById('homeSubjectGrid');
-    if (!grid || !grid.offsetParent) return;
-    var card = grid.parentElement.querySelector('.sxHome');
-    if (!grid.querySelector('.studySubjectCard[data-subject="PHARMA"]')) { if (card) card.remove(); return; }
-    if (card) return;
-    card = document.createElement('button');
-    card.type = 'button';
-    card.className = 'sxHome';
-    card.innerHTML = '<span class="sxGlyph" aria-hidden="true">⚗</span><span><b>Pharmacology — Finals Samplex</b>' +
-      '<small>Every past finals question, in the samplex hub</small></span><span class="sxGo" aria-hidden="true">›</span>';
-    card.addEventListener('click', function () {
-      window.__bmsomSamplexFocus = { subject: 'PHARMA', kind: 'exam' };
-      var tile = grid.querySelector('.studySubjectCard[data-subject="PHARMA"]');
-      if (tile) tile.click();
-      setTimeout(function () { syncEntry(); applyPending(); }, 400);
-    });
-    grid.parentElement.insertBefore(card, grid);
+    if (!grid || !grid.offsetParent) {
+      if (homeMounted && homeMounted.sec && !homeMounted.sec.isConnected) homeMounted = null;
+      return;
+    }
+    var legacy = grid.parentElement.querySelector('.sxHome');
+    if (legacy) legacy.remove();
+    if (homeMounted && homeMounted.sec.isConnected) return;
+    if (mounted) return;               /* a subject page owns the hub instead */
+    var list = subjectList();
+    if (!list.length) return;
+    var want = '';
+    try { want = localStorage.getItem('bmsom-samplex-hub-home') || ''; } catch (e) {}
+    if (!list.filter(function (x) { return x.code === want; }).length) {
+      want = (list.filter(function (x) { return x.code === 'PHARMA'; })[0] || list[0]).code;
+    }
+    SUBJ = want;
+    loadState();
+    var sec = shell();
+    sec.classList.add('sxHubHome');
+    grid.parentElement.insertBefore(sec, grid);
+    mounted = { subj: SUBJ, sec: sec, home: true };
+    homeMounted = mounted;
+    fillHub(SUBJ);
   }
+
   document.addEventListener('click', function (e) {
     if (!mounted) return;
     var t = e.target.closest && e.target.closest('#sxHub button');
     if (!t) return;
     if (t.classList.contains('sxTab')) { S.tab = t.dataset.tab; all(); return; }
+    if (t.dataset.more) { chipOpen[t.dataset.more] = !chipOpen[t.dataset.more]; renderFilters(); return; }
     if (t.classList.contains('sxChip')) {
       var k = t.dataset.k, v = t.dataset.v;
       if (!v) S.f[k] = []; else { var a = S.f[k], i = a.indexOf(v); if (i < 0) a.push(v); else a.splice(i, 1); }
@@ -632,6 +772,7 @@
   document.addEventListener('change', function (e) {
     if (!mounted || !e.target) return;
     if (e.target.id === 'sxEx') { S.f.as = e.target.value ? [e.target.value] : []; all(); }
+    if (e.target.id === 'sxSubj') { switchSubject(e.target.value); }
   });
   document.addEventListener('keydown', function (e) {
     if (!mounted || !view.length || e.metaKey || e.ctrlKey || e.altKey) return;
