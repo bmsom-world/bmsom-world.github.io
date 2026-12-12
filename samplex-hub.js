@@ -292,6 +292,12 @@
     s = s.replace(/\.(pdf|docx?|jpe?g|png|xlsx?|csv|txt)$/i, '');
     s = s.replace(/[\s_-]*\b(compressed|compiled copy|copy|final|v\d+ copy)\b\s*$/i, '');
     s = s.replace(/[\s_]+$/, '');
+    /* Book sources arrive with the edition written several ways in the same
+       bank - "16th ed.", "16e", "16th edition" - so they fold to one spelling
+       and the same textbook counts once. */
+    s = s.replace(/,?\s*\b(\d{1,2})(?:st|nd|rd|th)?\s*(?:e|ed|ed\.|edn|edition)\.?\s*$/i, function (m, n) { return ', ' + n + 'th ed.'; });
+    s = s.replace(/\b(1)th ed\.$/, '$1st ed.').replace(/\b(2)th ed\.$/, '$1nd ed.').replace(/\b(3)th ed\.$/, '$1rd ed.');
+    s = s.replace(/\b(2[123])th ed\.$/, function (m, n) { return n.slice(-1) === '1' ? n + 'st ed.' : n.slice(-1) === '2' ? n + 'nd ed.' : n + 'rd ed.'; });
     return s || 'Source not recorded';
   }
 
