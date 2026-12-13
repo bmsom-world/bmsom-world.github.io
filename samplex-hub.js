@@ -364,7 +364,7 @@
     if (q.imageFileId) figure.unshift(q.imageFileId);
     return {
       id: String(q.id), raw: q, o: i, ty: ty, open: open, letters: letters, key: key,
-      yr: yearOf(q), sh: shiftOf(q), tp: String(q.lessonLabel || q.topic || q.lectureLabel || 'Unsorted').trim(),
+      yr: yearOf(q), sh: shiftOf(q), tp: lessonName(q),
       src: SRC[String(q.questionBankCategory || '').toUpperCase()] || 'Other',
       sf: sourceFile(q.sourceTitle || q.sourceFile || q.sourceId),
       exRaw: String(q.assessmentLabel || q.examPeriod || q.examType || '').trim(),
@@ -404,10 +404,45 @@
       } catch (e) { res([]); }
     });
   }
+  /* ---------- lesson names ----------
+     Most questions carry a lessonId but no lessonLabel, so the raw topic string
+     was shown instead and one lesson turned up several times under its different
+     spellings (DMARDS / Anti-Gout / ANTICONVULSANTS next to the catalog lesson).
+     The lesson catalog is the single source of lesson names; the topic is only a
+     fallback for questions no catalog lesson claims. */
+  var LES = {}, lesLoaded = {};
+  function seedLessons(subj) {
+    if (lesLoaded[subj]) return Promise.resolve();
+    var run = bridge();
+    if (!run) { lesLoaded[subj] = 1; return Promise.resolve(); }
+    return new Promise(function (resolve) {
+      var done = false;
+      var fin = function () { if (!done) { done = true; lesLoaded[subj] = 1; resolve(); } };
+      setTimeout(fin, 8000);
+      try {
+        run.withSuccessHandler(function (rows) {
+          (rows || []).forEach(function (l) {
+            var id = String(l && l.id || '').trim(), lb = String(l && l.label || '').trim();
+            if (id && lb) LES[id] = lb;
+          });
+          fin();
+        }).withFailureHandler(fin).getSubjectLessons(subj, token());
+      } catch (e) { fin(); }
+    });
+  }
+  function lessonName(q) {
+    var id = String(q && q.lessonId || '').trim();
+    if (id && LES[id]) return LES[id];
+    var lb = String(q && q.lessonLabel || '').trim();
+    if (lb) return lb;
+    return String(q && (q.topic || q.lectureLabel) || '').trim() || 'Unsorted';
+  }
+
   function loadSubject(subj, onProgress) {
     return openDb().then(function (db) {
       try { if (typeof window.bmsomQCacheSync_ === 'function') window.bmsomQCacheSync_(subj); } catch (e) {}
       var last = -1, same = 0, t0 = Date.now();
+      return seedLessons(subj).then(function () {
       return new Promise(function (resolve) {
         (function poll() {
           countFor(db, subj).then(function (n) {
@@ -420,6 +455,7 @@
             } else setTimeout(poll, 1200);
           });
         })();
+      });
       });
     });
   }
@@ -904,7 +940,7 @@
     html += '<div class="sxHints">';
     if (!x && h < 2) html += '<button class="sxBtn" id="sxHintBtn">💡 Hint ' + (h + 1) + '</button>';
     if (h >= 1) {
-      var where = [r.lessonLabel || r.lectureLabel || r.topic, r.lecturer ? 'Lecturer: ' + r.lecturer : ''].filter(Boolean).join(' · ');
+      var where = [lessonName(r), r.lecturer ? 'Lecturer: ' + r.lecturer : ''].filter(Boolean).join(' · ');
       html += '<div class="sxHint"><b>Hint 1 · Where to look:</b> ' + esc(where || 'This lesson’s trans') + '</div>';
     }
     if (h >= 2) {
