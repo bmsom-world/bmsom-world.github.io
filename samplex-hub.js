@@ -351,11 +351,11 @@
 
   function prep(raw, i) {
     var q = raw;
-    var letters = ['A', 'B', 'C', 'D', 'E'].filter(function (l) { return q.choices && String(q.choices[l] || '').trim(); });
+    var letters = ['A', 'B', 'C', 'D', 'E', 'F', 'G', 'H', 'I', 'J'].filter(function (l) { return q.choices && String(q.choices[l] || '').trim(); });
     var ty = typeOf(q);
     var open = !letters.length;
     var key = String(q.correctAnswer || '').trim();
-    if (!open && !/^[A-E]$/.test(key.toUpperCase())) {
+    if (!open && !/^[A-J]$/.test(key.toUpperCase())) {
       var hit = letters.filter(function (l) { return plain(q.choices[l]).trim().toLowerCase() === key.toLowerCase(); })[0];
       key = hit || key.charAt(0).toUpperCase();
     } else if (!open) key = key.toUpperCase();
@@ -1033,6 +1033,9 @@
     if (c) { var t = c.offsetTop - g.offsetTop; if (t < g.scrollTop || t > g.scrollTop + g.clientHeight - 40) g.scrollTop = t - 80; }
   }
   function img(id, alt) {
+    /* A path or full address (images kept with the site) is used as is;
+       anything else is a Drive file id. */
+    if (/^(\/|https?:)/.test(String(id))) return '<img loading="lazy" decoding="async" alt="' + esc(alt) + '" src="' + esc(id) + '">';
     return '<img loading="lazy" decoding="async" alt="' + esc(alt) + '" src="https://lh3.googleusercontent.com/d/' + encodeURIComponent(id) + '=w1200">';
   }
   function eliminated(q) {
@@ -1113,7 +1116,8 @@
         html += '<div class="sxAns">Answer: ' + esc(q.key) + '. ' + rich(r.choices[q.key] || r.correctAnswerText || '') + '</div>';
       }
       html += '</div>';
-      if (!q.open && plain(r.rationale) && plain(r.rationale).length > 40) html += '<details class="sxXp"><summary>Full rationale</summary>' + rich(r.rationale) + '</details>';
+      var rImgs = (r.rationaleImages || []).filter(Boolean);
+      if (!q.open && plain(r.rationale) && plain(r.rationale).length > 40) html += '<details class="sxXp"><summary>Full rationale</summary>' + rich(r.rationale) + (rImgs.length ? '<div class="sxFig">' + rImgs.map(function (f) { return img(f, 'Rationale figure'); }).join('') + '</div>' : '') + '</details>';
     }
     html += '<div class="sxNav"><button class="sxNb" id="sxPrev" ' + (idx ? '' : 'disabled') + '>← Prev</button><span class="sxCtr">' + (idx + 1) + ' of ' + view.length + '</span><button class="sxNb" id="sxNext" ' + (idx < view.length - 1 ? '' : 'disabled') + '>Next →</button></div>';
     el.innerHTML = html;
@@ -1422,14 +1426,23 @@
     if (e.target.id === 'sxSubj') { switchSubject(e.target.value); }
     if (e.target.id === 'sxSf') { S.f.sf = e.target.value ? [e.target.value] : []; all(); }
   });
+  document.addEventListener('pointerdown', function (e) {
+    if (e.target && e.target.closest && e.target.closest('#sxHub')) window.__bmsomActiveHub = 'sxHub';
+  }, true);
   document.addEventListener('keydown', function (e) {
     if (!mounted || !view.length || e.metaKey || e.ctrlKey || e.altKey) return;
     var tg = e.target && e.target.tagName;
     if (e.target && e.target.id === 'sxIdIn' && e.key === 'Enter') { answerTyped(false); e.preventDefault(); return; }
     if (/INPUT|TEXTAREA|SELECT/.test(tg) || (e.target && e.target.isContentEditable)) return;
     if (!mounted.sec.offsetParent) return;
+    /* Two hubs can share the home page (Year 2 and USMLE): keys act only on
+       the one the reader last touched. */
+    if (window.__bmsomActiveHub && window.__bmsomActiveHub !== 'sxHub') return;
     var k = e.key.toUpperCase();
-    if (/^[A-E]$/.test(k)) { answer(k); e.preventDefault(); }
+    /* Letters answer only when that choice exists, so H still opens a hint
+       on questions with fewer than eight choices. */
+    var cq = view[idx];
+    if (/^[A-J]$/.test(k) && cq && cq.letters.indexOf(k) >= 0) { answer(k); e.preventDefault(); }
     else if (e.key === 'ArrowLeft') { go(-1); e.preventDefault(); }
     else if (e.key === 'ArrowRight') { go(1); e.preventDefault(); }
     else if (k === 'H') hint();
