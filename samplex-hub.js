@@ -464,7 +464,7 @@
   var SUBJ = '', D = [], view = [], idx = 0, S = null, mounted = null, loading = false;
   var TPO = [], YRO = [], EXO = [], SFO = [];
   function blankState() {
-    return { tab: 'year', f: { as: [], yr: [], sh: [], tp: [], ty: [], src: [], sf: [], more: [] }, qx: '', ans: {}, hint: {}, star: {}, pos: {}, shuffle: 0, h: {}, rounds: [] };
+    return { tab: 'year', f: { as: [], yr: [], sh: [], tp: [], ty: [], src: [], sf: [], more: [] }, qx: '', ans: {}, hint: {}, star: {}, pos: {}, shuffle: 0, h: {}, rounds: [], mode: '', modeIds: null };
   }
   function loadState() {
     S = blankState();
@@ -524,7 +524,7 @@
         /* Keep whichever record has seen more attempts, so a reload never
            loses ground and a lesson answer is never overwritten by a stale
            local copy. */
-        if (!cur || r.n >= cur.n) { S.h[id] = { n: r.n, w: r.w, f: r.f, l: r.l }; n++; }
+        if (!cur || r.n >= cur.n) { S.h[id] = { n: r.n, w: r.w, f: r.f, l: r.l, at: Date.parse(r.at) || (cur && cur.at) || 0 }; n++; }
       });
       replayOutbox(subj);
       if (n) { save(); if (S.tab === 'stats') renderStats(); renderGrid(); scoreView(); }
@@ -539,6 +539,7 @@
       var h = S.h[a.questionId] || (S.h[a.questionId] = { n: 0, w: 0, f: 0, l: 0 });
       if (!h.n) h.f = a.ok ? 1 : 0;
       h.n++; if (!a.ok) h.w++; h.l = a.ok ? 1 : 0;
+      h.at = Math.max(h.at || 0, Date.parse(a.answeredAt) || 0);
     });
   }
 
@@ -674,6 +675,7 @@
 
   function pass(q, skip) {
     var f = S.f;
+    if (S.mode && S.modeIds && !S.modeIds[q.id]) return false;
     if (S.tab === 'case' && !q.isCase) return false;
     if (skip !== 'as' && f.as.length && f.as.indexOf(q.as) < 0) return false;
     if (skip !== 'yr' && f.yr.length && f.yr.indexOf(q.yr) < 0) return false;
@@ -715,7 +717,7 @@
     for (var i = 0; i < view.length; i++) if (view[i].id === p) { at = i; break; }
     idx = Math.min(Math.max(0, at), Math.max(0, view.length - 1));
   }
-  function posKey() { return S.tab + JSON.stringify(S.f) + '|' + S.qx + '|' + S.shuffle; }
+  function posKey() { return S.tab + JSON.stringify(S.f) + '|' + S.qx + '|' + S.shuffle + '|' + (S.mode || ''); }
 
   /* ---------- rendering ---------- */
   /* A filter row shows the busiest chips and hides the tail behind one
@@ -944,6 +946,57 @@
     $('#sxScore').innerHTML = c + ' / ' + a + ' correct<small>' + a + ' of ' + view.length + ' answered</small>';
     var gs = $('#sxGstat'); if (gs) gs.textContent = a + ' answered · ' + (a ? Math.round(100 * c / a) : 0) + '%';
     $('#sxShuffle').classList.toggle('s-on', !!S.shuffle);
+    [['sxMistakes', 'mistakes'], ['sxUnfinished', 'unfinished'], ['sxDues', 'dues']].forEach(function (b) {
+      var el = $('#' + b[0]); if (el) el.classList.toggle('s-on', S.mode === b[1]);
+    });
+    var du = $('#sxDues'); if (du) du.textContent = '📆 Dues (' + dueCount() + ')';
+    if (S.mode) $('#sxScore').innerHTML += '<small>' + MODE_NAME[S.mode] + ' · <button type="button" id="sxExitMode" style="background:none;border:0;padding:0;color:inherit;text-decoration:underline;cursor:pointer;font:inherit">show all</button></small>';
+  }
+  var MODE_NAME = { mistakes: 'Mistakes only', unfinished: 'Unfinished only', dues: 'Dues' };
+  /* Spaced review: a question answered wrong is due again a day later; one
+     answered right waits 2, 4, 8, 16, then 32 days as correct answers add up. */
+  function isDue(h) {
+    if (!h || !h.n) return false;
+    var days = h.l ? Math.pow(2, Math.min(5, Math.max(1, h.n - h.w))) : 1;
+    return Date.now() >= (h.at || 0) + days * 86400000;
+  }
+  function dueCount() { var n = 0; D.forEach(function (q) { if (isDue(S.h[q.id])) n++; }); return n; }
+  function modeIds(m) {
+    var ids = {}, n = 0, keep = S.mode; S.mode = '';
+    D.forEach(function (q) {
+      if (!pass(q)) return;
+      var h = S.h[q.id];
+      var hit = m === 'mistakes' ? !!(S.ans[q.id] ? !S.ans[q.id].ok : (h && h.n && !h.l))
+        : m === 'unfinished' ? !S.ans[q.id]
+        : isDue(h);
+      if (hit) { ids[q.id] = 1; n++; }
+    });
+    S.mode = keep;
+    return n ? ids : null;
+  }
+  /* Mistakes and Dues reopen their questions so they can be answered again;
+     Unfinished keeps the answers already given in this round. */
+  function startMode(m) {
+    if (S.mode === m) { exitMode(); return; }
+    var ids = modeIds(m);
+    if (!ids) { flashSub(m === 'mistakes' ? 'No mistakes in this view yet.' : m === 'unfinished' ? 'Everything in this view is answered. Press New round to go again.' : 'Nothing is due for review right now.'); return; }
+    closeRound();
+    if (m !== 'unfinished') Object.keys(ids).forEach(function (id) { delete S.ans[id]; delete S.hint[id]; });
+    S.mode = m; S.modeIds = ids; idx = 0; all();
+    $('#sxCard').scrollIntoView({ block: 'start' });
+  }
+  function exitMode() { S.mode = ''; S.modeIds = null; all(); }
+  function newRound() {
+    closeRound();
+    S.mode = ''; S.modeIds = null; computeView();
+    view.forEach(function (q) { delete S.ans[q.id]; delete S.hint[q.id]; });
+    S.shuffle = (Date.now() % 100000) + 1; idx = 0; all();
+    $('#sxCard').scrollIntoView({ block: 'start' });
+  }
+  function flashSub(msg) {
+    var el = $('#sxScore'); if (!el) return;
+    var keep = el.innerHTML; el.innerHTML = '<small>' + esc(msg) + '</small>';
+    setTimeout(function () { scoreView(); }, 2600);
   }
   function renderGrid() {
     var hide = S.tab === 'stats' || S.tab === 'trend';
@@ -1057,6 +1110,7 @@
     var h = S.h[q.id] || (S.h[q.id] = { n: 0, w: 0, f: 0, l: 0 });
     if (!h.n) h.f = ok ? 1 : 0;
     h.n++; if (!ok) h.w++; h.l = ok ? 1 : 0;
+    h.at = Date.now();
   }
   function answer(l) {
     var q = view[idx]; if (!q || S.ans[q.id] || q.open || q.letters.indexOf(l) < 0) return;
@@ -1119,6 +1173,10 @@
     sec.innerHTML =
       '<div class="sxHead"><div class="sxHL"><div class="sxTitle" role="heading" aria-level="2">Samplex Hub · ' + esc(subjectName()) + '</div><p id="sxSub">Loading…</p>' + subjectSwitcher() + '</div><div class="sxBand">' + esc(SUBJ) + '</div></div>' +
       '<div class="sxBar"><div class="sxPill" id="sxScore">0 / 0 correct</div><div class="sxBtns">' +
+      '<button class="sxBtn" id="sxNewRound" title="Clear the answers in this view and start a fresh shuffled round">🆕 New round</button>' +
+      '<button class="sxBtn" id="sxMistakes" title="Only questions whose latest attempt was wrong, here or in a lesson samplex">❌ Mistakes only</button>' +
+      '<button class="sxBtn" id="sxUnfinished" title="Only questions in this view you have not answered in this round">⏳ Unfinished only</button>' +
+      '<button class="sxBtn" id="sxDues" title="Questions due for spaced review">📆 Dues</button>' +
       '<button class="sxBtn" id="sxShuffle">🔀 Shuffle</button><button class="sxBtn" id="sxReset">Reset answers in view</button><button class="sxBtn" id="sxToLessons">Lessons ↓</button></div></div>' +
       '<div class="sxTabs" role="tablist"><button class="sxTab" role="tab" data-tab="year">📅 By batch</button><button class="sxTab" role="tab" data-tab="type">🧩 By question type</button><button class="sxTab" role="tab" data-tab="exam">📝 By assessment</button><button class="sxTab" role="tab" data-tab="case">🩺 Case analysis</button><button class="sxTab" role="tab" data-tab="trend">📈 Exam trends</button><button class="sxTab" role="tab" data-tab="stats">📊 Progress</button></div>' +
       '<div class="sxFilters" id="sxFilters"><div class="sxLoad" id="sxLoad" style="margin:0">Loading questions…</div></div>' +
@@ -1309,6 +1367,11 @@
       case 'sxCountOk': var q = view[idx]; if (q && S.ans[q.id]) { S.ans[q.id].ok = true; soft(); } break;
       case 'sxStarBtn': var qs = view[idx]; if (qs) { if (S.star[qs.id]) delete S.star[qs.id]; else S.star[qs.id] = 1; soft(); } break;
       case 'sxShuffle': S.shuffle = S.shuffle ? 0 : (Date.now() % 100000) + 1; all(); break;
+      case 'sxNewRound': newRound(); break;
+      case 'sxMistakes': startMode('mistakes'); break;
+      case 'sxUnfinished': startMode('unfinished'); break;
+      case 'sxDues': startMode('dues'); break;
+      case 'sxExitMode': exitMode(); break;
       case '__none__': break;
       case 'sxDrill':
         closeRound();
