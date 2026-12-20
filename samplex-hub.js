@@ -262,7 +262,17 @@
     return n ? 'Batch ' + n : 'Batch unknown';
   }
   function yearRank(y) { var m = String(y).match(/\d{4}/); return m ? +m[0] : -1; }
-  function shiftOf(q) { var s = String(q.shifting || ''); return s === '1' ? '1st shifting' : s === '2' ? '2nd shifting' : 'Other'; }
+  /* A question belongs to the shift of its lesson, as set in the subject's
+     lesson catalog, not the shift of the exam it was taken from: finals and
+     compiled exams re-ask earlier lessons, and tagging those by the exam put
+     1st-shifting lessons under 2nd shifting. The exam's shift is only the
+     fallback for a question no catalog lesson claims. */
+  function ordShift(n) { n = parseInt(n, 10); return n === 1 ? '1st shifting' : n === 2 ? '2nd shifting' : n === 3 ? '3rd shifting' : n > 3 ? n + 'th shifting' : ''; }
+  function shiftOf(q) {
+    var id = lessonIdOf(q);
+    var byLesson = id && LESSH[id] ? ordShift(LESSH[id]) : '';
+    return byLesson || ordShift(q.shifting) || 'Other';
+  }
 
   /* Assessment labels arrive in hundreds of spellings of the same few exams
      ("First Shifting Examination", "1st Shifting Exam", "SHIFTING EXAM 1",
@@ -410,7 +420,8 @@
      spellings (DMARDS / Anti-Gout / ANTICONVULSANTS next to the catalog lesson).
      The lesson catalog is the single source of lesson names; the topic is only a
      fallback for questions no catalog lesson claims. */
-  var LES = {}, lesLoaded = {};
+  var LES = {}, LESSH = {}, LESAL = {}, lesLoaded = {};
+  function alKey(v) { return String(v || '').toLowerCase().replace(/[^a-z0-9]+/g, ' ').trim(); }
   function seedLessons(subj) {
     if (lesLoaded[subj]) return Promise.resolve();
     var run = bridge();
@@ -424,15 +435,26 @@
           (rows || []).forEach(function (l) {
             var id = String(l && l.id || '').trim(), lb = String(l && l.label || '').trim();
             if (id && lb) LES[id] = lb;
+            if (id && l.shifting) LESSH[id] = l.shifting;
+            if (id) [lb].concat(l.aliases || []).forEach(function (a) { var k = alKey(a); if (k && !LESAL[k]) LESAL[k] = id; });
           });
           fin();
         }).withFailureHandler(fin).getSubjectLessons(subj, token());
       } catch (e) { fin(); }
     });
   }
-  function lessonName(q) {
+  /* The catalog lesson a question belongs to: its lessonId, or else a catalog
+     lesson whose name or alias matches its lesson label, topic or lecture. */
+  function lessonIdOf(q) {
     var id = String(q && q.lessonId || '').trim();
-    if (id && LES[id]) return LES[id];
+    if (id && LES[id]) return id;
+    var c = [q && q.lessonLabel, q && q.topic, q && q.lectureLabel];
+    for (var i = 0; i < c.length; i++) { var k = alKey(c[i]); if (k && LESAL[k]) return LESAL[k]; }
+    return '';
+  }
+  function lessonName(q) {
+    var id = lessonIdOf(q);
+    if (id) return LES[id];
     var lb = String(q && q.lessonLabel || '').trim();
     if (lb) return lb;
     return String(q && (q.topic || q.lectureLabel) || '').trim() || 'Unsorted';
@@ -462,7 +484,7 @@
 
   /* ---------- state ---------- */
   var SUBJ = '', D = [], view = [], idx = 0, S = null, mounted = null, loading = false;
-  var TPO = [], YRO = [], EXO = [], SFO = [];
+  var TPO = [], YRO = [], EXO = [], SFO = [], SHO = ['1st shifting', '2nd shifting', 'Other'];
   function blankState() {
     return { tab: 'year', f: { as: [], yr: [], sh: [], tp: [], ty: [], src: [], sf: [], more: [] }, qx: '', ans: {}, hint: {}, star: {}, pos: {}, shuffle: 0, h: {}, rounds: [], mode: '', modeIds: null };
   }
@@ -786,7 +808,7 @@
   }
   function renderFilters() {
     var rows = {
-      as: chipRow('Exam', 'as', EXO), yr: chipRow('Batch', 'yr', YRO), sh: chipRow('Shift', 'sh', ['1st shifting', '2nd shifting', 'Other']),
+      as: chipRow('Exam', 'as', EXO), yr: chipRow('Batch', 'yr', YRO), sh: chipRow('Shift', 'sh', SHO),
       tp: chipRow('Lesson', 'tp', TPO), ty: chipRow('Type', 'ty', TYPE_ORDER),
       src: chipRow('Source', 'src', ['Original samplex', 'Modified samplex', 'Authentic exam archive', 'Other']),
       sf: chipRow('Source file', 'sf', SFO)
@@ -794,7 +816,7 @@
     var order = S.tab === 'type' ? ['ty', 'yr', 'sh', 'tp', 'sf', 'src'] : S.tab === 'case' ? ['yr', 'sh', 'tp', 'sf', 'src'] : S.tab === 'exam' ? ['yr', 'as', 'sh', 'ty', 'sf', 'src'] : ['yr', 'sh', 'tp', 'ty', 'sf', 'src'];
     var focused = document.activeElement && document.activeElement.id;
     if (S.tab === 'stats') $('#sxFilters').innerHTML = chipRow('Lesson', 'tp', TPO) + chipRow('Batch', 'yr', YRO);
-    else if (S.tab === 'trend') $('#sxFilters').innerHTML = chipRow('Batch', 'yr', YRO) + chipRow('Shift', 'sh', ['1st shifting', '2nd shifting', 'Other']) + chipRow('Exam', 'as', EXO) + chipRow('Source file', 'sf', SFO) + searchRow();
+    else if (S.tab === 'trend') $('#sxFilters').innerHTML = chipRow('Batch', 'yr', YRO) + chipRow('Shift', 'sh', SHO) + chipRow('Exam', 'as', EXO) + chipRow('Source file', 'sf', SFO) + searchRow();
     else $('#sxFilters').innerHTML = order.map(function (k) { return rows[k]; }).join('') + moreRow() + searchRow();
     Array.prototype.forEach.call(document.querySelectorAll('#sxHub .sxTab'), function (t) { t.setAttribute('aria-selected', String(t.dataset.tab === S.tab)); });
     if (focused === 'sxQx') { var i = $('#sxQx'); i.focus(); i.setSelectionRange(i.value.length, i.value.length); }
@@ -1214,7 +1236,9 @@
       D = prepped.slice();
       D.sort(function (a, b) { return yearRank(b.yr) - yearRank(a.yr) || (a.ex < b.ex ? -1 : a.ex > b.ex ? 1 : 0) || (a.id < b.id ? -1 : a.id > b.id ? 1 : 0); });
       D.forEach(function (q, i) { q.o = i; q.as = (q.ex || 'Unlabeled assessment') + (yearRank(q.yr) > 0 ? ' — ' + q.yr : ''); });
-      var tc = {}, yc = {}, ec = {}, ey = {}, fc = {};
+      var tc = {}, yc = {}, ec = {}, ey = {}, fc = {}, shc = {};
+      D.forEach(function (q) { shc[q.sh] = 1; });
+      SHO = Object.keys(shc).sort(function (a, b) { return (a === 'Other') - (b === 'Other') || parseInt(a, 10) - parseInt(b, 10); });
       D.forEach(function (q) { tc[q.tp] = (tc[q.tp] || 0) + 1; yc[q.yr] = 1; ec[q.as] = (ec[q.as] || 0) + 1; ey[q.as] = yearRank(q.yr); fc[q.sf] = (fc[q.sf] || 0) + 1; });
       TPO = Object.keys(tc).sort(function (a, b) { var na = parseInt(a, 10), nb = parseInt(b, 10); return (isNaN(na) ? 999 : na) - (isNaN(nb) ? 999 : nb) || tc[b] - tc[a] || (a < b ? -1 : 1); });
       YRO = Object.keys(yc).sort(function (a, b) { return yearRank(b) - yearRank(a) || (a < b ? -1 : 1); });
