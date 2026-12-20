@@ -561,40 +561,115 @@
     flushSoon();
   }
 
-  var flushT = 0;
-  function flushSoon() { clearTimeout(flushT); flushT = setTimeout(flush, 4000); }
+  /* Same batch size for normal sends and unload beacons: a commit id is taken
+     from the first attempt, so both must carry the same attempts under it. */
+  var BATCH = 150;
+  var flushT = 0, retryMs = 0;
+  function flushSoon(ms) {
+    clearTimeout(flushT);
+    flushT = setTimeout(flush, ms == null ? 4000 : ms);
+  }
 
-  /* One commit id per batch: if the reply is lost and the batch is retried,
-     the server recognizes the id and records nothing a second time. */
-  function flush(sync) {
-    if (sending || !SUBJ) return;
-    var list = outbox(SUBJ); if (!list.length) return;
-    var run = bridge(); if (!run) return;
-    var batch = list.slice(0, 500);
+  /* Every subject with attempts still waiting, current subject first, so an
+     answer given in Pharma still goes out after you switch to Patho. */
+  function pendingSubjects() {
+    var out = [];
+    try {
+      for (var i = 0; i < localStorage.length; i++) {
+        var k = localStorage.key(i);
+        if (k && k.indexOf(OUT_KEY) === 0 && outbox(k.slice(OUT_KEY.length)).length) out.push(k.slice(OUT_KEY.length));
+      }
+    } catch (e) {}
+    out.sort(function (a, b) { return (b === SUBJ) - (a === SUBJ); });
+    return out;
+  }
+
+  function payload(subj, batch) {
     var stamp = String(batch[0].cid || (Date.now() + '-x'));
     /* The server's id pattern allows letters, digits and hyphens only. */
-    var sid = 'HUB-' + String(SUBJ).replace(/[^A-Za-z0-9]/g, '') + '-' + stamp;
-    sending = true;
-    run.withSuccessHandler(function () {
-      sending = false;
-      setOutbox(SUBJ, outbox(SUBJ).slice(batch.length));
-      if (outbox(SUBJ).length) flushSoon();
-    }).withFailureHandler(function () {
-      /* Keep the attempts; they go out on the next answer, round close or visit. */
-      sending = false;
-    }).commitSamplexHubRound({
-      subject: SUBJ, sessionId: sid, clientCommitId: 'HUB-' + stamp,
+    return {
+      subject: subj,
+      sessionId: 'HUB-' + String(subj).replace(/[^A-Za-z0-9]/g, '') + '-' + stamp,
+      clientCommitId: 'HUB-' + stamp,
       attempts: batch.map(function (a) {
         return { questionId: a.questionId, targetId: a.targetId, selected: a.selected,
                  responseTimeSec: a.responseTimeSec, answeredAt: a.answeredAt };
       }),
       authToken: token()
+    };
+  }
+
+  /* One commit id per batch: if the reply is lost and the batch is retried,
+     the server recognizes the id and records nothing a second time.
+
+     The server shares one save lock with lesson samplex saves and answers
+     BMSOM_BUSY while another save holds it. That is normal, so a failed send
+     is retried on a timer (5s, 10s, 20s ... up to 60s) instead of waiting for
+     the next answer; before this, the last answers of a session could sit in
+     the outbox until the student happened to answer again. */
+  function flush() {
+    if (sending) return;
+    var subj = pendingSubjects()[0]; if (!subj) { retryMs = 0; showPending(); return; }
+    var run = bridge();
+    if (!run) { flushSoon(3000); return; } /* not signed in yet: look again shortly */
+    var batch = outbox(subj).slice(0, BATCH);
+    sending = true; showPending();
+    run.withSuccessHandler(function () {
+      sending = false; retryMs = 0;
+      /* Drop exactly the attempts that were sent, by id, from the subject they
+         were sent for, even if the student switched subjects meanwhile. */
+      var sent = {}; batch.forEach(function (a) { sent[a.cid] = 1; });
+      setOutbox(subj, outbox(subj).filter(function (a) { return !sent[a.cid]; }));
+      showPending();
+      if (pendingSubjects().length) flushSoon(500);
+    }).withFailureHandler(function (err) {
+      sending = false;
+      retryMs = Math.min(60000, retryMs ? retryMs * 2 : 5000);
+      try { console.warn('[samplex hub] save not accepted yet, retrying in ' + retryMs / 1000 + 's:', err && err.message || err); } catch (e) {}
+      showPending();
+      flushSoon(retryMs);
+    }).commitSamplexHubRound(payload(subj, batch));
+  }
+
+  /* Small "n answers saving" note in the hub, so unsent answers are visible
+     instead of silently waiting. */
+  function showPending() {
+    var n = 0; pendingSubjects().forEach(function (s) { n += outbox(s).length; });
+    var el = document.getElementById('sxSavePending');
+    if (!n) { if (el) el.remove(); return; }
+    if (!el) {
+      el = document.createElement('div'); el.id = 'sxSavePending';
+      el.style.cssText = 'position:fixed;right:14px;bottom:58px;z-index:9999;padding:6px 12px;border-radius:999px;font:600 12px/1.4 system-ui,sans-serif;background:#2a2340;color:#ffd479;border:1px solid #6b5a2a;cursor:pointer;box-shadow:0 2px 10px rgba(0,0,0,.4)';
+      el.title = 'Tap to retry now';
+      el.onclick = function () { retryMs = 0; flush(); };
+      document.body.appendChild(el);
+    }
+    el.textContent = (sending ? 'Saving ' : 'Waiting to save ') + n + ' samplex answer' + (n === 1 ? '' : 's') + '…';
+  }
+
+  /* Last chance before the tab goes away: a normal request is cancelled when
+     the page unloads, so send with sendBeacon, which the browser finishes on
+     its own. The commit id makes a later duplicate send harmless, and the
+     attempts stay in the outbox until a normal send confirms them. */
+  function beaconAll() {
+    if (!navigator.sendBeacon || !token()) return;
+    pendingSubjects().forEach(function (subj) {
+      var batch = outbox(subj).slice(0, BATCH);
+      if (!batch.length) return;
+      try {
+        navigator.sendBeacon(BEACON_URL(), new Blob([JSON.stringify({ fn: 'commitSamplexHubRound', args: [payload(subj, batch)] })], { type: 'text/plain;charset=utf-8' }));
+      } catch (e) {}
     });
   }
-  /* Last chance to send before the tab goes away. */
+  function BEACON_URL() {
+    return 'https://script.google.com/macros/s/AKfycbz-Rp0KBD6_Pzlzb15eC4aLGBt0NrO6WNQOUd4HfNXKcuV8qBKFBe_oFEVMFnv5mvXV/exec';
+  }
   try {
-    window.addEventListener('visibilitychange', function () { if (document.hidden) flush(); });
-    window.addEventListener('pagehide', function () { flush(); });
+    window.addEventListener('visibilitychange', function () { if (document.hidden) { flush(); } else { retryMs = 0; flushSoon(500); } });
+    window.addEventListener('pagehide', beaconAll);
+    window.addEventListener('online', function () { retryMs = 0; flushSoon(500); });
+    /* Answers left over from an earlier visit go out as soon as the page is up. */
+    setTimeout(function () { flushSoon(0); }, 2000);
   } catch (e) {}
 
   function pass(q, skip) {
