@@ -1117,7 +1117,7 @@
       }
       html += '</div>';
       var rImgs = (r.rationaleImages || []).filter(Boolean);
-      if (!q.open && plain(r.rationale) && plain(r.rationale).length > 40) html += '<details class="sxXp"><summary>Full rationale</summary>' + rich(r.rationale) + (rImgs.length ? '<div class="sxFig">' + rImgs.map(function (f) { return img(f, 'Rationale figure'); }).join('') + '</div>' : '') + '</details>';
+      if (!q.open && plain(r.rationale)) html += '<section class="sxXp" aria-label="Full rationale"><div class="s-h"><strong>Full rationale</strong></div>' + rich(r.rationale) + (rImgs.length && plain(r.rationale).length > 40 ? '<div class="sxFig">' + rImgs.map(function (f) { return img(f, 'Rationale figure'); }).join('') + '</div>' : '') + '</section>';
     }
     html += '<div class="sxNav"><button class="sxNb" id="sxPrev" ' + (idx ? '' : 'disabled') + '>← Prev</button><span class="sxCtr">' + (idx + 1) + ' of ' + view.length + '</span><button class="sxNb" id="sxNext" ' + (idx < view.length - 1 ? '' : 'disabled') + '>Next →</button></div>';
     el.innerHTML = html;

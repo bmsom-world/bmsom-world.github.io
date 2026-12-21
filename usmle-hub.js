@@ -1170,7 +1170,7 @@
       }
       html += '</div>';
       var rImgs = (r.rationaleImages || []).filter(Boolean);
-      if (!q.open && plain(r.rationale) && plain(r.rationale).length > 40) html += '<details class="usXp"><summary>Full rationale</summary>' + rich(r.rationale) + (rImgs.length ? '<div class="usFig">' + rImgs.map(function (f) { return img(f, 'Rationale figure'); }).join('') + '</div>' : '') + '</details>';
+      if (!q.open && plain(r.rationale)) html += '<section class="usXp" aria-label="Full rationale"><div class="s-h"><strong>Full rationale</strong></div>' + rich(r.rationale) + (rImgs.length && plain(r.rationale).length > 40 ? '<div class="usFig">' + rImgs.map(function (f) { return img(f, 'Rationale figure'); }).join('') + '</div>' : '') + '</section>';
     }
     html += '<div class="usNav"><button class="usNb" id="usPrev" ' + (idx ? '' : 'disabled') + '>← Prev</button><span class="usCtr">' + (idx + 1) + ' of ' + view.length + '</span><button class="usNb" id="usNext" ' + (idx < view.length - 1 ? '' : 'disabled') + '>Next →</button></div>';
     el.innerHTML = html;
