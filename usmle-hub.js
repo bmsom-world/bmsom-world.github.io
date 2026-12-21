@@ -85,6 +85,7 @@
     '#usHub .usQ .usN{font-weight:900;color:var(--blue);margin-right:8px}',
     '#usHub .usFig{margin:6px 0 13px}#usHub .usFig img,#usHub .usCut img{max-width:100%;height:auto;border-radius:4px;border:1px solid var(--line);background:#fff;display:block;margin-left:auto;margin-right:auto}',
     '#usHub .usOpts{display:block}',
+    '#usHub .usChoiceTable{overflow-x:auto;max-width:100%;margin:8px 0}#usHub .usChoiceTable table{border-collapse:collapse;width:100%;text-align:left}#usHub .usChoiceTable th,#usHub .usChoiceTable td{padding:6px;border:1px solid var(--line2);overflow-wrap:anywhere}#usHub .usChoiceTable tbody tr.s-ok{background:var(--okg)}#usHub .usChoiceTable tbody tr.s-bad{background:var(--badg)}#usHub .usChoiceTable tbody tr.s-out{opacity:.45;text-decoration:line-through}#usHub .usChoiceTable [scope=row]{width:1%}#usHub .usChoiceTable .usOpt{padding:4px}',
     '#usHub .usBlock{margin-bottom:8px}',
     '#usHub .usOpt{display:flex !important;gap:12px;align-items:center;text-align:left;border:1px solid var(--line2);background:var(--p);border-radius:2px;padding:11px 13px;min-height:44px;width:100%;font:700 16px/1.4 Arial,Helvetica,sans-serif;color:var(--ink)}',
     '#usHub .usOpt:hover:not(:disabled){background:var(--soft);border-color:var(--blue)}',
@@ -596,6 +597,24 @@
         .replace(/\bcatherization\b/g, 'catheterization')
         .replace(/\baccesse d\b/g, 'accessed');
     }
+
+    function approvedChoiceTable(r, id, choices, key) {
+      if(id!=='USMLE-SBR-0040'||r.Source_File!=='Renal Patho Block 1.pdf'||typeof r.Source_Page!=='string'||!/^pp\. 161–167 · Item 26 ·/.test(r.Source_Page))return null;
+      const order=Object.keys(choices), head=r.Choice_Table_Headers_JSON, data=r.Choice_Table_Rows_JSON;
+      if(order.join('')!=='ABCDEF'||!order.includes(key)||typeof head!=='string'||typeof data!=='string'||head.length>400||data.length>1000)return null;
+      const revision=JSON.stringify([id,r.Source_File,r.Source_Page,head,data,order.map(l=>choices[l])]);
+      let n=2166136261;
+      for(let i=0;i<revision.length;i++)n=Math.imul(n^revision.charCodeAt(i),16777619);
+      // Drift detection only; this is not a security or authorization boundary and includes no key.
+      if((n>>>0).toString(16)!=='19f6c33a')return null;
+      try{
+        const headings=JSON.parse(head), rows=JSON.parse(data);
+        const safe=v=>typeof v==='string'&&v.length>0&&v.length<=120&&v===v.trim()&&!/[\r\n|<>]/.test(v);
+        if(!Array.isArray(headings)||headings.length!==4||!headings.every(safe)||new Set(headings).size!==4||
+           !Array.isArray(rows)||rows.length!==6||!rows.every((cells,i)=>Array.isArray(cells)&&cells.length===4&&cells.every(safe)&&cells.join(' | ')===choices[order[i]]))return null;
+        return {headings,rows};
+      }catch(_){return null;}
+    }
     function toQ(r) {
       var id = String(r.Question_ID || '').trim(), femoral = id === 'USMLE-SBR-0659';
       var L = 'ABCDEFGHIJ'.split(''), choices = {}, cr = {}, authored = {};
@@ -617,6 +636,7 @@
       return {
         id: id, stem: usOcrStudyText(r.Question, femoral, 'stem'), choices: choices, correctAnswer: key,
         choiceRationales: cr, authoredChoiceRationale: authored,
+        choiceTable: approvedChoiceTable(r, id, choices, key),
         rationale: usOcrStudyText(String(r.Rationale || ''), femoral, 'rationale') + (edu ? '\n\n**Educational objective:** ' + edu : ''),
         referenceImages: list(r.Question_Images).map(function (f) { return { fileId: f, imageType: 'QUESTION_FIGURE' }; }),
         rationaleImages: list(r.Rationale_Images),
@@ -1465,7 +1485,8 @@
       if (!x) html += '<div class="usIdRow"><input class="usIdIn" id="usIdIn" placeholder="Type your answer" autocomplete="off"><button class="usNb" id="usIdGo">Check</button><button class="usBtn" id="usIdShow">Show answer</button></div>';
     } else {
       /* Each choice carries its own rationale directly underneath once answered. */
-      html += '<div class="usOpts">' + q.letters.map(function (l) {
+      var choiceTable=r.choiceTable;
+      html += (choiceTable ? '<div class="usChoiceTable" tabindex="0" role="region" aria-label="Answer choices"><table><thead><tr><th scope="col">Choice</th>'+choiceTable.headings.map(function(v){return '<th scope="col">'+esc(v)+'</th>';}).join('')+'</tr></thead><tbody>' : '<div class="usOpts">') + q.letters.map(function (l,i) {
         var cl = '', bl = '';
         if (x) { cl = l === q.key ? 's-ok' : (l === x.p ? 's-bad' : 's-dim'); bl = l === q.key ? 's-key' : (l === x.p ? 's-pick' : ''); }
         else if (h >= 2 && l === out) cl = 's-out';
@@ -1477,10 +1498,15 @@
               (q.cut[l] ? '<div class="usCut">' + img(q.cut[l], 'Reference for choice ' + l) + '</div>' : '') + originalVisual + '</div>';
           }
         }
+        if(choiceTable){
+          var cells=choiceTable.rows[l.charCodeAt(0)-65], label='Choice '+l+', '+cells.map(function(v,j){return choiceTable.headings[j]+': '+v;}).join('; ');
+          return '<tr class="'+cl+'"><th scope="row"><button class="usOpt '+cl+'" data-l="'+l+'" '+(x?'disabled':'')+' aria-label="'+esc(label)+'"><span class="s-L">'+l+'</span></button></th>'+cells.map(function(v){return '<td>'+esc(v)+'</td>';}).join('')+'</tr>'+
+            (why?'<tr><td colspan="5"><div class="usBlock '+bl+'">'+why+'</div></td></tr>':'');
+        }
         return '<div class="usBlock ' + bl + '">' +
           '<button class="usOpt ' + cl + '" data-l="' + l + '" ' + (x ? 'disabled' : '') + '><span class="s-L">' + l + '</span><span>' + rich(r.choices[l]) + '</span></button>' +
           why + '</div>';
-      }).join('') + '</div>';
+      }).join('') + (choiceTable?'</tbody></table></div>':'</div>');
     }
     html += '<div class="usHints">';
     if (!x && h < 2) html += '<button class="usBtn" id="usHintBtn">💡 Hint ' + (h + 1) + '</button>';
