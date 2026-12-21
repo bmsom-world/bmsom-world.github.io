@@ -27,6 +27,10 @@
     '#usHub *{box-sizing:border-box;min-width:0}',
     '#usHub button{font:inherit;color:inherit;cursor:pointer;width:auto;display:inline-block;margin:0;text-transform:none;letter-spacing:normal}',
     '#usHub [hidden]{display:none!important}',
+    '#usHub .usFiltBar{display:flex;align-items:center;gap:8px;margin:0 0 6px}',
+    '#usHub .usFiltT b{margin-left:6px;font-weight:700;color:var(--lfg)}',
+    '#usHub .usEmpty .usBtn{margin-top:12px}',
+    '@media (hover:none) and (pointer:coarse){#usHub .usLegend .usKeys{display:none}}',
     '#usHub button:focus-visible,#usHub input:focus-visible,#usHub select:focus-visible{outline:2px solid var(--blue);outline-offset:2px}',
     '#usHub .usHead{display:grid;grid-template-columns:minmax(0,1fr) auto;border:1px solid var(--line);background:var(--p);border-radius:6px;overflow:hidden}',
     '#usHub .usHL{padding:14px 16px}',
@@ -598,7 +602,7 @@
 
   /* ---------- state ---------- */
   var SUBJ = '', D = [], view = [], idx = 0, S = null, mounted = null, loading = false;
-  var TPO = [], YRO = [], EXO = [], SFO = [], SHO = ['1st shifting', '2nd shifting', 'Other'];
+  var TPO = [], YRO = [], EXO = [], SFO = [], SHO = ['1st shifting', '2nd shifting', 'Other'], TYN = 0;
   function blankState() {
     return { tab: 'year', f: { as: [], yr: [], sh: [], tp: [], ty: [], src: [], sf: [], more: [] }, qx: '', ans: {}, hint: {}, star: {}, pos: {}, shuffle: 0, h: {}, rounds: [], mode: '', modeIds: null };
   }
@@ -865,6 +869,7 @@
     var total = 0; Object.keys(counts).forEach(function (k) { total += counts[k]; });
     var sel = S.f[key];
     var live = order.filter(function (v) { return (counts[v] || 0) > 0 || sel.indexOf(v) >= 0; });
+    if (live.length < 2 && !sel.length) return '';
     var open = !!chipOpen[key];
     var shown = live, hidden = 0;
     if (!open && live.length > CHIP_CAP) {
@@ -916,23 +921,46 @@
       '</select>') +
       /* Subjects carry hundreds of source files, far too many for chips, so the
          full list lives in a dropdown and the chip row shows only the busiest. */
-      (SFO.length > CHIP_CAP ? '<select id="usSf" aria-label="Source file"><option value="">All source files</option>' +
+      (false ? '<select id="usSf" aria-label="Source file"><option value="">All source files</option>' +
         SFO.filter(function (e) { return sfCounts[e] || e === oneSf; }).map(function (e) { return '<option value="' + esc(e) + '"' + (oneSf === e ? ' selected' : '') + '>' + esc(e) + ' (' + (sfCounts[e] || 0) + ')</option>'; }).join('') +
         '</select>' : '') + '</div></div>';
+  }
+  var FILT_KEY = STORE_KEY + 'filters-open';
+  function filtersOpen() {
+    var v = null;
+    try { v = localStorage.getItem(FILT_KEY); } catch (e) {}
+    if (v === '1') return true;
+    if (v === '0') return false;
+    return !(window.matchMedia && window.matchMedia('(max-width: 640px)').matches);
+  }
+  function applyFilterToggle() {
+    var box = $('#usFilters'), btn = $('#usFiltToggle'), n = $('#usFiltN');
+    if (!box || !btn) return;
+    var on = 0;
+    Object.keys(S.f).forEach(function (k) { if (S.f[k] && S.f[k].length) on += S.f[k].length; });
+    if (S.qx) on++;
+    var empty = !box.innerHTML.trim();
+    btn.parentNode.hidden = empty;
+    var open = filtersOpen();
+    box.hidden = empty || !open;
+    btn.setAttribute('aria-expanded', String(open));
+    btn.firstChild.nodeValue = open ? 'Hide filters' : 'Show filters';
+    if (n) n.textContent = on ? on + ' on' : '';
   }
   function renderFilters() {
     var rows = {
       as: chipRow('Exam', 'as', EXO), yr: chipRow('Discipline', 'yr', YRO), sh: chipRow('Shift', 'sh', SHO),
-      tp: chipRow('Lesson', 'tp', TPO), ty: chipRow('Type', 'ty', TYPE_ORDER),
+      tp: chipRow('Topic', 'tp', TPO), ty: chipRow('Type', 'ty', TYPE_ORDER),
       src: chipRow('Source', 'src', ['Original samplex', 'Modified samplex', 'Authentic exam archive', 'Other']),
-      sf: chipRow('Source file', 'sf', SFO)
+      sf: ''
     };
     var order = S.tab === 'type' ? ['ty', 'yr', 'sh', 'tp', 'sf', 'src'] : S.tab === 'case' ? ['yr', 'sh', 'tp', 'sf', 'src'] : S.tab === 'exam' ? ['yr', 'as', 'sh', 'ty', 'sf', 'src'] : ['yr', 'sh', 'tp', 'ty', 'sf', 'src'];
     var focused = document.activeElement && document.activeElement.id;
-    if (S.tab === 'stats') $('#usFilters').innerHTML = chipRow('Lesson', 'tp', TPO) + chipRow('Discipline', 'yr', YRO);
-    else if (S.tab === 'trend') $('#usFilters').innerHTML = chipRow('Discipline', 'yr', YRO) + chipRow('Shift', 'sh', SHO) + chipRow('Exam', 'as', EXO) + chipRow('Source file', 'sf', SFO) + searchRow();
+    if (S.tab === 'stats') $('#usFilters').innerHTML = chipRow('Topic', 'tp', TPO) + chipRow('Discipline', 'yr', YRO);
+    else if (S.tab === 'trend') $('#usFilters').innerHTML = chipRow('Discipline', 'yr', YRO) + chipRow('Shift', 'sh', SHO) + chipRow('Exam', 'as', EXO) + searchRow();
     else $('#usFilters').innerHTML = order.map(function (k) { return rows[k]; }).join('') + moreRow() + searchRow();
     Array.prototype.forEach.call(document.querySelectorAll('#usHub .usTab'), function (t) { t.setAttribute('aria-selected', String(t.dataset.tab === S.tab)); });
+    applyFilterToggle();
     if (focused === 'usQx') { var i = $('#usQx'); i.focus(); i.setSelectionRange(i.value.length, i.value.length); }
   }
   /* ---------- progress ---------- */
@@ -998,7 +1026,7 @@
         }).join('') + '</tbody></table>'
       : '<p class="usNote">Finish a pass, then press “Reset answers in view” to close the round and start a fresh one. Each round is listed here.</p>') + '</div>';
 
-    h += '<div class="usStatBox"><h4>Weak lessons</h4>' + (weak.length
+    h += '<div class="usStatBox"><h4>Weak topics</h4>' + (weak.length
       ? '<ul class="usBars">' + weak.map(function (x) {
           return '<li><span class="usBarL">' + esc(x.tp) + '</span>' +
             '<span class="usBar"><i style="width:' + Math.round(100 * x.pct) + '%"></i></span>' +
@@ -1176,9 +1204,9 @@
     var q = view[idx], r = q.raw, x = S.ans[q.id], h = S.hint[q.id] || 0;
     S.pos[posKey()] = q.id;
     var out = q.open ? '' : eliminated(q);
-    var html = '<div class="usTags"><span class="usTag s-yr">' + esc(q.yr) + '</span><span class="usTag s-ty">' + esc(q.ty) + '</span><span class="usTag">' + esc(q.tp) + '</span>' +
-      (q.ex ? '<span class="usTag" title="' + esc(q.exRaw || q.ex) + '">' + esc(q.as) + '</span>' : '') +
-      (q.sf && q.sf !== 'Source not recorded' ? '<span class="usTag s-sf" title="Source file: ' + esc(String(q.raw.sourceTitle || q.sf)) + '">\uD83D\uDCC4 ' + esc(q.sf.length > 38 ? q.sf.slice(0, 36) + '…' : q.sf) + '</span>' : '') +
+    var html = '<div class="usTags"><span class="usTag s-yr">' + esc(q.yr) + '</span>' + (TYN > 1 ? '<span class="usTag s-ty">' + esc(q.ty) + '</span>' : '') + '<span class="usTag">' + esc(q.tp) + '</span>' +
+      (q.ex && q.as !== q.tp ? '<span class="usTag" title="' + esc(q.exRaw || q.ex) + '">' + esc(q.as) + '</span>' : '') +
+      (q.sf && q.sf !== 'Source not recorded' && q.sf.toLowerCase() !== String(q.ex || '').toLowerCase() ? '<span class="usTag s-sf" title="Source file: ' + esc(String(q.raw.sourceTitle || q.sf)) + '">\uD83D\uDCC4 ' + esc(q.sf.length > 38 ? q.sf.slice(0, 36) + '…' : q.sf) + '</span>' : '') +
       (q.hy ? '<span class="usTag s-hy">★ High-yield</span>' : '') +
       '<button class="usStar ' + (S.star[q.id] ? 's-on' : '') + '" id="usStarBtn" aria-pressed="' + !!S.star[q.id] + '">' + (S.star[q.id] ? '★ Starred' : '☆ Star') + '</button></div>' +
       '<div class="usQ"><span class="usN">' + (idx + 1) + '.</span>' + rich(r.stem) + '</div>' +
@@ -1319,10 +1347,11 @@
       '<button class="usBtn" id="usDues" title="Questions due for spaced review">📆 Dues</button>' +
       '<button class="usBtn" id="usShuffle">🔀 Shuffle</button><button class="usBtn" id="usReset">Reset answers in view</button></div></div>' +
       '<div class="usTabs" role="tablist"><button class="usTab" role="tab" data-tab="year">📚 By discipline</button><button class="usTab" role="tab" data-tab="type">🧩 By question type</button><button class="usTab" role="tab" data-tab="exam">📝 By assessment</button><button class="usTab" role="tab" data-tab="case">🩺 Case analysis</button><button class="usTab" role="tab" data-tab="trend">📈 Exam trends</button><button class="usTab" role="tab" data-tab="stats">📊 Progress</button></div>' +
+      '<div class="usFiltBar"><button class="usBtn usFiltT" id="usFiltToggle" aria-controls="usFilters" aria-expanded="true">Filters<b id="usFiltN"></b></button></div>' +
       '<div class="usFilters" id="usFilters"><div class="usLoad" id="usLoad" style="margin:0">Loading questions…</div></div>' +
       '<section class="usCard" id="usCard" aria-live="polite"></section>' +
       '<section class="usGridBox"><div class="usGh"><span>Jump to a question</span><span id="usGstat"></span></div><div class="usGrid" id="usGrid"></div></section>' +
-      '<section class="usLegend"><div><b style="color:var(--ink)">Shortcuts:</b> <kbd>A</kbd>–<kbd>E</kbd> answer · <kbd>←</kbd> <kbd>→</kbd> previous / next · <kbd>H</kbd> hint · <kbd>S</kbd> star · True/False: <kbd>A</kbd> = True, <kbd>B</kbd> = False</div>' +
+      '<section class="usLegend"><div class="usKeys"><b style="color:var(--ink)">Shortcuts:</b> <kbd>A</kbd>–<kbd>E</kbd> answer · <kbd>←</kbd> <kbd>→</kbd> previous / next · <kbd>H</kbd> hint · <kbd>S</kbd> star · True/False: <kbd>A</kbd> = True, <kbd>B</kbd> = False</div>' +
       '<div>Your answers and stars are saved in this browser, so reloading keeps your progress.</div></section>';
     return sec;
   }
@@ -1347,7 +1376,7 @@
       if (PREPPED[subj]) return PREPPED[subj];
       return loadSubject(subj, function (n) {
         var l = $('#usLoad'); if (l) l.textContent = n ? 'Loading questions… ' + n : 'Loading questions…';
-      }).then(function (rows) { return (PREPPED[subj] = rows.map(prep)); });
+      }).then(function (rows) { var p = rows.map(prep); if (p.length) PREPPED[subj] = p; return p; });
     }).then(function (prepped) {
       loading = false;
       if (!mounted || mounted.subj !== subj) return;
@@ -1356,6 +1385,7 @@
       D.forEach(function (q, i) { q.o = i; q.as = (q.ex || 'Unlabeled assessment') + (yearRank(q.yr) > 0 ? ' — ' + q.yr : ''); });
       var tc = {}, yc = {}, ec = {}, ey = {}, fc = {}, shc = {};
       D.forEach(function (q) { shc[q.sh] = 1; });
+      var tyc = {}; D.forEach(function (q) { tyc[q.ty] = 1; }); TYN = Object.keys(tyc).length;
       SHO = Object.keys(shc).sort(function (a, b) { return (a === 'Other') - (b === 'Other') || parseInt(a, 10) - parseInt(b, 10); });
       D.forEach(function (q) { tc[q.tp] = (tc[q.tp] || 0) + 1; yc[q.yr] = 1; ec[q.as] = (ec[q.as] || 0) + 1; ey[q.as] = yearRank(q.yr); fc[q.sf] = (fc[q.sf] || 0) + 1; });
       TPO = Object.keys(tc).sort(function (a, b) { var na = parseInt(a, 10), nb = parseInt(b, 10); return (isNaN(na) ? 999 : na) - (isNaN(nb) ? 999 : nb) || tc[b] - tc[a] || (a < b ? -1 : 1); });
@@ -1370,13 +1400,17 @@
          did from the lesson samplex buttons is already here. */
       seedHistory(subj);
       var yrs = YRO.filter(function (y) { return yearRank(y) > 0; });
-      $('#usSub').textContent = D.length ? (D.length.toLocaleString() + ' questions · ' + TPO.length + ' lessons · ' + EXO.length + ' assessments' + (yrs.length ? ' · Batches ' + yearRank(yrs[yrs.length - 1]) + '–' + yearRank(yrs[0]) : '')) : 'No questions yet for this subject.';
-      if (!D.length) { $('#usFilters').innerHTML = '<div class="usEmpty">This subject has no published samplex questions yet.</div>'; return; }
+      $('#usSub').textContent = D.length ? (D.length.toLocaleString() + ' questions · ' + TPO.length + ' topics · ' + EXO.length + ' assessments' + (yrs.length ? ' · Batches ' + yearRank(yrs[yrs.length - 1]) + '–' + yearRank(yrs[0]) : '')) : 'No questions loaded yet.';
+      if (!D.length) {
+        $('#usFilters').hidden = false;
+        $('#usFilters').innerHTML = '<div class="usEmpty">No questions have reached this device yet. The first time you open a subject, its question bank can take a minute to download.<br><button class="usBtn" id="usRetry">Try again</button></div>';
+        return;
+      }
       all();
       applyPending();
     }).catch(function () {
       loading = false;
-      var f = $('#usFilters'); if (f) f.innerHTML = '<div class="usEmpty">Could not load the questions. Please reload the page.</div>';
+      var f = $('#usFilters'); if (f) { f.hidden = false; f.innerHTML = '<div class="usEmpty">Could not load the questions. Check your connection.<br><button class="usBtn" id="usRetry">Try again</button></div>'; }
     });
   }
   /* Switching subject inside the hub: keep the panel where it is, swap the
@@ -1396,6 +1430,7 @@
     var nice = (subjectList().filter(function (x) { return x.code === code; })[0] || {}).name || code;
     if (title) title.textContent = 'Samplex Hub · ' + nice;
     var sub = $('#usSub', mounted.sec); if (sub) sub.textContent = 'Loading…';
+    $('#usFilters').hidden = false;
     $('#usFilters').innerHTML = '<div class="usLoad" id="usLoad" style="margin:0">Loading questions…</div>';
     $('#usCard').innerHTML = ''; $('#usGrid').innerHTML = '';
     D = []; view = []; idx = 0;
@@ -1526,6 +1561,18 @@
         $('#usCard').scrollIntoView({ block: 'start' });
         break;
       case 'usReset': closeRound(); view.forEach(function (q) { delete S.ans[q.id]; delete S.hint[q.id]; }); all(); break;
+      case 'usFiltToggle':
+        try { localStorage.setItem(FILT_KEY, filtersOpen() ? '0' : '1'); } catch (e) {}
+        applyFilterToggle();
+        break;
+      case 'usRetry':
+        if (loading) break;
+        delete PREPPED[SUBJ];
+        $('#usFilters').hidden = false;
+        $('#usFilters').innerHTML = '<div class="usLoad" id="usLoad" style="margin:0">Loading questions…</div>';
+        $('#usSub').textContent = 'Loading…';
+        fillHub(SUBJ);
+        break;
       case 'usToLessons': var tl = document.getElementById('topicList'); if (tl) tl.scrollIntoView({ block: 'start', behavior: 'smooth' }); break;
     }
   });

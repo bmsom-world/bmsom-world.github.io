@@ -105,6 +105,16 @@ sub("function subjectSwitcher() {", "function subjectSwitcher() { return '';")
 sub("function subjectName() {", "function subjectName() { return 'USMLE SBR';")
 sub("<button class=\"usBtn\" id=\"usToLessons\">Lessons ↓</button>", "")
 
+# 5. The sheet's Topic column is a topic, not a course lesson, and the source
+#    file is the same thing as the assessment, so name the first plainly and
+#    drop the duplicate source-file filters.
+sub("chipRow('Lesson', 'tp', TPO)", "chipRow('Topic', 'tp', TPO)", 0)
+sub("' lessons · '", "' topics · '")
+sub("<h4>Weak lessons</h4>", "<h4>Weak topics</h4>")
+sub("sf: chipRow('Source file', 'sf', SFO)", "sf: ''")
+sub("chipRow('Source file', 'sf', SFO) + searchRow()", "searchRow()")
+sub("(SFO.length > CHIP_CAP ? '<select id=\"usSf\"", "(false ? '<select id=\"usSf\"")
+
 # 6. Mounting: only on the home page, under its own "USMLE" header.
 start_at = out.index("  function start() {")
 end_at = out.index("  if (document.readyState === 'loading')")

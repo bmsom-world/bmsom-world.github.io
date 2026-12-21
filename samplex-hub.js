@@ -25,6 +25,10 @@
     '#sxHub *{box-sizing:border-box;min-width:0}',
     '#sxHub button{font:inherit;color:inherit;cursor:pointer;width:auto;display:inline-block;margin:0;text-transform:none;letter-spacing:normal}',
     '#sxHub [hidden]{display:none!important}',
+    '#sxHub .sxFiltBar{display:flex;align-items:center;gap:8px;margin:0 0 6px}',
+    '#sxHub .sxFiltT b{margin-left:6px;font-weight:700;color:var(--lfg)}',
+    '#sxHub .sxEmpty .sxBtn{margin-top:12px}',
+    '@media (hover:none) and (pointer:coarse){#sxHub .sxLegend .sxKeys{display:none}}',
     '#sxHub button:focus-visible,#sxHub input:focus-visible,#sxHub select:focus-visible{outline:2px solid var(--blue);outline-offset:2px}',
     '#sxHub .sxHead{display:grid;grid-template-columns:minmax(0,1fr) auto;border:1px solid var(--line);background:var(--p);border-radius:6px;overflow:hidden}',
     '#sxHub .sxHL{padding:14px 16px}',
@@ -545,7 +549,7 @@
 
   /* ---------- state ---------- */
   var SUBJ = '', D = [], view = [], idx = 0, S = null, mounted = null, loading = false;
-  var TPO = [], YRO = [], EXO = [], SFO = [], SHO = ['1st shifting', '2nd shifting', 'Other'];
+  var TPO = [], YRO = [], EXO = [], SFO = [], SHO = ['1st shifting', '2nd shifting', 'Other'], TYN = 0;
   function blankState() {
     return { tab: 'year', f: { as: [], yr: [], sh: [], tp: [], ty: [], src: [], sf: [], more: [] }, qx: '', ans: {}, hint: {}, star: {}, pos: {}, shuffle: 0, h: {}, rounds: [], mode: '', modeIds: null };
   }
@@ -812,6 +816,7 @@
     var total = 0; Object.keys(counts).forEach(function (k) { total += counts[k]; });
     var sel = S.f[key];
     var live = order.filter(function (v) { return (counts[v] || 0) > 0 || sel.indexOf(v) >= 0; });
+    if (live.length < 2 && !sel.length) return '';
     var open = !!chipOpen[key];
     var shown = live, hidden = 0;
     if (!open && live.length > CHIP_CAP) {
@@ -867,6 +872,28 @@
         SFO.filter(function (e) { return sfCounts[e] || e === oneSf; }).map(function (e) { return '<option value="' + esc(e) + '"' + (oneSf === e ? ' selected' : '') + '>' + esc(e) + ' (' + (sfCounts[e] || 0) + ')</option>'; }).join('') +
         '</select>' : '') + '</div></div>';
   }
+  var FILT_KEY = STORE_KEY + 'filters-open';
+  function filtersOpen() {
+    var v = null;
+    try { v = localStorage.getItem(FILT_KEY); } catch (e) {}
+    if (v === '1') return true;
+    if (v === '0') return false;
+    return !(window.matchMedia && window.matchMedia('(max-width: 640px)').matches);
+  }
+  function applyFilterToggle() {
+    var box = $('#sxFilters'), btn = $('#sxFiltToggle'), n = $('#sxFiltN');
+    if (!box || !btn) return;
+    var on = 0;
+    Object.keys(S.f).forEach(function (k) { if (S.f[k] && S.f[k].length) on += S.f[k].length; });
+    if (S.qx) on++;
+    var empty = !box.innerHTML.trim();
+    btn.parentNode.hidden = empty;
+    var open = filtersOpen();
+    box.hidden = empty || !open;
+    btn.setAttribute('aria-expanded', String(open));
+    btn.firstChild.nodeValue = open ? 'Hide filters' : 'Show filters';
+    if (n) n.textContent = on ? on + ' on' : '';
+  }
   function renderFilters() {
     var rows = {
       as: chipRow('Exam', 'as', EXO), yr: chipRow('Batch', 'yr', YRO), sh: chipRow('Shift', 'sh', SHO),
@@ -880,6 +907,7 @@
     else if (S.tab === 'trend') $('#sxFilters').innerHTML = chipRow('Batch', 'yr', YRO) + chipRow('Shift', 'sh', SHO) + chipRow('Exam', 'as', EXO) + chipRow('Source file', 'sf', SFO) + searchRow();
     else $('#sxFilters').innerHTML = order.map(function (k) { return rows[k]; }).join('') + moreRow() + searchRow();
     Array.prototype.forEach.call(document.querySelectorAll('#sxHub .sxTab'), function (t) { t.setAttribute('aria-selected', String(t.dataset.tab === S.tab)); });
+    applyFilterToggle();
     if (focused === 'sxQx') { var i = $('#sxQx'); i.focus(); i.setSelectionRange(i.value.length, i.value.length); }
   }
   /* ---------- progress ---------- */
@@ -1123,9 +1151,9 @@
     var q = view[idx], r = q.raw, x = S.ans[q.id], h = S.hint[q.id] || 0;
     S.pos[posKey()] = q.id;
     var out = q.open ? '' : eliminated(q);
-    var html = '<div class="sxTags"><span class="sxTag s-yr">' + esc(q.yr) + '</span><span class="sxTag s-ty">' + esc(q.ty) + '</span><span class="sxTag">' + esc(q.tp) + '</span>' +
-      (q.ex ? '<span class="sxTag" title="' + esc(q.exRaw || q.ex) + '">' + esc(q.as) + '</span>' : '') +
-      (q.sf && q.sf !== 'Source not recorded' ? '<span class="sxTag s-sf" title="Source file: ' + esc(String(q.raw.sourceTitle || q.sf)) + '">\uD83D\uDCC4 ' + esc(q.sf.length > 38 ? q.sf.slice(0, 36) + '…' : q.sf) + '</span>' : '') +
+    var html = '<div class="sxTags"><span class="sxTag s-yr">' + esc(q.yr) + '</span>' + (TYN > 1 ? '<span class="sxTag s-ty">' + esc(q.ty) + '</span>' : '') + '<span class="sxTag">' + esc(q.tp) + '</span>' +
+      (q.ex && q.as !== q.tp ? '<span class="sxTag" title="' + esc(q.exRaw || q.ex) + '">' + esc(q.as) + '</span>' : '') +
+      (q.sf && q.sf !== 'Source not recorded' && q.sf.toLowerCase() !== String(q.ex || '').toLowerCase() ? '<span class="sxTag s-sf" title="Source file: ' + esc(String(q.raw.sourceTitle || q.sf)) + '">\uD83D\uDCC4 ' + esc(q.sf.length > 38 ? q.sf.slice(0, 36) + '…' : q.sf) + '</span>' : '') +
       (q.hy ? '<span class="sxTag s-hy">★ High-yield</span>' : '') +
       '<button class="sxStar ' + (S.star[q.id] ? 's-on' : '') + '" id="sxStarBtn" aria-pressed="' + !!S.star[q.id] + '">' + (S.star[q.id] ? '★ Starred' : '☆ Star') + '</button></div>' +
       '<div class="sxQ"><span class="sxN">' + (idx + 1) + '.</span>' + rich(r.stem) + '</div>' +
@@ -1266,10 +1294,11 @@
       '<button class="sxBtn" id="sxDues" title="Questions due for spaced review">📆 Dues</button>' +
       '<button class="sxBtn" id="sxShuffle">🔀 Shuffle</button><button class="sxBtn" id="sxReset">Reset answers in view</button><button class="sxBtn" id="sxToLessons">Lessons ↓</button></div></div>' +
       '<div class="sxTabs" role="tablist"><button class="sxTab" role="tab" data-tab="year">📅 By batch</button><button class="sxTab" role="tab" data-tab="type">🧩 By question type</button><button class="sxTab" role="tab" data-tab="exam">📝 By assessment</button><button class="sxTab" role="tab" data-tab="case">🩺 Case analysis</button><button class="sxTab" role="tab" data-tab="trend">📈 Exam trends</button><button class="sxTab" role="tab" data-tab="stats">📊 Progress</button></div>' +
+      '<div class="sxFiltBar"><button class="sxBtn sxFiltT" id="sxFiltToggle" aria-controls="sxFilters" aria-expanded="true">Filters<b id="sxFiltN"></b></button></div>' +
       '<div class="sxFilters" id="sxFilters"><div class="sxLoad" id="sxLoad" style="margin:0">Loading questions…</div></div>' +
       '<section class="sxCard" id="sxCard" aria-live="polite"></section>' +
       '<section class="sxGridBox"><div class="sxGh"><span>Jump to a question</span><span id="sxGstat"></span></div><div class="sxGrid" id="sxGrid"></div></section>' +
-      '<section class="sxLegend"><div><b style="color:var(--ink)">Shortcuts:</b> <kbd>A</kbd>–<kbd>E</kbd> answer · <kbd>←</kbd> <kbd>→</kbd> previous / next · <kbd>H</kbd> hint · <kbd>S</kbd> star · True/False: <kbd>A</kbd> = True, <kbd>B</kbd> = False</div>' +
+      '<section class="sxLegend"><div class="sxKeys"><b style="color:var(--ink)">Shortcuts:</b> <kbd>A</kbd>–<kbd>E</kbd> answer · <kbd>←</kbd> <kbd>→</kbd> previous / next · <kbd>H</kbd> hint · <kbd>S</kbd> star · True/False: <kbd>A</kbd> = True, <kbd>B</kbd> = False</div>' +
       '<div>Your answers and stars are saved in this browser, so reloading keeps your progress.</div></section>';
     return sec;
   }
@@ -1294,7 +1323,7 @@
       if (PREPPED[subj]) return PREPPED[subj];
       return loadSubject(subj, function (n) {
         var l = $('#sxLoad'); if (l) l.textContent = n ? 'Loading questions… ' + n : 'Loading questions…';
-      }).then(function (rows) { return (PREPPED[subj] = rows.filter(isSamplex).map(prep)); });
+      }).then(function (rows) { var p = rows.filter(isSamplex).map(prep); if (p.length) PREPPED[subj] = p; return p; });
     }).then(function (prepped) {
       loading = false;
       if (!mounted || mounted.subj !== subj) return;
@@ -1303,6 +1332,7 @@
       D.forEach(function (q, i) { q.o = i; q.as = (q.ex || 'Unlabeled assessment') + (yearRank(q.yr) > 0 ? ' — ' + q.yr : ''); });
       var tc = {}, yc = {}, ec = {}, ey = {}, fc = {}, shc = {};
       D.forEach(function (q) { shc[q.sh] = 1; });
+      var tyc = {}; D.forEach(function (q) { tyc[q.ty] = 1; }); TYN = Object.keys(tyc).length;
       SHO = Object.keys(shc).sort(function (a, b) { return (a === 'Other') - (b === 'Other') || parseInt(a, 10) - parseInt(b, 10); });
       D.forEach(function (q) { tc[q.tp] = (tc[q.tp] || 0) + 1; yc[q.yr] = 1; ec[q.as] = (ec[q.as] || 0) + 1; ey[q.as] = yearRank(q.yr); fc[q.sf] = (fc[q.sf] || 0) + 1; });
       TPO = Object.keys(tc).sort(function (a, b) { var na = parseInt(a, 10), nb = parseInt(b, 10); return (isNaN(na) ? 999 : na) - (isNaN(nb) ? 999 : nb) || tc[b] - tc[a] || (a < b ? -1 : 1); });
@@ -1317,13 +1347,17 @@
          did from the lesson samplex buttons is already here. */
       seedHistory(subj);
       var yrs = YRO.filter(function (y) { return yearRank(y) > 0; });
-      $('#sxSub').textContent = D.length ? (D.length.toLocaleString() + ' questions · ' + TPO.length + ' lessons · ' + EXO.length + ' assessments' + (yrs.length ? ' · Batches ' + yearRank(yrs[yrs.length - 1]) + '–' + yearRank(yrs[0]) : '')) : 'No questions yet for this subject.';
-      if (!D.length) { $('#sxFilters').innerHTML = '<div class="sxEmpty">This subject has no published samplex questions yet.</div>'; return; }
+      $('#sxSub').textContent = D.length ? (D.length.toLocaleString() + ' questions · ' + TPO.length + ' lessons · ' + EXO.length + ' assessments' + (yrs.length ? ' · Batches ' + yearRank(yrs[yrs.length - 1]) + '–' + yearRank(yrs[0]) : '')) : 'No questions loaded yet.';
+      if (!D.length) {
+        $('#sxFilters').hidden = false;
+        $('#sxFilters').innerHTML = '<div class="sxEmpty">No questions have reached this device yet. The first time you open a subject, its question bank can take a minute to download.<br><button class="sxBtn" id="sxRetry">Try again</button></div>';
+        return;
+      }
       all();
       applyPending();
     }).catch(function () {
       loading = false;
-      var f = $('#sxFilters'); if (f) f.innerHTML = '<div class="sxEmpty">Could not load the questions. Please reload the page.</div>';
+      var f = $('#sxFilters'); if (f) { f.hidden = false; f.innerHTML = '<div class="sxEmpty">Could not load the questions. Check your connection.<br><button class="sxBtn" id="sxRetry">Try again</button></div>'; }
     });
   }
   /* Switching subject inside the hub: keep the panel where it is, swap the
@@ -1343,6 +1377,7 @@
     var nice = (subjectList().filter(function (x) { return x.code === code; })[0] || {}).name || code;
     if (title) title.textContent = 'Samplex Hub · ' + nice;
     var sub = $('#sxSub', mounted.sec); if (sub) sub.textContent = 'Loading…';
+    $('#sxFilters').hidden = false;
     $('#sxFilters').innerHTML = '<div class="sxLoad" id="sxLoad" style="margin:0">Loading questions…</div>';
     $('#sxCard').innerHTML = ''; $('#sxGrid').innerHTML = '';
     D = []; view = []; idx = 0;
@@ -1473,6 +1508,18 @@
         $('#sxCard').scrollIntoView({ block: 'start' });
         break;
       case 'sxReset': closeRound(); view.forEach(function (q) { delete S.ans[q.id]; delete S.hint[q.id]; }); all(); break;
+      case 'sxFiltToggle':
+        try { localStorage.setItem(FILT_KEY, filtersOpen() ? '0' : '1'); } catch (e) {}
+        applyFilterToggle();
+        break;
+      case 'sxRetry':
+        if (loading) break;
+        delete PREPPED[SUBJ];
+        $('#sxFilters').hidden = false;
+        $('#sxFilters').innerHTML = '<div class="sxLoad" id="sxLoad" style="margin:0">Loading questions…</div>';
+        $('#sxSub').textContent = 'Loading…';
+        fillHub(SUBJ);
+        break;
       case 'sxToLessons': var tl = document.getElementById('topicList'); if (tl) tl.scrollIntoView({ block: 'start', behavior: 'smooth' }); break;
     }
   });
