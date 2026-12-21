@@ -265,6 +265,13 @@
       .replace(/&nbsp;|&#160;|&#xA0;/gi, ' ')
       .replace(/\s+/g, ' ').trim();
   }
+  function tfCoveredByMain(choice, main) {
+    var c = tfRationaleKey(choice), m = tfRationaleKey(main);
+    if (!c || !m) return false;
+    if (c === m) return true;
+    if (!/[.!?][”’"')\]]*$/.test(c) || m.slice(0, c.length + 1) !== c + ' ') return false;
+    return /^Earlier source\s*\/\s*reviewer context\s*:/i.test(m.slice(c.length + 1));
+  }
   function tfRationalePlaceholder(value) {
     return /^(?:see (?:the )?(?:explanation|rationale) (?:under|for) (?:the )?correct answer|see (?:the )?(?:full )?(?:explanation|rationale)(?: below)?)[.!]?$/i.test(tfRationaleKey(value));
   }
@@ -1240,7 +1247,7 @@
         var why = '';
         if (x) {
           var rt = r.choiceRationales && r.choiceRationales[l];
-          if (tf && (tfRationalePlaceholder(rt) || (tfRationaleKey(mainRatio) && tfRationaleKey(rt) === tfRationaleKey(mainRatio)))) rt = '';
+          if (tf && (tfRationalePlaceholder(rt) || tfCoveredByMain(rt, mainRatio))) rt = '';
           if (plain(rt) || q.cut[l]) {
             why = '<div class="sxWhy rBlocks">' + (tf && plain(rt) ? '<div class="s-h"><strong>Additional explanation: ' + rich(r.choices[l]) + '</strong></div>' : '') + rationaleRich(rt || '') +
               (q.cut[l] ? '<div class="sxCut">' + img(q.cut[l], 'Reference for choice ' + l) + '</div>' : '') + '</div>';
