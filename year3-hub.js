@@ -13,7 +13,7 @@ const subjects = [
 const bySlug=new Map(subjects.map(x=>[x.slug,x]));
 const byCode=new Map(subjects.map(x=>[x.code,x]));
 window.bmsomYear3Subjects=subjects.map(({slug,code,name})=>({slug,code,name}));
-let active='', opening=false, patched=false, lastCode=subjects[0].code;
+let active='', opening=false, patched=false, explicitExit=false, lastCode=subjects[0].code;
 function route(){
   const m=/^#year3\/(subject|samplex)(?:\/([a-z0-9-]+))?$/.exec(location.hash);
   if(!m)return null;
@@ -50,9 +50,16 @@ function patchNative(){
   if(typeof oldHome==='function')window.showStudyModeHub=function(){
     const res=oldHome.apply(this,arguments);
     if(active&&!opening){
-      active='';if(route())setHash('#year3',true);
-      const guide=document.getElementById('year3SubjectGuide');if(guide)guide.hidden=true;
+      if(explicitExit||!route()){
+        active='';if(route())setHash('#year3',true);
+        const guide=document.getElementById('year3SubjectGuide');if(guide)guide.hidden=true;
+      }else{
+        // Account/bootstrap refreshes may repaint Home after a deep link opened.
+        // Keep the route; only an explicit Home/Subjects navigation exits it.
+        active='';setTimeout(mount,0);
+      }
     }
+    explicitExit=false;
     return res;
   };
   const oldOpen=window.openHomeSubject;
@@ -69,7 +76,7 @@ function patchNative(){
 function show(item,kind,focus){
   if(!nativeReady())return;
   patchNative();
-  if(active===item.code && window.currentTopicSubject===item.code && !document.getElementById('topicListStep').classList.contains('hidden'))return;
+  if(active===item.code && window.currentTopicSubject===item.code && document.getElementById('topicListStep').offsetParent)return;
   opening=true;active=item.code;lastCode=item.code;
   try{
     window.openHomeSubject(item.code);
@@ -104,6 +111,8 @@ function mount(){
   const grid=document.getElementById('homeSubjectGrid');
   if(!grid||!grid.parentElement)return;
   patchNative();
+  // When the backend registry adds Year 3, keep its cards out of the Year 2 roster.
+  grid.querySelectorAll('.studySubjectCard[data-subject]').forEach(card=>{if(byCode.has(String(card.dataset.subject||'').toUpperCase()))card.remove();});
   const heading=Array.from(grid.parentElement.children).find(e=>e.tagName==='H3'&&/year\s*2/i.test(e.textContent));
   if(!heading)return;
   if(!document.getElementById('year3')){
@@ -133,6 +142,10 @@ function mount(){
   // First-load deep links are opened only after the real home is available.
   if(!active&&route()&&grid.offsetParent&&nativeReady())syncHistory();
 }
+document.addEventListener('click',e=>{
+  const button=e.target.closest&&e.target.closest('#subjectTopicsPanel button[onclick]');
+  if(active&&button&&/\b(showStudyModeHub|renderTopicSubjects)\s*\(/.test(button.getAttribute('onclick')||'')){explicitExit=true;setTimeout(()=>{explicitExit=false;},0);}
+},true);
 window.addEventListener('hashchange',syncHistory);
 window.addEventListener('popstate',syncHistory);
 if(document.readyState==='loading')document.addEventListener('DOMContentLoaded',mount,{once:true});else mount();
