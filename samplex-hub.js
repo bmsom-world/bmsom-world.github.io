@@ -1491,6 +1491,57 @@
   }
 
 
+  // Inactive until the exact two already-authorized cards have been verified in the target pack.
+  var sxCasePairApprovals = new Set(['15f10e77907bc365b31b6d5e07c69b6f187cc2cc16af258a3e43565d30ec57f3']);
+  var sxCasePairState = new WeakMap();
+  function sxCaseParts(stem) {
+    var m=/^(For numbers\s+(\d+)\s+and\s+(\d+):)[ \t\r\n]+([^.!?\r\n]+\.[ \t\r\n]+[^.!?\r\n]+\.[ \t\r\n]+[^.!?\r\n]+\.)[ \t\r\n]+([\s\S]+)$/i.exec(String(stem||''));
+    if(!m || +m[3]!==+m[2]+1 || !m[5].trim())return null;
+    return {instructions:m[1],vignette:m[4],prompt:m[5]};
+  }
+  function sxCaseRecord(q) {
+    if(!q || !q.raw || q.open || q.ty==='True or False' || !q.letters || q.letters.join('')!=='ABCD' || !q.raw.choices || !q.raw.sourceId)return null;
+    return [q.id,q.raw.sourceId,q.raw.stem,q.letters.map(function(l){return [l,q.raw.choices[l]];}),q.key];
+  }
+  function sxCaseInput(rows,index,at) {
+    var x=rows[at], y=rows[at+1];
+    if(!x||!y||at<0||index<at||index>at+1 || rows.filter(function(q){return q.id===x.id;}).length!==1 ||
+      rows.filter(function(q){return q.id===y.id;}).length!==1 || x.id===y.id) return null;
+    var a=sxCaseRecord(x),b=sxCaseRecord(y);
+    if(!a||!b||a[1]!==b[1]) return null;
+    var p=sxCaseParts(a[2]),q=sxCaseParts(b[2]), shape=function(v){return plain(v).replace(/\s+/g,' ').trim();};
+    if(!p||!q||p.instructions!==q.instructions||shape(p.vignette)!==shape(q.vignette)||shape(p.prompt)===shape(q.prompt))return null;
+    var content=index===at?p:q;
+    return {rows:[x,y],key:JSON.stringify(['BMSOM-SAMPLEX-CASE-v1',a,b]),meta:{instructions:p.instructions,vignette:p.vignette,prompt:content.prompt,position:index-at+1}};
+  }
+  function sxCaseContext(q) {
+    if(SUBJ!=='PHARMA'||!q||!q.raw||!/^For numbers\s/i.test(String(q.raw.stem||''))||!sxCasePairApprovals.size||
+        !window.isSecureContext||!window.crypto||!window.crypto.subtle||typeof TextEncoder!=='function')return null;
+    for(var i=idx-1;i<=idx;i++){
+      var entry=sxCaseInput(view,idx,i);
+      if(!entry)continue;
+      var record=sxCasePairState.get(entry.rows[0]);
+      if(record&&record.key===entry.key){if(record.allowed)return entry.meta;continue;}
+      sxCaseDigest(entry);
+    }
+    return null;
+  }
+  function sxCaseDigest(entry) {
+    var first=entry.rows[0], state={key:entry.key,allowed:false};
+    sxCasePairState.set(first,state);
+    window.crypto.subtle.digest('SHA-256',new TextEncoder().encode(state.key)).then(function(buffer){
+      if(sxCasePairState.get(first)!==state)return;
+      var hash=Array.prototype.map.call(new Uint8Array(buffer),function(n){return ('0'+n.toString(16)).slice(-2);}).join('');
+      if(!sxCasePairApprovals.has(hash))return;
+      state.allowed=true;
+      var candidate=[idx-1,idx].map(function(at){return sxCaseInput(view,idx,at);}).some(function(now){return now&&now.key===state.key;});
+      if(SUBJ==='PHARMA'&&candidate)renderCard();
+    }).catch(function(){/* Incomplete or unsupported sessions keep the ordinary single question. */});
+  }
+  function sxCaseHeader(box) {
+    return sxmBox('Case',box.vignette,false)+sxmBox('Instructions',box.instructions,false)+
+      '<p class="sxNote" aria-label="Case question '+box.position+' of 2">Case question '+box.position+' of 2</p>';
+  }
   function renderCard() {
     if (S.tab === 'stats') { $('#sxCard').innerHTML = renderStats(); return; }
     if (S.tab === 'trend') { $('#sxCard').innerHTML = renderTrends(); return; }
@@ -1499,6 +1550,7 @@
     var q = view[idx], r = q.raw, x = S.ans[q.id], h = S.hint[q.id] || 0;
     S.pos[posKey()] = q.id;
     var mg=sxmActive();if(mg&&mg.rows){sxmRender(el,mg);return;}
+    var caseBox=sxCaseContext(q);
     var tf = isGenuineTF(q), mainRatio = r.rationale, worked = sxWorkedFor(q, x);
     if (tf && x) {
       if (tfRationalePlaceholder(mainRatio)) mainRatio = '';
@@ -1514,7 +1566,7 @@
       (q.sf && q.sf !== 'Source not recorded' && q.sf.toLowerCase() !== String(q.ex || '').toLowerCase() ? '<span class="sxTag s-sf" title="Source file: ' + esc(String(q.raw.sourceTitle || q.sf)) + '">\uD83D\uDCC4 ' + esc(q.sf.length > 38 ? q.sf.slice(0, 36) + '…' : q.sf) + '</span>' : '') +
       (q.hy ? '<span class="sxTag s-hy">★ High-yield</span>' : '') +
       '<button class="sxStar ' + (S.star[q.id] ? 's-on' : '') + '" id="sxStarBtn" aria-pressed="' + !!S.star[q.id] + '">' + (S.star[q.id] ? '★ Starred' : '☆ Star') + '</button></div>' +
-      (function(){var m=sxmKnown(q,true), text=m?sxmCase(r.stem,m.directions,m.caseFoldDirections):r.stem, show=m&&text!==String(r.stem||"");return (show?sxmBox("Instructions",m.directions,x)+sxmBox("Shared case",m.sharedCaseText,x):"")+'<div class="sxQ"><span class="sxN">' + (idx + 1) + '.</span>' + questionFace(show?text:printedMatchingStem(r.stem), x) + '</div>';})() +
+      (caseBox ? sxCaseHeader(caseBox)+'<div class="sxQ"><span class="sxN">' + (idx + 1) + '.</span>' + questionFace(caseBox.prompt,x) + '</div>' : (function(){var m=sxmKnown(q,true), text=m?sxmCase(r.stem,m.directions,m.caseFoldDirections):r.stem, show=m&&text!==String(r.stem||"");return (show?sxmBox("Instructions",m.directions,x)+sxmBox("Shared case",m.sharedCaseText,x):"")+'<div class="sxQ"><span class="sxN">' + (idx + 1) + '.</span>' + questionFace(show?text:printedMatchingStem(r.stem), x) + '</div>';})()) +
       (q.fig.length ? '<div class="sxFig">' + q.fig.map(function (f) { return img(f, 'Question figure'); }).join('') + '</div>' : '');
     if (q.open) {
       if (!x) html += '<div class="sxIdRow"><input class="sxIdIn" id="sxIdIn" placeholder="Type your answer" autocomplete="off"><button class="sxNb" id="sxIdGo">Check</button><button class="sxBtn" id="sxIdShow">Show answer</button></div>';
