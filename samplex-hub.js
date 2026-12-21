@@ -1212,6 +1212,11 @@
       return n === t || (t.length >= 4 && n.length >= 4 && (n.indexOf(t) >= 0 || t.indexOf(n) >= 0));
     });
   }
+  function printedMatchingStem(value) {
+  var s = String(value == null ? '' : value);
+  var start = /^(\s*(?:MATCHING\s+TYPE:\s+Match\s+each\s+clinical\s+situation\s+with\s+the\s+most\s+appropriate\s+drug\.\s+Analyze\s+the\s+clinical\s+information\s+provided\s+and\s+select\s+the\s+drug\s+that\s+best\s+explains\s+the\s+indicated\s+use\.\s+Each\s+drug\s+may\s+be\s+used\s+only\s+once\.|MATCHING\s+TYPE:\s+Match\s+each\s+clinical\s+presentation\s+or\s+therapeutic\s+rationale\s+with\s+the\s+appropriate\s+neuropharmacological\s+agent\.\s+Each\s+option\s+is\s+used\s+only\s+ONCE\.|MATCH\s+the\s+antipsychotic\s+drugs\s+to\s+their\s+effects\s+based\s+on\s+receptor\s+binding;\s+letters\s+can\s+only\s+be\s+used\s+once\.))[ \t]+\/[ \t]+(?=\S)/i;
+  return s.replace(start, '$1\n\n');
+}
   function renderCard() {
     if (S.tab === 'stats') { $('#sxCard').innerHTML = renderStats(); return; }
     if (S.tab === 'trend') { $('#sxCard').innerHTML = renderTrends(); return; }
@@ -1234,7 +1239,7 @@
       (q.sf && q.sf !== 'Source not recorded' && q.sf.toLowerCase() !== String(q.ex || '').toLowerCase() ? '<span class="sxTag s-sf" title="Source file: ' + esc(String(q.raw.sourceTitle || q.sf)) + '">\uD83D\uDCC4 ' + esc(q.sf.length > 38 ? q.sf.slice(0, 36) + '…' : q.sf) + '</span>' : '') +
       (q.hy ? '<span class="sxTag s-hy">★ High-yield</span>' : '') +
       '<button class="sxStar ' + (S.star[q.id] ? 's-on' : '') + '" id="sxStarBtn" aria-pressed="' + !!S.star[q.id] + '">' + (S.star[q.id] ? '★ Starred' : '☆ Star') + '</button></div>' +
-      '<div class="sxQ"><span class="sxN">' + (idx + 1) + '.</span>' + rich(r.stem) + '</div>' +
+      '<div class="sxQ"><span class="sxN">' + (idx + 1) + '.</span>' + rich(printedMatchingStem(r.stem)) + '</div>' +
       (q.fig.length ? '<div class="sxFig">' + q.fig.map(function (f) { return img(f, 'Question figure'); }).join('') + '</div>' : '');
     if (q.open) {
       if (!x) html += '<div class="sxIdRow"><input class="sxIdIn" id="sxIdIn" placeholder="Type your answer" autocomplete="off"><button class="sxNb" id="sxIdGo">Check</button><button class="sxBtn" id="sxIdShow">Show answer</button></div>';
