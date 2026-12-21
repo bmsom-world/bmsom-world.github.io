@@ -79,6 +79,15 @@
     '#sxHub .sxOpt.s-dim{opacity:.85}#sxHub .sxOpt.s-out{opacity:.45;text-decoration:line-through}',
     /* inline per-choice rationale, directly under its own choice */
     '#sxHub .sxWhy{border-left:4px solid var(--nrl);border-radius:0 0 12px 12px;background:var(--nrb);color:var(--nrt);margin:0 14px 0 58px;padding:10px 14px 12px;font:400 14px/1.5 Arial,Helvetica,sans-serif}',
+    '#sxHub .rBlocks{min-width:0;overflow-wrap:anywhere}',
+    '#sxHub .rBlocks p{margin:0 0 .65em}',
+    '#sxHub .rBlocks ul,#sxHub .rBlocks ol{margin:.25em 0 .7em;padding-inline-start:1.55em}',
+    '#sxHub .rBlocks li+li{margin-top:.28em}',
+    '#sxHub .rBlocks .rTable{max-width:100%;overflow-x:auto;margin:.5em 0 .7em}',
+    '#sxHub .rBlocks table{border-collapse:collapse;width:max-content;min-width:100%;max-width:none}',
+    '#sxHub .rBlocks th,#sxHub .rBlocks td{padding:.35em .6em;border:1px solid var(--line);text-align:start;vertical-align:top;white-space:normal;max-width:18rem}',
+    '#sxHub .rBlocks th{font-weight:700;background:var(--p2);color:var(--ink)}',
+    '#sxHub .rBlocks>p:last-child,#sxHub .rBlocks>ul:last-child,#sxHub .rBlocks>ol:last-child,#sxHub .rBlocks>.rTable:last-child{margin-bottom:0}',
     '#sxHub .sxWhy .s-h{font-weight:700;margin-right:6px}',
     '#sxHub .sxBlock.s-key .sxWhy{border-left-color:var(--okln);background:var(--okrb);color:var(--okrt)}',
     '#sxHub .sxBlock.s-pick .sxWhy{border-left-color:var(--badln);background:var(--badrb);color:var(--badrt)}',
@@ -188,6 +197,58 @@
       return c ? '<' + tag + ' class="k-' + c + '">' + inner + '</' + tag + '>' : m;
     });
     return t;
+  }
+  /* Rationale-only blocks. Text still passes through the existing escaping
+     and inline emphasis renderer; supplied HTML never becomes a table/list. */
+  function rationaleRich(value) {
+    var lines = String(value || '').replace(/\r\n?/g, '\n').replace(/<br\s*\/?>/gi, '\n').split('\n');
+    var out = [], i = 0;
+    function cells(line) {
+      var t = line.trim();
+      if (t.indexOf('|') < 0) return [];
+      return t.replace(/^\|/, '').replace(/\|$/, '').split('|').map(function (s) { return s.trim(); });
+    }
+    function tableCols(at) {
+      if (at + 1 >= lines.length) return 0;
+      var head = cells(lines[at]), rule = cells(lines[at + 1]);
+      return head.length > 1 && rule.length === head.length && rule.every(function (s) { return /^:?-{3,}:?$/.test(s); }) ? head.length : 0;
+    }
+    function bullet(s) { return /^\s*([-*+•◦▪‣]|\d+[.)])\s+(.+)$/.exec(s); }
+    function ordered(m) { return /^\d/.test(m[1]); }
+    while (i < lines.length) {
+      if (!lines[i].trim()) { i++; continue; }
+      var width = tableCols(i);
+      if (width) {
+        var head = cells(lines[i]), rows = [];
+        i += 2;
+        while (i < lines.length) {
+          var row = cells(lines[i]);
+          if (row.length !== width || tableCols(i)) break;
+          rows.push('<tr>' + row.map(function (s) { return '<td>' + rich(s) + '</td>'; }).join('') + '</tr>');
+          i++;
+        }
+        out.push('<div class="rTable" tabindex="0" role="region" aria-label="Rationale table"><table><thead><tr>' +
+          head.map(function (s) { return '<th scope="col">' + rich(s) + '</th>'; }).join('') +
+          '</tr></thead><tbody>' + rows.join('') + '</tbody></table></div>');
+        continue;
+      }
+      var mark = bullet(lines[i]);
+      if (mark) {
+        var isOrdered = ordered(mark), tag = isOrdered ? 'ol' : 'ul', li = [], start = isOrdered ? parseInt(mark[1], 10) : 1;
+        while (i < lines.length && (mark = bullet(lines[i])) && ordered(mark) === isOrdered) {
+          var item = [mark[2]];
+          i++;
+          while (i < lines.length && /^\s{2,}\S/.test(lines[i]) && !bullet(lines[i]) && !tableCols(i)) item.push(lines[i++].trim());
+          li.push('<li>' + rich(item.join('\n')) + '</li>');
+        }
+        out.push('<' + tag + (isOrdered && start !== 1 ? ' start="' + start + '"' : '') + '>' + li.join('') + '</' + tag + '>');
+        continue;
+      }
+      var para = [lines[i++]];
+      while (i < lines.length && lines[i].trim() && !bullet(lines[i]) && !tableCols(i)) para.push(lines[i++]);
+      out.push('<p>' + rich(para.join('\n')) + '</p>');
+    }
+    return out.join('');
   }
   function plain(s) { return String(s || '').replace(/<[^>]+>/g, '').replace(/\*\*/g, ''); }
 
@@ -1081,7 +1142,7 @@
         if (x) {
           var rt = r.choiceRationales && r.choiceRationales[l];
           if (plain(rt) || q.cut[l]) {
-            why = '<div class="sxWhy">' + rich(rt || '') +
+            why = '<div class="sxWhy rBlocks">' + rationaleRich(rt || '') +
               (q.cut[l] ? '<div class="sxCut">' + img(q.cut[l], 'Reference for choice ' + l) + '</div>' : '') + '</div>';
           }
         }
@@ -1111,13 +1172,13 @@
         html += '<div class="sxAns">Answer: ' + rich(r.correctAnswer || r.correctAnswerText) + '</div>' +
           (x.p ? '<div class="sxRat"><span class="s-h">You wrote:</span>' + esc(x.p) + '</div>' : '') +
           (!x.ok ? '<div style="margin-top:8px"><button class="sxBtn" id="sxCountOk">I was right — count it</button></div>' : '');
-        if (plain(r.rationale)) html += '<div class="sxXp">' + rich(r.rationale) + '</div>';
+        if (plain(r.rationale)) html += '<div class="sxXp rBlocks">' + rationaleRich(r.rationale) + '</div>';
       } else {
         html += '<div class="sxAns">Answer: ' + esc(q.key) + '. ' + rich(r.choices[q.key] || r.correctAnswerText || '') + '</div>';
       }
       html += '</div>';
       var rImgs = (r.rationaleImages || []).filter(Boolean);
-      if (!q.open && plain(r.rationale)) html += '<section class="sxXp" aria-label="Full rationale"><div class="s-h"><strong>Full rationale</strong></div>' + rich(r.rationale) + (rImgs.length && plain(r.rationale).length > 40 ? '<div class="sxFig">' + rImgs.map(function (f) { return img(f, 'Rationale figure'); }).join('') + '</div>' : '') + '</section>';
+      if (!q.open && plain(r.rationale)) html += '<section class="sxXp rBlocks" aria-label="Full rationale"><div class="s-h"><strong>Full rationale</strong></div>' + rationaleRich(r.rationale) + (rImgs.length && plain(r.rationale).length > 40 ? '<div class="sxFig">' + rImgs.map(function (f) { return img(f, 'Rationale figure'); }).join('') + '</div>' : '') + '</section>';
     }
     html += '<div class="sxNav"><button class="sxNb" id="sxPrev" ' + (idx ? '' : 'disabled') + '>← Prev</button><span class="sxCtr">' + (idx + 1) + ' of ' + view.length + '</span><button class="sxNb" id="sxNext" ' + (idx < view.length - 1 ? '' : 'disabled') + '>Next →</button></div>';
     el.innerHTML = html;
