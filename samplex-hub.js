@@ -1187,6 +1187,7 @@
     S.pos[posKey()] = q.id;
     var out = q.open ? '' : eliminated(q);
     var html = '<div class="sxTags"><span class="sxTag s-yr">' + esc(q.yr) + '</span>' + (TYN > 1 ? '<span class="sxTag s-ty">' + esc(q.ty) + '</span>' : '') + '<span class="sxTag">' + esc(q.tp) + '</span>' +
+      (r.subtopic && r.subtopic !== q.tp ? '<span class="sxTag">' + esc(r.subtopic) + '</span>' : '') +
       (q.ex && q.as !== q.tp ? '<span class="sxTag" title="' + esc(q.exRaw || q.ex) + '">' + esc(q.as) + '</span>' : '') +
       (q.sf && q.sf !== 'Source not recorded' && q.sf.toLowerCase() !== String(q.ex || '').toLowerCase() ? '<span class="sxTag s-sf" title="Source file: ' + esc(String(q.raw.sourceTitle || q.sf)) + '">\uD83D\uDCC4 ' + esc(q.sf.length > 38 ? q.sf.slice(0, 36) + '…' : q.sf) + '</span>' : '') +
       (q.hy ? '<span class="sxTag s-hy">★ High-yield</span>' : '') +

@@ -567,11 +567,21 @@
       var head = rows.shift() || [];
       return rows.map(function (r) { var o = {}; head.forEach(function (h, k) { o[String(h).trim()] = r[k] || ''; }); return o; });
     }
+    /* Source PDFs keep their Drive names; only the label on screen is tidied. */
+    function tidyName(f) {
+      return String(f || '').replace(/\.pdf$/i, '').trim()
+        .replace(/\bBichem\b/, 'Biochem').replace(/\bBehaviorla\b/, 'Behavioral').replace(/\bPsyciatry\b/, 'Psychiatry')
+        .replace(/\bblock\s*(\d)/gi, 'Block $1').replace(/^Patho neuro\b/, 'Patho Neuro');
+    }
     function list(s) { return String(s || '').split(/\s*[|\n]\s*/).map(function (x) { return x.trim(); }).filter(Boolean); }
     function toQ(r) {
       var L = 'ABCDEFGHIJ'.split(''), choices = {}, cr = {};
       var key = String(r.Correct_Answer || '').trim().toUpperCase();
       var edu = String(r.Educational_Objective || '').trim();
+      /* System comes from the sheet's System column (filled from SYSTEM_MAP by
+         source file); the per-question Topic shows on the card instead. */
+      var sys = String(r.System || '').trim(), topic = String(r.Topic || '').trim();
+      if (sys === 'Unmapped') sys = '';
       L.forEach(function (l) {
         var c = String(r['Choice_' + l] || '').trim(); if (!c) return;
         choices[l] = c;
@@ -587,8 +597,8 @@
         referenceImages: list(r.Question_Images).map(function (f) { return { fileId: f, imageType: 'QUESTION_FIGURE' }; }),
         rationaleImages: list(r.Rationale_Images),
         discipline: String(r.Discipline || '').trim() || 'USMLE',
-        lessonLabel: String(r.Topic || '').trim(), topic: String(r.Topic || '').trim(),
-        assessmentLabel: String(r.Source_File || '').replace(/\.pdf$/i, '').trim() || 'USMLE SBR', sourceTitle: r.Source_File, questionType: 'MULTIPLE_CHOICE'
+        lessonLabel: sys || topic, topic: topic, subtopic: sys && topic !== sys ? topic : '',
+        assessmentLabel: tidyName(r.Source_File) || 'USMLE SBR', sourceTitle: tidyName(r.Source_File), questionType: 'MULTIPLE_CHOICE'
       };
     }
     function keep(r) { var st = String(r.Status || '').trim().toUpperCase(); return r.Question_ID && String(r.Question || '').trim() && st !== 'HIDDEN' && st !== 'DRAFT'; }
@@ -977,13 +987,13 @@
   function renderFilters() {
     var rows = {
       as: chipRow('Exam', 'as', EXO), yr: chipRow('Discipline', 'yr', YRO), sh: chipRow('Shift', 'sh', SHO),
-      tp: chipRow('Topic', 'tp', TPO), ty: chipRow('Type', 'ty', TYPE_ORDER),
+      tp: chipRow('System', 'tp', TPO), ty: chipRow('Type', 'ty', TYPE_ORDER),
       src: chipRow('Source', 'src', ['Original samplex', 'Modified samplex', 'Authentic exam archive', 'Other']),
       sf: ''
     };
     var order = S.tab === 'type' ? ['ty', 'yr', 'sh', 'tp', 'sf', 'src'] : S.tab === 'case' ? ['yr', 'sh', 'tp', 'sf', 'src'] : S.tab === 'exam' ? ['yr', 'as', 'sh', 'ty', 'sf', 'src'] : ['yr', 'sh', 'tp', 'ty', 'sf', 'src'];
     var focused = document.activeElement && document.activeElement.id;
-    if (S.tab === 'stats') $('#usFilters').innerHTML = chipRow('Topic', 'tp', TPO) + chipRow('Discipline', 'yr', YRO);
+    if (S.tab === 'stats') $('#usFilters').innerHTML = chipRow('System', 'tp', TPO) + chipRow('Discipline', 'yr', YRO);
     else if (S.tab === 'trend') $('#usFilters').innerHTML = chipRow('Discipline', 'yr', YRO) + chipRow('Shift', 'sh', SHO) + chipRow('Exam', 'as', EXO) + searchRow();
     else $('#usFilters').innerHTML = order.map(function (k) { return rows[k]; }).join('') + moreRow() + searchRow();
     Array.prototype.forEach.call(document.querySelectorAll('#usHub .usTab'), function (t) { t.setAttribute('aria-selected', String(t.dataset.tab === S.tab)); });
@@ -1053,7 +1063,7 @@
         }).join('') + '</tbody></table>'
       : '<p class="usNote">Finish a pass, then press “Reset answers in view” to close the round and start a fresh one. Each round is listed here.</p>') + '</div>';
 
-    h += '<div class="usStatBox"><h4>Weak topics</h4>' + (weak.length
+    h += '<div class="usStatBox"><h4>Weak systems</h4>' + (weak.length
       ? '<ul class="usBars">' + weak.map(function (x) {
           return '<li><span class="usBarL">' + esc(x.tp) + '</span>' +
             '<span class="usBar"><i style="width:' + Math.round(100 * x.pct) + '%"></i></span>' +
@@ -1240,6 +1250,7 @@
     S.pos[posKey()] = q.id;
     var out = q.open ? '' : eliminated(q);
     var html = '<div class="usTags"><span class="usTag s-yr">' + esc(q.yr) + '</span>' + (TYN > 1 ? '<span class="usTag s-ty">' + esc(q.ty) + '</span>' : '') + '<span class="usTag">' + esc(q.tp) + '</span>' +
+      (r.subtopic && r.subtopic !== q.tp ? '<span class="usTag">' + esc(r.subtopic) + '</span>' : '') +
       (q.ex && q.as !== q.tp ? '<span class="usTag" title="' + esc(q.exRaw || q.ex) + '">' + esc(q.as) + '</span>' : '') +
       (q.sf && q.sf !== 'Source not recorded' && q.sf.toLowerCase() !== String(q.ex || '').toLowerCase() ? '<span class="usTag s-sf" title="Source file: ' + esc(String(q.raw.sourceTitle || q.sf)) + '">\uD83D\uDCC4 ' + esc(q.sf.length > 38 ? q.sf.slice(0, 36) + '…' : q.sf) + '</span>' : '') +
       (q.hy ? '<span class="usTag s-hy">★ High-yield</span>' : '') +
@@ -1435,7 +1446,7 @@
          did from the lesson samplex buttons is already here. */
       seedHistory(subj);
       var yrs = YRO.filter(function (y) { return yearRank(y) > 0; });
-      $('#usSub').textContent = D.length ? (D.length.toLocaleString() + ' questions · ' + TPO.length + ' topics · ' + EXO.length + ' assessments' + (yrs.length ? ' · Batches ' + yearRank(yrs[yrs.length - 1]) + '–' + yearRank(yrs[0]) : '')) : 'No questions loaded yet.';
+      $('#usSub').textContent = D.length ? (D.length.toLocaleString() + ' questions · ' + TPO.length + ' systems · ' + EXO.length + ' assessments' + (yrs.length ? ' · Batches ' + yearRank(yrs[yrs.length - 1]) + '–' + yearRank(yrs[0]) : '')) : 'No questions loaded yet.';
       if (!D.length) {
         $('#usFilters').hidden = false;
         $('#usFilters').innerHTML = '<div class="usEmpty">No questions have reached this device yet. The first time you open a subject, its question bank can take a minute to download.<br><button class="usBtn" id="usRetry">Try again</button></div>';

@@ -46,11 +46,21 @@ LOADER = r"""function loadSubject(subj, onProgress) {
       var head = rows.shift() || [];
       return rows.map(function (r) { var o = {}; head.forEach(function (h, k) { o[String(h).trim()] = r[k] || ''; }); return o; });
     }
+    /* Source PDFs keep their Drive names; only the label on screen is tidied. */
+    function tidyName(f) {
+      return String(f || '').replace(/\.pdf$/i, '').trim()
+        .replace(/\bBichem\b/, 'Biochem').replace(/\bBehaviorla\b/, 'Behavioral').replace(/\bPsyciatry\b/, 'Psychiatry')
+        .replace(/\bblock\s*(\d)/gi, 'Block $1').replace(/^Patho neuro\b/, 'Patho Neuro');
+    }
     function list(s) { return String(s || '').split(/\s*[|\n]\s*/).map(function (x) { return x.trim(); }).filter(Boolean); }
     function toQ(r) {
       var L = 'ABCDEFGHIJ'.split(''), choices = {}, cr = {};
       var key = String(r.Correct_Answer || '').trim().toUpperCase();
       var edu = String(r.Educational_Objective || '').trim();
+      /* System comes from the sheet's System column (filled from SYSTEM_MAP by
+         source file); the per-question Topic shows on the card instead. */
+      var sys = String(r.System || '').trim(), topic = String(r.Topic || '').trim();
+      if (sys === 'Unmapped') sys = '';
       L.forEach(function (l) {
         var c = String(r['Choice_' + l] || '').trim(); if (!c) return;
         choices[l] = c;
@@ -66,8 +76,8 @@ LOADER = r"""function loadSubject(subj, onProgress) {
         referenceImages: list(r.Question_Images).map(function (f) { return { fileId: f, imageType: 'QUESTION_FIGURE' }; }),
         rationaleImages: list(r.Rationale_Images),
         discipline: String(r.Discipline || '').trim() || 'USMLE',
-        lessonLabel: String(r.Topic || '').trim(), topic: String(r.Topic || '').trim(),
-        assessmentLabel: String(r.Source_File || '').replace(/\.pdf$/i, '').trim() || 'USMLE SBR', sourceTitle: r.Source_File, questionType: 'MULTIPLE_CHOICE'
+        lessonLabel: sys || topic, topic: topic, subtopic: sys && topic !== sys ? topic : '',
+        assessmentLabel: tidyName(r.Source_File) || 'USMLE SBR', sourceTitle: tidyName(r.Source_File), questionType: 'MULTIPLE_CHOICE'
       };
     }
     function keep(r) { var st = String(r.Status || '').trim().toUpperCase(); return r.Question_ID && String(r.Question || '').trim() && st !== 'HIDDEN' && st !== 'DRAFT'; }
@@ -105,12 +115,13 @@ sub("function subjectSwitcher() {", "function subjectSwitcher() { return '';")
 sub("function subjectName() {", "function subjectName() { return 'USMLE SBR';")
 sub("<button class=\"usBtn\" id=\"usToLessons\">Lessons ↓</button>", "")
 
-# 5. The sheet's Topic column is a topic, not a course lesson, and the source
+# 5. Questions group by organ system (the sheet's System column), not by course
+#    lesson, and the source
 #    file is the same thing as the assessment, so name the first plainly and
 #    drop the duplicate source-file filters.
-sub("chipRow('Lesson', 'tp', TPO)", "chipRow('Topic', 'tp', TPO)", 0)
-sub("' lessons · '", "' topics · '")
-sub("<h4>Weak lessons</h4>", "<h4>Weak topics</h4>")
+sub("chipRow('Lesson', 'tp', TPO)", "chipRow('System', 'tp', TPO)", 0)
+sub("' lessons · '", "' systems · '")
+sub("<h4>Weak lessons</h4>", "<h4>Weak systems</h4>")
 sub("sf: chipRow('Source file', 'sf', SFO)", "sf: ''")
 sub("chipRow('Source file', 'sf', SFO) + searchRow()", "searchRow()")
 sub("(SFO.length > CHIP_CAP ? '<select id=\"usSf\"", "(false ? '<select id=\"usSf\"")
