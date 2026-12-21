@@ -583,7 +583,21 @@
         .replace(/\bblock\s*(\d)/gi, 'Block $1').replace(/^Patho neuro\b/, 'Patho Neuro');
     }
     function list(s) { return String(s || '').split(/\s*[|\n]\s*/).map(function (x) { return x.trim(); }).filter(Boolean); }
+    // Source-checked OCR spacing repair only; keep the CSV/snapshot immutable.
+    function usOcrStudyText(value, femoral, field) {
+      if (typeof value !== 'string') return value;
+      if (field === 'stem') return femoral ? value.replace(/\bassoc iated\b/g, 'associated') : value;
+      if (field !== 'rationale') return value;
+      var t = value.replace(/\bHoweve r\b/g, 'However');
+      if (!femoral) return t;
+      return t.replace(/\bforame n ova le\b/g, 'foramen ovale')
+        .replace(/\basce nding\b/g, 'ascending')
+        .replace(/\bmyoca rdium\b/g, 'myocardium')
+        .replace(/\bcatherization\b/g, 'catheterization')
+        .replace(/\baccesse d\b/g, 'accessed');
+    }
     function toQ(r) {
+      var id = String(r.Question_ID || '').trim(), femoral = id === 'USMLE-SBR-0659';
       var L = 'ABCDEFGHIJ'.split(''), choices = {}, cr = {}, authored = {};
       var key = String(r.Correct_Answer || '').trim().toUpperCase();
       var edu = String(r.Educational_Objective || '').trim();
@@ -594,16 +608,16 @@
       L.forEach(function (l) {
         var c = String(r['Choice_' + l] || '').trim(); if (!c) return;
         choices[l] = c;
-        var t = String(r['Rationale_' + l] || '').trim();
+        var t = usOcrStudyText(String(r['Rationale_' + l] || '').trim(), femoral, 'rationale');
         if (t) authored[l] = true;
         if (!t && l === key) t = edu;
         if (!t) t = 'Not discussed separately in the source explanation; see the full rationale below.';
         cr[l] = t;
       });
       return {
-        id: String(r.Question_ID || '').trim(), stem: r.Question, choices: choices, correctAnswer: key,
+        id: id, stem: usOcrStudyText(r.Question, femoral, 'stem'), choices: choices, correctAnswer: key,
         choiceRationales: cr, authoredChoiceRationale: authored,
-        rationale: String(r.Rationale || '') + (edu ? '\n\n**Educational objective:** ' + edu : ''),
+        rationale: usOcrStudyText(String(r.Rationale || ''), femoral, 'rationale') + (edu ? '\n\n**Educational objective:** ' + edu : ''),
         referenceImages: list(r.Question_Images).map(function (f) { return { fileId: f, imageType: 'QUESTION_FIGURE' }; }),
         rationaleImages: list(r.Rationale_Images),
         discipline: String(r.Discipline || '').trim() || 'USMLE',
