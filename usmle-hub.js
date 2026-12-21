@@ -1433,6 +1433,13 @@
     return {texts:texts,labels:labels,main:main};
   }
 
+  // An original learning aid, separate from the source answer and source artwork.
+  function usOriginalChoiceVisual(q, letter) {
+    if (q.id !== 'USMLE-SBR-0659' || letter !== 'B' || q.key !== 'B' ||
+        q.raw.sourceTitle !== 'Cardiovascular' || q.raw.choices.B !== 'Interatrial septum' ||
+        !/right femoral vein/i.test(q.raw.stem) || !/left atrium/i.test(q.raw.stem)) return '';
+    return '<figure class="usCut"><img loading="lazy" src="/assets/transseptal-study-route.svg" alt="Femoral vein through the iliac vein and inferior vena cava to the right atrium, then through the interatrial septum at the fossa ovalis to the left atrium."><figcaption>Original anatomy schematic · <a href="https://pmc.ncbi.nlm.nih.gov/articles/PMC11632303/">Reference: 2024 AF ablation consensus</a></figcaption></figure>';
+  }
   function renderCard() {
     if (S.tab === 'stats') { $('#usCard').innerHTML = renderStats(); return; }
     if (S.tab === 'trend') { $('#usCard').innerHTML = renderTrends(); return; }
@@ -1464,10 +1471,10 @@
         else if (h >= 2 && l === out) cl = 's-out';
         var why = '';
         if (x) {
-          var rt = ratioPlan.texts[l], tied=ratioPlan.labels[l];
-          if (plain(rt) || q.cut[l]) {
+          var rt = ratioPlan.texts[l], tied=ratioPlan.labels[l], originalVisual=usOriginalChoiceVisual(q,l);
+          if (plain(rt) || q.cut[l] || originalVisual) {
             why = '<div class="usWhy rBlocks">' + (tied ? '<div class="s-h"><strong>Choices '+esc(tied.join(', '))+'</strong></div>' : '') + rationaleRich(rt || '') +
-              (q.cut[l] ? '<div class="usCut">' + img(q.cut[l], 'Reference for choice ' + l) + '</div>' : '') + '</div>';
+              (q.cut[l] ? '<div class="usCut">' + img(q.cut[l], 'Reference for choice ' + l) + '</div>' : '') + originalVisual + '</div>';
           }
         }
         return '<div class="usBlock ' + bl + '">' +

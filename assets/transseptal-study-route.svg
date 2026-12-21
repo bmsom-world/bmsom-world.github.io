@@ -1,0 +1,29 @@
+<svg xmlns="http://www.w3.org/2000/svg" width="500" height="405" viewBox="0 0 500 405" role="img" aria-labelledby="title desc">
+  <title id="title">Venous route to the left atrium</title>
+  <desc id="desc">From the femoral vein, the route passes through the iliac vein and inferior vena cava to the right atrium. It crosses the interatrial septum at the fossa ovalis to reach the left atrium.</desc>
+  <defs><marker id="arrow" markerWidth="8" markerHeight="8" refX="6" refY="3" orient="auto"><path d="M0 0 L6 3 L0 6Z" fill="#42607f"/></marker></defs>
+  <rect width="500" height="405" fill="#f7fafc" rx="12"/>
+  <g font-family="system-ui,sans-serif" text-anchor="middle" fill="#142a42">
+    <text x="250" y="31" font-size="20" font-weight="700">Venous route to the left atrium</text>
+    <text x="250" y="52" font-size="13" fill="#496077">Anatomy schematic · not to scale</text>
+    <g stroke="#a2b7ce" fill="#e8f1fa">
+      <rect x="75" y="72" width="350" height="36" rx="8"/>
+      <rect x="75" y="128" width="350" height="36" rx="8"/>
+      <rect x="75" y="184" width="350" height="36" rx="8"/>
+      <rect x="75" y="240" width="350" height="49" rx="8" fill="#e4f5ec" stroke="#539275" stroke-width="2"/>
+      <rect x="75" y="309" width="350" height="36" rx="8"/>
+    </g>
+    <g font-size="18" font-weight="600">
+      <text x="250" y="96">Femoral vein</text>
+      <text x="250" y="152">Iliac vein → inferior vena cava</text>
+      <text x="250" y="208">Right atrium</text>
+      <text x="250" y="261">Interatrial septum</text>
+      <text x="250" y="332">Left atrium</text>
+    </g>
+    <text x="250" y="279" font-size="14">Crossing at the fossa ovalis</text>
+    <text x="250" y="379" font-size="15" fill="#314f69">The septum separates the two atria.</text>
+  </g>
+  <g stroke="#42607f" stroke-width="2" marker-end="url(#arrow)">
+    <path d="M250 110v15"/><path d="M250 166v15"/><path d="M250 222v15"/><path d="M250 291v15"/>
+  </g>
+</svg>
