@@ -298,6 +298,22 @@
         .sort().join('|') === 'false|true';
   }
 
+  function sxSimpleNativeTF(q) {
+    if(!q || !q.raw || !q.letters || !isGenuineTF(q) || q.letters.indexOf(q.key)<0)return false;
+    var t=String(q.raw.questionType||'').trim().toUpperCase(),
+        f=String(q.raw.responseFormat||'').trim().toUpperCase();
+    if(!(t==='TRUE_FALSE'||f==='TRUE_FALSE')||(t&&t!=='TRUE_FALSE')||(f&&f!=='TRUE_FALSE'))return false;
+    return q.letters.map(function(l){return String(q.raw.choices[l]||'').trim().toLowerCase();}).sort().join('|')==='false|true';
+  }
+  function sxSimpleTFStem(stem, simple) {
+    var original=String(stem==null?'':stem);
+    if(!simple)return original;
+    var m=/^[ \t]*Write[ \t]+TRUE[ \t]+or[ \t]+FALSE[ \t]*:[ \t]*(?:\r?\n[ \t]*)?/i.exec(original);
+    if(!m || !/\p{L}|\p{N}/u.test(original.slice(m[0].length)))return original;
+    // A more specific drafting/correction direction must remain printed as-is.
+    if(/^(?:if\s+(?:it\s+is\s+)?false\b|correct\s|justify\s|give\s+(?:a|the)\s+reason\b|explain\s)/i.test(original.slice(m[0].length)))return original;
+    return original.slice(m[0].length);
+  }
   /* ---------- question model ---------- */
   var TYPE_ORDER = ['Multiple Choice', 'True or False', 'Identification', 'Matching', 'Classification', 'Multiple Response'];
   function typeOf(q) {
@@ -1648,7 +1664,7 @@ function comparisonBoxes(parts, neutralFace) {
     var mg=sxmActive();if(mg&&mg.rows){sxmRender(el,mg);return;}
     var caseBox=sxCaseContext(q), comparison=caseBox?null:sxComparisonActive(q);
     var idOpen=sxIdentification(q), idKey=idOpen?sxIdentificationKey(q):'', idRevealed=idOpen&&!x&&idKey&&sxIDRevealed(q);
-    var tf = isGenuineTF(q), mainRatio = r.rationale, worked = sxWorkedFor(q, x);
+    var tf = isGenuineTF(q), simpleTF = sxSimpleNativeTF(q), mainRatio = r.rationale, worked = sxWorkedFor(q, x);
     if (tf && x) {
       if (tfRationalePlaceholder(mainRatio)) mainRatio = '';
       if (!tfRationaleKey(mainRatio) && plain(r.choices[q.key]).trim().toLowerCase().replace(/[.]$/, '') === 'false') {
@@ -1663,7 +1679,7 @@ function comparisonBoxes(parts, neutralFace) {
       (q.sf && q.sf !== 'Source not recorded' && q.sf.toLowerCase() !== String(q.ex || '').toLowerCase() ? '<span class="sxTag s-sf" title="Source file: ' + esc(String(q.raw.sourceTitle || q.sf)) + '">\uD83D\uDCC4 ' + esc(q.sf.length > 38 ? q.sf.slice(0, 36) + '…' : q.sf) + '</span>' : '') +
       (q.hy ? '<span class="sxTag s-hy">★ High-yield</span>' : '') +
       '<button class="sxStar ' + (S.star[q.id] ? 's-on' : '') + '" id="sxStarBtn" aria-pressed="' + !!S.star[q.id] + '">' + (S.star[q.id] ? '★ Starred' : '☆ Star') + '</button></div>' +
-      (comparison ? comparisonBoxes(comparison,questionFace)+'<div class="sxQ"><span class="sxN">'+(idx+1)+'.</span>'+(comparison.prompt?questionFace(comparison.prompt,x):'<span class="sxSrOnly">Compare the displayed items.</span>')+'</div>' : caseBox ? sxCaseHeader(caseBox)+'<div class="sxQ"><span class="sxN">' + (idx + 1) + '.</span>' + questionFace(caseBox.prompt,x) + '</div>' : (function(){var m=sxmKnown(q,true), text=m?sxmCase(r.stem,m.directions,m.caseFoldDirections):r.stem, show=m&&text!==String(r.stem||"");return (show?sxmBox("Instructions",m.directions,x)+sxmBox("Shared case",m.sharedCaseText,x):"")+'<div class="sxQ"><span class="sxN">' + (idx + 1) + '.</span>' + questionFace(show?text:printedMatchingStem(r.stem), x) + '</div>';})()) +
+      (comparison ? comparisonBoxes(comparison,questionFace)+'<div class="sxQ"><span class="sxN">'+(idx+1)+'.</span>'+(comparison.prompt?questionFace(comparison.prompt,x):'<span class="sxSrOnly">Compare the displayed items.</span>')+'</div>' : caseBox ? sxCaseHeader(caseBox)+'<div class="sxQ"><span class="sxN">' + (idx + 1) + '.</span>' + questionFace(caseBox.prompt,x) + '</div>' : (function(){var m=sxmKnown(q,true), text=m?sxmCase(r.stem,m.directions,m.caseFoldDirections):r.stem, show=m&&text!==String(r.stem||"");return (show?sxmBox("Instructions",m.directions,x)+sxmBox("Shared case",m.sharedCaseText,x):"")+'<div class="sxQ"><span class="sxN">' + (idx + 1) + '.</span>' + questionFace(show?text:sxSimpleTFStem(printedMatchingStem(r.stem),simpleTF), x) + '</div>';})()) +
       (q.fig.length ? '<div class="sxFig">' + q.fig.map(function (f) { return img(f, 'Question figure'); }).join('') + '</div>' : '');
     if (q.open) {
       if (!x && idOpen) {
@@ -1686,7 +1702,7 @@ function comparisonBoxes(parts, neutralFace) {
             rt = clean !== rt ? clean : withoutComparisonChoiceHeading(rt, l, r.choices[l], r);
           }
           if (plain(rt) || q.cut[l]) {
-            why = '<div class="sxWhy rBlocks">' + (tf && plain(rt) ? '<div class="s-h"><strong>Additional explanation: ' + rich(r.choices[l]) + '</strong></div>' : '') + rationaleRich(rt || '') +
+            why = '<div class="sxWhy rBlocks">' + (tf && plain(rt) ? '<div class="s-h"><strong>Additional explanation' + (simpleTF ? '' : ': ' + rich(r.choices[l])) + '</strong></div>' : '') + rationaleRich(rt || '') +
               (q.cut[l] ? '<div class="sxCut">' + img(q.cut[l], 'Reference for choice ' + l) + '</div>' : '') + '</div>';
           }
         }
@@ -1729,6 +1745,8 @@ function comparisonBoxes(parts, neutralFace) {
             (!x.ok ? '<div style="margin-top:8px"><button class="sxBtn" id="sxCountOk">I was right — count it</button></div>' : '');
           if (plain(r.rationale)) html += '<div class="sxXp rBlocks">' + rationaleRich(r.rationale) + '</div>';
         }
+      } else if (showFeedbackBox && simpleTF) {
+        html += '<span class="sxSrOnly">Correct answer: '+esc(plain(r.choices[q.key]))+'</span>';
       } else if (showFeedbackBox) {
         html += '<div class="sxAns">Answer: ' + esc(q.key) + '. ' + rich(r.choices[q.key] || r.correctAnswerText || '') + '</div>';
       }
