@@ -1,0 +1,99 @@
+/* BMSOM World: faster question downloads.
+   The page's own question-cache download asks the server for four blocks,
+   waits for the slowest of the four, pauses, then asks for four more, and
+   starts again from block 0 if any one block fails. This replaces it with the
+   same download, done as a steady queue (no waiting on the slowest block),
+   a few quiet retries per block, and resume: blocks that already arrived are
+   kept, so a dropped connection or a closed tab carries on where it stopped.
+   It stores exactly what the page stores, so the page reads it unchanged. */
+(function () {
+  'use strict';
+  var W = window, CONC = 6, TRIES = 4;
+  function ready() {
+    return typeof W.bmsomQCacheSync_ === 'function' && typeof W.bmsomQCacheMetaKey_ === 'function' &&
+      typeof W.bmsomQCacheReadyFile_ === 'function' && typeof W.bmsomQCacheTx_ === 'function' &&
+      typeof W.bmsomQCacheUnzip_ === 'function' && W.bmsomQCacheSyncing_ && W.bmsomQCacheMem_ &&
+      typeof W.bmsomCanReadPackedQuiz_ === 'function';
+  }
+  function rpc(fn, args) {
+    return new Promise(function (resolve, reject) {
+      google.script.run.withSuccessHandler(resolve).withFailureHandler(reject)[fn].apply(null, args);
+    });
+  }
+  function wait(ms) { return new Promise(function (r) { setTimeout(r, ms); }); }
+  function readMeta(key) {
+    var rec = null;
+    return Promise.resolve(W.bmsomQCacheTx_('meta', 'readonly', function (s) {
+      var r = s.get(key); r.onsuccess = function () { rec = r.result || null; };
+    })).then(function () { return rec; }, function () { return null; });
+  }
+  function block(subject, file, i, n) {
+    return rpc('getQuestionCacheBlock', [subject, file, i]).then(W.bmsomQCacheUnzip_).catch(function (err) {
+      if (n + 1 >= TRIES) throw err;
+      return wait(800 * Math.pow(2, n) + Math.random() * 400).then(function () { return block(subject, file, i, n + 1); });
+    });
+  }
+  function sync(subject) {
+    subject = String(subject || '').toUpperCase();
+    var busy = W.bmsomQCacheSyncing_;
+    if (!subject || busy[subject] || !W.bmsomCanReadPackedQuiz_()) return;
+    busy[subject] = true;
+    var key = W.bmsomQCacheMetaKey_(subject);
+    rpc('getQuestionCacheManifest', [subject]).then(function (man) {
+      if (!man || !man.file || !man.blocks) return;
+      return W.bmsomQCacheReadyFile_(subject).then(function (have) {
+        if (have === man.file) return;
+        return readMeta(key).then(function (rec) {
+          var done = rec && rec.file === man.file && !rec.complete && Array.isArray(rec.done) ? rec.done.slice() : [];
+          var seen = {}; done.forEach(function (i) { seen[i] = 1; });
+          var todo = []; for (var i = 0; i < man.blocks; i++) if (!seen[i]) todo.push(i);
+          var failed = 0, saveT = 0;
+          function saveMeta() {
+            return W.bmsomQCacheTx_('meta', 'readwrite', function (s) {
+              s.put({ file: man.file, complete: false, at: Date.now(), done: done.slice() }, key);
+            });
+          }
+          function worker() {
+            var i = todo.shift();
+            if (i == null) return Promise.resolve();
+            return block(subject, man.file, i, 0).then(function (b) {
+              return W.bmsomQCacheTx_('q', 'readwrite', function (s) {
+                (b.questions || []).forEach(function (q) { s.put({ f: man.file, q: q }, subject + '|' + q.id); });
+              }).then(function () {
+                done.push(i);
+                clearTimeout(saveT); saveT = setTimeout(saveMeta, 400);
+              });
+            }, function (err) {
+              failed++; console.warn('question cache block', subject, i, err);
+              /* Several blocks in a row failing means the connection or the
+                 server is down: stop and resume on the next visit. */
+              if (failed >= 6) todo.length = 0;
+            }).then(worker);
+          }
+          W.bmsomQCacheMem_[key] = '';
+          return saveMeta().then(function () {
+            var ws = []; for (var k = 0; k < Math.min(CONC, todo.length || 1); k++) ws.push(worker());
+            return Promise.all(ws);
+          }).then(function () {
+            clearTimeout(saveT);
+            if (failed || done.length < man.blocks) return saveMeta();
+            return W.bmsomQCacheTx_('meta', 'readwrite', function (s) {
+              s.put({ file: man.file, complete: true, at: Date.now(), count: man.count }, key);
+            }).then(function () { W.bmsomQCacheMem_[key] = man.file; });
+          });
+        });
+      });
+    }).catch(function (err) { console.warn('question cache sync', subject, err); })
+      .then(function () { busy[subject] = false; });
+  }
+  function install() {
+    if (!ready()) return false;
+    if (W.bmsomQCacheSync_.__fast) return true;
+    sync.__fast = true;
+    W.bmsomQCacheSync_ = sync;
+    return true;
+  }
+  if (!install()) {
+    var n = 0, t = setInterval(function () { if (install() || ++n > 40) clearInterval(t); }, 250);
+  }
+})();

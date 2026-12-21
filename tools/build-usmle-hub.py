@@ -30,7 +30,7 @@ sub("'[samplex hub]", "'[usmle hub]")
 
 # 2. Questions come from the USMLE master bank sheet (live), falling back to
 #    the snapshot usmle-sbr.json kept in this repository.
-LOADER = r"""function loadSubject(subj, onProgress) {
+LOADER = r"""function loadSubject(subj, onProgress, onPartial) {
     var SHEET = 'https://docs.google.com/spreadsheets/d/1i6U2OJ8baS89p_B4sfg3_BKBjlde7q-ffDdxT5MYXsA/gviz/tq?tqx=out:csv&headers=1&sheet=USMLE_SBR';
     function csv(text) {
       var rows = [], row = [], f = '', q = false;
@@ -91,10 +91,10 @@ LOADER = r"""function loadSubject(subj, onProgress) {
         .then(function (p) { return (p && p.rows) || []; });
     }).then(function (rows) { return rows.filter(keep).map(toQ); });
   }
-  function loadSubjectFromCache_unused(subj, onProgress) {"""
-sub("function loadSubject(subj, onProgress) {", LOADER)
+  function loadSubjectFromCache_unused(subj, onProgress, onPartial) {"""
+sub("function loadSubject(subj, onProgress, onPartial) {", LOADER)
 # Every SBR item belongs in this hub, so the past-paper-only filter is off.
-sub("rows.filter(isSamplex).map(prep)", "rows.map(prep)")
+sub("rows.filter(isSamplex).map(prep)", "rows.map(prep)", 0)
 
 # 3. Answers stay in this browser: no server history, no outbox.
 sub("function seedHistory(subj) {", "function seedHistory(subj) { return;")

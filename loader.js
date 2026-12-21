@@ -46,9 +46,11 @@
     var inject = '<script src="bridge.js"><\/script>' +
       '<script src="/music.js" defer><\/script>' +
       '<script src="/microbiology-reviewer-link.js?v=samplex" defer><\/script>' +
-      '<script src="/samplex-hub.js?v=22" defer><\/script>' +
-      '<script src="/usmle-hub.js?v=7" defer><\/script>' +
+      '<script src="/samplex-hub.js?v=23" defer><\/script>' +
+      '<script src="/usmle-hub.js?v=8" defer><\/script>' +
       '<script src="/notes-reader.js?v=3" defer><\/script>' +
+      '<script src="/speed.js?v=1" defer><\/script>' +
+      '<script src="/ui-fixes.js?v=1" defer><\/script>' +
       '<style>#home .samplexTrends .samplexTrendHelp{display:none}</style>' +
       '<script>window.__BMSOM_PAGE_HASH=' + JSON.stringify(hash) + ';<\/script>';
     if (checkForUpdate) {

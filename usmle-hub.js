@@ -74,7 +74,7 @@
     'body.darkMode #usHub .usStar.s-on{background:#3a2f12;border-color:#6d5a24;color:#f0cd6a}',
     '#usHub .usQ{font:500 17px/1.55 Arial,Helvetica,sans-serif;margin:0 0 14px;color:var(--ink);overflow-wrap:anywhere}',
     '#usHub .usQ .usN{font-weight:900;color:var(--blue);margin-right:8px}',
-    '#usHub .usFig{margin:6px 0 13px}#usHub .usFig img,#usHub .usCut img{max-width:100%;border-radius:4px;border:1px solid var(--line);background:#fff;display:block}',
+    '#usHub .usFig{margin:6px 0 13px}#usHub .usFig img,#usHub .usCut img{max-width:100%;height:auto;border-radius:4px;border:1px solid var(--line);background:#fff;display:block;margin-left:auto;margin-right:auto}',
     '#usHub .usOpts{display:block}',
     '#usHub .usBlock{margin-bottom:8px}',
     '#usHub .usOpt{display:flex !important;gap:12px;align-items:center;text-align:left;border:1px solid var(--line2);background:var(--p);border-radius:2px;padding:11px 13px;min-height:44px;width:100%;font:700 16px/1.4 Arial,Helvetica,sans-serif;color:var(--ink)}',
@@ -551,7 +551,7 @@
     return String(q && (q.topic || q.lectureLabel) || '').trim() || 'Unsorted';
   }
 
-  function loadSubject(subj, onProgress) {
+  function loadSubject(subj, onProgress, onPartial) {
     var SHEET = 'https://docs.google.com/spreadsheets/d/1i6U2OJ8baS89p_B4sfg3_BKBjlde7q-ffDdxT5MYXsA/gviz/tq?tqx=out:csv&headers=1&sheet=USMLE_SBR';
     function csv(text) {
       var rows = [], row = [], f = '', q = false;
@@ -612,10 +612,10 @@
         .then(function (p) { return (p && p.rows) || []; });
     }).then(function (rows) { return rows.filter(keep).map(toQ); });
   }
-  function loadSubjectFromCache_unused(subj, onProgress) {
+  function loadSubjectFromCache_unused(subj, onProgress, onPartial) {
     return openDb().then(function (db) {
       try { if (typeof window.bmsomQCacheSync_ === 'function') window.bmsomQCacheSync_(subj); } catch (e) {}
-      var last = -1, same = 0, t0 = Date.now();
+      var last = -1, same = 0, t0 = Date.now(), partialAt = 0;
       var ready = typeof window.bmsomQCacheReadyFile_ === 'function' ? window.bmsomQCacheReadyFile_ : null;
       return seedLessons(subj).then(function () {
       return new Promise(function (resolve) {
@@ -629,7 +629,17 @@
             var settled = ready ? (!!done && n > 0 && same >= 1) : (n > 0 && same >= 5);
             if (settled || waited > 300000 || (!n && waited > 120000)) {
               readAll(db, subj).then(function (rows) { rows.complete = settled; resolve(rows); });
-            } else setTimeout(poll, 1200);
+              return;
+            }
+            /* On a first visit the bank arrives in blocks over a minute or
+               two. Show what has arrived so far instead of a blank wait, and
+               refresh it as more lands; the full set replaces it at the end. */
+            if (onPartial && n >= 300 && n >= partialAt * 2.5) {
+              partialAt = n;
+              readAll(db, subj).then(function (rows) { rows.complete = false; onPartial(rows); }).then(function () { setTimeout(poll, 1200); });
+              return;
+            }
+            setTimeout(poll, 1200);
           });
         })();
       });
@@ -1420,11 +1430,24 @@
     var idle = window.requestIdleCallback || function (f) { return setTimeout(f, 60); };
     new Promise(function (go) { idle(function () { go(); }, { timeout: 600 }); }).then(function () {
       if (PREPPED[subj]) return PREPPED[subj];
+      var partialN = 0;
       return loadSubject(subj, function (n) {
-        var l = $('#usLoad'); if (l) l.textContent = n ? 'Downloading the question bank… ' + n.toLocaleString() + ' so far. The first visit takes a few minutes; after that it opens straight away.' : 'Loading questions…';
+        var l = $('#usLoad'); if (l) l.textContent = n ? 'Downloading the question bank… ' + n.toLocaleString() + ' so far. Questions appear as soon as the first part arrives.' : 'Loading questions…';
+        else if (partialN && mounted && mounted.subj === subj) { var sb = $('#usSub'); if (sb && !/still downloading/.test(sb.textContent)) sb.textContent += ' · still downloading, more questions will appear'; }
+      }, function (rows) {
+        var p = rows.map(prep);
+        if (!p.length || !mounted || mounted.subj !== subj) return;
+        partialN = p.length; show(subj, p, true);
       }).then(function (rows) { var p = rows.map(prep); if (p.length && rows.complete !== false) PREPPED[subj] = p; return p; });
     }).then(function (prepped) {
       loading = false;
+      show(subj, prepped, false);
+    }).catch(function () {
+      loading = false;
+      var f = $('#usFilters'); if (f) { f.hidden = false; f.innerHTML = '<div class="usEmpty">Could not load the questions. Reload the page, then try again.<br><button class="usBtn" id="usRetry">Try again</button></div>'; }
+    });
+  }
+  function show(subj, prepped, partial) {
       if (!mounted || mounted.subj !== subj) return;
       D = prepped.slice();
       D.sort(function (a, b) { return a.id < b.id ? -1 : a.id > b.id ? 1 : 0; });
@@ -1446,18 +1469,14 @@
          did from the lesson samplex buttons is already here. */
       seedHistory(subj);
       var yrs = YRO.filter(function (y) { return yearRank(y) > 0; });
-      $('#usSub').textContent = D.length ? (D.length.toLocaleString() + ' questions · ' + TPO.length + ' systems · ' + EXO.length + ' assessments' + (yrs.length ? ' · Batches ' + yearRank(yrs[yrs.length - 1]) + '–' + yearRank(yrs[0]) : '')) : 'No questions loaded yet.';
+      $('#usSub').textContent = D.length ? (D.length.toLocaleString() + ' questions · ' + TPO.length + ' systems · ' + EXO.length + ' assessments' + (yrs.length ? ' · Batches ' + yearRank(yrs[yrs.length - 1]) + '–' + yearRank(yrs[0]) : '') + (partial ? ' · still downloading, more questions will appear' : '')) : 'No questions loaded yet.';
       if (!D.length) {
         $('#usFilters').hidden = false;
         $('#usFilters').innerHTML = '<div class="usEmpty">No questions have reached this device yet. The first time you open a subject, its question bank can take a minute to download.<br><button class="usBtn" id="usRetry">Try again</button></div>';
         return;
       }
       all();
-      applyPending();
-    }).catch(function () {
-      loading = false;
-      var f = $('#usFilters'); if (f) { f.hidden = false; f.innerHTML = '<div class="usEmpty">Could not load the questions. Reload the page, then try again.<br><button class="usBtn" id="usRetry">Try again</button></div>'; }
-    });
+      if (!partial) applyPending();
   }
   /* Switching subject inside the hub: keep the panel where it is, swap the
      data. Each subject keeps its own saved answers and filters. */
