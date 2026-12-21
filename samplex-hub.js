@@ -104,6 +104,7 @@
     '#sxHub .sxFb{margin-top:13px;border-radius:6px;padding:11px 14px;border:1px solid}',
     '#sxHub .sxFb.s-ok{background:var(--okg);border-color:var(--okb)}#sxHub .sxFb.s-bad{background:var(--badg);border-color:var(--badb)}',
     '#sxHub .sxVd{font-weight:900;font-size:14.5px;color:var(--ink)}',
+    '#sxHub .sxSrOnly{position:absolute;width:1px;height:1px;padding:0;margin:-1px;overflow:hidden;clip:rect(0,0,0,0);clip-path:inset(50%);white-space:nowrap;border:0}',
     '#sxHub .sxAns{font-weight:700;margin-top:6px;color:var(--ink)}',
     '#sxHub .sxRat{margin-top:8px;font-size:14px;color:var(--ink)}#sxHub .sxRat .s-h{font-weight:700;color:var(--mute);margin-right:6px}',
     '#sxHub .sxXp{margin-top:10px;font-size:14px;background:var(--p2);border:1px solid var(--line);border-radius:6px;padding:10px 12px;color:var(--ink)}',
@@ -1305,16 +1306,22 @@
     }
     html += '</div>';
     if (x) {
-      html += '<div class="sxFb ' + (x.ok ? 's-ok' : 's-bad') + '"><div class="sxVd">' + (x.ok ? '✔ Correct' : (q.open ? '✘ Not quite.' : '✘ Not quite — you picked ' + esc(x.p) + '.')) + '</div>';
+      var showFeedbackBox = x.ok || q.open;
+      if (showFeedbackBox) {
+        html += '<div class="sxFb ' + (x.ok ? 's-ok' : 's-bad') + '"><div class="sxVd">' + (x.ok ? '✔ Correct' : '✘ Not quite.') + '</div>';
+      } else {
+        html += '<span class="sxSrOnly">Incorrect. You picked ' + esc(x.p) + '. Correct answer: ' + esc(q.key) + '. ' +
+          esc(plain(r.choices[q.key] || r.correctAnswerText || '')) + '</span>';
+      }
       if (q.open) {
         html += '<div class="sxAns">Answer: ' + rich(r.correctAnswer || r.correctAnswerText) + '</div>' +
           (x.p ? '<div class="sxRat"><span class="s-h">You wrote:</span>' + esc(x.p) + '</div>' : '') +
           (!x.ok ? '<div style="margin-top:8px"><button class="sxBtn" id="sxCountOk">I was right — count it</button></div>' : '');
         if (plain(r.rationale)) html += '<div class="sxXp rBlocks">' + rationaleRich(r.rationale) + '</div>';
-      } else {
+      } else if (showFeedbackBox) {
         html += '<div class="sxAns">Answer: ' + esc(q.key) + '. ' + rich(r.choices[q.key] || r.correctAnswerText || '') + '</div>';
       }
-      html += '</div>';
+      if (showFeedbackBox) html += '</div>';
       var rImgs = (r.rationaleImages || []).filter(Boolean);
       if (!q.open && (plain(mainRatio) || (tf && rImgs.length))) {
         var ratioLabel = tf ? 'Explanation' : 'Full rationale';
