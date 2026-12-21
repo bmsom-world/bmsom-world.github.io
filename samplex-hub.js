@@ -40,6 +40,7 @@
     '#sxHub .sxBar .sxBtns{display:flex;flex-wrap:wrap;gap:8px}',
     '#sxHub .sxPill{background:var(--lbg);border:1px solid var(--lbd);color:var(--lfg);border-radius:4px;padding:7px 13px;font-weight:700;font-size:13.5px}',
     '#sxHub .sxPill small{font-weight:500;opacity:.8;margin-left:6px;color:var(--mute)}',
+    '#sxHub .sxWorkedSteps{padding-inline-start:1.25rem}#sxHub .sxWorkedSteps>li{margin:.6rem 0}#sxHub .sxWorkedMath{max-width:100%;overflow-x:auto;padding:.4rem .3rem;margin:.25rem 0;background:var(--p);border:1px solid var(--line);border-radius:6px}#sxHub .sxWorkedMath math{min-width:max-content;margin:0;font-size:1.04em}#sxHub .sxWorkedMath:focus-visible{outline:2px solid var(--blue);outline-offset:2px}',
     '#sxHub .sxBtn{border:1px solid var(--line);background:var(--p);color:var(--ink);border-radius:4px;padding:8px 13px;font-weight:700;font-size:13px;min-height:38px}',
     '#sxHub .sxBtn:hover{border-color:var(--blue);color:var(--blue)}',
     '#sxHub .sxBtn.s-on{background:var(--lbg);border-color:var(--lbd);color:var(--lfg)}',
@@ -454,6 +455,45 @@
     return s || 'Source not recorded';
   }
 
+  // Explicit reviewed worked-solution registry. Markers never supply HTML or change a key.
+  var sxWorkedSpecs = {
+    'YL2-PHARMA-B2029-SE1-091': {
+      source:'PHA_SRC_B2029_SE1_20261006', key:'C', choices:['0.5','0.7','7','1.0'],
+      stem:"You were doing your Pharmacology herbal research and found out that Herbal Drug X achieved a Css of 20mg/mL after 10 hours of IV infusion at 100 mg/hr. in your rat subjects. Herbal Drug X follows a first order elimination kinetics. What is the t ½ in hours of Herbal Drug X if its Vd is 50mL:",
+      nativePrefix:"**1. Clearance**\nCL = R₀ ÷ Cₛₛ\nCL = (100 mg/h) ÷ (20 mg/mL) = 5 mL/h\n\n**2. Elimination half-life**\nt₁⁄₂ = (ln 2 × Vd) ÷ CL\nt₁⁄₂ = (0.693 × 50 mL) ÷ (5 mL/h) = 6.93 h ≈ 7 h\n\n",
+      legacy:'If Css = 20 mg/mL and infusion rate = 100 mg/hr, CL = 5 mL/hr; t½ = 0.693 × 50/5 = 6.93 hr.',
+      rendered: function () {
+        var math=function(label, body){return '<div class="sxWorkedMath" role="group" tabindex="0" aria-label="'+esc(label)+'"><math display="block" aria-hidden="true">'+body+'</math></div>';};
+        return '<ol class="sxWorkedSteps"><li><p>Calculate clearance from the infusion rate and the stated steady-state concentration.</p>'+
+          math('Clearance equals infusion rate divided by steady-state concentration: 100 milligrams per hour divided by 20 milligrams per milliliter equals 5 milliliters per hour.',
+            '<mi>CL</mi><mo>=</mo><mfrac><mtext>infusion rate</mtext><msub><mi>C</mi><mtext>ss</mtext></msub></mfrac><mo>=</mo><mfrac><mtext>100 mg/h</mtext><mtext>20 mg/mL</mtext></mfrac><mo>=</mo><mtext>5 mL/h</mtext>')+
+          '</li><li><p>Use clearance and the volume of distribution to calculate the half-life.</p>'+
+          math('Half-life equals zero point six nine three times volume of distribution divided by clearance: 0.693 times 50 milliliters divided by 5 milliliters per hour equals 6.93 hours, about 7 hours.',
+            '<msub><mi>t</mi><mtext>1/2</mtext></msub><mo>=</mo><mfrac><mrow><mi>ln</mi><mo>(</mo><mn>2</mn><mo>)</mo><mo>×</mo><msub><mi>V</mi><mi>d</mi></msub></mrow><mi>CL</mi></mfrac><mo>=</mo><mfrac><mrow><mn>0.693</mn><mo>×</mo><mtext>50 mL</mtext></mrow><mtext>5 mL/h</mtext></mfrac><mo>=</mo><mtext>6.93 h</mtext><mo>≈</mo><mtext>7 h</mtext>')+
+          '</li></ol>';
+      }
+    }
+  };
+  function sxWorkedFor(q, answered) {
+    if (!answered || !q || q.open || q.ty === 'True or False' || typeof q.id !== 'string' || !Object.prototype.hasOwnProperty.call(sxWorkedSpecs,q.id)) return null;
+    var spec=sxWorkedSpecs[q.id], r=q.raw;
+    if (!r || q.key!==spec.key || q.letters.join('')!=='ABCD') return null;
+    var norm=function(v){return String(v||'').normalize('NFKC').replace(/\s+/g,' ').trim();};
+    if (norm(r.stem)!==norm(spec.stem) || !spec.choices.every(function(value,i){return norm(r.choices[q.letters[i]])===value;})) return null;
+    var source=r.sourceId||r.sourceID||r.Source_ID;
+    if(source && source!==spec.source) return null;
+    return spec;
+  }
+  function sxWorkedRationale(value, spec) {
+    if(!spec) return rationaleRich(value);
+    var src=String(value||'').replace(/\r\n/g,'\n');
+    if (src.indexOf(spec.nativePrefix)===0) return spec.rendered()+rationaleRich(src.slice(spec.nativePrefix.length));
+    if(src.indexOf(spec.legacy)>=0 && src.indexOf(spec.legacy)===src.lastIndexOf(spec.legacy)){
+      var ix=src.indexOf(spec.legacy);
+      return rationaleRich(src.slice(0,ix))+spec.rendered()+rationaleRich(src.slice(ix+spec.legacy.length));
+    }
+    return spec.rendered()+rationaleRich(value);
+  }
   function prep(raw, i) {
     var q = raw;
     var letters = ['A', 'B', 'C', 'D', 'E', 'F', 'G', 'H', 'I', 'J'].filter(function (l) { return q.choices && String(q.choices[l] || '').trim(); });
@@ -1427,7 +1467,7 @@
     var q = view[idx], r = q.raw, x = S.ans[q.id], h = S.hint[q.id] || 0;
     S.pos[posKey()] = q.id;
     var mg=sxmActive();if(mg&&mg.rows){sxmRender(el,mg);return;}
-    var tf = isGenuineTF(q), mainRatio = r.rationale;
+    var tf = isGenuineTF(q), mainRatio = r.rationale, worked = sxWorkedFor(q, x);
     if (tf && x) {
       if (tfRationalePlaceholder(mainRatio)) mainRatio = '';
       if (!tfRationaleKey(mainRatio) && plain(r.choices[q.key]).trim().toLowerCase().replace(/[.]$/, '') === 'false') {
@@ -1454,7 +1494,7 @@
         else if (h >= 2 && l === out) cl = 's-out';
         var why = '';
         if (x) {
-          var rt = r.choiceRationales && r.choiceRationales[l];
+          var rt = !worked && r.choiceRationales && r.choiceRationales[l];
           if (tf && (tfRationalePlaceholder(rt) || tfCoveredByMain(rt, mainRatio))) rt = '';
           if (q.ty !== 'True or False') {
             var clean = withoutRepeatedChoiceHeading(rt, l, r.choices[l]);
@@ -1503,9 +1543,9 @@
       }
       if (showFeedbackBox) html += '</div>';
       var rImgs = (r.rationaleImages || []).filter(Boolean);
-      if (!q.open && (plain(mainRatio) || (tf && rImgs.length))) {
-        var ratioLabel = tf ? 'Explanation' : 'Full rationale';
-        html += '<section class="sxXp rBlocks" aria-label="' + ratioLabel + '"><div class="s-h"><strong>' + ratioLabel + '</strong></div>' + rationaleRich(mainRatio) + (rImgs.length && (tf || plain(mainRatio).length > 40) ? '<div class="sxFig">' + rImgs.map(function (f) { return img(f, 'Rationale figure'); }).join('') + '</div>' : '') + teachingDiagram(q) + '</section>';
+      if (!q.open && (worked || plain(mainRatio) || (tf && rImgs.length))) {
+        var ratioLabel = worked ? 'Worked solution' : tf ? 'Explanation' : 'Full rationale';
+        html += '<section class="sxXp rBlocks" aria-label="' + ratioLabel + '"><div class="s-h"><strong>' + ratioLabel + '</strong></div>' + sxWorkedRationale(mainRatio, worked) + (rImgs.length && (tf || plain(mainRatio).length > 40) ? '<div class="sxFig">' + rImgs.map(function (f) { return img(f, 'Rationale figure'); }).join('') + '</div>' : '') + teachingDiagram(q) + '</section>';
       }
     }
     html += '<div class="sxNav"><button class="sxNb" id="sxPrev" ' + (idx ? '' : 'disabled') + '>← Prev</button><span class="sxCtr">' + (idx + 1) + ' of ' + view.length + '</span><button class="sxNb" id="sxNext" ' + (idx < view.length - 1 ? '' : 'disabled') + '>Next →</button></div>';
