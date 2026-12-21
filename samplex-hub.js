@@ -1212,6 +1212,31 @@
       return n === t || (t.length >= 4 && n.length >= 4 && (n.indexOf(t) >= 0 || t.indexOf(n) >= 0));
     });
   }
+  /* The selected option already labels its own rationale. Drop only an
+     exact duplicate printed heading, never words in the explanation body. */
+  function choiceRatioLabelKey(value) {
+    return String(value == null ? '' : value).normalize('NFC')
+      .replace(/<\/?(?:u|b|i|em|strong)>|\*\*|__/gi, '')
+      .replace(/[ \t]+/g, ' ').trim().toLowerCase();
+  }
+  function withoutRepeatedChoiceHeading(value, letter, choice) {
+    if (typeof value !== 'string' || !/^[A-J]$/.test(letter)) return value;
+    var canon = choiceRatioLabelKey(choice);
+    if (!canon || /^(?:true|false)$/.test(canon)) return value;
+    var m = /^[ \t]*([A-J])(?:[.)])?[ \t]+([^:\r\n<>*]{1,160}):[ \t]*/i.exec(value);
+    var n = m ? m[0].length : 0;
+    if (!m) {
+      var wrap = /^[ \t]*(\*\*|__|<strong>|<b>)([A-J])(?:[.)])?[ \t]+([^:\r\n<>*]{1,160}):/i.exec(value);
+      if (!wrap) return value;
+      var close = wrap[1].charAt(0) === '<' ? '</' + wrap[1].slice(1).toLowerCase() : wrap[1];
+      if (value.slice(wrap[0].length, wrap[0].length + close.length).toLowerCase() !== close) return value;
+      m = [wrap[0], wrap[2], wrap[3]];
+      n = wrap[0].length + close.length;
+    }
+    if (m[1].toUpperCase() !== letter || choiceRatioLabelKey(m[2]) !== canon) return value;
+    var rest = value.slice(n).replace(/^[ \t]+/, '');
+    return /\S/.test(rest) ? rest : value;
+  }
   function printedMatchingStem(value) {
   var s = String(value == null ? '' : value);
   var start = /^(\s*(?:MATCHING\s+TYPE:\s+Match\s+each\s+clinical\s+situation\s+with\s+the\s+most\s+appropriate\s+drug\.\s+Analyze\s+the\s+clinical\s+information\s+provided\s+and\s+select\s+the\s+drug\s+that\s+best\s+explains\s+the\s+indicated\s+use\.\s+Each\s+drug\s+may\s+be\s+used\s+only\s+once\.|MATCHING\s+TYPE:\s+Match\s+each\s+clinical\s+presentation\s+or\s+therapeutic\s+rationale\s+with\s+the\s+appropriate\s+neuropharmacological\s+agent\.\s+Each\s+option\s+is\s+used\s+only\s+ONCE\.|MATCH\s+the\s+antipsychotic\s+drugs\s+to\s+their\s+effects\s+based\s+on\s+receptor\s+binding;\s+letters\s+can\s+only\s+be\s+used\s+once\.))[ \t]+\/[ \t]+(?=\S)/i;
@@ -1253,6 +1278,7 @@
         if (x) {
           var rt = r.choiceRationales && r.choiceRationales[l];
           if (tf && (tfRationalePlaceholder(rt) || tfCoveredByMain(rt, mainRatio))) rt = '';
+          if (q.ty !== 'True or False') rt = withoutRepeatedChoiceHeading(rt, l, r.choices[l]);
           if (plain(rt) || q.cut[l]) {
             why = '<div class="sxWhy rBlocks">' + (tf && plain(rt) ? '<div class="s-h"><strong>Additional explanation: ' + rich(r.choices[l]) + '</strong></div>' : '') + rationaleRich(rt || '') +
               (q.cut[l] ? '<div class="sxCut">' + img(q.cut[l], 'Reference for choice ' + l) + '</div>' : '') + '</div>';
