@@ -940,6 +940,14 @@
     return true;
   }
   function seeded(n) { var x = Math.sin(n) * 10000; return x - Math.floor(x); }
+  // Topic entry is a cursor change, never an Unanswered filter or a reset.
+  function nextUnansweredInTopic(items, start, answers, history) {
+    for (var step = 0; step < items.length; step++) {
+      var at = (start + step) % items.length, id = items[at].id, prior = history[id];
+      if (!answers[id] && !(prior && prior.n)) return at;
+    }
+    return start;
+  }
   function computeView() {
     view = D.filter(function (q) { return pass(q); });
     if (S.shuffle) {
@@ -1505,7 +1513,17 @@
   /* When the current card was first shown, so an attempt can carry a response
      time comparable to the one the lesson quiz records. */
   var shownAt = Date.now();
-  function all() { gridPage = -1; computeView(); renderFilters(); renderCard(); renderGrid(); scoreView(); save(); }
+  function all(resumeTopic) {
+    var previousId = view[idx] && view[idx].id;
+    gridPage = -1;
+    computeView();
+    if (resumeTopic === true && !S.mode && S.tab !== 'stats' && S.tab !== 'trend' &&
+        S.f.more.indexOf('Wrong') < 0 && S.f.more.indexOf('Missed 2+') < 0) {
+      idx = nextUnansweredInTopic(view, idx, S.ans, S.h);
+      if (view[idx] && view[idx].id !== previousId) shownAt = Date.now();
+    }
+    renderFilters(); renderCard(); renderGrid(); scoreView(); save();
+  }
   function soft() { gridPage = -1; renderCard(); renderGrid(); scoreView(); save(); }
   /* Every attempt is folded into a small per-question record:
      n attempts, w wrong answers, f first attempt correct, l latest correct.
@@ -1815,8 +1833,9 @@
     }
     if (t.classList.contains('usChip')) {
       var k = t.dataset.k, v = t.dataset.v;
+      var enterTopic = k === 'tp' && !!v && S.f.tp.indexOf(v) < 0;
       if (!v) S.f[k] = []; else { var a = S.f[k], i = a.indexOf(v); if (i < 0) a.push(v); else a.splice(i, 1); }
-      all(); return;
+      all(enterTopic); return;
     }
     if (t.classList.contains('usOpt')) { answer(t.dataset.l); return; }
     if (t.classList.contains('usSq')) { idx = +t.dataset.i; soft(); $('#usCard').scrollIntoView({ block: 'nearest', behavior: 'smooth' }); return; }
