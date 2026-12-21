@@ -584,7 +584,7 @@
     }
     function list(s) { return String(s || '').split(/\s*[|\n]\s*/).map(function (x) { return x.trim(); }).filter(Boolean); }
     function toQ(r) {
-      var L = 'ABCDEFGHIJ'.split(''), choices = {}, cr = {};
+      var L = 'ABCDEFGHIJ'.split(''), choices = {}, cr = {}, authored = {};
       var key = String(r.Correct_Answer || '').trim().toUpperCase();
       var edu = String(r.Educational_Objective || '').trim();
       /* System comes from the sheet's System column (filled from SYSTEM_MAP by
@@ -595,13 +595,14 @@
         var c = String(r['Choice_' + l] || '').trim(); if (!c) return;
         choices[l] = c;
         var t = String(r['Rationale_' + l] || '').trim();
+        if (t) authored[l] = true;
         if (!t && l === key) t = edu;
         if (!t) t = 'Not discussed separately in the source explanation; see the full rationale below.';
         cr[l] = t;
       });
       return {
         id: String(r.Question_ID || '').trim(), stem: r.Question, choices: choices, correctAnswer: key,
-        choiceRationales: cr,
+        choiceRationales: cr, authoredChoiceRationale: authored,
         rationale: String(r.Rationale || '') + (edu ? '\n\n**Educational objective:** ' + edu : ''),
         referenceImages: list(r.Question_Images).map(function (f) { return { fileId: f, imageType: 'QUESTION_FIGURE' }; }),
         rationaleImages: list(r.Rationale_Images),
@@ -1358,6 +1359,58 @@
       return n === t || (t.length >= 4 && n.length >= 4 && (n.indexOf(t) >= 0 || t.indexOf(n) >= 0));
     });
   }
+  function usRatioExact(v) {
+    // Only transport line endings and surrounding blank lines are immaterial.
+    return String(v==null?'':v).replace(/\r\n?/g,'\n').replace(/^(?:[ \t]*\n)+|(?:\n[ \t]*)+$/g,'');
+  }
+  function usRatioSourceLabel(v) {
+    var same=usRatioExact(v), m=/^\(Choice ([A-J])\)[ \t]+/.exec(same);
+    return m ? {letter:m[1],text:same.slice(m[0].length)} : {letter:'',text:same};
+  }
+  function usChoiceRatioPlan(q) {
+    var r=q.raw, authored=r.authoredChoiceRationale||{}, texts=Object.create(null),
+      labels=Object.create(null), groups=new Map(), main=r.rationale;
+    var eligible=!q.open&&q.ty!=='True or False';
+    q.letters.forEach(function(l){
+      var rt=r.choiceRationales&&r.choiceRationales[l], tagged=usRatioSourceLabel(rt), exact=tagged.text;
+      texts[l]=rt;
+      if(eligible&&authored[l]===true&&(!tagged.letter||tagged.letter===l)&&plain(exact).trim()){
+        var group=groups.get(exact);
+        if(!group){group=[];groups.set(exact,group);}
+        group.push(l);
+      } else if(eligible&&l===q.key&&plain(main).trim()&&String(rt||'').replace(/\r\n?/g,'\n').trim()===String(main).replace(/\r\n?/g,'\n').trim()) {
+        // Preserve the existing behavior for legacy/non-source placeholder projections.
+        texts[l]='';
+      }
+    });
+    groups.forEach(function(ls){
+      if(ls.length<2)return;
+      labels[ls[0]]=ls.slice();
+      ls.slice(1).forEach(function(l){texts[l]='';});
+    });
+    if(groups.size&&typeof main==='string'){
+      var raw=main.replace(/\r\n?/g,'\n');
+      // Only unstructured prose can be removed from a mixed document.
+      // Structured, educational, citation and image blocks stay byte-preserved.
+      var pieces=raw.split(/(\n[ \t]*\n(?:[ \t]*\n)*)/);
+      var longest=0;
+      groups.forEach(function(ls,text){longest=Math.max(longest,text.length);});
+      var protectedText=function(text){return /(?:educational\s+objective|^\s*(?:[-*+•◦▪‣]\s|\d+[.)]\s|#{1,6}\s|```|~~~)|[|<]|!?\[[^\]]+\]\(|https?:\/\/)/im.test(text);};
+      for(var at=0;at<pieces.length;at+=2) {
+        var ended=0;
+        for(var stop=at;stop<pieces.length;stop+=2){
+          var block=pieces.slice(at,stop+1).join('');
+          if(!block||block.length>longest+64||protectedText(block))break;
+          var mark=usRatioSourceLabel(block), owners=groups.get(mark.text);
+          if(owners&&(!mark.letter||owners.indexOf(mark.letter)>=0))ended=stop+1;
+        }
+        if(ended>at){for(var i=at;i<ended;i++)pieces[i]='';at=ended-1;}
+      }
+      main=pieces.join('');
+    }
+    return {texts:texts,labels:labels,main:main};
+  }
+
   function renderCard() {
     if (S.tab === 'stats') { $('#usCard').innerHTML = renderStats(); return; }
     if (S.tab === 'trend') { $('#usCard').innerHTML = renderTrends(); return; }
@@ -1370,7 +1423,7 @@
     }
     var q = view[idx], r = q.raw, x = S.ans[q.id], h = S.hint[q.id] || 0;
     S.pos[posKey()] = q.id;
-    var out = q.open ? '' : eliminated(q);
+    var out = q.open ? '' : eliminated(q), ratioPlan=x&&!q.open?usChoiceRatioPlan(q):null;
     var html = '<div class="usTags"><span class="usTag s-yr">' + esc(q.yr) + '</span>' + (TYN > 1 ? '<span class="usTag s-ty">' + esc(q.ty) + '</span>' : '') + '<span class="usTag">' + esc(q.tp) + '</span>' +
       (r.subtopic && r.subtopic !== q.tp ? '<span class="usTag">' + esc(r.subtopic) + '</span>' : '') +
       (q.ex && q.as !== q.tp ? '<span class="usTag" title="' + esc(q.exRaw || q.ex) + '">' + esc(q.as) + '</span>' : '') +
@@ -1389,13 +1442,9 @@
         else if (h >= 2 && l === out) cl = 's-out';
         var why = '';
         if (x) {
-          var rt = r.choiceRationales && r.choiceRationales[l];
-          /* Older USMLE rows copied the full explanation into the keyed
-             choice. Suppress only that exact repeat; keep any attached image. */
-          if (l === q.key && q.ty !== 'True or False' && plain(r.rationale).trim() &&
-              String(rt || '').replace(/\r\n?/g, '\n').trim() === String(r.rationale).replace(/\r\n?/g, '\n').trim()) rt = '';
+          var rt = ratioPlan.texts[l], tied=ratioPlan.labels[l];
           if (plain(rt) || q.cut[l]) {
-            why = '<div class="usWhy rBlocks">' + rationaleRich(rt || '') +
+            why = '<div class="usWhy rBlocks">' + (tied ? '<div class="s-h"><strong>Choices '+esc(tied.join(', '))+'</strong></div>' : '') + rationaleRich(rt || '') +
               (q.cut[l] ? '<div class="usCut">' + img(q.cut[l], 'Reference for choice ' + l) + '</div>' : '') + '</div>';
           }
         }
@@ -1431,7 +1480,9 @@
       }
       html += '</div>';
       var rImgs = (r.rationaleImages || []).filter(Boolean);
-      if (!q.open && plain(r.rationale)) html += '<section class="usXp rBlocks" aria-label="Full rationale"><div class="s-h"><strong>Full rationale</strong></div>' + rationaleRich(r.rationale) + (rImgs.length && plain(r.rationale).length > 40 ? '<div class="usFig">' + rImgs.map(function (f) { return img(f, 'Rationale figure'); }).join('') + '</div>' : '') + '</section>';
+      var mainExplanation=ratioPlan?ratioPlan.main:r.rationale;
+      var hadVisibleImages=rImgs.length&&plain(r.rationale).length>40;
+      if (!q.open && (plain(mainExplanation).trim()||hadVisibleImages)) html += '<section class="usXp rBlocks" aria-label="Full rationale"><div class="s-h"><strong>Full rationale</strong></div>' + rationaleRich(mainExplanation) + (hadVisibleImages ? '<div class="usFig">' + rImgs.map(function (f) { return img(f, 'Rationale figure'); }).join('') + '</div>' : '') + '</section>';
     }
     html += '<div class="usNav"><button class="usNb" id="usPrev" ' + (idx ? '' : 'disabled') + '>← Prev</button><span class="usCtr">' + (idx + 1) + ' of ' + view.length + '</span><button class="usNb" id="usNext" ' + (idx < view.length - 1 ? '' : 'disabled') + '>Next →</button></div>';
     el.innerHTML = html;
