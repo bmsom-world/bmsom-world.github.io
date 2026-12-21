@@ -9,6 +9,22 @@
   var p = new URLSearchParams(location.search);
   var q = p.get('q') || 'function bmsomQCacheSync_', n = +(p.get('n') || 6000), skip = +(p.get('skip') || 0);
   var out = document.getElementById('out');
+  if (p.get('bench')) {
+    var subj = p.get('bench'), conc = +(p.get('conc') || 4), cnt = +(p.get('count') || 24), t0 = Date.now(), log = [];
+    var call = window.__bmsomCallServer;
+    var hb = p.get('hash');
+    var pre = hb ? call('getBmsomPageBundle', [hb]).then(function (r) { log.push('bundle check ' + (Date.now() - t0) + ' ms unchanged=' + (r && r.unchanged)); }) : Promise.resolve();
+    pre.then(function () { var t1 = Date.now(); return call('getQuestionCacheManifest', [subj]).then(function (man) {
+      log.push('manifest ' + (Date.now() - t1) + ' ms: ' + JSON.stringify(man).slice(0, 300));
+      var next = 0, n = Math.min(cnt, man.blocks), times = [], bytes = 0, fails = 0, t2 = Date.now();
+      function worker() { if (next >= n) return Promise.resolve(); var i = next++, s = Date.now();
+        return call('getQuestionCacheBlock', [subj, man.file, i]).then(function (b) { times.push(Date.now() - s); bytes += JSON.stringify(b).length; if (i === 0) log.push('block0 keys: ' + Object.keys(b || {}).join(',') + ' enc=' + (b && b.encoding || b && b.quizEncoding)); }, function (e) { fails++; log.push('fail ' + i + ': ' + e); }).then(worker); }
+      var ws = []; for (var k = 0; k < conc; k++) ws.push(worker());
+      return Promise.all(ws).then(function () { var tot = Date.now() - t2; times.sort(function (a, b) { return a - b; });
+        log.push('conc ' + conc + ': ' + n + ' blocks in ' + tot + ' ms (' + Math.round(tot / n) + ' ms per block), fails ' + fails + ', median ' + times[times.length >> 1] + ' ms, max ' + times[times.length - 1] + ' ms, ' + Math.round(bytes / 1024) + ' KB; projected full ' + Math.round(tot / n * man.blocks / 1000) + ' s');
+      }); }); }).catch(function (e) { log.push('error ' + e); }).then(function () { out.textContent = log.join('\n'); });
+    return;
+  }
   if (p.get('call')) {
     var t0 = Date.now(), args = JSON.parse(p.get('args') || '[]');
     window.__bmsomCallServer(p.get('call'), args).then(function (r) {
