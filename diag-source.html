@@ -39,7 +39,7 @@
     while ((i = html.indexOf(q, i + 1)) >= 0 && hits.length < 40) hits.push(i);
     var at = hits[skip] != null ? hits[skip] : -1;
     out.textContent = 'bundle ' + html.length + ' chars; hits for "' + q + '": ' + hits.length + ' at ' + hits.join(',') + '\n\n' +
-      (at >= 0 ? html.slice(at, at + n) : '(none)');
+      (at >= 0 ? html.slice(Math.max(0, at - (+(p.get('back') || 0))), at + n) : '(none)');
   }).catch(function (e) { out.textContent = 'error: ' + e; });
 })();
 </script></body></html>
