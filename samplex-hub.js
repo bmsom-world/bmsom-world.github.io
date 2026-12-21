@@ -709,23 +709,26 @@
   }
 
   /* ---------- state ---------- */
-  var SUBJ = '', D = [], view = [], idx = 0, S = null, mounted = null, loading = false;
+  var SUBJ = '', D = [], view = [], idx = 0, S = null, mounted = null, loading = false, stateOwner = '';
   var TPO = [], YRO = [], EXO = [], SFO = [], SHO = ['1st shifting', '2nd shifting', 'Other'], TYN = 0;
   function blankState() {
-    return { tab: 'year', f: { as: [], yr: [], sh: [], tp: [], ty: [], src: [], sf: [], more: [] }, qx: '', ans: {}, hint: {}, star: {}, pos: {}, shuffle: 0, h: {}, rounds: [], mode: '', modeIds: null };
+    return { tab: 'year', f: { as: [], yr: [], sh: [], tp: [], ty: [], src: [], sf: [], more: [] }, qx: '', ans: {}, hint: {}, star: {}, pos: {}, shuffle: 0, h: {}, rounds: [], mode: '', modeIds: null, reopened: {} };
   }
+  function owner() { try { return authToken && currentUser && currentUser.userId ? String(currentUser.userId) : ''; } catch(e){return '';} }
+  function stateKey(code,who){return STORE_KEY+(who?who+'|':'guest|')+code;}
   function loadState() {
-    S = blankState();
+    S=blankState();stateOwner=owner();
     try {
-      var s = JSON.parse(localStorage.getItem(STORE_KEY + SUBJ) || 'null');
-      if (s) { S = Object.assign(S, s); S.f = Object.assign(blankState().f, s.f || {}); }
-    } catch (e) {}
+      var local=JSON.parse(localStorage.getItem(stateKey(SUBJ,stateOwner))||'null');
+      if(local){S=Object.assign(S,local);S.f=Object.assign(blankState().f,local.f||{});}
+      else {var legacy=JSON.parse(localStorage.getItem(STORE_KEY+SUBJ)||'null');if(legacy){S.f=Object.assign(blankState().f,legacy.f||{});S.tab=legacy.tab||'year';S.qx=legacy.qx||'';}}
+    }catch(e){}
   }
   var saveT = {};
   function save() {
-    var code = SUBJ, state = S;
+    var code = stateKey(SUBJ,stateOwner), state = S;
     clearTimeout(saveT[code]);
-    saveT[code] = setTimeout(function () { try { localStorage.setItem(STORE_KEY + code, JSON.stringify(state)); } catch (e) {} delete saveT[code]; }, 250);
+    saveT[code] = setTimeout(function () { try { localStorage.setItem(code, JSON.stringify(state)); } catch (e) {} delete saveT[code]; }, 250);
   }
 
   /* ---------- shared answer history ----------
@@ -738,7 +741,7 @@
      localStorage stays as the outbox, not as the record: unsent attempts
      survive a reload or a lost connection and are flushed on the next chance. */
   var OUT_KEY = 'bmsom-samplex-hub-outbox-';
-  var sending = false, histLoaded = {};
+  var sending = false, histLoaded = {}, histFlight = {}, histStatus = {};
 
   function bridge() {
     try {
@@ -749,52 +752,64 @@
   }
   function token() { try { return authToken; } catch (e) { return ''; } }
 
-  function outbox(subj) {
-    try { return JSON.parse(localStorage.getItem(OUT_KEY + subj) || '[]') || []; } catch (e) { return []; }
-  }
-  function setOutbox(subj, list) {
-    try { localStorage.setItem(OUT_KEY + subj, JSON.stringify(list)); } catch (e) {}
-  }
+  function outPrefix(who){return OUT_KEY+(who?who+'|':'guest|');}
+  function outbox(subj,who){try{return JSON.parse(localStorage.getItem(outPrefix(who===undefined?owner():who)+subj)||'[]')||[];}catch(e){return [];}}
+  function setOutbox(subj,list,who){try{localStorage.setItem(outPrefix(who===undefined?owner():who)+subj,JSON.stringify(list));}catch(e){}}
 
   /* Fold one server record into the local one. The server is authoritative for
      anything it already knows; local-only attempts that have not been sent yet
      are layered back on top by replayOutbox. */
-  function seedHistory(subj) {
-    if (histLoaded[subj]) return;
-    var run = bridge(); if (!run) return;
-    histLoaded[subj] = 1;
-    run.withSuccessHandler(function (res) {
-      if (!res || !res.history || !mounted || mounted.subj !== subj) return;
-      var n = 0;
-      Object.keys(res.history).forEach(function (id) {
-        var r = res.history[id];
-        if (!r || !r.n) return;
-        var cur = S.h[id];
-        /* Keep whichever record has seen more attempts, so a reload never
-           loses ground and a lesson answer is never overwritten by a stale
-           local copy. */
-        if (!cur || r.n >= cur.n) { S.h[id] = { n: r.n, w: r.w, f: r.f, l: r.l, at: Date.parse(r.at) || (cur && cur.at) || 0 }; n++; }
-      });
-      replayOutbox(subj);
-      if (n) { save(); if (S.tab === 'stats') renderStats(); renderGrid(); scoreView(); }
-    }).withFailureHandler(function () { histLoaded[subj] = 0; })
-      .getSamplexHubHistory({ subject: subj, authToken: token() });
+  function syncKey(subj){return owner()+'|'+subj;}
+  function syncLabel(){
+    var el=$('#sxSync');if(!el||!mounted)return;
+    var status=histStatus[syncKey(SUBJ)],who=owner();
+    el.textContent=!who?'Sign in to sync responses':status==='loading'?'Syncing saved responses…':status==='error'?'Response sync failed · Retry':status==='ready'?(D.filter(function(q){return S.h[q.id]&&S.h[q.id].n;}).length.toLocaleString()+' synced questions · Refresh'):'Waiting for response sync…';
+    el.disabled=!who||status==='loading';
   }
-
-  /* Attempts waiting to be sent still count locally, so the screen never
-     disagrees with what the student just did. */
-  function replayOutbox(subj) {
-    outbox(subj).forEach(function (a) {
-      var h = S.h[a.questionId] || (S.h[a.questionId] = { n: 0, w: 0, f: 0, l: 0 });
-      if (!h.n) h.f = a.ok ? 1 : 0;
-      h.n++; if (!a.ok) h.w++; h.l = a.ok ? 1 : 0;
-      h.at = Math.max(h.at || 0, Date.parse(a.answeredAt) || 0);
+  function latestRecorded(q){var h=S.h[q.id];return h&&h.n?{ok:!!h.l,p:h.p}:S.ans[q.id];}
+  function visibleRecorded(q){if(sxModifiedErgotamine(q))return null;return S.ans[q.id]||(!S.reopened[q.id]?latestRecorded(q):null);}
+  function seedHistory(subj,force){
+    var run=bridge(),who=owner(),key=syncKey(subj);
+    if(!run||!who||!mounted||mounted.subj!==subj||stateOwner!==who){syncLabel();return;}
+    if(histFlight[key]||(!force&&histLoaded[key]&&Date.now()-histLoaded[key]<60000)){syncLabel();return;}
+    var state=S,mount=mounted,finished=false;
+    histFlight[key]=1;histStatus[key]='loading';syncLabel();
+    function current(){return S===state&&mounted===mount&&mounted.subj===subj&&owner()===who;}
+    function failed(err){
+      if(finished)return;finished=true;clearTimeout(timer);delete histFlight[key];histStatus[key]='error';histLoaded[key]=Date.now()-45000;
+      console.warn('[samplex hub] account history sync failed',err&&err.message||'Unavailable');if(current()){syncLabel();if(D.length){scoreView();if(S.tab==='stats')renderCard();}}
+    }
+    var timer=setTimeout(function(){failed(new Error('History request timed out'));},45000);
+    run.withSuccessHandler(function(res){
+      if(finished)return;
+      if(!res||!res.history||typeof res.history!=='object'||res.ok===false){failed(new Error('Missing review history'));return;}
+      finished=true;clearTimeout(timer);delete histFlight[key];histLoaded[key]=Date.now();
+      if(!current()){histLoaded[key]=0;return;}
+      var merged=Object.create(null);
+      Object.keys(res.history).forEach(function(id){var a=res.history[id];if(a&&Number(a.n))merged[id]={n:Number(a.n),w:Number(a.w)||0,f:Number(a.f)?1:0,l:Number(a.l)?1:0,at:typeof a.at==='number'?a.at:Date.parse(a.at)||0,p:typeof a.p==='string'?a.p:undefined};});
+      outbox(subj,who).forEach(function(a){var h=merged[a.questionId],at=Date.parse(a.answeredAt)||0;if(h&&at<=h.at)return;if(!h)h=merged[a.questionId]={n:0,w:0,f:a.ok?1:0,l:0,at:0};h.n++;if(!a.ok)h.w++;h.l=a.ok?1:0;h.at=at;h.p=String(a.selected==null?'':a.selected);});
+      Object.keys(state.h).forEach(function(id){var h=state.h[id];if(h&&h.n&&(!merged[id]||(h.at||0)>merged[id].at))merged[id]=h;});
+      state.h=merged;hydrateHistory();
+      histStatus[key]='ready';if(D.length)all();syncLabel();
+    }).withFailureHandler(failed).getSamplexHubHistory({subject:subj,authToken:token()});
+  }
+  function hydrateHistory(){
+    D.forEach(function(q){
+      var h=S.h[q.id],a=S.ans[q.id];if(!h||!h.n||S.reopened[q.id]||typeof h.p!=='string')return;
+      var p=q.open?h.p:String(h.p).trim().toUpperCase();if(!q.open&&q.letters.indexOf(p)<0)return;
+      if(!a||a.synced||!a.at||h.at>a.at)S.ans[q.id]={p:p,ok:!!h.l,synced:true,at:h.at};
     });
   }
+  function refreshHistory(force){
+    if(!mounted||!S)return;
+    if(stateOwner!==owner()){loadState();if(D.length)all();showPending();}
+    seedHistory(SUBJ,force);
+  }
+  function reopenQuestion(id){S.reopened[id]=1;delete S.ans[id];delete S.hint[id];sxIDForget(id);}
 
   function queueAttempt(q, picked, ok, startedAt) {
     if (!SUBJ) return;
-    var list = outbox(SUBJ);
+    var list = outbox(SUBJ,stateOwner);
     list.push({
       /* Stable per-attempt id. The commit id of a batch is derived from its
          first attempt, so if a reply is lost and the batch goes out again the
@@ -807,7 +822,7 @@
       responseTimeSec: Math.max(0, Math.round((Date.now() - (startedAt || Date.now())) / 1000)),
       answeredAt: new Date().toISOString()
     });
-    setOutbox(SUBJ, list);
+    setOutbox(SUBJ, list,stateOwner);
     flushSoon();
   }
 
@@ -823,11 +838,11 @@
   /* Every subject with attempts still waiting, current subject first, so an
      answer given in Pharma still goes out after you switch to Patho. */
   function pendingSubjects() {
-    var out = [];
+    var out = [],who=owner(),prefix=outPrefix(who);if(!who)return out;
     try {
       for (var i = 0; i < localStorage.length; i++) {
         var k = localStorage.key(i);
-        if (k && k.indexOf(OUT_KEY) === 0 && outbox(k.slice(OUT_KEY.length)).length) out.push(k.slice(OUT_KEY.length));
+        if (k && k.indexOf(prefix) === 0 && outbox(k.slice(prefix.length),who).length) out.push(k.slice(prefix.length));
       }
     } catch (e) {}
     out.sort(function (a, b) { return (b === SUBJ) - (a === SUBJ); });
@@ -862,14 +877,15 @@
     var subj = pendingSubjects()[0]; if (!subj) { retryMs = 0; showPending(); return; }
     var run = bridge();
     if (!run) { flushSoon(3000); return; } /* not signed in yet: look again shortly */
-    var batch = outbox(subj).slice(0, BATCH);
+    var who=owner(),batch=outbox(subj,who).slice(0,BATCH);
     sending = true; showPending();
     run.withSuccessHandler(function () {
       sending = false; retryMs = 0;
       /* Drop exactly the attempts that were sent, by id, from the subject they
          were sent for, even if the student switched subjects meanwhile. */
       var sent = {}; batch.forEach(function (a) { sent[a.cid] = 1; });
-      setOutbox(subj, outbox(subj).filter(function (a) { return !sent[a.cid]; }));
+      setOutbox(subj,outbox(subj,who).filter(function(a){return !sent[a.cid];}),who);
+      if(owner()===who&&mounted&&SUBJ===subj)seedHistory(subj,true);
       showPending();
       if (pendingSubjects().length) flushSoon(500);
     }).withFailureHandler(function (err) {
@@ -915,9 +931,10 @@
     return 'https://script.google.com/macros/s/AKfycbz-Rp0KBD6_Pzlzb15eC4aLGBt0NrO6WNQOUd4HfNXKcuV8qBKFBe_oFEVMFnv5mvXV/exec';
   }
   try {
-    window.addEventListener('visibilitychange', function () { if (document.hidden) { flush(); } else { retryMs = 0; flushSoon(500); } });
+    window.addEventListener('visibilitychange', function () { if (document.hidden) { flush(); } else { retryMs = 0; flushSoon(500); refreshHistory(true); } });
     window.addEventListener('pagehide', beaconAll);
-    window.addEventListener('online', function () { retryMs = 0; flushSoon(500); });
+    window.addEventListener('online', function () { retryMs = 0; flushSoon(500); refreshHistory(true); });
+    window.addEventListener('focus',function(){refreshHistory(false);});
     /* Answers left over from an earlier visit go out as soon as the page is up. */
     setTimeout(function () { flushSoon(0); }, 2000);
   } catch (e) {}
@@ -943,7 +960,7 @@
            S.h carries the shared record, so a question done from a lesson
            samplex button is not offered again here as unanswered. */
         if (m === 'Unanswered' && (a || (S.h[q.id] && S.h[q.id].n))) return false;
-        if (m === 'Wrong' && !(a ? !a.ok : (S.h[q.id] && S.h[q.id].n && !S.h[q.id].l))) return false;
+        if(m==='Wrong'&&!(latestRecorded(q)&&!latestRecorded(q).ok))return false;
         if (m === 'Missed 2+' && !(S.h[q.id] && S.h[q.id].w >= 2)) return false;
       }
     }
@@ -1017,7 +1034,7 @@
       if (q.hy) counts['High-yield ★']++;
       if (S.star[q.id]) counts.Starred++;
       if (!a && !(h && h.n)) counts.Unanswered++;
-      if (a ? !a.ok : (h && h.n && !h.l)) counts.Wrong++;
+      if(latestRecorded(q)&&!latestRecorded(q).ok)counts.Wrong++;
       if (h && h.w >= 2) counts['Missed 2+']++;
     });
     return '<div class="sxRow"><span class="sxLab">Focus</span><div class="sxChips">' + opts.map(function (v) {
@@ -1083,7 +1100,7 @@
   /* ---------- progress ---------- */
   function closeRound() {
     var n = 0, c = 0;
-    view.forEach(function (q) { var a = S.ans[q.id]; if (a) { n++; if (a.ok) c++; } });
+    view.forEach(function (q) { var a = S.ans[q.id]; if(a&&!a.synced){n++;if(a.ok)c++;} });
     if (!n) return;
     S.rounds = (S.rounds || []).concat([{ t: Date.now(), n: n, c: c }]).slice(-24);
     flush();
@@ -1130,7 +1147,7 @@
       '</div>';
 
     if (!m.seen) {
-      h += '<p class="sxNote">Answer some questions and this fills in: what you have mastered, what you got right first time, and which lessons are still costing you marks.</p>';
+      h += '<p class="sxNote">'+ (owner()&&histStatus[syncKey(SUBJ)]!=='ready'?'Saved responses have not finished syncing. Use the sync button to retry.':'No saved responses match the current filters.') + '</p>';
       return h + '</div>';
     }
 
@@ -1223,8 +1240,8 @@
   }
   function scoreView() {
     var c = 0, a = 0;
-    view.forEach(function (q) { var x = sxModifiedErgotamine(q)?null:S.ans[q.id]; if (x) { a++; if (x.ok) c++; } });
-    $('#sxScore').innerHTML = c + ' / ' + a + ' correct<small>' + a + ' of ' + view.length + ' answered</small>';
+    view.forEach(function (q) { var x = visibleRecorded(q); if (x) { a++; if (x.ok) c++; } });
+    $('#sxScore').innerHTML = !a&&owner()&&histStatus[syncKey(SUBJ)]!=='ready' ? '<small>Checking saved responses…</small>' : c + ' / ' + a + ' correct<small>' + a + ' of ' + view.length + ' answered</small>';
     var gs = $('#sxGstat'); if (gs) gs.textContent = a + ' answered · ' + (a ? Math.round(100 * c / a) : 0) + '%';
     $('#sxShuffle').classList.toggle('s-on', !!S.shuffle);
     [['sxMistakes', 'mistakes'], ['sxUnfinished', 'unfinished'], ['sxDues', 'dues']].forEach(function (b) {
@@ -1247,8 +1264,8 @@
     D.forEach(function (q) {
       if (!pass(q)) return;
       var h = S.h[q.id];
-      var hit = m === 'mistakes' ? !!(S.ans[q.id] ? !S.ans[q.id].ok : (h && h.n && !h.l))
-        : m === 'unfinished' ? !S.ans[q.id]
+      var hit = m === 'mistakes' ? !!(latestRecorded(q)&&!latestRecorded(q).ok)
+        : m === 'unfinished' ? !visibleRecorded(q)
         : isDue(h);
       if (hit) { ids[q.id] = 1; n++; }
     });
@@ -1260,9 +1277,10 @@
   function startMode(m) {
     if (S.mode === m) { exitMode(); return; }
     var ids = modeIds(m);
+    if(!ids&&owner()&&histStatus[syncKey(SUBJ)]!=='ready'){seedHistory(SUBJ,true);flashSub('Saved history not synced yet. Retry after sync.');return;}
     if (!ids) { flashSub(m === 'mistakes' ? 'No mistakes in this view yet.' : m === 'unfinished' ? 'Everything in this view is answered. Press New round to go again.' : 'Nothing is due for review right now.'); return; }
     closeRound();
-    if (m !== 'unfinished') Object.keys(ids).forEach(function (id) { delete S.ans[id]; delete S.hint[id]; sxIDForget(id); });
+    if (m !== 'unfinished') Object.keys(ids).forEach(function (id) { reopenQuestion(id); });
     S.mode = m; S.modeIds = ids; idx = 0; all();
     $('#sxCard').scrollIntoView({ block: 'start' });
   }
@@ -1271,7 +1289,7 @@
     closeRound();
     S.mode = ''; S.modeIds = null; computeView();
     sxmDiscardInView();
-    view.forEach(function (q) { delete S.ans[q.id]; delete S.hint[q.id]; sxIDForget(q.id); });
+    view.forEach(function (q) { reopenQuestion(q.id); });
     S.shuffle = (Date.now() % 100000) + 1; idx = 0; all();
     $('#sxCard').scrollIntoView({ block: 'start' });
   }
@@ -1290,7 +1308,7 @@
     if (gridPage < 0 || gridPage >= pages) gridPage = Math.floor(idx / GRID_PAGE);
     var from = gridPage * GRID_PAGE, to = Math.min(view.length, from + GRID_PAGE);
     g.innerHTML = view.slice(from, to).map(function (q, k) {
-      var i = from + k, x = sxModifiedErgotamine(q)?null:S.ans[q.id];
+      var i = from + k, x = visibleRecorded(q);
       return '<button class="sxSq ' + (x ? (x.ok ? 's-ok' : 's-bad') : '') + (S.star[q.id] ? ' s-st' : '') + (i === idx ? ' s-cur' : '') + '" data-i="' + i + '" title="' + esc(q.yr + ' · ' + q.tp) + '">' + (i + 1) + '</button>';
     }).join('');
     var gp = $('#sxGpage');
@@ -1857,6 +1875,7 @@ function comparisonBoxes(parts, neutralFace) {
     if (!h.n) h.f = ok ? 1 : 0;
     h.n++; if (!ok) h.w++; h.l = ok ? 1 : 0;
     h.at = Date.now();
+    if(S.ans[q.id]){S.ans[q.id].at=h.at;h.p=String(S.ans[q.id].p==null?'':S.ans[q.id].p);}
   }
   function answer(l) {
     var q = view[idx]; if (!q || sxModifiedErgotamine(q) || S.ans[q.id] || q.open || q.letters.indexOf(l) < 0) return;
@@ -1920,7 +1939,7 @@ function comparisonBoxes(parts, neutralFace) {
     var sec = document.createElement('section');
     sec.id = 'sxHub';
     sec.innerHTML =
-      '<div class="sxHead"><div class="sxHL"><div class="sxTitle" role="heading" aria-level="2">Samplex Hub · ' + esc(subjectName()) + '</div><p id="sxSub">Loading…</p>' + subjectSwitcher() + '</div><div class="sxBand">' + esc(SUBJ) + '</div></div>' +
+      '<div class="sxHead"><div class="sxHL"><div class="sxTitle" role="heading" aria-level="2">Samplex Hub · ' + esc(subjectName()) + '</div><p id="sxSub">Loading…</p><button class="sxBtn" id="sxSync" aria-live="polite">Waiting for response sync…</button>' + subjectSwitcher() + '</div><div class="sxBand">' + esc(SUBJ) + '</div></div>' +
       '<div class="sxBar"><div class="sxPill" id="sxScore">0 / 0 correct</div><div class="sxBtns">' +
       '<button class="sxBtn" id="sxNewRound" title="Clear the answers in this view and start a fresh shuffled round">🆕 New round</button>' +
       '<button class="sxBtn" id="sxMistakes" title="Only questions whose latest attempt was wrong, here or in a lesson samplex">❌ Mistakes only</button>' +
@@ -1933,7 +1952,7 @@ function comparisonBoxes(parts, neutralFace) {
       '<section class="sxCard" id="sxCard" aria-live="polite"></section>' +
       '<section class="sxGridBox"><div class="sxGh"><span>Jump to a question</span><span id="sxGstat"></span></div><div class="sxGrid" id="sxGrid"></div><div class="sxGpage" id="sxGpage"></div></section>' +
       '<section class="sxLegend"><div class="sxKeys"><b style="color:var(--ink)">Shortcuts:</b> <kbd>A</kbd>–<kbd>E</kbd> answer · <kbd>←</kbd> <kbd>→</kbd> previous / next · <kbd>H</kbd> hint · <kbd>S</kbd> star · True/False: <kbd>A</kbd> = True, <kbd>B</kbd> = False</div>' +
-      '<div>Your answers and stars are saved in this browser, so reloading keeps your progress.</div></section>';
+      '<div>Signed-in responses sync with your account. Stars and round controls stay on this browser.</div></section>';
     return sec;
   }
   /* The hub lives permanently at the top of the subject page, above the lessons. */
@@ -1999,7 +2018,7 @@ function comparisonBoxes(parts, neutralFace) {
       });
       /* Pull this subject's answers out of the shared log, so what the student
          did from the lesson samplex buttons is already here. */
-      seedHistory(subj);
+      hydrateHistory(); seedHistory(subj);
       var yrs = YRO.filter(function (y) { return yearRank(y) > 0; });
       $('#sxSub').textContent = D.length ? (D.length.toLocaleString() + ' questions · ' + TPO.length + ' lessons · ' + EXO.length + ' assessments' + (yrs.length ? ' · Batches ' + yearRank(yrs[yrs.length - 1]) + '–' + yearRank(yrs[0]) : '') + (partial ? ' · still downloading, more questions will appear' : '')) : 'No questions loaded yet.';
       if (!D.length) {
@@ -2142,6 +2161,7 @@ function comparisonBoxes(parts, neutralFace) {
     if (t.classList.contains('sxOpt')) { answer(t.dataset.l); return; }
     if (t.classList.contains('sxSq')) { idx = +t.dataset.i; shownAt=Date.now();soft();var g=sxmActive(),a=g&&g.rows&&$('#sxmItem'+(g.m.start+g.p.indexOf(idx)));if(a){a.focus({preventScroll:true});a.scrollIntoView({block:'nearest'});}else $('#sxCard').scrollIntoView({block:'nearest',behavior:'smooth'});return; }
     switch (t.id) {
+      case 'sxSync': refreshHistory(true); break;
       case 'sxPrev': go(-1); break;
       case 'sxNext': go(1); break;
       case 'sxHintBtn': hint(); break;
@@ -2164,12 +2184,12 @@ function comparisonBoxes(parts, neutralFace) {
         S.tab = 'year';
         S.f = { as: [], yr: [], sh: [], tp: S.f.tp.slice(), ty: [], src: [], sf: [], more: ['Missed 2+'] };
         S.qx = '';
-        view.forEach(function (q) { delete S.ans[q.id]; delete S.hint[q.id]; sxIDForget(q.id); });
-        D.forEach(function (q) { if (S.h[q.id] && S.h[q.id].w >= 2) { delete S.ans[q.id]; delete S.hint[q.id]; sxIDForget(q.id); } });
+        view.forEach(function (q) { reopenQuestion(q.id); });
+        D.forEach(function (q) { if (S.h[q.id] && S.h[q.id].w >= 2) { reopenQuestion(q.id); } });
         idx = 0; all();
         $('#sxCard').scrollIntoView({ block: 'start' });
         break;
-      case 'sxReset': closeRound(); sxmDiscardInView(); view.forEach(function (q) { delete S.ans[q.id]; delete S.hint[q.id]; sxIDForget(q.id); }); all(); break;
+      case 'sxReset': closeRound(); sxmDiscardInView(); view.forEach(function (q) { reopenQuestion(q.id); }); all(); break;
       case 'sxFiltToggle':
         try { localStorage.setItem(FILT_KEY, filtersOpen() ? '0' : '1'); } catch (e) {}
         applyFilterToggle();
@@ -2233,7 +2253,7 @@ function comparisonBoxes(parts, neutralFace) {
     var title = $('#topicListTitle');
     if (title) obs.observe(title, { childList: true, characterData: true, subtree: true });
     syncEntry();
-    setInterval(function () { syncEntry(); syncHome(); }, 1500);
+    setInterval(function () { syncEntry(); syncHome(); refreshHistory(false); }, 1500);
     syncHome();
   }
   if (document.readyState === 'loading') document.addEventListener('DOMContentLoaded', start); else start();

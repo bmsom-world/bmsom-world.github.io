@@ -46,7 +46,7 @@
     var inject = '<script src="bridge.js"><\/script>' +
       '<script src="/music.js" defer><\/script>' +
       '<script src="/microbiology-reviewer-link.js?v=samplex" defer><\/script>' +
-      '<script src="/samplex-hub.js?v=45" defer><\/script>' +
+      '<script src="/samplex-hub.js?v=46" defer><\/script>' +
       '<script src="/year3-hub.js?v=9" defer><\/script>' +
       '<script src="/bmsom-study-tips.js?v=1" defer><\/script>' +
       '<script src="/usmle-hub.js?v=28" defer><\/script>' +
