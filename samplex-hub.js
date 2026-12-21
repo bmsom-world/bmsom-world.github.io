@@ -73,6 +73,7 @@
     '#sxHub .sxQ{font:500 17px/1.55 Arial,Helvetica,sans-serif;margin:0 0 14px;color:var(--ink);overflow-wrap:anywhere}',
     '#sxHub .sxQ .sxN{font-weight:900;color:var(--blue);margin-right:8px}',
     '#sxHub .sxFig{margin:6px 0 13px}#sxHub .sxFig img,#sxHub .sxCut img{max-width:100%;height:auto;border-radius:4px;border:1px solid var(--line);background:#fff;display:block;margin-left:auto;margin-right:auto}',
+    '#sxHub .sxTeachFig{margin:12px 0 0}#sxHub .sxTeachFig img{display:block;width:100%;max-width:760px;height:auto;border:1px solid var(--line);border-radius:6px}#sxHub .sxTeachFig figcaption{font-size:12px;color:var(--mute);margin-top:5px}',
     '#sxHub .sxOpts{display:block}',
     '#sxHub .sxBlock{margin-bottom:8px}',
     '#sxHub .sxOpt{display:flex !important;gap:12px;align-items:center;text-align:left;border:1px solid var(--line2);background:var(--p);border-radius:2px;padding:11px 13px;min-height:44px;width:100%;font:700 16px/1.4 Arial,Helvetica,sans-serif;color:var(--ink)}',
@@ -1243,6 +1244,22 @@
   var start = /^(\s*(?:MATCHING\s+TYPE:\s+Match\s+each\s+clinical\s+situation\s+with\s+the\s+most\s+appropriate\s+drug\.\s+Analyze\s+the\s+clinical\s+information\s+provided\s+and\s+select\s+the\s+drug\s+that\s+best\s+explains\s+the\s+indicated\s+use\.\s+Each\s+drug\s+may\s+be\s+used\s+only\s+once\.|MATCHING\s+TYPE:\s+Match\s+each\s+clinical\s+presentation\s+or\s+therapeutic\s+rationale\s+with\s+the\s+appropriate\s+neuropharmacological\s+agent\.\s+Each\s+option\s+is\s+used\s+only\s+ONCE\.|MATCH\s+the\s+antipsychotic\s+drugs\s+to\s+their\s+effects\s+based\s+on\s+receptor\s+binding;\s+letters\s+can\s+only\s+be\s+used\s+once\.))[ \t]+\/[ \t]+(?=\S)/i;
   return s.replace(start, '$1\n\n');
 }
+  /* Original concept illustrations approved for a single verified question.
+     Never infer a diagram from lesson/title or use a worksheet-provided URL. */
+  var TEACHING_DIAGRAMS = {
+    'YL2-PHARMA-B2029-SE1-007': {
+      src: '/assets/rationale-diagrams/loading-vs-half-life.svg',
+      alt: 'Loading reaches a target concentration sooner; a shorter half-life makes concentration drop faster after input stops. The diagrams are conceptual and not drug-specific.',
+      caption: 'Concept sketch; not a drug-specific graph.'
+    }
+  };
+  function teachingDiagram(q) {
+    if (SUBJ !== 'PHARMA' || q.open || !isGenuineTF(q) ||
+        !Object.prototype.hasOwnProperty.call(TEACHING_DIAGRAMS, q.id)) return '';
+    var d = TEACHING_DIAGRAMS[q.id];
+    return '<figure class="sxTeachFig"><img loading="lazy" decoding="async" width="760" height="540" src="' +
+      esc(d.src) + '" alt="' + esc(d.alt) + '"><figcaption>' + esc(d.caption) + '</figcaption></figure>';
+  }
   function renderCard() {
     if (S.tab === 'stats') { $('#sxCard').innerHTML = renderStats(); return; }
     if (S.tab === 'trend') { $('#sxCard').innerHTML = renderTrends(); return; }
@@ -1325,7 +1342,7 @@
       var rImgs = (r.rationaleImages || []).filter(Boolean);
       if (!q.open && (plain(mainRatio) || (tf && rImgs.length))) {
         var ratioLabel = tf ? 'Explanation' : 'Full rationale';
-        html += '<section class="sxXp rBlocks" aria-label="' + ratioLabel + '"><div class="s-h"><strong>' + ratioLabel + '</strong></div>' + rationaleRich(mainRatio) + (rImgs.length && (tf || plain(mainRatio).length > 40) ? '<div class="sxFig">' + rImgs.map(function (f) { return img(f, 'Rationale figure'); }).join('') + '</div>' : '') + '</section>';
+        html += '<section class="sxXp rBlocks" aria-label="' + ratioLabel + '"><div class="s-h"><strong>' + ratioLabel + '</strong></div>' + rationaleRich(mainRatio) + (rImgs.length && (tf || plain(mainRatio).length > 40) ? '<div class="sxFig">' + rImgs.map(function (f) { return img(f, 'Rationale figure'); }).join('') + '</div>' : '') + teachingDiagram(q) + '</section>';
       }
     }
     html += '<div class="sxNav"><button class="sxNb" id="sxPrev" ' + (idx ? '' : 'disabled') + '>← Prev</button><span class="sxCtr">' + (idx + 1) + ' of ' + view.length + '</span><button class="sxNb" id="sxNext" ' + (idx < view.length - 1 ? '' : 'disabled') + '>Next →</button></div>';

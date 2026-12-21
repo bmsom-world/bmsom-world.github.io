@@ -1,0 +1,32 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 760 540" role="img" aria-labelledby="title description">
+  <title id="title">Loading and half-life answer different questions</title>
+  <desc id="description">The upper panel shows loading reaching a target concentration sooner than maintenance dosing alone. The lower panel shows a shorter half-life falling more steeply once drug input stops. The curves are conceptual and not drug-specific.</desc>
+  <defs>
+    <marker id="arrow" markerWidth="9" markerHeight="9" refX="7" refY="4.5" orient="auto"><path d="M1 1L7 4.5L1 8" fill="none" stroke="#43546b" stroke-width="1.5"/></marker>
+  </defs>
+  <rect width="760" height="540" rx="20" fill="#f4f7fb"/>
+  <g font-family="Arial, sans-serif" fill="#14233a">
+    <text x="36" y="46" font-size="29" font-weight="700">Loading ≠ half-life</text>
+    <text x="36" y="76" font-size="17" fill="#43546b">Two different questions about relative drug concentration</text>
+    <rect x="32" y="102" width="696" height="176" rx="15" fill="white"/>
+    <text x="55" y="132" font-size="21" font-weight="700">1. How fast do we need to reach a target?</text>
+    <path d="M78 239V155M78 239H692" fill="none" stroke="#43546b" stroke-width="1.4" marker-end="url(#arrow)"/>
+    <path d="M78 174H691" fill="none" stroke="#74849a" stroke-dasharray="5 5" stroke-width="1.4"/>
+    <text x="510" y="167" font-size="15" fill="#43546b">Target concentration</text>
+    <path d="M82 237C98 220 103 178 147 174H460" fill="none" stroke="#145843" stroke-width="4"/>
+    <path d="M82 237C158 205 242 189 328 182S410 178 460 177" fill="none" stroke="#554eac" stroke-dasharray="9 6" stroke-width="4"/>
+    <text x="141" y="163" fill="#145843" font-size="15" font-weight="700">With loading</text>
+    <text x="347" y="215" fill="#554eac" font-size="15" font-weight="700">Maintenance alone</text>
+    <text x="652" y="259" font-size="14" fill="#43546b">Time</text>
+    <rect x="32" y="295" width="696" height="176" rx="15" fill="white"/>
+    <text x="55" y="325" font-size="21" font-weight="700">2. How fast does the concentration fall?</text>
+    <path d="M78 437V350M78 437H692" fill="none" stroke="#43546b" stroke-width="1.4" marker-end="url(#arrow)"/>
+    <path d="M82 355C157 387 229 415 315 428S496 434 592 435" fill="none" stroke="#9d3a22" stroke-width="4"/>
+    <path d="M82 355C210 364 356 380 467 395S558 405 592 409" fill="none" stroke="#145568" stroke-dasharray="9 6" stroke-width="4"/>
+    <text x="394" y="367" fill="#145568" font-size="15" font-weight="700">Longer half-life</text>
+    <text x="157" y="425" fill="#9d3a22" font-size="15" font-weight="700">Shorter half-life</text>
+    <text x="528" y="457" fill="#43546b" font-size="14">Time after drug input stops</text>
+    <text x="36" y="505" font-size="17" font-weight="700">A shorter half-life does not by itself remove the need for rapid loading.</text>
+    <text x="36" y="528" fill="#43546b" font-size="13">Concept sketch. Not to scale or a patient dosing chart.</text>
+  </g>
+</svg>
