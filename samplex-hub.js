@@ -1776,7 +1776,7 @@ function comparisonBoxes(parts, neutralFace) {
       var rImgs = (r.rationaleImages || []).filter(Boolean);
       if (!q.open && (worked || plain(mainRatio) || (tf && rImgs.length))) {
         var ratioLabel = worked ? 'Worked solution' : tf ? 'Explanation' : 'Full rationale';
-        html += '<section class="sxXp rBlocks" aria-label="' + ratioLabel + '"><div class="s-h"><strong>' + ratioLabel + '</strong></div>' + sxOptInEquationLines(mainRatio, q, x, function(value){return sxWorkedRationale(value, worked);}) + (rImgs.length && (tf || plain(mainRatio).length > 40) ? '<div class="sxFig">' + rImgs.map(function (f) { return img(f, 'Rationale figure'); }).join('') + '</div>' : '') + teachingDiagram(q) + '</section>';
+        html += '<section class="sxXp rBlocks" aria-label="' + ratioLabel + '">' + (worked || tf ? '<div class="s-h"><strong>' + ratioLabel + '</strong></div>' : '') + sxOptInEquationLines(mainRatio, q, x, function(value){return sxWorkedRationale(value, worked);}) + (rImgs.length && (tf || plain(mainRatio).length > 40) ? '<div class="sxFig">' + rImgs.map(function (f) { return img(f, 'Rationale figure'); }).join('') + '</div>' : '') + teachingDiagram(q) + '</section>';
       }
     }
     html += '<div class="sxNav"><button class="sxNb" id="sxPrev" ' + (idx ? '' : 'disabled') + '>← Prev</button><span class="sxCtr">' + (idx + 1) + ' of ' + view.length + '</span><button class="sxNb" id="sxNext" ' + (idx < view.length - 1 ? '' : 'disabled') + '>Next →</button></div>';
