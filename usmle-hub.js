@@ -980,12 +980,23 @@
     if (v === '0') return false;
     return !(window.matchMedia && window.matchMedia('(max-width: 640px)').matches);
   }
-  function applyFilterToggle() {
-    var box = $('#usFilters'), btn = $('#usFiltToggle'), n = $('#usFiltN');
-    if (!box || !btn) return;
-    var on = 0;
+  function activeFilterCount() {
+    var on = S.qx ? 1 : 0;
     Object.keys(S.f).forEach(function (k) { if (S.f[k] && S.f[k].length) on += S.f[k].length; });
-    if (S.qx) on++;
+    return on;
+  }
+  function clearFilters() {
+    clearTimeout(qxT);
+    qxT = 0;
+    S.f = blankState().f;
+    S.qx = '';
+    all();
+  }
+  function applyFilterToggle() {
+    var box = $('#usFilters'), btn = $('#usFiltToggle'), n = $('#usFiltN'), clear = $('#usClearFilters');
+    if (!box || !btn) return;
+    var on = activeFilterCount();
+    if (clear) clear.hidden = !on;
     var empty = !box.innerHTML.trim();
     btn.parentNode.hidden = empty;
     var open = filtersOpen();
@@ -1255,7 +1266,7 @@
     if (S.tab === 'stats') { $('#usCard').innerHTML = renderStats(); return; }
     if (S.tab === 'trend') { $('#usCard').innerHTML = renderTrends(); return; }
     var el = $('#usCard');
-    if (!view.length) { el.innerHTML = '<div class="usEmpty">No questions match these filters. Tap “All” in a row to widen them.</div>'; return; }
+    if (!view.length) { el.innerHTML = '<div class="usEmpty">' + (activeFilterCount() ? 'No questions match these filters. Use “Clear filters” above to see them again.' : 'No questions match this view.') + '</div>'; return; }
     var q = view[idx], r = q.raw, x = S.ans[q.id], h = S.hint[q.id] || 0;
     S.pos[posKey()] = q.id;
     var out = q.open ? '' : eliminated(q);
@@ -1403,7 +1414,7 @@
       '<button class="usBtn" id="usDues" title="Questions due for spaced review">📆 Dues</button>' +
       '<button class="usBtn" id="usShuffle">🔀 Shuffle</button><button class="usBtn" id="usReset">Reset answers in view</button></div></div>' +
       '<div class="usTabs" role="tablist"><button class="usTab" role="tab" data-tab="year">📚 By discipline</button><button class="usTab" role="tab" data-tab="type">🧩 By question type</button><button class="usTab" role="tab" data-tab="exam">📝 By assessment</button><button class="usTab" role="tab" data-tab="case">🩺 Case analysis</button><button class="usTab" role="tab" data-tab="trend">📈 Exam trends</button><button class="usTab" role="tab" data-tab="stats">📊 Progress</button></div>' +
-      '<div class="usFiltBar"><button class="usBtn usFiltT" id="usFiltToggle" aria-controls="usFilters" aria-expanded="true">Filters<b id="usFiltN"></b></button></div>' +
+      '<div class="usFiltBar"><button class="usBtn usFiltT" id="usFiltToggle" aria-controls="usFilters" aria-expanded="true">Filters<b id="usFiltN"></b></button><button class="usBtn" type="button" id="usClearFilters" hidden>Clear filters</button></div>' +
       '<div class="usFilters" id="usFilters"><div class="usLoad" id="usLoad" style="margin:0">Loading questions…</div></div>' +
       '<section class="usCard" id="usCard" aria-live="polite"></section>' +
       '<section class="usGridBox"><div class="usGh"><span>Jump to a question</span><span id="usGstat"></span></div><div class="usGrid" id="usGrid"></div><div class="usGpage" id="usGpage"></div></section>' +
@@ -1627,6 +1638,10 @@
         $('#usCard').scrollIntoView({ block: 'start' });
         break;
       case 'usReset': closeRound(); view.forEach(function (q) { delete S.ans[q.id]; delete S.hint[q.id]; }); all(); break;
+      case 'usClearFilters':
+        clearFilters();
+        if ($('#usFiltToggle')) $('#usFiltToggle').focus();
+        break;
       case 'usFiltToggle':
         try { localStorage.setItem(FILT_KEY, filtersOpen() ? '0' : '1'); } catch (e) {}
         applyFilterToggle();
