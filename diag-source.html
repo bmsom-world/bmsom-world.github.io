@@ -18,7 +18,7 @@
       log.push('manifest ' + (Date.now() - t1) + ' ms: ' + JSON.stringify(man).slice(0, 300));
       var next = 0, n = Math.min(cnt, man.blocks), times = [], bytes = 0, fails = 0, t2 = Date.now();
       function worker() { if (next >= n) return Promise.resolve(); var i = next++, s = Date.now();
-        return call('getQuestionCacheBlock', [subj, man.file, i]).then(function (b) { times.push(Date.now() - s); bytes += JSON.stringify(b).length; if (i === 0) log.push('block0 keys: ' + Object.keys(b || {}).join(',') + ' enc=' + (b && b.encoding || b && b.quizEncoding)); }, function (e) { fails++; log.push('fail ' + i + ': ' + e); }).then(worker); }
+        return call('getQuestionCacheBlock', [subj, man.file, i]).then(function (b) { times.push(Date.now() - s); bytes += JSON.stringify(b).length; if (i === 0) log.push('block0 type ' + typeof b + ' len ' + (typeof b === 'string' ? b.length : JSON.stringify(b).length)); }, function (e) { fails++; log.push('fail ' + i + ': ' + e); }).then(worker); }
       var ws = []; for (var k = 0; k < conc; k++) ws.push(worker());
       return Promise.all(ws).then(function () { var tot = Date.now() - t2; times.sort(function (a, b) { return a - b; });
         log.push('conc ' + conc + ': ' + n + ' blocks in ' + tot + ' ms (' + Math.round(tot / n) + ' ms per block), fails ' + fails + ', median ' + times[times.length >> 1] + ' ms, max ' + times[times.length - 1] + ' ms, ' + Math.round(bytes / 1024) + ' KB; projected full ' + Math.round(tot / n * man.blocks / 1000) + ' s');
