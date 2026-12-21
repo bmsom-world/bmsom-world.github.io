@@ -206,6 +206,18 @@
     });
     return t;
   }
+  // Keep question wording and semantic typography; omit authored answer cues.
+  // Unknown/attributed HTML remains escaped just like the feedback renderer.
+  function questionFace(value, answered) {
+    if (answered) return rich(value);
+    return esc(value)
+      .replace(/&lt;\/?(?:u|b|strong|mark)&gt;/gi, '')
+      .replace(/&lt;(\/?)(i|em|sup|sub)&gt;/gi, '<$1$2>')
+      .replace(/&lt;br\s*\/?&gt;/gi, '<br>')
+      .replace(/(^|[^*])\*\*([^*\s](?:(?!\*\*)[\s\S])*?)\*\*(?!\*)/g, '$1$2')
+      .replace(/(^|[^\w_])__([^_\s](?:[^_\r\n]*?[^_\s])?)__(?![\w_])/g, '$1$2')
+      .replace(/\r\n?|\n/g, '<br>');
+  }
   /* Rationale-only blocks. Text still passes through the existing escaping
      and inline emphasis renderer; supplied HTML never becomes a table/list. */
   function rationaleRich(value) {
@@ -1282,9 +1294,9 @@
     var remainder = sxmCase(r.stem,hit.directions);
     return remainder!==String(r.stem||'') && sxmNorm(remainder) ? hit : null;
   }
-  function sxmBox(label,value) {
+  function sxmBox(label,value,answered) {
     if(!value)return '';
-    return '<section class="sxXp rBlocks" aria-label="'+esc(label)+'"><strong>'+esc(label)+'</strong><p style="white-space:pre-wrap">'+esc(value)+'</p></section>';
+    return '<section class="sxXp rBlocks" aria-label="'+esc(label)+'"><strong>'+esc(label)+'</strong><p style="white-space:pre-wrap">'+(answered?esc(value):questionFace(value,false))+'</p></section>';
   }
   function sxmActive() {
     var q = view[idx], id = q && q.id;
@@ -1315,9 +1327,9 @@
   }
   function sxmRender(el,g) {
     var used=Object.values(g.draft), complete=g.rows.every(function(v){return g.ls.indexOf(g.draft[v.id])>=0;})&&new Set(used).size===4;
-    var html='<section class="sxMatching" aria-labelledby="sxmTitle"><h3 id="sxmTitle" tabindex="-1">'+(g.done?'Matching results':'Matching questions')+'</h3>'+sxmBox('Instructions',g.m.directions)+sxmBox('Shared case',g.m.sharedCaseText)+'<ol style="list-style:none;padding-left:0" aria-label="Shared answer bank">'+g.m.bank.map(function(x,i){return '<li>'+esc(g.ls[i]+'. '+x)+'</li>';}).join('')+'</ol>';
+    var html='<section class="sxMatching" aria-labelledby="sxmTitle"><h3 id="sxmTitle" tabindex="-1">'+(g.done?'Matching results':'Matching questions')+'</h3>'+sxmBox('Instructions',g.m.directions,g.done)+sxmBox('Shared case',g.m.sharedCaseText,g.done)+'<ol style="list-style:none;padding-left:0" aria-label="Shared answer bank">'+g.m.bank.map(function(x,i){return '<li>'+(g.done?esc(g.ls[i]+'. '+x):questionFace(g.ls[i]+'. '+x,false))+'</li>';}).join('')+'</ol>';
     html+=g.rows.map(function(v,i){
-      var n=g.m.start+i, x=S.ans[v.id], r=v.raw, star=!!S.star[v.id], stem=rich(sxmCase(r.stem,g.m.directions));
+      var n=g.m.start+i, x=S.ans[v.id], r=v.raw, star=!!S.star[v.id], stem=questionFace(sxmCase(r.stem,g.m.directions),g.done);
       var card='<div id="sxmItem'+n+'" tabindex="-1" class="sxBlock"><button type="button" class="sxBtn" data-sxm-star="'+i+'" aria-pressed="'+star+'" aria-label="Star question '+n+'">'+(star?'★':'☆')+'</button> ';
       if(x){
         var fullImgs=(r.rationaleImages||[]).filter(Boolean);
@@ -1372,7 +1384,7 @@
       (q.sf && q.sf !== 'Source not recorded' && q.sf.toLowerCase() !== String(q.ex || '').toLowerCase() ? '<span class="sxTag s-sf" title="Source file: ' + esc(String(q.raw.sourceTitle || q.sf)) + '">\uD83D\uDCC4 ' + esc(q.sf.length > 38 ? q.sf.slice(0, 36) + '…' : q.sf) + '</span>' : '') +
       (q.hy ? '<span class="sxTag s-hy">★ High-yield</span>' : '') +
       '<button class="sxStar ' + (S.star[q.id] ? 's-on' : '') + '" id="sxStarBtn" aria-pressed="' + !!S.star[q.id] + '">' + (S.star[q.id] ? '★ Starred' : '☆ Star') + '</button></div>' +
-      (function(){var m=sxmKnown(q,true), text=m?sxmCase(r.stem,m.directions):r.stem, show=m&&text!==String(r.stem||"");return (show?sxmBox("Instructions",m.directions)+sxmBox("Shared case",m.sharedCaseText):"")+'<div class="sxQ"><span class="sxN">' + (idx + 1) + '.</span>' + rich(show?text:printedMatchingStem(r.stem)) + '</div>';})() +
+      (function(){var m=sxmKnown(q,true), text=m?sxmCase(r.stem,m.directions):r.stem, show=m&&text!==String(r.stem||"");return (show?sxmBox("Instructions",m.directions,x)+sxmBox("Shared case",m.sharedCaseText,x):"")+'<div class="sxQ"><span class="sxN">' + (idx + 1) + '.</span>' + questionFace(show?text:printedMatchingStem(r.stem), x) + '</div>';})() +
       (q.fig.length ? '<div class="sxFig">' + q.fig.map(function (f) { return img(f, 'Question figure'); }).join('') + '</div>' : '');
     if (q.open) {
       if (!x) html += '<div class="sxIdRow"><input class="sxIdIn" id="sxIdIn" placeholder="Type your answer" autocomplete="off"><button class="sxNb" id="sxIdGo">Check</button><button class="sxBtn" id="sxIdShow">Show answer</button></div>';
@@ -1393,7 +1405,7 @@
           }
         }
         return '<div class="sxBlock ' + bl + '">' +
-          '<button class="sxOpt ' + cl + '" data-l="' + l + '" ' + (x ? 'disabled' : '') + '><span class="s-L">' + l + '</span><span>' + rich(r.choices[l]) + '</span></button>' +
+          '<button class="sxOpt ' + cl + '" data-l="' + l + '" ' + (x ? 'disabled' : '') + '><span class="s-L">' + l + '</span><span>' + questionFace(r.choices[l], x) + '</span></button>' +
           why + '</div>';
       }).join('') + '</div>';
     }
@@ -1409,7 +1421,7 @@
         html += '<div class="sxHint"><b>Hint 2 · Clue:</b> starts with “' + esc(a0.slice(0, Math.max(1, Math.ceil(a0.length / 4)))) + '…” (' + a0.split(/\s+/).length + ' word' + (a0.split(/\s+/).length > 1 ? 's' : '') + ')</div>';
       } else if (out) {
         html += '<div class="sxHint"><b>Hint 2 · Eliminate ' + out + ':</b> ' + rich(plain(r.choiceRationales && r.choiceRationales[out]) ? r.choiceRationales[out] : 'this choice does not fit the stem.') + '</div>';
-      } else html += '<div class="sxHint"><b>Hint 2 · Clue:</b> reread the stem’s underlined words.</div>';
+      } else html += '<div class="sxHint"><b>Hint 2 · Clue:</b> check what the question is asking you to decide.</div>';
     }
     html += '</div>';
     if (x) {
