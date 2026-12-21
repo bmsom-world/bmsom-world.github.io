@@ -31,7 +31,9 @@ function mount(){
  const group=add(section,'div',null,'studySubjectGrid year3Grid');
  const nativeTemplate=document.getElementById('topicListStep');
  const nativeTitle=document.getElementById('topicListTitle');
- const page=add(section,'section',null,((nativeTemplate&&nativeTemplate.className)||'studyPanel')+' year3SubjectPage');
+ const nativePanel=nativeTemplate&&nativeTemplate.closest('.studyModePanel');
+ const panelClasses=nativePanel?Array.from(nativePanel.classList).filter(x=>x!=='hidden').join(' '):'studyModePanel';
+ const page=add(section,'section',null,panelClasses+' year3SubjectPage');
  page.hidden=true;page.id='year3SubjectPage';page.setAttribute('aria-labelledby','year3SubjectTitle');
  const outerHead=add(page,'header',null,'studyPanelHeader year3OuterHead');
  add(outerHead,'h2','Subject Lessons',(nativeTitle&&nativeTitle.className)||'studyPanelTitle');
