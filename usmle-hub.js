@@ -1289,6 +1289,10 @@
         var why = '';
         if (x) {
           var rt = r.choiceRationales && r.choiceRationales[l];
+          /* Older USMLE rows copied the full explanation into the keyed
+             choice. Suppress only that exact repeat; keep any attached image. */
+          if (l === q.key && q.ty !== 'True or False' && plain(r.rationale).trim() &&
+              String(rt || '').replace(/\r\n?/g, '\n').trim() === String(r.rationale).replace(/\r\n?/g, '\n').trim()) rt = '';
           if (plain(rt) || q.cut[l]) {
             why = '<div class="usWhy rBlocks">' + rationaleRich(rt || '') +
               (q.cut[l] ? '<div class="usCut">' + img(q.cut[l], 'Reference for choice ' + l) + '</div>' : '') + '</div>';
