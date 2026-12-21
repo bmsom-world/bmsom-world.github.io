@@ -1212,7 +1212,7 @@
   }
   function scoreView() {
     var c = 0, a = 0;
-    view.forEach(function (q) { var x = S.ans[q.id]; if (x) { a++; if (x.ok) c++; } });
+    view.forEach(function (q) { var x = sxModifiedErgotamine(q)?null:S.ans[q.id]; if (x) { a++; if (x.ok) c++; } });
     $('#sxScore').innerHTML = c + ' / ' + a + ' correct<small>' + a + ' of ' + view.length + ' answered</small>';
     var gs = $('#sxGstat'); if (gs) gs.textContent = a + ' answered · ' + (a ? Math.round(100 * c / a) : 0) + '%';
     $('#sxShuffle').classList.toggle('s-on', !!S.shuffle);
@@ -1279,7 +1279,7 @@
     if (gridPage < 0 || gridPage >= pages) gridPage = Math.floor(idx / GRID_PAGE);
     var from = gridPage * GRID_PAGE, to = Math.min(view.length, from + GRID_PAGE);
     g.innerHTML = view.slice(from, to).map(function (q, k) {
-      var i = from + k, x = S.ans[q.id];
+      var i = from + k, x = sxModifiedErgotamine(q)?null:S.ans[q.id];
       return '<button class="sxSq ' + (x ? (x.ok ? 's-ok' : 's-bad') : '') + (S.star[q.id] ? ' s-st' : '') + (i === idx ? ' s-cur' : '') + '" data-i="' + i + '" title="' + esc(q.yr + ' · ' + q.tp) + '">' + (i + 1) + '</button>';
     }).join('');
     var gp = $('#sxGpage');
@@ -1676,6 +1676,39 @@ function comparisonBoxes(parts, neutralFace) {
     }).catch(function(){/* Use the unchanged question renderer on unsupported browsers. */});
     return null;
   }
+  function sxWithoutRepeatedMainChoiceBodies(main, choices, letters) {
+  if (typeof main !== 'string' || !choices) return main;
+  var marks = [], m, re = /(^|\r?\n|<br\s*\/?>)[\t ]*([A-J])[.)][\t ]+/gi;
+  while ((m = re.exec(main))) marks.push({ start: m.index, body: re.lastIndex, label: m[2].toUpperCase() });
+  if (marks.length < 2) return main;
+  function clean(v) {
+    return typeof v === 'string' ? v.normalize('NFC').replace(/<br\s*\/?>/gi, ' ').replace(/\s+/g, ' ').trim() : '';
+  }
+  var keep = main.slice(0, marks[0].start), removed = 0;
+  marks.forEach(function (cur, i) {
+    var end = i + 1 < marks.length ? marks[i + 1].start : main.length;
+    var candidate = clean(main.slice(cur.body, end));
+    var expected = (letters || []).indexOf(cur.label) >= 0 && clean(choices[cur.label]);
+    if (candidate && expected && candidate === expected) removed++;
+    else keep += main.slice(cur.start, end);
+  });
+  return removed ? keep : main;
+}
+  var sxModifiedErgotaminePick = '';
+  function sxModifiedErgotamine(q) { return !!q && String(q.id)==='YL2DOC-PHARMA-B2029-C-E8AEE2B04B'; }
+  function sxRenderModifiedErgotamine(el) {
+    var picked=sxModifiedErgotaminePick;
+    var html='<div class="sxTags"><span class="sxTag">Modified study version</span><span class="sxTag">Autacoids</span></div><div class="sxQ"><span class="sxN">'+(idx+1)+'.</span>Ergotamine is a 5‑HT1B/1D receptor agonist used for migraine.</div><div class="sxOpts">';
+    ['True','False'].forEach(function(c,i){
+      var ok=i===0, cl=picked?(ok?'s-ok':(picked===c?'s-bad':'s-dim')):'';
+      html+='<div class="sxBlock"><button type="button" class="sxOpt '+cl+'" data-sx-modified-tf="'+c+'" '+(picked?'disabled':'')+'><span class="s-L">'+(i===0?'A':'B')+'</span><span>'+c+'</span></button></div>';
+    });
+    html+='</div>';
+    if(picked)html+='<section class="sxXp rBlocks" aria-label="Explanation"><p><strong>Answer: True.</strong> Ergotamine activates 5‑HT1B/1D receptors; it does not block them. The wording was changed for this study version. Your earlier attempt is unchanged.</p><p><a href="https://www.guidetopharmacology.org/GRAC/LigandDisplayForward?ligandId=149&amp;tab=biology" rel="noreferrer" target="_blank">IUPHAR/BPS Guide to Pharmacology</a></p></section>';
+    html+='<div class="sxNav"><button class="sxNb" id="sxPrev" '+(idx?'':'disabled')+'>← Prev</button><span class="sxCtr">'+(idx+1)+' of '+view.length+'</span><button class="sxNb" id="sxNext" '+(idx<view.length-1?'':'disabled')+'>Next →</button></div>';
+    el.innerHTML=html;
+    Array.prototype.forEach.call(el.querySelectorAll('[data-sx-modified-tf]'),function(b){b.addEventListener('click',function(e){e.stopPropagation();sxModifiedErgotaminePick=b.getAttribute('data-sx-modified-tf');sxRenderModifiedErgotamine(el);});});
+  }
   function renderCard() {
     if (S.tab === 'stats') { $('#sxCard').innerHTML = renderStats(); return; }
     if (S.tab === 'trend') { $('#sxCard').innerHTML = renderTrends(); return; }
@@ -1683,6 +1716,7 @@ function comparisonBoxes(parts, neutralFace) {
     if (!view.length) { el.innerHTML = '<div class="sxEmpty">No questions match these filters. Tap “All” in a row to widen them.</div>'; return; }
     var q = view[idx], r = q.raw, x = S.ans[q.id], h = S.hint[q.id] || 0;
     S.pos[posKey()] = q.id;
+    if(sxModifiedErgotamine(q)){sxRenderModifiedErgotamine(el);return;}
     var mg=sxmActive();if(mg&&mg.rows){sxmRender(el,mg);return;}
     var caseBox=sxCaseContext(q), comparison=caseBox?null:sxComparisonActive(q);
     var idOpen=sxIdentification(q), idKey=idOpen?sxIdentificationKey(q):'', idRevealed=idOpen&&!x&&idKey&&sxIDRevealed(q);
@@ -1774,9 +1808,12 @@ function comparisonBoxes(parts, neutralFace) {
       }
       if (showFeedbackBox) html += '</div>';
       var rImgs = (r.rationaleImages || []).filter(Boolean);
-      if (!q.open && (worked || plain(mainRatio) || (tf && rImgs.length))) {
+      var ratioDisplay = !q.open && !worked && !tf ? sxWithoutRepeatedMainChoiceBodies(mainRatio,r.choiceRationales,q.letters) : mainRatio;
+      var diag = !q.open && (worked || plain(mainRatio) || (tf && rImgs.length)) ? teachingDiagram(q) : '';
+      var showRImgs = rImgs.length && (tf || plain(mainRatio).length > 40);
+      if (!q.open && (worked || plain(ratioDisplay) || showRImgs || diag)) {
         var ratioLabel = worked ? 'Worked solution' : tf ? 'Explanation' : 'Full rationale';
-        html += '<section class="sxXp rBlocks" aria-label="' + ratioLabel + '">' + (worked || tf ? '<div class="s-h"><strong>' + ratioLabel + '</strong></div>' : '') + sxOptInEquationLines(mainRatio, q, x, function(value){return sxWorkedRationale(value, worked);}) + (rImgs.length && (tf || plain(mainRatio).length > 40) ? '<div class="sxFig">' + rImgs.map(function (f) { return img(f, 'Rationale figure'); }).join('') + '</div>' : '') + teachingDiagram(q) + '</section>';
+        html += '<section class="sxXp rBlocks" aria-label="' + ratioLabel + '">' + (worked || tf ? '<div class="s-h"><strong>' + ratioLabel + '</strong></div>' : '') + sxOptInEquationLines(ratioDisplay, q, x, function(value){return sxWorkedRationale(value, worked);}) + (showRImgs ? '<div class="sxFig">' + rImgs.map(function (f) { return img(f, 'Rationale figure'); }).join('') + '</div>' : '') + diag + '</section>';
       }
     }
     html += '<div class="sxNav"><button class="sxNb" id="sxPrev" ' + (idx ? '' : 'disabled') + '>← Prev</button><span class="sxCtr">' + (idx + 1) + ' of ' + view.length + '</span><button class="sxNb" id="sxNext" ' + (idx < view.length - 1 ? '' : 'disabled') + '>Next →</button></div>';
@@ -1811,12 +1848,12 @@ function comparisonBoxes(parts, neutralFace) {
     h.at = Date.now();
   }
   function answer(l) {
-    var q = view[idx]; if (!q || S.ans[q.id] || q.open || q.letters.indexOf(l) < 0) return;
+    var q = view[idx]; if (!q || sxModifiedErgotamine(q) || S.ans[q.id] || q.open || q.letters.indexOf(l) < 0) return;
     var ok = l === q.key;
     S.ans[q.id] = { p: l, ok: ok }; record(q, ok); queueAttempt(q, l, ok, shownAt); soft();
   }
   function answerTyped(show) {
-    var q = view[idx]; if (!q || S.ans[q.id] || !q.open || sxIdentification(q)) return;
+    var q = view[idx]; if (!q || sxModifiedErgotamine(q) || S.ans[q.id] || !q.open || sxIdentification(q)) return;
     var v = show ? '' : (($('#sxIdIn') || {}).value || '').trim();
     if (!show && !v) return;
     var ok = !show && checkTyped(q, v);
