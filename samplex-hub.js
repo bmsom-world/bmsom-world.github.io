@@ -494,6 +494,24 @@
     }
     return spec.rendered()+rationaleRich(value);
   }
+  var sxExactMathLines = {"YL2-PHARMA-B2029-SE1-089":{"stem":"After reaching a TC of 100 mg/mL, and infusion is discontinued. 10hrs post infusion the plasma concentration is 25mg/mL. The half-life is:","choices":["5 hours","8 hours","10 hours","12 hours"],"key":"A","source":"PHA_SRC_B2029_SE1_20261006","body":"**1. Count the halvings**\n100 mg/mL → 50 mg/mL → 25 mg/mL\n\nThat’s two elimination half-lives in 10 hours after the infusion stops.\n\n**2. Divide the elapsed time**\nt₁⁄₂ = 10 h ÷ 2 = 5 h\n\n**Answer: A (5 hours).** This uses first-order elimination after stopping the infusion.","eqs":[["100 mg/mL → 50 mg/mL → 25 mg/mL","Concentration falls from 100 to 50 to 25 milligrams per milliliter.","<mtext>100 mg/mL</mtext><mo>→</mo><mtext>50 mg/mL</mtext><mo>→</mo><mtext>25 mg/mL</mtext>"],["t₁⁄₂ = 10 h ÷ 2 = 5 h","Half-life: 10 hours divided by 2 equals 5 hours.","<msub><mi>t</mi><mtext>1/2</mtext></msub><mo>=</mo><mfrac><mtext>10 h</mtext><mn>2</mn></mfrac><mo>=</mo><mtext>5 h</mtext>"]]},"YL2-PHARMA-B2029-SE1-092":{"stem":"The proportionality factor that relates to a dose given to achieve target concentration immediately is:","choices":["Apparent volume of distribution (Vd)","Elimination half-life (t1/2)","Steady-state concentration (Css)","Clearance (Cl)"],"key":"A","source":"PHA_SRC_B2029_SE1_20261006","body":"**Medically reviewed study answer: A (apparent volume of distribution).** Vd relates the amount of drug in the body to its measured plasma concentration.\n\n**IV loading dose**\nLoading dose = Vd × target plasma concentration\n\n**Extravascular loading dose**\nLoading dose = (Vd × target plasma concentration) ÷ F\n\nF is systemic bioavailability. Clearance governs the maintenance-dose rate; half-life governs the time to reach steady state.","eqs":[["Loading dose = Vd × target plasma concentration","IV loading dose equals volume of distribution times target plasma concentration.","<mtext>Loading dose</mtext><mo>=</mo><msub><mi>V</mi><mi>d</mi></msub><mo>×</mo><mtext>target plasma concentration</mtext>"],["Loading dose = (Vd × target plasma concentration) ÷ F","Extravascular loading dose equals volume of distribution times target plasma concentration, divided by bioavailability.","<mtext>Loading dose</mtext><mo>=</mo><mfrac><mrow><msub><mi>V</mi><mi>d</mi></msub><mo>×</mo><mtext>target plasma concentration</mtext></mrow><mi>F</mi></mfrac>"]]}};
+  function sxOptInEquationLines(value,q,answered,fallback) {
+    if(!answered||!q||q.open||q.ty==='True or False'||!Object.prototype.hasOwnProperty.call(sxExactMathLines,q.id))return fallback(value);
+    var spec=sxExactMathLines[q.id],r=q.raw;
+    if(!r||r.stem!==spec.stem||String(value||'').replace(/\r\n/g,'\n')!==spec.body||q.key!==spec.key||q.letters.length!==spec.choices.length||
+      !spec.choices.every(function(c,i){return c===r.choices[q.letters[i]];}))return fallback(value);
+    var source=r.sourceId||r.sourceID||r.Source_ID;
+    if(source&&source!==spec.source)return fallback(value);
+    var lines=spec.body.split('\n'), result=[], pending=[];
+    lines.forEach(function(line){
+      var hit=spec.eqs.find(function(formula){return formula[0]===line;});
+      if(!hit){pending.push(line);return;}
+      if(pending.length){result.push(fallback(pending.join('\n')));pending=[];}
+      result.push('<div class="sxWorkedMath" role="group" tabindex="0" aria-label="'+esc(hit[1])+'"><math display="block" aria-hidden="true">'+hit[2]+'</math></div>');
+    });
+    if(pending.length)result.push(fallback(pending.join('\n')));
+    return result.join('');
+  }
   function prep(raw, i) {
     var q = raw;
     var letters = ['A', 'B', 'C', 'D', 'E', 'F', 'G', 'H', 'I', 'J'].filter(function (l) { return q.choices && String(q.choices[l] || '').trim(); });
@@ -1545,7 +1563,7 @@
       var rImgs = (r.rationaleImages || []).filter(Boolean);
       if (!q.open && (worked || plain(mainRatio) || (tf && rImgs.length))) {
         var ratioLabel = worked ? 'Worked solution' : tf ? 'Explanation' : 'Full rationale';
-        html += '<section class="sxXp rBlocks" aria-label="' + ratioLabel + '"><div class="s-h"><strong>' + ratioLabel + '</strong></div>' + sxWorkedRationale(mainRatio, worked) + (rImgs.length && (tf || plain(mainRatio).length > 40) ? '<div class="sxFig">' + rImgs.map(function (f) { return img(f, 'Rationale figure'); }).join('') + '</div>' : '') + teachingDiagram(q) + '</section>';
+        html += '<section class="sxXp rBlocks" aria-label="' + ratioLabel + '"><div class="s-h"><strong>' + ratioLabel + '</strong></div>' + sxOptInEquationLines(mainRatio, q, x, function(value){return sxWorkedRationale(value, worked);}) + (rImgs.length && (tf || plain(mainRatio).length > 40) ? '<div class="sxFig">' + rImgs.map(function (f) { return img(f, 'Rationale figure'); }).join('') + '</div>' : '') + teachingDiagram(q) + '</section>';
       }
     }
     html += '<div class="sxNav"><button class="sxNb" id="sxPrev" ' + (idx ? '' : 'disabled') + '>← Prev</button><span class="sxCtr">' + (idx + 1) + ' of ' + view.length + '</span><button class="sxNb" id="sxNext" ' + (idx < view.length - 1 ? '' : 'disabled') + '>Next →</button></div>';
