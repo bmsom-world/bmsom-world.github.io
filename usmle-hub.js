@@ -1,5 +1,5 @@
-/* GENERATED from samplex-hub.js by tools/build-usmle-hub.py - edit the
-   generator or samplex-hub.js, not this file. */
+/* USMLE production build. Currently maintained separately from Samplex;
+   do not regenerate from the older generator without reconciling USMLE changes. */
 /* BMSOM World — Samplex Hub.
    A full-page samplex browser at the top of every subject page.
    Reads the subject's published question pack from the site's own browser
@@ -661,11 +661,29 @@
   function blankState() {
     return { tab: 'year', f: { as: [], yr: [], sh: [], tp: [], ty: [], src: [], sf: [], more: [] }, qx: '', ans: {}, hint: {}, star: {}, pos: {}, shuffle: 0, h: {}, rounds: [], mode: '', modeIds: null };
   }
+  var restoreUsmleView = false;
   function loadState() {
     S = blankState();
     try {
       var s = JSON.parse(localStorage.getItem(STORE_KEY + SUBJ) || 'null');
-      if (s) { S = Object.assign(S, s); S.f = Object.assign(blankState().f, s.f || {}); }
+      if (s && typeof s === 'object' && !Array.isArray(s)) {
+        S = Object.assign(S, s);
+        var restored = blankState().f;
+        Object.keys(restored).forEach(function (key) {
+          var selected = s.f && s.f[key];
+          // The source-file facet was retired in this hub. Do not reapply it invisibly.
+          if (key !== 'sf' && Array.isArray(selected)) restored[key] = selected.filter(function (v, i) {
+            return typeof v === 'string' && v.trim() && selected.indexOf(v) === i;
+          });
+        });
+        S.f = restored;
+        if (typeof S.qx !== 'string') S.qx = '';
+        if (!/^(year|type|exam|case|trend|stats)$/.test(S.tab)) S.tab = 'year';
+        if (!/^(mistakes|unfinished|dues|studyCoverage|studyReview)$/.test(S.mode) ||
+            !S.modeIds || typeof S.modeIds !== 'object' || Array.isArray(S.modeIds)) {
+          S.mode = ''; S.modeIds = null;
+        }
+      }
     } catch (e) {}
   }
   var saveT = 0;
@@ -1218,7 +1236,7 @@
     $('#usCard').scrollIntoView({ block: 'start' });
   }
   function usViewLimited() { return !!(activeFilterCount() || S.mode || S.tab === 'case' || S.tab === 'stats' || S.tab === 'trend'); }
-  function usShowAllQuestions() {
+  function usResetView() {
     clearTimeout(qxT);
     qxT = 0;
     S.f = blankState().f;
@@ -1226,6 +1244,10 @@
     S.mode = '';
     S.modeIds = null;
     S.tab = 'year';
+  }
+  function usShowAllQuestions() {
+    restoreUsmleView = false;
+    usResetView();
     all();
     var status = $('#usStudyStatus'), card = $('#usCard');
     if (status) status.textContent = loading && !D.length ? 'Filters cleared. The bank is still loading.' : 'Showing all ' + view.length.toLocaleString() + ' available questions. Answer history is unchanged.';
@@ -1330,7 +1352,12 @@
     if (S.tab === 'stats') { $('#usCard').innerHTML = renderStats(); return; }
     if (S.tab === 'trend') { $('#usCard').innerHTML = renderTrends(); return; }
     var el = $('#usCard');
-    if (!view.length) { el.innerHTML = '<div class="usEmpty">' + (usViewLimited() ? 'No questions match this view. Use “Show all questions” above to go back without resetting progress.' : loading ? 'Loading questions…' : 'No questions loaded yet.') + '</div>'; return; }
+    if (!view.length) {
+      el.innerHTML = '<div class="usEmpty">' + (loading && !D.length ? 'Loading questions…' :
+        D.length && usViewLimited() ? 'No questions match these filters.<br><button type="button" class="usBtn" id="usEmptyShowAll">Show all questions</button>' :
+        'No questions loaded yet.') + '</div>';
+      return;
+    }
     var q = view[idx], r = q.raw, x = S.ans[q.id], h = S.hint[q.id] || 0;
     S.pos[posKey()] = q.id;
     var out = q.open ? '' : eliminated(q);
@@ -1485,7 +1512,7 @@
       '<div class="usTabs" role="tablist"><button class="usTab" role="tab" data-tab="year">📚 By discipline</button><button class="usTab" role="tab" data-tab="type">🧩 By question type</button><button class="usTab" role="tab" data-tab="exam">📝 By assessment</button><button class="usTab" role="tab" data-tab="case">🩺 Case analysis</button><button class="usTab" role="tab" data-tab="trend">📈 Exam trends</button><button class="usTab" role="tab" data-tab="stats">📊 Progress</button></div>' +
       '<div class="usFiltBar"><button class="usBtn usFiltT" id="usFiltToggle" aria-controls="usFilters" aria-expanded="true">Filters<b id="usFiltN"></b></button><button class="usBtn" type="button" id="usClearFilters" hidden>Clear filters</button></div>' +
       '<div class="usFilters" id="usFilters"><div class="usLoad" id="usLoad" style="margin:0">Loading questions…</div></div>' +
-      '<section class="usCard" id="usCard" aria-live="polite"></section>' +
+      '<p id="usViewNotice" role="status" hidden></p><section class="usCard" id="usCard" aria-live="polite"></section>' +
       '<section class="usGridBox"><div class="usGh"><span>Jump to a question</span><span id="usGstat"></span></div><div class="usGrid" id="usGrid"></div><div class="usGpage" id="usGpage"></div></section>' +
       "<section id=\"usStudy\" aria-labelledby=\"usStudyLabel\"><h3 id=\"usStudyLabel\">Study next</h3><p>Start with questions you have not seen, then review misses saved on this browser. This does not reset answers.</p><div class=\"usBtns\"><button type=\"button\" class=\"usBtn\" id=\"usStudyNext\">Find questions</button><button type=\"button\" class=\"usBtn\" id=\"usStudyAll\" hidden>Exit Study Next</button></div><p id=\"usStudyStatus\" role=\"status\" aria-live=\"polite\"></p></section><details id=\"usResourcePanel\"><summary id=\"usResourceSummary\">Resources and study cards</summary><section id=\"usResources\" aria-labelledby=\"usResourcesLabel\"><h3 id=\"usResourcesLabel\">Resources and private study tools</h3><ul><li><a href=\"https://www.usmle.org/exam-resources/step-1-materials/step-1-content-outline-and-specifications\">Official Step 1 exam content</a></li><li><a href=\"https://www.usmle.org/exam-resources/step-1-materials/step-1-sample-test-questions\">Official Step 1 sample questions and test experience</a></li><li><a href=\"https://www.nbme.org/examinees/self-assessments/comprehensive-basic-science-self-assessment/\">NBME self-assessments</a></li></ul><p><strong>Private references and flashcards:</strong> Not connected here. Review personal Anki decks in Anki on your device; this page does not read or upload decks.</p><p><strong>Readiness:</strong> Log official practice/self-assessment results separately in a private record. This bank’s score reflects practice here, not readiness or a predicted result.</p><section id=\"usOriginalStudyCards\" aria-labelledby=\"usOriginalStudyCardsLabel\"><h4 id=\"usOriginalStudyCardsLabel\">Original study cards</h4><p>Recall the answer before you reveal it. These practice examples are separate from the question bank and do not change your score.</p><article class=\"usStudyCard\" aria-labelledby=\"usStudyCard1\"><h5 id=\"usStudyCard1\">Heart sounds: dynamic outflow obstruction</h5><p>When someone stands up from a squat, what happens to the murmur of obstructive hypertrophic cardiomyopathy, and why?</p><details><summary>Reveal answer<span class=\"usStudySr\">: Heart sounds: dynamic outflow obstruction</span></summary><p>It usually gets louder. Standing reduces venous return, leaving a smaller left ventricular cavity and worsening dynamic obstruction. Squatting again generally softens that murmur. Handgrip increases afterload and tends to make mitral regurgitation louder instead.</p><ul><li><a href=\"https://www.nejm.org/doi/10.1056/NEJM198806163182404\">Bedside maneuver study</a></li></ul></details></article><article class=\"usStudyCard\" aria-labelledby=\"usStudyCard2\"><h5 id=\"usStudyCard2\">Acid–base: potassium and the anion gap</h5><p>Sodium is 140, chloride 113, bicarbonate 17 and potassium 5.7 mmol/L. Which renal tubular acidosis pattern best fits?</p><details><summary>Reveal answer<span class=\"usStudySr\">: Acid–base: potassium and the anion gap</span></summary><p>Type 4 RTA is the pattern to recognize: hyperkalemia with normal-anion-gap metabolic acidosis. The anion gap is 140 − (113 + 17) = 10 mmol/L. Chloride rises as bicarbonate falls, so the gap stays normal. Aldosterone production or effect is impaired. Types 1 and 2 usually have low potassium. These example labs alone do not establish a diagnosis.</p><ul><li><a href=\"https://www.niddk.nih.gov/health-information/kidney-disease/renal-tubular-acidosis\">NIH/NIDDK: Renal tubular acidosis</a></li></ul></details></article><article class=\"usStudyCard\" aria-labelledby=\"usStudyCard3\"><h5 id=\"usStudyCard3\">Endocrine feedback: PTH and calcitriol</h5><p>Calcitriol can be low in chronic kidney disease and in postsurgical hypoparathyroidism. How does PTH usually differ, and what is the upstream problem in each?</p><details><summary>Reveal answer<span class=\"usStudySr\">: Endocrine feedback: PTH and calcitriol</span></summary><p>In CKD, the kidney makes less calcitriol and may retain phosphate; PTH often rises in compensation. In postsurgical hypoparathyroidism, loss of parathyroid function comes first: PTH is low or inappropriately normal for the low calcium, and less PTH stimulation can lower calcitriol production.</p><ul><li><a href=\"https://www.niddk.nih.gov/health-information/kidney-disease/mineral-bone-disorder\">NIH/NIDDK: Mineral and bone disorder in CKD</a></li><li><a href=\"https://pubmed.ncbi.nlm.nih.gov/18991283/\">Prospective study of PTH after thyroid surgery</a></li><li><a href=\"https://asbmr.onlinelibrary.wiley.com/doi/10.1002/jbmr.4691\">International Workshop guideline</a></li></ul></details></article><p><strong>Official Step 1 blueprint context:</strong> cardiovascular 7–11%; respiratory plus renal/urinary 11–15%; reproductive plus endocrine 12–16%. These are broad system ranges, not predictions for individual topics or exam forms. <a href=\"https://www.usmle.org/exam-resources/step-1-materials/step-1-content-outline-and-specifications\">View the full USMLE blueprint</a>.</p></section></section></details>" +
       '<section class="usLegend"><div class="usKeys"><b style="color:var(--ink)">Shortcuts:</b> <kbd>A</kbd>–<kbd>E</kbd> answer · <kbd>←</kbd> <kbd>→</kbd> previous / next · <kbd>H</kbd> hint · <kbd>S</kbd> star · True/False: <kbd>A</kbd> = True, <kbd>B</kbd> = False</div>' +
@@ -1556,7 +1583,24 @@
         $('#usFilters').innerHTML = '<div class="usEmpty">No questions have reached this device yet. The first time you open a subject, its question bank can take a minute to download.<br><button class="usBtn" id="usRetry">Try again</button></div>';
         return;
       }
+      var resetRestoredView = false;
+      if (!partial && restoreUsmleView) {
+        restoreUsmleView = false;
+        // Recover an empty saved quiz view only on entry, not during live searches.
+        if (S.tab !== 'stats' && S.tab !== 'trend' && usViewLimited() &&
+            !D.some(function (q) { return pass(q); })) {
+          usResetView();
+          resetRestoredView = true;
+        }
+      }
       all();
+      if (resetRestoredView) {
+        var recovered = $('#usViewNotice');
+        if (recovered) {
+          recovered.textContent = 'Showing all questions because your saved view was empty. Your answers are unchanged.';
+          recovered.hidden = false;
+        }
+      }
       if (!partial) applyPending();
   }
   /* Switching subject inside the hub: keep the panel where it is, swap the
@@ -1660,6 +1704,8 @@
     if (!mounted) return;
     var t = e.target.closest && e.target.closest('#usHub button');
     if (!t) return;
+    restoreUsmleView = false;
+    var viewNotice = $('#usViewNotice'); if (viewNotice) viewNotice.hidden = true;
     if (t.classList.contains('usTab')) { S.tab = t.dataset.tab; all(); return; }
     if (t.dataset.more) { chipOpen[t.dataset.more] = !chipOpen[t.dataset.more]; renderFilters(); return; }
     if (t.dataset.gp) { gridPage = Math.max(0, (gridPage < 0 ? Math.floor(idx / GRID_PAGE) : gridPage) + (+t.dataset.gp)); renderGrid(); return; }
@@ -1700,7 +1746,8 @@
         if (detail && summary) { detail.open = true; summary.focus({ preventScroll: true }); detail.scrollIntoView({ block: 'start' }); }
         break;
       }
-      case 'usShowAll': usShowAllQuestions(); break;
+      case 'usShowAll':
+      case 'usEmptyShowAll': usShowAllQuestions(); break;
       case 'usStudyNext': usStudyNext(); break;
       case 'usStudyAll': exitMode(); $('#usStudyStatus').textContent = 'Showing all questions in this view.'; $('#usStudyNext').focus(); break;
       case 'usExitMode': exitMode(); break;
@@ -1738,7 +1785,7 @@
   var qxT = 0;
   document.addEventListener('input', function (e) {
     if (!mounted || !e.target) return;
-    if (e.target.id === 'usQx') { clearTimeout(qxT); var v = e.target.value; qxT = setTimeout(function () { S.qx = v.trim(); all(); }, 250); }
+    if (e.target.id === 'usQx') { restoreUsmleView = false; clearTimeout(qxT); var v = e.target.value; qxT = setTimeout(function () { S.qx = v.trim(); all(); }, 250); }
   });
   document.addEventListener('change', function (e) {
     if (!mounted || !e.target) return;
@@ -1788,6 +1835,7 @@
     }
     SUBJ = 'USMLE';
     loadState();
+    restoreUsmleView = true;
     var sec = shell();
     sec.classList.add('usHubHome');
     head.after(sec);
