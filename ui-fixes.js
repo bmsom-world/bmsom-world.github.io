@@ -13,7 +13,21 @@
     /* The music button sat on top of the start of the Friends · Map pill. */
     '#bmw-radio .bmw-launch{bottom:calc(70px + env(safe-area-inset-bottom,0px))!important}',
     /* Question pictures in the main quiz: centred, never wider than the card. */
-    '#quiz img:not([class*="Dog"]):not([width="1"]){max-width:100%;height:auto}',
+    '#imageBox{text-align:center}',
+    '#imageBox img,#questionImage,.stem img,#referenceImages img{display:block;margin-left:auto!important;margin-right:auto!important;max-width:100%;height:auto}',
+    /* Phones: the quiz footer tools (jumpscare, FocusTown, donate, light/dark)
+       ran into each other. Show them as one row of icons that scrolls. */
+    '@media (max-width:640px){' +
+      '.uwBottomBar .uwFooterLeft{display:flex!important;flex-wrap:nowrap!important;align-items:center;gap:6px;min-width:0;flex:1 1 auto;overflow-x:auto;scrollbar-width:none}' +
+      '.uwBottomBar .uwFooterLeft::-webkit-scrollbar{display:none}' +
+      '.uwBottomBar .uwFooterLeft>*{flex:0 0 auto!important;position:static!important;margin:0!important}' +
+      '.uwBottomBar .footerUtilityMain,.uwBottomBar .footerUtilitySub,.uwBottomBar .darkModeButton .footerUtilityText{display:none!important}' +
+      '.uwBottomBar .footerUtilityButton{width:auto!important;min-width:40px;padding:6px 9px!important}' +
+      '.uwBottomBar .scareControlRow{display:flex;align-items:center;gap:4px}' +
+      '.uwBottomBar .scareControlRow>span:first-child{font-size:0!important}' +
+      '.uwBottomBar .scareControlRow>span:first-child::before{content:"\\1F631";font-size:16px}' +
+      '.uwBottomBar .uiVersionBadge{display:none}' +
+    '}',
     '@media (prefers-reduced-motion:reduce){' + FLOAT + '{transition:none}}'
   ].join('\n');
   var st = document.createElement('style'); st.id = 'bmsomUiFixes'; st.textContent = css;
