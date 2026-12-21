@@ -45,8 +45,8 @@
     host.dataset.localNbme = '1';
     const add = (parent,tag,text) => {const el=document.createElement(tag); if(text!==undefined)el.textContent=text; parent.append(el);return el;};
     const btn = (parent,text,fn) => {const el=add(parent,'button',text);el.type='button';el.className='usBtn';el.addEventListener('click',fn);return el;};
-    add(host,'h4',bank==='mock-practice'?'Private Mock quiz':'Private NBME / official USMLE sample quiz');
-    add(host,'p',bank==='mock-practice'?'Only your locally selected mock edition is shown here.':'Numbered NBME self-assessments and official USMLE sample questions are distinct editions.');
+    add(host,'h4',bank==='mock-practice'?'Private NBMSOM quiz':'Private NBME / official USMLE sample quiz');
+    add(host,'p',bank==='mock-practice'?'Only your locally selected unofficial mock practice is shown here.':'Numbered NBME self-assessments and official USMLE sample questions are distinct editions.');
     add(host,'p','Choose a local practice bundle. It is not uploaded. The file stays here. You can save it on this browser for next time or use it for this session only. On shared devices, leave Remember unchecked.');
     const input=add(add(host,'label','Practice bundle: '),'input');
     input.type='file'; input.accept='.json,application/json';
@@ -106,20 +106,47 @@
       prev.disabled=at===0; next.disabled=at>=view.length-1; unseen.disabled=answered>=view.length;
       if(focus)title.focus();
     }
-    async function activate(items,ticket) {
-      let savedKey='', saved=null;
-      try{
-        const digest=await crypto.subtle.digest('SHA-256',new TextEncoder().encode(JSON.stringify(items)));
-        savedKey='bmsom.practice-local.'+bank+'.v1.'+Array.from(new Uint8Array(digest),n=>n.toString(16).padStart(2,'0')).join('');
-        saved=JSON.parse(localStorage.getItem(savedKey)||'null');
-      }catch(_){savedKey='';}
+    async function bundleKey(items) {
+      const digest=await crypto.subtle.digest('SHA-256',new TextEncoder().encode(JSON.stringify(items)));
+      return 'bmsom.practice-local.'+bank+'.v1.'+Array.from(new Uint8Array(digest),n=>n.toString(16).padStart(2,'0')).join('');
+    }
+    function savedProgress(storageKey) {
+      try{return JSON.parse(localStorage.getItem(storageKey)||'null');}catch(_){return null;}
+    }
+    const compatible=(a,b)=>!!b&&a.id===b.id&&a.stem===b.stem&&a.key===b.key&&a.choices.length===b.choices.length&&a.choices.every((v,i)=>v===b.choices[i]);
+    const validPick=(v,q)=>Number.isSafeInteger(v)&&v>=-1&&v<q.choices.length;
+    async function activate(items,ticket,fromFile) {
+      let savedKey='', saved=null, remembered=null;
+      try{savedKey=await bundleKey(items);saved=savedProgress(savedKey);}catch(_){}
+      if(fromFile&&!all.length&&typeof indexedDB!=='undefined')try{
+        const cached=await usPracticeBundleDb(bank,'get');
+        const oldItems=usLocalPracticeValidate(cached,bank);
+        const state=savedProgress(await bundleKey(oldItems));
+        if(state)remembered={items:oldItems,state};
+      }catch(_){}
       if(ticket!==live||!host.isConnected)return false;
-      all=items; key=savedKey; picks=Object.create(null);
-      all.forEach(q=>{const v=saved?.picks?.[q.id];if(Number.isSafeInteger(v)&&v>=-1&&v<q.choices.length)picks[q.id]=v;});
+      // Existing exact-bundle attempts win; carry only a strictly compatible old row from this bank.
+      const prior=all.length?{items:all,state:{picks,edition:select.value,id:assure()?.id}}:remembered;
+      const previous=new Map(prior?.items?.map(q=>[q.id,q])||[]);
+      const incoming=Object.create(null);
+      let carried=0, fallback=null;
+      items.forEach(q=>{
+        const v=saved?.picks?.[q.id];
+        if(validPick(v,q))incoming[q.id]=v;
+        if(!compatible(q,previous.get(q.id)))return;
+        if(q.id===prior.state.id)fallback=q;
+        const p=prior.state.picks?.[q.id];
+        if(incoming[q.id]===undefined&&validPick(p,q)){incoming[q.id]=p;carried++;}
+      });
+      all=items; key=savedKey; picks=incoming;
       select.replaceChildren();
       [...new Set(all.map(x=>x.edition))].forEach(x=>{const o=add(select,'option',x);o.value=x;});
-      if([...select.options].some(o=>o.value===saved?.edition))select.value=saved.edition;
-      run.hidden=false;rebase(saved?.id); return true;
+      const desired=all.find(q=>q.id===saved?.id&&q.edition===saved?.edition)||fallback;
+      const edition=desired?.edition||saved?.edition;
+      if([...select.options].some(o=>o.value===edition))select.value=edition;
+      run.hidden=false;rebase(desired?.id);
+      if(carried||(!saved&&fallback))persist();
+      return true;
     }
     async function rememberBundle(ticket,doc) {
       if(ticket!==live)return;
@@ -137,7 +164,7 @@
         if(file.size>10*1024*1024)throw new Error('big');
         const doc=JSON.parse(await file.text());
         const items=usLocalPracticeValidate(doc,bank);
-        if(await activate(items,ticket)) {
+        if(await activate(items,ticket,true)) {
           const allowed={version:1,bank,items:items.map(q=>{
             const clean={id:q.id,edition:q.edition,block:q.block,item:q.item,stem:q.stem,
               choices:Object.fromEntries(q.choices.map((v,i)=>[String.fromCharCode(65+i),v])),key:q.key};
