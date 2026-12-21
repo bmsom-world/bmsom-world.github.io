@@ -1235,6 +1235,64 @@
       .replace(/<\/?(?:u|b|i|em|strong)>|\*\*|__/gi, '')
       .replace(/[ \t]+/g, ' ').trim().toLowerCase();
   }
+  // A source-labelled two-item comparison is the only alias context.
+  function qcMarker(value) {
+    return /^(?:1|i)$/i.test(value) ? 1 : /^(?:2|ii)$/i.test(value) ? 2 : 0;
+  }
+  function qcOperator(value) { return value === '＝' ? '=' : value === '＞' ? '>' : value === '＜' ? '<' : value; }
+  function qcChoice(value) {
+    return /^(1|2|i|ii)\s*([<>=＜＞＝])\s*(1|2|i|ii)$/i.exec(choiceRatioLabelKey(value));
+  }
+  function qcSourcePair(raw) {
+    if (!raw || !raw.choices) return null;
+    var keys = Object.keys(raw.choices).filter(function(k){return !!choiceRatioLabelKey(raw.choices[k]);});
+    if (keys.length !== 3) return null;
+    var ops = Object.create(null);
+    for(var i=0;i<keys.length;i++) {
+      var c=qcChoice(raw.choices[keys[i]]);
+      if(!c || qcMarker(c[1])!==1 || qcMarker(c[3])!==2 || ops[qcOperator(c[2])]) return null;
+      ops[qcOperator(c[2])]=true;
+    }
+    if(!ops['<'] || !ops['>'] || !ops['=']) return null;
+    var pair=[], lines=String(raw.stem||'').replace(/<br\s*\/?\s*>/gi,'\n').split(/\r?\n/);
+    var inline=/^\s*quantitative\s+comparison\s*:\s*[^\r\n:]{1,180}:\s*\((1|i)\)\s+([^\r\n]{1,80}?)\s+\((2|ii)\)\s+([^\r\n]{1,80}?)\.?\s*$/i.exec(lines.join('\n'));
+    if(inline){
+      for(var z=1;z<=2;z++){
+        var label=choiceRatioLabelKey(inline[z*2]);
+        if(!/^[\p{L}\p{N}][\p{L}\p{N} \-()'’]*$/u.test(label)) return null;
+        pair[z]=label;
+      }
+      return pair[1]!==pair[2]?pair:null;
+    }
+    for(var j=0;j<lines.length;j++){
+      var m=/^[ \t]*(?:\((1|2|i|ii)\)|(1|2|i|ii)[.):])[ \t]+(.{1,80}?)\.?[ \t]*$/i.exec(lines[j]);
+      if(!m) continue;
+      var p=qcMarker(m[1]||m[2]), v=choiceRatioLabelKey(m[3]);
+      if(pair[p] || !/^[\p{L}\p{N}][\p{L}\p{N} \-()'’]*$/u.test(v)) return null;
+      pair[p]=v;
+    }
+    return pair[1] && pair[2] && pair[1]!==pair[2] ? pair : null;
+  }
+  function withoutComparisonChoiceHeading(value, letter, choice, raw) {
+    if(typeof value!=='string'||!/^[A-J]$/.test(letter)) return value;
+    var c=qcChoice(choice);
+    if(!c || qcMarker(c[1])!==1 || qcMarker(c[3])!==2) return value;
+    var pair=qcSourcePair(raw);
+    if(!pair) return value;
+    var m=/^[ \t]*(\*\*|__|<strong>|<b>)?([A-J])(?:[.)])?[ \t]+([^:\r\n*]{1,160}):/i.exec(value);
+    if(!m || m[2].toUpperCase()!==letter) return value;
+    var n=m[0].length, op=qcOperator(c[2]), label=choiceRatioLabelKey(m[3]);
+    if(m[1]) {
+      var close=m[1].charAt(0)==='<'?'</'+m[1].slice(1).toLowerCase():m[1];
+      if(value.slice(n,n+close.length).toLowerCase()!==close) return value;
+      n+=close.length;
+    }
+    var alias=/^([^<>=＜＞＝]+?)\s*([<>=＜＞＝])\s*([^<>=＜＞＝]+)$/.exec(label);
+    if(!(op==='=' && label==='equal') &&
+       !(alias && alias[1].trim()===pair[1] && alias[3].trim()===pair[2] && qcOperator(alias[2])===op)) return value;
+    var rest=value.slice(n).replace(/^[ \t]+/,'');
+    return /\S/.test(rest)?rest:value;
+  }
   function withoutRepeatedChoiceHeading(value, letter, choice) {
     if (typeof value !== 'string' || !/^[A-J]$/.test(letter)) return value;
     var canon = choiceRatioLabelKey(choice);
@@ -1398,7 +1456,10 @@
         if (x) {
           var rt = r.choiceRationales && r.choiceRationales[l];
           if (tf && (tfRationalePlaceholder(rt) || tfCoveredByMain(rt, mainRatio))) rt = '';
-          if (q.ty !== 'True or False') rt = withoutRepeatedChoiceHeading(rt, l, r.choices[l]);
+          if (q.ty !== 'True or False') {
+            var clean = withoutRepeatedChoiceHeading(rt, l, r.choices[l]);
+            rt = clean !== rt ? clean : withoutComparisonChoiceHeading(rt, l, r.choices[l], r);
+          }
           if (plain(rt) || q.cut[l]) {
             why = '<div class="sxWhy rBlocks">' + (tf && plain(rt) ? '<div class="s-h"><strong>Additional explanation: ' + rich(r.choices[l]) + '</strong></div>' : '') + rationaleRich(rt || '') +
               (q.cut[l] ? '<div class="sxCut">' + img(q.cut[l], 'Reference for choice ' + l) + '</div>' : '') + '</div>';
