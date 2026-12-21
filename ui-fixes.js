@@ -1,15 +1,15 @@
 /* BMSOM World: small layout fixes that sit on top of the main page.
-   Floating buttons (music, Friends · Map, the save pills) stay in the screen
-   corners and used to cover answer choices while reading. They now slide out
-   of the way while you scroll down and come back when you scroll up or reach
-   the end of the page. A save that failed is never hidden. */
+   Music and generic sync controls can slide away while reading. Friends · Map
+   and the Samplex save-status pills instead stay on the visible bottom edge. */
 (function () {
   'use strict';
   if (window.__bmsomUiFixes) return; window.__bmsomUiFixes = true;
-  var FLOAT = '#mmFriendsControls,#bmw-radio .bmw-launch,#bmsomSyncPill:not(.sp-failed),#sxSavePending,#usSavePending';
+  var FLOAT = '#bmw-radio .bmw-launch,#bmsomSyncPill:not(.sp-failed)';
+  var DOCK = '#mmFriendsControls,#sxSavePending,#usSavePending';
   var css = [
     FLOAT.split(',').map(function (s) { return s; }).join(',') + '{transition:transform .25s ease,opacity .25s ease}',
     'body.bmFloatAway ' + FLOAT.split(',').join(',body.bmFloatAway ') + '{transform:translateY(140%)!important;opacity:0!important;pointer-events:none!important}',
+    DOCK + '{bottom:calc(12px + env(safe-area-inset-bottom,0px))!important;translate:0 var(--bm-visible-dock-y,0px)!important}',
     /* The music button sat on top of the start of the Friends · Map pill. */
     '#bmw-radio .bmw-launch{bottom:calc(70px + env(safe-area-inset-bottom,0px))!important}',
     // On phones the music button sat on top of labels; keep it smaller and faded until touched.
@@ -60,6 +60,58 @@
     });
   }
   window.addEventListener('scroll', onScroll, { passive: true, capture: true });
+
+  // Fixed positions can follow the layout viewport or a transformed ancestor
+  // in Safari. Correct the measured edge against the visual viewport instead
+  // of assuming which fixed containing block the browser selected.
+  var vv = window.visualViewport, dockFrame = 0;
+  function dockVisible() {
+    dockFrame = 0;
+    if (window.CSS && window.CSS.supports && !window.CSS.supports('translate', '0 1px')) return;
+    var top = vv && isFinite(vv.offsetTop) ? vv.offsetTop : 0;
+    var height = vv && vv.height > 0 ? vv.height : (window.innerHeight || document.documentElement.clientHeight);
+    if (!height) return;
+    var edge = top + height, all = document.querySelectorAll(DOCK);
+    for (var i = 0; i < all.length; i++) {
+      var el = all[i], rect = el.getBoundingClientRect();
+      if (!rect.width || !rect.height) continue;
+      var gap = parseFloat(window.getComputedStyle(el).bottom);
+      if (!isFinite(gap) || gap < 12) gap = 12;
+      if (height < rect.height + gap) continue;
+      var delta = edge - gap - rect.bottom;
+      if (Math.abs(delta) < 1) continue;
+      var scaleY = el.offsetHeight > 0 ? rect.height / el.offsetHeight : 1;
+      if (!isFinite(scaleY) || scaleY < .1) scaleY = 1;
+      var prev = parseFloat(el.style.getPropertyValue('--bm-visible-dock-y')) || 0;
+      var next = Math.round(prev + delta / scaleY);
+      if (isFinite(next) && next !== prev) el.style.setProperty('--bm-visible-dock-y', next + 'px');
+    }
+  }
+  function scheduleDock() {
+    if (!dockFrame) dockFrame = requestAnimationFrame(dockVisible);
+  }
+  window.addEventListener('resize', scheduleDock, { passive: true });
+  window.addEventListener('scroll', scheduleDock, { passive: true, capture: true });
+  window.addEventListener('pageshow', scheduleDock);
+  if (vv && vv.addEventListener) {
+    vv.addEventListener('resize', scheduleDock, { passive: true });
+    vv.addEventListener('scroll', scheduleDock, { passive: true });
+  }
+  if (typeof MutationObserver === 'function') {
+    new MutationObserver(function (records) {
+      for (var r = 0; r < records.length; r++) {
+        var added = records[r].addedNodes;
+        for (var j = 0; j < added.length; j++) {
+          var el = added[j];
+          if (el.nodeType === 1 && ((el.matches && el.matches(DOCK)) || (el.querySelector && el.querySelector(DOCK)))) {
+            scheduleDock();
+            return;
+          }
+        }
+      }
+    }).observe(document.documentElement, { childList: true, subtree: true });
+  }
+  scheduleDock();
 
   // The quiz's strike-out buttons carry the wrong letter in their screen-reader
   // label (row A says "option D"). Relabel each from the answer beside it.
