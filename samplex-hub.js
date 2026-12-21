@@ -1394,20 +1394,19 @@
   /* Verified exact-source matching pilot; never infer by adjacency or words. */
   var sxmSpecs = [
     {start:12, bank:['Loperamide','Nalbuphine','Methohexital','Lorazepam'], directions:'MATCHING TYPE: Match each clinical situation with the most appropriate drug. Analyze the clinical information provided and select the drug that best explains the indicated use. Each drug may be used only once.'},
-    {start:16, bank:['Selegiline','Entacapone','Memantine','Rivastigmine'], directions:'MATCHING TYPE: Match each clinical presentation or therapeutic rationale with the appropriate neuropharmacological agent. Each option is used only ONCE.'}
-  ], sxmDrafts = new WeakMap();
-  var sxmIndividual = {bank:['Aripiprazole','Clozapine','Haloperidol','Chlorpromazine'], directions:'MATCH the antipsychotic drugs to their effects based on receptor binding; letters can only be used once.'};
+    {start:16, bank:['Selegiline','Entacapone','Memantine','Rivastigmine'], directions:'MATCHING TYPE: Match each clinical presentation or therapeutic rationale with the appropriate neuropharmacological agent. Each option is used only ONCE.'},
+    {start:20, bank:['Aripiprazole','Clozapine','Haloperidol','Chlorpromazine'], directions:'MATCH the Antipsychotic drugs to their effects based on receptor binding; LETTERS CAN ONLY BE USED ONCE',caseFoldDirections:true}
+  ], sxmDrafts = new WeakMap(), sxmSolo = new WeakMap();
   function sxmNorm(t) {return plain(String(t || '').replace(/<br\s*\/?>/gi,' ')).replace(/\s+/g,' ').trim();}
   function sxmKnown(q, individual) {
-    if (SUBJ !== 'PHARMA' || !q || !q.raw || q.open || !q.letters || q.letters.join('') !== 'ABCD') return null;
+    if (SUBJ !== 'PHARMA' || !q || !q.raw || q.open || q.ty==='True or False' || !q.letters || q.letters.join('') !== 'ABCD') return null;
     var r=q.raw, sid=String(r.sourceId==null?'':r.sourceId).trim();
     if(sid && sid!=='PHA_SRC_B2029_SE1_20261006')return null;
     var titles=[r.sourceTitle,r.sourceFile,r.sourceFileName].filter(function(v){return typeof v==='string'&&v.trim();});
     if(titles.some(function(v){return v.normalize('NFC').trim().replace(/\s+/g,' ').toLowerCase().replace(/\.pdf$/,'')!=='pharma 1st se 2029';}))return null;
     var hit=sxmSpecs.find(function(m){return [0,1,2,3].some(function(j){return q.id==='YL2-PHARMA-B2029-SE1-0'+(m.start+j);});});
-    if(!hit&&individual&&/^YL2-PHARMA-B2029-SE1-02[0-3]$/.test(q.id)) hit=sxmIndividual;
     if(!hit || ['A','B','C','D'].some(function(l,j){return sxmNorm(r.choices && r.choices[l])!==hit.bank[j];}))return null;
-    var remainder = sxmCase(r.stem,hit.directions);
+    var remainder = sxmCase(r.stem,hit.directions,hit.caseFoldDirections);
     return remainder!==String(r.stem||'') && sxmNorm(remainder) ? hit : null;
   }
   function sxmBox(label,value,answered) {
@@ -1421,41 +1420,55 @@
     if (!m) return null;
     var members = [0,1,2,3].map(function(j){return 'YL2-PHARMA-B2029-SE1-0'+(m.start+j);});
     var p = members.map(function(k){return view.findIndex(function(v){return v.id===k;});});
-    if (p.some(function(x,j){return x<0 || x!==p[0]+j;})) return {reason:'Open the complete matching set to answer it together.'};
+    if (p.some(function(x,j){return x<0 || x!==p[0]+j;}) || members.some(function(k){return view.filter(function(v){return v.id===k;}).length!==1;})) return {reason:'Open the complete matching set to answer it together.'};
     var ls=['A','B','C','D'], rows=p.map(function(i){return view[i];});
     if(rows.some(function(v){return sxmKnown(v,false)!==m||v.fig.length||/^(?:TRUE|YES|1)$/.test(String(v.raw.imageRequired).trim().toUpperCase())||v.letters.join('')!=='ABCD'||ls.indexOf(v.key)<0||ls.some(function(l,j){return sxmNorm(v.raw.choices[l])!==m.bank[j];});}) ||
        new Set(rows.map(function(v){return v.key;})).size!==4) return {reason:'The source or shared answer bank has not been verified in this view.'};
     var done=rows.filter(function(v){return !!S.ans[v.id];}).length;
-    if(done && done!==rows.length) return {reason:'Part of this set is already answered. Individual mode preserves your saved answers.'};
+    var solo=sxmSolo.get(S.ans);
+    if(done && done!==rows.length && solo===m.start) return {solo:true,start:m.start};
     var drafts=sxmDrafts.get(S.ans);
     if(!drafts){drafts={};sxmDrafts.set(S.ans,drafts);}
     return {m:m,p:p,rows:rows,ls:ls,done:done,drafts:drafts,draft:drafts[m.start]||(drafts[m.start]={})};
   }
-  function sxmCase(stem,directions) {
+  function sxmCase(stem,directions,caseFold) {
     var raw=String(stem||'');
     // Compare only a candidate leading block ending at a known cached separator.
     // Keep the raw remainder, including rich inline markup and every line break.
     var re=/<br\s*\/?>|\r\n|\n|\r|[ \t]+\/[ \t]+/gi, m;
     while((m=re.exec(raw))) {
-      if(sxmNorm(raw.slice(0,m.index))===directions) return raw.slice(re.lastIndex).replace(/^(?:<br\s*\/?>|\r\n|\n|\r)+/i,'');
+      var prefix=sxmNorm(raw.slice(0,m.index));
+      if(caseFold ? prefix.replace(/\.$/,'').toLowerCase()===directions.toLowerCase() : prefix===directions) return raw.slice(re.lastIndex).replace(/^(?:<br\s*\/?>|\r\n|\n|\r)+/i,'');
     }
     return raw;
   }
+  function sxmPending(g) {
+    var open=g.rows.filter(function(v){return !S.ans[v.id];});
+    // Historical selections are locked, but never consume an option in a resumed attempt.
+    var occupied=new Set();
+    var accepted=Object.create(null);
+    open.forEach(function(v){var l=g.draft[v.id];if(g.ls.indexOf(l)>=0&&!occupied.has(l)){occupied.add(l);accepted[v.id]=l;}});
+    return {open:open,accepted:accepted,used:occupied,complete:open.length>0&&Object.keys(accepted).length===open.length};
+  }
   function sxmRender(el,g) {
-    var used=Object.values(g.draft), complete=g.rows.every(function(v){return g.ls.indexOf(g.draft[v.id])>=0;})&&new Set(used).size===4;
-    var html='<section class="sxMatching" aria-labelledby="sxmTitle"><h3 id="sxmTitle" tabindex="-1">'+(g.done?'Matching results':'Matching questions')+'</h3>'+sxmBox('Instructions',g.m.directions,g.done)+sxmBox('Shared case',g.m.sharedCaseText,g.done)+'<ol style="list-style:none;padding-left:0" aria-label="Shared answer bank">'+g.m.bank.map(function(x,i){return '<li>'+(g.done?esc(g.ls[i]+'. '+x):questionFace(g.ls[i]+'. '+x,false))+'</li>';}).join('')+'</ol>';
+    var pending=sxmPending(g), graded=g.done===g.rows.length;
+    var html='<section class="sxMatching" aria-labelledby="sxmTitle"><h3 id="sxmTitle" tabindex="-1">'+(graded?'Matching results':'Matching questions')+'</h3>'+sxmBox('Instructions',g.m.directions,graded)+sxmBox('Shared case',g.m.sharedCaseText,graded)+'<ol style="list-style:none;padding-left:0" aria-label="Shared answer bank">'+g.m.bank.map(function(x,i){return '<li>'+(graded?esc(g.ls[i]+'. '+x):questionFace(g.ls[i]+'. '+x,false))+'</li>';}).join('')+'</ol>';
     html+=g.rows.map(function(v,i){
-      var n=g.m.start+i, x=S.ans[v.id], r=v.raw, star=!!S.star[v.id], stem=questionFace(sxmCase(r.stem,g.m.directions),g.done);
+      var n=g.m.start+i, x=S.ans[v.id], r=v.raw, star=!!S.star[v.id], stem=questionFace(sxmCase(r.stem,g.m.directions,g.m.caseFoldDirections),graded);
       var card='<div id="sxmItem'+n+'" tabindex="-1" class="sxBlock"><button type="button" class="sxBtn" data-sxm-star="'+i+'" aria-pressed="'+star+'" aria-label="Star question '+n+'">'+(star?'★':'☆')+'</button> ';
+      if(x&&!graded) return card+'<p>'+n+'. '+stem+'</p><p class="sxMatchOutcome">Saved answer: '+esc(x.p)+' (locked)</p></div>';
       if(x){
         var fullImgs=(r.rationaleImages||[]).filter(Boolean);
         var why=plain(r.rationale)||fullImgs.length?'<div class="sxXp rBlocks">'+rationaleRich(r.rationale||'')+fullImgs.map(function(f){return img(f,'Rationale figure');}).join('')+'</div>':'';
         g.ls.forEach(function(l){var rt=withoutRepeatedChoiceHeading(r.choiceRationales&&r.choiceRationales[l],l,r.choices[l]), cut=v.cut&&v.cut[l];if(plain(rt)||cut)why+='<div class="sxWhy rBlocks"><strong>'+l+'.</strong> '+rationaleRich(rt||'')+(cut?'<div class="sxCut">'+img(cut,'Reference for choice '+l)+'</div>':'')+'</div>';});
         return card+'<p>'+n+'. '+stem+'</p><p class="sxMatchOutcome"><strong>'+(x.ok?'Correct':'Incorrect')+'</strong> · Your answer: '+esc(x.p)+'; correct answer: '+esc(v.key+'. '+g.m.bank[g.ls.indexOf(v.key)])+'</p>'+why+'</div>';
       }
-      return card+'<label for="sxmPick'+i+'">'+n+'. '+stem+'</label> <select id="sxmPick'+i+'" data-sxm-pick="'+i+'"><option value="">Choose</option>'+g.ls.map(function(l,j){var sel=g.draft[v.id]===l;return '<option value="'+l+'"'+(sel?' selected':used.indexOf(l)>=0?' disabled':'')+'>'+l+'. '+esc(g.m.bank[j])+'</option>';}).join('')+'</select></div>';
+      return card+'<label for="sxmPick'+i+'">'+n+'. '+stem+'</label> <select id="sxmPick'+i+'" data-sxm-pick="'+i+'"><option value="">Choose</option>'+g.ls.map(function(l,j){var sel=pending.accepted[v.id]===l;return '<option value="'+l+'"'+(sel?' selected':pending.used.has(l)?' disabled':'')+'>'+l+'. '+esc(g.m.bank[j])+'</option>';}).join('')+'</select></div>';
     }).join('');
-    if(!g.done) html+='<p role="status">'+(4-used.length)+' cases remaining</p><button type="button" class="sxNb" data-sxm-check="1"'+(complete?'':' disabled')+'>Check answers</button>';
+    if(!graded) {
+      html+='<p role="status">'+(pending.open.length-Object.keys(pending.accepted).length)+' cases remaining to select</p><button type="button" class="sxNb" data-sxm-check="1"'+(pending.complete?'':' disabled')+'>Check answers</button>';
+      if(g.done) html+=' <button type="button" class="sxBtn" data-sxm-solo="1">Answer individually</button><p>Saved answers stay locked. Use each option at most once across the remaining picks only.</p>';
+    }
     html+='<div class="sxNav"><button class="sxNb" id="sxPrev"'+(g.p[0]===0?' disabled':'')+'>← Prev</button><span class="sxCtr">'+(g.p[0]+1)+'–'+(g.p[3]+1)+' of '+view.length+'</span><button class="sxNb" id="sxNext"'+(g.p[3]===view.length-1?' disabled':'')+'>Next →</button></div></section>';
     el.innerHTML=html;
   }
@@ -1469,9 +1482,10 @@
   }
   function sxmCheck() {
     var g=sxmActive();
-    if(!g||!g.rows||g.done||g.rows.some(function(q){return S.ans[q.id]||g.ls.indexOf(g.draft[q.id])<0;})||
-       new Set(g.rows.map(function(q){return g.draft[q.id];})).size!==4) return;
-    var pending=g.rows.map(function(q){return {q:q,p:g.draft[q.id],ok:g.draft[q.id]===q.key};});
+    if(!g||!g.rows)return;
+    var choices=sxmPending(g);
+    if(!choices.complete)return;
+    var pending=choices.open.map(function(q){return {q:q,p:choices.accepted[q.id],ok:choices.accepted[q.id]===q.key};});
     pending.forEach(function(a){S.ans[a.q.id]={p:a.p,ok:a.ok};record(a.q,a.ok);queueAttempt(a.q,a.p,a.ok,shownAt);});
     delete g.drafts[g.m.start];soft();var h=$('#sxmTitle');if(h)h.focus();
   }
@@ -1500,7 +1514,7 @@
       (q.sf && q.sf !== 'Source not recorded' && q.sf.toLowerCase() !== String(q.ex || '').toLowerCase() ? '<span class="sxTag s-sf" title="Source file: ' + esc(String(q.raw.sourceTitle || q.sf)) + '">\uD83D\uDCC4 ' + esc(q.sf.length > 38 ? q.sf.slice(0, 36) + '…' : q.sf) + '</span>' : '') +
       (q.hy ? '<span class="sxTag s-hy">★ High-yield</span>' : '') +
       '<button class="sxStar ' + (S.star[q.id] ? 's-on' : '') + '" id="sxStarBtn" aria-pressed="' + !!S.star[q.id] + '">' + (S.star[q.id] ? '★ Starred' : '☆ Star') + '</button></div>' +
-      (function(){var m=sxmKnown(q,true), text=m?sxmCase(r.stem,m.directions):r.stem, show=m&&text!==String(r.stem||"");return (show?sxmBox("Instructions",m.directions,x)+sxmBox("Shared case",m.sharedCaseText,x):"")+'<div class="sxQ"><span class="sxN">' + (idx + 1) + '.</span>' + questionFace(show?text:printedMatchingStem(r.stem), x) + '</div>';})() +
+      (function(){var m=sxmKnown(q,true), text=m?sxmCase(r.stem,m.directions,m.caseFoldDirections):r.stem, show=m&&text!==String(r.stem||"");return (show?sxmBox("Instructions",m.directions,x)+sxmBox("Shared case",m.sharedCaseText,x):"")+'<div class="sxQ"><span class="sxN">' + (idx + 1) + '.</span>' + questionFace(show?text:printedMatchingStem(r.stem), x) + '</div>';})() +
       (q.fig.length ? '<div class="sxFig">' + q.fig.map(function (f) { return img(f, 'Question figure'); }).join('') + '</div>' : '');
     if (q.open) {
       if (!x) html += '<div class="sxIdRow"><input class="sxIdIn" id="sxIdIn" placeholder="Type your answer" autocomplete="off"><button class="sxNb" id="sxIdGo">Check</button><button class="sxBtn" id="sxIdShow">Show answer</button></div>';
@@ -1567,6 +1581,7 @@
       }
     }
     html += '<div class="sxNav"><button class="sxNb" id="sxPrev" ' + (idx ? '' : 'disabled') + '>← Prev</button><span class="sxCtr">' + (idx + 1) + ' of ' + view.length + '</span><button class="sxNb" id="sxNext" ' + (idx < view.length - 1 ? '' : 'disabled') + '>Next →</button></div>';
+    if(mg&&mg.solo) html='<p class="sxNote"><button type="button" class="sxBtn" data-sxm-grouped="1">Return to grouped matching</button></p>'+html;
     if(mg&&mg.reason) html='<p class="sxNote">'+esc(mg.reason)+'</p>'+html;
     el.innerHTML = html;
     var inp = $('#sxIdIn'); if (inp && document.activeElement && document.activeElement.closest && document.activeElement.closest('#sxHub')) inp.focus({ preventScroll: true });
@@ -1850,6 +1865,8 @@
       all(); return;
     }
     if(t.dataset.sxmCheck){sxmCheck();return;}
+    if(t.dataset.sxmSolo){var mix=sxmActive();if(mix&&mix.rows&&mix.done&&mix.done<mix.rows.length){sxmSolo.set(S.ans,mix.m.start);var first=mix.rows.findIndex(function(v){return !S.ans[v.id];});if(first>=0){idx=mix.p[first];shownAt=Date.now();} renderCard();var target=$('#sxCard .sxOpt');if(target)target.focus();}return;}
+    if(t.dataset.sxmGrouped){sxmSolo.delete(S.ans);renderCard();var groupTitle=$('#sxmTitle');if(groupTitle)groupTitle.focus();return;}
     if(t.dataset.sxmStar!=null){var g=sxmActive(),q=g&&g.rows&&g.rows[+t.dataset.sxmStar];if(q){if(S.star[q.id])delete S.star[q.id];else S.star[q.id]=1;var sel='[data-sxm-star="'+(+t.dataset.sxmStar)+'"]';soft();var b=$(sel);if(b)b.focus();}return;}
     if (t.classList.contains('sxOpt')) { answer(t.dataset.l); return; }
     if (t.classList.contains('sxSq')) { idx = +t.dataset.i; shownAt=Date.now();soft();var g=sxmActive(),a=g&&g.rows&&$('#sxmItem'+(g.m.start+g.p.indexOf(idx)));if(a){a.focus({preventScroll:true});a.scrollIntoView({block:'nearest'});}else $('#sxCard').scrollIntoView({block:'nearest',behavior:'smooth'});return; }
@@ -1901,7 +1918,7 @@
   });
   document.addEventListener('change', function (e) {
     if (!mounted || !e.target) return;
-    if(e.target.dataset&&e.target.dataset.sxmPick!=null&&e.target.closest('#sxHub')){var g=sxmActive(),i=+e.target.dataset.sxmPick,v=e.target.value,q=g&&g.rows&&g.rows[i];if(!q||g.done)return;if(!v)delete g.draft[q.id];else if(g.ls.indexOf(v)>=0&&!Object.keys(g.draft).some(function(k){return k!==q.id&&g.draft[k]===v;}))g.draft[q.id]=v;renderCard();var s=$('#sxmPick'+i);if(s)s.focus({preventScroll:true});return;}
+    if(e.target.dataset&&e.target.dataset.sxmPick!=null&&e.target.closest('#sxHub')){var g=sxmActive(),i=+e.target.dataset.sxmPick,v=e.target.value,q=g&&g.rows&&g.rows[i];if(!q||S.ans[q.id])return;var picks=sxmPending(g);if(!v)delete g.draft[q.id];else if(g.ls.indexOf(v)>=0&&(!picks.used.has(v)||picks.accepted[q.id]===v))g.draft[q.id]=v;renderCard();var s=$('#sxmPick'+i);if(s)s.focus({preventScroll:true});return;}
     if (e.target.id === 'sxEx') { S.f.as = e.target.value ? [e.target.value] : []; all(); }
     if (e.target.id === 'sxSubj') { switchSubject(e.target.value); }
     if (e.target.id === 'sxSf') { S.f.sf = e.target.value ? [e.target.value] : []; all(); }
