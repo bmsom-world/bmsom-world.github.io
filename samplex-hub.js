@@ -256,6 +256,23 @@
     return out.join('');
   }
   function plain(s) { return String(s || '').replace(/<[^>]+>/g, '').replace(/\*\*/g, ''); }
+  /* True/False can carry the same source explanation in two fields. Flatten
+     harmless formatting for comparison only; render the original untouched. */
+  function tfRationaleKey(value) {
+    return String(value || '').normalize('NFC')
+      .replace(/<br\s*\/?>|<\/?(?:p|div)>/gi, ' ')
+      .replace(/<\/?(?:u|b|i|em|strong)>|\*\*|__/gi, '')
+      .replace(/&nbsp;|&#160;|&#xA0;/gi, ' ')
+      .replace(/\s+/g, ' ').trim();
+  }
+  function tfRationalePlaceholder(value) {
+    return /^(?:see (?:the )?(?:explanation|rationale) (?:under|for) (?:the )?correct answer|see (?:the )?(?:full )?(?:explanation|rationale)(?: below)?)[.!]?$/i.test(tfRationaleKey(value));
+  }
+  function isGenuineTF(q) {
+    return !q.open && q.ty === 'True or False' && q.letters.length === 2 &&
+      q.letters.map(function (l) { return plain(q.raw.choices[l]).trim().toLowerCase().replace(/[.]$/, ''); })
+        .sort().join('|') === 'false|true';
+  }
 
   /* ---------- question model ---------- */
   var TYPE_ORDER = ['Multiple Choice', 'True or False', 'Identification', 'Matching', 'Classification', 'Multiple Response'];
@@ -1195,6 +1212,14 @@
     if (!view.length) { el.innerHTML = '<div class="sxEmpty">No questions match these filters. Tap “All” in a row to widen them.</div>'; return; }
     var q = view[idx], r = q.raw, x = S.ans[q.id], h = S.hint[q.id] || 0;
     S.pos[posKey()] = q.id;
+    var tf = isGenuineTF(q), mainRatio = r.rationale;
+    if (tf && x) {
+      if (tfRationalePlaceholder(mainRatio)) mainRatio = '';
+      if (!tfRationaleKey(mainRatio) && plain(r.choices[q.key]).trim().toLowerCase().replace(/[.]$/, '') === 'false') {
+        var sourceFalse = r.choiceRationales && r.choiceRationales[q.key];
+        if (!tfRationalePlaceholder(sourceFalse)) mainRatio = sourceFalse;
+      }
+    }
     var out = q.open ? '' : eliminated(q);
     var html = '<div class="sxTags"><span class="sxTag s-yr">' + esc(q.yr) + '</span>' + (TYN > 1 ? '<span class="sxTag s-ty">' + esc(q.ty) + '</span>' : '') + '<span class="sxTag">' + esc(q.tp) + '</span>' +
       (r.subtopic && r.subtopic !== q.tp ? '<span class="sxTag">' + esc(r.subtopic) + '</span>' : '') +
@@ -1215,8 +1240,9 @@
         var why = '';
         if (x) {
           var rt = r.choiceRationales && r.choiceRationales[l];
+          if (tf && (tfRationalePlaceholder(rt) || (tfRationaleKey(mainRatio) && tfRationaleKey(rt) === tfRationaleKey(mainRatio)))) rt = '';
           if (plain(rt) || q.cut[l]) {
-            why = '<div class="sxWhy rBlocks">' + rationaleRich(rt || '') +
+            why = '<div class="sxWhy rBlocks">' + (tf && plain(rt) ? '<div class="s-h"><strong>Additional explanation: ' + rich(r.choices[l]) + '</strong></div>' : '') + rationaleRich(rt || '') +
               (q.cut[l] ? '<div class="sxCut">' + img(q.cut[l], 'Reference for choice ' + l) + '</div>' : '') + '</div>';
           }
         }
@@ -1252,7 +1278,10 @@
       }
       html += '</div>';
       var rImgs = (r.rationaleImages || []).filter(Boolean);
-      if (!q.open && plain(r.rationale)) html += '<section class="sxXp rBlocks" aria-label="Full rationale"><div class="s-h"><strong>Full rationale</strong></div>' + rationaleRich(r.rationale) + (rImgs.length && plain(r.rationale).length > 40 ? '<div class="sxFig">' + rImgs.map(function (f) { return img(f, 'Rationale figure'); }).join('') + '</div>' : '') + '</section>';
+      if (!q.open && (plain(mainRatio) || (tf && rImgs.length))) {
+        var ratioLabel = tf ? 'Explanation' : 'Full rationale';
+        html += '<section class="sxXp rBlocks" aria-label="' + ratioLabel + '"><div class="s-h"><strong>' + ratioLabel + '</strong></div>' + rationaleRich(mainRatio) + (rImgs.length && (tf || plain(mainRatio).length > 40) ? '<div class="sxFig">' + rImgs.map(function (f) { return img(f, 'Rationale figure'); }).join('') + '</div>' : '') + '</section>';
+      }
     }
     html += '<div class="sxNav"><button class="sxNb" id="sxPrev" ' + (idx ? '' : 'disabled') + '>← Prev</button><span class="sxCtr">' + (idx + 1) + ' of ' + view.length + '</span><button class="sxNb" id="sxNext" ' + (idx < view.length - 1 ? '' : 'disabled') + '>Next →</button></div>';
     el.innerHTML = html;
