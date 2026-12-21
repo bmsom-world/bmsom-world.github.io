@@ -1226,7 +1226,7 @@
     var ids = modeIds(m);
     if (!ids) { flashSub(m === 'mistakes' ? 'No mistakes in this view yet.' : m === 'unfinished' ? 'Everything in this view is answered. Press New round to go again.' : 'Nothing is due for review right now.'); return; }
     closeRound();
-    if (m !== 'unfinished') Object.keys(ids).forEach(function (id) { delete S.ans[id]; delete S.hint[id]; });
+    if (m !== 'unfinished') Object.keys(ids).forEach(function (id) { delete S.ans[id]; delete S.hint[id]; sxIDForget(id); });
     S.mode = m; S.modeIds = ids; idx = 0; all();
     $('#sxCard').scrollIntoView({ block: 'start' });
   }
@@ -1235,7 +1235,7 @@
     closeRound();
     S.mode = ''; S.modeIds = null; computeView();
     sxmDiscardInView();
-    view.forEach(function (q) { delete S.ans[q.id]; delete S.hint[q.id]; });
+    view.forEach(function (q) { delete S.ans[q.id]; delete S.hint[q.id]; sxIDForget(q.id); });
     S.shuffle = (Date.now() % 100000) + 1; idx = 0; all();
     $('#sxCard').scrollIntoView({ block: 'start' });
   }
@@ -1542,6 +1542,51 @@
     return sxmBox('Case',box.vignette,false)+sxmBox('Instructions',box.instructions,false)+
       '<p class="sxNote" aria-label="Case question '+box.position+' of 2">Case question '+box.position+' of 2</p>';
   }
+var sxIdentificationReveals = new WeakMap();
+function sxIdentification(q) {
+  if (!q || !q.raw || !q.open) return false;
+  var t = String(q.raw.questionType || '').trim().toUpperCase();
+  var f = String(q.raw.responseFormat || '').trim().toUpperCase();
+  return (t === 'IDENTIFICATION' || f === 'IDENTIFICATION') &&
+    (!t || t === 'IDENTIFICATION') && (!f || f === 'IDENTIFICATION');
+}
+function sxIdentificationKey(q) {
+  if (!sxIdentification(q)) return '';
+  var r = q.raw;
+  function clean(s) {
+    if (typeof s !== 'string') return '';
+    var t = plain(s).trim();
+    return /^(?:unknown|unverified|unavailable|ambiguous|pending|none|n\/?a|null|#ref!|[-–—?]+)$/i.test(t) ? '' : t;
+  }
+  if (/AMBIGUOUS|UNGRADABLE|UNKEYED|KEY[_ -](?:MISSING|UNVERIFIED|CONFLICT)|^(?:MISSING|UNVERIFIED|CONFLICT|PENDING)$/i.test(String(r.keyStatus || '')) || /AMBIGUOUS|UNGRADABLE|UNKEYED|KEY[_ -](?:MISSING|UNVERIFIED|CONFLICT)|^(?:MISSING|UNVERIFIED|CONFLICT|PENDING)$/i.test(String(r.verificationStatus || ''))) return '';
+  var a = clean(r.correctAnswer), b = clean(r.correctAnswerText);
+  if (/^[A-J]$/i.test(a) && b && a.toLowerCase() !== b.toLowerCase()) a = '';
+  if (a && b && a.normalize('NFC').toLowerCase() !== b.normalize('NFC').toLowerCase()) return '';
+  var key = b || a;
+  return /^[A-J]$/i.test(key) ? '' : key;
+}
+function sxIDSet() {
+  var set = sxIdentificationReveals.get(S.ans);
+  if (!set) { set = new Set(); sxIdentificationReveals.set(S.ans, set); }
+  return set;
+}
+function sxIDRevealed(q) { return sxIDSet().has(q.id); }
+function sxIDForget(id) { sxIDSet().delete(id); }
+function sxIDReveal() {
+  var q = view[idx]; if (!q || S.ans[q.id] || !sxIdentificationKey(q)) return;
+  sxIDSet().add(q.id); renderCard();
+  var focus = $('#sxIdGradeCorrect'); if (focus) focus.focus({ preventScroll: true });
+}
+function sxIDGrade(ok) {
+  var q = view[idx];
+  if (!q || S.ans[q.id] || !sxIDRevealed(q) || !sxIdentificationKey(q)) return;
+  var picked = ok ? sxIdentificationKey(q) : ''; // Existing exact-answer / shown-answer wire values.
+  S.ans[q.id] = { p: picked, ok: ok, selfGrade: true };
+  sxIDForget(q.id);
+  record(q, ok); queueAttempt(q, picked, ok, shownAt); soft();
+  var next = $('#sxNext'); if (next && !next.disabled) next.focus({ preventScroll: true });
+}
+
   function renderCard() {
     if (S.tab === 'stats') { $('#sxCard').innerHTML = renderStats(); return; }
     if (S.tab === 'trend') { $('#sxCard').innerHTML = renderTrends(); return; }
@@ -1551,6 +1596,7 @@
     S.pos[posKey()] = q.id;
     var mg=sxmActive();if(mg&&mg.rows){sxmRender(el,mg);return;}
     var caseBox=sxCaseContext(q);
+    var idOpen=sxIdentification(q), idKey=idOpen?sxIdentificationKey(q):'', idRevealed=idOpen&&!x&&idKey&&sxIDRevealed(q);
     var tf = isGenuineTF(q), mainRatio = r.rationale, worked = sxWorkedFor(q, x);
     if (tf && x) {
       if (tfRationalePlaceholder(mainRatio)) mainRatio = '';
@@ -1569,7 +1615,11 @@
       (caseBox ? sxCaseHeader(caseBox)+'<div class="sxQ"><span class="sxN">' + (idx + 1) + '.</span>' + questionFace(caseBox.prompt,x) + '</div>' : (function(){var m=sxmKnown(q,true), text=m?sxmCase(r.stem,m.directions,m.caseFoldDirections):r.stem, show=m&&text!==String(r.stem||"");return (show?sxmBox("Instructions",m.directions,x)+sxmBox("Shared case",m.sharedCaseText,x):"")+'<div class="sxQ"><span class="sxN">' + (idx + 1) + '.</span>' + questionFace(show?text:printedMatchingStem(r.stem), x) + '</div>';})()) +
       (q.fig.length ? '<div class="sxFig">' + q.fig.map(function (f) { return img(f, 'Question figure'); }).join('') + '</div>' : '');
     if (q.open) {
-      if (!x) html += '<div class="sxIdRow"><input class="sxIdIn" id="sxIdIn" placeholder="Type your answer" autocomplete="off"><button class="sxNb" id="sxIdGo">Check</button><button class="sxBtn" id="sxIdShow">Show answer</button></div>';
+      if (!x && idOpen) {
+        if (!idKey) html += '<p class="sxNote" role="status">Answer under review</p>';
+        else if (!idRevealed) html += '<button type="button" class="sxNb" id="sxIdReveal">Show answer</button>';
+        else html += '<div class="sxIdRow"><div class="sxAns" aria-live="polite">Answer: '+esc(idKey)+'</div><button type="button" class="sxNb" id="sxIdGradeCorrect">Correct</button><button type="button" class="sxBtn" id="sxIdGradeWrong">Wrong</button></div>';
+      } else if (!x) html += '<div class="sxIdRow"><input class="sxIdIn" id="sxIdIn" placeholder="Type your answer" autocomplete="off"><button class="sxNb" id="sxIdGo">Check</button><button class="sxBtn" id="sxIdShow">Show answer</button></div>';
     } else {
       /* Each choice carries its own rationale directly underneath once answered. */
       html += '<div class="sxOpts">' + q.letters.map(function (l) {
@@ -1595,12 +1645,12 @@
       }).join('') + '</div>';
     }
     html += '<div class="sxHints">';
-    if (!x && h < 2) html += '<button class="sxBtn" id="sxHintBtn">💡 Hint ' + (h + 1) + '</button>';
-    if (h >= 1) {
+    if (!x && !idOpen && h < 2) html += '<button class="sxBtn" id="sxHintBtn">💡 Hint ' + (h + 1) + '</button>';
+    if (h >= 1 && (!idOpen || x)) {
       var where = [lessonName(r), r.lecturer ? 'Lecturer: ' + r.lecturer : ''].filter(Boolean).join(' · ');
       html += '<div class="sxHint"><b>Hint 1 · Where to look:</b> ' + esc(where || 'This lesson’s trans') + '</div>';
     }
-    if (h >= 2) {
+    if (h >= 2 && (!idOpen || x)) {
       if (q.open) {
         var a0 = accepted(q)[0] || '';
         html += '<div class="sxHint"><b>Hint 2 · Clue:</b> starts with “' + esc(a0.slice(0, Math.max(1, Math.ceil(a0.length / 4)))) + '…” (' + a0.split(/\s+/).length + ' word' + (a0.split(/\s+/).length > 1 ? 's' : '') + ')</div>';
@@ -1618,10 +1668,16 @@
           esc(plain(r.choices[q.key] || r.correctAnswerText || '')) + '</span>';
       }
       if (q.open) {
-        html += '<div class="sxAns">Answer: ' + rich(r.correctAnswer || r.correctAnswerText) + '</div>' +
-          (x.p ? '<div class="sxRat"><span class="s-h">You wrote:</span>' + esc(x.p) + '</div>' : '') +
-          (!x.ok ? '<div style="margin-top:8px"><button class="sxBtn" id="sxCountOk">I was right — count it</button></div>' : '');
-        if (plain(r.rationale)) html += '<div class="sxXp rBlocks">' + rationaleRich(r.rationale) + '</div>';
+        if (idOpen && x.selfGrade===true) {
+          html += '<div class="sxAns">Answer: '+esc(idKey)+'</div><p class="sxNote">Self-graded</p>';
+          var idFigures=(r.rationaleImages||[]).filter(Boolean);
+          if(plain(r.rationale)||idFigures.length) html+='<div class="sxXp rBlocks">'+rationaleRich(r.rationale||'')+idFigures.map(function(f){return img(f,'Rationale figure');}).join('')+'</div>';
+        } else {
+          html += '<div class="sxAns">Answer: ' + rich(r.correctAnswer || r.correctAnswerText) + '</div>' +
+            (x.p ? '<div class="sxRat"><span class="s-h">You wrote:</span>' + esc(x.p) + '</div>' : '') +
+            (!x.ok ? '<div style="margin-top:8px"><button class="sxBtn" id="sxCountOk">I was right — count it</button></div>' : '');
+          if (plain(r.rationale)) html += '<div class="sxXp rBlocks">' + rationaleRich(r.rationale) + '</div>';
+        }
       } else if (showFeedbackBox) {
         html += '<div class="sxAns">Answer: ' + esc(q.key) + '. ' + rich(r.choices[q.key] || r.correctAnswerText || '') + '</div>';
       }
@@ -1659,14 +1715,14 @@
     S.ans[q.id] = { p: l, ok: ok }; record(q, ok); queueAttempt(q, l, ok, shownAt); soft();
   }
   function answerTyped(show) {
-    var q = view[idx]; if (!q || S.ans[q.id] || !q.open) return;
+    var q = view[idx]; if (!q || S.ans[q.id] || !q.open || sxIdentification(q)) return;
     var v = show ? '' : (($('#sxIdIn') || {}).value || '').trim();
     if (!show && !v) return;
     var ok = !show && checkTyped(q, v);
     S.ans[q.id] = { p: v, ok: ok }; record(q, ok); queueAttempt(q, v, ok, shownAt); soft();
   }
   function go(d) { var g=sxmActive(), n=g&&g.rows ? (d<0?g.p[0]-1:g.p[3]+1) : idx+d; if (n < 0 || n >= view.length) return; idx = n; shownAt = Date.now(); soft(); $('#sxCard').scrollIntoView({ block: 'nearest' }); }
-  function hint() { var q = view[idx]; if (!q || S.ans[q.id]) return; S.hint[q.id] = Math.min(2, (S.hint[q.id] || 0) + 1); soft(); }
+  function hint() { var q = view[idx]; if (!q || S.ans[q.id] || sxIdentification(q)) return; S.hint[q.id] = Math.min(2, (S.hint[q.id] || 0) + 1); soft(); }
 
   /* ---------- page shell ---------- */
   var PREPPED = {};
@@ -1928,6 +1984,9 @@
       case 'sxHintBtn': hint(); break;
       case 'sxIdGo': answerTyped(false); break;
       case 'sxIdShow': answerTyped(true); break;
+      case 'sxIdReveal': sxIDReveal(); break;
+      case 'sxIdGradeCorrect': sxIDGrade(true); break;
+      case 'sxIdGradeWrong': sxIDGrade(false); break;
       case 'sxCountOk': var q = view[idx]; if (q && S.ans[q.id]) { S.ans[q.id].ok = true; soft(); } break;
       case 'sxStarBtn': var qs = view[idx]; if (qs) { if (S.star[qs.id]) delete S.star[qs.id]; else S.star[qs.id] = 1; soft(); } break;
       case 'sxShuffle': S.shuffle = S.shuffle ? 0 : (Date.now() % 100000) + 1; all(); break;
@@ -1942,12 +2001,12 @@
         S.tab = 'year';
         S.f = { as: [], yr: [], sh: [], tp: S.f.tp.slice(), ty: [], src: [], sf: [], more: ['Missed 2+'] };
         S.qx = '';
-        view.forEach(function (q) { delete S.ans[q.id]; delete S.hint[q.id]; });
-        D.forEach(function (q) { if (S.h[q.id] && S.h[q.id].w >= 2) { delete S.ans[q.id]; delete S.hint[q.id]; } });
+        view.forEach(function (q) { delete S.ans[q.id]; delete S.hint[q.id]; sxIDForget(q.id); });
+        D.forEach(function (q) { if (S.h[q.id] && S.h[q.id].w >= 2) { delete S.ans[q.id]; delete S.hint[q.id]; sxIDForget(q.id); } });
         idx = 0; all();
         $('#sxCard').scrollIntoView({ block: 'start' });
         break;
-      case 'sxReset': closeRound(); sxmDiscardInView(); view.forEach(function (q) { delete S.ans[q.id]; delete S.hint[q.id]; }); all(); break;
+      case 'sxReset': closeRound(); sxmDiscardInView(); view.forEach(function (q) { delete S.ans[q.id]; delete S.hint[q.id]; sxIDForget(q.id); }); all(); break;
       case 'sxFiltToggle':
         try { localStorage.setItem(FILT_KEY, filtersOpen() ? '0' : '1'); } catch (e) {}
         applyFilterToggle();
