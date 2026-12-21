@@ -9,6 +9,14 @@
   var p = new URLSearchParams(location.search);
   var q = p.get('q') || 'function bmsomQCacheSync_', n = +(p.get('n') || 6000), skip = +(p.get('skip') || 0);
   var out = document.getElementById('out');
+  if (p.get('call')) {
+    var t0 = Date.now(), args = JSON.parse(p.get('args') || '[]');
+    window.__bmsomCallServer(p.get('call'), args).then(function (r) {
+      var s = JSON.stringify(r);
+      out.textContent = 'ok in ' + (Date.now() - t0) + ' ms, ' + (s ? s.length : 0) + ' chars\n\n' + (s || '').slice(0, n);
+    }).catch(function (e) { out.textContent = 'error after ' + (Date.now() - t0) + ' ms: ' + e; });
+    return;
+  }
   window.__bmsomCallServer('getBmsomPageBundle', ['']).then(function (res) {
     var html = (res && res.html) || '';
     var hits = [], i = -1;
