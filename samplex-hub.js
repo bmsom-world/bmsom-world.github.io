@@ -41,6 +41,7 @@
     '#sxHub .sxPill{background:var(--lbg);border:1px solid var(--lbd);color:var(--lfg);border-radius:4px;padding:7px 13px;font-weight:700;font-size:13.5px}',
     '#sxHub .sxPill small{font-weight:500;opacity:.8;margin-left:6px;color:var(--mute)}',
     '#sxHub .sxWorkedSteps{padding-inline-start:1.25rem}#sxHub .sxWorkedSteps>li{margin:.6rem 0}#sxHub .sxWorkedMath{max-width:100%;overflow-x:auto;padding:.4rem .3rem;margin:.25rem 0;background:var(--p);border:1px solid var(--line);border-radius:6px}#sxHub .sxWorkedMath math{min-width:max-content;margin:0;font-size:1.04em}#sxHub .sxWorkedMath:focus-visible{outline:2px solid var(--blue);outline-offset:2px}',
+    '#sxHub .sxComparisonItems{display:grid;grid-template-columns:repeat(auto-fit,minmax(min(100%,15rem),1fr));gap:8px}#sxHub .sxComparisonPart{min-width:0;overflow-wrap:anywhere;border:1px solid var(--line);border-radius:6px;padding:8px;margin-bottom:8px}#sxHub .sxComparisonPart h4{margin:0 0 6px}',
     '#sxHub .sxBtn{border:1px solid var(--line);background:var(--p);color:var(--ink);border-radius:4px;padding:8px 13px;font-weight:700;font-size:13px;min-height:38px}',
     '#sxHub .sxBtn:hover{border-color:var(--blue);color:var(--blue)}',
     '#sxHub .sxBtn.s-on{background:var(--lbg);border-color:var(--lbd);color:var(--lfg)}',
@@ -1587,6 +1588,56 @@ function sxIDGrade(ok) {
   var next = $('#sxNext'); if (next && !next.disabled) next.focus({ preventScroll: true });
 }
 
+function comparisonPresentation(verified, q, context) {
+  if(!verified || verified.approved!==true || !context || context.alreadyAuthorized!==true ||
+     context.revisionVerified!==true || !q || q.open || q.ty==='True or False' ||
+     !['QC','VR'].includes(verified.kind) || !verified.semanticsVerified || verified.memberId!==q.id ||
+     !q.raw || typeof q.raw.stem!=='string' || !q.raw.choices ||
+     !Array.isArray(q.letters) || q.letters.length<2 || q.letters.length>10 ||
+     !q.letters.every(l=>typeof q.raw.choices[l]==='string' && q.raw.choices[l].trim()) ||
+     !Array.isArray(verified.spans) || verified.spans.length<3 || verified.spans.length>6)return null;
+  const stem=q.raw.stem, tags=new Set(), out={};let cursor=0;
+  for(const s of verified.spans){
+    if(!s||!['instructions','item1','item2','prompt','format','editorial'].includes(s.role)||tags.has(s.role) ||
+        !Number.isInteger(s.start)||!Number.isInteger(s.end)||s.start<cursor||s.end<=s.start||s.end>stem.length||
+        stem.slice(cursor,s.start).trim())return null;
+    const value=stem.slice(s.start,s.end);
+    if(!value.trim())return null;
+    tags.add(s.role);out[s.role]=value;cursor=s.end;
+  }
+  if(stem.slice(cursor).trim()||(verified.printedInstructions===true ? !tags.has('instructions') : tags.has('instructions'))||!tags.has('item1')||!tags.has('item2'))return null;
+  return out; // no key, options or exam semantics consumed by this renderer
+}
+function comparisonBoxes(parts, neutralFace) {
+  const box=(label,value)=>'<section class="sxComparisonPart" aria-label="'+label+'"><h4>'+label+'</h4><div>'+neutralFace(value,false)+'</div></section>';
+  return (parts.format?'<p class="sxNote">'+neutralFace(parts.format,false)+'</p>':'')+
+    (parts.instructions?box('Instructions',parts.instructions):'')+
+    (parts.editorial?'<p class="sxNote">'+neutralFace(parts.editorial,false)+'</p>':'')+'<div class="sxComparisonItems">'+box('Item 1',parts.item1)+box('Item 2',parts.item2)+'</div>';
+}
+  // Keys are exact runtime revision digests only; values are verified display offsets, not source data.
+  var sxComparisonDigests = new Map([["2b7d1767c22ed106817d3c1fe6095a8814ffc339b438617faa72ae18cc8b608b",{"approved":true,"kind":"QC","semanticsVerified":true,"spans":[{"role":"format","start":0,"end":24},{"role":"prompt","start":25,"end":67},{"role":"item1","start":68,"end":80},{"role":"item2","start":81,"end":96}],"printedInstructions":false}],["24235d1d44ec0b7476239f68f69c2d7f6e74971772209f782ff0e64718b13c4b",{"approved":true,"kind":"VR","printedInstructions":false,"semanticsVerified":true,"spans":[{"role":"editorial","start":0,"end":71},{"role":"format","start":71,"end":74},{"role":"item1","start":74,"end":77},{"role":"item2","start":77,"end":94}]}],["bf84d486e5dce5155cd2dfec0e84315d3190df5b4d5112c3cc1895fae4e24858",{"approved":true,"kind":"VR","printedInstructions":false,"semanticsVerified":true,"spans":[{"role":"editorial","start":0,"end":71},{"role":"format","start":71,"end":74},{"role":"item1","start":74,"end":80},{"role":"item2","start":80,"end":114}]}],["5dda8fed4bd09a3a08ba75b059abe49d83d4972a89d5ecdc9722bf6758037d11",{"approved":true,"kind":"VR","printedInstructions":false,"semanticsVerified":true,"spans":[{"role":"format","start":0,"end":3},{"role":"item1","start":3,"end":9},{"role":"item2","start":9,"end":30}]}],["5d89af0e497f91909e12101a2471b6d5dfd677f71af9e8cc4d9628a6eb6403e6",{"approved":true,"kind":"VR","printedInstructions":false,"semanticsVerified":true,"spans":[{"role":"format","start":0,"end":3},{"role":"item1","start":3,"end":6},{"role":"item2","start":6,"end":27}]}]]);
+  var sxComparisonCache = new WeakMap();
+  function sxComparisonRevision(q,subject) {
+    return JSON.stringify(['BMSOM-SAMPLEX-COMPARISON-v1',subject,q.id,q.raw.sourceId,q.raw.stem,q.letters.map(function(l){return [l,q.raw.choices[l]];}),q.key]);
+  }
+  function sxComparisonActive(q) {
+    if(!sxComparisonDigests.size || !SUBJ || !q || q.open || q.ty==='True or False' || q.ty==='Identification' ||
+       !q.raw || !q.raw.sourceId || !q.raw.choices || !Array.isArray(q.letters) ||
+       !window.isSecureContext || !window.crypto || !window.crypto.subtle || typeof TextEncoder!=='function')return null;
+    if(!/^\s*(?:QUANTITATIVE COMPARISON\b|VARIATION RELATIONSHIP\b|VR\s*:|QC\s*:)/i.test(plain(q.raw.stem)))return null;
+    var rev=sxComparisonRevision(q,SUBJ), record=sxComparisonCache.get(q);
+    if(record && record.rev===rev)return record.layout;
+    record={rev:rev,layout:null};sxComparisonCache.set(q,record);
+    window.crypto.subtle.digest('SHA-256',new TextEncoder().encode(rev)).then(function(hash){
+      if(sxComparisonCache.get(q)!==record)return;
+      var hex=Array.prototype.map.call(new Uint8Array(hash),function(n){return ('0'+n.toString(16)).slice(-2);}).join('');
+      var m=sxComparisonDigests.get(hex);
+      if(!m)return;
+      record.layout=comparisonPresentation(Object.assign({memberId:q.id},m),q,{alreadyAuthorized:true,revisionVerified:true});
+      if(record.layout && view[idx]===q && sxComparisonRevision(q,SUBJ)===rev)renderCard();
+    }).catch(function(){/* Use the unchanged question renderer on unsupported browsers. */});
+    return null;
+  }
   function renderCard() {
     if (S.tab === 'stats') { $('#sxCard').innerHTML = renderStats(); return; }
     if (S.tab === 'trend') { $('#sxCard').innerHTML = renderTrends(); return; }
@@ -1595,7 +1646,7 @@ function sxIDGrade(ok) {
     var q = view[idx], r = q.raw, x = S.ans[q.id], h = S.hint[q.id] || 0;
     S.pos[posKey()] = q.id;
     var mg=sxmActive();if(mg&&mg.rows){sxmRender(el,mg);return;}
-    var caseBox=sxCaseContext(q);
+    var caseBox=sxCaseContext(q), comparison=caseBox?null:sxComparisonActive(q);
     var idOpen=sxIdentification(q), idKey=idOpen?sxIdentificationKey(q):'', idRevealed=idOpen&&!x&&idKey&&sxIDRevealed(q);
     var tf = isGenuineTF(q), mainRatio = r.rationale, worked = sxWorkedFor(q, x);
     if (tf && x) {
@@ -1612,7 +1663,7 @@ function sxIDGrade(ok) {
       (q.sf && q.sf !== 'Source not recorded' && q.sf.toLowerCase() !== String(q.ex || '').toLowerCase() ? '<span class="sxTag s-sf" title="Source file: ' + esc(String(q.raw.sourceTitle || q.sf)) + '">\uD83D\uDCC4 ' + esc(q.sf.length > 38 ? q.sf.slice(0, 36) + '…' : q.sf) + '</span>' : '') +
       (q.hy ? '<span class="sxTag s-hy">★ High-yield</span>' : '') +
       '<button class="sxStar ' + (S.star[q.id] ? 's-on' : '') + '" id="sxStarBtn" aria-pressed="' + !!S.star[q.id] + '">' + (S.star[q.id] ? '★ Starred' : '☆ Star') + '</button></div>' +
-      (caseBox ? sxCaseHeader(caseBox)+'<div class="sxQ"><span class="sxN">' + (idx + 1) + '.</span>' + questionFace(caseBox.prompt,x) + '</div>' : (function(){var m=sxmKnown(q,true), text=m?sxmCase(r.stem,m.directions,m.caseFoldDirections):r.stem, show=m&&text!==String(r.stem||"");return (show?sxmBox("Instructions",m.directions,x)+sxmBox("Shared case",m.sharedCaseText,x):"")+'<div class="sxQ"><span class="sxN">' + (idx + 1) + '.</span>' + questionFace(show?text:printedMatchingStem(r.stem), x) + '</div>';})()) +
+      (comparison ? comparisonBoxes(comparison,questionFace)+'<div class="sxQ"><span class="sxN">'+(idx+1)+'.</span>'+(comparison.prompt?questionFace(comparison.prompt,x):'<span class="sxSrOnly">Compare the displayed items.</span>')+'</div>' : caseBox ? sxCaseHeader(caseBox)+'<div class="sxQ"><span class="sxN">' + (idx + 1) + '.</span>' + questionFace(caseBox.prompt,x) + '</div>' : (function(){var m=sxmKnown(q,true), text=m?sxmCase(r.stem,m.directions,m.caseFoldDirections):r.stem, show=m&&text!==String(r.stem||"");return (show?sxmBox("Instructions",m.directions,x)+sxmBox("Shared case",m.sharedCaseText,x):"")+'<div class="sxQ"><span class="sxN">' + (idx + 1) + '.</span>' + questionFace(show?text:printedMatchingStem(r.stem), x) + '</div>';})()) +
       (q.fig.length ? '<div class="sxFig">' + q.fig.map(function (f) { return img(f, 'Question figure'); }).join('') + '</div>' : '');
     if (q.open) {
       if (!x && idOpen) {
