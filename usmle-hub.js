@@ -598,7 +598,7 @@
         rationaleImages: list(r.Rationale_Images),
         discipline: String(r.Discipline || '').trim() || 'USMLE',
         lessonLabel: sys || topic, topic: topic, subtopic: sys && topic !== sys ? topic : '',
-        assessmentLabel: tidyName(r.Source_File) || 'USMLE SBR', sourceTitle: tidyName(r.Source_File), questionType: 'MULTIPLE_CHOICE'
+        assessmentLabel: tidyName(r.Source_File) || 'USMLE SBR', sourceTitle: tidyName(r.Source_File), studyStatus: String(r.Status || '').trim().toUpperCase(), hasSourceRationale: !!String(r.Rationale || '').trim(), questionType: 'MULTIPLE_CHOICE'
       };
     }
     function keep(r) { var st = String(r.Status || '').trim().toUpperCase(); return r.Question_ID && String(r.Question || '').trim() && st !== 'HIDDEN' && st !== 'DRAFT'; }
@@ -1171,10 +1171,12 @@
     [['usMistakes', 'mistakes'], ['usUnfinished', 'unfinished'], ['usDues', 'dues']].forEach(function (b) {
       var el = $('#' + b[0]); if (el) el.classList.toggle('s-on', S.mode === b[1]);
     });
+    var showAll = $('#usShowAll'); if (showAll) showAll.hidden = !usViewLimited();
+    var sa = $('#usStudyAll'); if (sa) sa.hidden = !/^study/.test(S.mode);
     var du = $('#usDues'); if (du) du.textContent = '📆 Dues (' + dueCount() + ')';
     if (S.mode) $('#usScore').innerHTML += '<small>' + MODE_NAME[S.mode] + ' · <button type="button" id="usExitMode" style="background:none;border:0;padding:0;color:inherit;text-decoration:underline;cursor:pointer;font:inherit">show all</button></small>';
   }
-  var MODE_NAME = { mistakes: 'Mistakes only', unfinished: 'Unfinished only', dues: 'Dues' };
+  var MODE_NAME = { studyCoverage: 'Study next: coverage', studyReview: 'Study next: review misses', mistakes: 'Mistakes only', unfinished: 'Unfinished only', dues: 'Dues' };
   /* Spaced review: a question answered wrong is due again a day later; one
      answered right waits 2, 4, 8, 16, then 32 days as correct answers add up. */
   function isDue(h) {
@@ -1206,6 +1208,60 @@
     if (m !== 'unfinished') Object.keys(ids).forEach(function (id) { delete S.ans[id]; delete S.hint[id]; });
     S.mode = m; S.modeIds = ids; idx = 0; all();
     $('#usCard').scrollIntoView({ block: 'start' });
+  }
+  function usViewLimited() { return !!(activeFilterCount() || S.mode || S.tab === 'case' || S.tab === 'stats' || S.tab === 'trend'); }
+  function usShowAllQuestions() {
+    clearTimeout(qxT);
+    qxT = 0;
+    S.f = blankState().f;
+    S.qx = '';
+    S.mode = '';
+    S.modeIds = null;
+    S.tab = 'year';
+    all();
+    var status = $('#usStudyStatus'), card = $('#usCard');
+    if (status) status.textContent = loading && !D.length ? 'Filters cleared. The bank is still loading.' : 'Showing all ' + view.length.toLocaleString() + ' available questions. Answer history is unchanged.';
+    if (card) { card.setAttribute('tabindex', '-1'); card.focus(); }
+  }
+  function usStudyEligible(q) {
+    if (!q || q.open || !q.raw || !q.id || q.letters.length < 2) return false;
+    var r = q.raw;
+    return /^(READY|VERIFIED)$/.test(r.studyStatus || '') &&
+      /^[A-J]$/.test(String(r.correctAnswer || '')) && q.letters.indexOf(r.correctAnswer) >= 0 &&
+      !!String(r.sourceTitle || '').trim() && r.hasSourceRationale === true;
+  }
+  function usStudyPlan(items, ans, hist) {
+    var coverage = [], retest = [];
+    items.forEach(function (q) {
+      if (!usStudyEligible(q)) return;
+      var a = ans[q.id], h = hist[q.id];
+      if (!a && !(h && h.n)) coverage.push(q.id);
+      else if (a ? a.ok === false : (h && h.n && (h.l === 0 || h.l === false))) retest.push(q.id);
+    });
+    if (coverage.length) return { mode: 'studyCoverage', ids: coverage };
+    if (retest.length) return { mode: 'studyReview', ids: retest };
+    return { mode: '', ids: [] };
+  }
+  function usStudyNext() {
+    var keep = S.mode, tab = S.tab, candidates;
+    try {
+      S.mode = '';
+      if (tab === 'stats' || tab === 'trend') S.tab = 'year';
+      candidates = D.filter(function (q) { return pass(q); });
+    } finally { S.mode = keep; S.tab = tab; }
+    var plan = usStudyPlan(candidates, S.ans, S.h);
+    var status = $('#usStudyStatus');
+    if (!plan.ids.length) {
+      status.textContent = loading ? 'The question bank is still loading.' : 'No eligible unseen questions or recorded misses match this view. If the view is limited, use Show all questions, or browse the question bank.';
+      return;
+    }
+    var ids = Object.create(null);
+    plan.ids.forEach(function (id) { ids[id] = 1; });
+    if (tab === 'stats' || tab === 'trend') S.tab = 'year';
+    S.mode = plan.mode; S.modeIds = ids; idx = 0; gridPage = -1; all();
+    status.textContent = plan.ids.length + (plan.mode === 'studyCoverage' ? ' unseen eligible questions' : ' recorded misses to review. Existing answers stay visible');
+    var card = $('#usCard');
+    if (card) { card.setAttribute('tabindex', '-1'); card.focus(); }
   }
   function exitMode() { S.mode = ''; S.modeIds = null; all(); }
   function newRound() {
@@ -1266,7 +1322,7 @@
     if (S.tab === 'stats') { $('#usCard').innerHTML = renderStats(); return; }
     if (S.tab === 'trend') { $('#usCard').innerHTML = renderTrends(); return; }
     var el = $('#usCard');
-    if (!view.length) { el.innerHTML = '<div class="usEmpty">' + (activeFilterCount() ? 'No questions match these filters. Use “Clear filters” above to see them again.' : 'No questions match this view.') + '</div>'; return; }
+    if (!view.length) { el.innerHTML = '<div class="usEmpty">' + (usViewLimited() ? 'No questions match this view. Use “Show all questions” above to go back without resetting progress.' : loading ? 'Loading questions…' : 'No questions loaded yet.') + '</div>'; return; }
     var q = view[idx], r = q.raw, x = S.ans[q.id], h = S.hint[q.id] || 0;
     S.pos[posKey()] = q.id;
     var out = q.open ? '' : eliminated(q);
@@ -1411,6 +1467,7 @@
     sec.id = 'usHub';
     sec.innerHTML =
       '<div class="usHead"><div class="usHL"><div class="usTitle" role="heading" aria-level="2">Samplex Hub · ' + esc(subjectName()) + '</div><p id="usSub">Loading…</p>' + subjectSwitcher() + '</div><div class="usBand">' + esc(SUBJ) + '</div></div>' +
+      "<nav class=\"usBtns\" aria-label=\"USMLE study workspace\"><a class=\"usBtn\" href=\"#usStudy\">Study next</a><button type=\"button\" class=\"usBtn\" id=\"usShowAll\" hidden>Show all questions</button><a class=\"usBtn\" href=\"#usCard\">Question bank</a><a class=\"usBtn\" href=\"#usResources\">Resources</a></nav><section id=\"usStudy\" aria-labelledby=\"usStudyLabel\"><h3 id=\"usStudyLabel\">Study next</h3><p>Start with questions you have not seen, then review misses saved on this browser. This does not reset answers.</p><div class=\"usBtns\"><button type=\"button\" class=\"usBtn\" id=\"usStudyNext\">Find questions</button><button type=\"button\" class=\"usBtn\" id=\"usStudyAll\" hidden>Exit Study Next</button></div><p id=\"usStudyStatus\" role=\"status\" aria-live=\"polite\"></p></section><section id=\"usResources\" aria-labelledby=\"usResourcesLabel\"><h3 id=\"usResourcesLabel\">Resources and private study tools</h3><ul><li><a href=\"https://www.usmle.org/exam-resources/step-1-materials/step-1-content-outline-and-specifications\">Official Step 1 exam content</a></li><li><a href=\"https://www.usmle.org/exam-resources/step-1-materials/step-1-sample-test-questions\">Official Step 1 sample questions and test experience</a></li></ul><p><strong>Private references and flashcards:</strong> Not connected here. Review personal Anki decks in Anki on your device; this page does not read or upload decks.</p><p><strong>Readiness:</strong> Log official practice/self-assessment results separately in a private record. This bank’s score reflects practice here, not readiness or a predicted result.</p></section>" +
       '<div class="usBar"><div class="usPill" id="usScore">0 / 0 correct</div><div class="usBtns">' +
       '<button class="usBtn" id="usNewRound" title="Clear the answers in this view and start a fresh shuffled round">🆕 New round</button>' +
       '<button class="usBtn" id="usMistakes" title="Only questions whose latest attempt was wrong, here or in a lesson samplex">❌ Mistakes only</button>' +
@@ -1629,6 +1686,9 @@
       case 'usMistakes': startMode('mistakes'); break;
       case 'usUnfinished': startMode('unfinished'); break;
       case 'usDues': startMode('dues'); break;
+      case 'usShowAll': usShowAllQuestions(); break;
+      case 'usStudyNext': usStudyNext(); break;
+      case 'usStudyAll': exitMode(); $('#usStudyStatus').textContent = 'Showing all questions in this view.'; $('#usStudyNext').focus(); break;
       case 'usExitMode': exitMode(); break;
       case '__none__': break;
       case 'usDrill':
@@ -1678,6 +1738,7 @@
   document.addEventListener('keydown', function (e) {
     if (!mounted || !view.length || e.metaKey || e.ctrlKey || e.altKey) return;
     var tg = e.target && e.target.tagName;
+    if (e.target && e.target.closest && e.target.closest('#usStudy, #usResources, nav[aria-label="USMLE study workspace"]')) return;
     if (e.target && e.target.id === 'usIdIn' && e.key === 'Enter') { answerTyped(false); e.preventDefault(); return; }
     if (/INPUT|TEXTAREA|SELECT/.test(tg) || (e.target && e.target.isContentEditable)) return;
     if (!mounted.sec.offsetParent) return;
