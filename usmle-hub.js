@@ -43,7 +43,7 @@
     '#usHub .usPill{background:var(--lbg);border:1px solid var(--lbd);color:var(--lfg);border-radius:4px;padding:7px 13px;font-weight:700;font-size:13.5px}',
     '#usHub .usPill small{font-weight:500;opacity:.8;margin-left:6px;color:var(--mute)}',
     '#usHub .usWorkspaceNav{display:flex;flex-wrap:wrap;gap:6px;margin:8px 0 10px}#usHub .usWorkspaceNav a.usBtn{box-sizing:border-box;display:inline-flex;align-items:center;text-decoration:none}',
-    '#usHub #usBankSwitch{display:flex;flex-wrap:wrap;gap:8px;margin:0 0 12px}#usHub #usBankSwitch button[aria-pressed=true]{border-color:var(--acc,#8ab4ff);font-weight:700}#usHub #usNbmePanel{margin-top:8px;scroll-margin-top:14px}#usHub #usNbmePanel a.usBtn{display:inline-flex;align-items:center;text-decoration:none}#usHub #usNbmePanel[hidden],#usHub #usUworldPanel[hidden],#usHub #usMockPanel[hidden],#usHub #usRecallPanel[hidden]{display:none!important}',
+    '#usHub #usBankSwitch{display:flex;flex-wrap:wrap;gap:8px;margin:0 0 12px}#usHub #usBankSwitch button[aria-pressed=true]{border-color:var(--acc,#8ab4ff);font-weight:700}#usHub #usUworldPanel[hidden],#usHub #usMockPanel[hidden],#usHub #usRecallPanel[hidden]{display:none!important}',
     '#usHub #usStudy,#usHub #usResourcePanel{scroll-margin-top:14px;margin-top:14px}#usHub #usResourceSummary{cursor:pointer;padding:10px 0;font-weight:700}',
     '#usHub #usResources a{color:var(--ink);text-decoration:underline;text-underline-offset:2px}#usHub #usResourceSummary:focus-visible{outline:2px solid var(--blue);outline-offset:2px}',
     '#usHub .usStudyCard{border:1px solid var(--line);border-radius:6px;padding:12px;margin:8px 0;overflow-wrap:anywhere}',
@@ -1624,7 +1624,7 @@
     return (hit && hit.name) || SUBJ;
   }
   function selectUsBank(bank) {
-    ['Uworld', 'Nbme', 'Mock', 'Recall'].forEach(function (name) {
+    ['Uworld', 'Mock', 'Recall'].forEach(function (name) {
       var panel = $('#us' + name + 'Panel'), button = $('#usSelect' + name);
       var selected = bank === name;
       if (panel) panel.hidden = !selected;
@@ -1635,8 +1635,7 @@
     var sec = document.createElement('section');
     sec.id = 'usHub';
     sec.innerHTML =
-      '<nav id="usBankSwitch" aria-label="USMLE banks"><button type="button" class="usBtn" id="usSelectUworld" aria-controls="usUworldPanel" aria-pressed="true">UWorld question bank</button><button type="button" class="usBtn" id="usSelectNbme" aria-controls="usNbmePanel" aria-pressed="false">NBME Hub</button><button type="button" class="usBtn" id="usSelectMock" aria-controls="usMockPanel" aria-pressed="false">NBMSOM</button><button type="button" class="usBtn" id="usSelectRecall" aria-controls="usRecallPanel" aria-pressed="false">Active Recall</button></nav>' +
-      '<section id="usNbmePanel" aria-labelledby="usNbmeTitle" hidden><h3 id="usNbmeTitle">NBME Samplex Hub</h3><p>Use the separate quiz for officially released practice questions. Its progress stays on this browser.</p><div id="usNbmeQuizMount" data-practice-bank="nbme-practice"></div><details><summary>Official practice links</summary><p><a class="usBtn" href="https://www.nbme.org/examinees/self-assessments/comprehensive-basic-science-self-assessment/">NBME Step 1 self-assessments</a></p><p><a class="usBtn" href="https://www.usmle.org/exam-resources/step-1-materials/step-1-sample-test-questions">Official USMLE Step 1 sample questions (Free 120)</a></p><p>Numbered self-assessment forms are not provided here.</p></details></section>' +
+      '<nav id="usBankSwitch" aria-label="USMLE banks"><button type="button" class="usBtn" id="usSelectUworld" aria-controls="usUworldPanel" aria-pressed="true">UWorld question bank</button><button type="button" class="usBtn" id="usSelectMock" aria-controls="usMockPanel" aria-pressed="false">NBMSOM</button><button type="button" class="usBtn" id="usSelectRecall" aria-controls="usRecallPanel" aria-pressed="false">Active Recall</button></nav>' +
       '<section id="usMockPanel" aria-labelledby="usMockTitle" hidden><h3 id="usMockTitle">NBMSOM Samplex Hub</h3><p>Unofficial NBME-style mock practice, separate from official samples and UWorld.</p><div id="usMockQuizMount" data-practice-bank="mock-practice"></div></section>' +
       '<section id="usRecallPanel" aria-labelledby="usRecallTitle" hidden><h3 id="usRecallTitle">USMLE Active Recall</h3><p>Try these original prompts before revealing the answer. This section is separate from the UWorld bank and official assessments.</p></section>' +
       '<div id="usUworldPanel"><div class="usHead"><div class="usHL"><div class="usTitle" role="heading" aria-level="2">UWorld · USMLE SBR</div><p id="usSub">Loading…</p>' + subjectSwitcher() + '</div><div class="usBand">' + esc(SUBJ) + '</div></div>' +
@@ -1845,10 +1844,10 @@
     var t = e.target.closest && e.target.closest('#usHub button');
     if (!t) return;
     // Switching banks only changes which panel is visible; it never touches attempts or filters.
-    if (/^usSelect(?:Uworld|Nbme|Mock|Recall)$/.test(t.id)) {
+    if (/^usSelect(?:Uworld|Mock|Recall)$/.test(t.id)) {
       selectUsBank(t.id.slice('usSelect'.length)); return;
     }
-    if (t.closest('#usNbmePanel, #usMockPanel, #usRecallPanel')) return;
+    if (t.closest('#usMockPanel, #usRecallPanel')) return;
     restoreUsmleView = false;
     var viewNotice = $('#usViewNotice'); if (viewNotice) viewNotice.hidden = true;
     if (t.classList.contains('usTab')) { S.tab = t.dataset.tab; all(); return; }
