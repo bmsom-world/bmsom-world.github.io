@@ -391,9 +391,10 @@
      1st-shifting lessons under 2nd shifting. The exam's shift is only the
      fallback for a question no catalog lesson claims. */
   function ordShift(n) { n = parseInt(n, 10); return n === 1 ? '1st shifting' : n === 2 ? '2nd shifting' : n === 3 ? '3rd shifting' : n > 3 ? n + 'th shifting' : ''; }
-  function shiftOf(q) {
-    var id = lessonIdOf(q);
-    var byLesson = id && LESSH[id] ? ordShift(LESSH[id]) : '';
+  function shiftOf(q, subj) {
+    subj = subj || SUBJ;
+    var id = lessonIdOf(q, subj), shifts = LESSH[subj] || {};
+    var byLesson = id && shifts[id] ? ordShift(shifts[id]) : '';
     return byLesson || ordShift(q.shifting) || 'Other';
   }
 
@@ -529,7 +530,7 @@
     if(pending.length)result.push(fallback(pending.join('\n')));
     return result.join('');
   }
-  function prep(raw, i) {
+  function prep(raw, i, subj) {
     var q = raw;
     var letters = ['A', 'B', 'C', 'D', 'E', 'F', 'G', 'H', 'I', 'J'].filter(function (l) { return q.choices && String(q.choices[l] || '').trim(); });
     var ty = typeOf(q);
@@ -554,7 +555,7 @@
     if (q.imageFileId) figure.unshift(q.imageFileId);
     return {
       id: String(q.id), raw: q, o: i, ty: ty, open: open, letters: letters, key: key,
-      yr: yearOf(q), sh: shiftOf(q), tp: lessonName(q),
+      yr: yearOf(q), sh: shiftOf(q, subj), tp: lessonName(q, subj),
       src: SRC[String(q.questionBankCategory || '').toUpperCase()] || 'Other',
       sf: sourceFile(q.sourceTitle || q.sourceFile || q.sourceId),
       exRaw: String(q.assessmentLabel || q.examPeriod || q.examType || '').trim(),
@@ -627,8 +628,9 @@
   function alKey(v) { return String(v || '').toLowerCase().replace(/[^a-z0-9]+/g, ' ').trim(); }
   function seedLessons(subj) {
     if (lesLoaded[subj]) return Promise.resolve();
-    var run = bridge();
-    if (!run) { lesLoaded[subj] = 1; return Promise.resolve(); }
+    var run = window.google && window.google.script && window.google.script.run;
+    if (!run) return Promise.resolve();
+    LES[subj] = LES[subj] || {}; LESSH[subj] = LESSH[subj] || {}; LESAL[subj] = LESAL[subj] || {};
     return new Promise(function (resolve) {
       var done = false;
       var fin = function () { if (!done) { done = true; lesLoaded[subj] = 1; resolve(); } };
@@ -637,9 +639,9 @@
         run.withSuccessHandler(function (rows) {
           (rows || []).forEach(function (l) {
             var id = String(l && l.id || '').trim(), lb = String(l && l.label || '').trim();
-            if (id && lb) LES[id] = lb;
-            if (id && l.shifting) LESSH[id] = l.shifting;
-            if (id) [lb].concat(l.aliases || []).forEach(function (a) { var k = alKey(a); if (k && !LESAL[k]) LESAL[k] = id; });
+            if (id && lb) LES[subj][id] = lb;
+            if (id && l.shifting) LESSH[subj][id] = l.shifting;
+            if (id) [lb].concat(l.aliases || []).forEach(function (a) { var k = alKey(a); if (k && !LESAL[subj][k]) LESAL[subj][k] = id; });
           });
           fin();
         }).withFailureHandler(fin).getSubjectLessons(subj, token());
@@ -648,29 +650,36 @@
   }
   /* The catalog lesson a question belongs to: its lessonId, or else a catalog
      lesson whose name or alias matches its lesson label, topic or lecture. */
-  function lessonIdOf(q) {
+  function lessonIdOf(q, subj) {
+    subj = subj || SUBJ; var names = LES[subj] || {}, aliases = LESAL[subj] || {};
     var id = String(q && q.lessonId || '').trim();
-    if (id && LES[id]) return id;
+    if (id && names[id]) return id;
     var c = [q && q.lessonLabel, q && q.topic, q && q.lectureLabel];
-    for (var i = 0; i < c.length; i++) { var k = alKey(c[i]); if (k && LESAL[k]) return LESAL[k]; }
+    for (var i = 0; i < c.length; i++) { var k = alKey(c[i]); if (k && aliases[k]) return aliases[k]; }
     return '';
   }
-  function lessonName(q) {
-    var id = lessonIdOf(q);
-    if (id) return LES[id];
+  function lessonName(q, subj) {
+    subj = subj || SUBJ;
+    var id = lessonIdOf(q, subj);
+    if (id) return (LES[subj] || {})[id];
     var lb = String(q && q.lessonLabel || '').trim();
     if (lb) return lb;
     return String(q && (q.topic || q.lectureLabel) || '').trim() || 'Unsorted';
   }
 
-  function loadSubject(subj, onProgress, onPartial) {
-    return openDb().then(function (db) {
+  function loadSubject(subj, onProgress, onPartial, isCurrent) {
+    var manifest = year3Subject(subj) && typeof window.__bmsomCallServer === 'function' ?
+      Promise.race([window.__bmsomCallServer('getQuestionCacheManifest', [subj]), new Promise(function (_, reject) { setTimeout(function () { reject(new Error('Question bank check timed out')); }, 15000); })]) : Promise.resolve(null);
+    return manifest.then(function (man) {
+      if (year3Subject(subj) && (!man || !man.file || !man.blocks || man.count === 0)) { var empty=[]; empty.complete=true; return empty; }
+      return openDb().then(function (db) {
       try { if (typeof window.bmsomQCacheSync_ === 'function') window.bmsomQCacheSync_(subj); } catch (e) {}
       var last = -1, same = 0, t0 = Date.now(), partialAt = 0;
       var ready = typeof window.bmsomQCacheReadyFile_ === 'function' ? window.bmsomQCacheReadyFile_ : null;
       return seedLessons(subj).then(function () {
       return new Promise(function (resolve) {
         (function poll() {
+          if (isCurrent && !isCurrent()) { db.close(); resolve([]); return; }
           Promise.all([countFor(db, subj), ready ? Promise.resolve(ready(subj)).catch(function () { return ''; }) : Promise.resolve(null)]).then(function (got) {
             var n = got[0], done = got[1];
             onProgress(n);
@@ -679,7 +688,7 @@
             var waited = Date.now() - t0;
             var settled = ready ? (!!done && n > 0 && same >= 1) : (n > 0 && same >= 5);
             if (settled || waited > 300000 || (!n && waited > 120000)) {
-              readAll(db, subj).then(function (rows) { rows.complete = settled; resolve(rows); });
+              readAll(db, subj).then(function (rows) { db.close(); rows.complete = settled; resolve(rows); });
               return;
             }
             /* On a first visit the bank arrives in blocks over a minute or
@@ -696,6 +705,7 @@
       });
       });
     });
+    });
   }
 
   /* ---------- state ---------- */
@@ -711,10 +721,11 @@
       if (s) { S = Object.assign(S, s); S.f = Object.assign(blankState().f, s.f || {}); }
     } catch (e) {}
   }
-  var saveT = 0;
+  var saveT = {};
   function save() {
-    clearTimeout(saveT);
-    saveT = setTimeout(function () { try { localStorage.setItem(STORE_KEY + SUBJ, JSON.stringify(S)); } catch (e) {} }, 250);
+    var code = SUBJ, state = S;
+    clearTimeout(saveT[code]);
+    saveT[code] = setTimeout(function () { try { localStorage.setItem(STORE_KEY + code, JSON.stringify(state)); } catch (e) {} delete saveT[code]; }, 250);
   }
 
   /* ---------- shared answer history ----------
@@ -1865,20 +1876,23 @@ function comparisonBoxes(parts, neutralFace) {
   /* ---------- page shell ---------- */
   var PREPPED = {};
   /* Every Year 2 subject the site knows about, for the hub's subject switcher. */
-  function subjectList() {
+  function year3Subject(code) { return (window.bmsomYear3Subjects || []).find(function (x) { return x.code === code; }); }
+  function subjectList(year3) {
+    if (year3 === undefined) year3 = !!year3Subject(SUBJ);
+    if (year3) return (window.bmsomYear3Subjects || []).slice();
     var out = [], seen = {};
     try {
       var b = window.bootstrapData && window.bootstrapData.subjects;
       if (b && b.length) b.forEach(function (x) {
         var c = String(x.code || '').trim();
-        if (c && !seen[c]) { seen[c] = 1; out.push({ code: c, name: String(x.displayName || c) }); }
+        if (c && !year3Subject(c) && !seen[c]) { seen[c] = 1; out.push({ code: c, name: String(x.displayName || c) }); }
       });
     } catch (e) {}
     if (!out.length) {
       var grid = document.getElementById('homeSubjectGrid');
       if (grid) Array.prototype.forEach.call(grid.querySelectorAll('.studySubjectCard[data-subject]'), function (t) {
         var c = String(t.getAttribute('data-subject') || '').trim();
-        if (c && !seen[c]) { seen[c] = 1; out.push({ code: c, name: (t.textContent || c).trim() }); }
+        if (c && !year3Subject(c) && !seen[c]) { seen[c] = 1; out.push({ code: c, name: (t.textContent || c).trim() }); }
       });
     }
     return out;
@@ -1899,7 +1913,7 @@ function comparisonBoxes(parts, neutralFace) {
       var t = $('#topicListTitle');
       if (t && t.textContent.trim()) return t.textContent.trim();
     }
-    var hit = subjectList().filter(function (x) { return x.code === SUBJ; })[0];
+    var hit = year3Subject(SUBJ) || subjectList().filter(function (x) { return x.code === SUBJ; })[0];
     return (hit && hit.name) || SUBJ;
   }
   function shell() {
@@ -1935,25 +1949,32 @@ function comparisonBoxes(parts, neutralFace) {
     fillHub(SUBJ);
   }
   /* Load a subject's pack and render it into the mounted hub. */
+  var loadGeneration = 0;
   function fillHub(subj) {
+    var generation = ++loadGeneration, mount = mounted;
+    var current = function () { return generation === loadGeneration && mounted === mount && mount && mount.subj === subj; };
     loading = true;
     /* Let the lesson list paint first; the hub fills itself in a moment. */
     var idle = window.requestIdleCallback || function (f) { return setTimeout(f, 60); };
     new Promise(function (go) { idle(function () { go(); }, { timeout: 600 }); }).then(function () {
+      if (!current()) return [];
       if (PREPPED[subj]) return PREPPED[subj];
       var partialN = 0;
       return loadSubject(subj, function (n) {
+        if (!current()) return;
         var l = $('#sxLoad'); if (l) l.textContent = n ? 'Downloading the question bank… ' + n.toLocaleString() + ' so far. Questions appear as soon as the first part arrives.' : 'Loading questions…';
         else if (partialN && mounted && mounted.subj === subj) { var sb = $('#sxSub'); if (sb && !/still downloading/.test(sb.textContent)) sb.textContent += ' · still downloading, more questions will appear'; }
       }, function (rows) {
-        var p = rows.filter(isSamplex).map(prep);
-        if (!p.length || !mounted || mounted.subj !== subj) return;
+        var p = rows.filter(isSamplex).map(function (q,i) { return prep(q,i,subj); });
+        if (!p.length || !current()) return;
         partialN = p.length; show(subj, p, true);
-      }).then(function (rows) { var p = rows.filter(isSamplex).map(prep); if (p.length && rows.complete !== false) PREPPED[subj] = p; return p; });
+      }, current).then(function (rows) { var p = rows.filter(isSamplex).map(function (q,i) { return prep(q,i,subj); }); if (p.length && rows.complete !== false) PREPPED[subj] = p; return p; });
     }).then(function (prepped) {
+      if (!current()) return;
       loading = false;
       show(subj, prepped, false);
     }).catch(function () {
+      if (!current()) return;
       loading = false;
       var f = $('#sxFilters'); if (f) { f.hidden = false; f.innerHTML = '<div class="sxEmpty">Could not load the questions. Reload the page, then try again.<br><button class="sxBtn" id="sxRetry">Try again</button></div>'; }
     });
@@ -1983,7 +2004,7 @@ function comparisonBoxes(parts, neutralFace) {
       $('#sxSub').textContent = D.length ? (D.length.toLocaleString() + ' questions · ' + TPO.length + ' lessons · ' + EXO.length + ' assessments' + (yrs.length ? ' · Batches ' + yearRank(yrs[yrs.length - 1]) + '–' + yearRank(yrs[0]) : '') + (partial ? ' · still downloading, more questions will appear' : '')) : 'No questions loaded yet.';
       if (!D.length) {
         $('#sxFilters').hidden = false;
-        $('#sxFilters').innerHTML = '<div class="sxEmpty">No questions have reached this device yet. The first time you open a subject, its question bank can take a minute to download.<br><button class="sxBtn" id="sxRetry">Try again</button></div>';
+        $('#sxFilters').innerHTML = '<div class="sxEmpty">' + (year3Subject(subj) ? 'No published Samplex questions were returned for this Year 3 subject. Check again after its question bank is published.' : 'No questions have reached this device yet. The first time you open a subject, its question bank can take a minute to download.') + '<br><button class="sxBtn" id="sxRetry">Try again</button></div>';
         return;
       }
       all();
@@ -1995,6 +2016,8 @@ function comparisonBoxes(parts, neutralFace) {
   function switchSubject(code) {
     code = String(code || '').trim();
     if (!code || !mounted || code === SUBJ) return;
+    if (year3Subject(SUBJ)) { if (year3Subject(code) && window.bmsomOpenYear3Subject) window.bmsomOpenYear3Subject(code); return; }
+    if (year3Subject(code)) return;
     pinned = code;
     pinnedPage = String(window.currentTopicSubject || '').trim();
     if (mounted && mounted.home) { try { localStorage.setItem('bmsom-samplex-hub-home', code); } catch (e) {} }
@@ -2015,6 +2038,7 @@ function comparisonBoxes(parts, neutralFace) {
 
   function closeHub(silent) {
     if (!mounted) return;
+    ++loadGeneration; loading = false;
     if (mounted.sec && mounted.sec.parentNode) mounted.sec.remove();
     if (homeMounted === mounted) homeMounted = null;
     mounted = null; D = []; view = [];
@@ -2069,7 +2093,7 @@ function comparisonBoxes(parts, neutralFace) {
     if (legacy) legacy.remove();
     if (homeMounted && homeMounted.sec.isConnected) return;
     if (mounted) return;               /* a subject page owns the hub instead */
-    var list = subjectList();
+    var list = subjectList(false);
     if (!list.length) return;
     var want = '';
     try { want = localStorage.getItem('bmsom-samplex-hub-home') || ''; } catch (e) {}
