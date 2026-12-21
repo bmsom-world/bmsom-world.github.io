@@ -30,6 +30,7 @@
     '#usHub .usFiltBar{display:flex;align-items:center;gap:8px;margin:0 0 6px}',
     '#usHub .usFiltT b{margin-left:6px;font-weight:700;color:var(--lfg)}',
     '#usHub .usEmpty .usBtn{margin-top:12px}',
+    '#usHub .usGpage{display:flex;align-items:center;justify-content:center;gap:10px;margin-top:8px;font-size:12.5px;font-weight:700;color:var(--mute)}#usHub .usGpage:empty{display:none}#usHub .usGpage .usBtn{min-height:32px;padding:4px 12px}#usHub .usGpage .usBtn:disabled{opacity:.35;cursor:default}',
     '@media (hover:none) and (pointer:coarse){#usHub .usLegend .usKeys{display:none}}',
     '#usHub button:focus-visible,#usHub input:focus-visible,#usHub select:focus-visible{outline:2px solid var(--blue);outline-offset:2px}',
     '#usHub .usHead{display:grid;grid-template-columns:minmax(0,1fr) auto;border:1px solid var(--line);background:var(--p);border-radius:6px;overflow:hidden}',
@@ -455,11 +456,34 @@
   }
 
   /* ---------- data: the site's per-browser question cache ---------- */
+  /* The page's own cache code opens this database at version 1 and creates
+     its 'q' and 'meta' stores in onupgradeneeded. Opening it here without a
+     version made an empty version-1 database on a first visit, so the page's
+     open never upgraded, its downloads had nowhere to go, and the hub waited
+     on an empty cache. Open it exactly as the page does, and rebuild a
+     database that was left without its stores. */
   function openDb() {
-    return new Promise(function (res, rej) {
-      var r = indexedDB.open(DB_NAME);
-      r.onsuccess = function () { res(r.result); };
-      r.onerror = function () { rej(r.error); };
+    function open(ver) {
+      return new Promise(function (res, rej) {
+        var r = ver ? indexedDB.open(DB_NAME, ver) : indexedDB.open(DB_NAME);
+        r.onupgradeneeded = function () {
+          var db = r.result;
+          if (!db.objectStoreNames.contains('q')) db.createObjectStore('q');
+          if (!db.objectStoreNames.contains('meta')) db.createObjectStore('meta');
+        };
+        r.onsuccess = function () { res(r.result); };
+        r.onerror = function () { rej(r.error); };
+      });
+    }
+    return open(1).catch(function () { return open(0); }).then(function (db) {
+      if (db.objectStoreNames.contains('q') && db.objectStoreNames.contains('meta')) return db;
+      db.close();
+      return new Promise(function (res, rej) {
+        var d = indexedDB.deleteDatabase(DB_NAME);
+        d.onsuccess = function () { res(); };
+        d.onerror = function () { rej(d.error); };
+        d.onblocked = function () { rej(new Error('reload')); };
+      }).then(function () { return open(1); });
     });
   }
   function range(subj) { return IDBKeyRange.bound(subj + '|', subj + '|￿'); }
@@ -582,16 +606,19 @@
     return openDb().then(function (db) {
       try { if (typeof window.bmsomQCacheSync_ === 'function') window.bmsomQCacheSync_(subj); } catch (e) {}
       var last = -1, same = 0, t0 = Date.now();
+      var ready = typeof window.bmsomQCacheReadyFile_ === 'function' ? window.bmsomQCacheReadyFile_ : null;
       return seedLessons(subj).then(function () {
       return new Promise(function (resolve) {
         (function poll() {
-          countFor(db, subj).then(function (n) {
+          Promise.all([countFor(db, subj), ready ? Promise.resolve(ready(subj)).catch(function () { return ''; }) : Promise.resolve(null)]).then(function (got) {
+            var n = got[0], done = got[1];
             onProgress(n);
             same = n === last ? same + 1 : 0;
             last = n;
             var waited = Date.now() - t0;
-            if ((n > 0 && same >= 2 && waited > 2500) || waited > 90000) {
-              readAll(db, subj).then(resolve);
+            var settled = ready ? (!!done && n > 0 && same >= 1) : (n > 0 && same >= 5);
+            if (settled || waited > 300000 || (!n && waited > 120000)) {
+              readAll(db, subj).then(function (rows) { rows.complete = settled; resolve(rows); });
             } else setTimeout(poll, 1200);
           });
         })();
@@ -1162,15 +1189,23 @@
     var keep = el.innerHTML; el.innerHTML = '<small>' + esc(msg) + '</small>';
     setTimeout(function () { scoreView(); }, 2600);
   }
+  var GRID_PAGE = 200, gridPage = -1;
   function renderGrid() {
     var hide = S.tab === 'stats' || S.tab === 'trend';
     var box = $('#usHub .usGridBox'); if (box) box.style.display = hide ? 'none' : '';
     if (hide) return;
     var g = $('#usGrid');
-    g.innerHTML = view.map(function (q, i) {
-      var x = S.ans[q.id];
+    var pages = Math.max(1, Math.ceil(view.length / GRID_PAGE));
+    if (gridPage < 0 || gridPage >= pages) gridPage = Math.floor(idx / GRID_PAGE);
+    var from = gridPage * GRID_PAGE, to = Math.min(view.length, from + GRID_PAGE);
+    g.innerHTML = view.slice(from, to).map(function (q, k) {
+      var i = from + k, x = S.ans[q.id];
       return '<button class="usSq ' + (x ? (x.ok ? 's-ok' : 's-bad') : '') + (S.star[q.id] ? ' s-st' : '') + (i === idx ? ' s-cur' : '') + '" data-i="' + i + '" title="' + esc(q.yr + ' · ' + q.tp) + '">' + (i + 1) + '</button>';
     }).join('');
+    var gp = $('#usGpage');
+    if (gp) gp.innerHTML = pages > 1
+      ? '<button class="usBtn" data-gp="-1"' + (gridPage ? '' : ' disabled') + ' aria-label="Earlier questions">‹</button><span>' + (from + 1) + '–' + to + ' of ' + view.length + '</span><button class="usBtn" data-gp="1"' + (gridPage < pages - 1 ? '' : ' disabled') + ' aria-label="Later questions">›</button>'
+      : '';
     var c = $('.usSq.s-cur', g);
     if (c) { var t = c.offsetTop - g.offsetTop; if (t < g.scrollTop || t > g.scrollTop + g.clientHeight - 40) g.scrollTop = t - 80; }
   }
@@ -1268,8 +1303,8 @@
   /* When the current card was first shown, so an attempt can carry a response
      time comparable to the one the lesson quiz records. */
   var shownAt = Date.now();
-  function all() { computeView(); renderFilters(); renderCard(); renderGrid(); scoreView(); save(); }
-  function soft() { renderCard(); renderGrid(); scoreView(); save(); }
+  function all() { gridPage = -1; computeView(); renderFilters(); renderCard(); renderGrid(); scoreView(); save(); }
+  function soft() { gridPage = -1; renderCard(); renderGrid(); scoreView(); save(); }
   /* Every attempt is folded into a small per-question record:
      n attempts, w wrong answers, f first attempt correct, l latest correct.
      Mastery is "latest attempt correct"; first-attempt accuracy is kept
@@ -1350,7 +1385,7 @@
       '<div class="usFiltBar"><button class="usBtn usFiltT" id="usFiltToggle" aria-controls="usFilters" aria-expanded="true">Filters<b id="usFiltN"></b></button></div>' +
       '<div class="usFilters" id="usFilters"><div class="usLoad" id="usLoad" style="margin:0">Loading questions…</div></div>' +
       '<section class="usCard" id="usCard" aria-live="polite"></section>' +
-      '<section class="usGridBox"><div class="usGh"><span>Jump to a question</span><span id="usGstat"></span></div><div class="usGrid" id="usGrid"></div></section>' +
+      '<section class="usGridBox"><div class="usGh"><span>Jump to a question</span><span id="usGstat"></span></div><div class="usGrid" id="usGrid"></div><div class="usGpage" id="usGpage"></div></section>' +
       '<section class="usLegend"><div class="usKeys"><b style="color:var(--ink)">Shortcuts:</b> <kbd>A</kbd>–<kbd>E</kbd> answer · <kbd>←</kbd> <kbd>→</kbd> previous / next · <kbd>H</kbd> hint · <kbd>S</kbd> star · True/False: <kbd>A</kbd> = True, <kbd>B</kbd> = False</div>' +
       '<div>Your answers and stars are saved in this browser, so reloading keeps your progress.</div></section>';
     return sec;
@@ -1375,8 +1410,8 @@
     new Promise(function (go) { idle(function () { go(); }, { timeout: 600 }); }).then(function () {
       if (PREPPED[subj]) return PREPPED[subj];
       return loadSubject(subj, function (n) {
-        var l = $('#usLoad'); if (l) l.textContent = n ? 'Loading questions… ' + n : 'Loading questions…';
-      }).then(function (rows) { var p = rows.map(prep); if (p.length) PREPPED[subj] = p; return p; });
+        var l = $('#usLoad'); if (l) l.textContent = n ? 'Downloading the question bank… ' + n.toLocaleString() + ' so far. The first visit takes a few minutes; after that it opens straight away.' : 'Loading questions…';
+      }).then(function (rows) { var p = rows.map(prep); if (p.length && rows.complete !== false) PREPPED[subj] = p; return p; });
     }).then(function (prepped) {
       loading = false;
       if (!mounted || mounted.subj !== subj) return;
@@ -1410,7 +1445,7 @@
       applyPending();
     }).catch(function () {
       loading = false;
-      var f = $('#usFilters'); if (f) { f.hidden = false; f.innerHTML = '<div class="usEmpty">Could not load the questions. Check your connection.<br><button class="usBtn" id="usRetry">Try again</button></div>'; }
+      var f = $('#usFilters'); if (f) { f.hidden = false; f.innerHTML = '<div class="usEmpty">Could not load the questions. Reload the page, then try again.<br><button class="usBtn" id="usRetry">Try again</button></div>'; }
     });
   }
   /* Switching subject inside the hub: keep the panel where it is, swap the
@@ -1516,6 +1551,7 @@
     if (!t) return;
     if (t.classList.contains('usTab')) { S.tab = t.dataset.tab; all(); return; }
     if (t.dataset.more) { chipOpen[t.dataset.more] = !chipOpen[t.dataset.more]; renderFilters(); return; }
+    if (t.dataset.gp) { gridPage = Math.max(0, (gridPage < 0 ? Math.floor(idx / GRID_PAGE) : gridPage) + (+t.dataset.gp)); renderGrid(); return; }
     if (t.dataset.rep) {
       var want = t.dataset.rep;
       S.tab = 'year'; computeView();
@@ -1523,7 +1559,7 @@
       for (var ri = 0; ri < view.length; ri++) { if (view[ri].id === want) { at = ri; break; } }
       if (at < 0) { S.f = { as: [], yr: [], sh: [], tp: [], ty: [], src: [], sf: [], more: [] }; S.qx = ''; computeView();
         for (var rj = 0; rj < view.length; rj++) { if (view[rj].id === want) { at = rj; break; } } }
-      idx = Math.max(0, at);
+      idx = Math.max(0, at); gridPage = -1;
       renderFilters(); renderCard(); renderGrid(); scoreView(); save();
       $('#usCard').scrollIntoView({ block: 'start' });
       return;
