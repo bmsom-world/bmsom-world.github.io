@@ -38,7 +38,7 @@
     '#usHub .usHL .usTitle{margin:0;font:700 clamp(18px,2.6vw,23px)/1.2 Arial,Helvetica,sans-serif;color:var(--ink);letter-spacing:-.2px}',
     '#usHub .usHL p{margin:4px 0 0;color:var(--mute);font-size:12.5px}',
     '#usHub .usBand{background:linear-gradient(135deg,var(--navy),var(--blue2));color:#fff;font:900 clamp(20px,4vw,30px)/1 Arial,Helvetica,sans-serif;letter-spacing:.04em;display:grid;place-items:center;padding:0 20px;min-width:118px}',
-    '#usHub .usBar{display:flex;flex-wrap:wrap;gap:8px;align-items:center;justify-content:space-between;margin:9px 0 0}',
+    '#usHub .usBar{display:flex;flex-wrap:wrap;gap:8px;align-items:center;justify-content:space-between;margin:9px 0 0;height:auto;overflow:visible}',
     '#usHub .usBar .usBtns{display:flex;flex-wrap:wrap;gap:8px}',
     '#usHub .usPill{background:var(--lbg);border:1px solid var(--lbd);color:var(--lfg);border-radius:4px;padding:7px 13px;font-weight:700;font-size:13.5px}',
     '#usHub .usPill small{font-weight:500;opacity:.8;margin-left:6px;color:var(--mute)}',
@@ -160,8 +160,8 @@
     '#usHub .usBars{list-style:none;margin:0;padding:0;display:grid;gap:8px}',
     '#usHub .usBars li{display:grid;grid-template-columns:1fr 84px 42px;align-items:center;gap:9px;font-size:12.5px}',
     '#usHub .usBarL{overflow:hidden;text-overflow:ellipsis;white-space:nowrap}',
-    '#usHub .usBar{height:7px;border-radius:4px;background:var(--line);overflow:hidden}',
-    '#usHub .usBar i{display:block;height:100%;background:var(--gold,#c9a84a)}',
+    '#usHub .usMeter{height:7px;border-radius:4px;background:var(--line);overflow:hidden}',
+    '#usHub .usMeter i{display:block;height:100%;background:var(--gold,#c9a84a)}',
     '#usHub .usBarN{text-align:right;color:var(--dim);font-variant-numeric:tabular-nums}',
     '#usHub .usBtn.s-go{margin-top:10px}',
     '#usHub .usBarsWide li{grid-template-columns:1fr 150px 46px 40px}',
@@ -1066,7 +1066,7 @@
     h += '<div class="usStatBox"><h4>Weak systems</h4>' + (weak.length
       ? '<ul class="usBars">' + weak.map(function (x) {
           return '<li><span class="usBarL">' + esc(x.tp) + '</span>' +
-            '<span class="usBar"><i style="width:' + Math.round(100 * x.pct) + '%"></i></span>' +
+            '<span class="usMeter"><i style="width:' + Math.round(100 * x.pct) + '%"></i></span>' +
             '<span class="usBarN">' + x.ok + '/' + x.n + '</span></li>';
         }).join('') + '</ul>'
       : '<p class="usNote">Nothing is lagging — every lesson you have touched is fully mastered.</p>') + '</div>';
@@ -1114,7 +1114,7 @@
       '<p class="usNote">Filter to one batch or assessment above to see how that paper was actually divided up.</p>' +
       '<ul class="usBars usBarsWide">' + top.map(function (x) {
         return '<li><span class="usBarL">' + esc(x.tp) + '</span>' +
-          '<span class="usBar"><i style="width:' + Math.max(2, Math.round(x.pct)) + '%"></i></span>' +
+          '<span class="usMeter"><i style="width:' + Math.max(2, Math.round(x.pct)) + '%"></i></span>' +
           '<span class="usBarN">' + x.pct.toFixed(x.pct < 10 ? 1 : 0) + '%</span>' +
           '<span class="usBarN usDim">' + x.n + '</span></li>';
       }).join('') + '</ul>' +

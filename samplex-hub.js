@@ -36,7 +36,7 @@
     '#sxHub .sxHL .sxTitle{margin:0;font:700 clamp(18px,2.6vw,23px)/1.2 Arial,Helvetica,sans-serif;color:var(--ink);letter-spacing:-.2px}',
     '#sxHub .sxHL p{margin:4px 0 0;color:var(--mute);font-size:12.5px}',
     '#sxHub .sxBand{background:linear-gradient(135deg,var(--navy),var(--blue2));color:#fff;font:900 clamp(20px,4vw,30px)/1 Arial,Helvetica,sans-serif;letter-spacing:.04em;display:grid;place-items:center;padding:0 20px;min-width:118px}',
-    '#sxHub .sxBar{display:flex;flex-wrap:wrap;gap:8px;align-items:center;justify-content:space-between;margin:9px 0 0}',
+    '#sxHub .sxBar{display:flex;flex-wrap:wrap;gap:8px;align-items:center;justify-content:space-between;margin:9px 0 0;height:auto;overflow:visible}',
     '#sxHub .sxBar .sxBtns{display:flex;flex-wrap:wrap;gap:8px}',
     '#sxHub .sxPill{background:var(--lbg);border:1px solid var(--lbd);color:var(--lfg);border-radius:4px;padding:7px 13px;font-weight:700;font-size:13.5px}',
     '#sxHub .sxPill small{font-weight:500;opacity:.8;margin-left:6px;color:var(--mute)}',
@@ -158,8 +158,8 @@
     '#sxHub .sxBars{list-style:none;margin:0;padding:0;display:grid;gap:8px}',
     '#sxHub .sxBars li{display:grid;grid-template-columns:1fr 84px 42px;align-items:center;gap:9px;font-size:12.5px}',
     '#sxHub .sxBarL{overflow:hidden;text-overflow:ellipsis;white-space:nowrap}',
-    '#sxHub .sxBar{height:7px;border-radius:4px;background:var(--line);overflow:hidden}',
-    '#sxHub .sxBar i{display:block;height:100%;background:var(--gold,#c9a84a)}',
+    '#sxHub .sxMeter{height:7px;border-radius:4px;background:var(--line);overflow:hidden}',
+    '#sxHub .sxMeter i{display:block;height:100%;background:var(--gold,#c9a84a)}',
     '#sxHub .sxBarN{text-align:right;color:var(--dim);font-variant-numeric:tabular-nums}',
     '#sxHub .sxBtn.s-go{margin-top:10px}',
     '#sxHub .sxBarsWide li{grid-template-columns:1fr 150px 46px 40px}',
@@ -1003,7 +1003,7 @@
     h += '<div class="sxStatBox"><h4>Weak lessons</h4>' + (weak.length
       ? '<ul class="sxBars">' + weak.map(function (x) {
           return '<li><span class="sxBarL">' + esc(x.tp) + '</span>' +
-            '<span class="sxBar"><i style="width:' + Math.round(100 * x.pct) + '%"></i></span>' +
+            '<span class="sxMeter"><i style="width:' + Math.round(100 * x.pct) + '%"></i></span>' +
             '<span class="sxBarN">' + x.ok + '/' + x.n + '</span></li>';
         }).join('') + '</ul>'
       : '<p class="sxNote">Nothing is lagging — every lesson you have touched is fully mastered.</p>') + '</div>';
@@ -1051,7 +1051,7 @@
       '<p class="sxNote">Filter to one batch or assessment above to see how that paper was actually divided up.</p>' +
       '<ul class="sxBars sxBarsWide">' + top.map(function (x) {
         return '<li><span class="sxBarL">' + esc(x.tp) + '</span>' +
-          '<span class="sxBar"><i style="width:' + Math.max(2, Math.round(x.pct)) + '%"></i></span>' +
+          '<span class="sxMeter"><i style="width:' + Math.max(2, Math.round(x.pct)) + '%"></i></span>' +
           '<span class="sxBarN">' + x.pct.toFixed(x.pct < 10 ? 1 : 0) + '%</span>' +
           '<span class="sxBarN sxDim">' + x.n + '</span></li>';
       }).join('') + '</ul>' +
