@@ -12,6 +12,8 @@
     'body.bmFloatAway ' + FLOAT.split(',').join(',body.bmFloatAway ') + '{transform:translateY(140%)!important;opacity:0!important;pointer-events:none!important}',
     /* The music button sat on top of the start of the Friends · Map pill. */
     '#bmw-radio .bmw-launch{bottom:calc(70px + env(safe-area-inset-bottom,0px))!important}',
+    // On phones the music button sat on top of labels; keep it smaller and faded until touched.
+    '@media (max-width:640px){#bmw-radio .bmw-launch{width:38px!important;height:38px!important;left:10px!important;opacity:.55}#bmw-radio .bmw-launch:hover,#bmw-radio .bmw-launch:focus-visible,#bmw-radio .bmw-launch:active{opacity:1}#bmw-radio .bmw-launch svg{width:18px!important;height:18px!important}}',
     /* Question pictures in the main quiz: centred, never wider than the card. */
     '#imageBox{text-align:center}',
     '#imageBox img,#questionImage,.stem img,#referenceImages img{display:block;margin-left:auto!important;margin-right:auto!important;max-width:100%;height:auto}',
