@@ -11860,18 +11860,18 @@
 "stem": "Most diuretics reach their site of action by:",
 "choices": {
 "A": "Diffusion from the interstitium",
-"B": "Secretion into the proximal tubule by organic acid or base transporters",
-"C": "Reabsorption from the collecting duct",
-"D": "Filtration only"
+"B": "Secretion into the proximal tubule",
+"C": "Reabsorption in the collecting duct",
+"D": "Glomerular filtration only"
 },
 "correctAnswer": "B",
-"correctAnswerText": "Secretion into the proximal tubule by organic acid or base transporters",
+"correctAnswerText": "Secretion into the proximal tubule",
 "rationale": "Loops and thiazides are highly protein-bound, so they reach the lumen by proximal secretion. Spironolactone acts from the blood side.",
 "choiceRationales": {
-"A": "They act from the lumen.",
-"B": "Correct. Proximal secretion delivers them.",
-"C": "That is not how they arrive.",
-"D": "Protein binding limits filtration."
+"A": "Diuretics act from the lumen side, so they must enter the tubular fluid rather than diffuse in from the interstitium.",
+"B": "Correct. Most diuretics are highly protein-bound, so they reach the lumen through organic acid or base transporters in the proximal tubule.",
+"C": "Spironolactone acts from the blood side, but no diuretic reaches its site by collecting duct reabsorption.",
+"D": "Protein binding keeps most diuretics from being filtered; secretion delivers them to the lumen."
 },
 "questionBankCategory": "GENERATED",
 "origin": "GENERATED",
@@ -11948,19 +11948,19 @@
 "questionType": "MCQ",
 "stem": "Which diuretic class has the lowest natriuretic efficacy on its own?",
 "choices": {
-"A": "Thiazides",
+"A": "Thiazide diuretics",
 "B": "Osmotic diuretics",
 "C": "Loop diuretics",
-"D": "Potassium-sparing diuretics"
+"D": "Potassium-sparing agents"
 },
 "correctAnswer": "D",
-"correctAnswerText": "Potassium-sparing diuretics",
+"correctAnswerText": "Potassium-sparing agents",
 "rationale": "The collecting duct reabsorbs only about 2–5% of filtered sodium.",
 "choiceRationales": {
-"A": "Thiazides are moderate.",
-"B": "Osmotic diuretics can be strong.",
-"C": "Loops are the most effective.",
-"D": "Correct. They are weak diuretics."
+"A": "Thiazides act in the distal tubule (about 5 to 10% of sodium) and are moderately effective.",
+"B": "Osmotic diuretics hold water in the proximal tubule and loop and can cause large urine volumes.",
+"C": "Loop diuretics block NKCC2 in the thick ascending limb, which reabsorbs about 25% of sodium, so they are the strongest.",
+"D": "Correct. The collecting duct handles only 2 to 5% of filtered sodium, so these drugs have the weakest natriuresis."
 },
 "questionBankCategory": "GENERATED",
 "origin": "GENERATED",
@@ -11979,19 +11979,19 @@
 "questionType": "MCQ",
 "stem": "IV furosemide relieves dyspnea in acute pulmonary edema even before diuresis because it:",
 "choices": {
-"A": "Increases venous capacitance, lowering preload",
-"B": "Is a direct bronchodilator",
-"C": "Increases contractility",
-"D": "Blocks beta receptors"
+"A": "It raises venous capacitance",
+"B": "It dilates the bronchi",
+"C": "It raises contractility",
+"D": "It blocks beta receptors"
 },
 "correctAnswer": "A",
-"correctAnswerText": "Increases venous capacitance, lowering preload",
+"correctAnswerText": "It raises venous capacitance",
 "rationale": "Prostaglandin-mediated venodilation lowers pulmonary pressure within minutes.",
 "choiceRationales": {
-"A": "Correct. Early venodilation helps.",
-"B": "It is not a bronchodilator.",
-"C": "It does not increase contractility.",
-"D": "It does not block beta receptors."
+"A": "Correct. IV furosemide causes venodilation (partly through prostaglandins), lowering preload before diuresis starts.",
+"B": "Furosemide has no direct bronchodilator effect.",
+"C": "Furosemide does not increase myocardial contractility.",
+"D": "Furosemide has no beta-blocking action."
 },
 "questionBankCategory": "GENERATED",
 "origin": "GENERATED",
@@ -12009,18 +12009,18 @@
 "stem": "Loop diuretics in chronic heart failure mainly:",
 "choices": {
 "A": "Lower mortality like ACE inhibitors",
-"B": "Raise contractility",
-"C": "Prevent remodeling",
-"D": "Relieve congestion and symptoms but do not lower mortality"
+"B": "Raise myocardial contractility",
+"C": "Prevent cardiac remodeling",
+"D": "Relieve congestion, not mortality"
 },
 "correctAnswer": "D",
-"correctAnswerText": "Relieve congestion and symptoms but do not lower mortality",
+"correctAnswerText": "Relieve congestion, not mortality",
 "rationale": "They control fluid overload. Survival benefit comes from RAAS blockers, beta blockers and SGLT2 inhibitors.",
 "choiceRationales": {
-"A": "They do not lower mortality.",
-"B": "They do not raise contractility.",
-"C": "They do not prevent remodeling.",
-"D": "Correct. They are for symptoms."
+"A": "ACE inhibitors, beta blockers and MRAs lower mortality; loop diuretics have not been shown to.",
+"B": "Loop diuretics do not raise contractility; inotropes such as digoxin or dobutamine do.",
+"C": "Remodeling is slowed by ACE inhibitors, ARBs, beta blockers and MRAs, not by loop diuretics.",
+"D": "Correct. Loop diuretics improve symptoms of fluid overload, but no trial shows they reduce death in heart failure."
 },
 "questionBankCategory": "GENERATED",
 "origin": "GENERATED",
@@ -12039,19 +12039,19 @@
 "questionType": "MCQ",
 "stem": "In hypercalcemia, furosemide is given:",
 "choices": {
-"A": "Before any fluids",
-"B": "After the patient is rehydrated with saline",
-"C": "Instead of saline",
-"D": "With a thiazide to boost calcium loss"
+"A": "Before any IV fluids",
+"B": "After saline rehydration",
+"C": "In place of saline",
+"D": "With a thiazide added"
 },
 "correctAnswer": "B",
-"correctAnswerText": "After the patient is rehydrated with saline",
+"correctAnswerText": "After saline rehydration",
 "rationale": "Volume depletion increases proximal calcium reabsorption, so saline comes first; thiazides would reduce calcium loss.",
 "choiceRationales": {
-"A": "Giving it first worsens dehydration.",
-"B": "Correct. Rehydrate first.",
-"C": "Saline is essential.",
-"D": "Thiazides retain calcium."
+"A": "Giving furosemide before fluids worsens volume depletion and calcium reabsorption.",
+"B": "Correct. Patients with hypercalcemia are volume depleted; giving a loop diuretic first would worsen dehydration and raise calcium.",
+"C": "Saline is the main treatment; furosemide is only added once volume is restored, if at all.",
+"D": "Thiazides raise calcium reabsorption, so they would worsen hypercalcemia."
 },
 "questionBankCategory": "GENERATED",
 "origin": "GENERATED",
@@ -12100,18 +12100,18 @@
 "stem": "The risk of loop diuretic ototoxicity rises with:",
 "choices": {
 "A": "Use with thiazides only",
-"B": "Rapid high IV doses and use with aminoglycosides",
-"C": "Oral low doses",
-"D": "Use in young healthy patients"
+"B": "High IV doses with aminoglycosides",
+"C": "Low oral doses",
+"D": "Young healthy patients"
 },
 "correctAnswer": "B",
-"correctAnswerText": "Rapid high IV doses and use with aminoglycosides",
+"correctAnswerText": "High IV doses with aminoglycosides",
 "rationale": "High peak levels, kidney disease and other ototoxic drugs raise the risk.",
 "choiceRationales": {
-"A": "Thiazides are not ototoxic.",
-"B": "Correct. These raise the risk.",
-"C": "Low oral doses are lower risk.",
-"D": "Risk is higher in kidney disease."
+"A": "Thiazides are not ototoxic and do not add to the risk.",
+"B": "Correct. Fast high-dose IV loop diuretics, especially with aminoglycosides or in renal failure, raise the ototoxicity risk.",
+"C": "Low oral doses reach lower peak levels and rarely damage hearing.",
+"D": "Ototoxicity is more likely in renal impairment, not in young healthy patients."
 },
 "questionBankCategory": "GENERATED",
 "origin": "GENERATED",
@@ -12189,18 +12189,18 @@
 "stem": "Thiazides and loop diuretics raise uric acid mainly because:",
 "choices": {
 "A": "They inhibit xanthine oxidase",
-"B": "Volume depletion increases proximal urate reabsorption and they compete for secretion",
-"C": "They increase purine intake",
+"B": "They compete for urate secretion",
+"C": "They raise purine intake",
 "D": "They block urate filtration"
 },
 "correctAnswer": "B",
-"correctAnswerText": "Volume depletion increases proximal urate reabsorption and they compete for secretion",
+"correctAnswerText": "They compete for urate secretion",
 "rationale": "Both mechanisms raise serum urate and can trigger gout.",
 "choiceRationales": {
-"A": "They do not inhibit xanthine oxidase.",
-"B": "Correct. Both mechanisms contribute.",
-"C": "Diet is not the reason.",
-"D": "Filtration is not blocked."
+"A": "Xanthine oxidase inhibition (allopurinol) lowers, not raises, uric acid.",
+"B": "Correct. Both are organic acids that compete with urate for proximal secretion, and the volume loss raises urate reabsorption.",
+"C": "Diuretics do not change dietary purine intake.",
+"D": "Urate is freely filtered; diuretics act on its secretion and reabsorption."
 },
 "questionBankCategory": "GENERATED",
 "origin": "GENERATED",
@@ -12219,19 +12219,19 @@
 "questionType": "MCQ",
 "stem": "Thiazides are a common cause of hyponatremia, especially in elderly women, because they:",
 "choices": {
-"A": "Block ADH release",
-"B": "Impair urinary dilution in the distal tubule",
-"C": "Act on the collecting duct ENaC",
-"D": "Increase sodium intake"
+"A": "They block ADH release",
+"B": "They impair urine dilution",
+"C": "They block ENaC channels",
+"D": "They raise sodium intake"
 },
 "correctAnswer": "B",
-"correctAnswerText": "Impair urinary dilution in the distal tubule",
+"correctAnswerText": "They impair urine dilution",
 "rationale": "The distal tubule dilutes urine. Blocking it while ADH and thirst persist lowers sodium.",
 "choiceRationales": {
-"A": "They do not block ADH.",
-"B": "Correct. They impair dilution.",
-"C": "ENaC is the amiloride target.",
-"D": "Intake is not the issue."
+"A": "Thiazides do not block ADH; ADH may even rise with volume depletion.",
+"B": "Correct. The distal tubule is a diluting segment, so blocking NCC there stops maximal urine dilution and water is retained.",
+"C": "ENaC blockade describes amiloride and triamterene.",
+"D": "Thiazides do not change sodium intake."
 },
 "questionBankCategory": "GENERATED",
 "origin": "GENERATED",
@@ -12339,19 +12339,19 @@
 "questionType": "MCQ",
 "stem": "Loop and thiazide diuretics cause metabolic alkalosis mainly because:",
 "choices": {
-"A": "They retain chloride",
+"A": "They make the kidney retain chloride",
 "B": "They block bicarbonate secretion",
-"C": "Volume loss and more distal sodium delivery increase H+ and K+ secretion",
+"C": "More distal sodium raises H+ secretion",
 "D": "They inhibit carbonic anhydrase"
 },
 "correctAnswer": "C",
-"correctAnswerText": "Volume loss and more distal sodium delivery increase H+ and K+ secretion",
+"correctAnswerText": "More distal sodium raises H+ secretion",
 "rationale": "Aldosterone rises and the collecting duct secretes more H+ and K+ (contraction alkalosis).",
 "choiceRationales": {
-"A": "They cause chloride loss.",
-"B": "That is not the main mechanism.",
-"C": "Correct. Distal H+ secretion rises.",
-"D": "Acetazolamide inhibits carbonic anhydrase."
+"A": "Loop and thiazide diuretics increase chloride loss, which contributes to alkalosis.",
+"B": "Bicarbonate secretion is not the main issue; acid secretion rises.",
+"C": "Correct. Volume loss activates aldosterone, and extra sodium reaching the collecting duct drives H+ and K+ secretion.",
+"D": "Carbonic anhydrase inhibitors such as acetazolamide cause acidosis, not alkalosis."
 },
 "questionBankCategory": "GENERATED",
 "origin": "GENERATED",
@@ -12372,17 +12372,17 @@
 "choices": {
 "A": "It reduces digoxin absorption",
 "B": "It slows the heart",
-"C": "Low potassium increases digoxin binding and arrhythmia risk",
+"C": "Low K+ raises digoxin toxicity",
 "D": "It lowers digoxin levels"
 },
 "correctAnswer": "C",
-"correctAnswerText": "Low potassium increases digoxin binding and arrhythmia risk",
+"correctAnswerText": "Low K+ raises digoxin toxicity",
 "rationale": "Digoxin competes with potassium at Na/K ATPase, so hypokalemia increases its toxicity.",
 "choiceRationales": {
-"A": "Absorption is unchanged.",
-"B": "Arrhythmias, not just slowing, are the concern.",
-"C": "Correct. Toxicity rises.",
-"D": "Levels are not lowered."
+"A": "Hypokalemia does not change digoxin absorption.",
+"B": "The danger is ectopy and arrhythmia, not simple bradycardia.",
+"C": "Correct. Digoxin competes with K+ at the Na+/K+ ATPase, so hypokalemia increases digoxin binding and arrhythmias.",
+"D": "Hypokalemia does not lower digoxin levels; it makes the same level more toxic."
 },
 "questionBankCategory": "GENERATED",
 "origin": "GENERATED",
@@ -12462,18 +12462,18 @@
 "stem": "Spironolactone is the diuretic of choice for ascites in cirrhosis because:",
 "choices": {
 "A": "It is the strongest diuretic",
-"B": "It lowers ammonia",
-"C": "It causes no hyperkalemia",
-"D": "Secondary hyperaldosteronism drives sodium retention"
+"B": "It lowers blood ammonia",
+"C": "It never causes hyperkalemia",
+"D": "High aldosterone drives sodium retention"
 },
 "correctAnswer": "D",
-"correctAnswerText": "Secondary hyperaldosteronism drives sodium retention",
+"correctAnswerText": "High aldosterone drives sodium retention",
 "rationale": "Cirrhosis activates the RAAS, so blocking aldosterone works well; furosemide is often added.",
 "choiceRationales": {
-"A": "It is weak alone.",
-"B": "It does not lower ammonia.",
-"C": "It can cause hyperkalemia.",
-"D": "Correct. Aldosterone excess drives retention."
+"A": "Spironolactone is a weak diuretic on its own; loop diuretics are stronger.",
+"B": "Spironolactone does not lower ammonia; lactulose and rifaximin do.",
+"C": "Spironolactone can cause hyperkalemia, so potassium must be monitored.",
+"D": "Correct. Cirrhosis causes secondary hyperaldosteronism, so blocking aldosterone is the most effective way to cause natriuresis."
 },
 "questionBankCategory": "GENERATED",
 "origin": "GENERATED",
@@ -12492,19 +12492,19 @@
 "questionType": "MCQ",
 "stem": "Eplerenone causes less gynecomastia than spironolactone because it:",
 "choices": {
-"A": "Is a loop diuretic",
-"B": "Blocks ENaC instead",
-"C": "Is more selective for the mineralocorticoid receptor",
-"D": "Is a stronger androgen blocker"
+"A": "It is a loop diuretic",
+"B": "It blocks ENaC instead",
+"C": "It is more MR-selective",
+"D": "It blocks androgens more strongly"
 },
 "correctAnswer": "C",
-"correctAnswerText": "Is more selective for the mineralocorticoid receptor",
+"correctAnswerText": "It is more MR-selective",
 "rationale": "Eplerenone has little affinity for androgen and progesterone receptors.",
 "choiceRationales": {
-"A": "It is a potassium-sparing diuretic.",
-"B": "Amiloride blocks ENaC.",
-"C": "Correct. It is more selective.",
-"D": "It has weak antiandrogen action."
+"A": "Eplerenone is a mineralocorticoid receptor antagonist, not a loop diuretic.",
+"B": "ENaC blockade describes amiloride; eplerenone blocks aldosterone receptors.",
+"C": "Correct. Eplerenone binds androgen and progesterone receptors far less, so gynecomastia is rare.",
+"D": "Stronger androgen blockade would cause more gynecomastia, not less."
 },
 "questionBankCategory": "GENERATED",
 "origin": "GENERATED",
@@ -12524,18 +12524,18 @@
 "stem": "Amiloride spares potassium by:",
 "choices": {
 "A": "Blocking aldosterone receptors",
-"B": "Blocking ENaC, which lowers the lumen-negative potential that drives K+ secretion",
+"B": "Blocking ENaC channels",
 "C": "Inhibiting carbonic anhydrase",
 "D": "Blocking NKCC2"
 },
 "correctAnswer": "B",
-"correctAnswerText": "Blocking ENaC, which lowers the lumen-negative potential that drives K+ secretion",
+"correctAnswerText": "Blocking ENaC channels",
 "rationale": "Less sodium entry means less driving force for potassium secretion.",
 "choiceRationales": {
-"A": "Spironolactone blocks aldosterone receptors.",
-"B": "Correct. ENaC blockade spares potassium.",
-"C": "Acetazolamide inhibits carbonic anhydrase.",
-"D": "Loops block NKCC2."
+"A": "Aldosterone receptor blockade describes spironolactone and eplerenone.",
+"B": "Correct. Blocking ENaC reduces the lumen-negative potential that drives K+ secretion, so potassium is spared.",
+"C": "Carbonic anhydrase is the acetazolamide target.",
+"D": "NKCC2 is the loop diuretic target."
 },
 "questionBankCategory": "GENERATED",
 "origin": "GENERATED",
@@ -12644,16 +12644,16 @@
 "A": "Raising hemoglobin",
 "B": "Lowering cerebral blood flow",
 "C": "Dilating pulmonary arteries",
-"D": "Causing metabolic acidosis that stimulates breathing"
+"D": "Acidosis that drives breathing"
 },
 "correctAnswer": "D",
-"correctAnswerText": "Causing metabolic acidosis that stimulates breathing",
+"correctAnswerText": "Acidosis that drives breathing",
 "rationale": "Bicarbonate loss lowers blood pH, increasing ventilation and oxygenation at altitude.",
 "choiceRationales": {
-"A": "It does not raise hemoglobin.",
-"B": "That is not the main mechanism.",
-"C": "That is not its main action.",
-"D": "Correct. Acidosis drives ventilation."
+"A": "Hemoglobin rises over weeks at altitude; acetazolamide does not cause this.",
+"B": "Lowering cerebral blood flow is not the main mechanism.",
+"C": "Pulmonary vasodilators (such as nifedipine) are used for high-altitude pulmonary edema, not acetazolamide.",
+"D": "Correct. Bicarbonate loss causes metabolic acidosis, which stimulates ventilation and speeds acclimatization."
 },
 "questionBankCategory": "GENERATED",
 "origin": "GENERATED",
@@ -12670,19 +12670,19 @@
 "questionType": "MCQ",
 "stem": "Why does acetazolamide's diuretic effect fade after a few days?",
 "choices": {
-"A": "It is rapidly excreted",
-"B": "It causes hyperkalemia",
-"C": "Tolerance at the receptor",
-"D": "Bicarbonate depletion reduces the filtered load it acts on"
+"A": "Rapid renal excretion",
+"B": "Rising potassium levels",
+"C": "Receptor tolerance",
+"D": "Less filtered bicarbonate"
 },
 "correctAnswer": "D",
-"correctAnswerText": "Bicarbonate depletion reduces the filtered load it acts on",
+"correctAnswerText": "Less filtered bicarbonate",
 "rationale": "With less filtered bicarbonate, carbonic anhydrase inhibition has less to act on.",
 "choiceRationales": {
-"A": "Its half-life is not the reason.",
-"B": "It causes hypokalemia.",
-"C": "It has no receptor.",
-"D": "Correct. The effect is self-limiting."
+"A": "Acetazolamide is not cleared fast enough to explain the loss of effect.",
+"B": "Acetazolamide causes hypokalemia, not hyperkalemia.",
+"C": "Acetazolamide inhibits an enzyme; there is no receptor tolerance.",
+"D": "Correct. As plasma bicarbonate falls, less is filtered, so there is less for the drug to act on and the diuresis fades."
 },
 "questionBankCategory": "GENERATED",
 "origin": "GENERATED",
@@ -12702,18 +12702,18 @@
 "stem": "Which diuretic is preferred for long-term blood pressure control?",
 "choices": {
 "A": "Furosemide",
-"B": "Chlorthalidone or hydrochlorothiazide",
+"B": "Chlorthalidone",
 "C": "Acetazolamide",
 "D": "Mannitol"
 },
 "correctAnswer": "B",
-"correctAnswerText": "Chlorthalidone or hydrochlorothiazide",
+"correctAnswerText": "Chlorthalidone",
 "rationale": "Thiazides lower blood pressure with long-term outcome benefit; chlorthalidone is longer-acting.",
 "choiceRationales": {
-"A": "Loops are used when GFR is low.",
-"B": "Correct. Thiazides are first-line.",
-"C": "Acetazolamide is not used for hypertension.",
-"D": "Mannitol is not an antihypertensive."
+"A": "Furosemide is short-acting and is kept for edema or low GFR rather than routine hypertension.",
+"B": "Correct. Thiazide-type diuretics such as chlorthalidone and hydrochlorothiazide are first-line for long-term blood pressure control.",
+"C": "Acetazolamide is a weak diuretic used for glaucoma and altitude sickness.",
+"D": "Mannitol is an IV osmotic diuretic for raised intracranial pressure, not hypertension."
 },
 "questionBankCategory": "GENERATED",
 "origin": "GENERATED",
@@ -12762,18 +12762,18 @@
 "stem": "How do thiazides reduce urine volume in nephrogenic diabetes insipidus?",
 "choices": {
 "A": "They block aquaporins",
-"B": "Mild volume loss increases proximal sodium and water reabsorption",
+"B": "They boost proximal reabsorption",
 "C": "They act like ADH",
-"D": "They increase ADH release"
+"D": "They raise ADH release"
 },
 "correctAnswer": "B",
-"correctAnswerText": "Mild volume loss increases proximal sodium and water reabsorption",
+"correctAnswerText": "They boost proximal reabsorption",
 "rationale": "Less fluid reaches the distal nephron, so less dilute urine is produced.",
 "choiceRationales": {
-"A": "They do not block aquaporins.",
-"B": "Correct. Proximal reabsorption increases.",
-"C": "They do not act like ADH.",
-"D": "ADH is ineffective in nephrogenic DI."
+"A": "Blocking aquaporins would increase urine volume.",
+"B": "Correct. Mild volume loss increases proximal sodium and water reabsorption, so less water reaches the collecting duct.",
+"C": "Thiazides have no ADH-like action at V2 receptors.",
+"D": "In nephrogenic DI, more ADH would not help because the kidney does not respond to it."
 },
 "questionBankCategory": "GENERATED",
 "origin": "GENERATED",
@@ -12823,19 +12823,19 @@
 "questionType": "MCQ",
 "stem": "Adding metolazone to furosemide in diuretic resistance works by:",
 "choices": {
-"A": "Increasing furosemide absorption",
-"B": "Blocking aldosterone",
-"C": "Raising GFR",
-"D": "Blocking distal sodium reabsorption that compensates for loop blockade"
+"A": "Raising furosemide absorption",
+"B": "Blocking aldosterone receptors",
+"C": "Raising the GFR",
+"D": "Blocking distal sodium reabsorption"
 },
 "correctAnswer": "D",
-"correctAnswerText": "Blocking distal sodium reabsorption that compensates for loop blockade",
+"correctAnswerText": "Blocking distal sodium reabsorption",
 "rationale": "Sequential nephron blockade overcomes distal adaptation, but electrolytes must be watched closely.",
 "choiceRationales": {
-"A": "It does not change absorption.",
-"B": "It does not block aldosterone.",
-"C": "It does not raise GFR.",
-"D": "Correct. It blocks the distal compensation."
+"A": "Metolazone does not change furosemide absorption.",
+"B": "Aldosterone receptor blockade describes spironolactone.",
+"C": "Metolazone does not raise GFR.",
+"D": "Correct. The distal tubule adapts and reabsorbs more sodium during loop blockade; metolazone blocks it (sequential nephron blockade)."
 },
 "questionBankCategory": "GENERATED",
 "origin": "GENERATED",
