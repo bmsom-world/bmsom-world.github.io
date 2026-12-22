@@ -175,7 +175,7 @@
     '#sxHub .sxGPick{min-width:44px;min-height:38px;border-radius:3px;font:900 15px Arial,Helvetica,sans-serif;background:var(--lbg);border:1px solid var(--lbd);color:var(--lfg)}#sxHub .sxGPick:hover:not(:disabled){border-color:var(--blue);background:var(--soft)}#sxHub .sxGPick:disabled{cursor:default}',
     '#sxHub .sxGPick.s-ok{background:var(--okl);border-color:var(--okb);color:var(--okt)}#sxHub .sxGPick.s-bad{background:var(--badl);border-color:var(--badb);color:var(--badt)}#sxHub .sxGPick.s-dim{opacity:.5}#sxHub .sxGPick.s-sel{background:var(--blue);border-color:var(--blue);color:#fff}#sxHub .sxGCheck{display:flex;align-items:center;justify-content:space-between;gap:10px;margin-top:12px;font-size:13px;font-weight:700;color:var(--mute)}#sxHub .sxGCheck .sxNb:disabled{opacity:.45}',
     '#sxHub .sxGVerdict{margin:8px 0 0 26px;font-weight:700;font-size:14px;color:var(--ink)}',
-    '#sxHub .sxGWhy{margin:6px 0 0 26px}#sxHub .sxGWhy summary{cursor:pointer;font-weight:700;font-size:13.5px;color:var(--blue)}#sxHub .sxGWhy .sxWhy{margin:6px 0 0}#sxHub .sxGRow.s-ok .sxWhy{border-left-color:var(--okln);background:var(--okrb);color:var(--okrt)}#sxHub .sxGWhy .sxWhy.s-pickWhy{border-left-color:var(--badln);background:var(--badrb);color:var(--badrt)}',
+    '#sxHub .sxGWhy{margin:6px 0 0 26px}#sxHub .sxGWhy summary{cursor:pointer;font-weight:700;font-size:13.5px;color:var(--blue)}#sxHub .sxGWhy .sxWhy{margin:6px 0 0}#sxHub .sxGRow.s-ok .sxWhy{border-left-color:var(--okln);background:var(--okrb);color:var(--okrt)}#sxHub .sxGWhy .sxWhy.s-keyWhy{border-left-color:var(--okln);background:var(--okrb);color:var(--okrt)}#sxHub .sxGWhy .sxWhy.s-pickWhy{border-left-color:var(--badln);background:var(--badrb);color:var(--badrt)}#sxHub .sxGWhy .sxWhy>strong{display:block;margin-bottom:3px}',
     '@media(max-width:640px){#sxHub .sxGPicks,#sxHub .sxGVerdict,#sxHub .sxGWhy{margin-left:0}}',
     /* justified stems, per-choice rationales and the full rationale */
     '#sxHub .sxQ,#sxHub .sxWhy,#sxHub .sxXp,#sxHub .sxRat{text-align:justify;text-justify:inter-word;-webkit-hyphens:auto;hyphens:auto}',
@@ -369,7 +369,10 @@
      prescription.") are not study content. */
   function sxNoDisclaimer(v) {
     return String(v || '').replace(/(^|[.!?]\s+|\n)\s*(?:This|It) is (?:a|an) (?:fictional|hypothetical|made-up|invented)\b[^.\n]*?\bnot (?:a |an )?(?:clinical |real )?(?:prescription|dosing advice|medical advice)\b[^.\n]*\.?/gi, '$1')
-      .replace(/(^|[.!?]\s+|\n)\s*The active question is [^.\n]*\bnot a clinical prescription\b[^.\n]*\.?/gi, '$1').replace(/[ \t]+$/gm, '');
+      .replace(/(^|[.!?]\s+|\n)\s*The active question is [^.\n]*\bnot a clinical prescription\b[^.\n]*\.?/gi, '$1')
+      .replace(/(^|[.!?]\s+|\n)\s*(?:The\s+)?(?:printed\s+|original\s+|official\s+)?(?:source|key|answer key)\s+(?:marks|keys)\s+(?:[A-E]|TRUE|FALSE|true|false|(?:the|this)\s+(?:statement|option)(?:\s+as)?\s+(?:TRUE|FALSE|true|false|correct))(?:\s*\([^)]*\))?(?:,\s*(?:which conflicts|but this is an archived)[^.\n]*)?\.(?=\s|$)/gi, '$1')
+      .replace(/(^|[.!?]\s+|\n)(\s*)(?:The\s+)?source\s+keys\s+(?=\S)(?!(?:[A-E]|TRUE|FALSE)\b)(\**(?:<u>)?)(\w)/gi, function (m, a, b, mk, c) { return a + b + mk + c.toUpperCase(); })
+      .replace(/(^|[.!?]\s+|\n)\s*Source has no official[^.\n]*\./gi, '$1').replace(/^\s+/, '').replace(/[ \t]+$/gm, '');
   }
   function rationaleRich(value) {
     value = sxNoDisclaimer(value);
@@ -3069,6 +3072,11 @@
       })
     };
   }
+  /* Clean a matching explanation: drop source-key notes and leading letter labels. */
+  function sxgWhyText(t) {
+    var v = sxNoDisclaimer(t || '').replace(/^\s*(?:\*\*)?\(?[A-E][.)](?:\*\*)?\s+/, '').trim();
+    return plain(v) ? v : '';
+  }
   function sxgRender(el, g) {
     var done = g.rows.filter(function (v) { return !!S.ans[v.id]; }).length, right = g.rows.filter(function (v) { return S.ans[v.id] && S.ans[v.id].ok; }).length;
     var q0 = g.rows[0], r0 = q0.raw;
@@ -3099,9 +3107,11 @@
         var plan = sxChoiceRatioPlan(r, v.letters), main = plan ? plan.main : r.rationale;
         var keyWhy = plan ? plan.texts[v.key] : r.choiceRationales && r.choiceRationales[v.key];
         var pickWhy = !x.ok && (plan ? plan.texts[x.p] : r.choiceRationales && r.choiceRationales[x.p]);
-        var body = (plain(keyWhy) ? '<div class="sxWhy rBlocks"><strong>' + esc(v.key) + '.</strong> ' + rationaleRich(keyWhy) + '</div>' : '') +
-          (plain(pickWhy) && plain(pickWhy) !== plain(keyWhy) ? '<div class="sxWhy rBlocks s-pickWhy"><strong>' + esc(x.p) + '.</strong> ' + rationaleRich(pickWhy) + '</div>' : '') +
-          (plain(main) && plain(main) !== plain(keyWhy) ? '<div class="sxXp rBlocks">' + rationaleRich(main) + '</div>' : '');
+        /* One note per item: the answer by name and why, then (only when wrong) why the pick doesn't fit. */
+        var kWhy = sxgWhyText(keyWhy) || sxgWhyText(main), pWhy = sxgWhyText(pickWhy);
+        var kName = plain(r.choices[v.key]) || v.key, pName = x.ok ? '' : (plain(r.choices[x.p]) || x.p);
+        var body = (kWhy ? '<div class="sxWhy rBlocks s-keyWhy"><strong>' + esc(kName) + '</strong>' + rationaleRich(kWhy) + '</div>' : '') +
+          (pWhy && plain(pWhy) !== plain(kWhy) ? '<div class="sxWhy rBlocks s-pickWhy"><strong>Why not ' + esc(pName) + '</strong>' + rationaleRich(pWhy) + '</div>' : '');
         if (body) row += '<details class="sxGWhy"' + (x.ok ? '' : ' open') + '><summary>Explanation</summary>' + body + '</details>';
       }
       return row + '</li>';
