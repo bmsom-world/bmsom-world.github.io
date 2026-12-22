@@ -265,6 +265,8 @@
     if (!sxBare(out)) return text;
     if (m) {
       var head = out.slice(0, m.index).trim(), tail = out.slice(m.index + m[0].length).trim();
+      /* The printed bank has more options than the buttons: keep it whole. */
+      if (new RegExp('^\\(?' + String.fromCharCode(letters[letters.length - 1].charCodeAt(0) + 1) + '[.)]\\s').test(sxBare(tail))) return text;
       var lead = sxBare(head).replace(/^(?:for\s+)?#?\s*\d+\s*[-–]\s*\d+\s*[.:]?\s*/i, '');
       if (/^(?:matching|match\b|quantitative|qc\b|variation|choose|steroid)/i.test(lead) || /\bmatching type\b/i.test(lead.slice(0, 40))) out = head + '\n' + tail;
       else out = head + '\n' + letters.map(function (l, i) { return l + '. ' + bare[i]; }).join('\n') + '\n' + tail;
