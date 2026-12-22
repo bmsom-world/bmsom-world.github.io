@@ -216,7 +216,9 @@
   var SX_INSTRUCTION = /^(?:\[|true or false|t\s*\/\s*f\b|match|matching|quantitative|for (?:items?|numbers?|questions?|nos?)\b|items?\b|questions?\s+\d|(?:choose|select|mark|shade|write|give|qc|vr)\b|directions?|instructions?|identif|classify|legend|use the|refer|case\b|answer\b|modified|give (?:one|the)\b)/i;
   function sxBare(s) { return s.replace(/\*\*|__|<\/?(?:u|b|i|em|strong|mark|sup|sub)>/gi, '').replace(/\s+/g, ' ').trim(); }
   function reflow(value) {
-    var raw = String(value == null ? '' : value);
+    /* PDF text layers: no-break spaces block wrapping, soft hyphens hide real ones. */
+    var raw = String(value == null ? '' : value).replace(/\u00a0/g, ' ').replace(/\u00ad/g, '-')
+      .replace(/^\s*\[Shared source context restored for standalone review\]\s*/i, '');
     if (!/[\r\n]|<br/i.test(raw)) return raw;
     var lines = raw.replace(/\r\n?/g, '\n').replace(/<br\s*\/?>/gi, '\n').split('\n');
     var bare = lines.map(sxBare), out = lines[0].trim();
@@ -245,6 +247,29 @@
       else out += ' ' + next;
     }
     return out.replace(/\n{3,}/g, '\n\n').trim();
+  }
+  /* Some papers' choices were also transcribed inline ("... A. x B. y C. z").
+     When that run matches the answer buttons word for word, drop the repeat
+     (or, inside a case, give each option its own line). Display only. */
+  function untangleOptions(value, choices, letters) {
+    var text = String(value == null ? '' : value).replace(/\u00a0/g, ' ').replace(/\u00ad/g, '-');
+    var T = '(?:\\*\\*|<\\/?u>)*';
+    var bare = (letters || []).map(function (l) { return sxBare(String((choices || {})[l] || '').replace(/\u00a0/g, ' ').replace(/\u00ad/g, '-')); });
+    if (bare.length < 3 || bare.some(function (c) { return !c; }) || bare.join('').length < 4) return text;
+    var run = letters.map(function (l, i) {
+      var words = bare[i].replace(/[.;,]+$/, '').split(' ').map(function (w) { return T + w.replace(/[.*+?^${}()|[\]\\]/g, '\\$&') + T; });
+      return '(?:' + l + '\\s?[.)]|\\(' + l + '\\))\\s*' + words.join('\\s*') + '(?![A-Za-z0-9])';
+    }).join('[\\s;,.]*');
+    var end = new RegExp('\\s' + run + '[\\s.;_]*$', 'i'), mid = new RegExp('\\s(' + run + ')([\\s;.]*)(?=\\S)', 'i');
+    var out = text.replace(end, ''), m = mid.exec(out);
+    if (!sxBare(out)) return text;
+    if (m) {
+      var head = out.slice(0, m.index).trim(), tail = out.slice(m.index + m[0].length).trim();
+      var lead = sxBare(head).replace(/^(?:for\s+)?#?\s*\d+\s*[-–]\s*\d+\s*[.:]?\s*/i, '');
+      if (/^(?:matching|match\b|quantitative|qc\b|variation|choose|steroid)/i.test(lead) || /\bmatching type\b/i.test(lead.slice(0, 40))) out = head + '\n' + tail;
+      else out = head + '\n' + letters.map(function (l, i) { return l + '. ' + bare[i]; }).join('\n') + '\n' + tail;
+    }
+    return out;
   }
   // Keep question wording and semantic typography; omit authored answer cues.
   // Unknown/attributed HTML remains escaped just like the feedback renderer.
@@ -1948,7 +1973,7 @@ function comparisonBoxes(parts, neutralFace) {
       (q.sf && q.sf !== 'Source not recorded' && q.sf.toLowerCase() !== String(q.ex || '').toLowerCase() ? '<span class="sxTag s-sf" title="Source file: ' + esc(String(q.raw.sourceTitle || q.sf)) + '">\uD83D\uDCC4 ' + esc(q.sf.length > 38 ? q.sf.slice(0, 36) + '…' : q.sf) + '</span>' : '') +
       (q.hy ? '<span class="sxTag s-hy">★ High-yield</span>' : '') +
       '<button class="sxStar ' + (S.star[q.id] ? 's-on' : '') + '" id="sxStarBtn" aria-pressed="' + !!S.star[q.id] + '">' + (S.star[q.id] ? '★ Starred' : '☆ Star') + '</button></div>' +
-      (comparison ? comparisonBoxes(comparison,questionFace)+'<div class="sxQ"><span class="sxN">'+(idx+1)+'.</span>'+(comparison.prompt?questionFace(comparison.prompt,x):'<span class="sxSrOnly">Compare the displayed items.</span>')+'</div>' : caseBox ? sxCaseHeader(caseBox)+'<div class="sxQ"><span class="sxN">' + (idx + 1) + '.</span>' + questionFace(caseBox.prompt,x) + '</div>' : (function(){var m=sxmKnown(q,true), text=m?sxmCase(r.stem,m.directions,m.caseFoldDirections):r.stem, show=m&&text!==String(r.stem||"");return (show?sxmBox("Instructions",m.directions,x)+sxmBox("Shared case",m.sharedCaseText,x):"")+'<div class="sxQ"><span class="sxN">' + (idx + 1) + '.</span>' + questionFace(show?text:sxSimpleTFStem(printedMatchingStem(r.stem),simpleTF), x) + '</div>';})()) +
+      (comparison ? comparisonBoxes(comparison,questionFace)+'<div class="sxQ"><span class="sxN">'+(idx+1)+'.</span>'+(comparison.prompt?questionFace(comparison.prompt,x):'<span class="sxSrOnly">Compare the displayed items.</span>')+'</div>' : caseBox ? sxCaseHeader(caseBox)+'<div class="sxQ"><span class="sxN">' + (idx + 1) + '.</span>' + questionFace(caseBox.prompt,x) + '</div>' : (function(){var m=sxmKnown(q,true), text=m?sxmCase(r.stem,m.directions,m.caseFoldDirections):r.stem, show=m&&text!==String(r.stem||"");return (show?sxmBox("Instructions",m.directions,x)+sxmBox("Shared case",m.sharedCaseText,x):"")+'<div class="sxQ"><span class="sxN">' + (idx + 1) + '.</span>' + questionFace(show?text:untangleOptions(sxSimpleTFStem(printedMatchingStem(r.stem),simpleTF),r.choices,q.letters), x) + '</div>';})()) +
       (q.fig.length ? '<div class="sxFig">' + q.fig.map(function (f) { return img(f, 'Question figure'); }).join('') + '</div>' : '');
     if (q.open) {
       if (!x && idOpen) {
