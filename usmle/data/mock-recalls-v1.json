@@ -94,7 +94,7 @@
    "id": "mrc-005",
    "edition": "MOCK-RECALLS",
    "item": 5,
-   "discipline": "Biochemistry",
+   "discipline": "Biochemistry & genetics",
    "topic": "Genetic disorders",
    "stem": "A 6-month-old becomes lethargic and vomits after fruit juice is added to his diet. Labs show hypoglycemia and low phosphate. Milk feeds were always tolerated. Which enzyme is deficient?",
    "choices": {
@@ -116,7 +116,7 @@
    "id": "mrc-006",
    "edition": "MOCK-RECALLS",
    "item": 6,
-   "discipline": "Biochemistry",
+   "discipline": "Biochemistry & genetics",
    "topic": "Vitamins",
    "stem": "A man with chronic alcohol use develops confusion, ataxia and eye movement abnormalities. Which enzyme has reduced activity because of his deficiency?",
    "choices": {
@@ -292,7 +292,7 @@
    "id": "mrc-014",
    "edition": "MOCK-RECALLS",
    "item": 14,
-   "discipline": "Anatomy",
+   "discipline": "Neurology & anatomy",
    "topic": "Upper limb",
    "stem": "After a midshaft fracture of the humerus, a man cannot extend his wrist. Where is sensory loss most likely?",
    "choices": {
@@ -314,7 +314,7 @@
    "id": "mrc-015",
    "edition": "MOCK-RECALLS",
    "item": 15,
-   "discipline": "Anatomy",
+   "discipline": "Neurology & anatomy",
    "topic": "Neuroanatomy",
    "stem": "A man has weakness of the right arm and leg and his tongue deviates to the left when he sticks it out. Which artery is most likely blocked?",
    "choices": {
@@ -336,7 +336,7 @@
    "id": "mrc-016",
    "edition": "MOCK-RECALLS",
    "item": 16,
-   "discipline": "Behavioral science",
+   "discipline": "Biostatistics",
    "topic": "Biostatistics",
    "stem": "A new test for a disease has a sensitivity of 90% and a specificity of 80%. It is used in 1,000 people, 100 of whom have the disease. What is the positive predictive value, to the nearest percent?",
    "choices": {
@@ -358,7 +358,7 @@
    "id": "mrc-017",
    "edition": "MOCK-RECALLS",
    "item": 17,
-   "discipline": "Behavioral science",
+   "discipline": "Biostatistics",
    "topic": "Study design",
    "stem": "Researchers pick 200 people with bladder cancer and 200 without it, then ask about past dye exposure. Which measure can this study calculate directly?",
    "choices": {
@@ -402,7 +402,7 @@
    "id": "mrc-019",
    "edition": "MOCK-RECALLS",
    "item": 19,
-   "discipline": "Hematology",
+   "discipline": "Hematology & oncology",
    "topic": "Coagulation",
    "stem": "A woman with heavy periods and nosebleeds since childhood has a normal platelet count, a prolonged bleeding time and a mildly prolonged aPTT. Her mother has the same problem. Which treatment releases the missing factor from her own endothelium?",
    "choices": {
@@ -440,6 +440,886 @@
     "B": "Its main driver is persistent **<u>high-risk HPV</u>**.",
     "C": "Torsion is a mechanical risk of a **<u>large ovarian mass</u>**, not an estrogen effect.",
     "D": "Without **<u>progesterone</u>**, the lining is never opposed or shed regularly."
+   }
+  },
+  {
+   "id": "mrc-021",
+   "edition": "MOCK-RECALLS",
+   "item": 21,
+   "discipline": "Biochemistry & genetics",
+   "topic": "Collagen",
+   "stem": "A 4-year-old has had five fractures from minor falls. His sclerae are blue and his father has early hearing loss. Which protein is abnormal?",
+   "choices": {
+    "A": "Type I collagen",
+    "B": "Type II collagen",
+    "C": "Fibrillin-1",
+    "D": "Type IV collagen"
+   },
+   "key": "A",
+   "rationale": "Fragile bones, blue sclerae and hearing loss fit **<u>osteogenesis imperfecta</u>**, usually from COL1A1 or COL1A2 variants.",
+   "perChoice": {
+    "A": "It forms **<u>bone, sclera and dentin</u>**.",
+    "B": "It forms **<u>cartilage and vitreous</u>**.",
+    "C": "Its loss causes **<u>Marfan syndrome</u>**.",
+    "D": "It forms **<u>basement membrane</u>**, as in Alport syndrome."
+   }
+  },
+  {
+   "id": "mrc-022",
+   "edition": "MOCK-RECALLS",
+   "item": 22,
+   "discipline": "Biochemistry & genetics",
+   "topic": "Lysosomal storage",
+   "stem": "A 7-month-old loses motor milestones and startles easily. A cherry-red macular spot is seen, and the liver and spleen are normal in size. What accumulates in his neurons?",
+   "choices": {
+    "A": "Sphingomyelin",
+    "B": "GM2 ganglioside",
+    "C": "Glucocerebroside",
+    "D": "Heparan sulfate"
+   },
+   "key": "B",
+   "rationale": "Regression with a cherry-red spot and **<u>no organomegaly</u>** points to Tay-Sachs disease, caused by hexosaminidase A deficiency.",
+   "perChoice": {
+    "A": "Niemann-Pick disease also has **<u>hepatosplenomegaly</u>**.",
+    "B": "It builds up when **<u>hexosaminidase A</u>** is missing.",
+    "C": "Gaucher disease causes **<u>bone pain and splenomegaly</u>**.",
+    "D": "It builds up in **<u>mucopolysaccharidoses</u>**."
+   }
+  },
+  {
+   "id": "mrc-023",
+   "edition": "MOCK-RECALLS",
+   "item": 23,
+   "discipline": "Biochemistry & genetics",
+   "topic": "Urea cycle",
+   "stem": "A 3-day-old boy becomes sleepy and vomits. Ammonia is very high, orotic acid is raised in the urine, and citrulline is low. How is this condition inherited?",
+   "choices": {
+    "A": "Autosomal dominant",
+    "B": "Mitochondrial",
+    "C": "X-linked recessive",
+    "D": "Autosomal recessive"
+   },
+   "key": "C",
+   "rationale": "High ammonia with **<u>high orotic acid</u>** is ornithine transcarbamylase deficiency. Carbamoyl phosphate spills into pyrimidine synthesis.",
+   "perChoice": {
+    "A": "It does not pass from **<u>each affected parent to half the children</u>**.",
+    "B": "It is not passed only by **<u>mothers through mitochondria</u>**.",
+    "C": "OTC is the one common urea cycle defect that is **<u>X-linked</u>**.",
+    "D": "This is true of **<u>most other</u>** urea cycle defects."
+   }
+  },
+  {
+   "id": "mrc-024",
+   "edition": "MOCK-RECALLS",
+   "item": 24,
+   "discipline": "Biochemistry & genetics",
+   "topic": "Fatty acid oxidation",
+   "stem": "A toddler who skipped meals during a cold has a seizure. Glucose is 32 mg/dL and urine ketones are almost absent. Medium-chain acylcarnitines are raised. What should the parents be told to avoid?",
+   "choices": {
+    "A": "Dairy products",
+    "B": "Fructose",
+    "C": "High-protein meals",
+    "D": "Prolonged fasting"
+   },
+   "key": "D",
+   "rationale": "**<u>Hypoketotic hypoglycemia</u>** during fasting is typical of medium-chain acyl-CoA dehydrogenase deficiency.",
+   "perChoice": {
+    "A": "Milk avoidance treats **<u>galactosemia</u>**.",
+    "B": "Fructose avoidance treats **<u>aldolase B</u>** deficiency.",
+    "C": "Protein limits are used in **<u>urea cycle</u>** defects.",
+    "D": "Fasting forces the body to rely on **<u>fat oxidation</u>**, which is blocked."
+   }
+  },
+  {
+   "id": "mrc-025",
+   "edition": "MOCK-RECALLS",
+   "item": 25,
+   "discipline": "Biochemistry & genetics",
+   "topic": "Imprinting",
+   "stem": "A 5-year-old was floppy and fed poorly as an infant. He now eats constantly and is obese with small hands. Methylation testing of 15q11-q13 is abnormal. What was lost?",
+   "choices": {
+    "A": "Expression of paternal genes",
+    "B": "Expression of maternal UBE3A",
+    "C": "One copy of chromosome 21",
+    "D": "The FMR1 protein"
+   },
+   "key": "A",
+   "rationale": "Prader-Willi syndrome occurs when the **<u>paternal</u>** 15q11-q13 region is not expressed. The maternal copy is normally silenced.",
+   "perChoice": {
+    "A": "The active **<u>paternal</u>** copy is deleted or absent.",
+    "B": "Loss of maternal UBE3A causes **<u>Angelman syndrome</u>**.",
+    "C": "Down syndrome is a **<u>gain</u>** of chromosome 21.",
+    "D": "Loss of it causes **<u>fragile X syndrome</u>**."
+   }
+  },
+  {
+   "id": "mrc-026",
+   "edition": "MOCK-RECALLS",
+   "item": 26,
+   "discipline": "Biochemistry & genetics",
+   "topic": "Vitamins",
+   "stem": "A man eats mostly untreated corn and has diarrhea, memory problems and a scaly rash around his neck. Which reaction type depends on the coenzyme made from the vitamin he lacks?",
+   "choices": {
+    "A": "Carboxylation",
+    "B": "Oxidation-reduction",
+    "C": "Transamination",
+    "D": "Hydroxylation of proline"
+   },
+   "key": "B",
+   "rationale": "Dermatitis, diarrhea and dementia are **<u>pellagra</u>** from niacin (B3) deficiency. Niacin forms NAD and NADP.",
+   "perChoice": {
+    "A": "It needs **<u>biotin</u>**.",
+    "B": "**<u>NAD and NADP</u>** carry electrons in these reactions.",
+    "C": "It needs **<u>pyridoxal phosphate (B6)</u>**.",
+    "D": "It needs **<u>vitamin C</u>**."
+   }
+  },
+  {
+   "id": "mrc-027",
+   "edition": "MOCK-RECALLS",
+   "item": 27,
+   "discipline": "Biochemistry & genetics",
+   "topic": "Lab methods",
+   "stem": "A researcher wants to know whether a tumor makes more of a certain protein than normal tissue. Which method measures this directly?",
+   "choices": {
+    "A": "Southern blot",
+    "B": "Northern blot",
+    "C": "Western blot",
+    "D": "Karyotype"
+   },
+   "key": "C",
+   "rationale": "Western blot separates **<u>proteins</u>** by size and detects them with a labeled antibody.",
+   "perChoice": {
+    "A": "It detects **<u>DNA</u>**.",
+    "B": "It detects **<u>RNA</u>**, which may not match protein level.",
+    "C": "It uses **<u>antibodies against protein</u>**.",
+    "D": "It shows **<u>chromosome number and structure</u>**."
+   }
+  },
+  {
+   "id": "mrc-028",
+   "edition": "MOCK-RECALLS",
+   "item": 28,
+   "discipline": "Gastrointestinal",
+   "topic": "Esophagus",
+   "stem": "A woman has trouble swallowing both solids and liquids. Manometry shows no peristalsis and a lower esophageal sphincter that does not relax. Loss of which neurons best explains this?",
+   "choices": {
+    "A": "Cholinergic excitatory neurons",
+    "B": "Submucosal sensory neurons",
+    "C": "Vagal motor neurons to skeletal muscle",
+    "D": "Inhibitory neurons that release nitric oxide and VIP"
+   },
+   "key": "D",
+   "rationale": "Achalasia results from loss of **<u>inhibitory myenteric neurons</u>**, so the sphincter stays contracted.",
+   "perChoice": {
+    "A": "Their loss would **<u>weaken</u>** contraction.",
+    "B": "They mainly regulate **<u>secretion</u>**.",
+    "C": "These supply the **<u>upper</u>** esophagus.",
+    "D": "Without **<u>nitric oxide and VIP</u>**, the sphincter cannot relax."
+   }
+  },
+  {
+   "id": "mrc-029",
+   "edition": "MOCK-RECALLS",
+   "item": 29,
+   "discipline": "Gastrointestinal",
+   "topic": "Malabsorption",
+   "stem": "A woman has bloating, iron deficiency and an itchy blistering rash on her elbows. Tissue transglutaminase IgA is positive. Which biopsy change is expected in the duodenum?",
+   "choices": {
+    "A": "Villous atrophy with crypt hyperplasia",
+    "B": "Foamy macrophages full of PAS-positive material",
+    "C": "Transmural granulomas",
+    "D": "Normal villi with flattened crypts"
+   },
+   "key": "A",
+   "rationale": "Celiac disease with dermatitis herpetiformis causes **<u>villous atrophy</u>**, crypt hyperplasia and intraepithelial lymphocytes.",
+   "perChoice": {
+    "A": "Gluten-driven T cells **<u>damage the villi</u>**.",
+    "B": "This is **<u>Whipple disease</u>**.",
+    "C": "This is **<u>Crohn disease</u>**.",
+    "D": "It does not match the **<u>loss of absorptive surface</u>** here."
+   }
+  },
+  {
+   "id": "mrc-030",
+   "edition": "MOCK-RECALLS",
+   "item": 30,
+   "discipline": "Gastrointestinal",
+   "topic": "Liver",
+   "stem": "A 19-year-old has tremor, mood changes and raised liver enzymes. Ceruloplasmin is low, and a brown ring is seen at the edge of each cornea. Which process is impaired?",
+   "choices": {
+    "A": "Iron uptake from the gut",
+    "B": "Copper excretion into bile",
+    "C": "Bilirubin conjugation",
+    "D": "Bile acid synthesis"
+   },
+   "key": "B",
+   "rationale": "Wilson disease comes from **<u>ATP7B</u>** variants. Copper cannot be loaded onto ceruloplasmin or sent into bile.",
+   "perChoice": {
+    "A": "Too much iron uptake causes **<u>hemochromatosis</u>**.",
+    "B": "Trapped **<u>copper</u>** damages liver, basal ganglia and cornea.",
+    "C": "Its failure causes **<u>Crigler-Najjar or Gilbert</u>** syndrome.",
+    "D": "This would mainly cause **<u>cholestasis and fat malabsorption</u>**."
+   }
+  },
+  {
+   "id": "mrc-031",
+   "edition": "MOCK-RECALLS",
+   "item": 31,
+   "discipline": "Gastrointestinal",
+   "topic": "Hormones",
+   "stem": "A man has many ulcers beyond the duodenal bulb and chronic diarrhea. Fasting gastrin rises further after secretin is given. What is the source of the gastrin?",
+   "choices": {
+    "A": "Parietal cells",
+    "B": "G cells suppressed by low pH",
+    "C": "A neuroendocrine tumor",
+    "D": "S cells of the duodenum"
+   },
+   "key": "C",
+   "rationale": "A **<u>rise in gastrin after secretin</u>** is typical of a gastrinoma (Zollinger-Ellison syndrome).",
+   "perChoice": {
+    "A": "They secrete **<u>acid and intrinsic factor</u>**.",
+    "B": "Normal G cells are **<u>inhibited</u>** by secretin.",
+    "C": "A **<u>gastrinoma</u>** releases gastrin without feedback control.",
+    "D": "They release **<u>secretin</u>**."
+   }
+  },
+  {
+   "id": "mrc-032",
+   "edition": "MOCK-RECALLS",
+   "item": 32,
+   "discipline": "Gastrointestinal",
+   "topic": "Embryology",
+   "stem": "A newborn vomits green fluid on day 2. Imaging shows the small bowel twisted around the superior mesenteric artery. Which event went wrong?",
+   "choices": {
+    "A": "Recanalization of the duodenum",
+    "B": "Migration of neural crest cells",
+    "C": "Closure of the vitelline duct",
+    "D": "Rotation of the midgut"
+   },
+   "key": "D",
+   "rationale": "Bilious vomiting with a twisted bowel suggests **<u>malrotation with volvulus</u>**, which needs urgent surgery.",
+   "perChoice": {
+    "A": "This causes **<u>duodenal atresia</u>** with a double bubble.",
+    "B": "This causes **<u>Hirschsprung disease</u>**.",
+    "C": "This causes a **<u>Meckel diverticulum</u>**.",
+    "D": "Failed rotation leaves a **<u>narrow mesenteric base</u>** that can twist."
+   }
+  },
+  {
+   "id": "mrc-033",
+   "edition": "MOCK-RECALLS",
+   "item": 33,
+   "discipline": "Microbiology",
+   "topic": "Bacteria",
+   "stem": "A gardener has a painless ulcer on his finger and a line of nodules up his arm. Culture at 25°C grows a mold, and at 37°C it grows a yeast. Which organism is responsible?",
+   "choices": {
+    "A": "Sporothrix schenckii",
+    "B": "Aspergillus fumigatus",
+    "C": "Nocardia brasiliensis",
+    "D": "Candida albicans"
+   },
+   "key": "A",
+   "rationale": "Nodules along the lymphatics after a plant injury suggest **<u>sporotrichosis</u>**, caused by a dimorphic fungus.",
+   "perChoice": {
+    "A": "It is a **<u>dimorphic</u>** fungus that enters through thorn pricks.",
+    "B": "It stays a **<u>mold</u>** at both temperatures.",
+    "C": "It is a weakly acid-fast **<u>bacterium</u>**.",
+    "D": "It is not acquired from **<u>plants</u>** in this way."
+   }
+  },
+  {
+   "id": "mrc-034",
+   "edition": "MOCK-RECALLS",
+   "item": 34,
+   "discipline": "Microbiology",
+   "topic": "Toxins",
+   "stem": "A child has a sore throat and a gray membrane that bleeds when scraped. His neck is swollen. What does the toxin inactivate?",
+   "choices": {
+    "A": "The 60S ribosomal subunit by removing adenine",
+    "B": "Elongation factor 2",
+    "C": "Gs protein",
+    "D": "SNARE proteins"
+   },
+   "key": "B",
+   "rationale": "Diphtheria toxin **<u>ADP-ribosylates EF-2</u>**, which stops protein synthesis and kills epithelial cells.",
+   "perChoice": {
+    "A": "This is **<u>Shiga toxin</u>**.",
+    "B": "Blocking **<u>EF-2</u>** halts translation.",
+    "C": "**<u>Cholera toxin</u>** keeps Gs switched on.",
+    "D": "They are cut by **<u>tetanus and botulinum</u>** toxins."
+   }
+  },
+  {
+   "id": "mrc-035",
+   "edition": "MOCK-RECALLS",
+   "item": 35,
+   "discipline": "Microbiology",
+   "topic": "Viruses",
+   "stem": "A 10-month-old has 3 days of high fever. The fever stops, and a pink rash then appears on his trunk. Which virus is most likely?",
+   "choices": {
+    "A": "Parvovirus B19",
+    "B": "Measles virus",
+    "C": "Human herpesvirus 6",
+    "D": "Coxsackievirus A"
+   },
+   "key": "C",
+   "rationale": "A rash that appears **<u>after the fever ends</u>** is typical of roseola.",
+   "perChoice": {
+    "A": "It causes **<u>slapped-cheek</u>** rash.",
+    "B": "Its rash starts **<u>during</u>** fever, with cough and Koplik spots.",
+    "C": "It is the usual cause of **<u>roseola</u>** and febrile seizures.",
+    "D": "It causes **<u>hand, foot and mouth</u>** disease."
+   }
+  },
+  {
+   "id": "mrc-036",
+   "edition": "MOCK-RECALLS",
+   "item": 36,
+   "discipline": "Microbiology",
+   "topic": "Parasites",
+   "stem": "A child has itching around the anus that is worse at night. Clear tape pressed to the skin shows oval eggs that are flat on one side. How did he most likely get infected?",
+   "choices": {
+    "A": "Walking barefoot on soil",
+    "B": "Eating undercooked pork",
+    "C": "A mosquito bite",
+    "D": "Swallowing eggs from hands or bedding"
+   },
+   "key": "D",
+   "rationale": "**<u>Enterobius vermicularis</u>** lays eggs around the anus at night. Scratching and shared bedding spread it.",
+   "perChoice": {
+    "A": "This is how **<u>hookworm and Strongyloides</u>** enter.",
+    "B": "This is how **<u>Taenia solium and Trichinella</u>** spread.",
+    "C": "This is how **<u>malaria and filaria</u>** spread.",
+    "D": "The spread is **<u>fecal-oral</u>**, so close contacts are often treated."
+   }
+  },
+  {
+   "id": "mrc-037",
+   "edition": "MOCK-RECALLS",
+   "item": 37,
+   "discipline": "Microbiology",
+   "topic": "Resistance",
+   "stem": "A hospital isolate of Staphylococcus aureus is resistant to all penicillins, even with a beta-lactamase inhibitor. Which change explains this?",
+   "choices": {
+    "A": "An altered penicillin-binding protein",
+    "B": "Loss of outer membrane porins",
+    "C": "Methylation of the 23S ribosome",
+    "D": "An efflux pump for tetracyclines"
+   },
+   "key": "A",
+   "rationale": "MRSA carries **<u>mecA</u>**, which codes for PBP2a. Beta-lactams bind it poorly.",
+   "perChoice": {
+    "A": "**<u>PBP2a</u>** keeps building cell wall despite the drug.",
+    "B": "Porins belong to **<u>gram-negative</u>** bacteria.",
+    "C": "This gives resistance to **<u>macrolides</u>**.",
+    "D": "This affects **<u>tetracyclines</u>** only."
+   }
+  },
+  {
+   "id": "mrc-038",
+   "edition": "MOCK-RECALLS",
+   "item": 38,
+   "discipline": "Renal",
+   "topic": "Glomerular disease",
+   "stem": "A boy has cola-colored urine 3 weeks after a skin infection. C3 is low. What does electron microscopy show?",
+   "choices": {
+    "A": "Foot process effacement only",
+    "B": "Subepithelial humps",
+    "C": "Splitting of the basement membrane into layers",
+    "D": "Mesangial IgA deposits"
+   },
+   "key": "B",
+   "rationale": "This is **<u>poststreptococcal glomerulonephritis</u>**, with immune complexes under the podocytes.",
+   "perChoice": {
+    "A": "This is **<u>minimal change disease</u>**.",
+    "B": "The humps are **<u>immune complexes</u>** with C3 and IgG.",
+    "C": "This is **<u>Alport syndrome</u>**.",
+    "D": "IgA nephropathy follows an infection by **<u>days</u>**, and C3 is normal."
+   }
+  },
+  {
+   "id": "mrc-039",
+   "edition": "MOCK-RECALLS",
+   "item": 39,
+   "discipline": "Renal",
+   "topic": "Acid-base",
+   "stem": "A patient has pH 7.28, bicarbonate 14 mEq/L, sodium 140 mEq/L and chloride 102 mEq/L. Which cause fits best?",
+   "choices": {
+    "A": "Diarrhea",
+    "B": "Renal tubular acidosis",
+    "C": "Diabetic ketoacidosis",
+    "D": "Acetazolamide use"
+   },
+   "key": "C",
+   "rationale": "The anion gap is 140 − (102 + 14) = **<u>24</u>**, so acids other than HCl are present.",
+   "perChoice": {
+    "A": "It causes a **<u>normal gap</u>** from bicarbonate loss.",
+    "B": "It causes a **<u>normal gap</u>** acidosis.",
+    "C": "**<u>Ketoacids</u>** raise the gap.",
+    "D": "It wastes bicarbonate with a **<u>normal gap</u>**."
+   }
+  },
+  {
+   "id": "mrc-040",
+   "edition": "MOCK-RECALLS",
+   "item": 40,
+   "discipline": "Renal",
+   "topic": "Tubular transport",
+   "stem": "A teenager has low potassium, metabolic alkalosis, normal blood pressure and low urine calcium. Which transporter is most likely defective?",
+   "choices": {
+    "A": "Na-K-2Cl cotransporter",
+    "B": "Epithelial sodium channel (gain of function)",
+    "C": "Proximal Na-glucose cotransporter",
+    "D": "Na-Cl cotransporter"
+   },
+   "key": "D",
+   "rationale": "Gitelman syndrome acts like a **<u>thiazide</u>**, which lowers urine calcium.",
+   "perChoice": {
+    "A": "Bartter syndrome acts like a loop diuretic and **<u>raises</u>** urine calcium.",
+    "B": "Liddle syndrome causes **<u>hypertension</u>**.",
+    "C": "Its loss causes **<u>glucose in urine</u>** without alkalosis.",
+    "D": "It sits in the **<u>distal convoluted tubule</u>**."
+   }
+  },
+  {
+   "id": "mrc-041",
+   "edition": "MOCK-RECALLS",
+   "item": 41,
+   "discipline": "Renal",
+   "topic": "Stones",
+   "stem": "A woman with repeated urinary infections has a large branching kidney stone and urine pH of 8. Which organism is most likely?",
+   "choices": {
+    "A": "Proteus mirabilis",
+    "B": "Escherichia coli",
+    "C": "Enterococcus faecalis",
+    "D": "Staphylococcus aureus"
+   },
+   "key": "A",
+   "rationale": "**<u>Urease</u>** splits urea into ammonia, which raises pH and forms struvite stones.",
+   "perChoice": {
+    "A": "It makes **<u>urease</u>** and swarms on agar.",
+    "B": "It is the commonest cause of urinary infection but is **<u>urease negative</u>**.",
+    "C": "It is **<u>urease negative</u>**.",
+    "D": "It is not the typical cause of **<u>staghorn</u>** stones."
+   }
+  },
+  {
+   "id": "mrc-042",
+   "edition": "MOCK-RECALLS",
+   "item": 42,
+   "discipline": "Renal",
+   "topic": "Acute injury",
+   "stem": "A man is hypotensive for hours after major bleeding. Creatinine rises, and urine shows muddy brown casts. FENa is 4%. Which part of the nephron is most at risk?",
+   "choices": {
+    "A": "Glomerular endothelium",
+    "B": "Straight proximal tubule and thick ascending limb",
+    "C": "Bowman capsule",
+    "D": "Papillary collecting duct"
+   },
+   "key": "B",
+   "rationale": "This is **<u>ischemic acute tubular necrosis</u>**. These segments work hard in the poorly oxygenated outer medulla.",
+   "perChoice": {
+    "A": "Damage here would give **<u>hematuria or proteinuria</u>**.",
+    "B": "They have **<u>high ATP demand and low oxygen</u>**.",
+    "C": "It does little **<u>active transport</u>**.",
+    "D": "Papillary necrosis is linked to **<u>NSAIDs, sickle cell disease and diabetes</u>**."
+   }
+  },
+  {
+   "id": "mrc-043",
+   "edition": "MOCK-RECALLS",
+   "item": 43,
+   "discipline": "Pharmacology",
+   "topic": "Autonomics",
+   "stem": "A patient takes a drug that raises blood pressure and causes the heart rate to fall. The fall in heart rate is blocked by atropine. Which drug fits best?",
+   "choices": {
+    "A": "Isoproterenol",
+    "B": "Dobutamine",
+    "C": "Phenylephrine",
+    "D": "Albuterol"
+   },
+   "key": "C",
+   "rationale": "An **<u>alpha-1 agonist</u>** raises resistance and pressure, and the baroreflex then slows the heart through the vagus.",
+   "perChoice": {
+    "A": "It is a beta agonist that **<u>raises</u>** heart rate.",
+    "B": "It mainly raises **<u>contractility</u>** through beta-1.",
+    "C": "Reflex bradycardia is **<u>vagal</u>**, so atropine blocks it.",
+    "D": "It is a **<u>beta-2</u>** agonist and can cause tachycardia."
+   }
+  },
+  {
+   "id": "mrc-044",
+   "edition": "MOCK-RECALLS",
+   "item": 44,
+   "discipline": "Pharmacology",
+   "topic": "Diuretics",
+   "stem": "A man with heart failure starts a drug that improves survival but causes breast enlargement. Which receptor in the kidney does it block?",
+   "choices": {
+    "A": "Angiotensin II type 1 receptor",
+    "B": "V2 receptor",
+    "C": "Beta-1 receptor",
+    "D": "Mineralocorticoid receptor"
+   },
+   "key": "D",
+   "rationale": "**<u>Spironolactone</u>** blocks aldosterone. It also blocks androgen receptors, which explains gynecomastia.",
+   "perChoice": {
+    "A": "**<u>Losartan</u>** blocks it and does not cause gynecomastia.",
+    "B": "**<u>Tolvaptan</u>** blocks it.",
+    "C": "**<u>Metoprolol</u>** blocks it.",
+    "D": "Eplerenone is the **<u>more selective</u>** option."
+   }
+  },
+  {
+   "id": "mrc-045",
+   "edition": "MOCK-RECALLS",
+   "item": 45,
+   "discipline": "Pharmacology",
+   "topic": "Pharmacokinetics",
+   "stem": "A doctor wants to reach a plasma level of 6 mg/L right away with an oral drug. The volume of distribution is 50 L and bioavailability is 75%. What loading dose is needed?",
+   "choices": {
+    "A": "400 mg",
+    "B": "300 mg",
+    "C": "225 mg",
+    "D": "40 mg"
+   },
+   "key": "A",
+   "rationale": "Loading dose = target level × Vd / F = 6 × 50 / 0.75 = **<u>400 mg</u>**. Clearance does not affect it.",
+   "perChoice": {
+    "A": "Dividing by **<u>0.75</u>** makes up for the drug that is not absorbed.",
+    "B": "This leaves out **<u>bioavailability</u>** and fits an IV dose.",
+    "C": "This **<u>multiplies</u>** by 0.75 when it should divide.",
+    "D": "This is **<u>ten times too low</u>**."
+   }
+  },
+  {
+   "id": "mrc-046",
+   "edition": "MOCK-RECALLS",
+   "item": 46,
+   "discipline": "Pharmacology",
+   "topic": "Adverse effects",
+   "stem": "A woman on long-term treatment for rheumatoid arthritis is told to have regular eye exams. Which drug is she most likely taking?",
+   "choices": {
+    "A": "Methotrexate",
+    "B": "Hydroxychloroquine",
+    "C": "Sulfasalazine",
+    "D": "Etanercept"
+   },
+   "key": "B",
+   "rationale": "Hydroxychloroquine can cause **<u>irreversible retinopathy</u>**, so retinal screening is advised.",
+   "perChoice": {
+    "A": "It needs **<u>liver and blood count</u>** checks.",
+    "B": "It collects in the **<u>retinal pigment epithelium</u>**.",
+    "C": "It can cause **<u>rash and blood count changes</u>**.",
+    "D": "It needs **<u>tuberculosis</u>** screening first."
+   }
+  },
+  {
+   "id": "mrc-047",
+   "edition": "MOCK-RECALLS",
+   "item": 47,
+   "discipline": "Hematology & oncology",
+   "topic": "Anemia",
+   "stem": "A woman has fatigue and numb feet. MCV is 118 fL. Homocysteine and methylmalonic acid are both raised. What is deficient?",
+   "choices": {
+    "A": "Folate",
+    "B": "Iron",
+    "C": "Vitamin B12",
+    "D": "Copper"
+   },
+   "key": "C",
+   "rationale": "A raised **<u>methylmalonic acid</u>** separates B12 deficiency from folate deficiency.",
+   "perChoice": {
+    "A": "It raises **<u>homocysteine only</u>** and does not cause neuropathy.",
+    "B": "It causes **<u>microcytic</u>** anemia.",
+    "C": "B12 is needed for **<u>both</u>** pathways and for myelin.",
+    "D": "It does not raise **<u>methylmalonic acid</u>**."
+   }
+  },
+  {
+   "id": "mrc-048",
+   "edition": "MOCK-RECALLS",
+   "item": 48,
+   "discipline": "Hematology & oncology",
+   "topic": "Lymphoma",
+   "stem": "A young man has a painless neck mass. Biopsy shows large cells with two nuclei and prominent nucleoli in a mixed inflammatory background. Which markers do these cells usually carry?",
+   "choices": {
+    "A": "CD20 and CD10",
+    "B": "CD3 and CD4",
+    "C": "CD5 and CD23",
+    "D": "CD15 and CD30"
+   },
+   "key": "D",
+   "rationale": "Reed-Sternberg cells define **<u>classic Hodgkin lymphoma</u>**.",
+   "perChoice": {
+    "A": "These fit **<u>follicular or Burkitt</u>** lymphoma.",
+    "B": "These fit **<u>T-cell</u>** tumors.",
+    "C": "These fit **<u>chronic lymphocytic leukemia</u>**.",
+    "D": "These are the usual **<u>Reed-Sternberg</u>** markers."
+   }
+  },
+  {
+   "id": "mrc-049",
+   "edition": "MOCK-RECALLS",
+   "item": 49,
+   "discipline": "Hematology & oncology",
+   "topic": "Hemolysis",
+   "stem": "A man develops jaundice and dark urine 2 days after taking primaquine. Smear shows cells with small bites missing. What does the missing enzyme normally make?",
+   "choices": {
+    "A": "NADPH",
+    "B": "ATP",
+    "C": "2,3-BPG",
+    "D": "NADH"
+   },
+   "key": "A",
+   "rationale": "G6PD makes **<u>NADPH</u>**, which keeps glutathione reduced. Without it, oxidants damage hemoglobin.",
+   "perChoice": {
+    "A": "It protects red cells from **<u>oxidative stress</u>**.",
+    "B": "Low ATP occurs in **<u>pyruvate kinase</u>** deficiency.",
+    "C": "It shifts the **<u>oxygen curve</u>** and is made in glycolysis.",
+    "D": "It is used by **<u>methemoglobin reductase</u>**."
+   }
+  },
+  {
+   "id": "mrc-050",
+   "edition": "MOCK-RECALLS",
+   "item": 50,
+   "discipline": "Hematology & oncology",
+   "topic": "Tumor genetics",
+   "stem": "A man has a very high white count with cells at all stages of maturation. A 9;22 translocation is found. What type of drug targets the product directly?",
+   "choices": {
+    "A": "Proteasome inhibitor",
+    "B": "Tyrosine kinase inhibitor",
+    "C": "Anti-CD20 antibody",
+    "D": "Retinoic acid"
+   },
+   "key": "B",
+   "rationale": "The Philadelphia chromosome makes **<u>BCR-ABL</u>**, an always-active tyrosine kinase that drives chronic myeloid leukemia.",
+   "perChoice": {
+    "A": "It treats **<u>multiple myeloma</u>**.",
+    "B": "**<u>Imatinib</u>** blocks the ATP site of BCR-ABL.",
+    "C": "It treats **<u>B-cell</u>** tumors.",
+    "D": "It treats **<u>acute promyelocytic leukemia</u>**, which has a 15;17 translocation."
+   }
+  },
+  {
+   "id": "mrc-051",
+   "edition": "MOCK-RECALLS",
+   "item": 51,
+   "discipline": "Reproductive",
+   "topic": "Pregnancy",
+   "stem": "A woman at 34 weeks has blood pressure of 168/112 mmHg, protein in the urine and a headache. What is the main starting event in this disease?",
+   "choices": {
+    "A": "Excess amniotic fluid",
+    "B": "Maternal antibodies to platelets",
+    "C": "Poor remodeling of the spiral arteries",
+    "D": "Early rupture of membranes"
+   },
+   "key": "C",
+   "rationale": "In **<u>preeclampsia</u>**, a poorly perfused placenta releases factors that damage the maternal endothelium.",
+   "perChoice": {
+    "A": "It can stretch the uterus but does **<u>not start</u>** this disease.",
+    "B": "This occurs in **<u>immune thrombocytopenia</u>**.",
+    "C": "Narrow **<u>spiral arteries</u>** leave the placenta short of blood.",
+    "D": "It leads to **<u>preterm labor or infection</u>**."
+   }
+  },
+  {
+   "id": "mrc-052",
+   "edition": "MOCK-RECALLS",
+   "item": 52,
+   "discipline": "Reproductive",
+   "topic": "Sexual development",
+   "stem": "A 16-year-old girl has never had a period. She has breast development but little pubic hair, and no uterus is seen. Karyotype is 46,XY. What is the cause?",
+   "choices": {
+    "A": "5-alpha-reductase deficiency",
+    "B": "Absent Müllerian ducts in a 46,XX person",
+    "C": "Gonadotropin-releasing hormone deficiency",
+    "D": "Androgen receptor defect"
+   },
+   "key": "D",
+   "rationale": "In complete androgen insensitivity, testosterone is made but **<u>cannot act</u>**. Some is converted to estrogen, so breasts develop.",
+   "perChoice": {
+    "A": "This causes ambiguous genitalia that **<u>virilize at puberty</u>**.",
+    "B": "Müllerian agenesis has a **<u>46,XX</u>** karyotype and normal pubic hair.",
+    "C": "This causes **<u>absent</u>** breast development.",
+    "D": "Testes still make **<u>anti-Müllerian hormone</u>**, so there is no uterus."
+   }
+  },
+  {
+   "id": "mrc-053",
+   "edition": "MOCK-RECALLS",
+   "item": 53,
+   "discipline": "Reproductive",
+   "topic": "Gynecology",
+   "stem": "A woman has painful periods, painful intercourse and trouble conceiving. Laparoscopy shows dark brown lesions on the ovaries. What are these lesions made of?",
+   "choices": {
+    "A": "Endometrial glands and stroma",
+    "B": "Smooth muscle bundles",
+    "C": "Germ cell layers",
+    "D": "Mucin-secreting epithelium"
+   },
+   "key": "A",
+   "rationale": "This is **<u>endometriosis</u>**. The tissue bleeds with each cycle and forms chocolate cysts.",
+   "perChoice": {
+    "A": "Ectopic tissue responds to **<u>ovarian hormones</u>**.",
+    "B": "This is a **<u>leiomyoma</u>**.",
+    "C": "This is a **<u>teratoma</u>**.",
+    "D": "This is a **<u>mucinous</u>** ovarian tumor."
+   }
+  },
+  {
+   "id": "mrc-054",
+   "edition": "MOCK-RECALLS",
+   "item": 54,
+   "discipline": "Neurology & anatomy",
+   "topic": "Spinal cord",
+   "stem": "A man has loss of pain and temperature sense in both arms in a cape-like pattern. Touch is normal. Where is the lesion?",
+   "choices": {
+    "A": "Dorsal columns",
+    "B": "Around the central canal",
+    "C": "Lateral corticospinal tracts",
+    "D": "Dorsal root ganglia"
+   },
+   "key": "B",
+   "rationale": "A **<u>syrinx</u>** damages the crossing spinothalamic fibers first.",
+   "perChoice": {
+    "A": "This would affect **<u>vibration and position</u>** sense.",
+    "B": "Fibers cross in the **<u>anterior white commissure</u>**.",
+    "C": "This would cause **<u>spastic weakness</u>**.",
+    "D": "This would affect **<u>all</u>** sensory types."
+   }
+  },
+  {
+   "id": "mrc-055",
+   "edition": "MOCK-RECALLS",
+   "item": 55,
+   "discipline": "Neurology & anatomy",
+   "topic": "Basal ganglia",
+   "stem": "A 42-year-old has sudden jerky movements and personality change. His father had the same illness and died at 55. Which area shrinks most on imaging?",
+   "choices": {
+    "A": "Substantia nigra",
+    "B": "Hippocampus",
+    "C": "Caudate nucleus",
+    "D": "Cerebellar vermis"
+   },
+   "key": "C",
+   "rationale": "Huntington disease is an autosomal dominant **<u>CAG repeat</u>** disorder that destroys GABAergic neurons in the striatum.",
+   "perChoice": {
+    "A": "Its loss causes **<u>Parkinson disease</u>**.",
+    "B": "Its loss is typical of early **<u>Alzheimer disease</u>**.",
+    "C": "**<u>Caudate</u>** atrophy widens the lateral ventricles.",
+    "D": "Its damage causes **<u>truncal ataxia</u>**."
+   }
+  },
+  {
+   "id": "mrc-056",
+   "edition": "MOCK-RECALLS",
+   "item": 56,
+   "discipline": "Neurology & anatomy",
+   "topic": "Neuromuscular",
+   "stem": "A woman has double vision and drooping eyelids that worsen through the day. Antibodies to the acetylcholine receptor are found. Which chest finding should be looked for?",
+   "choices": {
+    "A": "Small cell lung cancer",
+    "B": "Hilar lymph nodes",
+    "C": "Pleural plaques",
+    "D": "Thymoma"
+   },
+   "key": "D",
+   "rationale": "**<u>Myasthenia gravis</u>** is linked to thymic hyperplasia and thymoma.",
+   "perChoice": {
+    "A": "It is linked to **<u>Lambert-Eaton</u>** syndrome.",
+    "B": "They suggest **<u>sarcoidosis</u>**.",
+    "C": "They suggest **<u>asbestos</u>** exposure.",
+    "D": "About one in ten patients has this **<u>thymic tumor</u>**."
+   }
+  },
+  {
+   "id": "mrc-057",
+   "edition": "MOCK-RECALLS",
+   "item": 57,
+   "discipline": "MSK & skin",
+   "topic": "Crystal disease",
+   "stem": "An older man has a red, swollen knee. Joint fluid shows rhomboid crystals that are weakly positively birefringent. What are the crystals made of?",
+   "choices": {
+    "A": "Calcium pyrophosphate",
+    "B": "Monosodium urate",
+    "C": "Cholesterol",
+    "D": "Calcium oxalate"
+   },
+   "key": "A",
+   "rationale": "**<u>Pseudogout</u>** often affects the knee and can show chondrocalcinosis on X-ray.",
+   "perChoice": {
+    "A": "They are **<u>rhomboid and weakly positive</u>**.",
+    "B": "They are **<u>needle-shaped and negatively</u>** birefringent.",
+    "C": "They are **<u>flat, notched plates</u>**.",
+    "D": "They are found in **<u>kidney stones</u>**."
+   }
+  },
+  {
+   "id": "mrc-058",
+   "edition": "MOCK-RECALLS",
+   "item": 58,
+   "discipline": "MSK & skin",
+   "topic": "Blistering disease",
+   "stem": "A woman has painful mouth ulcers and flaccid skin blisters that spread when rubbed. What do her antibodies attack?",
+   "choices": {
+    "A": "Hemidesmosomes",
+    "B": "Desmogleins",
+    "C": "Type VII collagen",
+    "D": "Epidermal transglutaminase"
+   },
+   "key": "B",
+   "rationale": "**<u>Pemphigus vulgaris</u>** breaks the links between keratinocytes, so blisters are fragile and Nikolsky sign is positive.",
+   "perChoice": {
+    "A": "This is **<u>bullous pemphigoid</u>**, with tense blisters.",
+    "B": "**<u>Desmosomes</u>** hold keratinocytes together.",
+    "C": "This is **<u>epidermolysis bullosa acquisita</u>**.",
+    "D": "This is **<u>dermatitis herpetiformis</u>**."
+   }
+  },
+  {
+   "id": "mrc-059",
+   "edition": "MOCK-RECALLS",
+   "item": 59,
+   "discipline": "Immunology",
+   "topic": "Complement",
+   "stem": "A young man has had two episodes of meningococcal meningitis. CH50 is almost zero, and C3 is normal. Which part is most likely missing?",
+   "choices": {
+    "A": "C1 esterase inhibitor",
+    "B": "C3",
+    "C": "A terminal component (C5 to C9)",
+    "D": "IgA"
+   },
+   "key": "C",
+   "rationale": "Repeated **<u>Neisseria</u>** infection suggests that the membrane attack complex cannot form.",
+   "perChoice": {
+    "A": "Its lack causes **<u>hereditary angioedema</u>**.",
+    "B": "C3 is **<u>normal</u>** here.",
+    "C": "**<u>C5b-9</u>** is needed to lyse Neisseria.",
+    "D": "Its lack causes **<u>airway and gut</u>** infections or no symptoms."
+   }
+  },
+  {
+   "id": "mrc-060",
+   "edition": "MOCK-RECALLS",
+   "item": 60,
+   "discipline": "Immunology",
+   "topic": "Transplant",
+   "stem": "Minutes after a donor kidney is connected, it turns dark and stops making urine. What caused this?",
+   "choices": {
+    "A": "Donor T cells attacking the recipient",
+    "B": "Recipient T cells activated over weeks",
+    "C": "Slow narrowing of graft vessels over years",
+    "D": "Antibodies already present in the recipient"
+   },
+   "key": "D",
+   "rationale": "**<u>Hyperacute rejection</u>** starts within minutes and causes widespread clotting in graft vessels.",
+   "perChoice": {
+    "A": "This is **<u>graft-versus-host</u>** disease.",
+    "B": "This is **<u>acute cellular</u>** rejection.",
+    "C": "This is **<u>chronic</u>** rejection.",
+    "D": "They bind **<u>ABO or HLA</u>** antigens at once, so crossmatching is done first."
    }
   }
  ]
