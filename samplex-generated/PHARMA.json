@@ -13190,6 +13190,1685 @@
 "bookChapter": "Ch. 11 Antihypertensive Agents"
 }
 ]
+},
+"Antianginals, Antiplatelets, Fibrinolytics, Anticoagulants, and Antihyperlipidemic Drugs": {
+"How each antianginal lowers O2 demand or raises supply": [
+{
+"id": "GEN-PHARMA-ANG-001",
+"subject": "PHARMA",
+"topic": "Antianginals, Antiplatelets, Fibrinolytics, Anticoagulants, and Antihyperlipidemic Drugs",
+"lectureLabel": "Antianginals, Antiplatelets, Fibrinolytics, Anticoagulants, and Antihyperlipidemic Drugs",
+"questionType": "MCQ",
+"stem": "Nitroglycerin relieves stable angina mainly by:",
+"choices": {
+"A": "Dilating veins, lowering preload and wall stress",
+"B": "Raising heart rate",
+"C": "Constricting coronary arteries",
+"D": "Increasing contractility"
+},
+"correctAnswer": "A",
+"correctAnswerText": "Dilating veins, lowering preload and wall stress",
+"rationale": "Venodilation lowers ventricular volume and oxygen demand; it also dilates large coronary arteries.",
+"choiceRationales": {
+"A": "Correct. Lower preload reduces demand.",
+"B": "Reflex tachycardia is a side effect, not a benefit.",
+"C": "Nitrates dilate coronaries.",
+"D": "They do not increase contractility."
+},
+"questionBankCategory": "GENERATED",
+"origin": "GENERATED",
+"generationSource": "Written by Claude, patterned on this concept's samplex questions",
+"bookTitle": "Katzung's Basic & Clinical Pharmacology",
+"bookEdition": "16e",
+"bookChapter": "Ch. 12 Vasodilators & the Treatment of Angina Pectoris"
+},
+{
+"id": "GEN-PHARMA-ANG-002",
+"subject": "PHARMA",
+"topic": "Antianginals, Antiplatelets, Fibrinolytics, Anticoagulants, and Antihyperlipidemic Drugs",
+"lectureLabel": "Antianginals, Antiplatelets, Fibrinolytics, Anticoagulants, and Antihyperlipidemic Drugs",
+"questionType": "MCQ",
+"stem": "Beta blockers reduce angina mainly by:",
+"choices": {
+"A": "Lowering heart rate and contractility, which lowers oxygen demand and lengthens diastole",
+"B": "Dilating veins",
+"C": "Dilating coronary arteries directly",
+"D": "Raising preload"
+},
+"correctAnswer": "A",
+"correctAnswerText": "Lowering heart rate and contractility, which lowers oxygen demand and lengthens diastole",
+"rationale": "Slower rates lower demand and give more diastolic time for coronary filling.",
+"choiceRationales": {
+"A": "Correct. They lower demand.",
+"B": "Nitrates dilate veins.",
+"C": "They do not directly dilate coronaries.",
+"D": "They may raise preload slightly, which is unhelpful."
+},
+"questionBankCategory": "GENERATED",
+"origin": "GENERATED",
+"generationSource": "Written by Claude, patterned on this concept's samplex questions",
+"bookTitle": "Katzung's Basic & Clinical Pharmacology",
+"bookEdition": "16e",
+"bookChapter": "Ch. 12 Vasodilators & the Treatment of Angina Pectoris"
+}
+],
+"Nitrates: NO-cGMP, formulations and first-pass": [
+{
+"id": "GEN-PHARMA-ANG-003",
+"subject": "PHARMA",
+"topic": "Antianginals, Antiplatelets, Fibrinolytics, Anticoagulants, and Antihyperlipidemic Drugs",
+"lectureLabel": "Antianginals, Antiplatelets, Fibrinolytics, Anticoagulants, and Antihyperlipidemic Drugs",
+"questionType": "MCQ",
+"stem": "Nitroglycerin is given sublingually for an acute attack because:",
+"choices": {
+"A": "It avoids extensive first-pass metabolism and acts in minutes",
+"B": "It is inactive orally under any form",
+"C": "It acts only on the tongue",
+"D": "It lasts 24 hours sublingually"
+},
+"correctAnswer": "A",
+"correctAnswerText": "It avoids extensive first-pass metabolism and acts in minutes",
+"rationale": "Oral nitroglycerin is mostly destroyed in the liver; sublingual absorption bypasses it.",
+"choiceRationales": {
+"A": "Correct. Sublingual avoids first-pass loss.",
+"B": "Oral isosorbide forms are used, at higher doses.",
+"C": "It acts systemically.",
+"D": "Sublingual effect lasts about 20–30 minutes."
+},
+"questionBankCategory": "GENERATED",
+"origin": "GENERATED",
+"generationSource": "Written by Claude, patterned on this concept's samplex questions",
+"bookTitle": "Katzung's Basic & Clinical Pharmacology",
+"bookEdition": "16e",
+"bookChapter": "Ch. 12 Vasodilators & the Treatment of Angina Pectoris"
+},
+{
+"id": "GEN-PHARMA-ANG-004",
+"subject": "PHARMA",
+"topic": "Antianginals, Antiplatelets, Fibrinolytics, Anticoagulants, and Antihyperlipidemic Drugs",
+"lectureLabel": "Antianginals, Antiplatelets, Fibrinolytics, Anticoagulants, and Antihyperlipidemic Drugs",
+"questionType": "MCQ",
+"stem": "Nitrates relax vascular smooth muscle by:",
+"choices": {
+"A": "Releasing nitric oxide, raising cGMP and dephosphorylating myosin light chains",
+"B": "Blocking calcium channels",
+"C": "Opening potassium channels",
+"D": "Blocking alpha-1 receptors"
+},
+"correctAnswer": "A",
+"correctAnswerText": "Releasing nitric oxide, raising cGMP and dephosphorylating myosin light chains",
+"rationale": "NO activates soluble guanylyl cyclase; cGMP leads to myosin light-chain dephosphorylation and relaxation.",
+"choiceRationales": {
+"A": "Correct. This is the NO–cGMP pathway.",
+"B": "Calcium blockers act differently.",
+"C": "Nicorandil opens potassium channels.",
+"D": "Prazosin blocks alpha-1."
+},
+"questionBankCategory": "GENERATED",
+"origin": "GENERATED",
+"generationSource": "Written by Claude, patterned on this concept's samplex questions",
+"bookTitle": "Katzung's Basic & Clinical Pharmacology",
+"bookEdition": "16e",
+"bookChapter": "Ch. 12 Vasodilators & the Treatment of Angina Pectoris"
+}
+],
+"Nitrate tolerance, headache and the sildenafil interaction": [
+{
+"id": "GEN-PHARMA-ANG-005",
+"subject": "PHARMA",
+"topic": "Antianginals, Antiplatelets, Fibrinolytics, Anticoagulants, and Antihyperlipidemic Drugs",
+"lectureLabel": "Antianginals, Antiplatelets, Fibrinolytics, Anticoagulants, and Antihyperlipidemic Drugs",
+"questionType": "MCQ",
+"stem": "Nitrate tolerance is prevented by:",
+"choices": {
+"A": "A daily nitrate-free interval of 8–12 hours",
+"B": "Increasing the dose every day",
+"C": "Using a continuous patch 24 hours a day",
+"D": "Adding sildenafil"
+},
+"correctAnswer": "A",
+"correctAnswerText": "A daily nitrate-free interval of 8–12 hours",
+"rationale": "A nightly break restores sensitivity, which is why patches are removed overnight.",
+"choiceRationales": {
+"A": "Correct. A nitrate-free interval prevents tolerance.",
+"B": "Higher doses do not prevent tolerance.",
+"C": "Continuous use causes tolerance.",
+"D": "Sildenafil is dangerous with nitrates."
+},
+"questionBankCategory": "GENERATED",
+"origin": "GENERATED",
+"generationSource": "Written by Claude, patterned on this concept's samplex questions",
+"bookTitle": "Katzung's Basic & Clinical Pharmacology",
+"bookEdition": "16e",
+"bookChapter": "Ch. 12 Vasodilators & the Treatment of Angina Pectoris"
+}
+],
+"When nitrates are contraindicated": [
+{
+"id": "GEN-PHARMA-ANG-006",
+"subject": "PHARMA",
+"topic": "Antianginals, Antiplatelets, Fibrinolytics, Anticoagulants, and Antihyperlipidemic Drugs",
+"lectureLabel": "Antianginals, Antiplatelets, Fibrinolytics, Anticoagulants, and Antihyperlipidemic Drugs",
+"questionType": "MCQ",
+"stem": "Nitrates should be avoided in:",
+"choices": {
+"A": "Right ventricular infarction or recent PDE5 inhibitor use",
+"B": "Stable angina",
+"C": "Acute pulmonary edema",
+"D": "Hypertensive emergency with chest pain"
+},
+"correctAnswer": "A",
+"correctAnswerText": "Right ventricular infarction or recent PDE5 inhibitor use",
+"rationale": "Both depend on or worsen low preload, risking severe hypotension.",
+"choiceRationales": {
+"A": "Correct. These are contraindications.",
+"B": "Stable angina is an indication.",
+"C": "Pulmonary edema is an indication.",
+"D": "They are used here."
+},
+"questionBankCategory": "GENERATED",
+"origin": "GENERATED",
+"generationSource": "Written by Claude, patterned on this concept's samplex questions",
+"bookTitle": "Katzung's Basic & Clinical Pharmacology",
+"bookEdition": "16e",
+"bookChapter": "Ch. 12 Vasodilators & the Treatment of Angina Pectoris"
+}
+],
+"Beta-blockers and CCBs for stable angina": [
+{
+"id": "GEN-PHARMA-ANG-007",
+"subject": "PHARMA",
+"topic": "Antianginals, Antiplatelets, Fibrinolytics, Anticoagulants, and Antihyperlipidemic Drugs",
+"lectureLabel": "Antianginals, Antiplatelets, Fibrinolytics, Anticoagulants, and Antihyperlipidemic Drugs",
+"questionType": "MCQ",
+"stem": "Why is nifedipine short-acting avoided alone in angina?",
+"choices": {
+"A": "Reflex tachycardia can worsen ischemia",
+"B": "It causes bradycardia",
+"C": "It blocks AV conduction",
+"D": "It raises preload"
+},
+"correctAnswer": "A",
+"correctAnswerText": "Reflex tachycardia can worsen ischemia",
+"rationale": "Rapid vasodilation triggers the baroreflex. Long-acting DHPs or adding a beta blocker avoids this.",
+"choiceRationales": {
+"A": "Correct. Reflex tachycardia raises demand.",
+"B": "DHPs cause tachycardia.",
+"C": "DHPs have little AV effect.",
+"D": "That is not the problem."
+},
+"questionBankCategory": "GENERATED",
+"origin": "GENERATED",
+"generationSource": "Written by Claude, patterned on this concept's samplex questions",
+"bookTitle": "Katzung's Basic & Clinical Pharmacology",
+"bookEdition": "16e",
+"bookChapter": "Ch. 12 Vasodilators & the Treatment of Angina Pectoris"
+}
+],
+"Vasospastic (Prinzmetal) angina": [
+{
+"id": "GEN-PHARMA-ANG-008",
+"subject": "PHARMA",
+"topic": "Antianginals, Antiplatelets, Fibrinolytics, Anticoagulants, and Antihyperlipidemic Drugs",
+"lectureLabel": "Antianginals, Antiplatelets, Fibrinolytics, Anticoagulants, and Antihyperlipidemic Drugs",
+"questionType": "MCQ",
+"stem": "Which drug class is first-line for vasospastic angina?",
+"choices": {
+"A": "Calcium channel blockers",
+"B": "Non-selective beta blockers",
+"C": "Aspirin at high dose",
+"D": "Triptans"
+},
+"correctAnswer": "A",
+"correctAnswerText": "Calcium channel blockers",
+"rationale": "Calcium blockers prevent coronary spasm. Non-selective beta blockers can worsen it.",
+"choiceRationales": {
+"A": "Correct. CCBs prevent spasm.",
+"B": "They may worsen spasm through unopposed alpha.",
+"C": "High-dose aspirin may worsen it.",
+"D": "Triptans can cause coronary spasm."
+},
+"questionBankCategory": "GENERATED",
+"origin": "GENERATED",
+"generationSource": "Written by Claude, patterned on this concept's samplex questions",
+"bookTitle": "Katzung's Basic & Clinical Pharmacology",
+"bookEdition": "16e",
+"bookChapter": "Ch. 12 Vasodilators & the Treatment of Angina Pectoris"
+}
+],
+"Ivabradine, ranolazine, trimetazidine and nicorandil": [
+{
+"id": "GEN-PHARMA-ANG-009",
+"subject": "PHARMA",
+"topic": "Antianginals, Antiplatelets, Fibrinolytics, Anticoagulants, and Antihyperlipidemic Drugs",
+"lectureLabel": "Antianginals, Antiplatelets, Fibrinolytics, Anticoagulants, and Antihyperlipidemic Drugs",
+"questionType": "MCQ",
+"stem": "Ivabradine lowers heart rate by blocking:",
+"choices": {
+"A": "The funny current (If) in the SA node",
+"B": "Beta-1 receptors",
+"C": "L-type calcium channels",
+"D": "Late sodium current"
+},
+"correctAnswer": "A",
+"correctAnswerText": "The funny current (If) in the SA node",
+"rationale": "It slows the SA node without lowering contractility or blood pressure.",
+"choiceRationales": {
+"A": "Correct. It blocks If.",
+"B": "Beta blockers block beta-1.",
+"C": "CCBs block L-type channels.",
+"D": "Ranolazine blocks late sodium current."
+},
+"questionBankCategory": "GENERATED",
+"origin": "GENERATED",
+"generationSource": "Written by Claude, patterned on this concept's samplex questions",
+"bookTitle": "Katzung's Basic & Clinical Pharmacology",
+"bookEdition": "16e",
+"bookChapter": "Ch. 12 Vasodilators & the Treatment of Angina Pectoris"
+},
+{
+"id": "GEN-PHARMA-ANG-010",
+"subject": "PHARMA",
+"topic": "Antianginals, Antiplatelets, Fibrinolytics, Anticoagulants, and Antihyperlipidemic Drugs",
+"lectureLabel": "Antianginals, Antiplatelets, Fibrinolytics, Anticoagulants, and Antihyperlipidemic Drugs",
+"questionType": "MCQ",
+"stem": "Ranolazine helps angina mainly by:",
+"choices": {
+"A": "Inhibiting late sodium current, reducing calcium overload",
+"B": "Lowering heart rate",
+"C": "Lowering blood pressure markedly",
+"D": "Releasing nitric oxide"
+},
+"correctAnswer": "A",
+"correctAnswerText": "Inhibiting late sodium current, reducing calcium overload",
+"rationale": "It reduces diastolic wall tension without changing heart rate or blood pressure much; it can prolong QT.",
+"choiceRationales": {
+"A": "Correct. Late sodium current block.",
+"B": "It does not slow the heart much.",
+"C": "It has little effect on pressure.",
+"D": "It is not a nitrate."
+},
+"questionBankCategory": "GENERATED",
+"origin": "GENERATED",
+"generationSource": "Written by Claude, patterned on this concept's samplex questions",
+"bookTitle": "Katzung's Basic & Clinical Pharmacology",
+"bookEdition": "16e",
+"bookChapter": "Ch. 12 Vasodilators & the Treatment of Angina Pectoris"
+}
+],
+"Fibrinolytics: clot specificity, timing and contraindications": [
+{
+"id": "GEN-PHARMA-ANG-011",
+"subject": "PHARMA",
+"topic": "Antianginals, Antiplatelets, Fibrinolytics, Anticoagulants, and Antihyperlipidemic Drugs",
+"lectureLabel": "Antianginals, Antiplatelets, Fibrinolytics, Anticoagulants, and Antihyperlipidemic Drugs",
+"questionType": "MCQ",
+"stem": "Which is an absolute contraindication to fibrinolysis in STEMI?",
+"choices": {
+"A": "Previous intracranial hemorrhage",
+"B": "Age over 65",
+"C": "Diabetes",
+"D": "Controlled hypertension"
+},
+"correctAnswer": "A",
+"correctAnswerText": "Previous intracranial hemorrhage",
+"rationale": "Prior ICH, recent ischemic stroke, active bleeding and suspected dissection rule out fibrinolytics.",
+"choiceRationales": {
+"A": "Correct. Prior ICH is absolute.",
+"B": "Age alone is not absolute.",
+"C": "Diabetes is not a contraindication.",
+"D": "Controlled hypertension is not absolute."
+},
+"questionBankCategory": "GENERATED",
+"origin": "GENERATED",
+"generationSource": "Written by Claude, patterned on this concept's samplex questions",
+"bookTitle": "Katzung's Basic & Clinical Pharmacology",
+"bookEdition": "16e",
+"bookChapter": "Ch. 34 Drugs Used in Disorders of Coagulation"
+},
+{
+"id": "GEN-PHARMA-ANG-012",
+"subject": "PHARMA",
+"topic": "Antianginals, Antiplatelets, Fibrinolytics, Anticoagulants, and Antihyperlipidemic Drugs",
+"lectureLabel": "Antianginals, Antiplatelets, Fibrinolytics, Anticoagulants, and Antihyperlipidemic Drugs",
+"questionType": "MCQ",
+"stem": "Alteplase is more clot-specific than streptokinase because it:",
+"choices": {
+"A": "Activates plasminogen bound to fibrin preferentially",
+"B": "Is derived from bacteria",
+"C": "Binds platelets",
+"D": "Inhibits thrombin"
+},
+"correctAnswer": "A",
+"correctAnswerText": "Activates plasminogen bound to fibrin preferentially",
+"rationale": "tPA has low activity until bound to fibrin, so it causes less systemic fibrinogen breakdown.",
+"choiceRationales": {
+"A": "Correct. It is fibrin-selective.",
+"B": "Streptokinase is bacterial.",
+"C": "It does not bind platelets.",
+"D": "It does not inhibit thrombin."
+},
+"questionBankCategory": "GENERATED",
+"origin": "GENERATED",
+"generationSource": "Written by Claude, patterned on this concept's samplex questions",
+"bookTitle": "Katzung's Basic & Clinical Pharmacology",
+"bookEdition": "16e",
+"bookChapter": "Ch. 34 Drugs Used in Disorders of Coagulation"
+}
+],
+"Aspirin and P2Y12 inhibitors: reversibility, prodrugs, CYP2C19": [
+{
+"id": "GEN-PHARMA-ANG-013",
+"subject": "PHARMA",
+"topic": "Antianginals, Antiplatelets, Fibrinolytics, Anticoagulants, and Antihyperlipidemic Drugs",
+"lectureLabel": "Antianginals, Antiplatelets, Fibrinolytics, Anticoagulants, and Antihyperlipidemic Drugs",
+"questionType": "MCQ",
+"stem": "Clopidogrel may be less effective in patients who:",
+"choices": {
+"A": "Are CYP2C19 poor metabolizers",
+"B": "Are fast acetylators",
+"C": "Have G6PD deficiency",
+"D": "Take paracetamol"
+},
+"correctAnswer": "A",
+"correctAnswerText": "Are CYP2C19 poor metabolizers",
+"rationale": "Clopidogrel is a prodrug activated by CYP2C19; omeprazole may also reduce activation.",
+"choiceRationales": {
+"A": "Correct. Poor CYP2C19 function lowers activation.",
+"B": "Acetylator status is unrelated.",
+"C": "G6PD is unrelated.",
+"D": "Paracetamol does not interact."
+},
+"questionBankCategory": "GENERATED",
+"origin": "GENERATED",
+"generationSource": "Written by Claude, patterned on this concept's samplex questions",
+"bookTitle": "Katzung's Basic & Clinical Pharmacology",
+"bookEdition": "16e",
+"bookChapter": "Ch. 34 Drugs Used in Disorders of Coagulation"
+},
+{
+"id": "GEN-PHARMA-ANG-014",
+"subject": "PHARMA",
+"topic": "Antianginals, Antiplatelets, Fibrinolytics, Anticoagulants, and Antihyperlipidemic Drugs",
+"lectureLabel": "Antianginals, Antiplatelets, Fibrinolytics, Anticoagulants, and Antihyperlipidemic Drugs",
+"questionType": "MCQ",
+"stem": "Which P2Y12 inhibitor binds reversibly and does not need metabolic activation?",
+"choices": {
+"A": "Ticagrelor",
+"B": "Clopidogrel",
+"C": "Prasugrel",
+"D": "Ticlopidine"
+},
+"correctAnswer": "A",
+"correctAnswerText": "Ticagrelor",
+"rationale": "Ticagrelor acts directly and reversibly; dyspnea is a side effect.",
+"choiceRationales": {
+"A": "Correct. Ticagrelor is direct and reversible.",
+"B": "Clopidogrel is an irreversible prodrug.",
+"C": "Prasugrel is an irreversible prodrug.",
+"D": "Ticlopidine is an irreversible prodrug."
+},
+"questionBankCategory": "GENERATED",
+"origin": "GENERATED",
+"generationSource": "Written by Claude, patterned on this concept's samplex questions",
+"bookTitle": "Katzung's Basic & Clinical Pharmacology",
+"bookEdition": "16e",
+"bookChapter": "Ch. 34 Drugs Used in Disorders of Coagulation"
+}
+],
+"GP IIb/IIIa inhibitors, cilostazol and dipyridamole": [
+{
+"id": "GEN-PHARMA-ANG-015",
+"subject": "PHARMA",
+"topic": "Antianginals, Antiplatelets, Fibrinolytics, Anticoagulants, and Antihyperlipidemic Drugs",
+"lectureLabel": "Antianginals, Antiplatelets, Fibrinolytics, Anticoagulants, and Antihyperlipidemic Drugs",
+"questionType": "MCQ",
+"stem": "Abciximab, eptifibatide and tirofiban inhibit platelets by:",
+"choices": {
+"A": "Blocking the GP IIb/IIIa receptor, the final common pathway of aggregation",
+"B": "Blocking ADP receptors",
+"C": "Inhibiting COX",
+"D": "Inhibiting PDE3"
+},
+"correctAnswer": "A",
+"correctAnswerText": "Blocking the GP IIb/IIIa receptor, the final common pathway of aggregation",
+"rationale": "They prevent fibrinogen from cross-linking platelets.",
+"choiceRationales": {
+"A": "Correct. They block GP IIb/IIIa.",
+"B": "P2Y12 inhibitors block ADP receptors.",
+"C": "Aspirin inhibits COX.",
+"D": "Cilostazol inhibits PDE3."
+},
+"questionBankCategory": "GENERATED",
+"origin": "GENERATED",
+"generationSource": "Written by Claude, patterned on this concept's samplex questions",
+"bookTitle": "Katzung's Basic & Clinical Pharmacology",
+"bookEdition": "16e",
+"bookChapter": "Ch. 34 Drugs Used in Disorders of Coagulation"
+},
+{
+"id": "GEN-PHARMA-ANG-016",
+"subject": "PHARMA",
+"topic": "Antianginals, Antiplatelets, Fibrinolytics, Anticoagulants, and Antihyperlipidemic Drugs",
+"lectureLabel": "Antianginals, Antiplatelets, Fibrinolytics, Anticoagulants, and Antihyperlipidemic Drugs",
+"questionType": "MCQ",
+"stem": "Cilostazol is used for intermittent claudication and is contraindicated in:",
+"choices": {
+"A": "Heart failure",
+"B": "Hypertension",
+"C": "Diabetes",
+"D": "Gout"
+},
+"correctAnswer": "A",
+"correctAnswerText": "Heart failure",
+"rationale": "PDE3 inhibitors increased mortality in heart failure.",
+"choiceRationales": {
+"A": "Correct. It is contraindicated in heart failure.",
+"B": "Hypertension is not a contraindication.",
+"C": "Diabetes is not a contraindication.",
+"D": "Gout is not a contraindication."
+},
+"questionBankCategory": "GENERATED",
+"origin": "GENERATED",
+"generationSource": "Written by Claude, patterned on this concept's samplex questions",
+"bookTitle": "Katzung's Basic & Clinical Pharmacology",
+"bookEdition": "16e",
+"bookChapter": "Ch. 34 Drugs Used in Disorders of Coagulation"
+}
+],
+"Anticoagulant mechanisms: heparin, LMWH, warfarin, DOACs": [
+{
+"id": "GEN-PHARMA-ANG-017",
+"subject": "PHARMA",
+"topic": "Antianginals, Antiplatelets, Fibrinolytics, Anticoagulants, and Antihyperlipidemic Drugs",
+"lectureLabel": "Antianginals, Antiplatelets, Fibrinolytics, Anticoagulants, and Antihyperlipidemic Drugs",
+"questionType": "MCQ",
+"stem": "Unfractionated heparin works mainly by:",
+"choices": {
+"A": "Binding antithrombin and speeding inhibition of thrombin and factor Xa",
+"B": "Blocking vitamin K recycling",
+"C": "Directly inhibiting thrombin without antithrombin",
+"D": "Activating plasminogen"
+},
+"correctAnswer": "A",
+"correctAnswerText": "Binding antithrombin and speeding inhibition of thrombin and factor Xa",
+"rationale": "Heparin's chains bridge antithrombin to thrombin; LMWH acts mainly on Xa.",
+"choiceRationales": {
+"A": "Correct. It works through antithrombin.",
+"B": "Warfarin blocks vitamin K recycling.",
+"C": "Dabigatran directly inhibits thrombin.",
+"D": "Fibrinolytics activate plasminogen."
+},
+"questionBankCategory": "GENERATED",
+"origin": "GENERATED",
+"generationSource": "Written by Claude, patterned on this concept's samplex questions",
+"bookTitle": "Katzung's Basic & Clinical Pharmacology",
+"bookEdition": "16e",
+"bookChapter": "Ch. 34 Drugs Used in Disorders of Coagulation"
+},
+{
+"id": "GEN-PHARMA-ANG-018",
+"subject": "PHARMA",
+"topic": "Antianginals, Antiplatelets, Fibrinolytics, Anticoagulants, and Antihyperlipidemic Drugs",
+"lectureLabel": "Antianginals, Antiplatelets, Fibrinolytics, Anticoagulants, and Antihyperlipidemic Drugs",
+"questionType": "MCQ",
+"stem": "Which oral anticoagulant directly inhibits factor Xa?",
+"choices": {
+"A": "Rivaroxaban",
+"B": "Dabigatran",
+"C": "Warfarin",
+"D": "Heparin"
+},
+"correctAnswer": "A",
+"correctAnswerText": "Rivaroxaban",
+"rationale": "Rivaroxaban, apixaban and edoxaban are direct Xa inhibitors.",
+"choiceRationales": {
+"A": "Correct. Rivaroxaban inhibits Xa.",
+"B": "Dabigatran inhibits thrombin.",
+"C": "Warfarin reduces clotting factor synthesis.",
+"D": "Heparin is not oral."
+},
+"questionBankCategory": "GENERATED",
+"origin": "GENERATED",
+"generationSource": "Written by Claude, patterned on this concept's samplex questions",
+"bookTitle": "Katzung's Basic & Clinical Pharmacology",
+"bookEdition": "16e",
+"bookChapter": "Ch. 34 Drugs Used in Disorders of Coagulation"
+}
+],
+"Choosing an anticoagulant: AF, valves, pregnancy": [
+{
+"id": "GEN-PHARMA-ANG-019",
+"subject": "PHARMA",
+"topic": "Antianginals, Antiplatelets, Fibrinolytics, Anticoagulants, and Antihyperlipidemic Drugs",
+"lectureLabel": "Antianginals, Antiplatelets, Fibrinolytics, Anticoagulants, and Antihyperlipidemic Drugs",
+"questionType": "MCQ",
+"stem": "Which anticoagulant is used in a patient with a mechanical heart valve?",
+"choices": {
+"A": "Warfarin",
+"B": "Dabigatran",
+"C": "Rivaroxaban",
+"D": "Apixaban"
+},
+"correctAnswer": "A",
+"correctAnswerText": "Warfarin",
+"rationale": "DOACs performed worse than warfarin with mechanical valves.",
+"choiceRationales": {
+"A": "Correct. Warfarin is required.",
+"B": "Dabigatran caused more clots and bleeding.",
+"C": "DOACs are not used here.",
+"D": "DOACs are not used here."
+},
+"questionBankCategory": "GENERATED",
+"origin": "GENERATED",
+"generationSource": "Written by Claude, patterned on this concept's samplex questions",
+"bookTitle": "Katzung's Basic & Clinical Pharmacology",
+"bookEdition": "16e",
+"bookChapter": "Ch. 34 Drugs Used in Disorders of Coagulation"
+},
+{
+"id": "GEN-PHARMA-ANG-020",
+"subject": "PHARMA",
+"topic": "Antianginals, Antiplatelets, Fibrinolytics, Anticoagulants, and Antihyperlipidemic Drugs",
+"lectureLabel": "Antianginals, Antiplatelets, Fibrinolytics, Anticoagulants, and Antihyperlipidemic Drugs",
+"questionType": "MCQ",
+"stem": "Which anticoagulant is preferred in pregnancy?",
+"choices": {
+"A": "Low-molecular-weight heparin",
+"B": "Warfarin",
+"C": "Rivaroxaban",
+"D": "Dabigatran"
+},
+"correctAnswer": "A",
+"correctAnswerText": "Low-molecular-weight heparin",
+"rationale": "Heparins do not cross the placenta; warfarin is teratogenic.",
+"choiceRationales": {
+"A": "Correct. LMWH is preferred.",
+"B": "Warfarin causes embryopathy.",
+"C": "DOACs lack safety data.",
+"D": "DOACs lack safety data."
+},
+"questionBankCategory": "GENERATED",
+"origin": "GENERATED",
+"generationSource": "Written by Claude, patterned on this concept's samplex questions",
+"bookTitle": "Katzung's Basic & Clinical Pharmacology",
+"bookEdition": "16e",
+"bookChapter": "Ch. 34 Drugs Used in Disorders of Coagulation"
+}
+],
+"Anticoagulant monitoring, reversal and interactions": [
+{
+"id": "GEN-PHARMA-ANG-021",
+"subject": "PHARMA",
+"topic": "Antianginals, Antiplatelets, Fibrinolytics, Anticoagulants, and Antihyperlipidemic Drugs",
+"lectureLabel": "Antianginals, Antiplatelets, Fibrinolytics, Anticoagulants, and Antihyperlipidemic Drugs",
+"questionType": "MCQ",
+"stem": "Heparin overdose is reversed with:",
+"choices": {
+"A": "Protamine sulfate",
+"B": "Vitamin K",
+"C": "Idarucizumab",
+"D": "Andexanet alfa"
+},
+"correctAnswer": "A",
+"correctAnswerText": "Protamine sulfate",
+"rationale": "Protamine binds heparin; it partially reverses LMWH.",
+"choiceRationales": {
+"A": "Correct. Protamine neutralizes heparin.",
+"B": "Vitamin K reverses warfarin.",
+"C": "Idarucizumab reverses dabigatran.",
+"D": "Andexanet reverses Xa inhibitors."
+},
+"questionBankCategory": "GENERATED",
+"origin": "GENERATED",
+"generationSource": "Written by Claude, patterned on this concept's samplex questions",
+"bookTitle": "Katzung's Basic & Clinical Pharmacology",
+"bookEdition": "16e",
+"bookChapter": "Ch. 34 Drugs Used in Disorders of Coagulation"
+},
+{
+"id": "GEN-PHARMA-ANG-022",
+"subject": "PHARMA",
+"topic": "Antianginals, Antiplatelets, Fibrinolytics, Anticoagulants, and Antihyperlipidemic Drugs",
+"lectureLabel": "Antianginals, Antiplatelets, Fibrinolytics, Anticoagulants, and Antihyperlipidemic Drugs",
+"questionType": "MCQ",
+"stem": "Which test monitors warfarin therapy?",
+"choices": {
+"A": "INR (prothrombin time)",
+"B": "aPTT",
+"C": "Anti-Xa level",
+"D": "Bleeding time"
+},
+"correctAnswer": "A",
+"correctAnswerText": "INR (prothrombin time)",
+"rationale": "Warfarin lowers factors II, VII, IX and X; the INR tracks the extrinsic pathway.",
+"choiceRationales": {
+"A": "Correct. INR monitors warfarin.",
+"B": "aPTT monitors unfractionated heparin.",
+"C": "Anti-Xa monitors LMWH in some cases.",
+"D": "Bleeding time reflects platelets."
+},
+"questionBankCategory": "GENERATED",
+"origin": "GENERATED",
+"generationSource": "Written by Claude, patterned on this concept's samplex questions",
+"bookTitle": "Katzung's Basic & Clinical Pharmacology",
+"bookEdition": "16e",
+"bookChapter": "Ch. 34 Drugs Used in Disorders of Coagulation"
+}
+],
+"Statins: mechanism and plaque stabilization": [
+{
+"id": "GEN-PHARMA-ANG-023",
+"subject": "PHARMA",
+"topic": "Antianginals, Antiplatelets, Fibrinolytics, Anticoagulants, and Antihyperlipidemic Drugs",
+"lectureLabel": "Antianginals, Antiplatelets, Fibrinolytics, Anticoagulants, and Antihyperlipidemic Drugs",
+"questionType": "MCQ",
+"stem": "Statins lower LDL mainly by:",
+"choices": {
+"A": "Inhibiting HMG-CoA reductase, which increases hepatic LDL receptors",
+"B": "Blocking cholesterol absorption",
+"C": "Binding bile acids",
+"D": "Inhibiting PCSK9"
+},
+"correctAnswer": "A",
+"correctAnswerText": "Inhibiting HMG-CoA reductase, which increases hepatic LDL receptors",
+"rationale": "Less hepatic cholesterol synthesis up-regulates LDL receptors that clear LDL from blood.",
+"choiceRationales": {
+"A": "Correct. LDL receptors increase.",
+"B": "Ezetimibe blocks absorption.",
+"C": "Resins bind bile acids.",
+"D": "PCSK9 antibodies inhibit PCSK9."
+},
+"questionBankCategory": "GENERATED",
+"origin": "GENERATED",
+"generationSource": "Written by Claude, patterned on this concept's samplex questions",
+"bookTitle": "Katzung's Basic & Clinical Pharmacology",
+"bookEdition": "16e",
+"bookChapter": "Ch. 35 Agents Used in Dyslipidemia"
+}
+],
+"Statin and fibrate toxicity: myopathy and liver enzymes": [
+{
+"id": "GEN-PHARMA-ANG-024",
+"subject": "PHARMA",
+"topic": "Antianginals, Antiplatelets, Fibrinolytics, Anticoagulants, and Antihyperlipidemic Drugs",
+"lectureLabel": "Antianginals, Antiplatelets, Fibrinolytics, Anticoagulants, and Antihyperlipidemic Drugs",
+"questionType": "MCQ",
+"stem": "Which combination most raises the risk of statin myopathy?",
+"choices": {
+"A": "Simvastatin with gemfibrozil",
+"B": "Atorvastatin with ezetimibe",
+"C": "Rosuvastatin with omega-3",
+"D": "Pravastatin with aspirin"
+},
+"correctAnswer": "A",
+"correctAnswerText": "Simvastatin with gemfibrozil",
+"rationale": "Gemfibrozil inhibits statin glucuronidation and uptake; fenofibrate is safer with statins.",
+"choiceRationales": {
+"A": "Correct. This combination is risky.",
+"B": "Ezetimibe adds little myopathy risk.",
+"C": "Omega-3 adds little risk.",
+"D": "Aspirin does not raise myopathy risk."
+},
+"questionBankCategory": "GENERATED",
+"origin": "GENERATED",
+"generationSource": "Written by Claude, patterned on this concept's samplex questions",
+"bookTitle": "Katzung's Basic & Clinical Pharmacology",
+"bookEdition": "16e",
+"bookChapter": "Ch. 35 Agents Used in Dyslipidemia"
+}
+],
+"Fibrates, niacin and omega-3: triglycerides and HDL": [
+{
+"id": "GEN-PHARMA-ANG-025",
+"subject": "PHARMA",
+"topic": "Antianginals, Antiplatelets, Fibrinolytics, Anticoagulants, and Antihyperlipidemic Drugs",
+"lectureLabel": "Antianginals, Antiplatelets, Fibrinolytics, Anticoagulants, and Antihyperlipidemic Drugs",
+"questionType": "MCQ",
+"stem": "Fibrates lower triglycerides by activating:",
+"choices": {
+"A": "PPAR-alpha, increasing lipoprotein lipase",
+"B": "PPAR-gamma",
+"C": "HMG-CoA reductase",
+"D": "NPC1L1"
+},
+"correctAnswer": "A",
+"correctAnswerText": "PPAR-alpha, increasing lipoprotein lipase",
+"rationale": "PPAR-alpha activation increases fatty acid oxidation and lipoprotein lipase.",
+"choiceRationales": {
+"A": "Correct. Fibrates act on PPAR-alpha.",
+"B": "TZDs act on PPAR-gamma.",
+"C": "Statins inhibit HMG-CoA reductase.",
+"D": "Ezetimibe blocks NPC1L1."
+},
+"questionBankCategory": "GENERATED",
+"origin": "GENERATED",
+"generationSource": "Written by Claude, patterned on this concept's samplex questions",
+"bookTitle": "Katzung's Basic & Clinical Pharmacology",
+"bookEdition": "16e",
+"bookChapter": "Ch. 35 Agents Used in Dyslipidemia"
+},
+{
+"id": "GEN-PHARMA-ANG-026",
+"subject": "PHARMA",
+"topic": "Antianginals, Antiplatelets, Fibrinolytics, Anticoagulants, and Antihyperlipidemic Drugs",
+"lectureLabel": "Antianginals, Antiplatelets, Fibrinolytics, Anticoagulants, and Antihyperlipidemic Drugs",
+"questionType": "MCQ",
+"stem": "Niacin flushing can be reduced by taking:",
+"choices": {
+"A": "Aspirin 30 minutes before",
+"B": "A statin",
+"C": "Antihistamine after",
+"D": "Grapefruit juice"
+},
+"correctAnswer": "A",
+"correctAnswerText": "Aspirin 30 minutes before",
+"rationale": "Flushing is prostaglandin-mediated, so aspirin blunts it.",
+"choiceRationales": {
+"A": "Correct. Aspirin reduces flushing.",
+"B": "Statins do not prevent flushing.",
+"C": "Antihistamines do not help much.",
+"D": "Grapefruit is irrelevant."
+},
+"questionBankCategory": "GENERATED",
+"origin": "GENERATED",
+"generationSource": "Written by Claude, patterned on this concept's samplex questions",
+"bookTitle": "Katzung's Basic & Clinical Pharmacology",
+"bookEdition": "16e",
+"bookChapter": "Ch. 35 Agents Used in Dyslipidemia"
+}
+],
+"Ezetimibe, bile acid resins and PCSK9 inhibitors": [
+{
+"id": "GEN-PHARMA-ANG-027",
+"subject": "PHARMA",
+"topic": "Antianginals, Antiplatelets, Fibrinolytics, Anticoagulants, and Antihyperlipidemic Drugs",
+"lectureLabel": "Antianginals, Antiplatelets, Fibrinolytics, Anticoagulants, and Antihyperlipidemic Drugs",
+"questionType": "MCQ",
+"stem": "Ezetimibe lowers LDL by blocking:",
+"choices": {
+"A": "The NPC1L1 cholesterol transporter in the gut",
+"B": "HMG-CoA reductase",
+"C": "PCSK9",
+"D": "Bile acid reabsorption"
+},
+"correctAnswer": "A",
+"correctAnswerText": "The NPC1L1 cholesterol transporter in the gut",
+"rationale": "Less absorbed cholesterol up-regulates hepatic LDL receptors.",
+"choiceRationales": {
+"A": "Correct. It blocks NPC1L1.",
+"B": "Statins inhibit HMG-CoA reductase.",
+"C": "Evolocumab blocks PCSK9.",
+"D": "Resins bind bile acids."
+},
+"questionBankCategory": "GENERATED",
+"origin": "GENERATED",
+"generationSource": "Written by Claude, patterned on this concept's samplex questions",
+"bookTitle": "Katzung's Basic & Clinical Pharmacology",
+"bookEdition": "16e",
+"bookChapter": "Ch. 35 Agents Used in Dyslipidemia"
+},
+{
+"id": "GEN-PHARMA-ANG-028",
+"subject": "PHARMA",
+"topic": "Antianginals, Antiplatelets, Fibrinolytics, Anticoagulants, and Antihyperlipidemic Drugs",
+"lectureLabel": "Antianginals, Antiplatelets, Fibrinolytics, Anticoagulants, and Antihyperlipidemic Drugs",
+"questionType": "MCQ",
+"stem": "Bile acid resins such as cholestyramine can raise:",
+"choices": {
+"A": "Triglycerides",
+"B": "LDL",
+"C": "HDL markedly",
+"D": "Lp(a)"
+},
+"correctAnswer": "A",
+"correctAnswerText": "Triglycerides",
+"rationale": "Resins can increase VLDL production and are avoided when triglycerides are high.",
+"choiceRationales": {
+"A": "Correct. TG may rise.",
+"B": "They lower LDL.",
+"C": "They have little HDL effect.",
+"D": "They do not raise Lp(a)."
+},
+"questionBankCategory": "GENERATED",
+"origin": "GENERATED",
+"generationSource": "Written by Claude, patterned on this concept's samplex questions",
+"bookTitle": "Katzung's Basic & Clinical Pharmacology",
+"bookEdition": "16e",
+"bookChapter": "Ch. 35 Agents Used in Dyslipidemia"
+}
+],
+"Preventing remodeling after MI": [
+{
+"id": "GEN-PHARMA-ANG-029",
+"subject": "PHARMA",
+"topic": "Antianginals, Antiplatelets, Fibrinolytics, Anticoagulants, and Antihyperlipidemic Drugs",
+"lectureLabel": "Antianginals, Antiplatelets, Fibrinolytics, Anticoagulants, and Antihyperlipidemic Drugs",
+"questionType": "MCQ",
+"stem": "Which drugs given after MI limit ventricular remodeling and improve survival?",
+"choices": {
+"A": "ACE inhibitors, beta blockers and aldosterone antagonists",
+"B": "Digoxin and loop diuretics",
+"C": "Nitrates alone",
+"D": "Inotropes"
+},
+"correctAnswer": "A",
+"correctAnswerText": "ACE inhibitors, beta blockers and aldosterone antagonists",
+"rationale": "These block neurohormonal activation that drives remodeling.",
+"choiceRationales": {
+"A": "Correct. They limit remodeling.",
+"B": "These relieve symptoms only.",
+"C": "Nitrates do not prevent remodeling.",
+"D": "Inotropes do not improve survival."
+},
+"questionBankCategory": "GENERATED",
+"origin": "GENERATED",
+"generationSource": "Written by Claude, patterned on this concept's samplex questions",
+"bookTitle": "Katzung's Basic & Clinical Pharmacology",
+"bookEdition": "16e",
+"bookChapter": "Ch. 13 Drugs Used in Heart Failure"
+},
+{
+"id": "GEN-PHARMA-ANG-030",
+"subject": "PHARMA",
+"topic": "Antianginals, Antiplatelets, Fibrinolytics, Anticoagulants, and Antihyperlipidemic Drugs",
+"lectureLabel": "Antianginals, Antiplatelets, Fibrinolytics, Anticoagulants, and Antihyperlipidemic Drugs",
+"questionType": "MCQ",
+"stem": "Spironolactone limits cardiac remodeling mainly by:",
+"choices": {
+"A": "Blocking aldosterone-driven myocardial fibrosis",
+"B": "Increasing contractility",
+"C": "Lowering heart rate",
+"D": "Dilating veins"
+},
+"correctAnswer": "A",
+"correctAnswerText": "Blocking aldosterone-driven myocardial fibrosis",
+"rationale": "Aldosterone promotes collagen deposition; blocking it reduces fibrosis.",
+"choiceRationales": {
+"A": "Correct. It reduces fibrosis.",
+"B": "It is not an inotrope.",
+"C": "It does not slow the heart.",
+"D": "It is not a venodilator."
+},
+"questionBankCategory": "GENERATED",
+"origin": "GENERATED",
+"generationSource": "Written by Claude, patterned on this concept's samplex questions",
+"bookTitle": "Katzung's Basic & Clinical Pharmacology",
+"bookEdition": "16e",
+"bookChapter": "Ch. 13 Drugs Used in Heart Failure"
+}
+]
+},
+"Drugs for Heart Failure": {
+"Digoxin: Na-K-ATPase inhibition and positive inotropy": [
+{
+"id": "GEN-PHARMA-HF-001",
+"subject": "PHARMA",
+"topic": "Drugs for Heart Failure",
+"lectureLabel": "Drugs for Heart Failure",
+"questionType": "MCQ",
+"stem": "Digoxin increases contractility by:",
+"choices": {
+"A": "Inhibiting Na/K ATPase, raising intracellular calcium",
+"B": "Stimulating beta-1 receptors",
+"C": "Inhibiting PDE3",
+"D": "Opening calcium channels directly"
+},
+"correctAnswer": "A",
+"correctAnswerText": "Inhibiting Na/K ATPase, raising intracellular calcium",
+"rationale": "Higher intracellular sodium reduces calcium export via the Na/Ca exchanger, so more calcium is stored.",
+"choiceRationales": {
+"A": "Correct. This is digoxin's mechanism.",
+"B": "Dobutamine stimulates beta-1.",
+"C": "Milrinone inhibits PDE3.",
+"D": "It does not open calcium channels directly."
+},
+"questionBankCategory": "GENERATED",
+"origin": "GENERATED",
+"generationSource": "Written by Claude, patterned on this concept's samplex questions",
+"bookTitle": "Katzung's Basic & Clinical Pharmacology",
+"bookEdition": "16e",
+"bookChapter": "Ch. 13 Drugs Used in Heart Failure"
+}
+],
+"Digoxin for rate control in atrial fibrillation": [
+{
+"id": "GEN-PHARMA-HF-002",
+"subject": "PHARMA",
+"topic": "Drugs for Heart Failure",
+"lectureLabel": "Drugs for Heart Failure",
+"questionType": "MCQ",
+"stem": "Digoxin slows ventricular rate in atrial fibrillation mainly by:",
+"choices": {
+"A": "Increasing vagal tone at the AV node",
+"B": "Blocking sodium channels",
+"C": "Blocking beta receptors",
+"D": "Prolonging the QT interval"
+},
+"correctAnswer": "A",
+"correctAnswerText": "Increasing vagal tone at the AV node",
+"rationale": "Its parasympathomimetic effect slows AV conduction, but it works poorly during exercise.",
+"choiceRationales": {
+"A": "Correct. Vagal effects slow the AV node.",
+"B": "It does not block sodium channels.",
+"C": "It does not block beta receptors.",
+"D": "That is not how it slows the rate."
+},
+"questionBankCategory": "GENERATED",
+"origin": "GENERATED",
+"generationSource": "Written by Claude, patterned on this concept's samplex questions",
+"bookTitle": "Katzung's Basic & Clinical Pharmacology",
+"bookEdition": "16e",
+"bookChapter": "Ch. 13 Drugs Used in Heart Failure"
+}
+],
+"Digitalis toxicity: electrolytes, symptoms and antidote": [
+{
+"id": "GEN-PHARMA-HF-003",
+"subject": "PHARMA",
+"topic": "Drugs for Heart Failure",
+"lectureLabel": "Drugs for Heart Failure",
+"questionType": "MCQ",
+"stem": "Which finding suggests digoxin toxicity?",
+"choices": {
+"A": "Nausea, yellow-green vision and arrhythmias",
+"B": "Hypertension",
+"C": "Hair loss",
+"D": "Hyperglycemia"
+},
+"correctAnswer": "A",
+"correctAnswerText": "Nausea, yellow-green vision and arrhythmias",
+"rationale": "GI upset, visual changes and almost any arrhythmia occur; Digoxin immune Fab is the antidote.",
+"choiceRationales": {
+"A": "Correct. These are classic signs.",
+"B": "Hypertension is not typical.",
+"C": "Hair loss is not typical.",
+"D": "Hyperglycemia is not typical."
+},
+"questionBankCategory": "GENERATED",
+"origin": "GENERATED",
+"generationSource": "Written by Claude, patterned on this concept's samplex questions",
+"bookTitle": "Katzung's Basic & Clinical Pharmacology",
+"bookEdition": "16e",
+"bookChapter": "Ch. 13 Drugs Used in Heart Failure"
+},
+{
+"id": "GEN-PHARMA-HF-004",
+"subject": "PHARMA",
+"topic": "Drugs for Heart Failure",
+"lectureLabel": "Drugs for Heart Failure",
+"questionType": "MCQ",
+"stem": "Which electrolyte change increases digoxin toxicity?",
+"choices": {
+"A": "Hypokalemia",
+"B": "Hyperkalemia",
+"C": "Hypocalcemia",
+"D": "Hypermagnesemia"
+},
+"correctAnswer": "A",
+"correctAnswerText": "Hypokalemia",
+"rationale": "Low potassium increases digoxin binding to Na/K ATPase; low magnesium and high calcium also worsen toxicity.",
+"choiceRationales": {
+"A": "Correct. Hypokalemia increases toxicity.",
+"B": "High potassium reduces binding.",
+"C": "High calcium, not low, worsens toxicity.",
+"D": "Low magnesium, not high, worsens toxicity."
+},
+"questionBankCategory": "GENERATED",
+"origin": "GENERATED",
+"generationSource": "Written by Claude, patterned on this concept's samplex questions",
+"bookTitle": "Katzung's Basic & Clinical Pharmacology",
+"bookEdition": "16e",
+"bookChapter": "Ch. 13 Drugs Used in Heart Failure"
+}
+],
+"Inotropes: dobutamine, dopamine and PDE3 inhibitors": [
+{
+"id": "GEN-PHARMA-HF-005",
+"subject": "PHARMA",
+"topic": "Drugs for Heart Failure",
+"lectureLabel": "Drugs for Heart Failure",
+"questionType": "MCQ",
+"stem": "Milrinone increases contractility and dilates vessels by:",
+"choices": {
+"A": "Inhibiting PDE3 and raising cAMP",
+"B": "Stimulating beta-1 receptors",
+"C": "Inhibiting Na/K ATPase",
+"D": "Releasing nitric oxide"
+},
+"correctAnswer": "A",
+"correctAnswerText": "Inhibiting PDE3 and raising cAMP",
+"rationale": "It is an inodilator used short-term; long-term use increased mortality.",
+"choiceRationales": {
+"A": "Correct. PDE3 inhibition raises cAMP.",
+"B": "Dobutamine stimulates beta-1.",
+"C": "Digoxin inhibits Na/K ATPase.",
+"D": "Nitrates release NO."
+},
+"questionBankCategory": "GENERATED",
+"origin": "GENERATED",
+"generationSource": "Written by Claude, patterned on this concept's samplex questions",
+"bookTitle": "Katzung's Basic & Clinical Pharmacology",
+"bookEdition": "16e",
+"bookChapter": "Ch. 13 Drugs Used in Heart Failure"
+}
+],
+"Beta-blockers in heart failure with reduced EF": [
+{
+"id": "GEN-PHARMA-HF-006",
+"subject": "PHARMA",
+"topic": "Drugs for Heart Failure",
+"lectureLabel": "Drugs for Heart Failure",
+"questionType": "MCQ",
+"stem": "Which beta blockers have proven survival benefit in HFrEF?",
+"choices": {
+"A": "Carvedilol, metoprolol succinate and bisoprolol",
+"B": "Atenolol and propranolol",
+"C": "Pindolol and acebutolol",
+"D": "Esmolol and sotalol"
+},
+"correctAnswer": "A",
+"correctAnswerText": "Carvedilol, metoprolol succinate and bisoprolol",
+"rationale": "These three reduced mortality in large trials; they are started at low doses and slowly increased.",
+"choiceRationales": {
+"A": "Correct. These three are proven.",
+"B": "These lack HF outcome data.",
+"C": "ISA agents are not used.",
+"D": "These are not used for HF."
+},
+"questionBankCategory": "GENERATED",
+"origin": "GENERATED",
+"generationSource": "Written by Claude, patterned on this concept's samplex questions",
+"bookTitle": "Katzung's Basic & Clinical Pharmacology",
+"bookEdition": "16e",
+"bookChapter": "Ch. 13 Drugs Used in Heart Failure"
+}
+],
+"ACE inhibitors, ARBs and ARNI in heart failure": [
+{
+"id": "GEN-PHARMA-HF-007",
+"subject": "PHARMA",
+"topic": "Drugs for Heart Failure",
+"lectureLabel": "Drugs for Heart Failure",
+"questionType": "MCQ",
+"stem": "Sacubitril–valsartan works partly by inhibiting:",
+"choices": {
+"A": "Neprilysin, increasing natriuretic peptides",
+"B": "ACE",
+"C": "Renin",
+"D": "Aldosterone synthase"
+},
+"correctAnswer": "A",
+"correctAnswerText": "Neprilysin, increasing natriuretic peptides",
+"rationale": "Higher natriuretic peptides cause natriuresis and vasodilation; valsartan blocks AT1.",
+"choiceRationales": {
+"A": "Correct. Neprilysin inhibition raises natriuretic peptides.",
+"B": "It is not an ACE inhibitor.",
+"C": "It does not inhibit renin.",
+"D": "It does not inhibit aldosterone synthesis."
+},
+"questionBankCategory": "GENERATED",
+"origin": "GENERATED",
+"generationSource": "Written by Claude, patterned on this concept's samplex questions",
+"bookTitle": "Katzung's Basic & Clinical Pharmacology",
+"bookEdition": "16e",
+"bookChapter": "Ch. 13 Drugs Used in Heart Failure"
+},
+{
+"id": "GEN-PHARMA-HF-008",
+"subject": "PHARMA",
+"topic": "Drugs for Heart Failure",
+"lectureLabel": "Drugs for Heart Failure",
+"questionType": "MCQ",
+"stem": "Why must an ACE inhibitor be stopped 36 hours before starting sacubitril–valsartan?",
+"choices": {
+"A": "To avoid angioedema from bradykinin build-up",
+"B": "To avoid hypokalemia",
+"C": "To prevent digoxin toxicity",
+"D": "To avoid lactic acidosis"
+},
+"correctAnswer": "A",
+"correctAnswerText": "To avoid angioedema from bradykinin build-up",
+"rationale": "Both ACE and neprilysin break down bradykinin; blocking both raises angioedema risk.",
+"choiceRationales": {
+"A": "Correct. Angioedema risk is high.",
+"B": "Potassium tends to rise.",
+"C": "Digoxin is unrelated.",
+"D": "Lactic acidosis is unrelated."
+},
+"questionBankCategory": "GENERATED",
+"origin": "GENERATED",
+"generationSource": "Written by Claude, patterned on this concept's samplex questions",
+"bookTitle": "Katzung's Basic & Clinical Pharmacology",
+"bookEdition": "16e",
+"bookChapter": "Ch. 13 Drugs Used in Heart Failure"
+}
+],
+"Aldosterone antagonists in heart failure": [
+{
+"id": "GEN-PHARMA-HF-009",
+"subject": "PHARMA",
+"topic": "Drugs for Heart Failure",
+"lectureLabel": "Drugs for Heart Failure",
+"questionType": "MCQ",
+"stem": "Spironolactone in HFrEF should be avoided when:",
+"choices": {
+"A": "Potassium is over 5.0 mEq/L or eGFR is very low",
+"B": "Ejection fraction is reduced",
+"C": "The patient is on a beta blocker",
+"D": "The patient has edema"
+},
+"correctAnswer": "A",
+"correctAnswerText": "Potassium is over 5.0 mEq/L or eGFR is very low",
+"rationale": "Hyperkalemia is the main risk, so potassium and kidney function are checked.",
+"choiceRationales": {
+"A": "Correct. High potassium is a contraindication.",
+"B": "Reduced EF is the indication.",
+"C": "Beta blockers are used together.",
+"D": "Edema does not rule it out."
+},
+"questionBankCategory": "GENERATED",
+"origin": "GENERATED",
+"generationSource": "Written by Claude, patterned on this concept's samplex questions",
+"bookTitle": "Katzung's Basic & Clinical Pharmacology",
+"bookEdition": "16e",
+"bookChapter": "Ch. 13 Drugs Used in Heart Failure"
+}
+],
+"SGLT2 inhibitors and the four pillars of HFrEF therapy": [
+{
+"id": "GEN-PHARMA-HF-010",
+"subject": "PHARMA",
+"topic": "Drugs for Heart Failure",
+"lectureLabel": "Drugs for Heart Failure",
+"questionType": "MCQ",
+"stem": "The four pillars of HFrEF therapy are:",
+"choices": {
+"A": "ARNI/ACEi/ARB, beta blocker, MRA and SGLT2 inhibitor",
+"B": "Digoxin, furosemide, nitrates and hydralazine",
+"C": "Dobutamine, milrinone, dopamine and norepinephrine",
+"D": "Statin, aspirin, clopidogrel and warfarin"
+},
+"correctAnswer": "A",
+"correctAnswerText": "ARNI/ACEi/ARB, beta blocker, MRA and SGLT2 inhibitor",
+"rationale": "Each pillar lowers mortality and is started early.",
+"choiceRationales": {
+"A": "Correct. These four lower mortality.",
+"B": "These relieve symptoms.",
+"C": "These are acute inotropes and pressors.",
+"D": "These are not HFrEF pillars."
+},
+"questionBankCategory": "GENERATED",
+"origin": "GENERATED",
+"generationSource": "Written by Claude, patterned on this concept's samplex questions",
+"bookTitle": "Katzung's Basic & Clinical Pharmacology",
+"bookEdition": "16e",
+"bookChapter": "Ch. 13 Drugs Used in Heart Failure"
+}
+],
+"Diuretics and vasodilators for congestion: preload and afterload": [
+{
+"id": "GEN-PHARMA-HF-011",
+"subject": "PHARMA",
+"topic": "Drugs for Heart Failure",
+"lectureLabel": "Drugs for Heart Failure",
+"questionType": "MCQ",
+"stem": "Hydralazine with isosorbide dinitrate in HFrEF reduces:",
+"choices": {
+"A": "Both afterload and preload",
+"B": "Only heart rate",
+"C": "Only contractility",
+"D": "Potassium levels"
+},
+"correctAnswer": "A",
+"correctAnswerText": "Both afterload and preload",
+"rationale": "Hydralazine dilates arterioles and nitrates dilate veins; the combination helps especially in Black patients.",
+"choiceRationales": {
+"A": "Correct. They reduce both.",
+"B": "They do not mainly slow the heart.",
+"C": "They do not reduce contractility.",
+"D": "They do not lower potassium."
+},
+"questionBankCategory": "GENERATED",
+"origin": "GENERATED",
+"generationSource": "Written by Claude, patterned on this concept's samplex questions",
+"bookTitle": "Katzung's Basic & Clinical Pharmacology",
+"bookEdition": "16e",
+"bookChapter": "Ch. 13 Drugs Used in Heart Failure"
+}
+],
+"Choosing or avoiding HF drugs in a given patient": [
+{
+"id": "GEN-PHARMA-HF-012",
+"subject": "PHARMA",
+"topic": "Drugs for Heart Failure",
+"lectureLabel": "Drugs for Heart Failure",
+"questionType": "MCQ",
+"stem": "Which drug should be avoided in a patient with HFrEF?",
+"choices": {
+"A": "Verapamil",
+"B": "Carvedilol",
+"C": "Sacubitril–valsartan",
+"D": "Dapagliflozin"
+},
+"correctAnswer": "A",
+"correctAnswerText": "Verapamil",
+"rationale": "Non-DHP calcium blockers depress contractility and can worsen HFrEF; NSAIDs and TZDs are also avoided.",
+"choiceRationales": {
+"A": "Correct. Verapamil worsens HFrEF.",
+"B": "Carvedilol is indicated.",
+"C": "ARNI is indicated.",
+"D": "SGLT2 inhibitors are indicated."
+},
+"questionBankCategory": "GENERATED",
+"origin": "GENERATED",
+"generationSource": "Written by Claude, patterned on this concept's samplex questions",
+"bookTitle": "Katzung's Basic & Clinical Pharmacology",
+"bookEdition": "16e",
+"bookChapter": "Ch. 13 Drugs Used in Heart Failure"
+}
+]
+},
+"Anti-Arrythmic Drugs": {
+"Vaughan Williams classes and their mechanisms": [
+{
+"id": "GEN-PHARMA-ARR-001",
+"subject": "PHARMA",
+"topic": "Anti-Arrythmic Drugs",
+"lectureLabel": "Anti-Arrythmic Drugs",
+"questionType": "MCQ",
+"stem": "Class III antiarrhythmics such as sotalol and dofetilide mainly:",
+"choices": {
+"A": "Block potassium channels and prolong repolarization",
+"B": "Block sodium channels",
+"C": "Block beta receptors only",
+"D": "Block calcium channels"
+},
+"correctAnswer": "A",
+"correctAnswerText": "Block potassium channels and prolong repolarization",
+"rationale": "Longer action potentials and refractory periods suppress reentry but prolong QT.",
+"choiceRationales": {
+"A": "Correct. They block potassium channels.",
+"B": "Class I blocks sodium channels.",
+"C": "Class II blocks beta receptors.",
+"D": "Class IV blocks calcium channels."
+},
+"questionBankCategory": "GENERATED",
+"origin": "GENERATED",
+"generationSource": "Written by Claude, patterned on this concept's samplex questions",
+"bookTitle": "Katzung's Basic & Clinical Pharmacology",
+"bookEdition": "16e",
+"bookChapter": "Ch. 14 Agents Used in Cardiac Arrhythmias"
+},
+{
+"id": "GEN-PHARMA-ARR-002",
+"subject": "PHARMA",
+"topic": "Anti-Arrythmic Drugs",
+"lectureLabel": "Anti-Arrythmic Drugs",
+"questionType": "MCQ",
+"stem": "Which drug belongs to class IC?",
+"choices": {
+"A": "Flecainide",
+"B": "Lidocaine",
+"C": "Quinidine",
+"D": "Amiodarone"
+},
+"correctAnswer": "A",
+"correctAnswerText": "Flecainide",
+"rationale": "IC drugs block sodium channels strongly with slow unbinding, markedly slowing conduction.",
+"choiceRationales": {
+"A": "Correct. Flecainide is IC.",
+"B": "Lidocaine is IB.",
+"C": "Quinidine is IA.",
+"D": "Amiodarone is class III."
+},
+"questionBankCategory": "GENERATED",
+"origin": "GENERATED",
+"generationSource": "Written by Claude, patterned on this concept's samplex questions",
+"bookTitle": "Katzung's Basic & Clinical Pharmacology",
+"bookEdition": "16e",
+"bookChapter": "Ch. 14 Agents Used in Cardiac Arrhythmias"
+}
+],
+"Binding kinetics, use dependence and conduction slowing": [
+{
+"id": "GEN-PHARMA-ARR-003",
+"subject": "PHARMA",
+"topic": "Anti-Arrythmic Drugs",
+"lectureLabel": "Anti-Arrythmic Drugs",
+"questionType": "MCQ",
+"stem": "Use-dependent sodium channel block means the drug:",
+"choices": {
+"A": "Blocks more at faster heart rates",
+"B": "Blocks more at slow heart rates",
+"C": "Blocks equally at all rates",
+"D": "Only blocks resting channels"
+},
+"correctAnswer": "A",
+"correctAnswerText": "Blocks more at faster heart rates",
+"rationale": "Drugs bind open or inactivated channels, which are more common at faster rates.",
+"choiceRationales": {
+"A": "Correct. Faster rates mean more block.",
+"B": "Block is greater at faster rates.",
+"C": "Block depends on rate.",
+"D": "They bind open or inactivated channels."
+},
+"questionBankCategory": "GENERATED",
+"origin": "GENERATED",
+"generationSource": "Written by Claude, patterned on this concept's samplex questions",
+"bookTitle": "Katzung's Basic & Clinical Pharmacology",
+"bookEdition": "16e",
+"bookChapter": "Ch. 14 Agents Used in Cardiac Arrhythmias"
+}
+],
+"Where each drug acts: SA node, AV node, atria, ventricles": [
+{
+"id": "GEN-PHARMA-ARR-004",
+"subject": "PHARMA",
+"topic": "Anti-Arrythmic Drugs",
+"lectureLabel": "Anti-Arrythmic Drugs",
+"questionType": "MCQ",
+"stem": "Which drugs mainly slow the AV node?",
+"choices": {
+"A": "Beta blockers, verapamil, diltiazem, digoxin and adenosine",
+"B": "Lidocaine and mexiletine",
+"C": "Flecainide alone",
+"D": "Quinidine alone"
+},
+"correctAnswer": "A",
+"correctAnswerText": "Beta blockers, verapamil, diltiazem, digoxin and adenosine",
+"rationale": "These lower AV conduction and are used for rate control and SVT.",
+"choiceRationales": {
+"A": "Correct. These act on the AV node.",
+"B": "IB drugs act on ventricular tissue.",
+"C": "Flecainide acts on atria and ventricles.",
+"D": "Quinidine has mixed effects."
+},
+"questionBankCategory": "GENERATED",
+"origin": "GENERATED",
+"generationSource": "Written by Claude, patterned on this concept's samplex questions",
+"bookTitle": "Katzung's Basic & Clinical Pharmacology",
+"bookEdition": "16e",
+"bookChapter": "Ch. 14 Agents Used in Cardiac Arrhythmias"
+}
+],
+"Lidocaine for ventricular arrhythmias": [
+{
+"id": "GEN-PHARMA-ARR-005",
+"subject": "PHARMA",
+"topic": "Anti-Arrythmic Drugs",
+"lectureLabel": "Anti-Arrythmic Drugs",
+"questionType": "MCQ",
+"stem": "Lidocaine works best in ischemic ventricular tissue because it:",
+"choices": {
+"A": "Binds inactivated sodium channels in depolarized cells",
+"B": "Prolongs the QT",
+"C": "Blocks AV conduction",
+"D": "Blocks beta receptors"
+},
+"correctAnswer": "A",
+"correctAnswerText": "Binds inactivated sodium channels in depolarized cells",
+"rationale": "Ischemic cells are depolarized, with more inactivated channels; lidocaine has little effect on atria.",
+"choiceRationales": {
+"A": "Correct. It targets depolarized tissue.",
+"B": "It shortens or does not change QT.",
+"C": "It has little AV effect.",
+"D": "It is not a beta blocker."
+},
+"questionBankCategory": "GENERATED",
+"origin": "GENERATED",
+"generationSource": "Written by Claude, patterned on this concept's samplex questions",
+"bookTitle": "Katzung's Basic & Clinical Pharmacology",
+"bookEdition": "16e",
+"bookChapter": "Ch. 14 Agents Used in Cardiac Arrhythmias"
+}
+],
+"Amiodarone and dronedarone: multichannel, thyroid, half-life": [
+{
+"id": "GEN-PHARMA-ARR-006",
+"subject": "PHARMA",
+"topic": "Anti-Arrythmic Drugs",
+"lectureLabel": "Anti-Arrythmic Drugs",
+"questionType": "MCQ",
+"stem": "Which tests should be monitored in a patient on long-term amiodarone?",
+"choices": {
+"A": "Thyroid, liver and lung function",
+"B": "Uric acid",
+"C": "Blood glucose",
+"D": "Serum calcium"
+},
+"correctAnswer": "A",
+"correctAnswerText": "Thyroid, liver and lung function",
+"rationale": "Amiodarone contains iodine and can cause thyroid disease, hepatitis and pulmonary fibrosis.",
+"choiceRationales": {
+"A": "Correct. These organs are at risk.",
+"B": "Uric acid is not the concern.",
+"C": "Glucose is not the concern.",
+"D": "Calcium is not the concern."
+},
+"questionBankCategory": "GENERATED",
+"origin": "GENERATED",
+"generationSource": "Written by Claude, patterned on this concept's samplex questions",
+"bookTitle": "Katzung's Basic & Clinical Pharmacology",
+"bookEdition": "16e",
+"bookChapter": "Ch. 14 Agents Used in Cardiac Arrhythmias"
+}
+],
+"Torsades de pointes, QT prolongation and proarrhythmia": [
+{
+"id": "GEN-PHARMA-ARR-007",
+"subject": "PHARMA",
+"topic": "Anti-Arrythmic Drugs",
+"lectureLabel": "Anti-Arrythmic Drugs",
+"questionType": "MCQ",
+"stem": "The treatment of choice for torsades de pointes is:",
+"choices": {
+"A": "IV magnesium sulfate",
+"B": "IV amiodarone",
+"C": "IV procainamide",
+"D": "IV sotalol"
+},
+"correctAnswer": "A",
+"correctAnswerText": "IV magnesium sulfate",
+"rationale": "Magnesium suppresses early afterdepolarizations; QT-prolonging drugs are stopped.",
+"choiceRationales": {
+"A": "Correct. Magnesium is first-line.",
+"B": "Amiodarone prolongs QT.",
+"C": "Procainamide prolongs QT.",
+"D": "Sotalol prolongs QT."
+},
+"questionBankCategory": "GENERATED",
+"origin": "GENERATED",
+"generationSource": "Written by Claude, patterned on this concept's samplex questions",
+"bookTitle": "Katzung's Basic & Clinical Pharmacology",
+"bookEdition": "16e",
+"bookChapter": "Ch. 14 Agents Used in Cardiac Arrhythmias"
+}
+],
+"Adenosine and terminating SVT": [
+{
+"id": "GEN-PHARMA-ARR-008",
+"subject": "PHARMA",
+"topic": "Anti-Arrythmic Drugs",
+"lectureLabel": "Anti-Arrythmic Drugs",
+"questionType": "MCQ",
+"stem": "Adenosine terminates AV nodal reentrant tachycardia by:",
+"choices": {
+"A": "Briefly blocking AV nodal conduction through A1 receptors",
+"B": "Blocking sodium channels",
+"C": "Prolonging QT",
+"D": "Stimulating beta receptors"
+},
+"correctAnswer": "A",
+"correctAnswerText": "Briefly blocking AV nodal conduction through A1 receptors",
+"rationale": "It has a half-life of seconds, so it is given as a rapid IV push.",
+"choiceRationales": {
+"A": "Correct. It briefly blocks the AV node.",
+"B": "It does not block sodium channels.",
+"C": "It does not prolong QT.",
+"D": "It is not a beta agonist."
+},
+"questionBankCategory": "GENERATED",
+"origin": "GENERATED",
+"generationSource": "Written by Claude, patterned on this concept's samplex questions",
+"bookTitle": "Katzung's Basic & Clinical Pharmacology",
+"bookEdition": "16e",
+"bookChapter": "Ch. 14 Agents Used in Cardiac Arrhythmias"
+},
+{
+"id": "GEN-PHARMA-ARR-009",
+"subject": "PHARMA",
+"topic": "Anti-Arrythmic Drugs",
+"lectureLabel": "Anti-Arrythmic Drugs",
+"questionType": "MCQ",
+"stem": "Which drug reduces adenosine's effect, so a larger dose may be needed?",
+"choices": {
+"A": "Theophylline",
+"B": "Dipyridamole",
+"C": "Carbamazepine",
+"D": "Verapamil"
+},
+"correctAnswer": "A",
+"correctAnswerText": "Theophylline",
+"rationale": "Theophylline and caffeine block adenosine receptors; dipyridamole increases its effect.",
+"choiceRationales": {
+"A": "Correct. Theophylline blocks adenosine receptors.",
+"B": "Dipyridamole increases its effect.",
+"C": "Carbamazepine increases heart block risk.",
+"D": "Verapamil does not block adenosine."
+},
+"questionBankCategory": "GENERATED",
+"origin": "GENERATED",
+"generationSource": "Written by Claude, patterned on this concept's samplex questions",
+"bookTitle": "Katzung's Basic & Clinical Pharmacology",
+"bookEdition": "16e",
+"bookChapter": "Ch. 14 Agents Used in Cardiac Arrhythmias"
+}
+],
+"Rate control in atrial fibrillation": [
+{
+"id": "GEN-PHARMA-ARR-010",
+"subject": "PHARMA",
+"topic": "Anti-Arrythmic Drugs",
+"lectureLabel": "Anti-Arrythmic Drugs",
+"questionType": "MCQ",
+"stem": "For rate control in atrial fibrillation with preserved ejection fraction, first-line drugs are:",
+"choices": {
+"A": "Beta blockers or diltiazem/verapamil",
+"B": "Flecainide",
+"C": "Lidocaine",
+"D": "Ibutilide"
+},
+"correctAnswer": "A",
+"correctAnswerText": "Beta blockers or diltiazem/verapamil",
+"rationale": "They slow AV conduction; digoxin is added if needed.",
+"choiceRationales": {
+"A": "Correct. These control rate.",
+"B": "Flecainide is for rhythm control.",
+"C": "Lidocaine is for ventricular arrhythmias.",
+"D": "Ibutilide converts AF."
+},
+"questionBankCategory": "GENERATED",
+"origin": "GENERATED",
+"generationSource": "Written by Claude, patterned on this concept's samplex questions",
+"bookTitle": "Katzung's Basic & Clinical Pharmacology",
+"bookEdition": "16e",
+"bookChapter": "Ch. 14 Agents Used in Cardiac Arrhythmias"
+}
+],
+"Cardioverting atrial fibrillation: flecainide, ibutilide, quinidine": [
+{
+"id": "GEN-PHARMA-ARR-011",
+"subject": "PHARMA",
+"topic": "Anti-Arrythmic Drugs",
+"lectureLabel": "Anti-Arrythmic Drugs",
+"questionType": "MCQ",
+"stem": "Flecainide should be avoided in patients with:",
+"choices": {
+"A": "Structural heart disease or previous MI",
+"B": "Lone atrial fibrillation",
+"C": "Normal hearts",
+"D": "Young age"
+},
+"correctAnswer": "A",
+"correctAnswerText": "Structural heart disease or previous MI",
+"rationale": "In CAST, flecainide increased mortality after MI.",
+"choiceRationales": {
+"A": "Correct. It is unsafe with structural disease.",
+"B": "It is used here.",
+"C": "It is used here.",
+"D": "Age is not the issue."
+},
+"questionBankCategory": "GENERATED",
+"origin": "GENERATED",
+"generationSource": "Written by Claude, patterned on this concept's samplex questions",
+"bookTitle": "Katzung's Basic & Clinical Pharmacology",
+"bookEdition": "16e",
+"bookChapter": "Ch. 14 Agents Used in Cardiac Arrhythmias"
+}
+],
+"WPW with atrial fibrillation: what not to give": [
+{
+"id": "GEN-PHARMA-ARR-012",
+"subject": "PHARMA",
+"topic": "Anti-Arrythmic Drugs",
+"lectureLabel": "Anti-Arrythmic Drugs",
+"questionType": "MCQ",
+"stem": "In atrial fibrillation with Wolff–Parkinson–White, which drugs should be avoided?",
+"choices": {
+"A": "AV nodal blockers such as verapamil, digoxin and adenosine",
+"B": "Procainamide",
+"C": "Ibutilide",
+"D": "Electrical cardioversion"
+},
+"correctAnswer": "A",
+"correctAnswerText": "AV nodal blockers such as verapamil, digoxin and adenosine",
+"rationale": "Blocking the AV node pushes impulses down the accessory pathway, risking ventricular fibrillation.",
+"choiceRationales": {
+"A": "Correct. AV nodal blockers are dangerous.",
+"B": "Procainamide is used.",
+"C": "Ibutilide can be used.",
+"D": "Cardioversion is used if unstable."
+},
+"questionBankCategory": "GENERATED",
+"origin": "GENERATED",
+"generationSource": "Written by Claude, patterned on this concept's samplex questions",
+"bookTitle": "Katzung's Basic & Clinical Pharmacology",
+"bookEdition": "16e",
+"bookChapter": "Ch. 14 Agents Used in Cardiac Arrhythmias"
+}
+],
+"Beta-blockers after MI and around surgery": [
+{
+"id": "GEN-PHARMA-ARR-013",
+"subject": "PHARMA",
+"topic": "Anti-Arrythmic Drugs",
+"lectureLabel": "Anti-Arrythmic Drugs",
+"questionType": "MCQ",
+"stem": "Beta blockers after MI reduce mortality mainly by:",
+"choices": {
+"A": "Lowering sudden death from arrhythmias and oxygen demand",
+"B": "Dissolving clots",
+"C": "Raising HDL",
+"D": "Preventing atrial fibrillation only"
+},
+"correctAnswer": "A",
+"correctAnswerText": "Lowering sudden death from arrhythmias and oxygen demand",
+"rationale": "They reduce sympathetic drive, arrhythmias and reinfarction.",
+"choiceRationales": {
+"A": "Correct. They prevent arrhythmic death.",
+"B": "They do not dissolve clots.",
+"C": "They do not raise HDL.",
+"D": "Their benefit is broader."
+},
+"questionBankCategory": "GENERATED",
+"origin": "GENERATED",
+"generationSource": "Written by Claude, patterned on this concept's samplex questions",
+"bookTitle": "Katzung's Basic & Clinical Pharmacology",
+"bookEdition": "16e",
+"bookChapter": "Ch. 14 Agents Used in Cardiac Arrhythmias"
+}
+]
 }
 }
 }
