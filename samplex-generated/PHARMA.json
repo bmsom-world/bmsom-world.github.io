@@ -5923,10 +5923,10 @@
 "correctAnswerText": "Tells the patient how to take the drug",
 "rationale": "The Signa gives the directions to the patient: dose, route, frequency and duration, written in plain language.",
 "choiceRationales": {
-"A": "That is the Subscription.",
-"B": "That belongs in the prescriber's details.",
-"C": "Correct. Sig is the patient's directions.",
-"D": "That is the Inscription."
+"A": "The quantity to dispense is in the Subscription, which is the instruction to the pharmacist.",
+"B": "The prescriber's name, address and license number go in the heading, not in the Signa.",
+"C": "Correct. The Signa (Sig) is the patient's directions: dose, route, how often and for how long.",
+"D": "The drug name and strength are written in the Inscription, the main body of the prescription."
 },
 "questionBankCategory": "GENERATED",
 "origin": "GENERATED",
@@ -5944,18 +5944,18 @@
 "stem": "Which instruction is clearest for a patient taking amoxicillin 500 mg capsules?",
 "choices": {
 "A": "Take 1 capsule by mouth every 8 hours for 7 days",
-"B": "Take as directed",
-"C": "1 cap t.i.d.",
-"D": "Use when needed"
+"B": "Take 1 capsule as directed by your doctor",
+"C": "Take 1 cap p.o. t.i.d. x 7 days",
+"D": "Take 1 capsule by mouth when needed"
 },
 "correctAnswer": "A",
 "correctAnswerText": "Take 1 capsule by mouth every 8 hours for 7 days",
 "rationale": "Directions should give dose, route, frequency and duration in words, so the patient does not have to guess.",
 "choiceRationales": {
-"A": "Correct. It is complete and plain.",
-"B": "'As directed' gives no information.",
-"C": "Abbreviations should not be used in the patient's directions.",
-"D": "An antibiotic course should not be taken as needed."
+"A": "Correct. It names the dose, route, interval and duration in plain words the patient can follow.",
+"B": "'As directed' leaves the patient with no dose interval or duration to follow at home.",
+"C": "Latin abbreviations belong to the pharmacist; the Signa the patient reads should be plain words.",
+"D": "An antibiotic needs a fixed schedule and a full course; taking it only when needed invites resistance."
 },
 "questionBankCategory": "GENERATED",
 "origin": "GENERATED",
@@ -5983,10 +5983,10 @@
 "correctAnswerText": "At bedtime",
 "rationale": "h.s. (hora somni) means at bedtime. Such abbreviations are best avoided because they are easily misread.",
 "choiceRationales": {
-"A": "Correct. h.s. means at bedtime.",
-"B": "Half strength is not h.s.",
-"C": "Every hour is q.h.",
-"D": "Twice a day is b.i.d."
+"A": "Correct. h.s. stands for hora somni, at bedtime.",
+"B": "Half strength has no standard Latin abbreviation, and h.s. is listed as error-prone for this reason.",
+"C": "Every hour is written q.h. (quaque hora); h.s. has no 'q' for 'every'.",
+"D": "Twice a day is b.i.d. (bis in die); h.s. is a once-daily bedtime dose."
 },
 "questionBankCategory": "GENERATED",
 "origin": "GENERATED",
@@ -6012,10 +6012,10 @@
 "correctAnswerText": "Subscription",
 "rationale": "The Subscription gives dispensing directions to the pharmacist, such as '#21'.",
 "choiceRationales": {
-"A": "The Superscription is the Rx symbol.",
-"B": "The Inscription is the drug name and strength.",
-"C": "Correct. It tells the pharmacist the quantity.",
-"D": "The Signa is for the patient."
+"A": "The Superscription is the Rx symbol ('recipe', take thou) with the patient's details.",
+"B": "The Inscription names the drug, its dosage form and strength, not the quantity.",
+"C": "Correct. The Subscription tells the pharmacist how many units to dispense and how to prepare them.",
+"D": "The Signa holds the directions for the patient, not the instructions to the pharmacist."
 },
 "questionBankCategory": "GENERATED",
 "origin": "GENERATED",
@@ -6063,19 +6063,19 @@
 "questionType": "MCQ",
 "stem": "Which step most improves a patient's adherence to a prescription?",
 "choices": {
-"A": "Using abbreviations in the Signa",
-"B": "Prescribing as many drugs as possible",
-"C": "Using the simplest regimen and explaining it clearly",
-"D": "Avoiding any discussion of side effects"
+"A": "Writing the Signa with Latin abbreviations",
+"B": "Adding more drugs to cover every symptom",
+"C": "Using a simple regimen and explaining it",
+"D": "Leaving out any talk about side effects"
 },
 "correctAnswer": "C",
-"correctAnswerText": "Using the simplest regimen and explaining it clearly",
+"correctAnswerText": "Using a simple regimen and explaining it",
 "rationale": "Fewer daily doses, clear instructions and explaining what to expect all improve adherence.",
 "choiceRationales": {
-"A": "Abbreviations confuse patients.",
-"B": "More drugs lower adherence.",
-"C": "Correct. Simplicity and explanation help most.",
-"D": "Patients who know the side effects are less likely to stop."
+"A": "Abbreviations confuse patients and cause dosing errors; the patient's directions should be in plain words.",
+"B": "Each extra drug adds doses and side effects, and pill burden is a leading cause of nonadherence.",
+"C": "Correct. Fewer doses a day and a clear explanation are the strongest ways to improve adherence.",
+"D": "Patients warned about expected side effects are less likely to stop the drug when they appear."
 },
 "questionBankCategory": "GENERATED",
 "origin": "GENERATED",
@@ -6094,19 +6094,19 @@
 "questionType": "MCQ",
 "stem": "Prescribing by generic name mainly:",
 "choices": {
-"A": "Eliminates side effects",
-"B": "Lowers cost and avoids confusion between brand names",
-"C": "Prevents all drug interactions",
-"D": "Guarantees higher bioavailability"
+"A": "Removes the risk of adverse effects",
+"B": "Lowers cost and avoids brand confusion",
+"C": "Prevents interactions with other drugs",
+"D": "Gives higher bioavailability than brands"
 },
 "correctAnswer": "B",
-"correctAnswerText": "Lowers cost and avoids confusion between brand names",
+"correctAnswerText": "Lowers cost and avoids brand confusion",
 "rationale": "Generic names are uniform and usually cheaper. They do not change interactions or side effects.",
 "choiceRationales": {
-"A": "Side effects come from the drug itself.",
-"B": "Correct. It reduces cost and confusion.",
-"C": "Interactions depend on the drug, not its name.",
-"D": "Bioequivalent products have similar availability."
+"A": "Adverse effects come from the drug itself, so the name on the prescription does not change them.",
+"B": "Correct. Generic names are cheaper to fill and avoid mix-ups between look-alike brand names.",
+"C": "Interactions come from the active drug, which is the same whatever name is written.",
+"D": "Approved generics must be bioequivalent to the brand, not more available."
 },
 "questionBankCategory": "GENERATED",
 "origin": "GENERATED",
@@ -6150,19 +6150,19 @@
 "questionType": "MCQ",
 "stem": "A man taking isosorbide mononitrate for angina asks for sildenafil. What is the concern?",
 "choices": {
-"A": "Hyperkalemia",
-"B": "Loss of nitrate effect",
-"C": "Bradycardia only",
-"D": "Severe hypotension from combining nitrates with a PDE5 inhibitor"
+"A": "Hyperkalemia from both drugs together",
+"B": "Loss of the antianginal nitrate effect",
+"C": "Reflex bradycardia from the combination",
+"D": "Severe hypotension from the combination"
 },
 "correctAnswer": "D",
-"correctAnswerText": "Severe hypotension from combining nitrates with a PDE5 inhibitor",
+"correctAnswerText": "Severe hypotension from the combination",
 "rationale": "Both raise cGMP in vascular smooth muscle, and together they can cause a dangerous fall in blood pressure.",
 "choiceRationales": {
-"A": "Hyperkalemia is not the issue.",
-"B": "The effects add, they do not cancel.",
-"C": "The main danger is hypotension.",
-"D": "Correct. The combination is contraindicated."
+"A": "Neither nitrates nor sildenafil act on potassium handling, so hyperkalemia is not the concern.",
+"B": "The two drugs add their vasodilating effects through cGMP rather than cancelling each other.",
+"C": "Vasodilation causes reflex tachycardia, not bradycardia, and the main danger is the pressure drop.",
+"D": "Correct. Nitrates raise cGMP and PDE5 inhibitors stop its breakdown, so blood pressure can fall dangerously."
 },
 "questionBankCategory": "GENERATED",
 "origin": "GENERATED",
@@ -6188,10 +6188,10 @@
 "correctAnswerText": "Paracetamol",
 "rationale": "Paracetamol does not inhibit gastric COX-1 enough to harm the mucosa, unlike non-selective NSAIDs.",
 "choiceRationales": {
-"A": "Ibuprofen can worsen ulcers.",
-"B": "Naproxen can worsen ulcers.",
-"C": "Aspirin can worsen ulcers and bleeding.",
-"D": "Correct. Paracetamol spares the stomach."
+"A": "Ibuprofen blocks COX-1, cuts protective prostaglandins and can worsen or bleed an ulcer.",
+"B": "Naproxen is a long-acting nonselective NSAID with a high risk of GI bleeding.",
+"C": "Aspirin irreversibly blocks COX-1 and platelets, so an ulcer may bleed more.",
+"D": "Correct. Paracetamol has little COX-1 effect in the stomach, so it spares the mucosa."
 },
 "questionBankCategory": "GENERATED",
 "origin": "GENERATED",
@@ -14589,19 +14589,19 @@
 "questionType": "MCQ",
 "stem": "Digoxin increases contractility by:",
 "choices": {
-"A": "Opening calcium channels directly",
+"A": "Opening L-type calcium channels",
 "B": "Stimulating beta-1 receptors",
-"C": "Inhibiting Na/K ATPase, raising intracellular calcium",
-"D": "Inhibiting PDE3"
+"C": "Inhibiting the Na/K ATPase",
+"D": "Inhibiting phosphodiesterase 3"
 },
 "correctAnswer": "C",
-"correctAnswerText": "Inhibiting Na/K ATPase, raising intracellular calcium",
+"correctAnswerText": "Inhibiting the Na/K ATPase",
 "rationale": "Higher intracellular sodium reduces calcium export via the Na/Ca exchanger, so more calcium is stored.",
 "choiceRationales": {
-"A": "It does not open calcium channels directly.",
-"B": "Dobutamine stimulates beta-1.",
-"C": "Correct. This is digoxin's mechanism.",
-"D": "Milrinone inhibits PDE3."
+"A": "Digoxin raises calcium indirectly through the sodium pump and does not open calcium channels itself.",
+"B": "Beta-1 stimulation is how dobutamine works; digoxin does not act on adrenergic receptors.",
+"C": "Correct. Blocking the Na/K pump raises cell sodium, which slows the Na/Ca exchanger and leaves more calcium for contraction.",
+"D": "PDE3 inhibition is how milrinone works, raising cAMP rather than blocking the sodium pump."
 },
 "questionBankCategory": "GENERATED",
 "origin": "GENERATED",
@@ -14629,10 +14629,10 @@
 "correctAnswerText": "Increasing vagal tone at the AV node",
 "rationale": "Its parasympathomimetic effect slows AV conduction, but it works poorly during exercise.",
 "choiceRationales": {
-"A": "That is not how it slows the rate.",
-"B": "Correct. Vagal effects slow the AV node.",
-"C": "It does not block sodium channels.",
-"D": "It does not block beta receptors."
+"A": "Digoxin actually shortens the QT interval; QT prolongation is a class III effect.",
+"B": "Correct. Digoxin increases vagal tone, slowing conduction and lengthening refractoriness at the AV node.",
+"C": "Sodium channel blockade is how class I antiarrhythmics work; digoxin does not block these channels.",
+"D": "Digoxin slows the AV node through the vagus, not by blocking beta receptors as metoprolol does."
 },
 "questionBankCategory": "GENERATED",
 "origin": "GENERATED",
@@ -14651,19 +14651,19 @@
 "questionType": "MCQ",
 "stem": "Which finding suggests digoxin toxicity?",
 "choices": {
-"A": "Hair loss",
-"B": "Hypertension",
-"C": "Hyperglycemia",
-"D": "Nausea, yellow-green vision and arrhythmias"
+"A": "Hair loss and brittle nails",
+"B": "Rising blood pressure and headache",
+"C": "High blood sugar and thirst",
+"D": "Nausea, yellow vision and arrhythmia"
 },
 "correctAnswer": "D",
-"correctAnswerText": "Nausea, yellow-green vision and arrhythmias",
+"correctAnswerText": "Nausea, yellow vision and arrhythmia",
 "rationale": "GI upset, visual changes and almost any arrhythmia occur; Digoxin immune Fab is the antidote.",
 "choiceRationales": {
-"A": "Hair loss is not typical.",
-"B": "Hypertension is not typical.",
-"C": "Hyperglycemia is not typical.",
-"D": "Correct. These are classic signs."
+"A": "Hair and nail changes are not features of digoxin toxicity.",
+"B": "Digoxin toxicity does not raise blood pressure; it shows up as GI, visual and rhythm problems.",
+"C": "Digoxin toxicity causes hyperkalemia in acute overdose, not hyperglycemia.",
+"D": "Correct. GI upset, yellow-green halos and arrhythmias such as bidirectional VT are the classic signs."
 },
 "questionBankCategory": "GENERATED",
 "origin": "GENERATED",
@@ -14689,10 +14689,10 @@
 "correctAnswerText": "Hypokalemia",
 "rationale": "Low potassium increases digoxin binding to Na/K ATPase; low magnesium and high calcium also worsen toxicity.",
 "choiceRationales": {
-"A": "High potassium reduces binding.",
-"B": "High calcium, not low, worsens toxicity.",
-"C": "Correct. Hypokalemia increases toxicity.",
-"D": "Low magnesium, not high, worsens toxicity."
+"A": "Potassium competes with digoxin for the pump, so high potassium lowers binding (though it appears in acute overdose).",
+"B": "High calcium, not low, adds to digoxin toxicity and makes arrhythmias more likely.",
+"C": "Correct. Low potassium lets more digoxin bind the Na/K ATPase, so toxicity is more likely.",
+"D": "Low magnesium, not high, increases the risk of digoxin-induced arrhythmias."
 },
 "questionBankCategory": "GENERATED",
 "origin": "GENERATED",
@@ -14720,10 +14720,10 @@
 "correctAnswerText": "Inhibiting PDE3 and raising cAMP",
 "rationale": "It is an inodilator used short-term; long-term use increased mortality.",
 "choiceRationales": {
-"A": "Correct. PDE3 inhibition raises cAMP.",
-"B": "Nitrates release NO.",
-"C": "Digoxin inhibits Na/K ATPase.",
-"D": "Dobutamine stimulates beta-1."
+"A": "Correct. PDE3 inhibition raises cAMP, which increases contractility in the heart and relaxes vascular smooth muscle.",
+"B": "Releasing nitric oxide is how nitrates and nitroprusside work, raising cGMP rather than cAMP.",
+"C": "Na/K ATPase inhibition is how digoxin works, and it does not dilate vessels.",
+"D": "Beta-1 stimulation is how dobutamine works; milrinone acts below the receptor."
 },
 "questionBankCategory": "GENERATED",
 "origin": "GENERATED",
@@ -14742,19 +14742,19 @@
 "questionType": "MCQ",
 "stem": "Which beta blockers have proven survival benefit in HFrEF?",
 "choices": {
-"A": "Atenolol and propranolol",
-"B": "Esmolol and sotalol",
-"C": "Pindolol and acebutolol",
-"D": "Carvedilol, metoprolol succinate and bisoprolol"
+"A": "Atenolol, propranolol and nadolol",
+"B": "Esmolol, sotalol and timolol",
+"C": "Pindolol, acebutolol and labetalol",
+"D": "Carvedilol, metoprolol XL, bisoprolol"
 },
 "correctAnswer": "D",
-"correctAnswerText": "Carvedilol, metoprolol succinate and bisoprolol",
+"correctAnswerText": "Carvedilol, metoprolol XL, bisoprolol",
 "rationale": "These three reduced mortality in large trials; they are started at low doses and slowly increased.",
 "choiceRationales": {
-"A": "These lack HF outcome data.",
-"B": "These are not used for HF.",
-"C": "ISA agents are not used.",
-"D": "Correct. These three are proven."
+"A": "Atenolol, propranolol and nadolol have no proven survival benefit in heart failure.",
+"B": "Esmolol is a short IV agent and sotalol is an antiarrhythmic; neither is used to improve HF survival.",
+"C": "Pindolol and acebutolol have intrinsic sympathomimetic activity, which is avoided in heart failure.",
+"D": "Correct. Only carvedilol, metoprolol succinate and bisoprolol lowered mortality in HFrEF trials."
 },
 "questionBankCategory": "GENERATED",
 "origin": "GENERATED",
@@ -14774,18 +14774,18 @@
 "stem": "Sacubitril–valsartan works partly by inhibiting:",
 "choices": {
 "A": "Aldosterone synthase",
-"B": "ACE",
+"B": "Angiotensin-converting enzyme",
 "C": "Renin",
-"D": "Neprilysin, increasing natriuretic peptides"
+"D": "Neprilysin"
 },
 "correctAnswer": "D",
-"correctAnswerText": "Neprilysin, increasing natriuretic peptides",
+"correctAnswerText": "Neprilysin",
 "rationale": "Higher natriuretic peptides cause natriuresis and vasodilation; valsartan blocks AT1.",
 "choiceRationales": {
-"A": "It does not inhibit aldosterone synthesis.",
-"B": "It is not an ACE inhibitor.",
-"C": "It does not inhibit renin.",
-"D": "Correct. Neprilysin inhibition raises natriuretic peptides."
+"A": "Aldosterone synthesis is not blocked; mineralocorticoid receptors are blocked by spironolactone instead.",
+"B": "Sacubitril-valsartan is not an ACE inhibitor; valsartan blocks the AT1 receptor instead.",
+"C": "Renin is blocked by aliskiren, which is not part of this combination.",
+"D": "Correct. Sacubitril blocks neprilysin, so natriuretic peptides last longer and promote natriuresis and vasodilation."
 },
 "questionBankCategory": "GENERATED",
 "origin": "GENERATED",
@@ -14802,19 +14802,19 @@
 "questionType": "MCQ",
 "stem": "Why must an ACE inhibitor be stopped 36 hours before starting sacubitril–valsartan?",
 "choices": {
-"A": "To avoid angioedema from bradykinin build-up",
+"A": "To avoid angioedema from bradykinin",
 "B": "To avoid lactic acidosis",
-"C": "To avoid hypokalemia",
-"D": "To prevent digoxin toxicity"
+"C": "To avoid a fall in serum potassium",
+"D": "To avoid raising digoxin levels"
 },
 "correctAnswer": "A",
-"correctAnswerText": "To avoid angioedema from bradykinin build-up",
+"correctAnswerText": "To avoid angioedema from bradykinin",
 "rationale": "Both ACE and neprilysin break down bradykinin; blocking both raises angioedema risk.",
 "choiceRationales": {
-"A": "Correct. Angioedema risk is high.",
-"B": "Lactic acidosis is unrelated.",
-"C": "Potassium tends to rise.",
-"D": "Digoxin is unrelated."
+"A": "Correct. ACE and neprilysin both break down bradykinin, so blocking both together greatly raises angioedema risk.",
+"B": "Lactic acidosis is linked to metformin, not to ACE inhibitors or sacubitril-valsartan.",
+"C": "Both drugs tend to raise potassium, not lower it, so hypokalemia is not the concern.",
+"D": "Neither drug changes digoxin levels in a way that requires a 36-hour gap."
 },
 "questionBankCategory": "GENERATED",
 "origin": "GENERATED",
@@ -14834,18 +14834,18 @@
 "stem": "Spironolactone in HFrEF should be avoided when:",
 "choices": {
 "A": "Ejection fraction is reduced",
-"B": "Potassium is over 5.0 mEq/L or eGFR is very low",
-"C": "The patient has edema",
-"D": "The patient is on a beta blocker"
+"B": "Potassium is above 5.0 mEq/L",
+"C": "The patient has peripheral edema",
+"D": "The patient takes a beta blocker"
 },
 "correctAnswer": "B",
-"correctAnswerText": "Potassium is over 5.0 mEq/L or eGFR is very low",
+"correctAnswerText": "Potassium is above 5.0 mEq/L",
 "rationale": "Hyperkalemia is the main risk, so potassium and kidney function are checked.",
 "choiceRationales": {
-"A": "Reduced EF is the indication.",
-"B": "Correct. High potassium is a contraindication.",
-"C": "Edema does not rule it out.",
-"D": "Beta blockers are used together."
+"A": "A reduced ejection fraction is the reason to give spironolactone, since it lowers mortality in HFrEF.",
+"B": "Correct. Spironolactone raises potassium, so it is avoided when potassium is already high or kidney function is poor.",
+"C": "Edema is not a reason to stop it; spironolactone adds a mild diuretic effect.",
+"D": "Beta blockers and MRAs are both pillars of HFrEF therapy and are used together."
 },
 "questionBankCategory": "GENERATED",
 "origin": "GENERATED",
@@ -14873,10 +14873,10 @@
 "correctAnswerText": "ARNI/ACEi/ARB, beta blocker, MRA and SGLT2 inhibitor",
 "rationale": "Each pillar lowers mortality and is started early.",
 "choiceRationales": {
-"A": "These relieve symptoms.",
-"B": "These are acute inotropes and pressors.",
-"C": "Correct. These four lower mortality.",
-"D": "These are not HFrEF pillars."
+"A": "Digoxin and furosemide relieve symptoms; nitrate-hydralazine helps selected patients but is not one of the four pillars.",
+"B": "These are IV inotropes and pressors for acute decompensation or shock, not long-term therapy.",
+"C": "Correct. An ARNI or ACEi/ARB, an evidence-based beta blocker, an MRA and an SGLT2 inhibitor each lower mortality.",
+"D": "These treat coronary disease and clots; they do not change heart failure outcomes as the pillars do."
 },
 "questionBankCategory": "GENERATED",
 "origin": "GENERATED",
@@ -14904,10 +14904,10 @@
 "correctAnswerText": "Both afterload and preload",
 "rationale": "Hydralazine dilates arterioles and nitrates dilate veins; the combination helps especially in Black patients.",
 "choiceRationales": {
-"A": "They do not lower potassium.",
-"B": "They do not mainly slow the heart.",
-"C": "They do not reduce contractility.",
-"D": "Correct. They reduce both."
+"A": "Neither drug has a meaningful effect on potassium levels.",
+"B": "Neither drug slows the heart; hydralazine can even cause reflex tachycardia.",
+"C": "They unload the heart rather than reduce contractility, so cardiac output tends to rise.",
+"D": "Correct. Hydralazine dilates arterioles (lower afterload) and the nitrate dilates veins (lower preload)."
 },
 "questionBankCategory": "GENERATED",
 "origin": "GENERATED",
@@ -14935,10 +14935,10 @@
 "correctAnswerText": "Verapamil",
 "rationale": "Non-DHP calcium blockers depress contractility and can worsen HFrEF; NSAIDs and TZDs are also avoided.",
 "choiceRationales": {
-"A": "Correct. Verapamil worsens HFrEF.",
-"B": "ARNI is indicated.",
-"C": "Carvedilol is indicated.",
-"D": "SGLT2 inhibitors are indicated."
+"A": "Correct. Verapamil is a negative inotrope and can worsen HFrEF, so it is avoided.",
+"B": "Sacubitril-valsartan lowers mortality and hospitalization in HFrEF compared with enalapril.",
+"C": "Carvedilol is one of the three beta blockers proven to lower mortality in HFrEF.",
+"D": "Dapagliflozin, an SGLT2 inhibitor, lowers HF hospitalization and death even in patients without diabetes."
 },
 "questionBankCategory": "GENERATED",
 "origin": "GENERATED",
@@ -15360,19 +15360,19 @@
 "questionType": "MCQ",
 "stem": "Penicillins are selectively toxic to bacteria because they target:",
 "choices": {
-"A": "Human DNA gyrase",
-"B": "Cholesterol in membranes",
-"C": "Ribosomes identical to ours",
-"D": "Peptidoglycan cell wall synthesis, which human cells lack"
+"A": "DNA gyrase found in human cells",
+"B": "Cholesterol in the cell membrane",
+"C": "Ribosomes shared with human cells",
+"D": "Peptidoglycan cell wall synthesis"
 },
 "correctAnswer": "D",
-"correctAnswerText": "Peptidoglycan cell wall synthesis, which human cells lack",
+"correctAnswerText": "Peptidoglycan cell wall synthesis",
 "rationale": "Human cells have no peptidoglycan, so beta-lactams spare them.",
 "choiceRationales": {
-"A": "Gyrase is bacterial.",
-"B": "Bacteria lack cholesterol; that is a fungal ergosterol target idea.",
-"C": "Bacterial ribosomes differ from ours.",
-"D": "Correct. The target is bacterial-only."
+"A": "DNA gyrase is a bacterial enzyme; human cells use topoisomerase II, which quinolones barely touch.",
+"B": "Bacteria have no cholesterol; membrane sterols are the target of antifungals that bind ergosterol.",
+"C": "Bacterial 70S ribosomes differ from human 80S ribosomes, which is why ribosome blockers are selective.",
+"D": "Correct. Human cells have no peptidoglycan wall, so blocking its synthesis spares the host."
 },
 "questionBankCategory": "GENERATED",
 "origin": "GENERATED",
@@ -15400,10 +15400,10 @@
 "correctAnswerText": "Azithromycin",
 "rationale": "Macrolides, clindamycin, chloramphenicol and linezolid act on 50S.",
 "choiceRationales": {
-"A": "Correct. Macrolides bind 50S.",
-"B": "Aminoglycosides bind 30S.",
-"C": "Tetracyclines bind 30S.",
-"D": "Quinolones inhibit DNA gyrase."
+"A": "Correct. Macrolides such as azithromycin bind the 50S subunit and block translocation.",
+"B": "Aminoglycosides such as gentamicin bind the 30S subunit and cause misreading of mRNA.",
+"C": "Tetracyclines such as doxycycline bind the 30S subunit and block tRNA attachment.",
+"D": "Fluoroquinolones such as ciprofloxacin inhibit DNA gyrase and topoisomerase IV, not ribosomes."
 },
 "questionBankCategory": "GENERATED",
 "origin": "GENERATED",
@@ -15422,19 +15422,19 @@
 "questionType": "MCQ",
 "stem": "Aminoglycosides are given once daily because they show:",
 "choices": {
-"A": "Time-dependent killing",
-"B": "Saturable kinetics",
-"C": "No post-antibiotic effect",
-"D": "Concentration-dependent killing and a long post-antibiotic effect"
+"A": "Time-dependent killing with no PAE",
+"B": "Saturable, zero-order elimination kinetics",
+"C": "Killing that needs constant trough levels",
+"D": "Concentration-dependent killing with a long PAE"
 },
 "correctAnswer": "D",
-"correctAnswerText": "Concentration-dependent killing and a long post-antibiotic effect",
+"correctAnswerText": "Concentration-dependent killing with a long PAE",
 "rationale": "High peaks kill best and the post-antibiotic effect lets levels fall between doses, which also lowers toxicity.",
 "choiceRationales": {
-"A": "Beta-lactams are time-dependent.",
-"B": "They follow first-order kinetics.",
-"C": "They have a marked PAE.",
-"D": "Correct. Peaks matter and the PAE is long."
+"A": "Time-dependent killing describes beta-lactams; aminoglycosides depend on the peak and have a marked PAE.",
+"B": "Aminoglycosides are cleared by the kidney with first-order kinetics, not saturable kinetics.",
+"C": "High troughs add nephrotoxicity and ototoxicity, so once-daily dosing lets levels fall between doses.",
+"D": "Correct. A high peak kills more, and the long post-antibiotic effect covers the gap until the next dose."
 },
 "questionBankCategory": "GENERATED",
 "origin": "GENERATED",
@@ -15460,10 +15460,10 @@
 "correctAnswerText": "Time above the MIC",
 "rationale": "Beta-lactams kill in a time-dependent way, so frequent dosing or extended infusions help.",
 "choiceRationales": {
-"A": "AUC/MIC matters for some drugs like vancomycin.",
-"B": "Peak/MIC matters for aminoglycosides.",
-"C": "Spacing matters.",
-"D": "Correct. Time above MIC matters."
+"A": "AUC/MIC predicts effect for drugs such as vancomycin and fluoroquinolones, not beta-lactams.",
+"B": "The peak-to-MIC ratio predicts effect for concentration-dependent drugs such as aminoglycosides.",
+"C": "For beta-lactams, splitting the same daily dose into more frequent doses keeps levels above the MIC longer.",
+"D": "Correct. Beta-lactams kill in a time-dependent way, so the time the level stays above the MIC predicts effect."
 },
 "questionBankCategory": "GENERATED",
 "origin": "GENERATED",
@@ -15482,19 +15482,19 @@
 "questionType": "MCQ",
 "stem": "MRSA resists methicillin because it has:",
 "choices": {
-"A": "Reduced porins",
-"B": "A new beta-lactamase",
-"C": "An altered penicillin-binding protein (PBP2a) from mecA",
-"D": "An efflux pump"
+"A": "Loss of outer membrane porins",
+"B": "A new beta-lactamase enzyme",
+"C": "An altered PBP2a encoded by mecA",
+"D": "An efflux pump for methicillin"
 },
 "correctAnswer": "C",
-"correctAnswerText": "An altered penicillin-binding protein (PBP2a) from mecA",
+"correctAnswerText": "An altered PBP2a encoded by mecA",
 "rationale": "PBP2a binds beta-lactams poorly, so cell wall synthesis continues.",
 "choiceRationales": {
-"A": "Staphylococci lack an outer membrane.",
-"B": "Methicillin resists beta-lactamase.",
-"C": "Correct. PBP2a confers resistance.",
-"D": "Efflux is not the main mechanism."
+"A": "Staphylococci are gram-positive and have no outer membrane, so porin loss does not apply.",
+"B": "Methicillin is built to resist staphylococcal penicillinase, so a beta-lactamase is not the cause.",
+"C": "Correct. PBP2a has low affinity for beta-lactams, so the cell wall keeps being built.",
+"D": "Efflux pumps cause resistance to drugs such as tetracyclines, not to methicillin in MRSA."
 },
 "questionBankCategory": "GENERATED",
 "origin": "GENERATED",
@@ -15522,10 +15522,10 @@
 "correctAnswerText": "Penicillin needs actively growing bacteria",
 "rationale": "Stopping growth limits cell wall synthesis, which penicillin needs to kill.",
 "choiceRationales": {
-"A": "They do not react chemically.",
-"B": "That is not the mechanism.",
-"C": "Correct. Growth arrest blunts beta-lactam killing.",
-"D": "Absorption is not the issue."
+"A": "The two drugs do not react with each other; the antagonism comes from their effect on bacterial growth.",
+"B": "Bacteriostatic drugs do not induce beta-lactamase; inducible beta-lactamases respond to beta-lactams.",
+"C": "Correct. Beta-lactams kill cells that are building new wall, so stopping growth blunts their effect.",
+"D": "Both are usually given by mouth or IV with normal absorption, so absorption is not the problem."
 },
 "questionBankCategory": "GENERATED",
 "origin": "GENERATED",
@@ -15544,8 +15544,8 @@
 "questionType": "MCQ",
 "stem": "Which drug reaches good CSF levels in meningitis?",
 "choices": {
-"A": "First-generation cephalosporins such as cefazolin",
-"B": "Gentamicin alone",
+"A": "Cefazolin",
+"B": "Gentamicin",
 "C": "Clindamycin",
 "D": "Ceftriaxone"
 },
@@ -15553,10 +15553,10 @@
 "correctAnswerText": "Ceftriaxone",
 "rationale": "Third-generation cephalosporins penetrate inflamed meninges well.",
 "choiceRationales": {
-"A": "Cefazolin penetrates poorly.",
-"B": "Aminoglycosides penetrate poorly.",
-"C": "Clindamycin penetrates poorly.",
-"D": "Correct. Ceftriaxone is used for meningitis."
+"A": "Cefazolin is first-generation and does not cross into the CSF well enough to treat meningitis.",
+"B": "Aminoglycosides are polar and barely cross the blood-brain barrier, even with inflamed meninges.",
+"C": "Clindamycin reaches bone and abscesses well but penetrates the CSF poorly.",
+"D": "Correct. Ceftriaxone, a third-generation cephalosporin, reaches good CSF levels when the meninges are inflamed."
 },
 "questionBankCategory": "GENERATED",
 "origin": "GENERATED",
@@ -15584,10 +15584,10 @@
 "correctAnswerText": "Ceftriaxone",
 "rationale": "Ceftriaxone has dual biliary and renal elimination; it can cause biliary sludge.",
 "choiceRationales": {
-"A": "Vancomycin needs renal dosing.",
-"B": "Cefazolin needs renal dosing.",
-"C": "Gentamicin needs renal dosing.",
-"D": "Correct. Ceftriaxone needs little renal adjustment."
+"A": "Vancomycin is cleared by the kidney, so its dose is guided by renal function and trough levels.",
+"B": "Cefazolin is cleared by the kidney, so the dosing interval is lengthened in renal failure.",
+"C": "Gentamicin is cleared by the kidney, and levels rise quickly in renal failure, adding toxicity.",
+"D": "Correct. Ceftriaxone is partly cleared in bile, so it usually needs no dose change in renal failure."
 },
 "questionBankCategory": "GENERATED",
 "origin": "GENERATED",
@@ -15606,19 +15606,19 @@
 "questionType": "MCQ",
 "stem": "Which drug is first-line for uncomplicated streptococcal pharyngitis?",
 "choices": {
-"A": "Penicillin V or amoxicillin",
+"A": "Amoxicillin",
 "B": "Vancomycin",
 "C": "Ciprofloxacin",
 "D": "Metronidazole"
 },
 "correctAnswer": "A",
-"correctAnswerText": "Penicillin V or amoxicillin",
+"correctAnswerText": "Amoxicillin",
 "rationale": "Group A strep remains sensitive to penicillin, which also prevents rheumatic fever.",
 "choiceRationales": {
-"A": "Correct. Penicillin remains first-line.",
-"B": "Vancomycin is not needed.",
-"C": "Quinolones are not needed.",
-"D": "Metronidazole covers anaerobes only."
+"A": "Correct. Group A strep has stayed sensitive to penicillins, so amoxicillin or penicillin V is first-line.",
+"B": "Vancomycin is kept for resistant gram-positive infections such as MRSA, not strep throat.",
+"C": "Ciprofloxacin covers streptococci poorly and is not needed for a simple strep throat.",
+"D": "Metronidazole covers anaerobes and some protozoa, not group A streptococcus."
 },
 "questionBankCategory": "GENERATED",
 "origin": "GENERATED",
@@ -15637,19 +15637,19 @@
 "questionType": "MCQ",
 "stem": "Surgical prophylaxis with cefazolin is best given:",
 "choices": {
-"A": "After closing the wound",
-"B": "Within 60 minutes before the incision",
-"C": "The night before",
-"D": "For 7 days after surgery"
+"A": "Right after the wound is closed",
+"B": "Within 60 minutes before incision",
+"C": "The night before the operation",
+"D": "Daily for 7 days after surgery"
 },
 "correctAnswer": "B",
-"correctAnswerText": "Within 60 minutes before the incision",
+"correctAnswerText": "Within 60 minutes before incision",
 "rationale": "Tissue levels should be high at incision; it is rarely continued beyond 24 hours.",
 "choiceRationales": {
-"A": "Too late to prevent contamination.",
-"B": "Correct. Timing near incision matters.",
-"C": "Too early to give tissue levels.",
-"D": "Prolonged use adds resistance."
+"A": "A dose after closure is too late, because contamination happens while the wound is open.",
+"B": "Correct. Giving it within an hour of incision puts peak tissue levels in place when contamination happens.",
+"C": "A dose the night before has worn off by the time of incision, so tissue levels are too low.",
+"D": "Prophylaxis past 24 hours adds no benefit and raises the risk of resistance and C. difficile."
 },
 "questionBankCategory": "GENERATED",
 "origin": "GENERATED",
@@ -15677,10 +15677,10 @@
 "correctAnswerText": "Step-down therapy",
 "rationale": "It shortens hospital stay and lowers line infections.",
 "choiceRationales": {
-"A": "Empiric therapy is started before cultures.",
-"B": "Prophylaxis prevents infection.",
-"C": "Synergy is a combination effect.",
-"D": "Correct. This is step-down therapy."
+"A": "Empiric therapy is the first choice of drug, started before culture results are known.",
+"B": "Prophylaxis is given to prevent an infection, not to continue treating one.",
+"C": "Synergy describes two drugs whose combined effect is greater than the sum, as with a beta-lactam and aminoglycoside.",
+"D": "Correct. Moving to oral drugs once the patient is stable is step-down (IV-to-oral switch) therapy."
 },
 "questionBankCategory": "GENERATED",
 "origin": "GENERATED",
@@ -15708,10 +15708,10 @@
 "correctAnswerText": "Fluoroquinolones",
 "rationale": "Quinolones caused arthropathy in young animals, so they are used in children only when needed.",
 "choiceRationales": {
-"A": "Correct. Quinolones affect cartilage.",
-"B": "Cephalosporins are safe.",
-"C": "Macrolides are safe.",
-"D": "Penicillins are safe."
+"A": "Correct. Fluoroquinolones damaged growing cartilage in young animals, so they are avoided in children.",
+"B": "Cephalosporins are safe in children; ceftriaxone is avoided only in neonates because of bilirubin.",
+"C": "Macrolides are widely used in children; their main problems are GI upset and QT prolongation.",
+"D": "Penicillins are among the safest antibiotics in children and have no effect on cartilage."
 },
 "questionBankCategory": "GENERATED",
 "origin": "GENERATED",
@@ -17384,10 +17384,10 @@
 "correctAnswerText": "Viral thymidine kinase",
 "rationale": "Only infected cells activate it well; TK-deficient strains are resistant.",
 "choiceRationales": {
-"A": "Human TK activates it poorly.",
-"B": "Correct. Viral TK activates it.",
-"C": "RT is not involved.",
-"D": "Protease is not involved."
+"A": "Human thymidine kinase phosphorylates acyclovir poorly, which is why uninfected cells are spared.",
+"B": "Correct. Herpes thymidine kinase adds the first phosphate, so acyclovir is activated mainly in infected cells.",
+"C": "Reverse transcriptase is an HIV enzyme; herpesviruses copy their DNA with a DNA polymerase.",
+"D": "Viral protease cleaves polyproteins in HIV and HCV; it plays no part in activating acyclovir."
 },
 "questionBankCategory": "GENERATED",
 "origin": "GENERATED",
@@ -17407,18 +17407,18 @@
 "stem": "High-dose IV acyclovir can cause:",
 "choices": {
 "A": "Bone marrow suppression as the main effect",
-"B": "Crystal nephropathy unless the patient is well hydrated",
-"C": "Hearing loss",
-"D": "Hemolysis"
+"B": "Crystal nephropathy without hydration",
+"C": "Sensorineural hearing loss",
+"D": "Hemolysis in G6PD deficiency"
 },
 "correctAnswer": "B",
-"correctAnswerText": "Crystal nephropathy unless the patient is well hydrated",
+"correctAnswerText": "Crystal nephropathy without hydration",
 "rationale": "Acyclovir precipitates in renal tubules; doses are adjusted in kidney disease.",
 "choiceRationales": {
-"A": "Marrow suppression is typical of ganciclovir.",
-"B": "Correct. Crystalluria is the risk.",
-"C": "Hearing loss is not typical.",
-"D": "Hemolysis is not typical."
+"A": "Marrow suppression is the main toxicity of ganciclovir, not acyclovir.",
+"B": "Correct. Acyclovir can crystallize in the tubules, so patients need good hydration during IV therapy.",
+"C": "Hearing loss is linked to aminoglycosides and loop diuretics, not acyclovir.",
+"D": "Hemolysis in G6PD deficiency is linked to drugs such as primaquine and dapsone, not acyclovir."
 },
 "questionBankCategory": "GENERATED",
 "origin": "GENERATED",
@@ -17446,10 +17446,10 @@
 "correctAnswerText": "Valacyclovir",
 "rationale": "Valacyclovir is a prodrug of acyclovir, allowing less frequent dosing.",
 "choiceRationales": {
-"A": "Correct. Valacyclovir is better absorbed.",
-"B": "Ganciclovir is for CMV.",
-"C": "Ribavirin is for RSV and HCV.",
-"D": "Oseltamivir is for influenza."
+"A": "Correct. Valacyclovir is a prodrug of acyclovir with three to five times better oral absorption.",
+"B": "Ganciclovir is used for CMV and has more marrow toxicity, so it is not used for shingles.",
+"C": "Ribavirin is used for RSV and hepatitis C, not for varicella-zoster virus.",
+"D": "Oseltamivir is a neuraminidase inhibitor for influenza and has no effect on herpesviruses."
 },
 "questionBankCategory": "GENERATED",
 "origin": "GENERATED",
@@ -17477,10 +17477,10 @@
 "correctAnswerText": "Foscarnet",
 "rationale": "Foscarnet directly inhibits viral DNA polymerase; it causes nephrotoxicity and electrolyte loss.",
 "choiceRationales": {
-"A": "Valganciclovir needs UL97 kinase.",
-"B": "Ganciclovir needs UL97 kinase.",
-"C": "Acyclovir needs TK.",
-"D": "Correct. Foscarnet acts directly."
+"A": "Valganciclovir is an oral prodrug of ganciclovir and needs the same UL97 activation.",
+"B": "Ganciclovir needs the CMV UL97 kinase for its first phosphate, so UL97 mutants resist it.",
+"C": "Acyclovir needs viral thymidine kinase, so TK-deficient strains resist it.",
+"D": "Correct. Foscarnet binds viral DNA polymerase directly, so it works even when the viral kinase is mutated."
 },
 "questionBankCategory": "GENERATED",
 "origin": "GENERATED",
@@ -17506,10 +17506,10 @@
 "correctAnswerText": "Bone marrow suppression",
 "rationale": "Neutropenia and thrombocytopenia are dose-limiting.",
 "choiceRationales": {
-"A": "Correct. Myelosuppression.",
-"B": "Not typical.",
-"C": "Not typical.",
-"D": "Not typical."
+"A": "Correct. Ganciclovir suppresses the marrow, causing neutropenia, anemia and thrombocytopenia.",
+"B": "Nephrogenic diabetes insipidus is linked to foscarnet and lithium, not ganciclovir.",
+"C": "Peripheral neuropathy is linked to older NRTIs such as stavudine, not ganciclovir.",
+"D": "Pancreatitis is linked to didanosine, not ganciclovir."
 },
 "questionBankCategory": "GENERATED",
 "origin": "GENERATED",
@@ -17528,19 +17528,19 @@
 "questionType": "MCQ",
 "stem": "Oseltamivir works by inhibiting:",
 "choices": {
-"A": "M2 ion channel",
+"A": "The M2 ion channel",
 "B": "Viral DNA polymerase",
-"C": "Neuraminidase, preventing release of new virions",
+"C": "Neuraminidase",
 "D": "Cap-dependent endonuclease"
 },
 "correctAnswer": "C",
-"correctAnswerText": "Neuraminidase, preventing release of new virions",
+"correctAnswerText": "Neuraminidase",
 "rationale": "It is most effective within 48 hours of symptom onset.",
 "choiceRationales": {
-"A": "Amantadine blocks M2.",
-"B": "Influenza is an RNA virus.",
-"C": "Correct. It is a neuraminidase inhibitor.",
-"D": "Baloxavir blocks the endonuclease."
+"A": "The M2 ion channel is blocked by amantadine and rimantadine, which most strains now resist.",
+"B": "Influenza is an RNA virus that uses an RNA polymerase, so a DNA polymerase is not the target.",
+"C": "Correct. Blocking neuraminidase keeps new influenza virions stuck to the cell surface.",
+"D": "Cap-dependent endonuclease is blocked by baloxavir, not oseltamivir."
 },
 "questionBankCategory": "GENERATED",
 "origin": "GENERATED",
@@ -17568,10 +17568,10 @@
 "correctAnswerText": "Abacavir",
 "rationale": "HLA-B*5701 predicts a serious hypersensitivity reaction.",
 "choiceRationales": {
-"A": "Zidovudine causes anemia.",
-"B": "Lamivudine is well tolerated.",
-"C": "Tenofovir is linked to kidney and bone effects.",
-"D": "Correct. Abacavir requires screening."
+"A": "Zidovudine causes anemia and neutropenia, but it needs no HLA screening.",
+"B": "Lamivudine is well tolerated and needs no HLA testing before use.",
+"C": "Tenofovir is linked to kidney and bone toxicity, but it needs no HLA screening.",
+"D": "Correct. Carriers of HLA-B*5701 have a high risk of a severe hypersensitivity reaction to abacavir."
 },
 "questionBankCategory": "GENERATED",
 "origin": "GENERATED",
@@ -17590,19 +17590,19 @@
 "questionType": "MCQ",
 "stem": "A common early side effect of efavirenz is:",
 "choices": {
-"A": "Tooth staining",
+"A": "Yellow staining of the teeth",
 "B": "Vivid dreams and dizziness",
-"C": "Hearing loss",
-"D": "Hemolysis"
+"C": "Sensorineural hearing loss",
+"D": "Hemolytic anemia"
 },
 "correctAnswer": "B",
 "correctAnswerText": "Vivid dreams and dizziness",
 "rationale": "CNS effects are common at the start; taking it at bedtime helps.",
 "choiceRationales": {
-"A": "Not typical.",
-"B": "Correct. CNS effects are typical.",
-"C": "Not typical.",
-"D": "Not typical."
+"A": "Tooth staining is linked to tetracyclines in children, not to efavirenz.",
+"B": "Correct. Efavirenz often causes CNS effects such as vivid dreams, dizziness and insomnia in the first weeks.",
+"C": "Hearing loss is linked to aminoglycosides, not to efavirenz.",
+"D": "Hemolytic anemia is not a recognized effect of efavirenz."
 },
 "questionBankCategory": "GENERATED",
 "origin": "GENERATED",
@@ -17621,19 +17621,19 @@
 "questionType": "MCQ",
 "stem": "Low-dose ritonavir is added to other protease inhibitors to:",
 "choices": {
-"A": "Reduce side effects",
-"B": "Speed excretion",
+"A": "Lower the side effects of the other PI",
+"B": "Speed the excretion of the other PI",
 "C": "Inhibit CYP3A4 and raise their levels",
-"D": "Add antiviral potency directly"
+"D": "Add strong antiviral activity of its own"
 },
 "correctAnswer": "C",
 "correctAnswerText": "Inhibit CYP3A4 and raise their levels",
 "rationale": "Boosting allows less frequent dosing but causes many drug interactions.",
 "choiceRationales": {
-"A": "It adds side effects.",
-"B": "It slows metabolism.",
-"C": "Correct. It is a CYP3A4 inhibitor booster.",
-"D": "Its antiviral effect at low dose is minimal."
+"A": "Ritonavir adds its own side effects and many drug interactions rather than reducing them.",
+"B": "By blocking CYP3A4, ritonavir slows the clearance of the partner drug.",
+"C": "Correct. Low-dose ritonavir blocks CYP3A4, so the partner protease inhibitor reaches higher, longer levels.",
+"D": "At booster doses ritonavir adds little antiviral effect; full doses are poorly tolerated."
 },
 "questionBankCategory": "GENERATED",
 "origin": "GENERATED",
@@ -17661,10 +17661,10 @@
 "correctAnswerText": "HIV integrase",
 "rationale": "Integrase inhibitors block insertion of viral DNA into the host genome.",
 "choiceRationales": {
-"A": "Correct. It is an integrase inhibitor.",
-"B": "Maraviroc blocks CCR5.",
-"C": "NRTIs and NNRTIs inhibit RT.",
-"D": "PIs inhibit protease."
+"A": "Correct. Dolutegravir blocks integrase, so viral DNA cannot be inserted into the host genome.",
+"B": "CCR5 is the co-receptor blocked by maraviroc, which works at viral entry.",
+"C": "Reverse transcriptase is the target of NRTIs and NNRTIs such as tenofovir and efavirenz.",
+"D": "Protease is the target of protease inhibitors such as darunavir and atazanavir."
 },
 "questionBankCategory": "GENERATED",
 "origin": "GENERATED",
@@ -17683,19 +17683,19 @@
 "questionType": "MCQ",
 "stem": "In HIV with cryptococcal meningitis, ART is usually started:",
 "choices": {
-"A": "Never",
-"B": "Only after 1 year",
-"C": "Immediately on the same day",
-"D": "After 4–6 weeks of antifungal therapy"
+"A": "Never, because of the infection",
+"B": "Only after a full year of treatment",
+"C": "On the same day as antifungals",
+"D": "After 4 to 6 weeks of antifungals"
 },
 "correctAnswer": "D",
-"correctAnswerText": "After 4–6 weeks of antifungal therapy",
+"correctAnswerText": "After 4 to 6 weeks of antifungals",
 "rationale": "Early ART in cryptococcal meningitis increased deaths from IRIS.",
 "choiceRationales": {
-"A": "ART is needed.",
-"B": "Waiting a year is too long.",
-"C": "Immediate start raised mortality.",
-"D": "Correct. ART is delayed."
+"A": "ART is still needed to restore immunity; it is only delayed, never withheld.",
+"B": "Waiting a year leaves the patient exposed to more opportunistic infections.",
+"C": "Starting ART at once raised mortality in cryptococcal meningitis because of IRIS.",
+"D": "Correct. Delaying ART 4 to 6 weeks lowers the risk of a deadly immune reconstitution reaction in the brain."
 },
 "questionBankCategory": "GENERATED",
 "origin": "GENERATED",
@@ -17717,16 +17717,16 @@
 "A": "Sofosbuvir",
 "B": "Acyclovir",
 "C": "Oseltamivir",
-"D": "Tenofovir or entecavir"
+"D": "Tenofovir"
 },
 "correctAnswer": "D",
-"correctAnswerText": "Tenofovir or entecavir",
+"correctAnswerText": "Tenofovir",
 "rationale": "Both have high barriers to resistance.",
 "choiceRationales": {
-"A": "Sofosbuvir is for hepatitis C.",
-"B": "Acyclovir is for herpes.",
-"C": "Oseltamivir is for influenza.",
-"D": "Correct. Tenofovir or entecavir."
+"A": "Sofosbuvir is an NS5B inhibitor for hepatitis C, not hepatitis B.",
+"B": "Acyclovir treats herpesviruses; it does not suppress hepatitis B.",
+"C": "Oseltamivir is a neuraminidase inhibitor for influenza and has no activity against HBV.",
+"D": "Correct. Tenofovir (or entecavir) strongly suppresses HBV and has a high barrier to resistance."
 },
 "questionBankCategory": "GENERATED",
 "origin": "GENERATED",
@@ -17754,10 +17754,10 @@
 "correctAnswerText": "HCV NS5B RNA polymerase",
 "rationale": "It is a nucleotide analog combined with NS5A inhibitors such as velpatasvir.",
 "choiceRationales": {
-"A": "Correct. It inhibits NS5B.",
-"B": "Glecaprevir inhibits NS3/4A.",
-"C": "Not an HCV target.",
-"D": "Not an HCV target."
+"A": "Correct. Sofosbuvir is a nucleotide analog that blocks the HCV NS5B RNA-dependent RNA polymerase.",
+"B": "The NS3/4A protease is blocked by drugs such as glecaprevir and grazoprevir.",
+"C": "Neuraminidase is an influenza enzyme; it is not part of the hepatitis C life cycle.",
+"D": "Reverse transcriptase belongs to HIV and HBV; hepatitis C does not use one."
 },
 "questionBankCategory": "GENERATED",
 "origin": "GENERATED",
@@ -17776,19 +17776,19 @@
 "questionType": "MCQ",
 "stem": "Nirmatrelvir is combined with ritonavir in Paxlovid to:",
 "choices": {
-"A": "Block viral entry",
-"B": "Replace vaccination",
-"C": "Boost nirmatrelvir levels through CYP3A4 inhibition",
-"D": "Reduce inflammation"
+"A": "Block viral entry into the cell",
+"B": "Replace the need for vaccination",
+"C": "Raise nirmatrelvir levels via CYP3A4",
+"D": "Reduce lung inflammation directly"
 },
 "correctAnswer": "C",
-"correctAnswerText": "Boost nirmatrelvir levels through CYP3A4 inhibition",
+"correctAnswerText": "Raise nirmatrelvir levels via CYP3A4",
 "rationale": "Ritonavir raises levels but causes many interactions.",
 "choiceRationales": {
-"A": "It does not block entry.",
-"B": "It does not replace vaccination.",
-"C": "Correct. Ritonavir boosts levels.",
-"D": "It is not an anti-inflammatory."
+"A": "Neither drug blocks entry; nirmatrelvir blocks the viral main protease.",
+"B": "Antiviral treatment does not give lasting immunity, so it cannot replace vaccination.",
+"C": "Correct. Ritonavir blocks CYP3A4, so nirmatrelvir stays at effective levels for longer.",
+"D": "Ritonavir has no anti-inflammatory action; steroids such as dexamethasone fill that role."
 },
 "questionBankCategory": "GENERATED",
 "origin": "GENERATED",
@@ -18305,19 +18305,19 @@
 "questionType": "MCQ",
 "stem": "Which drug class is cell-cycle specific for S phase?",
 "choices": {
-"A": "Alkylating agents",
-"B": "Antimetabolites such as methotrexate",
-"C": "Anthracyclines",
-"D": "Platinum compounds"
+"A": "Cyclophosphamide (an alkylator)",
+"B": "Methotrexate (an antimetabolite)",
+"C": "Doxorubicin (an anthracycline)",
+"D": "Cisplatin (a platinum agent)"
 },
 "correctAnswer": "B",
-"correctAnswerText": "Antimetabolites such as methotrexate",
+"correctAnswerText": "Methotrexate (an antimetabolite)",
 "rationale": "Antimetabolites act during DNA synthesis; alkylators work in all phases.",
 "choiceRationales": {
-"A": "Alkylators are not phase-specific.",
-"B": "Correct. Antimetabolites are S-phase specific.",
-"C": "Anthracyclines are largely non-specific.",
-"D": "Platinum agents are not phase-specific."
+"A": "Alkylating agents damage DNA in every phase of the cycle, so they are cell-cycle nonspecific.",
+"B": "Correct. Antimetabolites block DNA synthesis, so they act in the S phase.",
+"C": "Anthracyclines intercalate DNA and generate free radicals across the cycle, so they are largely nonspecific.",
+"D": "Platinum agents form DNA cross-links in any phase and are cell-cycle nonspecific."
 },
 "questionBankCategory": "GENERATED",
 "origin": "GENERATED",
@@ -18345,10 +18345,10 @@
 "correctAnswerText": "Cross-linking DNA strands",
 "rationale": "Cyclophosphamide and nitrogen mustards add alkyl groups to guanine.",
 "choiceRationales": {
-"A": "Correct. They cross-link DNA.",
-"B": "Tamoxifen blocks receptors.",
-"C": "Etoposide acts on topoisomerase.",
-"D": "Vinca alkaloids act on tubulin."
+"A": "Correct. Alkylators add alkyl groups to guanine and cross-link DNA strands, so the cell cannot divide.",
+"B": "Blocking hormone receptors is how tamoxifen and flutamide act; alkylators work on DNA directly.",
+"C": "Topoisomerase is the target of etoposide (topo II) and irinotecan (topo I), not alkylators.",
+"D": "Tubulin is the target of vinca alkaloids and taxanes, which act on the mitotic spindle."
 },
 "questionBankCategory": "GENERATED",
 "origin": "GENERATED",
@@ -18367,19 +18367,19 @@
 "questionType": "MCQ",
 "stem": "Mesna is given with cyclophosphamide to prevent:",
 "choices": {
-"A": "Cardiotoxicity",
+"A": "Cardiomyopathy",
 "B": "Pulmonary fibrosis",
-"C": "Neuropathy",
-"D": "Hemorrhagic cystitis from acrolein"
+"C": "Peripheral neuropathy",
+"D": "Hemorrhagic cystitis"
 },
 "correctAnswer": "D",
-"correctAnswerText": "Hemorrhagic cystitis from acrolein",
+"correctAnswerText": "Hemorrhagic cystitis",
 "rationale": "Mesna binds acrolein in the bladder.",
 "choiceRationales": {
-"A": "Dexrazoxane protects the heart.",
-"B": "Not related.",
-"C": "Not related.",
-"D": "Correct. Mesna protects the bladder."
+"A": "Anthracycline cardiomyopathy is prevented with dexrazoxane, not mesna.",
+"B": "Pulmonary fibrosis is linked to bleomycin and busulfan; mesna has no effect on the lung.",
+"C": "Neuropathy comes from vincristine, taxanes and cisplatin; mesna does not prevent it.",
+"D": "Correct. Mesna binds acrolein, the toxic metabolite of cyclophosphamide, in the bladder."
 },
 "questionBankCategory": "GENERATED",
 "origin": "GENERATED",
@@ -18407,10 +18407,10 @@
 "correctAnswerText": "Rescue normal cells by bypassing DHFR",
 "rationale": "Urine alkalinization and hydration also speed methotrexate excretion.",
 "choiceRationales": {
-"A": "Correct. Leucovorin rescues normal cells.",
-"B": "It reduces toxicity.",
-"C": "That is mesna.",
-"D": "Not its role."
+"A": "Correct. Leucovorin is already-reduced folate, so normal cells can make DNA even though DHFR is blocked.",
+"B": "Leucovorin lowers methotrexate toxicity; with 5-FU it boosts effect, but that is a different use.",
+"C": "Hemorrhagic cystitis is prevented by mesna with cyclophosphamide or ifosfamide.",
+"D": "Excretion is sped up by hydration and alkalinizing the urine, not by leucovorin."
 },
 "questionBankCategory": "GENERATED",
 "origin": "GENERATED",
@@ -18429,19 +18429,19 @@
 "questionType": "MCQ",
 "stem": "Why must 6-mercaptopurine doses be reduced with allopurinol?",
 "choices": {
-"A": "Xanthine oxidase normally inactivates 6-MP",
-"B": "Allopurinol activates 6-MP",
-"C": "Allopurinol causes hepatitis",
-"D": "They compete for absorption"
+"A": "Xanthine oxidase normally breaks down 6-MP",
+"B": "Allopurinol converts 6-MP to its active form",
+"C": "Allopurinol causes liver toxicity with 6-MP",
+"D": "The two drugs compete for gut absorption"
 },
 "correctAnswer": "A",
-"correctAnswerText": "Xanthine oxidase normally inactivates 6-MP",
+"correctAnswerText": "Xanthine oxidase normally breaks down 6-MP",
 "rationale": "Blocking xanthine oxidase raises 6-MP levels and marrow toxicity.",
 "choiceRationales": {
-"A": "Correct. Its breakdown is blocked.",
-"B": "Not activation.",
-"C": "Not the issue.",
-"D": "Not the issue."
+"A": "Correct. Allopurinol blocks xanthine oxidase, so 6-MP levels and marrow toxicity rise unless the dose is cut.",
+"B": "6-MP is activated by HGPRT, not by allopurinol; the problem is blocked breakdown.",
+"C": "The danger is marrow suppression from high 6-MP levels, not liver toxicity from allopurinol.",
+"D": "Absorption is not the issue; the interaction happens in metabolism by xanthine oxidase."
 },
 "questionBankCategory": "GENERATED",
 "origin": "GENERATED",
@@ -18469,10 +18469,10 @@
 "correctAnswerText": "Dilated cardiomyopathy",
 "rationale": "Risk rises with cumulative dose; dexrazoxane reduces it.",
 "choiceRationales": {
-"A": "That is cyclophosphamide.",
-"B": "That is bleomycin.",
-"C": "That is vincristine.",
-"D": "Correct. Cardiomyopathy is dose-limiting."
+"A": "Hemorrhagic cystitis comes from acrolein after cyclophosphamide or ifosfamide.",
+"B": "Pulmonary fibrosis is the dose-limiting toxicity of bleomycin, not doxorubicin.",
+"C": "Peripheral neuropathy limits vincristine, taxanes and cisplatin rather than doxorubicin.",
+"D": "Correct. Cumulative doxorubicin damages myocytes through free radicals, causing dilated cardiomyopathy."
 },
 "questionBankCategory": "GENERATED",
 "origin": "GENERATED",
@@ -18491,19 +18491,19 @@
 "questionType": "MCQ",
 "stem": "Bleomycin is notable for:",
 "choices": {
-"A": "Pulmonary fibrosis with little marrow suppression",
-"B": "Cardiotoxicity",
-"C": "Severe marrow suppression",
-"D": "Hemorrhagic cystitis"
+"A": "Lung fibrosis with little marrow damage",
+"B": "Dose-related dilated cardiomyopathy",
+"C": "Severe marrow suppression at low doses",
+"D": "Hemorrhagic cystitis from acrolein"
 },
 "correctAnswer": "A",
-"correctAnswerText": "Pulmonary fibrosis with little marrow suppression",
+"correctAnswerText": "Lung fibrosis with little marrow damage",
 "rationale": "It is marrow-sparing, which suits combinations.",
 "choiceRationales": {
-"A": "Correct. Lung toxicity is the main concern.",
-"B": "Not typical.",
-"C": "It spares the marrow.",
-"D": "Not typical."
+"A": "Correct. Bleomycin spares the marrow but can cause pulmonary fibrosis, so lung function is monitored.",
+"B": "Dose-related cardiomyopathy is the toxicity of anthracyclines such as doxorubicin.",
+"C": "Bleomycin is one of the few cytotoxic drugs that causes little marrow suppression.",
+"D": "Acrolein cystitis follows cyclophosphamide or ifosfamide, not bleomycin."
 },
 "questionBankCategory": "GENERATED",
 "origin": "GENERATED",
@@ -18531,10 +18531,10 @@
 "correctAnswerText": "Peripheral neuropathy",
 "rationale": "Vinblastine is more myelosuppressive; vincristine is more neurotoxic.",
 "choiceRationales": {
-"A": "That is vinblastine.",
-"B": "Not typical.",
-"C": "Not typical.",
-"D": "Correct. Neuropathy limits vincristine."
+"A": "Marrow suppression limits vinblastine; vincristine is relatively marrow-sparing.",
+"B": "Cardiotoxicity is typical of anthracyclines and trastuzumab, not vincristine.",
+"C": "Nephrotoxicity is typical of cisplatin and methotrexate, not vincristine.",
+"D": "Correct. Vincristine damages axonal microtubules, so peripheral neuropathy limits the dose."
 },
 "questionBankCategory": "GENERATED",
 "origin": "GENERATED",
@@ -18553,19 +18553,19 @@
 "questionType": "MCQ",
 "stem": "Cisplatin nephrotoxicity is reduced by:",
 "choices": {
-"A": "Dexrazoxane",
-"B": "Vigorous hydration with saline and amifostine",
-"C": "Mesna",
-"D": "Leucovorin"
+"A": "Dexrazoxane before each dose",
+"B": "Saline hydration and amifostine",
+"C": "Mesna with each dose",
+"D": "Leucovorin rescue"
 },
 "correctAnswer": "B",
-"correctAnswerText": "Vigorous hydration with saline and amifostine",
+"correctAnswerText": "Saline hydration and amifostine",
 "rationale": "Chloride diuresis and amifostine protect the kidney.",
 "choiceRationales": {
-"A": "Dexrazoxane is for anthracyclines.",
-"B": "Correct. Hydration protects the kidney.",
-"C": "Mesna is for acrolein.",
-"D": "Leucovorin is for methotrexate."
+"A": "Dexrazoxane is an iron chelator that protects the heart from anthracyclines.",
+"B": "Correct. Saline diuresis and amifostine (a thiol that binds toxic metabolites) protect the kidney.",
+"C": "Mesna binds acrolein in the bladder after cyclophosphamide; it does not protect the kidney.",
+"D": "Leucovorin rescues normal cells from methotrexate, not from cisplatin."
 },
 "questionBankCategory": "GENERATED",
 "origin": "GENERATED",
@@ -18593,10 +18593,10 @@
 "correctAnswerText": "Topoisomerase II",
 "rationale": "It can cause secondary leukemia; irinotecan and topotecan inhibit topoisomerase I.",
 "choiceRationales": {
-"A": "Correct. Etoposide inhibits topo II.",
-"B": "Vinca alkaloids act on tubulin.",
-"C": "Irinotecan inhibits topo I.",
-"D": "Methotrexate inhibits DHFR."
+"A": "Correct. Etoposide stabilizes the topoisomerase II-DNA complex, leaving double-strand breaks.",
+"B": "Tubulin is the target of vinca alkaloids and taxanes, which act on the mitotic spindle.",
+"C": "Topoisomerase I is inhibited by irinotecan and topotecan, not etoposide.",
+"D": "Dihydrofolate reductase is inhibited by methotrexate, a folate antagonist."
 },
 "questionBankCategory": "GENERATED",
 "origin": "GENERATED",
@@ -18624,10 +18624,10 @@
 "correctAnswerText": "Endometrial cancer and thromboembolism",
 "rationale": "It acts as an estrogen agonist in the uterus and on clotting.",
 "choiceRationales": {
-"A": "Not applicable.",
-"B": "It protects bone in postmenopausal women.",
-"C": "Not the main risk.",
-"D": "Correct. These are known risks."
+"A": "Gynecomastia is a side effect in men given antiandrogens; it does not apply to women on tamoxifen.",
+"B": "In postmenopausal women tamoxifen acts like estrogen on bone and helps preserve bone density.",
+"C": "Tamoxifen can cause a brief hypercalcemic flare in bone metastases, but that is not its main risk.",
+"D": "Correct. Tamoxifen acts like estrogen on the uterus and clotting, raising endometrial cancer and clot risk."
 },
 "questionBankCategory": "GENERATED",
 "origin": "GENERATED",
@@ -18655,10 +18655,10 @@
 "correctAnswerText": "Cardiotoxicity",
 "rationale": "HER2 blockade can lower ejection fraction, especially with anthracyclines.",
 "choiceRationales": {
-"A": "Not typical.",
-"B": "Not typical.",
-"C": "Not typical.",
-"D": "Correct. Cardiac function is monitored."
+"A": "Hemorrhagic cystitis comes from acrolein after cyclophosphamide, not from antibodies.",
+"B": "Neuropathy is linked to vincristine, taxanes and platinum agents rather than trastuzumab.",
+"C": "Pulmonary fibrosis is linked to bleomycin, busulfan and amiodarone, not trastuzumab.",
+"D": "Correct. Trastuzumab blocks HER2 signals that heart cells use, so ejection fraction is monitored."
 },
 "questionBankCategory": "GENERATED",
 "origin": "GENERATED",
@@ -18677,19 +18677,19 @@
 "questionType": "MCQ",
 "stem": "Imatinib treats chronic myeloid leukemia by inhibiting:",
 "choices": {
-"A": "HER2",
-"B": "EGFR",
-"C": "CD20",
+"A": "HER2 receptor",
+"B": "EGFR tyrosine kinase",
+"C": "CD20 antigen",
 "D": "BCR-ABL tyrosine kinase"
 },
 "correctAnswer": "D",
 "correctAnswerText": "BCR-ABL tyrosine kinase",
 "rationale": "It targets the Philadelphia chromosome product.",
 "choiceRationales": {
-"A": "Trastuzumab targets HER2.",
-"B": "Erlotinib targets EGFR.",
-"C": "Rituximab targets CD20.",
-"D": "Correct. It inhibits BCR-ABL."
+"A": "HER2 is the target of trastuzumab in HER2-positive breast cancer.",
+"B": "EGFR kinase is the target of erlotinib and gefitinib in lung cancer.",
+"C": "CD20 on B cells is the target of rituximab in lymphoma and CLL.",
+"D": "Correct. Imatinib blocks the constitutively active BCR-ABL kinase made by the Philadelphia chromosome."
 },
 "questionBankCategory": "GENERATED",
 "origin": "GENERATED",
@@ -18717,10 +18717,10 @@
 "correctAnswerText": "Ribonucleotide reductase",
 "rationale": "It is used in CML and sickle cell disease, where it raises fetal hemoglobin.",
 "choiceRationales": {
-"A": "Asparaginase depletes asparagine.",
-"B": "Correct. It inhibits ribonucleotide reductase.",
-"C": "Etoposide inhibits topo II.",
-"D": "5-FU inhibits thymidylate synthase."
+"A": "Asparagine is depleted by asparaginase, used in acute lymphoblastic leukemia.",
+"B": "Correct. Hydroxyurea blocks ribonucleotide reductase, so cells cannot make deoxyribonucleotides.",
+"C": "Topoisomerase II is inhibited by etoposide and the anthracyclines, not hydroxyurea.",
+"D": "Thymidylate synthase is inhibited by 5-fluorouracil through its metabolite FdUMP."
 },
 "questionBankCategory": "GENERATED",
 "origin": "GENERATED",
