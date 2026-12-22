@@ -74,6 +74,7 @@
     '#sxHub .sxTag.s-yr{background:var(--chipb);border-color:var(--chipl);color:var(--chipt)}',
     '#sxHub .sxTag.s-ty{background:var(--lbg);border-color:var(--lbd);color:var(--lfg)}',
     '#sxHub .sxTag.s-hy{color:#b07c00;border-color:#e2c37a;background:#fff8e4}',
+    '#sxHub .sxTag.s-rep{color:#6a3fa0;border-color:#c9b2e6;background:#f5effc}body.darkMode #sxHub .sxTag.s-rep{color:#d2b8f2;background:#2e2340;border-color:#5b4580}',
     '#sxHub .sxTag.s-sf{font-weight:600;opacity:.85;max-width:300px;overflow:hidden;text-overflow:ellipsis;white-space:nowrap}',
     'body.darkMode #sxHub .sxTag.s-hy{color:#f0cd6a;background:#3a2f12;border-color:#6d5a24}',
     '#sxHub .sxStar{margin-left:auto;border:1px solid var(--line);background:var(--p2);border-radius:4px;padding:5px 10px;font-size:12px;font-weight:700;color:var(--mute)}',
@@ -697,7 +698,7 @@
   function rxBetter(a, b) { return a.ry !== b.ry ? a.ry > b.ry : a.o < b.o; }
   function rxStrip(q) {
     var set = q.rs; if (!set) return '';
-    return '<details class="sxRepD"><summary>🔁 Asked in ' + set.n + ' batches: ' + esc(set.yrs.join(' · ')) + '</summary><ul>' +
+    return '<details class="sxRepD"><summary>Where it was asked (' + set.members.length + ' versions)</summary><ul>' +
       set.members.map(function (m) {
         var y = m.ry >= 0 ? rxYears(m.raw.batchYear) || rxYears(m.raw.samplexBatch) || rxYears(m.raw.sourceYearBatch) : null;
         var bits = [y ? 'Batch ' + y[2] : 'Batch unknown', m.ex || 'Unlabeled assessment'];
@@ -2018,7 +2019,7 @@
     var from = gridPage * GRID_PAGE, to = Math.min(view.length, from + GRID_PAGE);
     g.innerHTML = view.slice(from, to).map(function (q, k) {
       var i = from + k, x = visibleRecorded(q);
-      return '<button class="sxSq ' + (x ? (x.ok ? 's-ok' : 's-bad') : '') + (S.star[q.id] ? ' s-st' : '') + (i === idx ? ' s-cur' : '') + '" data-i="' + i + '" title="' + esc(q.yr + ' · ' + q.tp) + '">' + (i + 1) + '</button>';
+      return '<button class="sxSq ' + (x ? (x.ok ? 's-ok' : 's-bad') : '') + (S.star[q.id] ? ' s-st' : '') + (i === idx ? ' s-cur' : '') + '" data-i="' + i + '" title="' + esc(q.yr + ' · ' + q.tp + (q.rs ? ' · repeated in ' + q.rs.yrs.join(', ') : '')) + '">' + (i + 1) + '</button>';
     }).join('');
     var gp = $('#sxGpage');
     if (gp) gp.innerHTML = pages > 1
@@ -2715,7 +2716,8 @@ function comparisonBoxes(parts, neutralFace) {
     }
     var ratioPlan = x && !q.open && !worked && !tf ? sxChoiceRatioPlan(r,q.letters,q.cut,q.key) : null;
     var out = q.open ? '' : eliminated(q);
-    var html = '<div class="sxTags"><span class="sxTag s-yr">' + esc(q.yr) + '</span>' + (TYN > 1 ? '<span class="sxTag s-ty">' + esc(q.ty) + '</span>' : '') + '<span class="sxTag">' + esc(q.tp) + '</span>' +
+    var html = '<div class="sxTags"><span class="sxTag s-yr">' + esc(q.yr) + '</span>' +
+      (q.rs ? '<span class="sxTag s-rep" title="Asked in these batches">🔁 Repeated ' + q.rs.n + '×: ' + esc(q.rs.yrs.join(' · ')) + '</span>' : '') + (TYN > 1 ? '<span class="sxTag s-ty">' + esc(q.ty) + '</span>' : '') + '<span class="sxTag">' + esc(q.tp) + '</span>' +
       (r.subtopic && r.subtopic !== q.tp ? '<span class="sxTag">' + esc(r.subtopic) + '</span>' : '') +
       (q.ex && q.as !== q.tp ? '<span class="sxTag" title="' + esc(q.exRaw || q.ex) + '">' + esc(q.as) + '</span>' : '') +
       (q.sf && q.sf !== 'Source not recorded' && q.sf.toLowerCase() !== String(q.ex || '').toLowerCase() ? '<span class="sxTag s-sf" title="Source file: ' + esc(String(q.raw.sourceTitle || q.sf)) + '">\uD83D\uDCC4 ' + esc(q.sf.length > 38 ? q.sf.slice(0, 36) + '…' : q.sf) + '</span>' : '') +
