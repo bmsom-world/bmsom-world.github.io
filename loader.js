@@ -46,10 +46,10 @@
     var inject = '<script src="bridge.js?v=response-sync-48"><\/script>' +
       '<script src="/music.js" defer><\/script>' +
       '<script src="/microbiology-reviewer-link.js?v=samplex" defer><\/script>' +
-      '<script src="/samplex-hub.js?v=51" defer><\/script>' +
+      '<script src="/samplex-hub.js?v=52" defer><\/script>' +
       '<script src="/year3-hub.js?v=9" defer><\/script>' +
       '<script src="/bmsom-study-tips.js?v=1" defer><\/script>' +
-      '<script src="/usmle-hub.js?v=30" defer><\/script>' +
+      '<script src="/usmle-hub.js?v=31" defer><\/script>' +
       '<script src="/practice-bank.js?v=2" defer><\/script>' +
       '<script src="/notes-reader.js?v=3" defer><\/script>' +
       '<script src="/speed.js?v=1" defer><\/script>' +
