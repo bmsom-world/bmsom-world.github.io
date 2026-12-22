@@ -118,7 +118,7 @@
     '#sxHub .sxStar.s-on{background:#fff8e4;border-color:#e2c37a;color:#b07c00}',
     'body.darkMode #sxHub .sxStar.s-on{background:#3a2f12;border-color:#6d5a24;color:#f0cd6a}',
     '#sxHub .sxQ{font:500 17px/1.55 Arial,Helvetica,sans-serif;margin:0 0 14px;color:var(--ink);overflow-wrap:anywhere}',
-    '#sxHub .sxQ .sxN{font-weight:900;color:var(--blue);margin-right:8px}',
+    '#sxHub .sxN,#sxHub .sxcN{display:none}',
     '#sxHub .sxFig{margin:6px 0 13px}#sxHub .sxFig img,#sxHub .sxCut img{max-width:100%;height:auto;border-radius:4px;border:1px solid var(--line);background:#fff;display:block;margin-left:auto;margin-right:auto}',
     '#sxHub .sxTeachFig{margin:12px 0 0}#sxHub .sxTeachFig img{display:block;width:100%;max-width:760px;height:auto;border:1px solid var(--line);border-radius:6px}#sxHub .sxTeachFig figcaption{font-size:12px;color:var(--mute);margin-top:5px}',
     '#sxHub .sxOpts{display:block}',
@@ -172,7 +172,7 @@
     '#sxHub .sxGStar{border:1px solid var(--line);background:var(--p2);border-radius:4px;padding:2px 8px;font-size:13px;color:var(--mute)}#sxHub .sxGStar.s-on{background:#fff8e4;border-color:#e2c37a;color:#b07c00}body.darkMode #sxHub .sxGStar.s-on{background:#3a2f12;border-color:#6d5a24;color:#f0cd6a}',
     '#sxHub .sxGPicks{display:flex;flex-wrap:wrap;gap:6px;margin:8px 0 0 26px}',
     '#sxHub .sxGPick{min-width:44px;min-height:38px;border-radius:3px;font:900 15px Arial,Helvetica,sans-serif;background:var(--lbg);border:1px solid var(--lbd);color:var(--lfg)}#sxHub .sxGPick:hover:not(:disabled){border-color:var(--blue);background:var(--soft)}#sxHub .sxGPick:disabled{cursor:default}',
-    '#sxHub .sxGPick.s-ok{background:var(--okl);border-color:var(--okb);color:var(--okt)}#sxHub .sxGPick.s-bad{background:var(--badl);border-color:var(--badb);color:var(--badt)}#sxHub .sxGPick.s-dim{opacity:.5}',
+    '#sxHub .sxGPick.s-ok{background:var(--okl);border-color:var(--okb);color:var(--okt)}#sxHub .sxGPick.s-bad{background:var(--badl);border-color:var(--badb);color:var(--badt)}#sxHub .sxGPick.s-dim{opacity:.5}#sxHub .sxGPick.s-sel{background:var(--blue);border-color:var(--blue);color:#fff}#sxHub .sxGCheck{display:flex;align-items:center;justify-content:space-between;gap:10px;margin-top:12px;font-size:13px;font-weight:700;color:var(--mute)}#sxHub .sxGCheck .sxNb:disabled{opacity:.45}',
     '#sxHub .sxGVerdict{margin:8px 0 0 26px;font-weight:700;font-size:14px;color:var(--ink)}',
     '#sxHub .sxGWhy{margin:6px 0 0 26px}#sxHub .sxGWhy summary{cursor:pointer;font-weight:700;font-size:13.5px;color:var(--blue)}#sxHub .sxGWhy .sxWhy{margin:6px 0 0}#sxHub .sxGRow.s-ok .sxWhy{border-left-color:var(--okln);background:var(--okrb);color:var(--okrt)}#sxHub .sxGWhy .sxWhy.s-pickWhy{border-left-color:var(--badln);background:var(--badrb);color:var(--badrt)}',
     '@media(max-width:640px){#sxHub .sxGPicks,#sxHub .sxGVerdict,#sxHub .sxGWhy{margin-left:0}}',
@@ -2285,6 +2285,7 @@
       back.sort(function (a, b) { return behind[a.id] - behind[b.id]; });
       view = back.concat(view.filter(function (q) { return !behind[q.id]; }));
     }
+    view = sxgCluster(view);
     var p = S.pos[key], at = -1, next = -1;
     for (var i = 0; i < view.length; i++) if (view[i].id === p) { at = i; break; }
     if (freshView && !reviewing()) {
@@ -2888,7 +2889,7 @@
      row still saves as its own question. */
   var SXG_MAX = 15;
   function sxgBank(q) {
-    if (!q || !q.raw || q.open || q.ty !== 'Matching' || !q.letters || q.letters.length < 2 || q.letters.indexOf(q.key) < 0) return '';
+    if (!q || !q.raw || q.open || (q.ty !== 'Matching' && !sxcBankSet(q)) || !q.letters || q.letters.length < 2 || q.letters.indexOf(q.key) < 0) return '';
     if (sxModifiedErgotamine(q) || sxmKnown(q, false) || sxQC(q)) return '';
     var r = q.raw, src = String(r.sourceId || r.sourceTitle || r.sourceFile || '').trim();
     if (!src) return '';
@@ -2914,7 +2915,7 @@
   function sxgMates(key) {
     if (!sxgMateIx || sxgMateIx.d !== D || sxgMateIx.n !== D.length) {
       sxgMateIx = { d: D, n: D.length, m: {} };
-      D.forEach(function (q) { var k = q.ty === 'Matching' ? sxgBank(q) : ''; if (k) (sxgMateIx.m[k] || (sxgMateIx.m[k] = [])).push(q); });
+      D.forEach(function (q) { var k = sxgBank(q); if (k) (sxgMateIx.m[k] || (sxgMateIx.m[k] = [])).push(q); });
     }
     return sxgMateIx.m[key] || [];
   }
@@ -2989,8 +2990,8 @@
         '<div class="sxGHead"><span class="sxN">' + n + '.</span><span class="sxGItem">' + questionFace(g.parts.items[i], !!x) + '</span>' +
         '<button type="button" class="sxGStar' + (star ? ' s-on' : '') + '" data-sxg-star="' + i + '" aria-pressed="' + star + '" aria-label="Star item ' + n + '">' + (star ? '★' : '☆') + '</button></div>' +
         '<div class="sxGPicks" role="group" aria-label="Answer item ' + n + '">' + g.ls.map(function (l) {
-          var cl = x ? (l === v.key ? ' s-ok' : (l === x.p ? ' s-bad' : ' s-dim')) : '';
-          return '<button type="button" class="sxGPick' + cl + '" data-sxg-pick="' + i + '" data-l="' + l + '"' + (x ? ' disabled' : '') + ' title="' + esc(plain(r.choices[l])) + '">' + l + '</button>';
+          var cl = x ? (l === v.key ? ' s-ok' : (l === x.p ? ' s-bad' : ' s-dim')) : (sxgDraft[v.id] === l ? ' s-sel' : '');
+          return '<button type="button" class="sxGPick' + cl + '" data-sxg-pick="' + i + '" data-l="' + l + '"' + (x ? ' disabled' : ' aria-pressed="' + (sxgDraft[v.id] === l) + '"') + ' title="' + esc(plain(r.choices[l])) + '">' + l + '</button>';
         }).join('') + '</div>';
       if (x) {
         row += '<p class="sxGVerdict">' + (x.ok ? '✔ Correct · ' + esc(v.key) + '. ' + esc(plain(r.choices[v.key])) : '✘ You picked ' + esc(x.p) + '. Answer: ' + esc(v.key) + '. ' + esc(plain(r.choices[v.key]))) + '</p>';
@@ -3003,14 +3004,37 @@
         if (body) row += '<details class="sxGWhy"' + (x.ok ? '' : ' open') + '><summary>Explanation</summary>' + body + '</details>';
       }
       return row + '</li>';
-    }).join('') + '</ol></section>';
+    }).join('') + '</ol>';
+    /* Picks stay open until every item has one; then Check reveals them all. */
+    var pend = g.rows.filter(function (v) { return !S.ans[v.id]; });
+    if (!g.solo && pend.length) {
+      var picked = pend.filter(function (v) { return sxgDraft[v.id]; }).length;
+      html += '<div class="sxGCheck"><span>' + (g.rows.length - pend.length + picked) + ' of ' + g.rows.length + ' matched</span><button type="button" class="sxNb" data-sxg-check="1"' + (picked < pend.length ? ' disabled' : '') + '>Check answers</button></div>';
+    }
+    html += '</section>';
     html += padHtml(view[g.a]);
     html += '<div class="sxNav"><button class="sxNb" id="sxPrev"' + (g.a === 0 ? ' disabled' : '') + '>← Prev</button><span class="sxCtr">' + (g.a + 1) + '–' + (g.b + 1) + ' of ' + view.length + '</span><button class="sxNb" id="sxNext">' + (g.b === view.length - 1 ? 'Finish ✓' : 'Next →') + '</button></div>';
     el.innerHTML = html; padMount();
   }
+  var sxgDraft = {};
+  function sxgCheck() {
+    var g = sxgActive();
+    if (!g) return;
+    var pend = g.rows.filter(function (v) { return !S.ans[v.id]; });
+    if (!pend.length || pend.some(function (v) { return !sxgDraft[v.id]; })) return;
+    pend.forEach(function (v) { var p = sxgDraft[v.id], ok = p === v.key; S.ans[v.id] = { p: p, ok: ok }; record(v, ok); queueAttempt(v, p, ok, shownAt); delete sxgDraft[v.id]; });
+    soft();
+    var first = $('#sxgRow0'); if (first) first.focus({ preventScroll: true });
+  }
   function sxgAnswer(i, l) {
     var g = sxgActive(), q = g && g.rows[i];
     if (!q || S.ans[q.id] || q.letters.indexOf(l) < 0) return;
+    if (!g.solo) {
+      sxgDraft[q.id] = sxgDraft[q.id] === l ? '' : l;
+      idx = g.a + i; soft();
+      var b = $('[data-sxg-pick="' + i + '"][data-l="' + l + '"]'); if (b) b.focus({ preventScroll: true });
+      return;
+    }
     var ok = l === q.key;
     S.ans[q.id] = { p: l, ok: ok }; record(q, ok); queueAttempt(q, l, ok, shownAt);
     idx = g.a + i; soft();
@@ -3121,7 +3145,7 @@
   }
   function sxcAt(x, k) { return k <= 0 ? 0 : k >= x.b.length ? x.s.length : x.at[k - 1] + 1; }
   function sxcBuild() {
-    sxcIx = { d: D, n: D.length, m: new Map() };
+    sxcIx = { d: D, n: D.length, m: new Map(), bank: new Set() };
     var by = {}, order = [], pos = new Map();
     D.forEach(function (q, i) {
       pos.set(q, i);
@@ -3151,6 +3175,11 @@
         var g = byText[key];
         if (g.rows.some(function (q) { return sxQC(q) || sxmKnown(q, false) || sxModifiedErgotamine(q); })) return;
         if (g.rows.every(function (q) { return sxgBank(q) && sxgBank(q) === sxgBank(g.rows[0]); })) return;
+        /* Items under one lead-in that all share one answer list are a
+           matching set: they go to the matching card, every item exposed. */
+        var bankOf = function (q) { return q.open || !q.letters || q.letters.length < 2 || q.ty === 'True or False' || q.letters.indexOf(q.key) < 0 ? '' : q.letters.map(function (l) { return l + '=' + sxmNorm(q.raw.choices[l]).toLowerCase(); }).join('\u0001'); };
+        var b0 = bankOf(g.rows[0]);
+        if (b0 && g.rows.every(function (q) { return bankOf(q) === b0; })) { g.rows.forEach(function (q) { sxcIx.bank.add(q); }); return; }
         var ord = g.rows.map(function (q, n) { return n; }).sort(function (a, b) { return pos.get(g.rows[a]) - pos.get(g.rows[b]); });
         var rows = ord.map(function (n) { return g.rows[n]; }), bxs = ord.map(function (n) { return g.bx[n]; });
         var own = bxs.map(function (x) { return sxcBare(x.s.slice(sxcAt(x, g.k)).trim()); });
@@ -3201,6 +3230,32 @@
     if (/^(?:shade|write|mark|encircle|choose)\b[^.]*\bA\b[^.]*\bB\b[^.]*\.?$/i.test(sxBare(t))) return null;
     var vignette = !/^match/i.test(t) && /\b(?:case|cpc|year[- ]old|y\/?o|patient|presents?|presented|brought|complains?|admitted|autopsy|consult|biopsy|history)\b/i.test(t);
     return { text: t.charAt(0).toUpperCase() + t.slice(1), label: vignette ? 'Case' : 'Shared stem' };
+  }
+  function sxcBankSet(q) {
+    if (!sxcIx || sxcIx.d !== D || sxcIx.n !== D.length) sxcBuild();
+    return sxcIx.bank.has(q);
+  }
+  /* Members of one matching set sit together in the round (in their printed
+     order), so the matching card shows the whole set at once. SBR keeps sets
+     inside their concept. */
+  function sxgCluster(v) {
+    var sets = {}, many = false;
+    v.forEach(function (q) { var k = sxgBank(q); if (!k) return; if (S.tab === 'sbr' && q.cl) k += '\u0002' + q.cl.id; (sets[k] || (sets[k] = [])).push(q); if (sets[k].length > 1) many = true; });
+    if (!many) return v;
+    var keyOf = new Map(), out = [];
+    Object.keys(sets).forEach(function (k) { if (sets[k].length > 1) sets[k].forEach(function (q) { keyOf.set(q, k); }); });
+    var anchor = {};
+    Object.keys(sets).forEach(function (k) {
+      var m = sets[k]; if (m.length < 2) return;
+      anchor[k] = m.filter(function (q) { return !(behind && behind[q.id]); })[0] || m[0];
+      m.sort(function (a, b) { return a.o - b.o; });
+    });
+    v.forEach(function (q) {
+      var k = keyOf.get(q);
+      if (!k) { out.push(q); return; }
+      if (anchor[k] === q) out.push.apply(out, sets[k]);
+    });
+    return out;
   }
   function sxcFor(q) {
     if (!q || !q.raw) return null;
@@ -3972,6 +4027,7 @@ function comparisonBoxes(parts, neutralFace) {
     if(t.dataset.sxmGrouped){sxmSolo.delete(S.ans);renderCard();var groupTitle=$('#sxmTitle');if(groupTitle)groupTitle.focus();return;}
     if(t.dataset.sxmStar!=null){var g=sxmActive(),q=g&&g.rows&&g.rows[+t.dataset.sxmStar];if(q){toggleStar(q);var sel='[data-sxm-star="'+(+t.dataset.sxmStar)+'"]';soft();var b=$(sel);if(b)b.focus();}return;}
     if(t.dataset.sxcGo!=null){var ci=+t.dataset.sxcGo;if(ci>=0&&ci<view.length&&ci!==idx){idx=ci;asking=false;shownAt=Date.now();soft();touch();var cb=$('.sxcItem.s-cur');if(cb)cb.focus({preventScroll:true});}return;}
+    if(t.dataset.sxgCheck){sxgCheck();return;}
     if(t.dataset.sxgPick!=null){sxgAnswer(+t.dataset.sxgPick,t.dataset.l);return;}
     if(t.dataset.sxgStar!=null){var gs=sxgActive(),gq=gs&&gs.rows[+t.dataset.sxgStar];if(gq){toggleStar(gq);soft();var sb=$('[data-sxg-star="'+(+t.dataset.sxgStar)+'"]');if(sb)sb.focus();}return;}
     if (t.classList.contains('sxOpt')) { answer(t.dataset.l); return; }
