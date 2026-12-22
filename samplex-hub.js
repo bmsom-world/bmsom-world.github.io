@@ -199,7 +199,8 @@
     '#sxHub .sxClDots{display:flex;flex-wrap:wrap;gap:5px;margin:8px 0}#sxHub .sxClDots .sxSq{width:34px;flex:0 0 34px}#sxHub .sxClNav{display:flex;flex-wrap:wrap;gap:6px;align-items:center}#sxHub .sxClNav select{flex:1 1 12rem;min-width:0;max-width:100%;padding:6px;border:1px solid var(--line);border-radius:5px;background:var(--p);color:var(--ink);font:inherit;font-size:12.5px}',
     '#sxHub .sxQcHead{display:flex;flex-wrap:wrap;gap:8px;align-items:baseline;margin:6px 0 8px}#sxHub .sxQcK{font-size:11px;font-weight:800;letter-spacing:.06em;border:1px solid var(--line);border-radius:4px;padding:2px 6px;color:var(--mute)}#sxHub .sxQcP{font-size:16px;font-weight:700;color:var(--ink)}#sxHub .sxQcCond{margin:0 0 8px;color:var(--mute);font-size:13.5px}',
     '#sxHub .sxQcBoxes{display:grid;grid-template-columns:1fr 1fr;gap:10px;margin:0 0 12px}#sxHub .sxQcBox{border:1px solid var(--line);border-radius:8px;padding:12px 14px;background:var(--p2);font-size:15px;color:var(--ink);display:flex;gap:10px;align-items:baseline;min-width:0;overflow-wrap:anywhere}#sxHub .sxQcN{flex:0 0 auto;display:inline-grid;place-items:center;width:24px;height:24px;border-radius:50%;background:var(--blue);color:#fff;font-weight:800;font-size:12px}',
-    '#sxHub .sxQcOpts{display:grid;grid-template-columns:repeat(auto-fit,minmax(9rem,1fr));gap:8px;margin:0 0 10px}@media(max-width:520px){#sxHub .sxQcBoxes{grid-template-columns:1fr}}',
+    '#sxHub .sxQcLeg{margin:0 0 10px;font-size:14px;color:var(--mute)}#sxHub .sxQcLeg b{color:var(--ink)}#sxHub .sxQcDot{margin:0 8px;opacity:.6}',
+    '#sxHub .sxQcOpts{display:flex;flex-wrap:wrap;gap:10px;margin:0 0 12px}#sxHub .sxOpt.sxQcL{width:auto;min-width:64px;min-height:52px;justify-content:center;font:900 20px Arial,Helvetica,sans-serif;padding:6px 18px}@media(max-width:520px){#sxHub .sxQcBoxes{grid-template-columns:1fr}}',
     '#sxHub .sxReps{list-style:none;margin:8px 0 0;padding:0;display:grid;gap:6px}',
     '#sxHub .sxRep{width:100%;display:grid;grid-template-columns:38px 1fr 110px 150px;align-items:center;gap:10px;text-align:left;padding:8px 10px;border:1px solid var(--line);border-radius:5px;background:var(--p2);color:var(--ink);font:inherit;font-size:12.5px;cursor:pointer}',
     '#sxHub .sxRep:hover{border-color:var(--gold,#c9a84a)}',
@@ -891,7 +892,7 @@
     var vr = /^(?:increase in 1|1 increases?)\b(.*)$/.exec(t) || /^(no change in 2)$/.exec(t);
     if (vr) {
       var rest = vr[1];
-      if (/no (?:change|effect)|not change|unchanged|does not|no relationship/.test(rest)) return 'none';
+      if (/no (?:change|effect)|not (?:change|affect)|unchanged|does not|no relationship/.test(rest)) return 'none';
       if (/\b2\b|$/.test(rest) && /decreas|lower|reduc/.test(rest)) return 'down';
       if (/increas|rais|higher/.test(rest)) return 'up';
     }
@@ -903,7 +904,7 @@
   var QC_LEAD = /^\s*(?:\d{1,3}\s*[.)]\s*)?(?:quantitative\s+(?:comparisons?|relationships?|analysis)|variation\s+relationships?|relationship|qc|vr)\b\s*(?:q\s*\d+\s*[.:]?)?\s*(?:[:—–-]\s*)?/i;
   function qcStem(stem, kind) {
     var s = qcPlain(stem);
-    s = s.replace(/^\s*\d{1,3}\s*(?:[-–]\s*\d{1,3})?\s*[.)]\s*/, '').replace(QC_LEAD, '');
+    s = s.replace(/^\s*\d{1,3}\s*(?:[-–]\s*\d{1,3})?\s*[.)]\s*/, '').replace(QC_LEAD, '').replace(QC_LEAD, '');
     /* answer-key legends: "(A = 1>2, B = 2>1, C = equal)", "Shade A: 1>2, …", "WRITE A if 1>2 …" */
     s = s.replace(/\((?:[^()]*\b[a-d]\s*(?:=|:|if)\s*[^()]*){2,}\)\s*:?\s*/ig, ' ');
     s = s.replace(/^(?:shade|write|choose|mark)\b[^]*?(?:cannot be determined|1\s*=\s*2|equal|no (?:effect|relationship|change))\s*[.,;:]?\s*/i, '');
@@ -930,6 +931,9 @@
       .replace(/\b[a-d]\s*[:=.]\s*(?:if\s+)?(?:item\s*)?[12]\s*[<>=]\s*(?:item\s*)?[12]\b\s*[,;]?/ig, ' ')
       .replace(/\b(?:[a-d]\s*[:=.]\s*)?(?:relationship\s+)?cannot be determined\b\s*[,;.]?/ig, ' ')
       .replace(/\bselect the best matching answer\s*:?/ig, ' ')
+      .replace(/\bhow does an? (?:increase|decrease|change|rise) in (?:item\s*)?(?:\(\s*)?1(?:\s*\))? (?:affect|change|influence) (?:item\s*)?(?:\(\s*)?2(?:\s*\))?\s*\??/ig, ' ')
+      .replace(/\bwhat happens to (?:item\s*)?(?:\(\s*)?2(?:\s*\))? (?:when|if|as) (?:item\s*)?(?:\(\s*)?1(?:\s*\))? (?:increases|rises)\s*\??/ig, ' ')
+      .replace(/^\s*(?:variation\s+relationships?|quantitative\s+comparisons?|qc|vr)\s*[:—–-]*\s*/i, '')
       .replace(/^\s*sec(?:tion)?\s+\w+\s+quiz\b\s*[:.]?/i, '')
       .replace(/^\s*\d{1,3}\s*[.)]\s*/, '').replace(/\s+\d{1,3}\s*[.)]\s+/g, ' ')
       .replace(/^\s*(?:quantitatively\s+)?compare\s+/i, '').replace(/\s*[:,]\s*compare\b.*$/i, '')
@@ -975,13 +979,19 @@
       .map(function (rel) { return { shown: rel, letter: spec.by[qcSwap(spec.kind, rel, flip)] }; });
   }
   function qcItems(q, spec, x) { var f = spec.kind === 'qc' && qcFlipped(q, x); return f ? [spec.item2, spec.item1] : [spec.item1, spec.item2]; }
+  function qcLegend(q, spec, x) {
+    var flip = qcFlipped(q, x), list = qcButtonsList(q, spec, x);
+    var words = spec.kind === 'qc' ? { '>': '(1) > (2)', '<': '(1) < (2)', '=': '(1) = (2)', '?': 'can’t tell' } : { up: '(2) increases', down: '(2) decreases', none: 'no change' };
+    return (spec.kind === 'vr' ? 'If (1) ' + (flip ? 'decreases' : 'increases') + ': ' : '') +
+      list.map(function (b, k) { return '<b>' + String.fromCharCode(65 + k) + '</b> ' + esc(words[b.shown]); }).join('<span class="sxQcDot">·</span>');
+  }
   function qcHead(q, spec, x) {
     var flip = qcFlipped(q, x), it = qcItems(q, spec, x);
     var h = '<div class="sxQcHead"><span class="sxN">' + (idx + 1) + '.</span><span class="sxQcK">' + (spec.kind === 'qc' ? 'QC' : 'VR') + '</span>' +
-      '<span class="sxQcP">' + (spec.kind === 'qc' ? (spec.prompt ? rich(spec.prompt) : 'Compare') : 'If (1) ' + (flip ? 'decreases' : 'increases') + ', (2)…') + '</span></div>';
-    if (spec.kind === 'vr' && spec.prompt) h += '<p class="sxQcCond">' + rich(spec.prompt) + '</p>';
+      (spec.prompt ? '<span class="sxQcP">' + rich(spec.prompt) + '</span>' : '') + '</div>';
     h += '<div class="sxQcBoxes"><div class="sxQcBox"><span class="sxQcN">1</span><span>' + rich(it[0]) + '</span></div>' +
       '<div class="sxQcBox"><span class="sxQcN">2</span><span>' + rich(it[1]) + '</span></div></div>';
+    h += '<p class="sxQcLeg">' + qcLegend(q, spec, x) + '</p>';
     if (flip) h += '<p class="sxNote">' + (spec.kind === 'qc' ? '(1) and (2) are swapped this round.' : 'Asked as a decrease this round.') + '</p>';
     return h;
   }
@@ -992,9 +1002,9 @@
   }
   function qcBody(q, spec, x) {
     var r = q.raw, list = qcButtonsList(q, spec, x);
-    var h = '<div class="sxQcOpts">' + list.map(function (b, k) {
-      var cl = x ? (b.letter === q.key ? 's-ok' : b.letter === x.p ? 's-bad' : 's-dim') : '';
-      return '<button class="sxOpt ' + cl + '" data-l="' + b.letter + '"' + (x ? ' disabled' : '') + '><span class="s-L">' + String.fromCharCode(65 + k) + '</span><span>' + esc(QC_SHOW[b.shown]) + '</span></button>';
+    var h = '<div class="sxQcOpts" role="group" aria-label="Answer">' + list.map(function (b, k) {
+      var cl = x ? (b.letter === q.key ? ' s-ok' : b.letter === x.p ? ' s-bad' : ' s-dim') : '';
+      return '<button class="sxOpt sxQcL' + cl + '" data-l="' + b.letter + '"' + (x ? ' disabled' : '') + ' aria-label="' + String.fromCharCode(65 + k) + ': ' + esc(QC_SHOW[b.shown]) + '">' + String.fromCharCode(65 + k) + '</button>';
     }).join('') + '</div>';
     if (!x) return h;
     h += '<div class="sxFb ' + (x.ok ? 's-ok' : 's-bad') + '"><div class="sxVd">' + (x.ok ? '✔ Correct' : '✘ Not quite.') + '</div><div class="sxAns">' + qcAnswerText(q, spec, x) + '</div></div>';
@@ -2590,7 +2600,7 @@
   var SXG_MAX = 15;
   function sxgBank(q) {
     if (!q || !q.raw || q.open || q.ty !== 'Matching' || !q.letters || q.letters.length < 2 || q.letters.indexOf(q.key) < 0) return '';
-    if (sxModifiedErgotamine(q) || sxmKnown(q, false)) return '';
+    if (sxModifiedErgotamine(q) || sxmKnown(q, false) || sxQC(q)) return '';
     var r = q.raw, src = String(r.sourceId || r.sourceTitle || r.sourceFile || '').trim();
     if (!src) return '';
     return src + '\u0001' + q.letters.map(function (l) { return l + '=' + sxmNorm(r.choices[l]).toLowerCase(); }).join('\u0001');
@@ -2602,45 +2612,85 @@
     var a = idx, b = idx;
     while (a > 0 && b - a + 1 < SXG_MAX && sxgBank(view[a - 1]) === key) a--;
     while (b < view.length - 1 && b - a + 1 < SXG_MAX && sxgBank(view[b + 1]) === key) b++;
-    if (b === a) return null;
     var rows = view.slice(a, b + 1);
-    return { a: a, b: b, rows: rows, ls: rows[0].letters, parts: sxgParts(rows) };
+    if (b > a) return { a: a, b: b, rows: rows, ls: rows[0].letters, parts: sxgParts(rows) };
+    /* A lone item (Repeats only, SBR mode, shuffle, or a filter that splits the
+       set) keeps the same layout: the instruction comes from its set mates. */
+    var mates = sxgMates(key), at = mates.indexOf(view[idx]);
+    if (mates.length < 2 || at < 0) return null;
+    var from = Math.max(0, Math.min(at - 7, mates.length - SXG_MAX)), part = sxgParts(mates.slice(from, from + SXG_MAX));
+    return { a: a, b: b, rows: rows, ls: rows[0].letters, solo: true, parts: { prompt: part.prompt, items: [part.items[at - from]] } };
+  }
+  var sxgMateIx = null;
+  function sxgMates(key) {
+    if (!sxgMateIx || sxgMateIx.d !== D || sxgMateIx.n !== D.length) {
+      sxgMateIx = { d: D, n: D.length, m: {} };
+      D.forEach(function (q) { var k = q.ty === 'Matching' ? sxgBank(q) : ''; if (k) (sxgMateIx.m[k] || (sxgMateIx.m[k] = [])).push(q); });
+    }
+    return sxgMateIx.m[key] || [];
+  }
+  /* The instruction keeps what the items are matched to and drops the
+     numbering and the "used once / more than once" boilerplate. */
+  function sxgPromptClean(t) {
+    return sxBare(String(t || '')).replace(/^\s*\d{1,3}\s*(?:-|–|to)\s*\d{1,3}\s*[.:)]?\s+/, '').replace(/^\s*(?:\[?\s*)?for\s+#?\s*(?:(?:questions|numbers|items|nos?\.?)\s*)?\d[\d\s,–—&-]*(?:(?:to|and)\s*\d+)?\s*\]?\s*[,:.]?\s*/i, '').replace(/^\s*(?:\[?\s*)?for\s+(?:questions|numbers|items|nos?\.?)\s*[\d\s,–—&-]*(?:to|and)?\s*[\d\s]*\]?\s*[,:.]?\s*/i, '')
+      .replace(/\s*\(?(?:answers?|letters?|choices?|options?)\s+(?:can|may)\s+(?:only\s+)?be\s+used[^.)]*[.)]?\s*/ig, ' ')
+      .replace(/^\s*matching\s*(?:type)?\s*[:—–-]*\s*/i, '').replace(/\(\s*A\b[^()]*,\s*B\b[^()]*\)\s*:?/g, '').replace(/\s*\(\s*(?:nos?|numbers?|items?|questions?)\.?\s*\d+\s*(?:-|–|to)\s*\d+\s*\)/ig, '').replace(/\s+/g, ' ').replace(/^[\s:—–-]+|[\s:;,—–-]+$/g, '').replace(/^./, function (c) { return c.toUpperCase(); });
   }
   /* Split the shared instruction from each item's own words. A side counts as
      shared only when it ends (or starts) at a colon or dash, so a drug name
      that two items happen to share never moves into the instruction. */
+  function sxgItemClean(t) {
+    return String(t || '').replace(/^\s*matching\s*(?:type)?\s*[:—–-]*\s*/i, '').replace(/^\s*(?:no\.?\s*)?\d{1,3}\s*[.)]\s+/i, '').trim() || String(t || '');
+  }
   function sxgParts(rows) {
+    /* Stems written as "instruction, blank line, item" split at the line break. */
+    var lines = rows.map(function (v) { var t = String(v.raw.stem || '').replace(/\r/g, ''), at = t.indexOf('\n'); return at < 0 ? null : [t.slice(0, at).trim(), t.slice(at + 1).trim()]; });
+    if (lines.every(function (l) { return l && l[1] && sxBare(l[0]).toLowerCase() === sxBare(lines[0][0]).toLowerCase(); }) && sxBare(lines[0][0]).split(' ').filter(Boolean).length >= 3)
+      return { prompt: lines[0][0], items: lines.map(function (l) { return sxgItemClean(reflow(l[1]).replace(/\s+/g, ' ').trim()); }) };
     var toks = rows.map(function (v) { return reflow(v.raw.stem).replace(/\s+/g, ' ').trim().split(' '); });
     var bare = toks.map(function (t) { return t.map(function (w) { return sxBare(w).toLowerCase(); }); });
     var min = Math.min.apply(null, toks.map(function (t) { return t.length; }));
     var pre = 0, suf = 0;
     while (pre < min && bare.every(function (t) { return t[pre] === bare[0][pre]; })) pre++;
     while (suf < min - pre && bare.every(function (t) { return t[t.length - 1 - suf] === bare[0][bare[0].length - 1 - suf]; })) suf++;
-    var sep = /^[—–-]+$|[:—–]$/;
+    var sep = /^[—–-]+$|[:—–]$|[a-z]{3,}\.$/i;
     while (pre > 0 && !sep.test(bare[0][pre - 1])) pre--;
     var t0 = bare[0];
     while (suf > 0 && !/^[—–-]+$|^:/.test(t0[t0.length - suf])) suf--;
     var prompt = toks[0].slice(0, pre).concat(toks[0].slice(toks[0].length - suf)).join(' ')
       .replace(/^\s*matching\s*(?:type)?\s*[:—–-]*\s*/i, '').replace(/^[\s:—–-]+|[\s:—–-]+$/g, '');
     if (sxBare(prompt).split(' ').filter(Boolean).length < 3) { prompt = ''; pre = 0; suf = 0; }
+    if (!prompt) {
+      /* Each stem "instruction: item", worded a little differently per row. */
+      var cut = rows.map(function (v) { var t = sxBare(reflow(v.raw.stem)), m = /^(.{0,160}?\b(?:match|matching|select)\b[^:]{0,140}):\s*(\S[\s\S]*)$/i.exec(t); return m && m[1].split(' ').length >= 3 && [m[1], m[2]]; });
+      if (cut.every(Boolean) && cut.filter(function (c, i) { return cut.map(function (d) { return d[1].toLowerCase(); }).indexOf(c[1].toLowerCase()) === i; }).length === cut.length) {
+        var tally = {}, best = cut[0][0];
+        cut.forEach(function (c) { tally[c[0]] = (tally[c[0]] || 0) + 1; if (tally[c[0]] > tally[best]) best = c[0]; });
+        return { prompt: best, items: cut.map(function (c) { return sxgItemClean(c[1]); }) };
+      }
+    }
     else prompt = prompt.charAt(0).toUpperCase() + prompt.slice(1);
     return {
       prompt: prompt,
       items: toks.map(function (t) {
         var s = t.slice(pre, t.length - suf).join(' ').replace(/^[\s:—–-]+|[\s:—–-]+$/g, '');
-        return s || t.join(' ');
+        return sxgItemClean(s || t.join(' '));
       })
     };
   }
   function sxgRender(el, g) {
     var done = g.rows.filter(function (v) { return !!S.ans[v.id]; }).length, right = g.rows.filter(function (v) { return S.ans[v.id] && S.ans[v.id].ok; }).length;
     var q0 = g.rows[0], r0 = q0.raw;
-    var html = '<div class="sxTags"><span class="sxTag s-yr">' + esc(q0.yr) + '</span><span class="sxTag s-ty">Matching set · ' + g.rows.length + ' items</span><span class="sxTag">' + esc(q0.tp) + '</span>' +
+    var html = (S.tab === 'sbr' ? sbBar(q0) : '') + '<div class="sxTags"><span class="sxTag s-yr">' + esc(q0.yr) + '</span>' +
+      (g.solo && q0.rs ? '<span class="sxTag s-rep" title="Asked in these batches">🔁 Repeated ' + q0.rs.n + '×: ' + esc(q0.rs.yrs.join(' · ')) + '</span>' : '') +
+      '<span class="sxTag">' + esc(q0.tp) + '</span>' +
       (q0.ex && q0.as !== q0.tp ? '<span class="sxTag" title="' + esc(q0.exRaw || q0.ex) + '">' + esc(q0.as || q0.ex) + '</span>' : '') +
       (q0.sf && q0.sf !== 'Source not recorded' ? '<span class="sxTag s-sf" title="Source file: ' + esc(String(r0.sourceTitle || q0.sf)) + '">\uD83D\uDCC4 ' + esc(q0.sf.length > 38 ? q0.sf.slice(0, 36) + '…' : q0.sf) + '</span>' : '') +
-      '<span class="sxGScore">' + done + ' of ' + g.rows.length + ' answered' + (done ? ' · ' + right + ' correct' : '') + '</span></div>';
+      (g.solo ? '' : '<span class="sxGScore">' + done + ' of ' + g.rows.length + ' answered' + (done ? ' · ' + right + ' correct' : '') + '</span>') + '</div>';
     html += '<section class="sxGroup" aria-label="Matching set">';
-    if (g.parts.prompt) html += '<div class="sxQ sxGPrompt">' + questionFace(g.parts.prompt, done === g.rows.length) + '</div>';
+    var gp = sxgPromptClean(g.parts.prompt);
+    html += '<div class="sxQcHead"><span class="sxQcK">Matching</span><span class="sxQcP">' + (gp ? questionFace(gp, done === g.rows.length) : 'Match each item to a choice') + '</span>' +
+      (g.solo ? '' : '<span class="sxNote" style="margin:0">' + g.rows.length + ' items</span>') + '</div>';
     html += '<ol class="sxGBank" aria-label="Shared choices">' + g.ls.map(function (l) {
       return '<li><span class="s-L">' + l + '</span><span>' + questionFace(r0.choices[l], false) + '</span></li>';
     }).join('') + '</ol>';
@@ -2654,7 +2704,7 @@
           return '<button type="button" class="sxGPick' + cl + '" data-sxg-pick="' + i + '" data-l="' + l + '"' + (x ? ' disabled' : '') + ' title="' + esc(plain(r.choices[l])) + '">' + l + '</button>';
         }).join('') + '</div>';
       if (x) {
-        row += '<p class="sxGVerdict">' + (x.ok ? '✔ Correct' : '✘ You picked ' + esc(x.p) + '. Answer: ' + esc(v.key) + '. ' + esc(plain(r.choices[v.key]))) + '</p>';
+        row += '<p class="sxGVerdict">' + (x.ok ? '✔ Correct · ' + esc(v.key) + '. ' + esc(plain(r.choices[v.key])) : '✘ You picked ' + esc(x.p) + '. Answer: ' + esc(v.key) + '. ' + esc(plain(r.choices[v.key]))) + '</p>';
         var plan = sxChoiceRatioPlan(r, v.letters), main = plan ? plan.main : r.rationale;
         var keyWhy = plan ? plan.texts[v.key] : r.choiceRationales && r.choiceRationales[v.key];
         var pickWhy = !x.ok && (plan ? plan.texts[x.p] : r.choiceRationales && r.choiceRationales[x.p]);
@@ -3563,7 +3613,9 @@ function comparisonBoxes(parts, neutralFace) {
        on questions with fewer than eight choices. */
     var cq = view[idx], mg=sxmActive();
     if(mg&&mg.rows&&(/^[A-J]$/.test(k)||k==='H'))return;
-    if(!(mg&&mg.rows)&&sxgActive()&&(/^[A-J]$/.test(k)||k==='H'||k==='S'))return;
+    var gk=!(mg&&mg.rows)&&sxgActive();
+    if(gk&&gk.solo&&/^[A-J]$/.test(k)){if(gk.ls.indexOf(k)>=0){sxgAnswer(0,k);e.preventDefault();}return;}
+    if(gk&&(/^[A-J]$/.test(k)||k==='H'||k==='S'))return;
     var cqc = cq && !asking ? sxQC(cq) : null;
     if (cqc && /^[A-J]$/.test(k)) { var cb = qcButtonsList(cq, cqc, S.ans[cq.id])[k.charCodeAt(0) - 65]; if (cb) { answer(cb.letter); e.preventDefault(); } }
     else if (/^[A-J]$/.test(k) && cq && cq.letters.indexOf(k) >= 0) { answer(k); e.preventDefault(); }
