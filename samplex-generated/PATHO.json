@@ -5145,6 +5145,6199 @@
 "bookChapter": "Ch. 10 Diseases of Infancy and Childhood"
 }
 ]
+},
+"Environmental Pathology": {
+"Tobacco smoking: carcinogens and smoking-related disease": [
+{
+"id": "GEN-PATHO-ENV-001",
+"subject": "PATHO",
+"topic": "Environmental Pathology",
+"lectureLabel": "Environmental Pathology",
+"questionType": "MCQ",
+"stem": "Which carcinogen in tobacco smoke is most linked to bladder cancer?",
+"choices": {
+"A": "Formaldehyde",
+"B": "Nicotine",
+"C": "Carbon monoxide",
+"D": "Aromatic amines such as 2-naphthylamine"
+},
+"correctAnswer": "D",
+"correctAnswerText": "Aromatic amines such as 2-naphthylamine",
+"rationale": "They are excreted in urine and act on the urothelium.",
+"choiceRationales": {
+"A": "An irritant.",
+"B": "Addictive, not a main carcinogen.",
+"C": "Not a carcinogen.",
+"D": "Correct."
+},
+"questionBankCategory": "GENERATED",
+"origin": "GENERATED",
+"generationSource": "Written by Claude, patterned on this concept's samplex questions",
+"bookTitle": "Robbins & Cotran Pathologic Basis of Disease",
+"bookEdition": "10e",
+"bookChapter": "Ch. 9 Environmental and Nutritional Diseases"
+},
+{
+"id": "GEN-PATHO-ENV-002",
+"subject": "PATHO",
+"topic": "Environmental Pathology",
+"lectureLabel": "Environmental Pathology",
+"questionType": "MCQ",
+"stem": "Smoking causes emphysema mainly by:",
+"choices": {
+"A": "Causing alveolar fibrosis",
+"B": "Directly dissolving collagen",
+"C": "Recruiting neutrophils and macrophages that release elastase while oxidants block antiprotease",
+"D": "Blocking surfactant"
+},
+"correctAnswer": "C",
+"correctAnswerText": "Recruiting neutrophils and macrophages that release elastase while oxidants block antiprotease",
+"rationale": "Protease-antiprotease imbalance destroys alveolar walls.",
+"choiceRationales": {
+"A": "That is restrictive disease.",
+"B": "Not the mechanism.",
+"C": "Correct.",
+"D": "Not the mechanism."
+},
+"questionBankCategory": "GENERATED",
+"origin": "GENERATED",
+"generationSource": "Written by Claude, patterned on this concept's samplex questions",
+"bookTitle": "Robbins & Cotran Pathologic Basis of Disease",
+"bookEdition": "10e",
+"bookChapter": "Ch. 9 Environmental and Nutritional Diseases"
+}
+],
+"Alcohol: metabolism, blood levels and effects": [
+{
+"id": "GEN-PATHO-ENV-003",
+"subject": "PATHO",
+"topic": "Environmental Pathology",
+"lectureLabel": "Environmental Pathology",
+"questionType": "MCQ",
+"stem": "Most ethanol is metabolized by:",
+"choices": {
+"A": "Aldehyde dehydrogenase in the stomach",
+"B": "Alcohol dehydrogenase in the cytosol of hepatocytes",
+"C": "Catalase in peroxisomes",
+"D": "CYP2E1 alone"
+},
+"correctAnswer": "B",
+"correctAnswerText": "Alcohol dehydrogenase in the cytosol of hepatocytes",
+"rationale": "CYP2E1 becomes important with heavy drinking.",
+"choiceRationales": {
+"A": "Not the main step.",
+"B": "Correct.",
+"C": "Minor pathway.",
+"D": "Induced with chronic drinking."
+},
+"questionBankCategory": "GENERATED",
+"origin": "GENERATED",
+"generationSource": "Written by Claude, patterned on this concept's samplex questions",
+"bookTitle": "Robbins & Cotran Pathologic Basis of Disease",
+"bookEdition": "10e",
+"bookChapter": "Ch. 9 Environmental and Nutritional Diseases"
+},
+{
+"id": "GEN-PATHO-ENV-004",
+"subject": "PATHO",
+"topic": "Environmental Pathology",
+"lectureLabel": "Environmental Pathology",
+"questionType": "MCQ",
+"stem": "Wernicke encephalopathy in chronic alcoholics is caused by deficiency of:",
+"choices": {
+"A": "Niacin",
+"B": "Folate",
+"C": "Thiamine (vitamin B1)",
+"D": "Vitamin B12"
+},
+"correctAnswer": "C",
+"correctAnswerText": "Thiamine (vitamin B1)",
+"rationale": "Confusion, ophthalmoplegia and ataxia are typical.",
+"choiceRationales": {
+"A": "Pellagra.",
+"B": "Anemia.",
+"C": "Correct.",
+"D": "Neuropathy and anemia."
+},
+"questionBankCategory": "GENERATED",
+"origin": "GENERATED",
+"generationSource": "Written by Claude, patterned on this concept's samplex questions",
+"bookTitle": "Robbins & Cotran Pathologic Basis of Disease",
+"bookEdition": "10e",
+"bookChapter": "Ch. 9 Environmental and Nutritional Diseases"
+}
+],
+"Outdoor air pollution: particulates, ozone, acid aerosols, smog": [
+{
+"id": "GEN-PATHO-ENV-005",
+"subject": "PATHO",
+"topic": "Environmental Pathology",
+"lectureLabel": "Environmental Pathology",
+"questionType": "MCQ",
+"stem": "Particulate matter is especially harmful because fine particles:",
+"choices": {
+"A": "Stay in the nose",
+"B": "Are always inert",
+"C": "Reach the alveoli and cause inflammation",
+"D": "Only affect the skin"
+},
+"correctAnswer": "C",
+"correctAnswerText": "Reach the alveoli and cause inflammation",
+"rationale": "Particles under 2.5 microns are the most dangerous.",
+"choiceRationales": {
+"A": "Small ones go deep.",
+"B": "They provoke inflammation.",
+"C": "Correct.",
+"D": "Not true."
+},
+"questionBankCategory": "GENERATED",
+"origin": "GENERATED",
+"generationSource": "Written by Claude, patterned on this concept's samplex questions",
+"bookTitle": "Robbins & Cotran Pathologic Basis of Disease",
+"bookEdition": "10e",
+"bookChapter": "Ch. 9 Environmental and Nutritional Diseases"
+},
+{
+"id": "GEN-PATHO-ENV-006",
+"subject": "PATHO",
+"topic": "Environmental Pathology",
+"lectureLabel": "Environmental Pathology",
+"questionType": "MCQ",
+"stem": "Ground-level ozone is formed from:",
+"choices": {
+"A": "Burning of coal only",
+"B": "Nitrogen oxides and volatile organic compounds reacting in sunlight",
+"C": "Bacterial fermentation",
+"D": "Radon decay"
+},
+"correctAnswer": "B",
+"correctAnswerText": "Nitrogen oxides and volatile organic compounds reacting in sunlight",
+"rationale": "Automobile exhaust is the main source.",
+"choiceRationales": {
+"A": "Not the main source.",
+"B": "Correct.",
+"C": "Not related.",
+"D": "Not related."
+},
+"questionBankCategory": "GENERATED",
+"origin": "GENERATED",
+"generationSource": "Written by Claude, patterned on this concept's samplex questions",
+"bookTitle": "Robbins & Cotran Pathologic Basis of Disease",
+"bookEdition": "10e",
+"bookChapter": "Ch. 9 Environmental and Nutritional Diseases"
+}
+],
+"Indoor air pollution: radon, carbon monoxide, formaldehyde, sick building": [
+{
+"id": "GEN-PATHO-ENV-007",
+"subject": "PATHO",
+"topic": "Environmental Pathology",
+"lectureLabel": "Environmental Pathology",
+"questionType": "MCQ",
+"stem": "Carbon monoxide causes hypoxia because it:",
+"choices": {
+"A": "Causes bronchospasm",
+"B": "Blocks cytochrome oxidase only",
+"C": "Binds hemoglobin about 200 times more tightly than oxygen",
+"D": "Destroys red cells"
+},
+"correctAnswer": "C",
+"correctAnswerText": "Binds hemoglobin about 200 times more tightly than oxygen",
+"rationale": "Victims may look cherry red.",
+"choiceRationales": {
+"A": "Not the mechanism.",
+"B": "That is cyanide.",
+"C": "Correct.",
+"D": "Not the mechanism."
+},
+"questionBankCategory": "GENERATED",
+"origin": "GENERATED",
+"generationSource": "Written by Claude, patterned on this concept's samplex questions",
+"bookTitle": "Robbins & Cotran Pathologic Basis of Disease",
+"bookEdition": "10e",
+"bookChapter": "Ch. 9 Environmental and Nutritional Diseases"
+},
+{
+"id": "GEN-PATHO-ENV-008",
+"subject": "PATHO",
+"topic": "Environmental Pathology",
+"lectureLabel": "Environmental Pathology",
+"questionType": "MCQ",
+"stem": "Radon gas raises the risk of:",
+"choices": {
+"A": "Bladder cancer",
+"B": "Leukemia",
+"C": "Lung cancer, especially in smokers",
+"D": "Liver angiosarcoma"
+},
+"correctAnswer": "C",
+"correctAnswerText": "Lung cancer, especially in smokers",
+"rationale": "It seeps from the soil into homes.",
+"choiceRationales": {
+"A": "Aromatic amines.",
+"B": "Benzene.",
+"C": "Correct.",
+"D": "Vinyl chloride."
+},
+"questionBankCategory": "GENERATED",
+"origin": "GENERATED",
+"generationSource": "Written by Claude, patterned on this concept's samplex questions",
+"bookTitle": "Robbins & Cotran Pathologic Basis of Disease",
+"bookEdition": "10e",
+"bookChapter": "Ch. 9 Environmental and Nutritional Diseases"
+}
+],
+"Metals and occupational dusts: lead, mercury, cadmium, arsenic, asbestos": [
+{
+"id": "GEN-PATHO-ENV-009",
+"subject": "PATHO",
+"topic": "Environmental Pathology",
+"lectureLabel": "Environmental Pathology",
+"questionType": "MCQ",
+"stem": "Lead poisoning causes anemia by inhibiting:",
+"choices": {
+"A": "Erythropoietin",
+"B": "Glucose-6-phosphate dehydrogenase",
+"C": "ALA dehydratase and ferrochelatase",
+"D": "Vitamin B12 absorption"
+},
+"correctAnswer": "C",
+"correctAnswerText": "ALA dehydratase and ferrochelatase",
+"rationale": "Basophilic stippling appears in red cells.",
+"choiceRationales": {
+"A": "Not the mechanism.",
+"B": "Not the mechanism.",
+"C": "Correct.",
+"D": "Not the mechanism."
+},
+"questionBankCategory": "GENERATED",
+"origin": "GENERATED",
+"generationSource": "Written by Claude, patterned on this concept's samplex questions",
+"bookTitle": "Robbins & Cotran Pathologic Basis of Disease",
+"bookEdition": "10e",
+"bookChapter": "Ch. 9 Environmental and Nutritional Diseases"
+},
+{
+"id": "GEN-PATHO-ENV-010",
+"subject": "PATHO",
+"topic": "Environmental Pathology",
+"lectureLabel": "Environmental Pathology",
+"questionType": "MCQ",
+"stem": "Asbestos exposure is most strongly linked to:",
+"choices": {
+"A": "Leukemia",
+"B": "Hepatocellular carcinoma",
+"C": "Malignant mesothelioma",
+"D": "Bladder carcinoma"
+},
+"correctAnswer": "C",
+"correctAnswerText": "Malignant mesothelioma",
+"rationale": "Lung cancer risk rises greatly when asbestos and smoking combine.",
+"choiceRationales": {
+"A": "Benzene.",
+"B": "Aflatoxin.",
+"C": "Correct.",
+"D": "Aromatic amines."
+},
+"questionBankCategory": "GENERATED",
+"origin": "GENERATED",
+"generationSource": "Written by Claude, patterned on this concept's samplex questions",
+"bookTitle": "Robbins & Cotran Pathologic Basis of Disease",
+"bookEdition": "10e",
+"bookChapter": "Ch. 9 Environmental and Nutritional Diseases"
+}
+],
+"Organic chemicals: benzene, vinyl chloride, PAHs, pesticides, BPA": [
+{
+"id": "GEN-PATHO-ENV-011",
+"subject": "PATHO",
+"topic": "Environmental Pathology",
+"lectureLabel": "Environmental Pathology",
+"questionType": "MCQ",
+"stem": "Vinyl chloride exposure is linked to:",
+"choices": {
+"A": "Bladder cancer",
+"B": "Angiosarcoma of the liver",
+"C": "Leukemia",
+"D": "Mesothelioma"
+},
+"correctAnswer": "B",
+"correctAnswerText": "Angiosarcoma of the liver",
+"rationale": "It is used to make PVC plastics.",
+"choiceRationales": {
+"A": "Aromatic amines.",
+"B": "Correct.",
+"C": "Benzene.",
+"D": "Asbestos."
+},
+"questionBankCategory": "GENERATED",
+"origin": "GENERATED",
+"generationSource": "Written by Claude, patterned on this concept's samplex questions",
+"bookTitle": "Robbins & Cotran Pathologic Basis of Disease",
+"bookEdition": "10e",
+"bookChapter": "Ch. 9 Environmental and Nutritional Diseases"
+},
+{
+"id": "GEN-PATHO-ENV-012",
+"subject": "PATHO",
+"topic": "Environmental Pathology",
+"lectureLabel": "Environmental Pathology",
+"questionType": "MCQ",
+"stem": "Benzene exposure most often causes:",
+"choices": {
+"A": "Lung fibrosis",
+"B": "Peripheral neuropathy only",
+"C": "Kidney stones",
+"D": "Aplastic anemia and acute myeloid leukemia"
+},
+"correctAnswer": "D",
+"correctAnswerText": "Aplastic anemia and acute myeloid leukemia",
+"rationale": "It damages bone marrow stem cells.",
+"choiceRationales": {
+"A": "Not typical.",
+"B": "Not typical.",
+"C": "Not typical.",
+"D": "Correct."
+},
+"questionBankCategory": "GENERATED",
+"origin": "GENERATED",
+"generationSource": "Written by Claude, patterned on this concept's samplex questions",
+"bookTitle": "Robbins & Cotran Pathologic Basis of Disease",
+"bookEdition": "10e",
+"bookChapter": "Ch. 9 Environmental and Nutritional Diseases"
+}
+],
+"Drug injury and adverse drug reactions": [
+{
+"id": "GEN-PATHO-ENV-013",
+"subject": "PATHO",
+"topic": "Environmental Pathology",
+"lectureLabel": "Environmental Pathology",
+"questionType": "MCQ",
+"stem": "Exogenous estrogen and oral contraceptive use is associated with:",
+"choices": {
+"A": "Hepatocellular carcinoma in all users",
+"B": "Hepatic adenoma",
+"C": "Lung cancer",
+"D": "Aplastic anemia"
+},
+"correctAnswer": "B",
+"correctAnswerText": "Hepatic adenoma",
+"rationale": "Adenomas may rupture and bleed.",
+"choiceRationales": {
+"A": "Not typical.",
+"B": "Correct.",
+"C": "Not linked.",
+"D": "Not linked."
+},
+"questionBankCategory": "GENERATED",
+"origin": "GENERATED",
+"generationSource": "Written by Claude, patterned on this concept's samplex questions",
+"bookTitle": "Robbins & Cotran Pathologic Basis of Disease",
+"bookEdition": "10e",
+"bookChapter": "Ch. 9 Environmental and Nutritional Diseases"
+},
+{
+"id": "GEN-PATHO-ENV-014",
+"subject": "PATHO",
+"topic": "Environmental Pathology",
+"lectureLabel": "Environmental Pathology",
+"questionType": "MCQ",
+"stem": "Paracetamol overdose damages the liver by:",
+"choices": {
+"A": "Immune hepatitis",
+"B": "Fatty change only",
+"C": "Direct cholestasis",
+"D": "Formation of NAPQI after glutathione is used up"
+},
+"correctAnswer": "D",
+"correctAnswerText": "Formation of NAPQI after glutathione is used up",
+"rationale": "N-acetylcysteine restores glutathione.",
+"choiceRationales": {
+"A": "Not the mechanism.",
+"B": "Not the mechanism.",
+"C": "Not the mechanism.",
+"D": "Correct."
+},
+"questionBankCategory": "GENERATED",
+"origin": "GENERATED",
+"generationSource": "Written by Claude, patterned on this concept's samplex questions",
+"bookTitle": "Robbins & Cotran Pathologic Basis of Disease",
+"bookEdition": "10e",
+"bookChapter": "Ch. 9 Environmental and Nutritional Diseases"
+}
+],
+"Drugs of abuse: cocaine, methamphetamine, injection drug use": [
+{
+"id": "GEN-PATHO-ENV-015",
+"subject": "PATHO",
+"topic": "Environmental Pathology",
+"lectureLabel": "Environmental Pathology",
+"questionType": "MCQ",
+"stem": "Cocaine causes myocardial ischemia mainly by:",
+"choices": {
+"A": "Acting as an opioid",
+"B": "Blocking reuptake of norepinephrine, causing coronary spasm and arrhythmias",
+"C": "Lowering blood pressure",
+"D": "Causing anemia"
+},
+"correctAnswer": "B",
+"correctAnswerText": "Blocking reuptake of norepinephrine, causing coronary spasm and arrhythmias",
+"rationale": "Young users can have heart attacks.",
+"choiceRationales": {
+"A": "Not an opioid.",
+"B": "Correct.",
+"C": "It raises it.",
+"D": "Not the mechanism."
+},
+"questionBankCategory": "GENERATED",
+"origin": "GENERATED",
+"generationSource": "Written by Claude, patterned on this concept's samplex questions",
+"bookTitle": "Robbins & Cotran Pathologic Basis of Disease",
+"bookEdition": "10e",
+"bookChapter": "Ch. 9 Environmental and Nutritional Diseases"
+}
+],
+"Physical injury: burns, electrical, cold, noise and decompression": [
+{
+"id": "GEN-PATHO-ENV-016",
+"subject": "PATHO",
+"topic": "Environmental Pathology",
+"lectureLabel": "Environmental Pathology",
+"questionType": "MCQ",
+"stem": "A full-thickness burn extends:",
+"choices": {
+"A": "Only to the basement membrane",
+"B": "Only through the epidermis",
+"C": "Into the subcutaneous tissue",
+"D": "Into the superficial dermis"
+},
+"correctAnswer": "C",
+"correctAnswerText": "Into the subcutaneous tissue",
+"rationale": "These burns are painless because nerve endings are destroyed.",
+"choiceRationales": {
+"A": "First degree.",
+"B": "First degree.",
+"C": "Correct.",
+"D": "Partial thickness."
+},
+"questionBankCategory": "GENERATED",
+"origin": "GENERATED",
+"generationSource": "Written by Claude, patterned on this concept's samplex questions",
+"bookTitle": "Robbins & Cotran Pathologic Basis of Disease",
+"bookEdition": "10e",
+"bookChapter": "Ch. 9 Environmental and Nutritional Diseases"
+},
+{
+"id": "GEN-PATHO-ENV-017",
+"subject": "PATHO",
+"topic": "Environmental Pathology",
+"lectureLabel": "Environmental Pathology",
+"questionType": "MCQ",
+"stem": "The most common infecting organism in burn wounds is:",
+"choices": {
+"A": "Neisseria meningitidis",
+"B": "Pseudomonas aeruginosa",
+"C": "Streptococcus pneumoniae",
+"D": "Clostridium tetani"
+},
+"correctAnswer": "B",
+"correctAnswerText": "Pseudomonas aeruginosa",
+"rationale": "Burned skin loses its barrier.",
+"choiceRationales": {
+"A": "Not typical.",
+"B": "Correct.",
+"C": "Not typical.",
+"D": "Possible but not most common."
+},
+"questionBankCategory": "GENERATED",
+"origin": "GENERATED",
+"generationSource": "Written by Claude, patterned on this concept's samplex questions",
+"bookTitle": "Robbins & Cotran Pathologic Basis of Disease",
+"bookEdition": "10e",
+"bookChapter": "Ch. 9 Environmental and Nutritional Diseases"
+}
+],
+"Radiation: ionizing doses, sensitive tissues, UV and light": [
+{
+"id": "GEN-PATHO-ENV-018",
+"subject": "PATHO",
+"topic": "Environmental Pathology",
+"lectureLabel": "Environmental Pathology",
+"questionType": "MCQ",
+"stem": "The tissues most sensitive to ionizing radiation are:",
+"choices": {
+"A": "Hematopoietic and lymphoid tissues and the gonads",
+"B": "Skeletal muscle",
+"C": "Bone",
+"D": "Neurons"
+},
+"correctAnswer": "A",
+"correctAnswerText": "Hematopoietic and lymphoid tissues and the gonads",
+"rationale": "Rapidly dividing cells are hit hardest.",
+"choiceRationales": {
+"A": "Correct.",
+"B": "Resistant.",
+"C": "Resistant.",
+"D": "Resistant."
+},
+"questionBankCategory": "GENERATED",
+"origin": "GENERATED",
+"generationSource": "Written by Claude, patterned on this concept's samplex questions",
+"bookTitle": "Robbins & Cotran Pathologic Basis of Disease",
+"bookEdition": "10e",
+"bookChapter": "Ch. 9 Environmental and Nutritional Diseases"
+},
+{
+"id": "GEN-PATHO-ENV-019",
+"subject": "PATHO",
+"topic": "Environmental Pathology",
+"lectureLabel": "Environmental Pathology",
+"questionType": "MCQ",
+"stem": "Basal cell carcinoma of the skin is mainly caused by:",
+"choices": {
+"A": "Ionizing radiation",
+"B": "Benzene",
+"C": "Ultraviolet light",
+"D": "Asbestos"
+},
+"correctAnswer": "C",
+"correctAnswerText": "Ultraviolet light",
+"rationale": "UV-B causes pyrimidine dimers in DNA.",
+"choiceRationales": {
+"A": "Possible but not main.",
+"B": "Not linked.",
+"C": "Correct.",
+"D": "Not linked."
+},
+"questionBankCategory": "GENERATED",
+"origin": "GENERATED",
+"generationSource": "Written by Claude, patterned on this concept's samplex questions",
+"bookTitle": "Robbins & Cotran Pathologic Basis of Disease",
+"bookEdition": "10e",
+"bookChapter": "Ch. 9 Environmental and Nutritional Diseases"
+}
+],
+"Nutrition: malnutrition, obesity and vitamin deficiencies": [
+{
+"id": "GEN-PATHO-ENV-020",
+"subject": "PATHO",
+"topic": "Environmental Pathology",
+"lectureLabel": "Environmental Pathology",
+"questionType": "MCQ",
+"stem": "Kwashiorkor differs from marasmus by:",
+"choices": {
+"A": "Normal albumin",
+"B": "Only seen in adults",
+"C": "Severe loss of fat and muscle",
+"D": "Edema and fatty liver from protein deficiency with adequate calories"
+},
+"correctAnswer": "D",
+"correctAnswerText": "Edema and fatty liver from protein deficiency with adequate calories",
+"rationale": "Low albumin causes edema.",
+"choiceRationales": {
+"A": "Albumin is low.",
+"B": "Mostly in children.",
+"C": "That is marasmus.",
+"D": "Correct."
+},
+"questionBankCategory": "GENERATED",
+"origin": "GENERATED",
+"generationSource": "Written by Claude, patterned on this concept's samplex questions",
+"bookTitle": "Robbins & Cotran Pathologic Basis of Disease",
+"bookEdition": "10e",
+"bookChapter": "Ch. 9 Environmental and Nutritional Diseases"
+},
+{
+"id": "GEN-PATHO-ENV-021",
+"subject": "PATHO",
+"topic": "Environmental Pathology",
+"lectureLabel": "Environmental Pathology",
+"questionType": "MCQ",
+"stem": "Vitamin A deficiency causes:",
+"choices": {
+"A": "Rickets",
+"B": "Scurvy",
+"C": "Pellagra",
+"D": "Night blindness, xerophthalmia and squamous metaplasia"
+},
+"correctAnswer": "D",
+"correctAnswerText": "Night blindness, xerophthalmia and squamous metaplasia",
+"rationale": "Vitamin A maintains specialized epithelia.",
+"choiceRationales": {
+"A": "Vitamin D.",
+"B": "Vitamin C.",
+"C": "Niacin.",
+"D": "Correct."
+},
+"questionBankCategory": "GENERATED",
+"origin": "GENERATED",
+"generationSource": "Written by Claude, patterned on this concept's samplex questions",
+"bookTitle": "Robbins & Cotran Pathologic Basis of Disease",
+"bookEdition": "10e",
+"bookChapter": "Ch. 9 Environmental and Nutritional Diseases"
+}
+],
+"Climate change and health": [
+{
+"id": "GEN-PATHO-ENV-022",
+"subject": "PATHO",
+"topic": "Environmental Pathology",
+"lectureLabel": "Environmental Pathology",
+"questionType": "MCQ",
+"stem": "Climate change is expected to affect health most by increasing:",
+"choices": {
+"A": "Bone fractures",
+"B": "Inherited diseases",
+"C": "Autoimmune disease only",
+"D": "Cardiovascular and respiratory disease, and vector-borne infections"
+},
+"correctAnswer": "D",
+"correctAnswerText": "Cardiovascular and respiratory disease, and vector-borne infections",
+"rationale": "Heat, pollution and wider ranges for mosquitoes are key.",
+"choiceRationales": {
+"A": "Not the main effect.",
+"B": "Not expected.",
+"C": "Not the main effect.",
+"D": "Correct."
+},
+"questionBankCategory": "GENERATED",
+"origin": "GENERATED",
+"generationSource": "Written by Claude, patterned on this concept's samplex questions",
+"bookTitle": "Robbins & Cotran Pathologic Basis of Disease",
+"bookEdition": "10e",
+"bookChapter": "Ch. 9 Environmental and Nutritional Diseases"
+}
+],
+"Emerging infectious diseases": [
+{
+"id": "GEN-PATHO-ENV-023",
+"subject": "PATHO",
+"topic": "Environmental Pathology",
+"lectureLabel": "Environmental Pathology",
+"questionType": "MCQ",
+"stem": "MERS-CoV first emerged in:",
+"choices": {
+"A": "The Arabian Peninsula",
+"B": "West Africa",
+"C": "South America",
+"D": "Southeast Asia"
+},
+"correctAnswer": "A",
+"correctAnswerText": "The Arabian Peninsula",
+"rationale": "Camels are a reservoir; an outbreak later occurred in South Korea.",
+"choiceRationales": {
+"A": "Correct.",
+"B": "Ebola.",
+"C": "Not the origin.",
+"D": "Not the origin."
+},
+"questionBankCategory": "GENERATED",
+"origin": "GENERATED",
+"generationSource": "Written by Claude, patterned on this concept's samplex questions",
+"bookTitle": "Robbins & Cotran Pathologic Basis of Disease",
+"bookEdition": "10e",
+"bookChapter": "Ch. 8 Infectious Diseases"
+},
+{
+"id": "GEN-PATHO-ENV-024",
+"subject": "PATHO",
+"topic": "Environmental Pathology",
+"lectureLabel": "Environmental Pathology",
+"questionType": "MCQ",
+"stem": "Ebola virus disease is characterized by:",
+"choices": {
+"A": "Severe hemorrhagic fever with high mortality, first recognized in Africa",
+"B": "Mild cold symptoms",
+"C": "Paralysis only",
+"D": "Chronic liver disease"
+},
+"correctAnswer": "A",
+"correctAnswerText": "Severe hemorrhagic fever with high mortality, first recognized in Africa",
+"rationale": "It spreads through body fluids.",
+"choiceRationales": {
+"A": "Correct.",
+"B": "Not typical.",
+"C": "Not typical.",
+"D": "Not typical."
+},
+"questionBankCategory": "GENERATED",
+"origin": "GENERATED",
+"generationSource": "Written by Claude, patterned on this concept's samplex questions",
+"bookTitle": "Robbins & Cotran Pathologic Basis of Disease",
+"bookEdition": "10e",
+"bookChapter": "Ch. 8 Infectious Diseases"
+}
+],
+"Xenobiotics: absorption and metabolism": [
+{
+"id": "GEN-PATHO-ENV-025",
+"subject": "PATHO",
+"topic": "Environmental Pathology",
+"lectureLabel": "Environmental Pathology",
+"questionType": "MCQ",
+"stem": "Xenobiotic metabolism usually aims to:",
+"choices": {
+"A": "Prevent excretion",
+"B": "Make compounds more lipid-soluble",
+"C": "Store all toxins in fat",
+"D": "Make lipid-soluble compounds more water-soluble for excretion"
+},
+"correctAnswer": "D",
+"correctAnswerText": "Make lipid-soluble compounds more water-soluble for excretion",
+"rationale": "Phase I can sometimes create toxic metabolites.",
+"choiceRationales": {
+"A": "Not the aim.",
+"B": "The opposite.",
+"C": "Not the aim.",
+"D": "Correct."
+},
+"questionBankCategory": "GENERATED",
+"origin": "GENERATED",
+"generationSource": "Written by Claude, patterned on this concept's samplex questions",
+"bookTitle": "Robbins & Cotran Pathologic Basis of Disease",
+"bookEdition": "10e",
+"bookChapter": "Ch. 9 Environmental and Nutritional Diseases"
+}
+],
+"Injury and death in infancy and childhood": [
+{
+"id": "GEN-PATHO-ENV-026",
+"subject": "PATHO",
+"topic": "Environmental Pathology",
+"lectureLabel": "Environmental Pathology",
+"questionType": "MCQ",
+"stem": "Sudden infant death syndrome is defined as:",
+"choices": {
+"A": "Death from trauma",
+"B": "Death from a congenital heart defect",
+"C": "Death from a known infection",
+"D": "Sudden death of an infant under 1 year that remains unexplained after full investigation"
+},
+"correctAnswer": "D",
+"correctAnswerText": "Sudden death of an infant under 1 year that remains unexplained after full investigation",
+"rationale": "Prone sleeping is a major risk factor.",
+"choiceRationales": {
+"A": "Not SIDS.",
+"B": "Not SIDS.",
+"C": "Not SIDS.",
+"D": "Correct."
+},
+"questionBankCategory": "GENERATED",
+"origin": "GENERATED",
+"generationSource": "Written by Claude, patterned on this concept's samplex questions",
+"bookTitle": "Robbins & Cotran Pathologic Basis of Disease",
+"bookEdition": "10e",
+"bookChapter": "Ch. 10 Diseases of Infancy and Childhood"
+}
+]
+},
+"Infectious Diseases": {
+"Tuberculosis: primary vs secondary disease, Ghon complex and sites": [
+{
+"id": "GEN-PATHO-IFX-001",
+"subject": "PATHO",
+"topic": "Infectious Diseases",
+"lectureLabel": "Infectious Diseases",
+"questionType": "MCQ",
+"stem": "The Ghon complex of primary tuberculosis consists of:",
+"choices": {
+"A": "Miliary nodules throughout the lungs",
+"B": "A subpleural lung lesion plus caseous hilar lymph nodes",
+"C": "A pleural effusion only",
+"D": "An apical cavity"
+},
+"correctAnswer": "B",
+"correctAnswerText": "A subpleural lung lesion plus caseous hilar lymph nodes",
+"rationale": "The lesion usually lies near the fissure between upper and lower lobes.",
+"choiceRationales": {
+"A": "Miliary spread.",
+"B": "Correct.",
+"C": "Not the complex.",
+"D": "Secondary TB."
+},
+"questionBankCategory": "GENERATED",
+"origin": "GENERATED",
+"generationSource": "Written by Claude, patterned on this concept's samplex questions",
+"bookTitle": "Robbins & Cotran Pathologic Basis of Disease",
+"bookEdition": "10e",
+"bookChapter": "Ch. 15 The Lung"
+},
+{
+"id": "GEN-PATHO-IFX-002",
+"subject": "PATHO",
+"topic": "Infectious Diseases",
+"lectureLabel": "Infectious Diseases",
+"questionType": "MCQ",
+"stem": "Secondary tuberculosis in adults usually begins in:",
+"choices": {
+"A": "The pleura",
+"B": "The apex of one or both upper lobes",
+"C": "The lung bases",
+"D": "The hilar nodes only"
+},
+"correctAnswer": "B",
+"correctAnswerText": "The apex of one or both upper lobes",
+"rationale": "High oxygen tension favors the bacilli.",
+"choiceRationales": {
+"A": "Not typical.",
+"B": "Correct.",
+"C": "Not typical.",
+"D": "Primary TB."
+},
+"questionBankCategory": "GENERATED",
+"origin": "GENERATED",
+"generationSource": "Written by Claude, patterned on this concept's samplex questions",
+"bookTitle": "Robbins & Cotran Pathologic Basis of Disease",
+"bookEdition": "10e",
+"bookChapter": "Ch. 15 The Lung"
+}
+],
+"Tuberculosis immunology and the caseating granuloma": [
+{
+"id": "GEN-PATHO-IFX-003",
+"subject": "PATHO",
+"topic": "Infectious Diseases",
+"lectureLabel": "Infectious Diseases",
+"questionType": "MCQ",
+"stem": "Macrophages contain M. tuberculosis mainly after activation by:",
+"choices": {
+"A": "Interferon-gamma from Th1 cells",
+"B": "IL-4",
+"C": "Complement C5a",
+"D": "IgE"
+},
+"correctAnswer": "A",
+"correctAnswerText": "Interferon-gamma from Th1 cells",
+"rationale": "TNF also helps form granulomas; anti-TNF drugs can reactivate TB.",
+"choiceRationales": {
+"A": "Correct.",
+"B": "Th2 cytokine.",
+"C": "Chemotaxis.",
+"D": "Allergy."
+},
+"questionBankCategory": "GENERATED",
+"origin": "GENERATED",
+"generationSource": "Written by Claude, patterned on this concept's samplex questions",
+"bookTitle": "Robbins & Cotran Pathologic Basis of Disease",
+"bookEdition": "10e",
+"bookChapter": "Ch. 8 Infectious Diseases"
+},
+{
+"id": "GEN-PATHO-IFX-004",
+"subject": "PATHO",
+"topic": "Infectious Diseases",
+"lectureLabel": "Infectious Diseases",
+"questionType": "MCQ",
+"stem": "M. tuberculosis survives inside macrophages by:",
+"choices": {
+"A": "Blocking fusion of the phagosome with the lysosome",
+"B": "Living outside cells",
+"C": "Producing exotoxins",
+"D": "Making a polysaccharide capsule"
+},
+"correctAnswer": "A",
+"correctAnswerText": "Blocking fusion of the phagosome with the lysosome",
+"rationale": "It grows in the phagosome until T-cell immunity develops.",
+"choiceRationales": {
+"A": "Correct.",
+"B": "It is intracellular.",
+"C": "It makes no classic exotoxin.",
+"D": "Not its strategy."
+},
+"questionBankCategory": "GENERATED",
+"origin": "GENERATED",
+"generationSource": "Written by Claude, patterned on this concept's samplex questions",
+"bookTitle": "Robbins & Cotran Pathologic Basis of Disease",
+"bookEdition": "10e",
+"bookChapter": "Ch. 8 Infectious Diseases"
+}
+],
+"Diagnosing tuberculosis: AFB stain, culture and tuberculin test": [
+{
+"id": "GEN-PATHO-IFX-005",
+"subject": "PATHO",
+"topic": "Infectious Diseases",
+"lectureLabel": "Infectious Diseases",
+"questionType": "MCQ",
+"stem": "A positive tuberculin skin test shows:",
+"choices": {
+"A": "Prior sensitization to mycobacterial antigens, not necessarily active disease",
+"B": "HIV infection",
+"C": "Active tuberculosis",
+"D": "Immunity that prevents disease"
+},
+"correctAnswer": "A",
+"correctAnswerText": "Prior sensitization to mycobacterial antigens, not necessarily active disease",
+"rationale": "BCG and other mycobacteria can also cause positive tests.",
+"choiceRationales": {
+"A": "Correct.",
+"B": "Not related.",
+"C": "It cannot separate latent from active.",
+"D": "It does not protect."
+},
+"questionBankCategory": "GENERATED",
+"origin": "GENERATED",
+"generationSource": "Written by Claude, patterned on this concept's samplex questions",
+"bookTitle": "Robbins & Cotran Pathologic Basis of Disease",
+"bookEdition": "10e",
+"bookChapter": "Ch. 8 Infectious Diseases"
+},
+{
+"id": "GEN-PATHO-IFX-006",
+"subject": "PATHO",
+"topic": "Infectious Diseases",
+"lectureLabel": "Infectious Diseases",
+"questionType": "MCQ",
+"stem": "The gold standard for diagnosing tuberculosis is:",
+"choices": {
+"A": "Culture of the organism",
+"B": "Chest radiograph",
+"C": "Tuberculin skin test",
+"D": "AFB smear"
+},
+"correctAnswer": "A",
+"correctAnswerText": "Culture of the organism",
+"rationale": "Culture also allows drug-sensitivity testing; molecular tests are faster.",
+"choiceRationales": {
+"A": "Correct.",
+"B": "Not specific.",
+"C": "Not diagnostic of disease.",
+"D": "Less sensitive."
+},
+"questionBankCategory": "GENERATED",
+"origin": "GENERATED",
+"generationSource": "Written by Claude, patterned on this concept's samplex questions",
+"bookTitle": "Robbins & Cotran Pathologic Basis of Disease",
+"bookEdition": "10e",
+"bookChapter": "Ch. 8 Infectious Diseases"
+}
+],
+"Leprosy: tuberculoid vs lepromatous": [
+{
+"id": "GEN-PATHO-IFX-007",
+"subject": "PATHO",
+"topic": "Infectious Diseases",
+"lectureLabel": "Infectious Diseases",
+"questionType": "MCQ",
+"stem": "Tuberculoid leprosy differs from lepromatous leprosy by:",
+"choices": {
+"A": "Leonine facies",
+"B": "Foamy macrophages full of bacilli",
+"C": "A negative lepromin test",
+"D": "Well-formed granulomas with few bacilli and a positive lepromin test"
+},
+"correctAnswer": "D",
+"correctAnswerText": "Well-formed granulomas with few bacilli and a positive lepromin test",
+"rationale": "It reflects a strong Th1 response.",
+"choiceRationales": {
+"A": "Lepromatous.",
+"B": "Lepromatous.",
+"C": "Lepromatous.",
+"D": "Correct."
+},
+"questionBankCategory": "GENERATED",
+"origin": "GENERATED",
+"generationSource": "Written by Claude, patterned on this concept's samplex questions",
+"bookTitle": "Robbins & Cotran Pathologic Basis of Disease",
+"bookEdition": "10e",
+"bookChapter": "Ch. 8 Infectious Diseases"
+},
+{
+"id": "GEN-PATHO-IFX-008",
+"subject": "PATHO",
+"topic": "Infectious Diseases",
+"lectureLabel": "Infectious Diseases",
+"questionType": "MCQ",
+"stem": "The most important cause of disability in leprosy is:",
+"choices": {
+"A": "Kidney failure",
+"B": "Damage to peripheral nerves",
+"C": "Lung cavities",
+"D": "Liver failure"
+},
+"correctAnswer": "B",
+"correctAnswerText": "Damage to peripheral nerves",
+"rationale": "Loss of sensation leads to injury and deformity.",
+"choiceRationales": {
+"A": "Amyloidosis can occur but is not main.",
+"B": "Correct.",
+"C": "Not typical.",
+"D": "Not typical."
+},
+"questionBankCategory": "GENERATED",
+"origin": "GENERATED",
+"generationSource": "Written by Claude, patterned on this concept's samplex questions",
+"bookTitle": "Robbins & Cotran Pathologic Basis of Disease",
+"bookEdition": "10e",
+"bookChapter": "Ch. 8 Infectious Diseases"
+}
+],
+"Atypical mycobacteria and cutaneous tuberculosis": [
+{
+"id": "GEN-PATHO-IFX-009",
+"subject": "PATHO",
+"topic": "Infectious Diseases",
+"lectureLabel": "Infectious Diseases",
+"questionType": "MCQ",
+"stem": "Mycobacterium avium-intracellulare in advanced HIV infection shows:",
+"choices": {
+"A": "No organisms",
+"B": "Sheets of foamy macrophages packed with acid-fast bacilli, with few granulomas",
+"C": "Neutrophilic abscesses",
+"D": "Well-formed caseating granulomas"
+},
+"correctAnswer": "B",
+"correctAnswerText": "Sheets of foamy macrophages packed with acid-fast bacilli, with few granulomas",
+"rationale": "Weak T-cell immunity cannot form granulomas.",
+"choiceRationales": {
+"A": "Organisms are plentiful.",
+"B": "Correct.",
+"C": "Not typical.",
+"D": "Seen with intact immunity."
+},
+"questionBankCategory": "GENERATED",
+"origin": "GENERATED",
+"generationSource": "Written by Claude, patterned on this concept's samplex questions",
+"bookTitle": "Robbins & Cotran Pathologic Basis of Disease",
+"bookEdition": "10e",
+"bookChapter": "Ch. 8 Infectious Diseases"
+}
+],
+"Syphilis and other sexually transmitted infections": [
+{
+"id": "GEN-PATHO-IFX-010",
+"subject": "PATHO",
+"topic": "Infectious Diseases",
+"lectureLabel": "Infectious Diseases",
+"questionType": "MCQ",
+"stem": "The characteristic histology in all stages of syphilis is:",
+"choices": {
+"A": "Obliterative endarteritis with plasma cells",
+"B": "Caseating granulomas",
+"C": "Eosinophilic infiltrates",
+"D": "Neutrophilic abscesses"
+},
+"correctAnswer": "A",
+"correctAnswerText": "Obliterative endarteritis with plasma cells",
+"rationale": "Gummas appear in tertiary syphilis.",
+"choiceRationales": {
+"A": "Correct.",
+"B": "Tuberculosis.",
+"C": "Not typical.",
+"D": "Not typical."
+},
+"questionBankCategory": "GENERATED",
+"origin": "GENERATED",
+"generationSource": "Written by Claude, patterned on this concept's samplex questions",
+"bookTitle": "Robbins & Cotran Pathologic Basis of Disease",
+"bookEdition": "10e",
+"bookChapter": "Ch. 8 Infectious Diseases"
+},
+{
+"id": "GEN-PATHO-IFX-011",
+"subject": "PATHO",
+"topic": "Infectious Diseases",
+"lectureLabel": "Infectious Diseases",
+"questionType": "MCQ",
+"stem": "The primary lesion of syphilis is:",
+"choices": {
+"A": "A painful ulcer",
+"B": "A maculopapular rash",
+"C": "A painless chancre",
+"D": "A gumma"
+},
+"correctAnswer": "C",
+"correctAnswerText": "A painless chancre",
+"rationale": "Chancroid causes painful ulcers.",
+"choiceRationales": {
+"A": "Chancroid.",
+"B": "Secondary.",
+"C": "Correct.",
+"D": "Tertiary."
+},
+"questionBankCategory": "GENERATED",
+"origin": "GENERATED",
+"generationSource": "Written by Claude, patterned on this concept's samplex questions",
+"bookTitle": "Robbins & Cotran Pathologic Basis of Disease",
+"bookEdition": "10e",
+"bookChapter": "Ch. 8 Infectious Diseases"
+}
+],
+"Viral infections: herpes, EBV, CMV, measles, pox, HPV, hepatitis": [
+{
+"id": "GEN-PATHO-IFX-012",
+"subject": "PATHO",
+"topic": "Infectious Diseases",
+"lectureLabel": "Infectious Diseases",
+"questionType": "MCQ",
+"stem": "Multinucleated giant cells with intranuclear inclusions on a Tzanck smear suggest:",
+"choices": {
+"A": "Measles only",
+"B": "Molluscum contagiosum",
+"C": "Herpes simplex or varicella-zoster infection",
+"D": "Candida"
+},
+"correctAnswer": "C",
+"correctAnswerText": "Herpes simplex or varicella-zoster infection",
+"rationale": "Nuclei are molded and have a ground-glass look.",
+"choiceRationales": {
+"A": "Warthin-Finkeldey cells.",
+"B": "Has cytoplasmic molluscum bodies.",
+"C": "Correct.",
+"D": "Not viral."
+},
+"questionBankCategory": "GENERATED",
+"origin": "GENERATED",
+"generationSource": "Written by Claude, patterned on this concept's samplex questions",
+"bookTitle": "Robbins & Cotran Pathologic Basis of Disease",
+"bookEdition": "10e",
+"bookChapter": "Ch. 8 Infectious Diseases"
+},
+{
+"id": "GEN-PATHO-IFX-013",
+"subject": "PATHO",
+"topic": "Infectious Diseases",
+"lectureLabel": "Infectious Diseases",
+"questionType": "MCQ",
+"stem": "Owl's eye inclusions in enlarged cells are typical of:",
+"choices": {
+"A": "Rabies",
+"B": "Herpes simplex",
+"C": "Cytomegalovirus",
+"D": "HPV"
+},
+"correctAnswer": "C",
+"correctAnswerText": "Cytomegalovirus",
+"rationale": "Both nuclear and cytoplasmic inclusions are present.",
+"choiceRationales": {
+"A": "Negri bodies.",
+"B": "Cowdry A inclusions.",
+"C": "Correct.",
+"D": "Koilocytes."
+},
+"questionBankCategory": "GENERATED",
+"origin": "GENERATED",
+"generationSource": "Written by Claude, patterned on this concept's samplex questions",
+"bookTitle": "Robbins & Cotran Pathologic Basis of Disease",
+"bookEdition": "10e",
+"bookChapter": "Ch. 8 Infectious Diseases"
+},
+{
+"id": "GEN-PATHO-IFX-014",
+"subject": "PATHO",
+"topic": "Infectious Diseases",
+"lectureLabel": "Infectious Diseases",
+"questionType": "MCQ",
+"stem": "Warthin-Finkeldey giant cells are seen in:",
+"choices": {
+"A": "Mumps",
+"B": "Influenza",
+"C": "Measles",
+"D": "Rubella"
+},
+"correctAnswer": "C",
+"correctAnswerText": "Measles",
+"rationale": "They are found in lymphoid tissue.",
+"choiceRationales": {
+"A": "Not typical.",
+"B": "Not typical.",
+"C": "Correct.",
+"D": "Not typical."
+},
+"questionBankCategory": "GENERATED",
+"origin": "GENERATED",
+"generationSource": "Written by Claude, patterned on this concept's samplex questions",
+"bookTitle": "Robbins & Cotran Pathologic Basis of Disease",
+"bookEdition": "10e",
+"bookChapter": "Ch. 8 Infectious Diseases"
+}
+],
+"HIV infection and opportunistic infections": [
+{
+"id": "GEN-PATHO-IFX-015",
+"subject": "PATHO",
+"topic": "Infectious Diseases",
+"lectureLabel": "Infectious Diseases",
+"questionType": "MCQ",
+"stem": "AIDS is diagnosed in an HIV-positive person when:",
+"choices": {
+"A": "The CD4 count falls below 200 or an AIDS-defining illness appears",
+"B": "The CD4 count is 500",
+"C": "Antibodies first appear",
+"D": "The viral load is detected"
+},
+"correctAnswer": "A",
+"correctAnswerText": "The CD4 count falls below 200 or an AIDS-defining illness appears",
+"rationale": "Pneumocystis pneumonia is a common AIDS-defining illness.",
+"choiceRationales": {
+"A": "Correct.",
+"B": "Too high.",
+"C": "Seroconversion.",
+"D": "Not enough."
+},
+"questionBankCategory": "GENERATED",
+"origin": "GENERATED",
+"generationSource": "Written by Claude, patterned on this concept's samplex questions",
+"bookTitle": "Robbins & Cotran Pathologic Basis of Disease",
+"bookEdition": "10e",
+"bookChapter": "Ch. 8 Infectious Diseases"
+},
+{
+"id": "GEN-PATHO-IFX-016",
+"subject": "PATHO",
+"topic": "Infectious Diseases",
+"lectureLabel": "Infectious Diseases",
+"questionType": "MCQ",
+"stem": "Pneumocystis jirovecii pneumonia in AIDS shows:",
+"choices": {
+"A": "Foamy intra-alveolar exudate with cup-shaped cysts on silver stain",
+"B": "Caseating granulomas",
+"C": "Lobar consolidation",
+"D": "Ferruginous bodies"
+},
+"correctAnswer": "A",
+"correctAnswerText": "Foamy intra-alveolar exudate with cup-shaped cysts on silver stain",
+"rationale": "Risk rises when CD4 falls below 200.",
+"choiceRationales": {
+"A": "Correct.",
+"B": "TB.",
+"C": "Bacterial pneumonia.",
+"D": "Asbestosis."
+},
+"questionBankCategory": "GENERATED",
+"origin": "GENERATED",
+"generationSource": "Written by Claude, patterned on this concept's samplex questions",
+"bookTitle": "Robbins & Cotran Pathologic Basis of Disease",
+"bookEdition": "10e",
+"bookChapter": "Ch. 8 Infectious Diseases"
+}
+],
+"Fungal infections: dimorphic fungi, Aspergillus, Mucor, Cryptococcus": [
+{
+"id": "GEN-PATHO-IFX-017",
+"subject": "PATHO",
+"topic": "Infectious Diseases",
+"lectureLabel": "Infectious Diseases",
+"questionType": "MCQ",
+"stem": "Mucormycosis is a classic risk in patients with:",
+"choices": {
+"A": "Hypertension",
+"B": "Asthma",
+"C": "Iron deficiency",
+"D": "Diabetic ketoacidosis"
+},
+"correctAnswer": "D",
+"correctAnswerText": "Diabetic ketoacidosis",
+"rationale": "It invades vessels and spreads from the nose to the brain.",
+"choiceRationales": {
+"A": "Not linked.",
+"B": "Not linked.",
+"C": "Not linked.",
+"D": "Correct."
+},
+"questionBankCategory": "GENERATED",
+"origin": "GENERATED",
+"generationSource": "Written by Claude, patterned on this concept's samplex questions",
+"bookTitle": "Robbins & Cotran Pathologic Basis of Disease",
+"bookEdition": "10e",
+"bookChapter": "Ch. 8 Infectious Diseases"
+},
+{
+"id": "GEN-PATHO-IFX-018",
+"subject": "PATHO",
+"topic": "Infectious Diseases",
+"lectureLabel": "Infectious Diseases",
+"questionType": "MCQ",
+"stem": "Cryptococcus neoformans is best seen with:",
+"choices": {
+"A": "India ink or mucicarmine stain of its thick capsule",
+"B": "Giemsa for spores",
+"C": "Ziehl-Neelsen stain",
+"D": "Gram stain only"
+},
+"correctAnswer": "A",
+"correctAnswerText": "India ink or mucicarmine stain of its thick capsule",
+"rationale": "It causes meningitis in immunocompromised people.",
+"choiceRationales": {
+"A": "Correct.",
+"B": "Not ideal.",
+"C": "For mycobacteria.",
+"D": "Not ideal."
+},
+"questionBankCategory": "GENERATED",
+"origin": "GENERATED",
+"generationSource": "Written by Claude, patterned on this concept's samplex questions",
+"bookTitle": "Robbins & Cotran Pathologic Basis of Disease",
+"bookEdition": "10e",
+"bookChapter": "Ch. 8 Infectious Diseases"
+}
+],
+"Parasitic infections: helminths, filariasis, malaria, amoebiasis": [
+{
+"id": "GEN-PATHO-IFX-019",
+"subject": "PATHO",
+"topic": "Infectious Diseases",
+"lectureLabel": "Infectious Diseases",
+"questionType": "MCQ",
+"stem": "Schistosoma eggs in tissue provoke:",
+"choices": {
+"A": "Caseous necrosis",
+"B": "Abscesses",
+"C": "Granulomas rich in eosinophils with fibrosis",
+"D": "No reaction"
+},
+"correctAnswer": "C",
+"correctAnswerText": "Granulomas rich in eosinophils with fibrosis",
+"rationale": "Pipestem fibrosis of the liver follows.",
+"choiceRationales": {
+"A": "Not typical.",
+"B": "Not typical.",
+"C": "Correct.",
+"D": "Not true."
+},
+"questionBankCategory": "GENERATED",
+"origin": "GENERATED",
+"generationSource": "Written by Claude, patterned on this concept's samplex questions",
+"bookTitle": "Robbins & Cotran Pathologic Basis of Disease",
+"bookEdition": "10e",
+"bookChapter": "Ch. 8 Infectious Diseases"
+},
+{
+"id": "GEN-PATHO-IFX-020",
+"subject": "PATHO",
+"topic": "Infectious Diseases",
+"lectureLabel": "Infectious Diseases",
+"questionType": "MCQ",
+"stem": "Lymphatic filariasis with elephantiasis is caused by:",
+"choices": {
+"A": "Plasmodium vivax",
+"B": "Schistosoma mansoni",
+"C": "Wuchereria bancrofti or Brugia malayi",
+"D": "Ascaris lumbricoides"
+},
+"correctAnswer": "C",
+"correctAnswerText": "Wuchereria bancrofti or Brugia malayi",
+"rationale": "Adult worms block lymphatics.",
+"choiceRationales": {
+"A": "Causes malaria.",
+"B": "Causes liver fibrosis.",
+"C": "Correct.",
+"D": "Causes Loeffler syndrome."
+},
+"questionBankCategory": "GENERATED",
+"origin": "GENERATED",
+"generationSource": "Written by Claude, patterned on this concept's samplex questions",
+"bookTitle": "Robbins & Cotran Pathologic Basis of Disease",
+"bookEdition": "10e",
+"bookChapter": "Ch. 8 Infectious Diseases"
+}
+],
+"Bacterial infections: streptococci, staphylococci, clostridia, enteric bacteria": [
+{
+"id": "GEN-PATHO-IFX-021",
+"subject": "PATHO",
+"topic": "Infectious Diseases",
+"lectureLabel": "Infectious Diseases",
+"questionType": "MCQ",
+"stem": "Necrotizing fasciitis is classically caused by:",
+"choices": {
+"A": "Group A Streptococcus",
+"B": "Neisseria meningitidis",
+"C": "Staphylococcus epidermidis",
+"D": "Streptococcus pneumoniae"
+},
+"correctAnswer": "A",
+"correctAnswerText": "Group A Streptococcus",
+"rationale": "It spreads rapidly along fascial planes.",
+"choiceRationales": {
+"A": "Correct.",
+"B": "Not typical.",
+"C": "Not typical.",
+"D": "Not typical."
+},
+"questionBankCategory": "GENERATED",
+"origin": "GENERATED",
+"generationSource": "Written by Claude, patterned on this concept's samplex questions",
+"bookTitle": "Robbins & Cotran Pathologic Basis of Disease",
+"bookEdition": "10e",
+"bookChapter": "Ch. 8 Infectious Diseases"
+},
+{
+"id": "GEN-PATHO-IFX-022",
+"subject": "PATHO",
+"topic": "Infectious Diseases",
+"lectureLabel": "Infectious Diseases",
+"questionType": "MCQ",
+"stem": "Gas gangrene is caused by:",
+"choices": {
+"A": "Clostridium tetani",
+"B": "Bacteroides fragilis",
+"C": "Clostridium perfringens",
+"D": "Staphylococcus aureus"
+},
+"correctAnswer": "C",
+"correctAnswerText": "Clostridium perfringens",
+"rationale": "Its alpha toxin destroys cell membranes.",
+"choiceRationales": {
+"A": "Causes tetanus.",
+"B": "Not typical.",
+"C": "Correct.",
+"D": "Causes abscesses."
+},
+"questionBankCategory": "GENERATED",
+"origin": "GENERATED",
+"generationSource": "Written by Claude, patterned on this concept's samplex questions",
+"bookTitle": "Robbins & Cotran Pathologic Basis of Disease",
+"bookEdition": "10e",
+"bookChapter": "Ch. 8 Infectious Diseases"
+},
+{
+"id": "GEN-PATHO-IFX-023",
+"subject": "PATHO",
+"topic": "Infectious Diseases",
+"lectureLabel": "Infectious Diseases",
+"questionType": "MCQ",
+"stem": "Typhoid fever produces ulcers that:",
+"choices": {
+"A": "Run along the length of the ileum over Peyer patches",
+"B": "Affect the stomach",
+"C": "Run across the bowel",
+"D": "Form flask shapes"
+},
+"correctAnswer": "A",
+"correctAnswerText": "Run along the length of the ileum over Peyer patches",
+"rationale": "Salmonella Typhi causes Peyer patch hyperplasia.",
+"choiceRationales": {
+"A": "Correct.",
+"B": "Not typical.",
+"C": "Tuberculous ulcers.",
+"D": "Amoebic ulcers."
+},
+"questionBankCategory": "GENERATED",
+"origin": "GENERATED",
+"generationSource": "Written by Claude, patterned on this concept's samplex questions",
+"bookTitle": "Robbins & Cotran Pathologic Basis of Disease",
+"bookEdition": "10e",
+"bookChapter": "Ch. 8 Infectious Diseases"
+}
+],
+"Emerging infections, leptospirosis, hemorrhagic fevers and bioterrorism": [
+{
+"id": "GEN-PATHO-IFX-024",
+"subject": "PATHO",
+"topic": "Infectious Diseases",
+"lectureLabel": "Infectious Diseases",
+"questionType": "MCQ",
+"stem": "The gold standard serologic test for leptospirosis is:",
+"choices": {
+"A": "Weil-Felix test",
+"B": "Monospot test",
+"C": "Widal test",
+"D": "The microscopic agglutination test"
+},
+"correctAnswer": "D",
+"correctAnswerText": "The microscopic agglutination test",
+"rationale": "Weil disease is the severe icteric form.",
+"choiceRationales": {
+"A": "Rickettsia.",
+"B": "EBV.",
+"C": "Typhoid.",
+"D": "Correct."
+},
+"questionBankCategory": "GENERATED",
+"origin": "GENERATED",
+"generationSource": "Written by Claude, patterned on this concept's samplex questions",
+"bookTitle": "Robbins & Cotran Pathologic Basis of Disease",
+"bookEdition": "10e",
+"bookChapter": "Ch. 8 Infectious Diseases"
+},
+{
+"id": "GEN-PATHO-IFX-025",
+"subject": "PATHO",
+"topic": "Infectious Diseases",
+"lectureLabel": "Infectious Diseases",
+"questionType": "MCQ",
+"stem": "Antigenic drift in influenza refers to:",
+"choices": {
+"A": "Reassortment of gene segments between strains",
+"B": "Change of host species",
+"C": "Small point mutations in hemagglutinin and neuraminidase",
+"D": "Loss of the viral envelope"
+},
+"correctAnswer": "C",
+"correctAnswerText": "Small point mutations in hemagglutinin and neuraminidase",
+"rationale": "Drift causes yearly epidemics; shift causes pandemics.",
+"choiceRationales": {
+"A": "That is shift.",
+"B": "Not true.",
+"C": "Correct.",
+"D": "Not true."
+},
+"questionBankCategory": "GENERATED",
+"origin": "GENERATED",
+"generationSource": "Written by Claude, patterned on this concept's samplex questions",
+"bookTitle": "Robbins & Cotran Pathologic Basis of Disease",
+"bookEdition": "10e",
+"bookChapter": "Ch. 8 Infectious Diseases"
+}
+],
+"How microbes enter, spread and are diagnosed": [
+{
+"id": "GEN-PATHO-IFX-026",
+"subject": "PATHO",
+"topic": "Infectious Diseases",
+"lectureLabel": "Infectious Diseases",
+"questionType": "MCQ",
+"stem": "The most common route by which microbes spread through the body is:",
+"choices": {
+"A": "Direct contact",
+"B": "Lymph only",
+"C": "Nerves",
+"D": "The bloodstream"
+},
+"correctAnswer": "D",
+"correctAnswerText": "The bloodstream",
+"rationale": "Some viruses travel along nerves, like rabies.",
+"choiceRationales": {
+"A": "Local spread.",
+"B": "Not the most common.",
+"C": "Rabies, herpes.",
+"D": "Correct."
+},
+"questionBankCategory": "GENERATED",
+"origin": "GENERATED",
+"generationSource": "Written by Claude, patterned on this concept's samplex questions",
+"bookTitle": "Robbins & Cotran Pathologic Basis of Disease",
+"bookEdition": "10e",
+"bookChapter": "Ch. 8 Infectious Diseases"
+},
+{
+"id": "GEN-PATHO-IFX-027",
+"subject": "PATHO",
+"topic": "Infectious Diseases",
+"lectureLabel": "Infectious Diseases",
+"questionType": "MCQ",
+"stem": "Gram stain is mainly used to identify:",
+"choices": {
+"A": "Fungi",
+"B": "Viruses",
+"C": "Mycobacteria",
+"D": "Bacteria"
+},
+"correctAnswer": "D",
+"correctAnswerText": "Bacteria",
+"rationale": "Mycobacteria need acid-fast stains.",
+"choiceRationales": {
+"A": "PAS or silver stains.",
+"B": "Too small.",
+"C": "Acid-fast stain.",
+"D": "Correct."
+},
+"questionBankCategory": "GENERATED",
+"origin": "GENERATED",
+"generationSource": "Written by Claude, patterned on this concept's samplex questions",
+"bookTitle": "Robbins & Cotran Pathologic Basis of Disease",
+"bookEdition": "10e",
+"bookChapter": "Ch. 8 Infectious Diseases"
+}
+]
+},
+"Cardiovascular Pathology": {
+"Atherosclerosis: lesions, risk factors, plaque complications, aneurysms": [
+{
+"id": "GEN-PATHO-CV-001",
+"subject": "PATHO",
+"topic": "Cardiovascular Pathology",
+"lectureLabel": "Cardiovascular Pathology",
+"questionType": "MCQ",
+"stem": "The earliest visible lesion of atherosclerosis is the:",
+"choices": {
+"A": "Calcified plaque",
+"B": "Ulcerated plaque",
+"C": "Fatty streak",
+"D": "Fibrous cap"
+},
+"correctAnswer": "C",
+"correctAnswerText": "Fatty streak",
+"rationale": "Fatty streaks contain lipid-filled foam cells and can appear in childhood.",
+"choiceRationales": {
+"A": "Late.",
+"B": "Complicated.",
+"C": "Correct.",
+"D": "Later."
+},
+"questionBankCategory": "GENERATED",
+"origin": "GENERATED",
+"generationSource": "Written by Claude, patterned on this concept's samplex questions",
+"bookTitle": "Robbins & Cotran Pathologic Basis of Disease",
+"bookEdition": "10e",
+"bookChapter": "Ch. 11 Blood Vessels"
+},
+{
+"id": "GEN-PATHO-CV-002",
+"subject": "PATHO",
+"topic": "Cardiovascular Pathology",
+"lectureLabel": "Cardiovascular Pathology",
+"questionType": "MCQ",
+"stem": "Atherosclerotic aneurysms most often involve the:",
+"choices": {
+"A": "Coronary arteries",
+"B": "Cerebral arteries",
+"C": "Ascending aorta",
+"D": "Abdominal aorta below the renal arteries"
+},
+"correctAnswer": "D",
+"correctAnswerText": "Abdominal aorta below the renal arteries",
+"rationale": "Syphilis and Marfan affect the ascending aorta.",
+"choiceRationales": {
+"A": "Not the usual site.",
+"B": "Berry aneurysms.",
+"C": "Other causes.",
+"D": "Correct."
+},
+"questionBankCategory": "GENERATED",
+"origin": "GENERATED",
+"generationSource": "Written by Claude, patterned on this concept's samplex questions",
+"bookTitle": "Robbins & Cotran Pathologic Basis of Disease",
+"bookEdition": "10e",
+"bookChapter": "Ch. 11 Blood Vessels"
+}
+],
+"Angina: stable, unstable and Prinzmetal": [
+{
+"id": "GEN-PATHO-CV-003",
+"subject": "PATHO",
+"topic": "Cardiovascular Pathology",
+"lectureLabel": "Cardiovascular Pathology",
+"questionType": "MCQ",
+"stem": "Unstable angina is usually caused by:",
+"choices": {
+"A": "Valve disease",
+"B": "Coronary spasm without plaque",
+"C": "Disruption of an atherosclerotic plaque with partial thrombosis",
+"D": "Fixed 70% stenosis"
+},
+"correctAnswer": "C",
+"correctAnswerText": "Disruption of an atherosclerotic plaque with partial thrombosis",
+"rationale": "It can progress to infarction.",
+"choiceRationales": {
+"A": "Not the cause.",
+"B": "Prinzmetal angina.",
+"C": "Correct.",
+"D": "Stable angina."
+},
+"questionBankCategory": "GENERATED",
+"origin": "GENERATED",
+"generationSource": "Written by Claude, patterned on this concept's samplex questions",
+"bookTitle": "Robbins & Cotran Pathologic Basis of Disease",
+"bookEdition": "10e",
+"bookChapter": "Ch. 12 The Heart"
+},
+{
+"id": "GEN-PATHO-CV-004",
+"subject": "PATHO",
+"topic": "Cardiovascular Pathology",
+"lectureLabel": "Cardiovascular Pathology",
+"questionType": "MCQ",
+"stem": "Prinzmetal angina is due to:",
+"choices": {
+"A": "Aortic stenosis",
+"B": "Anemia",
+"C": "Coronary artery spasm",
+"D": "Plaque rupture"
+},
+"correctAnswer": "C",
+"correctAnswerText": "Coronary artery spasm",
+"rationale": "It occurs at rest and responds to vasodilators.",
+"choiceRationales": {
+"A": "Not the cause.",
+"B": "Not the cause.",
+"C": "Correct.",
+"D": "Unstable angina."
+},
+"questionBankCategory": "GENERATED",
+"origin": "GENERATED",
+"generationSource": "Written by Claude, patterned on this concept's samplex questions",
+"bookTitle": "Robbins & Cotran Pathologic Basis of Disease",
+"bookEdition": "10e",
+"bookChapter": "Ch. 12 The Heart"
+}
+],
+"Myocardial infarction: causes, transmural vs subendocardial, coronary territories": [
+{
+"id": "GEN-PATHO-CV-005",
+"subject": "PATHO",
+"topic": "Cardiovascular Pathology",
+"lectureLabel": "Cardiovascular Pathology",
+"questionType": "MCQ",
+"stem": "Necrosis of the posterior wall of the left ventricle usually reflects occlusion of the:",
+"choices": {
+"A": "Left main artery",
+"B": "Left anterior descending artery",
+"C": "Left circumflex artery",
+"D": "Right coronary artery"
+},
+"correctAnswer": "D",
+"correctAnswerText": "Right coronary artery",
+"rationale": "The RCA is dominant in most people.",
+"choiceRationales": {
+"A": "Large territory.",
+"B": "Anterior wall and septum.",
+"C": "Lateral wall.",
+"D": "Correct."
+},
+"questionBankCategory": "GENERATED",
+"origin": "GENERATED",
+"generationSource": "Written by Claude, patterned on this concept's samplex questions",
+"bookTitle": "Robbins & Cotran Pathologic Basis of Disease",
+"bookEdition": "10e",
+"bookChapter": "Ch. 12 The Heart"
+},
+{
+"id": "GEN-PATHO-CV-006",
+"subject": "PATHO",
+"topic": "Cardiovascular Pathology",
+"lectureLabel": "Cardiovascular Pathology",
+"questionType": "MCQ",
+"stem": "A subendocardial infarct typically follows:",
+"choices": {
+"A": "Coronary spasm only",
+"B": "Shock or hypotension on top of fixed coronary narrowing",
+"C": "Total occlusion of one artery by thrombus",
+"D": "Valve rupture"
+},
+"correctAnswer": "B",
+"correctAnswerText": "Shock or hypotension on top of fixed coronary narrowing",
+"rationale": "The inner layer has the poorest blood supply.",
+"choiceRationales": {
+"A": "Not typical.",
+"B": "Correct.",
+"C": "Transmural infarct.",
+"D": "Not typical."
+},
+"questionBankCategory": "GENERATED",
+"origin": "GENERATED",
+"generationSource": "Written by Claude, patterned on this concept's samplex questions",
+"bookTitle": "Robbins & Cotran Pathologic Basis of Disease",
+"bookEdition": "10e",
+"bookChapter": "Ch. 12 The Heart"
+}
+],
+"Myocardial infarction: changes over time": [
+{
+"id": "GEN-PATHO-CV-007",
+"subject": "PATHO",
+"topic": "Cardiovascular Pathology",
+"lectureLabel": "Cardiovascular Pathology",
+"questionType": "MCQ",
+"stem": "The earliest light-microscopic change of myocardial infarction (within hours) is:",
+"choices": {
+"A": "Granulation tissue",
+"B": "Dense scar",
+"C": "Neutrophil infiltration",
+"D": "Wavy fibers at the edge of the infarct"
+},
+"correctAnswer": "D",
+"correctAnswerText": "Wavy fibers at the edge of the infarct",
+"rationale": "Coagulative necrosis follows at 4 to 12 hours.",
+"choiceRationales": {
+"A": "1 to 2 weeks.",
+"B": "Over 2 months.",
+"C": "1 to 3 days.",
+"D": "Correct."
+},
+"questionBankCategory": "GENERATED",
+"origin": "GENERATED",
+"generationSource": "Written by Claude, patterned on this concept's samplex questions",
+"bookTitle": "Robbins & Cotran Pathologic Basis of Disease",
+"bookEdition": "10e",
+"bookChapter": "Ch. 12 The Heart"
+},
+{
+"id": "GEN-PATHO-CV-008",
+"subject": "PATHO",
+"topic": "Cardiovascular Pathology",
+"lectureLabel": "Cardiovascular Pathology",
+"questionType": "MCQ",
+"stem": "A myocardial infarct at 3 to 7 days shows:",
+"choices": {
+"A": "Wavy fibers only",
+"B": "Granulation tissue filling the area",
+"C": "Dying neutrophils and macrophages removing dead myocytes",
+"D": "Mature collagen scar"
+},
+"correctAnswer": "C",
+"correctAnswerText": "Dying neutrophils and macrophages removing dead myocytes",
+"rationale": "The infarct is softest now and can rupture.",
+"choiceRationales": {
+"A": "Early change.",
+"B": "1 to 2 weeks.",
+"C": "Correct.",
+"D": "Late."
+},
+"questionBankCategory": "GENERATED",
+"origin": "GENERATED",
+"generationSource": "Written by Claude, patterned on this concept's samplex questions",
+"bookTitle": "Robbins & Cotran Pathologic Basis of Disease",
+"bookEdition": "10e",
+"bookChapter": "Ch. 12 The Heart"
+}
+],
+"Myocardial infarction: cardiac markers": [
+{
+"id": "GEN-PATHO-CV-009",
+"subject": "PATHO",
+"topic": "Cardiovascular Pathology",
+"lectureLabel": "Cardiovascular Pathology",
+"questionType": "MCQ",
+"stem": "Which marker remains raised for 7 to 10 days after an infarct?",
+"choices": {
+"A": "CK-MB",
+"B": "Cardiac troponin",
+"C": "Myoglobin",
+"D": "Lactate"
+},
+"correctAnswer": "B",
+"correctAnswerText": "Cardiac troponin",
+"rationale": "Troponin is the most specific marker.",
+"choiceRationales": {
+"A": "Falls in 2 to 3 days.",
+"B": "Correct.",
+"C": "Falls within 24 hours.",
+"D": "Not specific."
+},
+"questionBankCategory": "GENERATED",
+"origin": "GENERATED",
+"generationSource": "Written by Claude, patterned on this concept's samplex questions",
+"bookTitle": "Robbins & Cotran Pathologic Basis of Disease",
+"bookEdition": "10e",
+"bookChapter": "Ch. 12 The Heart"
+}
+],
+"Myocardial infarction complications: rupture, mural thrombus, aneurysm, arrhythmia": [
+{
+"id": "GEN-PATHO-CV-010",
+"subject": "PATHO",
+"topic": "Cardiovascular Pathology",
+"lectureLabel": "Cardiovascular Pathology",
+"questionType": "MCQ",
+"stem": "The most common cause of death in the first hour after an infarct is:",
+"choices": {
+"A": "Rupture of the free wall",
+"B": "Arrhythmia",
+"C": "Mural thrombus",
+"D": "Ventricular aneurysm"
+},
+"correctAnswer": "B",
+"correctAnswerText": "Arrhythmia",
+"rationale": "Ventricular fibrillation is the usual rhythm.",
+"choiceRationales": {
+"A": "3 to 7 days later.",
+"B": "Correct.",
+"C": "Later.",
+"D": "Weeks later."
+},
+"questionBankCategory": "GENERATED",
+"origin": "GENERATED",
+"generationSource": "Written by Claude, patterned on this concept's samplex questions",
+"bookTitle": "Robbins & Cotran Pathologic Basis of Disease",
+"bookEdition": "10e",
+"bookChapter": "Ch. 12 The Heart"
+},
+{
+"id": "GEN-PATHO-CV-011",
+"subject": "PATHO",
+"topic": "Cardiovascular Pathology",
+"lectureLabel": "Cardiovascular Pathology",
+"questionType": "MCQ",
+"stem": "Rupture of the free wall after an infarct leads to:",
+"choices": {
+"A": "Mitral stenosis",
+"B": "Hemopericardium and cardiac tamponade",
+"C": "Aortic dissection",
+"D": "Pulmonary embolism"
+},
+"correctAnswer": "B",
+"correctAnswerText": "Hemopericardium and cardiac tamponade",
+"rationale": "It peaks 3 to 7 days after the infarct.",
+"choiceRationales": {
+"A": "Not related.",
+"B": "Correct.",
+"C": "Not related.",
+"D": "Not related."
+},
+"questionBankCategory": "GENERATED",
+"origin": "GENERATED",
+"generationSource": "Written by Claude, patterned on this concept's samplex questions",
+"bookTitle": "Robbins & Cotran Pathologic Basis of Disease",
+"bookEdition": "10e",
+"bookChapter": "Ch. 12 The Heart"
+}
+],
+"Chronic ischemic heart disease and sudden cardiac death": [
+{
+"id": "GEN-PATHO-CV-012",
+"subject": "PATHO",
+"topic": "Cardiovascular Pathology",
+"lectureLabel": "Cardiovascular Pathology",
+"questionType": "MCQ",
+"stem": "The most common cause of sudden cardiac death is:",
+"choices": {
+"A": "Myocarditis",
+"B": "Pulmonary embolism",
+"C": "A lethal arrhythmia from ischemic heart disease",
+"D": "Aortic dissection"
+},
+"correctAnswer": "C",
+"correctAnswerText": "A lethal arrhythmia from ischemic heart disease",
+"rationale": "Hereditary channelopathies are nonatherosclerotic causes.",
+"choiceRationales": {
+"A": "Less common.",
+"B": "Less common.",
+"C": "Correct.",
+"D": "Less common."
+},
+"questionBankCategory": "GENERATED",
+"origin": "GENERATED",
+"generationSource": "Written by Claude, patterned on this concept's samplex questions",
+"bookTitle": "Robbins & Cotran Pathologic Basis of Disease",
+"bookEdition": "10e",
+"bookChapter": "Ch. 12 The Heart"
+}
+],
+"Heart failure: left vs right sided, hypertrophy": [
+{
+"id": "GEN-PATHO-CV-013",
+"subject": "PATHO",
+"topic": "Cardiovascular Pathology",
+"lectureLabel": "Cardiovascular Pathology",
+"questionType": "MCQ",
+"stem": "Left-sided heart failure causes:",
+"choices": {
+"A": "Raised jugular pressure first",
+"B": "Ascites first",
+"C": "Pulmonary congestion and edema",
+"D": "Hepatomegaly first"
+},
+"correctAnswer": "C",
+"correctAnswerText": "Pulmonary congestion and edema",
+"rationale": "Heart failure cells appear in the lungs.",
+"choiceRationales": {
+"A": "Right-sided failure.",
+"B": "Right-sided failure.",
+"C": "Correct.",
+"D": "Right-sided failure."
+},
+"questionBankCategory": "GENERATED",
+"origin": "GENERATED",
+"generationSource": "Written by Claude, patterned on this concept's samplex questions",
+"bookTitle": "Robbins & Cotran Pathologic Basis of Disease",
+"bookEdition": "10e",
+"bookChapter": "Ch. 12 The Heart"
+},
+{
+"id": "GEN-PATHO-CV-014",
+"subject": "PATHO",
+"topic": "Cardiovascular Pathology",
+"lectureLabel": "Cardiovascular Pathology",
+"questionType": "MCQ",
+"stem": "Pressure overload, as in long-standing hypertension, causes:",
+"choices": {
+"A": "Thinning of the wall",
+"B": "Eccentric dilation",
+"C": "Concentric left ventricular hypertrophy",
+"D": "Right ventricular atrophy"
+},
+"correctAnswer": "C",
+"correctAnswerText": "Concentric left ventricular hypertrophy",
+"rationale": "Sarcomeres are added in parallel.",
+"choiceRationales": {
+"A": "Not the response.",
+"B": "Volume overload.",
+"C": "Correct.",
+"D": "Not the response."
+},
+"questionBankCategory": "GENERATED",
+"origin": "GENERATED",
+"generationSource": "Written by Claude, patterned on this concept's samplex questions",
+"bookTitle": "Robbins & Cotran Pathologic Basis of Disease",
+"bookEdition": "10e",
+"bookChapter": "Ch. 12 The Heart"
+}
+],
+"Hypertensive heart disease and cor pulmonale": [
+{
+"id": "GEN-PATHO-CV-015",
+"subject": "PATHO",
+"topic": "Cardiovascular Pathology",
+"lectureLabel": "Cardiovascular Pathology",
+"questionType": "MCQ",
+"stem": "Cor pulmonale is:",
+"choices": {
+"A": "Pericardial disease",
+"B": "Right ventricular enlargement caused by lung disease or pulmonary hypertension",
+"C": "Left ventricular failure from hypertension",
+"D": "A congenital shunt"
+},
+"correctAnswer": "B",
+"correctAnswerText": "Right ventricular enlargement caused by lung disease or pulmonary hypertension",
+"rationale": "Acute cor pulmonale follows massive pulmonary embolism.",
+"choiceRationales": {
+"A": "Not right.",
+"B": "Correct.",
+"C": "Systemic hypertensive disease.",
+"D": "Not right."
+},
+"questionBankCategory": "GENERATED",
+"origin": "GENERATED",
+"generationSource": "Written by Claude, patterned on this concept's samplex questions",
+"bookTitle": "Robbins & Cotran Pathologic Basis of Disease",
+"bookEdition": "10e",
+"bookChapter": "Ch. 12 The Heart"
+},
+{
+"id": "GEN-PATHO-CV-016",
+"subject": "PATHO",
+"topic": "Cardiovascular Pathology",
+"lectureLabel": "Cardiovascular Pathology",
+"questionType": "MCQ",
+"stem": "Malignant hypertension is marked in arterioles by:",
+"choices": {
+"A": "Hyaline arteriolosclerosis only",
+"B": "Calcific medial sclerosis",
+"C": "Cystic medial degeneration",
+"D": "Hyperplastic arteriolosclerosis (onion-skin change) and fibrinoid necrosis"
+},
+"correctAnswer": "D",
+"correctAnswerText": "Hyperplastic arteriolosclerosis (onion-skin change) and fibrinoid necrosis",
+"rationale": "Blood pressure is usually above 200/120.",
+"choiceRationales": {
+"A": "Benign hypertension.",
+"B": "Mönckeberg.",
+"C": "Marfan.",
+"D": "Correct."
+},
+"questionBankCategory": "GENERATED",
+"origin": "GENERATED",
+"generationSource": "Written by Claude, patterned on this concept's samplex questions",
+"bookTitle": "Robbins & Cotran Pathologic Basis of Disease",
+"bookEdition": "10e",
+"bookChapter": "Ch. 11 Blood Vessels"
+}
+],
+"Congenital heart disease: shunts, cyanosis and Eisenmenger": [
+{
+"id": "GEN-PATHO-CV-017",
+"subject": "PATHO",
+"topic": "Cardiovascular Pathology",
+"lectureLabel": "Cardiovascular Pathology",
+"questionType": "MCQ",
+"stem": "The most common congenital heart defect is:",
+"choices": {
+"A": "Coarctation of the aorta",
+"B": "Tetralogy of Fallot",
+"C": "Atrial septal defect",
+"D": "Ventricular septal defect"
+},
+"correctAnswer": "D",
+"correctAnswerText": "Ventricular septal defect",
+"rationale": "Many small VSDs close on their own.",
+"choiceRationales": {
+"A": "Less common.",
+"B": "Most common cyanotic one.",
+"C": "Common, but less so.",
+"D": "Correct."
+},
+"questionBankCategory": "GENERATED",
+"origin": "GENERATED",
+"generationSource": "Written by Claude, patterned on this concept's samplex questions",
+"bookTitle": "Robbins & Cotran Pathologic Basis of Disease",
+"bookEdition": "10e",
+"bookChapter": "Ch. 12 The Heart"
+},
+{
+"id": "GEN-PATHO-CV-018",
+"subject": "PATHO",
+"topic": "Cardiovascular Pathology",
+"lectureLabel": "Cardiovascular Pathology",
+"questionType": "MCQ",
+"stem": "Eisenmenger syndrome is the result of:",
+"choices": {
+"A": "Aortic coarctation",
+"B": "Valve stenosis",
+"C": "Right-to-left shunt from birth",
+"D": "Pulmonary hypertension reversing a left-to-right shunt"
+},
+"correctAnswer": "D",
+"correctAnswerText": "Pulmonary hypertension reversing a left-to-right shunt",
+"rationale": "Late cyanosis appears.",
+"choiceRationales": {
+"A": "Not related.",
+"B": "Not related.",
+"C": "Not the cause.",
+"D": "Correct."
+},
+"questionBankCategory": "GENERATED",
+"origin": "GENERATED",
+"generationSource": "Written by Claude, patterned on this concept's samplex questions",
+"bookTitle": "Robbins & Cotran Pathologic Basis of Disease",
+"bookEdition": "10e",
+"bookChapter": "Ch. 12 The Heart"
+},
+{
+"id": "GEN-PATHO-CV-019",
+"subject": "PATHO",
+"topic": "Cardiovascular Pathology",
+"lectureLabel": "Cardiovascular Pathology",
+"questionType": "MCQ",
+"stem": "Tetralogy of Fallot includes VSD, overriding aorta, right ventricular hypertrophy and:",
+"choices": {
+"A": "Tricuspid atresia",
+"B": "Pulmonary stenosis",
+"C": "Mitral stenosis",
+"D": "Aortic stenosis"
+},
+"correctAnswer": "B",
+"correctAnswerText": "Pulmonary stenosis",
+"rationale": "The degree of pulmonary stenosis sets the severity.",
+"choiceRationales": {
+"A": "Not included.",
+"B": "Correct.",
+"C": "Not included.",
+"D": "Not included."
+},
+"questionBankCategory": "GENERATED",
+"origin": "GENERATED",
+"generationSource": "Written by Claude, patterned on this concept's samplex questions",
+"bookTitle": "Robbins & Cotran Pathologic Basis of Disease",
+"bookEdition": "10e",
+"bookChapter": "Ch. 12 The Heart"
+}
+],
+"Rheumatic fever and rheumatic heart disease": [
+{
+"id": "GEN-PATHO-CV-020",
+"subject": "PATHO",
+"topic": "Cardiovascular Pathology",
+"lectureLabel": "Cardiovascular Pathology",
+"questionType": "MCQ",
+"stem": "The pathognomonic lesion of acute rheumatic fever is the:",
+"choices": {
+"A": "Granuloma with caseation",
+"B": "Gumma",
+"C": "Aschoff body",
+"D": "Vegetation"
+},
+"correctAnswer": "C",
+"correctAnswerText": "Aschoff body",
+"rationale": "It contains Anitschkow cells and is found in all heart layers.",
+"choiceRationales": {
+"A": "TB.",
+"B": "Syphilis.",
+"C": "Correct.",
+"D": "Seen in endocarditis."
+},
+"questionBankCategory": "GENERATED",
+"origin": "GENERATED",
+"generationSource": "Written by Claude, patterned on this concept's samplex questions",
+"bookTitle": "Robbins & Cotran Pathologic Basis of Disease",
+"bookEdition": "10e",
+"bookChapter": "Ch. 12 The Heart"
+},
+{
+"id": "GEN-PATHO-CV-021",
+"subject": "PATHO",
+"topic": "Cardiovascular Pathology",
+"lectureLabel": "Cardiovascular Pathology",
+"questionType": "MCQ",
+"stem": "Chronic rheumatic heart disease most often affects the:",
+"choices": {
+"A": "Mitral valve, alone or with the aortic valve",
+"B": "Pulmonary valve",
+"C": "Tricuspid valve alone",
+"D": "Aortic valve alone"
+},
+"correctAnswer": "A",
+"correctAnswerText": "Mitral valve, alone or with the aortic valve",
+"rationale": "Fish-mouth stenosis results from fused commissures.",
+"choiceRationales": {
+"A": "Correct.",
+"B": "Rare.",
+"C": "Rare alone.",
+"D": "Less common alone."
+},
+"questionBankCategory": "GENERATED",
+"origin": "GENERATED",
+"generationSource": "Written by Claude, patterned on this concept's samplex questions",
+"bookTitle": "Robbins & Cotran Pathologic Basis of Disease",
+"bookEdition": "10e",
+"bookChapter": "Ch. 12 The Heart"
+}
+],
+"Valve disease: mitral valve prolapse, calcific aortic stenosis, mitral stenosis": [
+{
+"id": "GEN-PATHO-CV-022",
+"subject": "PATHO",
+"topic": "Cardiovascular Pathology",
+"lectureLabel": "Cardiovascular Pathology",
+"questionType": "MCQ",
+"stem": "Myxomatous degeneration of the mitral valve causes:",
+"choices": {
+"A": "Mitral stenosis",
+"B": "Mitral valve prolapse with a midsystolic click",
+"C": "Tricuspid atresia",
+"D": "Aortic stenosis"
+},
+"correctAnswer": "B",
+"correctAnswerText": "Mitral valve prolapse with a midsystolic click",
+"rationale": "The spongiosa layer thickens with mucoid material.",
+"choiceRationales": {
+"A": "Rheumatic.",
+"B": "Correct.",
+"C": "Congenital.",
+"D": "Calcific."
+},
+"questionBankCategory": "GENERATED",
+"origin": "GENERATED",
+"generationSource": "Written by Claude, patterned on this concept's samplex questions",
+"bookTitle": "Robbins & Cotran Pathologic Basis of Disease",
+"bookEdition": "10e",
+"bookChapter": "Ch. 12 The Heart"
+},
+{
+"id": "GEN-PATHO-CV-023",
+"subject": "PATHO",
+"topic": "Cardiovascular Pathology",
+"lectureLabel": "Cardiovascular Pathology",
+"questionType": "MCQ",
+"stem": "Calcific aortic stenosis in the elderly is mainly due to:",
+"choices": {
+"A": "Rheumatic fever",
+"B": "Age-related wear and tear of the valve",
+"C": "Syphilis",
+"D": "Infective endocarditis"
+},
+"correctAnswer": "B",
+"correctAnswerText": "Age-related wear and tear of the valve",
+"rationale": "Bicuspid valves calcify earlier.",
+"choiceRationales": {
+"A": "Causes fused commissures.",
+"B": "Correct.",
+"C": "Affects the aortic root.",
+"D": "Not usual."
+},
+"questionBankCategory": "GENERATED",
+"origin": "GENERATED",
+"generationSource": "Written by Claude, patterned on this concept's samplex questions",
+"bookTitle": "Robbins & Cotran Pathologic Basis of Disease",
+"bookEdition": "10e",
+"bookChapter": "Ch. 12 The Heart"
+}
+],
+"Endocarditis: infective, nonbacterial thrombotic and Libman-Sacks": [
+{
+"id": "GEN-PATHO-CV-024",
+"subject": "PATHO",
+"topic": "Cardiovascular Pathology",
+"lectureLabel": "Cardiovascular Pathology",
+"questionType": "MCQ",
+"stem": "Vegetations of infective endocarditis are:",
+"choices": {
+"A": "Small and beady along closure lines",
+"B": "Calcified nodules",
+"C": "Small and sterile on both surfaces",
+"D": "Large, friable and may destroy the valve"
+},
+"correctAnswer": "D",
+"correctAnswerText": "Large, friable and may destroy the valve",
+"rationale": "They can embolize to brain, kidney and spleen.",
+"choiceRationales": {
+"A": "Rheumatic.",
+"B": "Calcific.",
+"C": "Libman-Sacks.",
+"D": "Correct."
+},
+"questionBankCategory": "GENERATED",
+"origin": "GENERATED",
+"generationSource": "Written by Claude, patterned on this concept's samplex questions",
+"bookTitle": "Robbins & Cotran Pathologic Basis of Disease",
+"bookEdition": "10e",
+"bookChapter": "Ch. 12 The Heart"
+},
+{
+"id": "GEN-PATHO-CV-025",
+"subject": "PATHO",
+"topic": "Cardiovascular Pathology",
+"lectureLabel": "Cardiovascular Pathology",
+"questionType": "MCQ",
+"stem": "The most common cause of acute infective endocarditis in IV drug users is:",
+"choices": {
+"A": "Staphylococcus aureus",
+"B": "Staphylococcus epidermidis",
+"C": "Viridans streptococci",
+"D": "Enterococcus"
+},
+"correctAnswer": "A",
+"correctAnswerText": "Staphylococcus aureus",
+"rationale": "The tricuspid valve is often affected.",
+"choiceRationales": {
+"A": "Correct.",
+"B": "Prosthetic valves.",
+"C": "Subacute disease.",
+"D": "Less common."
+},
+"questionBankCategory": "GENERATED",
+"origin": "GENERATED",
+"generationSource": "Written by Claude, patterned on this concept's samplex questions",
+"bookTitle": "Robbins & Cotran Pathologic Basis of Disease",
+"bookEdition": "10e",
+"bookChapter": "Ch. 12 The Heart"
+}
+],
+"Cardiomyopathies: dilated, hypertrophic, restrictive": [
+{
+"id": "GEN-PATHO-CV-026",
+"subject": "PATHO",
+"topic": "Cardiovascular Pathology",
+"lectureLabel": "Cardiovascular Pathology",
+"questionType": "MCQ",
+"stem": "Hypertrophic cardiomyopathy is characterized by:",
+"choices": {
+"A": "Four-chamber dilation",
+"B": "Asymmetric septal thickening with myofiber disarray",
+"C": "Stiff walls from amyloid",
+"D": "Thin, fatty right ventricle"
+},
+"correctAnswer": "B",
+"correctAnswerText": "Asymmetric septal thickening with myofiber disarray",
+"rationale": "Most cases are due to sarcomere gene mutations.",
+"choiceRationales": {
+"A": "Dilated.",
+"B": "Correct.",
+"C": "Restrictive.",
+"D": "Arrhythmogenic."
+},
+"questionBankCategory": "GENERATED",
+"origin": "GENERATED",
+"generationSource": "Written by Claude, patterned on this concept's samplex questions",
+"bookTitle": "Robbins & Cotran Pathologic Basis of Disease",
+"bookEdition": "10e",
+"bookChapter": "Ch. 12 The Heart"
+},
+{
+"id": "GEN-PATHO-CV-027",
+"subject": "PATHO",
+"topic": "Cardiovascular Pathology",
+"lectureLabel": "Cardiovascular Pathology",
+"questionType": "MCQ",
+"stem": "Cardiac amyloidosis typically causes:",
+"choices": {
+"A": "Restrictive cardiomyopathy",
+"B": "Myocarditis",
+"C": "Dilated cardiomyopathy",
+"D": "Hypertrophic cardiomyopathy"
+},
+"correctAnswer": "A",
+"correctAnswerText": "Restrictive cardiomyopathy",
+"rationale": "The ventricles cannot fill normally.",
+"choiceRationales": {
+"A": "Correct.",
+"B": "Not typical.",
+"C": "Not typical.",
+"D": "Not typical."
+},
+"questionBankCategory": "GENERATED",
+"origin": "GENERATED",
+"generationSource": "Written by Claude, patterned on this concept's samplex questions",
+"bookTitle": "Robbins & Cotran Pathologic Basis of Disease",
+"bookEdition": "10e",
+"bookChapter": "Ch. 12 The Heart"
+}
+],
+"Myocarditis": [
+{
+"id": "GEN-PATHO-CV-028",
+"subject": "PATHO",
+"topic": "Cardiovascular Pathology",
+"lectureLabel": "Cardiovascular Pathology",
+"questionType": "MCQ",
+"stem": "The most common cause of myocarditis is:",
+"choices": {
+"A": "Coxsackie B virus",
+"B": "Streptococcus pyogenes",
+"C": "Diphtheria toxin",
+"D": "Trypanosoma cruzi"
+},
+"correctAnswer": "A",
+"correctAnswerText": "Coxsackie B virus",
+"rationale": "Lymphocytes infiltrate with myocyte damage.",
+"choiceRationales": {
+"A": "Correct.",
+"B": "Rheumatic.",
+"C": "Toxin-mediated.",
+"D": "Chagas disease."
+},
+"questionBankCategory": "GENERATED",
+"origin": "GENERATED",
+"generationSource": "Written by Claude, patterned on this concept's samplex questions",
+"bookTitle": "Robbins & Cotran Pathologic Basis of Disease",
+"bookEdition": "10e",
+"bookChapter": "Ch. 12 The Heart"
+}
+],
+"Cardiac tumors": [
+{
+"id": "GEN-PATHO-CV-029",
+"subject": "PATHO",
+"topic": "Cardiovascular Pathology",
+"lectureLabel": "Cardiovascular Pathology",
+"questionType": "MCQ",
+"stem": "The most common primary tumor of the heart in adults is:",
+"choices": {
+"A": "Lipoma",
+"B": "Myxoma, usually in the left atrium",
+"C": "Angiosarcoma",
+"D": "Rhabdomyoma"
+},
+"correctAnswer": "B",
+"correctAnswerText": "Myxoma, usually in the left atrium",
+"rationale": "It can block the mitral valve like a ball valve.",
+"choiceRationales": {
+"A": "Uncommon.",
+"B": "Correct.",
+"C": "Rare.",
+"D": "Most common in children."
+},
+"questionBankCategory": "GENERATED",
+"origin": "GENERATED",
+"generationSource": "Written by Claude, patterned on this concept's samplex questions",
+"bookTitle": "Robbins & Cotran Pathologic Basis of Disease",
+"bookEdition": "10e",
+"bookChapter": "Ch. 12 The Heart"
+}
+],
+"Vasculitis: Takayasu and Kawasaki": [
+{
+"id": "GEN-PATHO-CV-030",
+"subject": "PATHO",
+"topic": "Cardiovascular Pathology",
+"lectureLabel": "Cardiovascular Pathology",
+"questionType": "MCQ",
+"stem": "Takayasu arteritis affects:",
+"choices": {
+"A": "The aorta and its branches in patients usually under 50",
+"B": "Coronary arteries in children",
+"C": "Small vessels of the skin",
+"D": "Temporal arteries in the elderly"
+},
+"correctAnswer": "A",
+"correctAnswerText": "The aorta and its branches in patients usually under 50",
+"rationale": "Weak upper limb pulses are typical.",
+"choiceRationales": {
+"A": "Correct.",
+"B": "Kawasaki.",
+"C": "Not typical.",
+"D": "Giant cell arteritis."
+},
+"questionBankCategory": "GENERATED",
+"origin": "GENERATED",
+"generationSource": "Written by Claude, patterned on this concept's samplex questions",
+"bookTitle": "Robbins & Cotran Pathologic Basis of Disease",
+"bookEdition": "10e",
+"bookChapter": "Ch. 11 Blood Vessels"
+},
+{
+"id": "GEN-PATHO-CV-031",
+"subject": "PATHO",
+"topic": "Cardiovascular Pathology",
+"lectureLabel": "Cardiovascular Pathology",
+"questionType": "MCQ",
+"stem": "Kawasaki disease is dangerous because it can cause:",
+"choices": {
+"A": "Pulmonary embolism",
+"B": "Aortic dissection",
+"C": "Renal artery stenosis",
+"D": "Coronary artery aneurysms"
+},
+"correctAnswer": "D",
+"correctAnswerText": "Coronary artery aneurysms",
+"rationale": "It affects infants and young children.",
+"choiceRationales": {
+"A": "Not typical.",
+"B": "Not typical.",
+"C": "Not typical.",
+"D": "Correct."
+},
+"questionBankCategory": "GENERATED",
+"origin": "GENERATED",
+"generationSource": "Written by Claude, patterned on this concept's samplex questions",
+"bookTitle": "Robbins & Cotran Pathologic Basis of Disease",
+"bookEdition": "10e",
+"bookChapter": "Ch. 11 Blood Vessels"
+}
+]
+},
+"Pulmonary Pathology": {
+"Lung defenses and atelectasis": [
+{
+"id": "GEN-PATHO-PU-001",
+"subject": "PATHO",
+"topic": "Pulmonary Pathology",
+"lectureLabel": "Pulmonary Pathology",
+"questionType": "MCQ",
+"stem": "Resorption atelectasis is caused by:",
+"choices": {
+"A": "Complete obstruction of an airway, so trapped air is absorbed",
+"B": "Scarring that pulls the lung in",
+"C": "Fluid compressing the lung",
+"D": "Loss of surfactant"
+},
+"correctAnswer": "A",
+"correctAnswerText": "Complete obstruction of an airway, so trapped air is absorbed",
+"rationale": "The mediastinum shifts toward the collapsed lung.",
+"choiceRationales": {
+"A": "Correct.",
+"B": "Contraction atelectasis.",
+"C": "Compression atelectasis.",
+"D": "Neonatal RDS."
+},
+"questionBankCategory": "GENERATED",
+"origin": "GENERATED",
+"generationSource": "Written by Claude, patterned on this concept's samplex questions",
+"bookTitle": "Robbins & Cotran Pathologic Basis of Disease",
+"bookEdition": "10e",
+"bookChapter": "Ch. 15 The Lung"
+},
+{
+"id": "GEN-PATHO-PU-002",
+"subject": "PATHO",
+"topic": "Pulmonary Pathology",
+"lectureLabel": "Pulmonary Pathology",
+"questionType": "MCQ",
+"stem": "Aspiration is more common in the right lung because the right main bronchus is:",
+"choices": {
+"A": "Wider and more vertical",
+"B": "Narrower and more horizontal",
+"C": "Longer",
+"D": "Lined by squamous cells"
+},
+"correctAnswer": "A",
+"correctAnswerText": "Wider and more vertical",
+"rationale": "Foreign material goes down it more easily.",
+"choiceRationales": {
+"A": "Correct.",
+"B": "The opposite.",
+"C": "It is shorter.",
+"D": "Not the reason."
+},
+"questionBankCategory": "GENERATED",
+"origin": "GENERATED",
+"generationSource": "Written by Claude, patterned on this concept's samplex questions",
+"bookTitle": "Robbins & Cotran Pathologic Basis of Disease",
+"bookEdition": "10e",
+"bookChapter": "Ch. 15 The Lung"
+}
+],
+"ARDS and diffuse alveolar damage": [
+{
+"id": "GEN-PATHO-PU-003",
+"subject": "PATHO",
+"topic": "Pulmonary Pathology",
+"lectureLabel": "Pulmonary Pathology",
+"questionType": "MCQ",
+"stem": "The histologic hallmark of the acute phase of diffuse alveolar damage is:",
+"choices": {
+"A": "Honeycomb fibrosis",
+"B": "Granulomas",
+"C": "Alveolar neutrophils filling all spaces",
+"D": "Hyaline membranes lining alveolar walls"
+},
+"correctAnswer": "D",
+"correctAnswerText": "Hyaline membranes lining alveolar walls",
+"rationale": "Membranes are made of fibrin and dead cell debris.",
+"choiceRationales": {
+"A": "Late or chronic.",
+"B": "Not typical.",
+"C": "Bacterial pneumonia.",
+"D": "Correct."
+},
+"questionBankCategory": "GENERATED",
+"origin": "GENERATED",
+"generationSource": "Written by Claude, patterned on this concept's samplex questions",
+"bookTitle": "Robbins & Cotran Pathologic Basis of Disease",
+"bookEdition": "10e",
+"bookChapter": "Ch. 15 The Lung"
+},
+{
+"id": "GEN-PATHO-PU-004",
+"subject": "PATHO",
+"topic": "Pulmonary Pathology",
+"lectureLabel": "Pulmonary Pathology",
+"questionType": "MCQ",
+"stem": "In the organizing phase of ARDS:",
+"choices": {
+"A": "Hyaline membranes first form",
+"B": "Edema is the only change",
+"C": "Type II pneumocytes proliferate and fibroblasts lay down collagen",
+"D": "Neutrophils appear first"
+},
+"correctAnswer": "C",
+"correctAnswerText": "Type II pneumocytes proliferate and fibroblasts lay down collagen",
+"rationale": "Some patients go on to fibrosis.",
+"choiceRationales": {
+"A": "Acute phase.",
+"B": "Early.",
+"C": "Correct.",
+"D": "Early."
+},
+"questionBankCategory": "GENERATED",
+"origin": "GENERATED",
+"generationSource": "Written by Claude, patterned on this concept's samplex questions",
+"bookTitle": "Robbins & Cotran Pathologic Basis of Disease",
+"bookEdition": "10e",
+"bookChapter": "Ch. 15 The Lung"
+}
+],
+"Neonatal respiratory distress syndrome (hyaline membrane disease)": [
+{
+"id": "GEN-PATHO-PU-005",
+"subject": "PATHO",
+"topic": "Pulmonary Pathology",
+"lectureLabel": "Pulmonary Pathology",
+"questionType": "MCQ",
+"stem": "Respiratory distress syndrome in premature infants is caused by:",
+"choices": {
+"A": "Pneumothorax",
+"B": "Infection",
+"C": "Lack of surfactant from immature type II pneumocytes",
+"D": "Aspiration of meconium"
+},
+"correctAnswer": "C",
+"correctAnswerText": "Lack of surfactant from immature type II pneumocytes",
+"rationale": "Maternal diabetes and cesarean delivery raise the risk.",
+"choiceRationales": {
+"A": "Complication, not cause.",
+"B": "Not the main cause.",
+"C": "Correct.",
+"D": "Separate condition."
+},
+"questionBankCategory": "GENERATED",
+"origin": "GENERATED",
+"generationSource": "Written by Claude, patterned on this concept's samplex questions",
+"bookTitle": "Robbins & Cotran Pathologic Basis of Disease",
+"bookEdition": "10e",
+"bookChapter": "Ch. 10 Diseases of Infancy and Childhood"
+}
+],
+"Pulmonary edema, embolism and pulmonary hypertension": [
+{
+"id": "GEN-PATHO-PU-006",
+"subject": "PATHO",
+"topic": "Pulmonary Pathology",
+"lectureLabel": "Pulmonary Pathology",
+"questionType": "MCQ",
+"stem": "Pulmonary hypertension can follow:",
+"choices": {
+"A": "Systemic hypertension alone",
+"B": "Recurrent small pulmonary emboli",
+"C": "Hypothyroidism",
+"D": "Iron deficiency"
+},
+"correctAnswer": "B",
+"correctAnswerText": "Recurrent small pulmonary emboli",
+"rationale": "Chronic hypoxia and left heart disease are other causes.",
+"choiceRationales": {
+"A": "Not a direct cause.",
+"B": "Correct.",
+"C": "Not a cause.",
+"D": "Not a cause."
+},
+"questionBankCategory": "GENERATED",
+"origin": "GENERATED",
+"generationSource": "Written by Claude, patterned on this concept's samplex questions",
+"bookTitle": "Robbins & Cotran Pathologic Basis of Disease",
+"bookEdition": "10e",
+"bookChapter": "Ch. 15 The Lung"
+}
+],
+"Emphysema": [
+{
+"id": "GEN-PATHO-PU-007",
+"subject": "PATHO",
+"topic": "Pulmonary Pathology",
+"lectureLabel": "Pulmonary Pathology",
+"questionType": "MCQ",
+"stem": "Centriacinar emphysema is most typical of:",
+"choices": {
+"A": "Alpha-1 antitrypsin deficiency",
+"B": "Cigarette smoking, mostly in the upper lobes",
+"C": "Old age only",
+"D": "Scarring"
+},
+"correctAnswer": "B",
+"correctAnswerText": "Cigarette smoking, mostly in the upper lobes",
+"rationale": "Respiratory bronchioles are destroyed first.",
+"choiceRationales": {
+"A": "Panacinar, lower lobes.",
+"B": "Correct.",
+"C": "Not the pattern.",
+"D": "Irregular."
+},
+"questionBankCategory": "GENERATED",
+"origin": "GENERATED",
+"generationSource": "Written by Claude, patterned on this concept's samplex questions",
+"bookTitle": "Robbins & Cotran Pathologic Basis of Disease",
+"bookEdition": "10e",
+"bookChapter": "Ch. 15 The Lung"
+},
+{
+"id": "GEN-PATHO-PU-008",
+"subject": "PATHO",
+"topic": "Pulmonary Pathology",
+"lectureLabel": "Pulmonary Pathology",
+"questionType": "MCQ",
+"stem": "Panacinar emphysema of the lower lobes suggests:",
+"choices": {
+"A": "Asthma",
+"B": "Alpha-1 antitrypsin deficiency",
+"C": "Smoking alone",
+"D": "Asbestos exposure"
+},
+"correctAnswer": "B",
+"correctAnswerText": "Alpha-1 antitrypsin deficiency",
+"rationale": "Uncontrolled elastase destroys whole acini.",
+"choiceRationales": {
+"A": "Not emphysema.",
+"B": "Correct.",
+"C": "Centriacinar.",
+"D": "Not emphysema."
+},
+"questionBankCategory": "GENERATED",
+"origin": "GENERATED",
+"generationSource": "Written by Claude, patterned on this concept's samplex questions",
+"bookTitle": "Robbins & Cotran Pathologic Basis of Disease",
+"bookEdition": "10e",
+"bookChapter": "Ch. 15 The Lung"
+}
+],
+"Chronic bronchitis and COPD": [
+{
+"id": "GEN-PATHO-PU-009",
+"subject": "PATHO",
+"topic": "Pulmonary Pathology",
+"lectureLabel": "Pulmonary Pathology",
+"questionType": "MCQ",
+"stem": "Chronic bronchitis is defined clinically as:",
+"choices": {
+"A": "Dyspnea with clear lungs",
+"B": "Cough for 1 week",
+"C": "Productive cough for at least 3 months in each of 2 years in a row",
+"D": "Wheezing triggered by allergens"
+},
+"correctAnswer": "C",
+"correctAnswerText": "Productive cough for at least 3 months in each of 2 years in a row",
+"rationale": "The Reid index rises from mucous gland hypertrophy.",
+"choiceRationales": {
+"A": "Not the definition.",
+"B": "Acute bronchitis.",
+"C": "Correct.",
+"D": "Asthma."
+},
+"questionBankCategory": "GENERATED",
+"origin": "GENERATED",
+"generationSource": "Written by Claude, patterned on this concept's samplex questions",
+"bookTitle": "Robbins & Cotran Pathologic Basis of Disease",
+"bookEdition": "10e",
+"bookChapter": "Ch. 15 The Lung"
+},
+{
+"id": "GEN-PATHO-PU-010",
+"subject": "PATHO",
+"topic": "Pulmonary Pathology",
+"lectureLabel": "Pulmonary Pathology",
+"questionType": "MCQ",
+"stem": "The Reid index measures:",
+"choices": {
+"A": "Alveolar size",
+"B": "Airway smooth muscle mass only",
+"C": "Thickness of the mucous gland layer relative to the bronchial wall",
+"D": "Number of goblet cells in alveoli"
+},
+"correctAnswer": "C",
+"correctAnswerText": "Thickness of the mucous gland layer relative to the bronchial wall",
+"rationale": "It is raised in chronic bronchitis.",
+"choiceRationales": {
+"A": "Not measured.",
+"B": "Not the index.",
+"C": "Correct.",
+"D": "Not measured."
+},
+"questionBankCategory": "GENERATED",
+"origin": "GENERATED",
+"generationSource": "Written by Claude, patterned on this concept's samplex questions",
+"bookTitle": "Robbins & Cotran Pathologic Basis of Disease",
+"bookEdition": "10e",
+"bookChapter": "Ch. 15 The Lung"
+}
+],
+"Asthma: atopic vs non-atopic, airway remodeling, status asthmaticus": [
+{
+"id": "GEN-PATHO-PU-011",
+"subject": "PATHO",
+"topic": "Pulmonary Pathology",
+"lectureLabel": "Pulmonary Pathology",
+"questionType": "MCQ",
+"stem": "Atopic asthma differs from non-atopic asthma by:",
+"choices": {
+"A": "No eosinophils",
+"B": "Onset only in old age",
+"C": "Raised IgE and a Th2 response to environmental allergens",
+"D": "A viral trigger only"
+},
+"correctAnswer": "C",
+"correctAnswerText": "Raised IgE and a Th2 response to environmental allergens",
+"rationale": "Non-atopic asthma is often triggered by viral infections.",
+"choiceRationales": {
+"A": "Eosinophils are typical.",
+"B": "Usually childhood.",
+"C": "Correct.",
+"D": "Non-atopic."
+},
+"questionBankCategory": "GENERATED",
+"origin": "GENERATED",
+"generationSource": "Written by Claude, patterned on this concept's samplex questions",
+"bookTitle": "Robbins & Cotran Pathologic Basis of Disease",
+"bookEdition": "10e",
+"bookChapter": "Ch. 15 The Lung"
+},
+{
+"id": "GEN-PATHO-PU-012",
+"subject": "PATHO",
+"topic": "Pulmonary Pathology",
+"lectureLabel": "Pulmonary Pathology",
+"questionType": "MCQ",
+"stem": "Airway remodeling in long-standing asthma includes:",
+"choices": {
+"A": "Honeycomb cysts",
+"B": "Granulomas",
+"C": "Thickened basement membrane, smooth muscle hypertrophy and goblet cell hyperplasia",
+"D": "Alveolar wall destruction"
+},
+"correctAnswer": "C",
+"correctAnswerText": "Thickened basement membrane, smooth muscle hypertrophy and goblet cell hyperplasia",
+"rationale": "Curschmann spirals and Charcot-Leyden crystals appear in sputum.",
+"choiceRationales": {
+"A": "IPF.",
+"B": "Sarcoidosis.",
+"C": "Correct.",
+"D": "Emphysema."
+},
+"questionBankCategory": "GENERATED",
+"origin": "GENERATED",
+"generationSource": "Written by Claude, patterned on this concept's samplex questions",
+"bookTitle": "Robbins & Cotran Pathologic Basis of Disease",
+"bookEdition": "10e",
+"bookChapter": "Ch. 15 The Lung"
+}
+],
+"Bronchiectasis, cystic fibrosis and ciliary dyskinesia": [
+{
+"id": "GEN-PATHO-PU-013",
+"subject": "PATHO",
+"topic": "Pulmonary Pathology",
+"lectureLabel": "Pulmonary Pathology",
+"questionType": "MCQ",
+"stem": "Bronchiectasis is permanent dilation of bronchi caused by:",
+"choices": {
+"A": "Left heart failure",
+"B": "Chronic infection and obstruction that destroy the wall",
+"C": "Pulmonary embolism",
+"D": "Allergy alone"
+},
+"correctAnswer": "B",
+"correctAnswerText": "Chronic infection and obstruction that destroy the wall",
+"rationale": "Cystic fibrosis and Kartagener syndrome are causes.",
+"choiceRationales": {
+"A": "Not related.",
+"B": "Correct.",
+"C": "Not related.",
+"D": "Not typical."
+},
+"questionBankCategory": "GENERATED",
+"origin": "GENERATED",
+"generationSource": "Written by Claude, patterned on this concept's samplex questions",
+"bookTitle": "Robbins & Cotran Pathologic Basis of Disease",
+"bookEdition": "10e",
+"bookChapter": "Ch. 15 The Lung"
+},
+{
+"id": "GEN-PATHO-PU-014",
+"subject": "PATHO",
+"topic": "Pulmonary Pathology",
+"lectureLabel": "Pulmonary Pathology",
+"questionType": "MCQ",
+"stem": "Kartagener syndrome is the triad of bronchiectasis, sinusitis and:",
+"choices": {
+"A": "Immunodeficiency",
+"B": "Infertility only",
+"C": "Cystic kidneys",
+"D": "Situs inversus"
+},
+"correctAnswer": "D",
+"correctAnswerText": "Situs inversus",
+"rationale": "Dynein arm defects stop cilia from beating.",
+"choiceRationales": {
+"A": "Not part.",
+"B": "Also common, but not the triad.",
+"C": "Not part.",
+"D": "Correct."
+},
+"questionBankCategory": "GENERATED",
+"origin": "GENERATED",
+"generationSource": "Written by Claude, patterned on this concept's samplex questions",
+"bookTitle": "Robbins & Cotran Pathologic Basis of Disease",
+"bookEdition": "10e",
+"bookChapter": "Ch. 15 The Lung"
+}
+],
+"Restrictive and interstitial lung disease: IPF, sarcoidosis, vasculitis": [
+{
+"id": "GEN-PATHO-PU-015",
+"subject": "PATHO",
+"topic": "Pulmonary Pathology",
+"lectureLabel": "Pulmonary Pathology",
+"questionType": "MCQ",
+"stem": "Idiopathic pulmonary fibrosis shows a pattern called:",
+"choices": {
+"A": "Usual interstitial pneumonia with patchy fibrosis and fibroblastic foci",
+"B": "Hyaline membranes",
+"C": "Non-caseating granulomas",
+"D": "Eosinophilic infiltrates"
+},
+"correctAnswer": "A",
+"correctAnswerText": "Usual interstitial pneumonia with patchy fibrosis and fibroblastic foci",
+"rationale": "Honeycombing develops at the lung bases.",
+"choiceRationales": {
+"A": "Correct.",
+"B": "ARDS.",
+"C": "Sarcoidosis.",
+"D": "Eosinophilic pneumonia."
+},
+"questionBankCategory": "GENERATED",
+"origin": "GENERATED",
+"generationSource": "Written by Claude, patterned on this concept's samplex questions",
+"bookTitle": "Robbins & Cotran Pathologic Basis of Disease",
+"bookEdition": "10e",
+"bookChapter": "Ch. 15 The Lung"
+},
+{
+"id": "GEN-PATHO-PU-016",
+"subject": "PATHO",
+"topic": "Pulmonary Pathology",
+"lectureLabel": "Pulmonary Pathology",
+"questionType": "MCQ",
+"stem": "Sarcoidosis is characterized by:",
+"choices": {
+"A": "Vasculitis with necrosis",
+"B": "Asbestos bodies",
+"C": "Caseating granulomas",
+"D": "Non-caseating granulomas, often in hilar nodes, with hypercalcemia"
+},
+"correctAnswer": "D",
+"correctAnswerText": "Non-caseating granulomas, often in hilar nodes, with hypercalcemia",
+"rationale": "Activated macrophages make vitamin D.",
+"choiceRationales": {
+"A": "Granulomatosis with polyangiitis.",
+"B": "Asbestosis.",
+"C": "TB.",
+"D": "Correct."
+},
+"questionBankCategory": "GENERATED",
+"origin": "GENERATED",
+"generationSource": "Written by Claude, patterned on this concept's samplex questions",
+"bookTitle": "Robbins & Cotran Pathologic Basis of Disease",
+"bookEdition": "10e",
+"bookChapter": "Ch. 15 The Lung"
+}
+],
+"Pneumoconioses: asbestos, silica, coal": [
+{
+"id": "GEN-PATHO-PU-017",
+"subject": "PATHO",
+"topic": "Pulmonary Pathology",
+"lectureLabel": "Pulmonary Pathology",
+"questionType": "MCQ",
+"stem": "Ferruginous bodies in lung tissue indicate exposure to:",
+"choices": {
+"A": "Asbestos",
+"B": "Coal dust",
+"C": "Silica",
+"D": "Beryllium"
+},
+"correctAnswer": "A",
+"correctAnswerText": "Asbestos",
+"rationale": "They are iron-coated asbestos fibers.",
+"choiceRationales": {
+"A": "Correct.",
+"B": "Anthracosis.",
+"C": "Silicotic nodules.",
+"D": "Granulomas."
+},
+"questionBankCategory": "GENERATED",
+"origin": "GENERATED",
+"generationSource": "Written by Claude, patterned on this concept's samplex questions",
+"bookTitle": "Robbins & Cotran Pathologic Basis of Disease",
+"bookEdition": "10e",
+"bookChapter": "Ch. 15 The Lung"
+},
+{
+"id": "GEN-PATHO-PU-018",
+"subject": "PATHO",
+"topic": "Pulmonary Pathology",
+"lectureLabel": "Pulmonary Pathology",
+"questionType": "MCQ",
+"stem": "Silicosis is especially associated with a higher risk of:",
+"choices": {
+"A": "Mesothelioma",
+"B": "Bronchiectasis",
+"C": "Tuberculosis",
+"D": "Asthma"
+},
+"correctAnswer": "C",
+"correctAnswerText": "Tuberculosis",
+"rationale": "Silica impairs macrophage killing.",
+"choiceRationales": {
+"A": "Asbestos.",
+"B": "Not linked.",
+"C": "Correct.",
+"D": "Not linked."
+},
+"questionBankCategory": "GENERATED",
+"origin": "GENERATED",
+"generationSource": "Written by Claude, patterned on this concept's samplex questions",
+"bookTitle": "Robbins & Cotran Pathologic Basis of Disease",
+"bookEdition": "10e",
+"bookChapter": "Ch. 15 The Lung"
+}
+],
+"Bacterial pneumonia: lobar vs bronchopneumonia, stages, organisms, complications": [
+{
+"id": "GEN-PATHO-PU-019",
+"subject": "PATHO",
+"topic": "Pulmonary Pathology",
+"lectureLabel": "Pulmonary Pathology",
+"questionType": "MCQ",
+"stem": "Red hepatization in lobar pneumonia shows alveoli filled with:",
+"choices": {
+"A": "Granulation tissue",
+"B": "Clear fluid only",
+"C": "Red cells, neutrophils and fibrin",
+"D": "Fibrin and dying cells only"
+},
+"correctAnswer": "C",
+"correctAnswerText": "Red cells, neutrophils and fibrin",
+"rationale": "The lung looks red and liver-like.",
+"choiceRationales": {
+"A": "Organization.",
+"B": "Congestion.",
+"C": "Correct.",
+"D": "Gray hepatization."
+},
+"questionBankCategory": "GENERATED",
+"origin": "GENERATED",
+"generationSource": "Written by Claude, patterned on this concept's samplex questions",
+"bookTitle": "Robbins & Cotran Pathologic Basis of Disease",
+"bookEdition": "10e",
+"bookChapter": "Ch. 15 The Lung"
+},
+{
+"id": "GEN-PATHO-PU-020",
+"subject": "PATHO",
+"topic": "Pulmonary Pathology",
+"lectureLabel": "Pulmonary Pathology",
+"questionType": "MCQ",
+"stem": "The most common cause of community-acquired bacterial pneumonia is:",
+"choices": {
+"A": "Streptococcus pneumoniae",
+"B": "Pseudomonas aeruginosa",
+"C": "Klebsiella pneumoniae",
+"D": "Staphylococcus aureus"
+},
+"correctAnswer": "A",
+"correctAnswerText": "Streptococcus pneumoniae",
+"rationale": "It often causes lobar consolidation.",
+"choiceRationales": {
+"A": "Correct.",
+"B": "Hospital-acquired.",
+"C": "In alcoholics.",
+"D": "Less common."
+},
+"questionBankCategory": "GENERATED",
+"origin": "GENERATED",
+"generationSource": "Written by Claude, patterned on this concept's samplex questions",
+"bookTitle": "Robbins & Cotran Pathologic Basis of Disease",
+"bookEdition": "10e",
+"bookChapter": "Ch. 15 The Lung"
+},
+{
+"id": "GEN-PATHO-PU-021",
+"subject": "PATHO",
+"topic": "Pulmonary Pathology",
+"lectureLabel": "Pulmonary Pathology",
+"questionType": "MCQ",
+"stem": "Klebsiella pneumonia is classically seen in:",
+"choices": {
+"A": "Alcoholics, with thick, currant-jelly sputum",
+"B": "Patients with cystic fibrosis",
+"C": "Children",
+"D": "Healthy young adults"
+},
+"correctAnswer": "A",
+"correctAnswerText": "Alcoholics, with thick, currant-jelly sputum",
+"rationale": "It causes necrotizing pneumonia.",
+"choiceRationales": {
+"A": "Correct.",
+"B": "Pseudomonas.",
+"C": "Not typical.",
+"D": "Not typical."
+},
+"questionBankCategory": "GENERATED",
+"origin": "GENERATED",
+"generationSource": "Written by Claude, patterned on this concept's samplex questions",
+"bookTitle": "Robbins & Cotran Pathologic Basis of Disease",
+"bookEdition": "10e",
+"bookChapter": "Ch. 15 The Lung"
+}
+],
+"Atypical (viral) interstitial pneumonia": [
+{
+"id": "GEN-PATHO-PU-022",
+"subject": "PATHO",
+"topic": "Pulmonary Pathology",
+"lectureLabel": "Pulmonary Pathology",
+"questionType": "MCQ",
+"stem": "Viral (atypical) pneumonia mainly causes:",
+"choices": {
+"A": "Interstitial inflammation with lymphocytes in widened septa",
+"B": "Granulomas",
+"C": "Alveolar neutrophil exudate",
+"D": "Abscesses"
+},
+"correctAnswer": "A",
+"correctAnswerText": "Interstitial inflammation with lymphocytes in widened septa",
+"rationale": "Hyaline membranes may form in severe cases.",
+"choiceRationales": {
+"A": "Correct.",
+"B": "TB or fungi.",
+"C": "Bacterial.",
+"D": "Bacterial."
+},
+"questionBankCategory": "GENERATED",
+"origin": "GENERATED",
+"generationSource": "Written by Claude, patterned on this concept's samplex questions",
+"bookTitle": "Robbins & Cotran Pathologic Basis of Disease",
+"bookEdition": "10e",
+"bookChapter": "Ch. 15 The Lung"
+},
+{
+"id": "GEN-PATHO-PU-023",
+"subject": "PATHO",
+"topic": "Pulmonary Pathology",
+"lectureLabel": "Pulmonary Pathology",
+"questionType": "MCQ",
+"stem": "The most common cause of atypical pneumonia in young adults is:",
+"choices": {
+"A": "Pseudomonas",
+"B": "Streptococcus pneumoniae",
+"C": "Mycoplasma pneumoniae",
+"D": "Legionella"
+},
+"correctAnswer": "C",
+"correctAnswerText": "Mycoplasma pneumoniae",
+"rationale": "Cold agglutinins may be present.",
+"choiceRationales": {
+"A": "Hospital-acquired.",
+"B": "Typical pneumonia.",
+"C": "Correct.",
+"D": "Less common."
+},
+"questionBankCategory": "GENERATED",
+"origin": "GENERATED",
+"generationSource": "Written by Claude, patterned on this concept's samplex questions",
+"bookTitle": "Robbins & Cotran Pathologic Basis of Disease",
+"bookEdition": "10e",
+"bookChapter": "Ch. 15 The Lung"
+}
+],
+"Hospital-acquired and aspiration pneumonia": [
+{
+"id": "GEN-PATHO-PU-024",
+"subject": "PATHO",
+"topic": "Pulmonary Pathology",
+"lectureLabel": "Pulmonary Pathology",
+"questionType": "MCQ",
+"stem": "Ventilator-associated pneumonia is often caused by:",
+"choices": {
+"A": "Influenza",
+"B": "Pneumocystis",
+"C": "Mycoplasma",
+"D": "Pseudomonas aeruginosa and other gram-negative rods"
+},
+"correctAnswer": "D",
+"correctAnswerText": "Pseudomonas aeruginosa and other gram-negative rods",
+"rationale": "Hospital organisms are often drug resistant.",
+"choiceRationales": {
+"A": "Community.",
+"B": "HIV.",
+"C": "Community.",
+"D": "Correct."
+},
+"questionBankCategory": "GENERATED",
+"origin": "GENERATED",
+"generationSource": "Written by Claude, patterned on this concept's samplex questions",
+"bookTitle": "Robbins & Cotran Pathologic Basis of Disease",
+"bookEdition": "10e",
+"bookChapter": "Ch. 15 The Lung"
+}
+],
+"Pulmonary tuberculosis": [
+{
+"id": "GEN-PATHO-PU-025",
+"subject": "PATHO",
+"topic": "Pulmonary Pathology",
+"lectureLabel": "Pulmonary Pathology",
+"questionType": "MCQ",
+"stem": "Miliary tuberculosis results from:",
+"choices": {
+"A": "Cavitation alone",
+"B": "Primary Ghon focus only",
+"C": "Aspiration of bacilli",
+"D": "Spread of bacilli through the bloodstream"
+},
+"correctAnswer": "D",
+"correctAnswerText": "Spread of bacilli through the bloodstream",
+"rationale": "Many tiny yellow-white nodules form in many organs.",
+"choiceRationales": {
+"A": "Local.",
+"B": "Not spread.",
+"C": "Not the route.",
+"D": "Correct."
+},
+"questionBankCategory": "GENERATED",
+"origin": "GENERATED",
+"generationSource": "Written by Claude, patterned on this concept's samplex questions",
+"bookTitle": "Robbins & Cotran Pathologic Basis of Disease",
+"bookEdition": "10e",
+"bookChapter": "Ch. 15 The Lung"
+}
+],
+"Lung infections in HIV": [
+{
+"id": "GEN-PATHO-PU-026",
+"subject": "PATHO",
+"topic": "Pulmonary Pathology",
+"lectureLabel": "Pulmonary Pathology",
+"questionType": "MCQ",
+"stem": "Bacterial pneumonia in HIV infection can occur:",
+"choices": {
+"A": "At any CD4 count",
+"B": "Only after treatment",
+"C": "Never",
+"D": "Only below 50 CD4"
+},
+"correctAnswer": "A",
+"correctAnswerText": "At any CD4 count",
+"rationale": "Pneumocystis appears below 200 and fungal infections lower still.",
+"choiceRationales": {
+"A": "Correct.",
+"B": "Not true.",
+"C": "Common.",
+"D": "Not true."
+},
+"questionBankCategory": "GENERATED",
+"origin": "GENERATED",
+"generationSource": "Written by Claude, patterned on this concept's samplex questions",
+"bookTitle": "Robbins & Cotran Pathologic Basis of Disease",
+"bookEdition": "10e",
+"bookChapter": "Ch. 15 The Lung"
+}
+],
+"Lung carcinoma: histologic types, smoking and driver mutations": [
+{
+"id": "GEN-PATHO-PU-027",
+"subject": "PATHO",
+"topic": "Pulmonary Pathology",
+"lectureLabel": "Pulmonary Pathology",
+"questionType": "MCQ",
+"stem": "The lung cancer most strongly linked to smoking and to SIADH is:",
+"choices": {
+"A": "Carcinoid tumor",
+"B": "Large cell carcinoma",
+"C": "Adenocarcinoma",
+"D": "Small cell carcinoma"
+},
+"correctAnswer": "D",
+"correctAnswerText": "Small cell carcinoma",
+"rationale": "It is central and spreads early.",
+"choiceRationales": {
+"A": "Not smoking-related.",
+"B": "Less linked.",
+"C": "Most common in non-smokers.",
+"D": "Correct."
+},
+"questionBankCategory": "GENERATED",
+"origin": "GENERATED",
+"generationSource": "Written by Claude, patterned on this concept's samplex questions",
+"bookTitle": "Robbins & Cotran Pathologic Basis of Disease",
+"bookEdition": "10e",
+"bookChapter": "Ch. 15 The Lung"
+},
+{
+"id": "GEN-PATHO-PU-028",
+"subject": "PATHO",
+"topic": "Pulmonary Pathology",
+"lectureLabel": "Pulmonary Pathology",
+"questionType": "MCQ",
+"stem": "Adenocarcinoma in a non-smoker woman often carries:",
+"choices": {
+"A": "3p deletion",
+"B": "KRAS mutation",
+"C": "An EGFR mutation",
+"D": "MYC amplification"
+},
+"correctAnswer": "C",
+"correctAnswerText": "An EGFR mutation",
+"rationale": "EGFR inhibitors can treat it.",
+"choiceRationales": {
+"A": "Squamous carcinoma.",
+"B": "Smokers.",
+"C": "Correct.",
+"D": "Small cell."
+},
+"questionBankCategory": "GENERATED",
+"origin": "GENERATED",
+"generationSource": "Written by Claude, patterned on this concept's samplex questions",
+"bookTitle": "Robbins & Cotran Pathologic Basis of Disease",
+"bookEdition": "10e",
+"bookChapter": "Ch. 15 The Lung"
+},
+{
+"id": "GEN-PATHO-PU-029",
+"subject": "PATHO",
+"topic": "Pulmonary Pathology",
+"lectureLabel": "Pulmonary Pathology",
+"questionType": "MCQ",
+"stem": "Squamous cell lung carcinoma typically:",
+"choices": {
+"A": "Has neuroendocrine granules",
+"B": "Arises peripherally with lepidic growth",
+"C": "Arises centrally from hilar bronchi and can cavitate",
+"D": "Is linked to EGFR mutation"
+},
+"correctAnswer": "C",
+"correctAnswerText": "Arises centrally from hilar bronchi and can cavitate",
+"rationale": "It can cause hypercalcemia via PTHrP.",
+"choiceRationales": {
+"A": "Small cell.",
+"B": "Adenocarcinoma.",
+"C": "Correct.",
+"D": "Adenocarcinoma."
+},
+"questionBankCategory": "GENERATED",
+"origin": "GENERATED",
+"generationSource": "Written by Claude, patterned on this concept's samplex questions",
+"bookTitle": "Robbins & Cotran Pathologic Basis of Disease",
+"bookEdition": "10e",
+"bookChapter": "Ch. 15 The Lung"
+}
+],
+"Lung cancer: presentation, spread, paraneoplastic syndromes and staging": [
+{
+"id": "GEN-PATHO-PU-030",
+"subject": "PATHO",
+"topic": "Pulmonary Pathology",
+"lectureLabel": "Pulmonary Pathology",
+"questionType": "MCQ",
+"stem": "Superior vena cava syndrome from lung cancer causes:",
+"choices": {
+"A": "Hypercalcemia",
+"B": "Facial and arm swelling with dilated veins",
+"C": "Ptosis and miosis",
+"D": "Clubbing only"
+},
+"correctAnswer": "B",
+"correctAnswerText": "Facial and arm swelling with dilated veins",
+"rationale": "Central tumors compress the SVC.",
+"choiceRationales": {
+"A": "Paraneoplastic.",
+"B": "Correct.",
+"C": "Horner syndrome.",
+"D": "Not the syndrome."
+},
+"questionBankCategory": "GENERATED",
+"origin": "GENERATED",
+"generationSource": "Written by Claude, patterned on this concept's samplex questions",
+"bookTitle": "Robbins & Cotran Pathologic Basis of Disease",
+"bookEdition": "10e",
+"bookChapter": "Ch. 15 The Lung"
+}
+],
+"Benign lung tumors and nodules: hamartoma, granuloma, LAM": [
+{
+"id": "GEN-PATHO-PU-031",
+"subject": "PATHO",
+"topic": "Pulmonary Pathology",
+"lectureLabel": "Pulmonary Pathology",
+"questionType": "MCQ",
+"stem": "A pulmonary hamartoma is typically:",
+"choices": {
+"A": "A benign coin lesion made of cartilage and fat",
+"B": "A caseating granuloma",
+"C": "A malignant tumor",
+"D": "A metastasis"
+},
+"correctAnswer": "A",
+"correctAnswerText": "A benign coin lesion made of cartilage and fat",
+"rationale": "It may show popcorn calcification.",
+"choiceRationales": {
+"A": "Correct.",
+"B": "Infection.",
+"C": "Benign.",
+"D": "Not typical."
+},
+"questionBankCategory": "GENERATED",
+"origin": "GENERATED",
+"generationSource": "Written by Claude, patterned on this concept's samplex questions",
+"bookTitle": "Robbins & Cotran Pathologic Basis of Disease",
+"bookEdition": "10e",
+"bookChapter": "Ch. 15 The Lung"
+}
+],
+"Pleura: effusions, pneumothorax and mesothelioma": [
+{
+"id": "GEN-PATHO-PU-032",
+"subject": "PATHO",
+"topic": "Pulmonary Pathology",
+"lectureLabel": "Pulmonary Pathology",
+"questionType": "MCQ",
+"stem": "Malignant mesothelioma is most strongly linked to:",
+"choices": {
+"A": "Coal",
+"B": "Smoking alone",
+"C": "Silica",
+"D": "Asbestos exposure"
+},
+"correctAnswer": "D",
+"correctAnswerText": "Asbestos exposure",
+"rationale": "It encases the lung in a thick rind.",
+"choiceRationales": {
+"A": "Not linked.",
+"B": "Not the main cause.",
+"C": "Not linked.",
+"D": "Correct."
+},
+"questionBankCategory": "GENERATED",
+"origin": "GENERATED",
+"generationSource": "Written by Claude, patterned on this concept's samplex questions",
+"bookTitle": "Robbins & Cotran Pathologic Basis of Disease",
+"bookEdition": "10e",
+"bookChapter": "Ch. 15 The Lung"
+},
+{
+"id": "GEN-PATHO-PU-033",
+"subject": "PATHO",
+"topic": "Pulmonary Pathology",
+"lectureLabel": "Pulmonary Pathology",
+"questionType": "MCQ",
+"stem": "A pleural effusion is an exudate when it has:",
+"choices": {
+"A": "High protein and LDH relative to serum",
+"B": "No cells",
+"C": "Low specific gravity",
+"D": "Low protein"
+},
+"correctAnswer": "A",
+"correctAnswerText": "High protein and LDH relative to serum",
+"rationale": "Infection and cancer cause exudates.",
+"choiceRationales": {
+"A": "Correct.",
+"B": "Transudate.",
+"C": "Transudate.",
+"D": "Transudate."
+},
+"questionBankCategory": "GENERATED",
+"origin": "GENERATED",
+"generationSource": "Written by Claude, patterned on this concept's samplex questions",
+"bookTitle": "Robbins & Cotran Pathologic Basis of Disease",
+"bookEdition": "10e",
+"bookChapter": "Ch. 15 The Lung"
+}
+]
+},
+"Head and Neck": {
+"Oral infections and ulcers: herpes, candidiasis, aphthous ulcer": [
+{
+"id": "GEN-PATHO-HN-001",
+"subject": "PATHO",
+"topic": "Head and Neck",
+"lectureLabel": "Head and Neck",
+"questionType": "MCQ",
+"stem": "A white oral plaque that scrapes off easily, leaving a red base, is most likely:",
+"choices": {
+"A": "Hairy leukoplakia",
+"B": "Lichen planus",
+"C": "Leukoplakia",
+"D": "Oral candidiasis (thrush)"
+},
+"correctAnswer": "D",
+"correctAnswerText": "Oral candidiasis (thrush)",
+"rationale": "It is common in infants, diabetics and immunocompromised people.",
+"choiceRationales": {
+"A": "Does not scrape off.",
+"B": "Does not scrape off.",
+"C": "Does not scrape off.",
+"D": "Correct."
+},
+"questionBankCategory": "GENERATED",
+"origin": "GENERATED",
+"generationSource": "Written by Claude, patterned on this concept's samplex questions",
+"bookTitle": "Robbins & Cotran Pathologic Basis of Disease",
+"bookEdition": "10e",
+"bookChapter": "Ch. 16 Head and Neck"
+},
+{
+"id": "GEN-PATHO-HN-002",
+"subject": "PATHO",
+"topic": "Head and Neck",
+"lectureLabel": "Head and Neck",
+"questionType": "MCQ",
+"stem": "Most oral herpetic lesions are caused by:",
+"choices": {
+"A": "Varicella-zoster virus",
+"B": "Coxsackievirus",
+"C": "HSV-2",
+"D": "HSV-1"
+},
+"correctAnswer": "D",
+"correctAnswerText": "HSV-1",
+"rationale": "The virus stays latent in the trigeminal ganglion.",
+"choiceRationales": {
+"A": "Shingles.",
+"B": "Herpangina.",
+"C": "Mostly genital.",
+"D": "Correct."
+},
+"questionBankCategory": "GENERATED",
+"origin": "GENERATED",
+"generationSource": "Written by Claude, patterned on this concept's samplex questions",
+"bookTitle": "Robbins & Cotran Pathologic Basis of Disease",
+"bookEdition": "10e",
+"bookChapter": "Ch. 16 Head and Neck"
+}
+],
+"Leukoplakia, erythroplakia and hairy leukoplakia": [
+{
+"id": "GEN-PATHO-HN-003",
+"subject": "PATHO",
+"topic": "Head and Neck",
+"lectureLabel": "Head and Neck",
+"questionType": "MCQ",
+"stem": "Compared with leukoplakia, erythroplakia:",
+"choices": {
+"A": "Is always benign",
+"B": "Is caused by Candida",
+"C": "Is much more likely to show dysplasia or carcinoma",
+"D": "Scrapes off easily"
+},
+"correctAnswer": "C",
+"correctAnswerText": "Is much more likely to show dysplasia or carcinoma",
+"rationale": "Red lesions are more worrying than white ones.",
+"choiceRationales": {
+"A": "Not benign.",
+"B": "Not the cause.",
+"C": "Correct.",
+"D": "Does not scrape off."
+},
+"questionBankCategory": "GENERATED",
+"origin": "GENERATED",
+"generationSource": "Written by Claude, patterned on this concept's samplex questions",
+"bookTitle": "Robbins & Cotran Pathologic Basis of Disease",
+"bookEdition": "10e",
+"bookChapter": "Ch. 16 Head and Neck"
+},
+{
+"id": "GEN-PATHO-HN-004",
+"subject": "PATHO",
+"topic": "Head and Neck",
+"lectureLabel": "Head and Neck",
+"questionType": "MCQ",
+"stem": "Hairy leukoplakia on the side of the tongue is caused by:",
+"choices": {
+"A": "HPV",
+"B": "Epstein-Barr virus in immunocompromised people",
+"C": "Candida",
+"D": "Tobacco"
+},
+"correctAnswer": "B",
+"correctAnswerText": "Epstein-Barr virus in immunocompromised people",
+"rationale": "It is not premalignant.",
+"choiceRationales": {
+"A": "Not the cause.",
+"B": "Correct.",
+"C": "May coexist.",
+"D": "Not the cause."
+},
+"questionBankCategory": "GENERATED",
+"origin": "GENERATED",
+"generationSource": "Written by Claude, patterned on this concept's samplex questions",
+"bookTitle": "Robbins & Cotran Pathologic Basis of Disease",
+"bookEdition": "10e",
+"bookChapter": "Ch. 16 Head and Neck"
+}
+],
+"Reactive oral lesions: irritation fibroma, pyogenic granuloma, gingival overgrowth": [
+{
+"id": "GEN-PATHO-HN-005",
+"subject": "PATHO",
+"topic": "Head and Neck",
+"lectureLabel": "Head and Neck",
+"questionType": "MCQ",
+"stem": "A red, fast-growing, ulcerated gum nodule in a pregnant woman is most likely:",
+"choices": {
+"A": "Peripheral giant cell granuloma",
+"B": "Squamous cell carcinoma",
+"C": "Irritation fibroma",
+"D": "Pyogenic granuloma"
+},
+"correctAnswer": "D",
+"correctAnswerText": "Pyogenic granuloma",
+"rationale": "It is a lobular capillary proliferation that often regresses after delivery.",
+"choiceRationales": {
+"A": "Different lesion.",
+"B": "Unlikely.",
+"C": "Firm and pale.",
+"D": "Correct."
+},
+"questionBankCategory": "GENERATED",
+"origin": "GENERATED",
+"generationSource": "Written by Claude, patterned on this concept's samplex questions",
+"bookTitle": "Robbins & Cotran Pathologic Basis of Disease",
+"bookEdition": "10e",
+"bookChapter": "Ch. 16 Head and Neck"
+},
+{
+"id": "GEN-PATHO-HN-006",
+"subject": "PATHO",
+"topic": "Head and Neck",
+"lectureLabel": "Head and Neck",
+"questionType": "MCQ",
+"stem": "Gingival overgrowth is a known side effect of:",
+"choices": {
+"A": "Phenytoin",
+"B": "Aspirin",
+"C": "Metformin",
+"D": "Penicillin"
+},
+"correctAnswer": "A",
+"correctAnswerText": "Phenytoin",
+"rationale": "Cyclosporine and calcium channel blockers can also cause it.",
+"choiceRationales": {
+"A": "Correct.",
+"B": "Not typical.",
+"C": "Not typical.",
+"D": "Not typical."
+},
+"questionBankCategory": "GENERATED",
+"origin": "GENERATED",
+"generationSource": "Written by Claude, patterned on this concept's samplex questions",
+"bookTitle": "Robbins & Cotran Pathologic Basis of Disease",
+"bookEdition": "10e",
+"bookChapter": "Ch. 16 Head and Neck"
+}
+],
+"Teeth: caries, periodontitis and periapical cyst": [
+{
+"id": "GEN-PATHO-HN-007",
+"subject": "PATHO",
+"topic": "Head and Neck",
+"lectureLabel": "Head and Neck",
+"questionType": "MCQ",
+"stem": "Pain from dental caries begins when decay reaches the:",
+"choices": {
+"A": "Pulp",
+"B": "Crown surface",
+"C": "Outer dentin only",
+"D": "Enamel"
+},
+"correctAnswer": "A",
+"correctAnswerText": "Pulp",
+"rationale": "Pulpitis can lead to a periapical abscess or cyst.",
+"choiceRationales": {
+"A": "Correct.",
+"B": "Painless.",
+"C": "Usually painless.",
+"D": "Painless."
+},
+"questionBankCategory": "GENERATED",
+"origin": "GENERATED",
+"generationSource": "Written by Claude, patterned on this concept's samplex questions",
+"bookTitle": "Robbins & Cotran Pathologic Basis of Disease",
+"bookEdition": "10e",
+"bookChapter": "Ch. 16 Head and Neck"
+}
+],
+"Odontogenic cysts and tumors: dentigerous cyst, keratocyst, ameloblastoma, odontoma": [
+{
+"id": "GEN-PATHO-HN-008",
+"subject": "PATHO",
+"topic": "Head and Neck",
+"lectureLabel": "Head and Neck",
+"questionType": "MCQ",
+"stem": "A dentigerous cyst forms around:",
+"choices": {
+"A": "The crown of an unerupted tooth, often a wisdom tooth",
+"B": "The root of an erupted tooth only",
+"C": "The salivary duct",
+"D": "The apex of a dead tooth"
+},
+"correctAnswer": "A",
+"correctAnswerText": "The crown of an unerupted tooth, often a wisdom tooth",
+"rationale": "It is lined by thin squamous epithelium.",
+"choiceRationales": {
+"A": "Correct.",
+"B": "Not typical.",
+"C": "Not dental.",
+"D": "Periapical cyst."
+},
+"questionBankCategory": "GENERATED",
+"origin": "GENERATED",
+"generationSource": "Written by Claude, patterned on this concept's samplex questions",
+"bookTitle": "Robbins & Cotran Pathologic Basis of Disease",
+"bookEdition": "10e",
+"bookChapter": "Ch. 16 Head and Neck"
+},
+{
+"id": "GEN-PATHO-HN-009",
+"subject": "PATHO",
+"topic": "Head and Neck",
+"lectureLabel": "Head and Neck",
+"questionType": "MCQ",
+"stem": "Ameloblastoma is characterized histologically by:",
+"choices": {
+"A": "Psammoma bodies",
+"B": "Mucin-filled cells",
+"C": "Keratin pearls",
+"D": "Peripheral palisading columnar cells around stellate reticulum"
+},
+"correctAnswer": "D",
+"correctAnswerText": "Peripheral palisading columnar cells around stellate reticulum",
+"rationale": "It is locally aggressive and often recurs.",
+"choiceRationales": {
+"A": "Papillary tumors.",
+"B": "Mucoepidermoid.",
+"C": "Squamous carcinoma.",
+"D": "Correct."
+},
+"questionBankCategory": "GENERATED",
+"origin": "GENERATED",
+"generationSource": "Written by Claude, patterned on this concept's samplex questions",
+"bookTitle": "Robbins & Cotran Pathologic Basis of Disease",
+"bookEdition": "10e",
+"bookChapter": "Ch. 16 Head and Neck"
+},
+{
+"id": "GEN-PATHO-HN-010",
+"subject": "PATHO",
+"topic": "Head and Neck",
+"lectureLabel": "Head and Neck",
+"questionType": "MCQ",
+"stem": "The odontogenic keratocyst is important because it:",
+"choices": {
+"A": "Is aggressive and recurs, and multiple cysts suggest Gorlin syndrome",
+"B": "Never recurs",
+"C": "Is an inflammatory cyst",
+"D": "Is always malignant"
+},
+"correctAnswer": "A",
+"correctAnswerText": "Is aggressive and recurs, and multiple cysts suggest Gorlin syndrome",
+"rationale": "It shows a palisaded basal layer and parakeratin.",
+"choiceRationales": {
+"A": "Correct.",
+"B": "It recurs often.",
+"C": "Developmental.",
+"D": "Not malignant."
+},
+"questionBankCategory": "GENERATED",
+"origin": "GENERATED",
+"generationSource": "Written by Claude, patterned on this concept's samplex questions",
+"bookTitle": "Robbins & Cotran Pathologic Basis of Disease",
+"bookEdition": "10e",
+"bookChapter": "Ch. 16 Head and Neck"
+}
+],
+"Head and neck squamous carcinoma: HPV-related vs smoking-related": [
+{
+"id": "GEN-PATHO-HN-011",
+"subject": "PATHO",
+"topic": "Head and Neck",
+"lectureLabel": "Head and Neck",
+"questionType": "MCQ",
+"stem": "HPV-associated oropharyngeal squamous carcinoma is usually:",
+"choices": {
+"A": "Non-keratinizing with strong p16 staining and a better prognosis",
+"B": "Negative for p16",
+"C": "Found mainly in the anterior tongue",
+"D": "Keratinizing and linked to heavy smoking"
+},
+"correctAnswer": "A",
+"correctAnswerText": "Non-keratinizing with strong p16 staining and a better prognosis",
+"rationale": "It often presents with a small primary and large neck nodes.",
+"choiceRationales": {
+"A": "Correct.",
+"B": "p16 is positive.",
+"C": "Not usual.",
+"D": "Smoking-related."
+},
+"questionBankCategory": "GENERATED",
+"origin": "GENERATED",
+"generationSource": "Written by Claude, patterned on this concept's samplex questions",
+"bookTitle": "Robbins & Cotran Pathologic Basis of Disease",
+"bookEdition": "10e",
+"bookChapter": "Ch. 16 Head and Neck"
+}
+],
+"Nasopharyngeal carcinoma and EBV": [
+{
+"id": "GEN-PATHO-HN-012",
+"subject": "PATHO",
+"topic": "Head and Neck",
+"lectureLabel": "Head and Neck",
+"questionType": "MCQ",
+"stem": "Undifferentiated nasopharyngeal carcinoma is:",
+"choices": {
+"A": "Linked to EBV and very sensitive to radiation",
+"B": "Linked to HPV",
+"C": "Common only in the elderly",
+"D": "Resistant to radiation"
+},
+"correctAnswer": "A",
+"correctAnswerText": "Linked to EBV and very sensitive to radiation",
+"rationale": "It is common in southern China and Southeast Asia.",
+"choiceRationales": {
+"A": "Correct.",
+"B": "Not typical.",
+"C": "Also in young people.",
+"D": "It is radiosensitive."
+},
+"questionBankCategory": "GENERATED",
+"origin": "GENERATED",
+"generationSource": "Written by Claude, patterned on this concept's samplex questions",
+"bookTitle": "Robbins & Cotran Pathologic Basis of Disease",
+"bookEdition": "10e",
+"bookChapter": "Ch. 16 Head and Neck"
+}
+],
+"Nose and sinuses: polyps, papillomas, angiofibroma, olfactory neuroblastoma": [
+{
+"id": "GEN-PATHO-HN-013",
+"subject": "PATHO",
+"topic": "Head and Neck",
+"lectureLabel": "Head and Neck",
+"questionType": "MCQ",
+"stem": "Juvenile nasopharyngeal angiofibroma is seen almost only in:",
+"choices": {
+"A": "Adolescent males",
+"B": "Elderly women",
+"C": "Pregnant women",
+"D": "Infants"
+},
+"correctAnswer": "A",
+"correctAnswerText": "Adolescent males",
+"rationale": "It bleeds heavily and is androgen-dependent.",
+"choiceRationales": {
+"A": "Correct.",
+"B": "Not typical.",
+"C": "Not typical.",
+"D": "Not typical."
+},
+"questionBankCategory": "GENERATED",
+"origin": "GENERATED",
+"generationSource": "Written by Claude, patterned on this concept's samplex questions",
+"bookTitle": "Robbins & Cotran Pathologic Basis of Disease",
+"bookEdition": "10e",
+"bookChapter": "Ch. 16 Head and Neck"
+},
+{
+"id": "GEN-PATHO-HN-014",
+"subject": "PATHO",
+"topic": "Head and Neck",
+"lectureLabel": "Head and Neck",
+"questionType": "MCQ",
+"stem": "Inverted sinonasal papilloma grows:",
+"choices": {
+"A": "Inward into the underlying stroma and can recur or become malignant",
+"B": "Only in children",
+"C": "Outward like a wart only",
+"D": "Without epithelium"
+},
+"correctAnswer": "A",
+"correctAnswerText": "Inward into the underlying stroma and can recur or become malignant",
+"rationale": "Some carry EGFR mutations.",
+"choiceRationales": {
+"A": "Correct.",
+"B": "Adults.",
+"C": "Exophytic papilloma.",
+"D": "Not true."
+},
+"questionBankCategory": "GENERATED",
+"origin": "GENERATED",
+"generationSource": "Written by Claude, patterned on this concept's samplex questions",
+"bookTitle": "Robbins & Cotran Pathologic Basis of Disease",
+"bookEdition": "10e",
+"bookChapter": "Ch. 16 Head and Neck"
+},
+{
+"id": "GEN-PATHO-HN-015",
+"subject": "PATHO",
+"topic": "Head and Neck",
+"lectureLabel": "Head and Neck",
+"questionType": "MCQ",
+"stem": "A small round blue cell tumor in the upper nasal cavity positive for chromogranin is:",
+"choices": {
+"A": "Pleomorphic adenoma",
+"B": "Angiofibroma",
+"C": "Inverted papilloma",
+"D": "Olfactory neuroblastoma"
+},
+"correctAnswer": "D",
+"correctAnswerText": "Olfactory neuroblastoma",
+"rationale": "It arises from neuroendocrine cells of the olfactory mucosa.",
+"choiceRationales": {
+"A": "Salivary.",
+"B": "Vascular.",
+"C": "Squamous.",
+"D": "Correct."
+},
+"questionBankCategory": "GENERATED",
+"origin": "GENERATED",
+"generationSource": "Written by Claude, patterned on this concept's samplex questions",
+"bookTitle": "Robbins & Cotran Pathologic Basis of Disease",
+"bookEdition": "10e",
+"bookChapter": "Ch. 16 Head and Neck"
+}
+],
+"Larynx and pharynx: vocal cord lesions, croup, diphtheria, pharyngitis": [
+{
+"id": "GEN-PATHO-HN-016",
+"subject": "PATHO",
+"topic": "Head and Neck",
+"lectureLabel": "Head and Neck",
+"questionType": "MCQ",
+"stem": "A vocal cord nodule in a singer is:",
+"choices": {
+"A": "A papilloma from HPV",
+"B": "A squamous carcinoma",
+"C": "A granuloma from TB",
+"D": "A reactive lesion from voice strain"
+},
+"correctAnswer": "D",
+"correctAnswerText": "A reactive lesion from voice strain",
+"rationale": "Nodules are usually bilateral.",
+"choiceRationales": {
+"A": "Different lesion.",
+"B": "Not typical.",
+"C": "Not typical.",
+"D": "Correct."
+},
+"questionBankCategory": "GENERATED",
+"origin": "GENERATED",
+"generationSource": "Written by Claude, patterned on this concept's samplex questions",
+"bookTitle": "Robbins & Cotran Pathologic Basis of Disease",
+"bookEdition": "10e",
+"bookChapter": "Ch. 16 Head and Neck"
+},
+{
+"id": "GEN-PATHO-HN-017",
+"subject": "PATHO",
+"topic": "Head and Neck",
+"lectureLabel": "Head and Neck",
+"questionType": "MCQ",
+"stem": "Diphtheria produces in the pharynx:",
+"choices": {
+"A": "Deep ulcers",
+"B": "Vesicles",
+"C": "A gray, tough pseudomembrane",
+"D": "A white curd-like coating"
+},
+"correctAnswer": "C",
+"correctAnswerText": "A gray, tough pseudomembrane",
+"rationale": "The toxin can damage heart and nerves.",
+"choiceRationales": {
+"A": "Not typical.",
+"B": "Herpangina.",
+"C": "Correct.",
+"D": "Candida."
+},
+"questionBankCategory": "GENERATED",
+"origin": "GENERATED",
+"generationSource": "Written by Claude, patterned on this concept's samplex questions",
+"bookTitle": "Robbins & Cotran Pathologic Basis of Disease",
+"bookEdition": "10e",
+"bookChapter": "Ch. 16 Head and Neck"
+}
+],
+"Ear: cholesteatoma and otitis": [
+{
+"id": "GEN-PATHO-HN-018",
+"subject": "PATHO",
+"topic": "Head and Neck",
+"lectureLabel": "Head and Neck",
+"questionType": "MCQ",
+"stem": "Cholesteatoma is:",
+"choices": {
+"A": "A benign neoplasm",
+"B": "A tumor of the inner ear",
+"C": "A cyst of keratinizing squamous epithelium in the middle ear",
+"D": "A deposit of cholesterol crystals only"
+},
+"correctAnswer": "C",
+"correctAnswerText": "A cyst of keratinizing squamous epithelium in the middle ear",
+"rationale": "It is linked to chronic otitis media and can erode bone.",
+"choiceRationales": {
+"A": "Not a neoplasm.",
+"B": "Middle ear.",
+"C": "Correct.",
+"D": "Not true."
+},
+"questionBankCategory": "GENERATED",
+"origin": "GENERATED",
+"generationSource": "Written by Claude, patterned on this concept's samplex questions",
+"bookTitle": "Robbins & Cotran Pathologic Basis of Disease",
+"bookEdition": "10e",
+"bookChapter": "Ch. 16 Head and Neck"
+},
+{
+"id": "GEN-PATHO-HN-019",
+"subject": "PATHO",
+"topic": "Head and Neck",
+"lectureLabel": "Head and Neck",
+"questionType": "MCQ",
+"stem": "Malignant otitis externa in diabetics is caused by:",
+"choices": {
+"A": "Moraxella",
+"B": "Streptococcus pneumoniae",
+"C": "Pseudomonas aeruginosa",
+"D": "Candida"
+},
+"correctAnswer": "C",
+"correctAnswerText": "Pseudomonas aeruginosa",
+"rationale": "It can spread to bone and nerves.",
+"choiceRationales": {
+"A": "Not typical.",
+"B": "Not typical.",
+"C": "Correct.",
+"D": "Not typical."
+},
+"questionBankCategory": "GENERATED",
+"origin": "GENERATED",
+"generationSource": "Written by Claude, patterned on this concept's samplex questions",
+"bookTitle": "Robbins & Cotran Pathologic Basis of Disease",
+"bookEdition": "10e",
+"bookChapter": "Ch. 16 Head and Neck"
+}
+],
+"Neck cysts and paraganglioma": [
+{
+"id": "GEN-PATHO-HN-020",
+"subject": "PATHO",
+"topic": "Head and Neck",
+"lectureLabel": "Head and Neck",
+"questionType": "MCQ",
+"stem": "A thyroglossal duct cyst typically presents as:",
+"choices": {
+"A": "A mass in the parotid",
+"B": "A midline anterior neck mass that may move with swallowing",
+"C": "A mass along the carotid",
+"D": "A lateral neck mass"
+},
+"correctAnswer": "B",
+"correctAnswerText": "A midline anterior neck mass that may move with swallowing",
+"rationale": "Its wall may contain thyroid tissue.",
+"choiceRationales": {
+"A": "Salivary.",
+"B": "Correct.",
+"C": "Paraganglioma.",
+"D": "Branchial cleft cyst."
+},
+"questionBankCategory": "GENERATED",
+"origin": "GENERATED",
+"generationSource": "Written by Claude, patterned on this concept's samplex questions",
+"bookTitle": "Robbins & Cotran Pathologic Basis of Disease",
+"bookEdition": "10e",
+"bookChapter": "Ch. 16 Head and Neck"
+},
+{
+"id": "GEN-PATHO-HN-021",
+"subject": "PATHO",
+"topic": "Head and Neck",
+"lectureLabel": "Head and Neck",
+"questionType": "MCQ",
+"stem": "A carotid body tumor shows a zellballen pattern because it is a:",
+"choices": {
+"A": "Paraganglioma",
+"B": "Branchial cleft cyst",
+"C": "Lymphoma",
+"D": "Schwannoma"
+},
+"correctAnswer": "A",
+"correctAnswerText": "Paraganglioma",
+"rationale": "Nests of chief cells are surrounded by sustentacular cells.",
+"choiceRationales": {
+"A": "Correct.",
+"B": "Not a tumor.",
+"C": "Not typical.",
+"D": "Different pattern."
+},
+"questionBankCategory": "GENERATED",
+"origin": "GENERATED",
+"generationSource": "Written by Claude, patterned on this concept's samplex questions",
+"bookTitle": "Robbins & Cotran Pathologic Basis of Disease",
+"bookEdition": "10e",
+"bookChapter": "Ch. 16 Head and Neck"
+}
+],
+"Salivary glands: sialadenitis, mucocele, stones, Sjögren and dry mouth": [
+{
+"id": "GEN-PATHO-HN-022",
+"subject": "PATHO",
+"topic": "Head and Neck",
+"lectureLabel": "Head and Neck",
+"questionType": "MCQ",
+"stem": "A mucocele most often forms on the:",
+"choices": {
+"A": "Parotid gland",
+"B": "Lower lip after damage to a minor salivary gland duct",
+"C": "Tongue tip",
+"D": "Hard palate"
+},
+"correctAnswer": "B",
+"correctAnswerText": "Lower lip after damage to a minor salivary gland duct",
+"rationale": "Mucin spills into the tissue without an epithelial lining.",
+"choiceRationales": {
+"A": "Not typical.",
+"B": "Correct.",
+"C": "Not typical.",
+"D": "Not typical."
+},
+"questionBankCategory": "GENERATED",
+"origin": "GENERATED",
+"generationSource": "Written by Claude, patterned on this concept's samplex questions",
+"bookTitle": "Robbins & Cotran Pathologic Basis of Disease",
+"bookEdition": "10e",
+"bookChapter": "Ch. 16 Head and Neck"
+},
+{
+"id": "GEN-PATHO-HN-023",
+"subject": "PATHO",
+"topic": "Head and Neck",
+"lectureLabel": "Head and Neck",
+"questionType": "MCQ",
+"stem": "The most common cause of viral sialadenitis is:",
+"choices": {
+"A": "HIV",
+"B": "HPV",
+"C": "Mumps virus",
+"D": "EBV"
+},
+"correctAnswer": "C",
+"correctAnswerText": "Mumps virus",
+"rationale": "It causes painful parotid swelling.",
+"choiceRationales": {
+"A": "Not typical.",
+"B": "Not typical.",
+"C": "Correct.",
+"D": "Not typical."
+},
+"questionBankCategory": "GENERATED",
+"origin": "GENERATED",
+"generationSource": "Written by Claude, patterned on this concept's samplex questions",
+"bookTitle": "Robbins & Cotran Pathologic Basis of Disease",
+"bookEdition": "10e",
+"bookChapter": "Ch. 16 Head and Neck"
+}
+],
+"Pleomorphic adenoma and carcinoma ex pleomorphic adenoma": [
+{
+"id": "GEN-PATHO-HN-024",
+"subject": "PATHO",
+"topic": "Head and Neck",
+"lectureLabel": "Head and Neck",
+"questionType": "MCQ",
+"stem": "Pleomorphic adenoma is made of:",
+"choices": {
+"A": "Oncocytes over lymphoid tissue",
+"B": "Basaloid cells around nerves",
+"C": "Squamous and mucous cells",
+"D": "Epithelial and myoepithelial cells in a myxoid, cartilage-like stroma"
+},
+"correctAnswer": "D",
+"correctAnswerText": "Epithelial and myoepithelial cells in a myxoid, cartilage-like stroma",
+"rationale": "It is the most common salivary tumor and recurs if not fully removed.",
+"choiceRationales": {
+"A": "Warthin.",
+"B": "Adenoid cystic.",
+"C": "Mucoepidermoid.",
+"D": "Correct."
+},
+"questionBankCategory": "GENERATED",
+"origin": "GENERATED",
+"generationSource": "Written by Claude, patterned on this concept's samplex questions",
+"bookTitle": "Robbins & Cotran Pathologic Basis of Disease",
+"bookEdition": "10e",
+"bookChapter": "Ch. 16 Head and Neck"
+},
+{
+"id": "GEN-PATHO-HN-025",
+"subject": "PATHO",
+"topic": "Head and Neck",
+"lectureLabel": "Head and Neck",
+"questionType": "MCQ",
+"stem": "A pleomorphic adenoma present for 15 years that suddenly grows fast suggests:",
+"choices": {
+"A": "Mucocele",
+"B": "Warthin tumor",
+"C": "Carcinoma ex pleomorphic adenoma",
+"D": "Sialadenitis"
+},
+"correctAnswer": "C",
+"correctAnswerText": "Carcinoma ex pleomorphic adenoma",
+"rationale": "The epithelial part becomes malignant.",
+"choiceRationales": {
+"A": "Not typical.",
+"B": "Not typical.",
+"C": "Correct.",
+"D": "Not typical."
+},
+"questionBankCategory": "GENERATED",
+"origin": "GENERATED",
+"generationSource": "Written by Claude, patterned on this concept's samplex questions",
+"bookTitle": "Robbins & Cotran Pathologic Basis of Disease",
+"bookEdition": "10e",
+"bookChapter": "Ch. 16 Head and Neck"
+}
+],
+"Warthin tumor, oncocytoma and basal cell adenoma": [
+{
+"id": "GEN-PATHO-HN-026",
+"subject": "PATHO",
+"topic": "Head and Neck",
+"lectureLabel": "Head and Neck",
+"questionType": "MCQ",
+"stem": "Warthin tumor is composed of:",
+"choices": {
+"A": "Zymogen-filled acinar cells",
+"B": "Double-layered oncocytic epithelium over lymphoid stroma",
+"C": "Mucous and squamous cells",
+"D": "Myxoid stroma with cartilage"
+},
+"correctAnswer": "B",
+"correctAnswerText": "Double-layered oncocytic epithelium over lymphoid stroma",
+"rationale": "It occurs almost only in the parotid, often in smokers.",
+"choiceRationales": {
+"A": "Acinic cell.",
+"B": "Correct.",
+"C": "Mucoepidermoid.",
+"D": "Pleomorphic adenoma."
+},
+"questionBankCategory": "GENERATED",
+"origin": "GENERATED",
+"generationSource": "Written by Claude, patterned on this concept's samplex questions",
+"bookTitle": "Robbins & Cotran Pathologic Basis of Disease",
+"bookEdition": "10e",
+"bookChapter": "Ch. 16 Head and Neck"
+}
+],
+"Mucoepidermoid carcinoma": [
+{
+"id": "GEN-PATHO-HN-027",
+"subject": "PATHO",
+"topic": "Head and Neck",
+"lectureLabel": "Head and Neck",
+"questionType": "MCQ",
+"stem": "The most common malignant salivary gland tumor is:",
+"choices": {
+"A": "Mucoepidermoid carcinoma",
+"B": "Acinic cell carcinoma",
+"C": "Adenoid cystic carcinoma",
+"D": "Carcinoma ex pleomorphic adenoma"
+},
+"correctAnswer": "A",
+"correctAnswerText": "Mucoepidermoid carcinoma",
+"rationale": "High-grade tumors have more squamous and intermediate cells.",
+"choiceRationales": {
+"A": "Correct.",
+"B": "Less common.",
+"C": "Second most common.",
+"D": "Less common."
+},
+"questionBankCategory": "GENERATED",
+"origin": "GENERATED",
+"generationSource": "Written by Claude, patterned on this concept's samplex questions",
+"bookTitle": "Robbins & Cotran Pathologic Basis of Disease",
+"bookEdition": "10e",
+"bookChapter": "Ch. 16 Head and Neck"
+}
+],
+"Adenoid cystic carcinoma": [
+{
+"id": "GEN-PATHO-HN-028",
+"subject": "PATHO",
+"topic": "Head and Neck",
+"lectureLabel": "Head and Neck",
+"questionType": "MCQ",
+"stem": "Adenoid cystic carcinoma is painful because it:",
+"choices": {
+"A": "Tends to invade along nerves",
+"B": "Grows very fast",
+"C": "Contains cartilage",
+"D": "Causes infection"
+},
+"correctAnswer": "A",
+"correctAnswerText": "Tends to invade along nerves",
+"rationale": "It has a cribriform, Swiss-cheese pattern.",
+"choiceRationales": {
+"A": "Correct.",
+"B": "Usually slow.",
+"C": "Pleomorphic adenoma.",
+"D": "Not the reason."
+},
+"questionBankCategory": "GENERATED",
+"origin": "GENERATED",
+"generationSource": "Written by Claude, patterned on this concept's samplex questions",
+"bookTitle": "Robbins & Cotran Pathologic Basis of Disease",
+"bookEdition": "10e",
+"bookChapter": "Ch. 16 Head and Neck"
+}
+],
+"Acinic cell carcinoma and where salivary tumors arise": [
+{
+"id": "GEN-PATHO-HN-029",
+"subject": "PATHO",
+"topic": "Head and Neck",
+"lectureLabel": "Head and Neck",
+"questionType": "MCQ",
+"stem": "Acinic cell carcinoma cells contain PAS-positive:",
+"choices": {
+"A": "Zymogen granules",
+"B": "Mucin",
+"C": "Keratin",
+"D": "Lipid"
+},
+"correctAnswer": "A",
+"correctAnswerText": "Zymogen granules",
+"rationale": "They resemble serous acinar cells.",
+"choiceRationales": {
+"A": "Correct.",
+"B": "Mucoepidermoid.",
+"C": "Squamous.",
+"D": "Not typical."
+},
+"questionBankCategory": "GENERATED",
+"origin": "GENERATED",
+"generationSource": "Written by Claude, patterned on this concept's samplex questions",
+"bookTitle": "Robbins & Cotran Pathologic Basis of Disease",
+"bookEdition": "10e",
+"bookChapter": "Ch. 16 Head and Neck"
+},
+{
+"id": "GEN-PATHO-HN-030",
+"subject": "PATHO",
+"topic": "Head and Neck",
+"lectureLabel": "Head and Neck",
+"questionType": "MCQ",
+"stem": "A tumor in the sublingual gland is:",
+"choices": {
+"A": "Usually a Warthin tumor",
+"B": "Most likely malignant",
+"C": "Almost always benign",
+"D": "Usually a pleomorphic adenoma"
+},
+"correctAnswer": "B",
+"correctAnswerText": "Most likely malignant",
+"rationale": "The smaller the gland, the more likely a tumor is malignant.",
+"choiceRationales": {
+"A": "Parotid.",
+"B": "Correct.",
+"C": "The opposite.",
+"D": "More typical of the parotid."
+},
+"questionBankCategory": "GENERATED",
+"origin": "GENERATED",
+"generationSource": "Written by Claude, patterned on this concept's samplex questions",
+"bookTitle": "Robbins & Cotran Pathologic Basis of Disease",
+"bookEdition": "10e",
+"bookChapter": "Ch. 16 Head and Neck"
+}
+]
+},
+"PNS & CNS Pathology": {
+"Cell reactions to injury: red neurons, gliosis, axon injury and repair": [
+{
+"id": "GEN-PATHO-CNS-001",
+"subject": "PATHO",
+"topic": "PNS & CNS Pathology",
+"lectureLabel": "PNS & CNS Pathology",
+"questionType": "MCQ",
+"stem": "Red neurons appear about 12 to 24 hours after injury and show:",
+"choices": {
+"A": "Swollen cell body with central chromatolysis",
+"B": "Neurofibrillary tangles",
+"C": "Shrunken cell body, pyknotic nucleus and loss of Nissl substance",
+"D": "Lewy bodies"
+},
+"correctAnswer": "C",
+"correctAnswerText": "Shrunken cell body, pyknotic nucleus and loss of Nissl substance",
+"rationale": "They mark acute neuronal injury.",
+"choiceRationales": {
+"A": "Axonal reaction.",
+"B": "Alzheimer.",
+"C": "Correct.",
+"D": "Parkinson."
+},
+"questionBankCategory": "GENERATED",
+"origin": "GENERATED",
+"generationSource": "Written by Claude, patterned on this concept's samplex questions",
+"bookTitle": "Robbins & Cotran Pathologic Basis of Disease",
+"bookEdition": "10e",
+"bookChapter": "Ch. 28 The Central Nervous System"
+},
+{
+"id": "GEN-PATHO-CNS-002",
+"subject": "PATHO",
+"topic": "PNS & CNS Pathology",
+"lectureLabel": "PNS & CNS Pathology",
+"questionType": "MCQ",
+"stem": "Gliosis in the CNS is carried out mainly by:",
+"choices": {
+"A": "Ependymal cells",
+"B": "Astrocytes",
+"C": "Oligodendrocytes",
+"D": "Microglia"
+},
+"correctAnswer": "B",
+"correctAnswerText": "Astrocytes",
+"rationale": "Fibroblasts play little role in brain repair.",
+"choiceRationales": {
+"A": "Lining cells.",
+"B": "Correct.",
+"C": "Myelin.",
+"D": "Phagocytes."
+},
+"questionBankCategory": "GENERATED",
+"origin": "GENERATED",
+"generationSource": "Written by Claude, patterned on this concept's samplex questions",
+"bookTitle": "Robbins & Cotran Pathologic Basis of Disease",
+"bookEdition": "10e",
+"bookChapter": "Ch. 28 The Central Nervous System"
+}
+],
+"Brain edema, herniation and hydrocephalus": [
+{
+"id": "GEN-PATHO-CNS-003",
+"subject": "PATHO",
+"topic": "PNS & CNS Pathology",
+"lectureLabel": "PNS & CNS Pathology",
+"questionType": "MCQ",
+"stem": "Vasogenic brain edema is caused by:",
+"choices": {
+"A": "Neuronal injury with cell swelling",
+"B": "Disruption of the blood-brain barrier",
+"C": "Blocked CSF flow",
+"D": "Low plasma sodium only"
+},
+"correctAnswer": "B",
+"correctAnswerText": "Disruption of the blood-brain barrier",
+"rationale": "It surrounds tumors and abscesses.",
+"choiceRationales": {
+"A": "Cytotoxic edema.",
+"B": "Correct.",
+"C": "Hydrocephalus.",
+"D": "Not the main cause."
+},
+"questionBankCategory": "GENERATED",
+"origin": "GENERATED",
+"generationSource": "Written by Claude, patterned on this concept's samplex questions",
+"bookTitle": "Robbins & Cotran Pathologic Basis of Disease",
+"bookEdition": "10e",
+"bookChapter": "Ch. 28 The Central Nervous System"
+},
+{
+"id": "GEN-PATHO-CNS-004",
+"subject": "PATHO",
+"topic": "PNS & CNS Pathology",
+"lectureLabel": "PNS & CNS Pathology",
+"questionType": "MCQ",
+"stem": "Uncal herniation can cause:",
+"choices": {
+"A": "Only headache",
+"B": "Third nerve palsy and Duret hemorrhages in the brainstem",
+"C": "Cerebellar tonsil compression",
+"D": "Cingulate gyrus shift only"
+},
+"correctAnswer": "B",
+"correctAnswerText": "Third nerve palsy and Duret hemorrhages in the brainstem",
+"rationale": "The medial temporal lobe presses on the midbrain.",
+"choiceRationales": {
+"A": "Too mild.",
+"B": "Correct.",
+"C": "Tonsillar herniation.",
+"D": "Subfalcine herniation."
+},
+"questionBankCategory": "GENERATED",
+"origin": "GENERATED",
+"generationSource": "Written by Claude, patterned on this concept's samplex questions",
+"bookTitle": "Robbins & Cotran Pathologic Basis of Disease",
+"bookEdition": "10e",
+"bookChapter": "Ch. 28 The Central Nervous System"
+}
+],
+"Malformations and neural tube defects": [
+{
+"id": "GEN-PATHO-CNS-005",
+"subject": "PATHO",
+"topic": "PNS & CNS Pathology",
+"lectureLabel": "PNS & CNS Pathology",
+"questionType": "MCQ",
+"stem": "Folic acid before conception lowers the risk of:",
+"choices": {
+"A": "Down syndrome",
+"B": "Neural tube defects",
+"C": "Cerebral palsy",
+"D": "Hydrocephalus from aqueduct stenosis"
+},
+"correctAnswer": "B",
+"correctAnswerText": "Neural tube defects",
+"rationale": "Spina bifida is the most common neural tube defect.",
+"choiceRationales": {
+"A": "Not prevented.",
+"B": "Correct.",
+"C": "Not prevented.",
+"D": "Not prevented."
+},
+"questionBankCategory": "GENERATED",
+"origin": "GENERATED",
+"generationSource": "Written by Claude, patterned on this concept's samplex questions",
+"bookTitle": "Robbins & Cotran Pathologic Basis of Disease",
+"bookEdition": "10e",
+"bookChapter": "Ch. 28 The Central Nervous System"
+},
+{
+"id": "GEN-PATHO-CNS-006",
+"subject": "PATHO",
+"topic": "PNS & CNS Pathology",
+"lectureLabel": "PNS & CNS Pathology",
+"questionType": "MCQ",
+"stem": "Chiari type II malformation includes:",
+"choices": {
+"A": "A small posterior fossa with the cerebellar vermis pushed into the foramen magnum, often with myelomeningocele",
+"B": "Absent corpus callosum only",
+"C": "A large posterior fossa with a midline cyst",
+"D": "Holoprosencephaly"
+},
+"correctAnswer": "A",
+"correctAnswerText": "A small posterior fossa with the cerebellar vermis pushed into the foramen magnum, often with myelomeningocele",
+"rationale": "Hydrocephalus is common.",
+"choiceRationales": {
+"A": "Correct.",
+"B": "Not typical.",
+"C": "Dandy-Walker.",
+"D": "Trisomy 13."
+},
+"questionBankCategory": "GENERATED",
+"origin": "GENERATED",
+"generationSource": "Written by Claude, patterned on this concept's samplex questions",
+"bookTitle": "Robbins & Cotran Pathologic Basis of Disease",
+"bookEdition": "10e",
+"bookChapter": "Ch. 28 The Central Nervous System"
+}
+],
+"Head and spinal cord trauma: hematomas, concussion, contusions": [
+{
+"id": "GEN-PATHO-CNS-007",
+"subject": "PATHO",
+"topic": "PNS & CNS Pathology",
+"lectureLabel": "PNS & CNS Pathology",
+"questionType": "MCQ",
+"stem": "An epidural hematoma typically comes from:",
+"choices": {
+"A": "Torn bridging veins",
+"B": "Hypertensive vessels",
+"C": "A tear of the middle meningeal artery after a skull fracture",
+"D": "Rupture of a berry aneurysm"
+},
+"correctAnswer": "C",
+"correctAnswerText": "A tear of the middle meningeal artery after a skull fracture",
+"rationale": "A lucid interval may precede rapid decline.",
+"choiceRationales": {
+"A": "Subdural.",
+"B": "Intracerebral.",
+"C": "Correct.",
+"D": "Subarachnoid."
+},
+"questionBankCategory": "GENERATED",
+"origin": "GENERATED",
+"generationSource": "Written by Claude, patterned on this concept's samplex questions",
+"bookTitle": "Robbins & Cotran Pathologic Basis of Disease",
+"bookEdition": "10e",
+"bookChapter": "Ch. 28 The Central Nervous System"
+},
+{
+"id": "GEN-PATHO-CNS-008",
+"subject": "PATHO",
+"topic": "PNS & CNS Pathology",
+"lectureLabel": "PNS & CNS Pathology",
+"questionType": "MCQ",
+"stem": "A subdural hematoma is due to:",
+"choices": {
+"A": "Middle meningeal artery rupture",
+"B": "AV malformation",
+"C": "Berry aneurysm",
+"D": "Tearing of bridging veins between brain and dura"
+},
+"correctAnswer": "D",
+"correctAnswerText": "Tearing of bridging veins between brain and dura",
+"rationale": "Elderly people with brain atrophy are at risk.",
+"choiceRationales": {
+"A": "Epidural.",
+"B": "Not typical.",
+"C": "Subarachnoid.",
+"D": "Correct."
+},
+"questionBankCategory": "GENERATED",
+"origin": "GENERATED",
+"generationSource": "Written by Claude, patterned on this concept's samplex questions",
+"bookTitle": "Robbins & Cotran Pathologic Basis of Disease",
+"bookEdition": "10e",
+"bookChapter": "Ch. 28 The Central Nervous System"
+}
+],
+"Ischemic stroke: thrombosis, emboli, watershed infarcts": [
+{
+"id": "GEN-PATHO-CNS-009",
+"subject": "PATHO",
+"topic": "PNS & CNS Pathology",
+"lectureLabel": "PNS & CNS Pathology",
+"questionType": "MCQ",
+"stem": "The middle cerebral artery territory is most often affected by:",
+"choices": {
+"A": "Watershed infarcts",
+"B": "Embolic infarcts",
+"C": "Venous infarcts",
+"D": "Lacunar infarcts"
+},
+"correctAnswer": "B",
+"correctAnswerText": "Embolic infarcts",
+"rationale": "Emboli come mostly from the heart.",
+"choiceRationales": {
+"A": "Hypotension.",
+"B": "Correct.",
+"C": "Not typical.",
+"D": "Small vessel."
+},
+"questionBankCategory": "GENERATED",
+"origin": "GENERATED",
+"generationSource": "Written by Claude, patterned on this concept's samplex questions",
+"bookTitle": "Robbins & Cotran Pathologic Basis of Disease",
+"bookEdition": "10e",
+"bookChapter": "Ch. 28 The Central Nervous System"
+},
+{
+"id": "GEN-PATHO-CNS-010",
+"subject": "PATHO",
+"topic": "PNS & CNS Pathology",
+"lectureLabel": "PNS & CNS Pathology",
+"questionType": "MCQ",
+"stem": "Watershed infarcts after a period of hypotension occur:",
+"choices": {
+"A": "In the brainstem",
+"B": "Between the territories of the anterior and middle cerebral arteries",
+"C": "In the cerebellum only",
+"D": "Deep in the basal ganglia"
+},
+"correctAnswer": "B",
+"correctAnswerText": "Between the territories of the anterior and middle cerebral arteries",
+"rationale": "Border zones have the poorest perfusion.",
+"choiceRationales": {
+"A": "Not typical.",
+"B": "Correct.",
+"C": "Not typical.",
+"D": "Lacunes."
+},
+"questionBankCategory": "GENERATED",
+"origin": "GENERATED",
+"generationSource": "Written by Claude, patterned on this concept's samplex questions",
+"bookTitle": "Robbins & Cotran Pathologic Basis of Disease",
+"bookEdition": "10e",
+"bookChapter": "Ch. 28 The Central Nervous System"
+}
+],
+"Hemorrhagic stroke: hypertension, berry aneurysm, AVM, small vessel disease": [
+{
+"id": "GEN-PATHO-CNS-011",
+"subject": "PATHO",
+"topic": "PNS & CNS Pathology",
+"lectureLabel": "PNS & CNS Pathology",
+"questionType": "MCQ",
+"stem": "Berry aneurysms most often arise at the:",
+"choices": {
+"A": "Middle cerebral artery trunk",
+"B": "Basilar tip only",
+"C": "Posterior communicating artery always",
+"D": "Junction of the anterior communicating and anterior cerebral arteries"
+},
+"correctAnswer": "D",
+"correctAnswerText": "Junction of the anterior communicating and anterior cerebral arteries",
+"rationale": "Rupture causes subarachnoid hemorrhage.",
+"choiceRationales": {
+"A": "Less common.",
+"B": "Less common.",
+"C": "Less common.",
+"D": "Correct."
+},
+"questionBankCategory": "GENERATED",
+"origin": "GENERATED",
+"generationSource": "Written by Claude, patterned on this concept's samplex questions",
+"bookTitle": "Robbins & Cotran Pathologic Basis of Disease",
+"bookEdition": "10e",
+"bookChapter": "Ch. 28 The Central Nervous System"
+},
+{
+"id": "GEN-PATHO-CNS-012",
+"subject": "PATHO",
+"topic": "PNS & CNS Pathology",
+"lectureLabel": "PNS & CNS Pathology",
+"questionType": "MCQ",
+"stem": "Hypertensive intracerebral hemorrhage typically occurs in the:",
+"choices": {
+"A": "Cerebral cortex",
+"B": "Epidural space",
+"C": "Subarachnoid space",
+"D": "Basal ganglia and thalamus"
+},
+"correctAnswer": "D",
+"correctAnswerText": "Basal ganglia and thalamus",
+"rationale": "Charcot-Bouchard microaneurysms rupture.",
+"choiceRationales": {
+"A": "Amyloid angiopathy.",
+"B": "Trauma.",
+"C": "Berry aneurysm.",
+"D": "Correct."
+},
+"questionBankCategory": "GENERATED",
+"origin": "GENERATED",
+"generationSource": "Written by Claude, patterned on this concept's samplex questions",
+"bookTitle": "Robbins & Cotran Pathologic Basis of Disease",
+"bookEdition": "10e",
+"bookChapter": "Ch. 28 The Central Nervous System"
+}
+],
+"Bacterial meningitis: organisms by age and CSF findings": [
+{
+"id": "GEN-PATHO-CNS-013",
+"subject": "PATHO",
+"topic": "PNS & CNS Pathology",
+"lectureLabel": "PNS & CNS Pathology",
+"questionType": "MCQ",
+"stem": "The most common cause of bacterial meningitis in neonates is:",
+"choices": {
+"A": "Escherichia coli or group B Streptococcus",
+"B": "Neisseria meningitidis",
+"C": "Haemophilus influenzae",
+"D": "Streptococcus pneumoniae"
+},
+"correctAnswer": "A",
+"correctAnswerText": "Escherichia coli or group B Streptococcus",
+"rationale": "Listeria is another cause.",
+"choiceRationales": {
+"A": "Correct.",
+"B": "Adolescents.",
+"C": "Before vaccination, infants.",
+"D": "Older adults."
+},
+"questionBankCategory": "GENERATED",
+"origin": "GENERATED",
+"generationSource": "Written by Claude, patterned on this concept's samplex questions",
+"bookTitle": "Robbins & Cotran Pathologic Basis of Disease",
+"bookEdition": "10e",
+"bookChapter": "Ch. 28 The Central Nervous System"
+},
+{
+"id": "GEN-PATHO-CNS-014",
+"subject": "PATHO",
+"topic": "PNS & CNS Pathology",
+"lectureLabel": "PNS & CNS Pathology",
+"questionType": "MCQ",
+"stem": "CSF in acute bacterial meningitis shows:",
+"choices": {
+"A": "Eosinophils",
+"B": "Normal cells",
+"C": "Neutrophils, high protein and low glucose",
+"D": "Lymphocytes with normal glucose"
+},
+"correctAnswer": "C",
+"correctAnswerText": "Neutrophils, high protein and low glucose",
+"rationale": "The exudate is purulent.",
+"choiceRationales": {
+"A": "Parasitic.",
+"B": "Not typical.",
+"C": "Correct.",
+"D": "Viral."
+},
+"questionBankCategory": "GENERATED",
+"origin": "GENERATED",
+"generationSource": "Written by Claude, patterned on this concept's samplex questions",
+"bookTitle": "Robbins & Cotran Pathologic Basis of Disease",
+"bookEdition": "10e",
+"bookChapter": "Ch. 28 The Central Nervous System"
+}
+],
+"Tuberculous and fungal meningitis": [
+{
+"id": "GEN-PATHO-CNS-015",
+"subject": "PATHO",
+"topic": "PNS & CNS Pathology",
+"lectureLabel": "PNS & CNS Pathology",
+"questionType": "MCQ",
+"stem": "Tuberculous meningitis typically involves:",
+"choices": {
+"A": "The base of the brain with a gelatinous exudate, lymphocytes and low glucose",
+"B": "No inflammation",
+"C": "The convexity with pus",
+"D": "Only the spinal cord"
+},
+"correctAnswer": "A",
+"correctAnswerText": "The base of the brain with a gelatinous exudate, lymphocytes and low glucose",
+"rationale": "Arteritis and hydrocephalus are complications.",
+"choiceRationales": {
+"A": "Correct.",
+"B": "Not true.",
+"C": "Bacterial meningitis.",
+"D": "Not typical."
+},
+"questionBankCategory": "GENERATED",
+"origin": "GENERATED",
+"generationSource": "Written by Claude, patterned on this concept's samplex questions",
+"bookTitle": "Robbins & Cotran Pathologic Basis of Disease",
+"bookEdition": "10e",
+"bookChapter": "Ch. 28 The Central Nervous System"
+}
+],
+"Viral infections: viral meningitis, polio, rabies, herpes, SSPE": [
+{
+"id": "GEN-PATHO-CNS-016",
+"subject": "PATHO",
+"topic": "PNS & CNS Pathology",
+"lectureLabel": "PNS & CNS Pathology",
+"questionType": "MCQ",
+"stem": "Rabies is diagnosed in neurons by:",
+"choices": {
+"A": "Negri bodies",
+"B": "Cowdry A inclusions only",
+"C": "Owl's eye inclusions",
+"D": "Lewy bodies"
+},
+"correctAnswer": "A",
+"correctAnswerText": "Negri bodies",
+"rationale": "The virus travels to the CNS along nerves.",
+"choiceRationales": {
+"A": "Correct.",
+"B": "Herpes.",
+"C": "CMV.",
+"D": "Parkinson."
+},
+"questionBankCategory": "GENERATED",
+"origin": "GENERATED",
+"generationSource": "Written by Claude, patterned on this concept's samplex questions",
+"bookTitle": "Robbins & Cotran Pathologic Basis of Disease",
+"bookEdition": "10e",
+"bookChapter": "Ch. 28 The Central Nervous System"
+},
+{
+"id": "GEN-PATHO-CNS-017",
+"subject": "PATHO",
+"topic": "PNS & CNS Pathology",
+"lectureLabel": "PNS & CNS Pathology",
+"questionType": "MCQ",
+"stem": "Subacute sclerosing panencephalitis is a late complication of:",
+"choices": {
+"A": "Mumps",
+"B": "Polio",
+"C": "Measles",
+"D": "Rubella"
+},
+"correctAnswer": "C",
+"correctAnswerText": "Measles",
+"rationale": "It appears years after early childhood infection.",
+"choiceRationales": {
+"A": "Not typical.",
+"B": "Not typical.",
+"C": "Correct.",
+"D": "Not typical."
+},
+"questionBankCategory": "GENERATED",
+"origin": "GENERATED",
+"generationSource": "Written by Claude, patterned on this concept's samplex questions",
+"bookTitle": "Robbins & Cotran Pathologic Basis of Disease",
+"bookEdition": "10e",
+"bookChapter": "Ch. 28 The Central Nervous System"
+}
+],
+"Routes of CNS infection and neurosyphilis": [
+{
+"id": "GEN-PATHO-CNS-018",
+"subject": "PATHO",
+"topic": "PNS & CNS Pathology",
+"lectureLabel": "PNS & CNS Pathology",
+"questionType": "MCQ",
+"stem": "Neurosyphilis typically shows meningeal and vessel inflammation rich in:",
+"choices": {
+"A": "Plasma cells",
+"B": "Mast cells",
+"C": "Eosinophils",
+"D": "Neutrophils"
+},
+"correctAnswer": "A",
+"correctAnswerText": "Plasma cells",
+"rationale": "Tabes dorsalis and general paresis are forms.",
+"choiceRationales": {
+"A": "Correct.",
+"B": "Not typical.",
+"C": "Not typical.",
+"D": "Bacterial meningitis."
+},
+"questionBankCategory": "GENERATED",
+"origin": "GENERATED",
+"generationSource": "Written by Claude, patterned on this concept's samplex questions",
+"bookTitle": "Robbins & Cotran Pathologic Basis of Disease",
+"bookEdition": "10e",
+"bookChapter": "Ch. 28 The Central Nervous System"
+}
+],
+"Prion disease: Creutzfeldt-Jakob": [
+{
+"id": "GEN-PATHO-CNS-019",
+"subject": "PATHO",
+"topic": "PNS & CNS Pathology",
+"lectureLabel": "PNS & CNS Pathology",
+"questionType": "MCQ",
+"stem": "Creutzfeldt-Jakob disease is caused by:",
+"choices": {
+"A": "A misfolded prion protein that converts normal protein",
+"B": "Bacteria",
+"C": "A slow virus",
+"D": "Autoantibodies"
+},
+"correctAnswer": "A",
+"correctAnswerText": "A misfolded prion protein that converts normal protein",
+"rationale": "It causes rapidly progressive dementia with myoclonus.",
+"choiceRationales": {
+"A": "Correct.",
+"B": "Not bacterial.",
+"C": "Not a virus.",
+"D": "Not autoimmune."
+},
+"questionBankCategory": "GENERATED",
+"origin": "GENERATED",
+"generationSource": "Written by Claude, patterned on this concept's samplex questions",
+"bookTitle": "Robbins & Cotran Pathologic Basis of Disease",
+"bookEdition": "10e",
+"bookChapter": "Ch. 28 The Central Nervous System"
+},
+{
+"id": "GEN-PATHO-CNS-020",
+"subject": "PATHO",
+"topic": "PNS & CNS Pathology",
+"lectureLabel": "PNS & CNS Pathology",
+"questionType": "MCQ",
+"stem": "The typical microscopic finding in prion disease is:",
+"choices": {
+"A": "Lewy bodies",
+"B": "Granulomas",
+"C": "Spongiform change with vacuoles in neurons and neuropil",
+"D": "Neuritic plaques"
+},
+"correctAnswer": "C",
+"correctAnswerText": "Spongiform change with vacuoles in neurons and neuropil",
+"rationale": "There is little inflammation.",
+"choiceRationales": {
+"A": "Parkinson.",
+"B": "Not typical.",
+"C": "Correct.",
+"D": "Alzheimer."
+},
+"questionBankCategory": "GENERATED",
+"origin": "GENERATED",
+"generationSource": "Written by Claude, patterned on this concept's samplex questions",
+"bookTitle": "Robbins & Cotran Pathologic Basis of Disease",
+"bookEdition": "10e",
+"bookChapter": "Ch. 28 The Central Nervous System"
+}
+],
+"Multiple sclerosis": [
+{
+"id": "GEN-PATHO-CNS-021",
+"subject": "PATHO",
+"topic": "PNS & CNS Pathology",
+"lectureLabel": "PNS & CNS Pathology",
+"questionType": "MCQ",
+"stem": "Multiple sclerosis is an autoimmune disease directed against:",
+"choices": {
+"A": "Peripheral nerve myelin",
+"B": "Neuromuscular junction",
+"C": "Neurons only",
+"D": "CNS myelin"
+},
+"correctAnswer": "D",
+"correctAnswerText": "CNS myelin",
+"rationale": "Plaques of demyelination are separated in time and space.",
+"choiceRationales": {
+"A": "Guillain-Barré.",
+"B": "Myasthenia gravis.",
+"C": "Not typical.",
+"D": "Correct."
+},
+"questionBankCategory": "GENERATED",
+"origin": "GENERATED",
+"generationSource": "Written by Claude, patterned on this concept's samplex questions",
+"bookTitle": "Robbins & Cotran Pathologic Basis of Disease",
+"bookEdition": "10e",
+"bookChapter": "Ch. 28 The Central Nervous System"
+},
+{
+"id": "GEN-PATHO-CNS-022",
+"subject": "PATHO",
+"topic": "PNS & CNS Pathology",
+"lectureLabel": "PNS & CNS Pathology",
+"questionType": "MCQ",
+"stem": "A CSF finding that supports multiple sclerosis is:",
+"choices": {
+"A": "Xanthochromia",
+"B": "Neutrophilia",
+"C": "Low glucose",
+"D": "Oligoclonal IgG bands"
+},
+"correctAnswer": "D",
+"correctAnswerText": "Oligoclonal IgG bands",
+"rationale": "They show antibody production inside the CNS.",
+"choiceRationales": {
+"A": "Hemorrhage.",
+"B": "Bacterial.",
+"C": "Bacterial or TB.",
+"D": "Correct."
+},
+"questionBankCategory": "GENERATED",
+"origin": "GENERATED",
+"generationSource": "Written by Claude, patterned on this concept's samplex questions",
+"bookTitle": "Robbins & Cotran Pathologic Basis of Disease",
+"bookEdition": "10e",
+"bookChapter": "Ch. 28 The Central Nervous System"
+}
+],
+"Neurodegeneration: Alzheimer, Parkinson, Wernicke": [
+{
+"id": "GEN-PATHO-CNS-023",
+"subject": "PATHO",
+"topic": "PNS & CNS Pathology",
+"lectureLabel": "PNS & CNS Pathology",
+"questionType": "MCQ",
+"stem": "Alzheimer disease is characterized by:",
+"choices": {
+"A": "Neuritic plaques of amyloid beta and neurofibrillary tangles of tau",
+"B": "Spongiform change",
+"C": "Demyelinating plaques",
+"D": "Lewy bodies in the substantia nigra"
+},
+"correctAnswer": "A",
+"correctAnswerText": "Neuritic plaques of amyloid beta and neurofibrillary tangles of tau",
+"rationale": "It is the most common cause of dementia.",
+"choiceRationales": {
+"A": "Correct.",
+"B": "Prion disease.",
+"C": "MS.",
+"D": "Parkinson."
+},
+"questionBankCategory": "GENERATED",
+"origin": "GENERATED",
+"generationSource": "Written by Claude, patterned on this concept's samplex questions",
+"bookTitle": "Robbins & Cotran Pathologic Basis of Disease",
+"bookEdition": "10e",
+"bookChapter": "Ch. 28 The Central Nervous System"
+},
+{
+"id": "GEN-PATHO-CNS-024",
+"subject": "PATHO",
+"topic": "PNS & CNS Pathology",
+"lectureLabel": "PNS & CNS Pathology",
+"questionType": "MCQ",
+"stem": "Parkinson disease results from loss of:",
+"choices": {
+"A": "Cholinergic neurons in the basal nucleus",
+"B": "Dopaminergic neurons in the substantia nigra",
+"C": "Motor neurons in the cord",
+"D": "Purkinje cells"
+},
+"correctAnswer": "B",
+"correctAnswerText": "Dopaminergic neurons in the substantia nigra",
+"rationale": "The substantia nigra looks pale.",
+"choiceRationales": {
+"A": "Alzheimer.",
+"B": "Correct.",
+"C": "ALS.",
+"D": "Cerebellar disease."
+},
+"questionBankCategory": "GENERATED",
+"origin": "GENERATED",
+"generationSource": "Written by Claude, patterned on this concept's samplex questions",
+"bookTitle": "Robbins & Cotran Pathologic Basis of Disease",
+"bookEdition": "10e",
+"bookChapter": "Ch. 28 The Central Nervous System"
+}
+],
+"CNS tumors: gliomas, medulloblastoma, meningioma, craniopharyngioma, metastases": [
+{
+"id": "GEN-PATHO-CNS-025",
+"subject": "PATHO",
+"topic": "PNS & CNS Pathology",
+"lectureLabel": "PNS & CNS Pathology",
+"questionType": "MCQ",
+"stem": "Glioblastoma is graded WHO grade 4 because of:",
+"choices": {
+"A": "Fried-egg cells",
+"B": "Necrosis with pseudopalisading and microvascular proliferation",
+"C": "Psammoma bodies",
+"D": "Rosenthal fibers"
+},
+"correctAnswer": "B",
+"correctAnswerText": "Necrosis with pseudopalisading and microvascular proliferation",
+"rationale": "It is the most common malignant primary brain tumor in adults.",
+"choiceRationales": {
+"A": "Oligodendroglioma.",
+"B": "Correct.",
+"C": "Meningioma.",
+"D": "Pilocytic astrocytoma."
+},
+"questionBankCategory": "GENERATED",
+"origin": "GENERATED",
+"generationSource": "Written by Claude, patterned on this concept's samplex questions",
+"bookTitle": "Robbins & Cotran Pathologic Basis of Disease",
+"bookEdition": "10e",
+"bookChapter": "Ch. 28 The Central Nervous System"
+},
+{
+"id": "GEN-PATHO-CNS-026",
+"subject": "PATHO",
+"topic": "PNS & CNS Pathology",
+"lectureLabel": "PNS & CNS Pathology",
+"questionType": "MCQ",
+"stem": "Medulloblastoma is:",
+"choices": {
+"A": "A malignant small blue cell tumor of the cerebellum in children",
+"B": "A benign tumor of meninges",
+"C": "An adult cerebral glioma",
+"D": "A tumor of Rathke pouch"
+},
+"correctAnswer": "A",
+"correctAnswerText": "A malignant small blue cell tumor of the cerebellum in children",
+"rationale": "It may seed the CSF.",
+"choiceRationales": {
+"A": "Correct.",
+"B": "Meningioma.",
+"C": "Glioblastoma.",
+"D": "Craniopharyngioma."
+},
+"questionBankCategory": "GENERATED",
+"origin": "GENERATED",
+"generationSource": "Written by Claude, patterned on this concept's samplex questions",
+"bookTitle": "Robbins & Cotran Pathologic Basis of Disease",
+"bookEdition": "10e",
+"bookChapter": "Ch. 28 The Central Nervous System"
+},
+{
+"id": "GEN-PATHO-CNS-027",
+"subject": "PATHO",
+"topic": "PNS & CNS Pathology",
+"lectureLabel": "PNS & CNS Pathology",
+"questionType": "MCQ",
+"stem": "Meningiomas often express:",
+"choices": {
+"A": "Chromogranin",
+"B": "GFAP",
+"C": "Progesterone receptors and may grow in pregnancy",
+"D": "PSA"
+},
+"correctAnswer": "C",
+"correctAnswerText": "Progesterone receptors and may grow in pregnancy",
+"rationale": "Most are WHO grade 1.",
+"choiceRationales": {
+"A": "Neuroendocrine.",
+"B": "Glial.",
+"C": "Correct.",
+"D": "Prostate."
+},
+"questionBankCategory": "GENERATED",
+"origin": "GENERATED",
+"generationSource": "Written by Claude, patterned on this concept's samplex questions",
+"bookTitle": "Robbins & Cotran Pathologic Basis of Disease",
+"bookEdition": "10e",
+"bookChapter": "Ch. 28 The Central Nervous System"
+}
+],
+"Peripheral nerve: Guillain-Barré, neuropathies, nerve sheath tumors, NF": [
+{
+"id": "GEN-PATHO-CNS-028",
+"subject": "PATHO",
+"topic": "PNS & CNS Pathology",
+"lectureLabel": "PNS & CNS Pathology",
+"questionType": "MCQ",
+"stem": "Guillain-Barré syndrome typically presents as:",
+"choices": {
+"A": "Descending weakness",
+"B": "Sensory loss only",
+"C": "Fluctuating weakness worse with use",
+"D": "Ascending weakness with areflexia after an infection"
+},
+"correctAnswer": "D",
+"correctAnswerText": "Ascending weakness with areflexia after an infection",
+"rationale": "It is an immune demyelination of peripheral nerves.",
+"choiceRationales": {
+"A": "Botulism.",
+"B": "Not typical.",
+"C": "Myasthenia gravis.",
+"D": "Correct."
+},
+"questionBankCategory": "GENERATED",
+"origin": "GENERATED",
+"generationSource": "Written by Claude, patterned on this concept's samplex questions",
+"bookTitle": "Robbins & Cotran Pathologic Basis of Disease",
+"bookEdition": "10e",
+"bookChapter": "Ch. 27 Peripheral Nerves and Skeletal Muscles"
+},
+{
+"id": "GEN-PATHO-CNS-029",
+"subject": "PATHO",
+"topic": "PNS & CNS Pathology",
+"lectureLabel": "PNS & CNS Pathology",
+"questionType": "MCQ",
+"stem": "A schwannoma shows:",
+"choices": {
+"A": "Nerve running through the tumor",
+"B": "Fried-egg cells",
+"C": "Rosettes",
+"D": "Antoni A and Antoni B areas with Verocay bodies"
+},
+"correctAnswer": "D",
+"correctAnswerText": "Antoni A and Antoni B areas with Verocay bodies",
+"rationale": "The nerve of origin is pushed aside.",
+"choiceRationales": {
+"A": "Neurofibroma.",
+"B": "Oligodendroglioma.",
+"C": "Neuroblastoma.",
+"D": "Correct."
+},
+"questionBankCategory": "GENERATED",
+"origin": "GENERATED",
+"generationSource": "Written by Claude, patterned on this concept's samplex questions",
+"bookTitle": "Robbins & Cotran Pathologic Basis of Disease",
+"bookEdition": "10e",
+"bookChapter": "Ch. 27 Peripheral Nerves and Skeletal Muscles"
+}
+],
+"Neuromuscular disease: myasthenia gravis, Duchenne, dermatomyositis": [
+{
+"id": "GEN-PATHO-CNS-030",
+"subject": "PATHO",
+"topic": "PNS & CNS Pathology",
+"lectureLabel": "PNS & CNS Pathology",
+"questionType": "MCQ",
+"stem": "Myasthenia gravis is caused by:",
+"choices": {
+"A": "Antibodies against the acetylcholine receptor",
+"B": "Antibodies against calcium channels",
+"C": "Viral infection of motor neurons",
+"D": "Dystrophin loss"
+},
+"correctAnswer": "A",
+"correctAnswerText": "Antibodies against the acetylcholine receptor",
+"rationale": "About 10% have a thymoma.",
+"choiceRationales": {
+"A": "Correct.",
+"B": "Lambert-Eaton.",
+"C": "Polio.",
+"D": "Duchenne."
+},
+"questionBankCategory": "GENERATED",
+"origin": "GENERATED",
+"generationSource": "Written by Claude, patterned on this concept's samplex questions",
+"bookTitle": "Robbins & Cotran Pathologic Basis of Disease",
+"bookEdition": "10e",
+"bookChapter": "Ch. 27 Peripheral Nerves and Skeletal Muscles"
+},
+{
+"id": "GEN-PATHO-CNS-031",
+"subject": "PATHO",
+"topic": "PNS & CNS Pathology",
+"lectureLabel": "PNS & CNS Pathology",
+"questionType": "MCQ",
+"stem": "Duchenne muscular dystrophy results from:",
+"choices": {
+"A": "Trinucleotide repeat",
+"B": "Mitochondrial mutation",
+"C": "Antibodies to muscle",
+"D": "Absence of dystrophin from an X-linked mutation"
+},
+"correctAnswer": "D",
+"correctAnswerText": "Absence of dystrophin from an X-linked mutation",
+"rationale": "Calf pseudohypertrophy and Gowers sign are typical.",
+"choiceRationales": {
+"A": "Myotonic dystrophy.",
+"B": "Not typical.",
+"C": "Not typical.",
+"D": "Correct."
+},
+"questionBankCategory": "GENERATED",
+"origin": "GENERATED",
+"generationSource": "Written by Claude, patterned on this concept's samplex questions",
+"bookTitle": "Robbins & Cotran Pathologic Basis of Disease",
+"bookEdition": "10e",
+"bookChapter": "Ch. 27 Peripheral Nerves and Skeletal Muscles"
+}
+]
+},
+"GI, Liver and Pancreas": {
+"Viral hepatitis: serology, chronicity, morphology": [
+{
+"id": "GEN-PATHO-GI-001",
+"subject": "PATHO",
+"topic": "GI, Liver and Pancreas",
+"lectureLabel": "GI, Liver and Pancreas",
+"questionType": "MCQ",
+"stem": "A patient has HBsAg negative, anti-HBs positive and anti-HBc negative. This shows:",
+"choices": {
+"A": "Immunity from vaccination",
+"B": "Acute hepatitis B",
+"C": "Past infection with recovery",
+"D": "Chronic hepatitis B"
+},
+"correctAnswer": "A",
+"correctAnswerText": "Immunity from vaccination",
+"rationale": "Vaccination produces only anti-HBs.",
+"choiceRationales": {
+"A": "Correct.",
+"B": "HBsAg would be positive.",
+"C": "Anti-HBc would be positive.",
+"D": "HBsAg would be positive."
+},
+"questionBankCategory": "GENERATED",
+"origin": "GENERATED",
+"generationSource": "Written by Claude, patterned on this concept's samplex questions",
+"bookTitle": "Robbins & Cotran Pathologic Basis of Disease",
+"bookEdition": "10e",
+"bookChapter": "Ch. 18 Liver and Gallbladder"
+},
+{
+"id": "GEN-PATHO-GI-002",
+"subject": "PATHO",
+"topic": "GI, Liver and Pancreas",
+"lectureLabel": "GI, Liver and Pancreas",
+"questionType": "MCQ",
+"stem": "The hepatitis virus most likely to become chronic is:",
+"choices": {
+"A": "Hepatitis B in adults",
+"B": "Hepatitis A",
+"C": "Hepatitis E",
+"D": "Hepatitis C"
+},
+"correctAnswer": "D",
+"correctAnswerText": "Hepatitis C",
+"rationale": "Its RNA polymerase makes many errors, helping it escape immunity.",
+"choiceRationales": {
+"A": "Usually clears in adults.",
+"B": "Never chronic.",
+"C": "Rarely chronic.",
+"D": "Correct."
+},
+"questionBankCategory": "GENERATED",
+"origin": "GENERATED",
+"generationSource": "Written by Claude, patterned on this concept's samplex questions",
+"bookTitle": "Robbins & Cotran Pathologic Basis of Disease",
+"bookEdition": "10e",
+"bookChapter": "Ch. 18 Liver and Gallbladder"
+}
+],
+"Infectious enterocolitis: amoebiasis, Shigella, Salmonella, cholera, rotavirus": [
+{
+"id": "GEN-PATHO-GI-003",
+"subject": "PATHO",
+"topic": "GI, Liver and Pancreas",
+"lectureLabel": "GI, Liver and Pancreas",
+"questionType": "MCQ",
+"stem": "Flask-shaped ulcers in the colon are typical of:",
+"choices": {
+"A": "Shigella",
+"B": "Salmonella Typhi",
+"C": "Entamoeba histolytica",
+"D": "Vibrio cholerae"
+},
+"correctAnswer": "C",
+"correctAnswerText": "Entamoeba histolytica",
+"rationale": "Trophozoites may contain ingested red cells.",
+"choiceRationales": {
+"A": "Superficial ulcers.",
+"B": "Ileal ulcers.",
+"C": "Correct.",
+"D": "No ulcers."
+},
+"questionBankCategory": "GENERATED",
+"origin": "GENERATED",
+"generationSource": "Written by Claude, patterned on this concept's samplex questions",
+"bookTitle": "Robbins & Cotran Pathologic Basis of Disease",
+"bookEdition": "10e",
+"bookChapter": "Ch. 17 The Gastrointestinal Tract"
+},
+{
+"id": "GEN-PATHO-GI-004",
+"subject": "PATHO",
+"topic": "GI, Liver and Pancreas",
+"lectureLabel": "GI, Liver and Pancreas",
+"questionType": "MCQ",
+"stem": "Cholera causes watery diarrhea because its toxin:",
+"choices": {
+"A": "Destroys villi",
+"B": "Invades the mucosa",
+"C": "Raises cAMP in enterocytes, causing chloride secretion",
+"D": "Causes ulcers"
+},
+"correctAnswer": "C",
+"correctAnswerText": "Raises cAMP in enterocytes, causing chloride secretion",
+"rationale": "The bowel looks almost normal.",
+"choiceRationales": {
+"A": "Rotavirus.",
+"B": "Shigella.",
+"C": "Correct.",
+"D": "Not typical."
+},
+"questionBankCategory": "GENERATED",
+"origin": "GENERATED",
+"generationSource": "Written by Claude, patterned on this concept's samplex questions",
+"bookTitle": "Robbins & Cotran Pathologic Basis of Disease",
+"bookEdition": "10e",
+"bookChapter": "Ch. 17 The Gastrointestinal Tract"
+}
+],
+"Gastritis and H. pylori": [
+{
+"id": "GEN-PATHO-GI-005",
+"subject": "PATHO",
+"topic": "GI, Liver and Pancreas",
+"lectureLabel": "GI, Liver and Pancreas",
+"questionType": "MCQ",
+"stem": "H. pylori gastritis most often affects the:",
+"choices": {
+"A": "Duodenum only",
+"B": "Antrum",
+"C": "Cardia only",
+"D": "Fundus"
+},
+"correctAnswer": "B",
+"correctAnswerText": "Antrum",
+"rationale": "Autoimmune gastritis affects the body and fundus.",
+"choiceRationales": {
+"A": "Ulcers can occur there.",
+"B": "Correct.",
+"C": "Not typical.",
+"D": "Autoimmune."
+},
+"questionBankCategory": "GENERATED",
+"origin": "GENERATED",
+"generationSource": "Written by Claude, patterned on this concept's samplex questions",
+"bookTitle": "Robbins & Cotran Pathologic Basis of Disease",
+"bookEdition": "10e",
+"bookChapter": "Ch. 17 The Gastrointestinal Tract"
+},
+{
+"id": "GEN-PATHO-GI-006",
+"subject": "PATHO",
+"topic": "GI, Liver and Pancreas",
+"lectureLabel": "GI, Liver and Pancreas",
+"questionType": "MCQ",
+"stem": "Autoimmune gastritis differs from H. pylori gastritis by:",
+"choices": {
+"A": "Lymphoid follicles",
+"B": "Antibodies to parietal cells with pernicious anemia",
+"C": "Urease activity",
+"D": "Neutrophils in the antrum"
+},
+"correctAnswer": "B",
+"correctAnswerText": "Antibodies to parietal cells with pernicious anemia",
+"rationale": "It can lead to neuroendocrine hyperplasia.",
+"choiceRationales": {
+"A": "H. pylori.",
+"B": "Correct.",
+"C": "H. pylori.",
+"D": "H. pylori."
+},
+"questionBankCategory": "GENERATED",
+"origin": "GENERATED",
+"generationSource": "Written by Claude, patterned on this concept's samplex questions",
+"bookTitle": "Robbins & Cotran Pathologic Basis of Disease",
+"bookEdition": "10e",
+"bookChapter": "Ch. 17 The Gastrointestinal Tract"
+}
+],
+"Parasitic GI and liver disease: schistosomiasis, Chagas": [
+{
+"id": "GEN-PATHO-GI-007",
+"subject": "PATHO",
+"topic": "GI, Liver and Pancreas",
+"lectureLabel": "GI, Liver and Pancreas",
+"questionType": "MCQ",
+"stem": "Chronic Schistosoma mansoni infection of the liver causes:",
+"choices": {
+"A": "Pipestem periportal fibrosis and portal hypertension",
+"B": "Fatty liver",
+"C": "Hepatocellular adenoma",
+"D": "Cirrhosis with nodules"
+},
+"correctAnswer": "A",
+"correctAnswerText": "Pipestem periportal fibrosis and portal hypertension",
+"rationale": "Eggs lodge in portal vein branches.",
+"choiceRationales": {
+"A": "Correct.",
+"B": "Not typical.",
+"C": "Not typical.",
+"D": "Not typical."
+},
+"questionBankCategory": "GENERATED",
+"origin": "GENERATED",
+"generationSource": "Written by Claude, patterned on this concept's samplex questions",
+"bookTitle": "Robbins & Cotran Pathologic Basis of Disease",
+"bookEdition": "10e",
+"bookChapter": "Ch. 18 Liver and Gallbladder"
+}
+]
+},
+"Renal and Genitourinary": {
+"Glomerulonephritis: poststreptococcal, nephritic vs nephrotic": [
+{
+"id": "GEN-PATHO-RG-001",
+"subject": "PATHO",
+"topic": "Renal and Genitourinary",
+"lectureLabel": "Renal and Genitourinary",
+"questionType": "MCQ",
+"stem": "Post-streptococcal glomerulonephritis shows on electron microscopy:",
+"choices": {
+"A": "Linear IgG along the GBM",
+"B": "Subendothelial wire loops",
+"C": "Effacement of foot processes only",
+"D": "Subepithelial humps"
+},
+"correctAnswer": "D",
+"correctAnswerText": "Subepithelial humps",
+"rationale": "Serum C3 is low and recovery is usual in children.",
+"choiceRationales": {
+"A": "Anti-GBM disease.",
+"B": "Lupus.",
+"C": "Minimal change.",
+"D": "Correct."
+},
+"questionBankCategory": "GENERATED",
+"origin": "GENERATED",
+"generationSource": "Written by Claude, patterned on this concept's samplex questions",
+"bookTitle": "Robbins & Cotran Pathologic Basis of Disease",
+"bookEdition": "10e",
+"bookChapter": "Ch. 20 The Kidney"
+},
+{
+"id": "GEN-PATHO-RG-002",
+"subject": "PATHO",
+"topic": "Renal and Genitourinary",
+"lectureLabel": "Renal and Genitourinary",
+"questionType": "MCQ",
+"stem": "The nephritic syndrome is defined by:",
+"choices": {
+"A": "Painless hematuria only",
+"B": "Pyuria",
+"C": "Hematuria with red cell casts, mild proteinuria, hypertension and azotemia",
+"D": "Proteinuria over 3.5 g/day with edema"
+},
+"correctAnswer": "C",
+"correctAnswerText": "Hematuria with red cell casts, mild proteinuria, hypertension and azotemia",
+"rationale": "Nephrotic syndrome has heavy proteinuria.",
+"choiceRationales": {
+"A": "Not typical.",
+"B": "Infection.",
+"C": "Correct.",
+"D": "Nephrotic."
+},
+"questionBankCategory": "GENERATED",
+"origin": "GENERATED",
+"generationSource": "Written by Claude, patterned on this concept's samplex questions",
+"bookTitle": "Robbins & Cotran Pathologic Basis of Disease",
+"bookEdition": "10e",
+"bookChapter": "Ch. 20 The Kidney"
+}
+],
+"Urinary tract infection and pyelonephritis": [
+{
+"id": "GEN-PATHO-RG-003",
+"subject": "PATHO",
+"topic": "Renal and Genitourinary",
+"lectureLabel": "Renal and Genitourinary",
+"questionType": "MCQ",
+"stem": "The most common cause of urinary tract infection is:",
+"choices": {
+"A": "Pseudomonas",
+"B": "Proteus mirabilis",
+"C": "Staphylococcus aureus",
+"D": "Escherichia coli"
+},
+"correctAnswer": "D",
+"correctAnswerText": "Escherichia coli",
+"rationale": "Infection usually ascends from the urethra.",
+"choiceRationales": {
+"A": "Hospital.",
+"B": "Stones.",
+"C": "Not typical.",
+"D": "Correct."
+},
+"questionBankCategory": "GENERATED",
+"origin": "GENERATED",
+"generationSource": "Written by Claude, patterned on this concept's samplex questions",
+"bookTitle": "Robbins & Cotran Pathologic Basis of Disease",
+"bookEdition": "10e",
+"bookChapter": "Ch. 20 The Kidney"
+}
+],
+"Hemolytic uremic syndrome": [
+{
+"id": "GEN-PATHO-RG-004",
+"subject": "PATHO",
+"topic": "Renal and Genitourinary",
+"lectureLabel": "Renal and Genitourinary",
+"questionType": "MCQ",
+"stem": "Typical hemolytic uremic syndrome in children follows:",
+"choices": {
+"A": "Streptococcal pharyngitis",
+"B": "Shiga toxin-producing E. coli diarrhea",
+"C": "Viral hepatitis",
+"D": "Malaria"
+},
+"correctAnswer": "B",
+"correctAnswerText": "Shiga toxin-producing E. coli diarrhea",
+"rationale": "Toxin damages endothelium, causing microthrombi.",
+"choiceRationales": {
+"A": "PSGN.",
+"B": "Correct.",
+"C": "Not typical.",
+"D": "Not typical."
+},
+"questionBankCategory": "GENERATED",
+"origin": "GENERATED",
+"generationSource": "Written by Claude, patterned on this concept's samplex questions",
+"bookTitle": "Robbins & Cotran Pathologic Basis of Disease",
+"bookEdition": "10e",
+"bookChapter": "Ch. 20 The Kidney"
+}
+],
+"Testis and epididymis: orchitis, epididymitis, gonorrhea, syphilis": [
+{
+"id": "GEN-PATHO-RG-005",
+"subject": "PATHO",
+"topic": "Renal and Genitourinary",
+"lectureLabel": "Renal and Genitourinary",
+"questionType": "MCQ",
+"stem": "Epididymitis in a young sexually active man is most often due to:",
+"choices": {
+"A": "Chlamydia trachomatis or Neisseria gonorrhoeae",
+"B": "Tuberculosis",
+"C": "Mumps",
+"D": "E. coli"
+},
+"correctAnswer": "A",
+"correctAnswerText": "Chlamydia trachomatis or Neisseria gonorrhoeae",
+"rationale": "In older men, E. coli is more common.",
+"choiceRationales": {
+"A": "Correct.",
+"B": "Less common.",
+"C": "Orchitis.",
+"D": "Older men."
+},
+"questionBankCategory": "GENERATED",
+"origin": "GENERATED",
+"generationSource": "Written by Claude, patterned on this concept's samplex questions",
+"bookTitle": "Robbins & Cotran Pathologic Basis of Disease",
+"bookEdition": "10e",
+"bookChapter": "Ch. 21 The Lower Urinary Tract and Male Genital System"
+}
+],
+"Penis: condyloma, Bowen disease, HPV and squamous carcinoma": [
+{
+"id": "GEN-PATHO-RG-006",
+"subject": "PATHO",
+"topic": "Renal and Genitourinary",
+"lectureLabel": "Renal and Genitourinary",
+"questionType": "MCQ",
+"stem": "Condyloma acuminatum of the penis is caused by:",
+"choices": {
+"A": "HSV-2",
+"B": "HPV types 6 and 11",
+"C": "Treponema pallidum",
+"D": "HPV types 16 and 18"
+},
+"correctAnswer": "B",
+"correctAnswerText": "HPV types 6 and 11",
+"rationale": "Koilocytes are typical.",
+"choiceRationales": {
+"A": "Herpes.",
+"B": "Correct.",
+"C": "Syphilis.",
+"D": "High-risk types."
+},
+"questionBankCategory": "GENERATED",
+"origin": "GENERATED",
+"generationSource": "Written by Claude, patterned on this concept's samplex questions",
+"bookTitle": "Robbins & Cotran Pathologic Basis of Disease",
+"bookEdition": "10e",
+"bookChapter": "Ch. 21 The Lower Urinary Tract and Male Genital System"
+},
+{
+"id": "GEN-PATHO-RG-007",
+"subject": "PATHO",
+"topic": "Renal and Genitourinary",
+"lectureLabel": "Renal and Genitourinary",
+"questionType": "MCQ",
+"stem": "Bowen disease of the penis is:",
+"choices": {
+"A": "Squamous carcinoma in situ, linked to high-risk HPV",
+"B": "An invasive carcinoma",
+"C": "A benign wart",
+"D": "A fungal infection"
+},
+"correctAnswer": "A",
+"correctAnswerText": "Squamous carcinoma in situ, linked to high-risk HPV",
+"rationale": "It can progress to invasive carcinoma.",
+"choiceRationales": {
+"A": "Correct.",
+"B": "In situ.",
+"C": "Not benign.",
+"D": "Not fungal."
+},
+"questionBankCategory": "GENERATED",
+"origin": "GENERATED",
+"generationSource": "Written by Claude, patterned on this concept's samplex questions",
+"bookTitle": "Robbins & Cotran Pathologic Basis of Disease",
+"bookEdition": "10e",
+"bookChapter": "Ch. 21 The Lower Urinary Tract and Male Genital System"
+}
+]
+},
+"Female Genital Tract and Breast": {
+"HPV and cervical neoplasia": [
+{
+"id": "GEN-PATHO-FG-001",
+"subject": "PATHO",
+"topic": "Female Genital Tract and Breast",
+"lectureLabel": "Female Genital Tract and Breast",
+"questionType": "MCQ",
+"stem": "The single most important factor in cervical carcinoma is:",
+"choices": {
+"A": "Smoking alone",
+"B": "Oral contraceptive use alone",
+"C": "Herpes infection",
+"D": "Persistent high-risk HPV infection"
+},
+"correctAnswer": "D",
+"correctAnswerText": "Persistent high-risk HPV infection",
+"rationale": "HPV 16 and 18 cause most cases.",
+"choiceRationales": {
+"A": "Cofactor.",
+"B": "Minor factor.",
+"C": "Not the main cause.",
+"D": "Correct."
+},
+"questionBankCategory": "GENERATED",
+"origin": "GENERATED",
+"generationSource": "Written by Claude, patterned on this concept's samplex questions",
+"bookTitle": "Robbins & Cotran Pathologic Basis of Disease",
+"bookEdition": "10e",
+"bookChapter": "Ch. 22 The Female Genital Tract"
+},
+{
+"id": "GEN-PATHO-FG-002",
+"subject": "PATHO",
+"topic": "Female Genital Tract and Breast",
+"lectureLabel": "Female Genital Tract and Breast",
+"questionType": "MCQ",
+"stem": "Koilocytes on a Pap smear indicate:",
+"choices": {
+"A": "Herpes",
+"B": "HPV infection, usually LSIL",
+"C": "Candida",
+"D": "Invasive carcinoma"
+},
+"correctAnswer": "B",
+"correctAnswerText": "HPV infection, usually LSIL",
+"rationale": "They have wrinkled nuclei and perinuclear halos.",
+"choiceRationales": {
+"A": "Different change.",
+"B": "Correct.",
+"C": "Different change.",
+"D": "Not alone."
+},
+"questionBankCategory": "GENERATED",
+"origin": "GENERATED",
+"generationSource": "Written by Claude, patterned on this concept's samplex questions",
+"bookTitle": "Robbins & Cotran Pathologic Basis of Disease",
+"bookEdition": "10e",
+"bookChapter": "Ch. 22 The Female Genital Tract"
+}
+],
+"Inflammation of the breast and female genital tract": [
+{
+"id": "GEN-PATHO-FG-003",
+"subject": "PATHO",
+"topic": "Female Genital Tract and Breast",
+"lectureLabel": "Female Genital Tract and Breast",
+"questionType": "MCQ",
+"stem": "Acute mastitis and abscess most often occur:",
+"choices": {
+"A": "After menopause",
+"B": "In children",
+"C": "During breastfeeding, usually from Staphylococcus aureus",
+"D": "Only with tuberculosis"
+},
+"correctAnswer": "C",
+"correctAnswerText": "During breastfeeding, usually from Staphylococcus aureus",
+"rationale": "Cracked nipples let bacteria in.",
+"choiceRationales": {
+"A": "Not typical.",
+"B": "Not typical.",
+"C": "Correct.",
+"D": "Rare."
+},
+"questionBankCategory": "GENERATED",
+"origin": "GENERATED",
+"generationSource": "Written by Claude, patterned on this concept's samplex questions",
+"bookTitle": "Robbins & Cotran Pathologic Basis of Disease",
+"bookEdition": "10e",
+"bookChapter": "Ch. 23 The Breast"
+},
+{
+"id": "GEN-PATHO-FG-004",
+"subject": "PATHO",
+"topic": "Female Genital Tract and Breast",
+"lectureLabel": "Female Genital Tract and Breast",
+"questionType": "MCQ",
+"stem": "Chronic endometritis is diagnosed by finding:",
+"choices": {
+"A": "Eosinophils",
+"B": "Granulomas only",
+"C": "Neutrophils on the surface",
+"D": "Plasma cells in the endometrial stroma"
+},
+"correctAnswer": "D",
+"correctAnswerText": "Plasma cells in the endometrial stroma",
+"rationale": "It can follow retained products of conception.",
+"choiceRationales": {
+"A": "Not typical.",
+"B": "Only TB.",
+"C": "Acute.",
+"D": "Correct."
+},
+"questionBankCategory": "GENERATED",
+"origin": "GENERATED",
+"generationSource": "Written by Claude, patterned on this concept's samplex questions",
+"bookTitle": "Robbins & Cotran Pathologic Basis of Disease",
+"bookEdition": "10e",
+"bookChapter": "Ch. 22 The Female Genital Tract"
+}
+]
+},
+"Hematopathology": {
+"MALT lymphoma and its infectious triggers": [
+{
+"id": "GEN-PATHO-HM-001",
+"subject": "PATHO",
+"topic": "Hematopathology",
+"lectureLabel": "Hematopathology",
+"questionType": "MCQ",
+"stem": "Gastric MALT lymphoma may regress after:",
+"choices": {
+"A": "Eradication of H. pylori",
+"B": "Splenectomy",
+"C": "Chemotherapy only",
+"D": "Vaccination"
+},
+"correctAnswer": "A",
+"correctAnswerText": "Eradication of H. pylori",
+"rationale": "Tumors with t(11;18) usually do not respond.",
+"choiceRationales": {
+"A": "Correct.",
+"B": "Not related.",
+"C": "Not first line.",
+"D": "Not related."
+},
+"questionBankCategory": "GENERATED",
+"origin": "GENERATED",
+"generationSource": "Written by Claude, patterned on this concept's samplex questions",
+"bookTitle": "Robbins & Cotran Pathologic Basis of Disease",
+"bookEdition": "10e",
+"bookChapter": "Ch. 13 Diseases of White Blood Cells, Lymph Nodes, Spleen, and Thymus"
+},
+{
+"id": "GEN-PATHO-HM-002",
+"subject": "PATHO",
+"topic": "Hematopathology",
+"lectureLabel": "Hematopathology",
+"questionType": "MCQ",
+"stem": "Ocular adnexal MALT lymphoma has been linked to:",
+"choices": {
+"A": "Campylobacter jejuni",
+"B": "Chlamydia psittaci",
+"C": "Borrelia burgdorferi",
+"D": "H. pylori"
+},
+"correctAnswer": "B",
+"correctAnswerText": "Chlamydia psittaci",
+"rationale": "Each MALT site has its typical trigger.",
+"choiceRationales": {
+"A": "Intestine.",
+"B": "Correct.",
+"C": "Skin.",
+"D": "Stomach."
+},
+"questionBankCategory": "GENERATED",
+"origin": "GENERATED",
+"generationSource": "Written by Claude, patterned on this concept's samplex questions",
+"bookTitle": "Robbins & Cotran Pathologic Basis of Disease",
+"bookEdition": "10e",
+"bookChapter": "Ch. 13 Diseases of White Blood Cells, Lymph Nodes, Spleen, and Thymus"
+}
+],
+"Virus-associated lymphomas: EBV and HTLV-1": [
+{
+"id": "GEN-PATHO-HM-003",
+"subject": "PATHO",
+"topic": "Hematopathology",
+"lectureLabel": "Hematopathology",
+"questionType": "MCQ",
+"stem": "Adult T-cell leukemia/lymphoma is caused by:",
+"choices": {
+"A": "HHV-8",
+"B": "HIV",
+"C": "EBV",
+"D": "HTLV-1"
+},
+"correctAnswer": "D",
+"correctAnswerText": "HTLV-1",
+"rationale": "It is endemic in Japan and the Caribbean.",
+"choiceRationales": {
+"A": "Kaposi sarcoma.",
+"B": "Not directly.",
+"C": "B-cell lymphomas.",
+"D": "Correct."
+},
+"questionBankCategory": "GENERATED",
+"origin": "GENERATED",
+"generationSource": "Written by Claude, patterned on this concept's samplex questions",
+"bookTitle": "Robbins & Cotran Pathologic Basis of Disease",
+"bookEdition": "10e",
+"bookChapter": "Ch. 13 Diseases of White Blood Cells, Lymph Nodes, Spleen, and Thymus"
+},
+{
+"id": "GEN-PATHO-HM-004",
+"subject": "PATHO",
+"topic": "Hematopathology",
+"lectureLabel": "Hematopathology",
+"questionType": "MCQ",
+"stem": "In immunosuppressed patients, B-cell lymphomas are most often driven by:",
+"choices": {
+"A": "EBV",
+"B": "HTLV-1",
+"C": "HPV",
+"D": "HBV"
+},
+"correctAnswer": "A",
+"correctAnswerText": "EBV",
+"rationale": "Loss of T-cell control lets infected B cells grow.",
+"choiceRationales": {
+"A": "Correct.",
+"B": "T-cell.",
+"C": "Not typical.",
+"D": "Not typical."
+},
+"questionBankCategory": "GENERATED",
+"origin": "GENERATED",
+"generationSource": "Written by Claude, patterned on this concept's samplex questions",
+"bookTitle": "Robbins & Cotran Pathologic Basis of Disease",
+"bookEdition": "10e",
+"bookChapter": "Ch. 13 Diseases of White Blood Cells, Lymph Nodes, Spleen, and Thymus"
+}
+]
+},
+"Bone, Endocrine and Skin": {
+"Adrenal crisis and Waterhouse-Friderichsen syndrome": [
+{
+"id": "GEN-PATHO-BE-001",
+"subject": "PATHO",
+"topic": "Bone, Endocrine and Skin",
+"lectureLabel": "Bone, Endocrine and Skin",
+"questionType": "MCQ",
+"stem": "Waterhouse-Friderichsen syndrome is bilateral adrenal hemorrhage, classically from:",
+"choices": {
+"A": "Metastatic cancer",
+"B": "Autoimmune adrenalitis",
+"C": "Tuberculosis",
+"D": "Meningococcal sepsis"
+},
+"correctAnswer": "D",
+"correctAnswerText": "Meningococcal sepsis",
+"rationale": "It causes sudden adrenal failure and shock.",
+"choiceRationales": {
+"A": "Rare cause.",
+"B": "Chronic Addison.",
+"C": "Chronic Addison.",
+"D": "Correct."
+},
+"questionBankCategory": "GENERATED",
+"origin": "GENERATED",
+"generationSource": "Written by Claude, patterned on this concept's samplex questions",
+"bookTitle": "Robbins & Cotran Pathologic Basis of Disease",
+"bookEdition": "10e",
+"bookChapter": "Ch. 24 The Endocrine System"
+},
+{
+"id": "GEN-PATHO-BE-002",
+"subject": "PATHO",
+"topic": "Bone, Endocrine and Skin",
+"lectureLabel": "Bone, Endocrine and Skin",
+"questionType": "MCQ",
+"stem": "A patient on long-term prednisone develops shock after surgery. This is most likely:",
+"choices": {
+"A": "Cardiogenic shock",
+"B": "Septic shock only",
+"C": "Acute adrenal crisis from suppressed adrenal glands",
+"D": "Anaphylaxis"
+},
+"correctAnswer": "C",
+"correctAnswerText": "Acute adrenal crisis from suppressed adrenal glands",
+"rationale": "Stress doses of steroids are needed around surgery.",
+"choiceRationales": {
+"A": "Not typical.",
+"B": "Possible but not the key.",
+"C": "Correct.",
+"D": "Not typical."
+},
+"questionBankCategory": "GENERATED",
+"origin": "GENERATED",
+"generationSource": "Written by Claude, patterned on this concept's samplex questions",
+"bookTitle": "Robbins & Cotran Pathologic Basis of Disease",
+"bookEdition": "10e",
+"bookChapter": "Ch. 24 The Endocrine System"
+}
+],
+"Bone and joint infections: osteomyelitis, syphilis, Pott disease, septic arthritis": [
+{
+"id": "GEN-PATHO-BE-003",
+"subject": "PATHO",
+"topic": "Bone, Endocrine and Skin",
+"lectureLabel": "Bone, Endocrine and Skin",
+"questionType": "MCQ",
+"stem": "The most common cause of pyogenic osteomyelitis is:",
+"choices": {
+"A": "Staphylococcus aureus",
+"B": "Salmonella",
+"C": "Mycobacterium tuberculosis",
+"D": "E. coli"
+},
+"correctAnswer": "A",
+"correctAnswerText": "Staphylococcus aureus",
+"rationale": "Salmonella is typical in sickle cell disease.",
+"choiceRationales": {
+"A": "Correct.",
+"B": "Sickle cell.",
+"C": "Pott disease.",
+"D": "Neonates."
+},
+"questionBankCategory": "GENERATED",
+"origin": "GENERATED",
+"generationSource": "Written by Claude, patterned on this concept's samplex questions",
+"bookTitle": "Robbins & Cotran Pathologic Basis of Disease",
+"bookEdition": "10e",
+"bookChapter": "Ch. 26 Bones, Joints, and Soft Tissue Tumors"
+},
+{
+"id": "GEN-PATHO-BE-004",
+"subject": "PATHO",
+"topic": "Bone, Endocrine and Skin",
+"lectureLabel": "Bone, Endocrine and Skin",
+"questionType": "MCQ",
+"stem": "Pott disease is tuberculosis of the:",
+"choices": {
+"A": "Hip",
+"B": "Skull",
+"C": "Spine",
+"D": "Knee"
+},
+"correctAnswer": "C",
+"correctAnswerText": "Spine",
+"rationale": "It causes vertebral collapse and kyphosis.",
+"choiceRationales": {
+"A": "Not Pott.",
+"B": "Not Pott.",
+"C": "Correct.",
+"D": "Not Pott."
+},
+"questionBankCategory": "GENERATED",
+"origin": "GENERATED",
+"generationSource": "Written by Claude, patterned on this concept's samplex questions",
+"bookTitle": "Robbins & Cotran Pathologic Basis of Disease",
+"bookEdition": "10e",
+"bookChapter": "Ch. 26 Bones, Joints, and Soft Tissue Tumors"
+}
+],
+"Skin and mucosal viral lesions": [
+{
+"id": "GEN-PATHO-BE-005",
+"subject": "PATHO",
+"topic": "Bone, Endocrine and Skin",
+"lectureLabel": "Bone, Endocrine and Skin",
+"questionType": "MCQ",
+"stem": "Verruca vulgaris is caused by:",
+"choices": {
+"A": "HPV",
+"B": "Molluscum virus",
+"C": "HSV",
+"D": "Varicella"
+},
+"correctAnswer": "A",
+"correctAnswerText": "HPV",
+"rationale": "Converging hyperplastic rete ridges and koilocytes are typical.",
+"choiceRationales": {
+"A": "Correct.",
+"B": "Different lesion.",
+"C": "Not typical.",
+"D": "Different lesion."
+},
+"questionBankCategory": "GENERATED",
+"origin": "GENERATED",
+"generationSource": "Written by Claude, patterned on this concept's samplex questions",
+"bookTitle": "Robbins & Cotran Pathologic Basis of Disease",
+"bookEdition": "10e",
+"bookChapter": "Ch. 25 The Skin"
+}
+]
 }
 }
 }
