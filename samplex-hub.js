@@ -753,7 +753,7 @@
   /* SBR concepts are assigned question by question (read by hand, lesson by
      lesson) and published as samplex-concepts/<SUBJECT>.json. Lessons not
      done yet simply don't appear in SBR mode. */
-  var SB_FILE_VER = '1', SBF = {};
+  var SB_FILE_VER = '2', SBF = {};
   function sbLoad(subj, done) {
     var f = SBF[subj];
     if (f && f.data !== undefined) return done(f.data);
@@ -829,9 +829,14 @@
      answer is always the original letter, so the key never changes. */
   function qcPlain(s) { return String(s == null ? '' : s).replace(/<[^>]+>/g, ' ').replace(/\*\*|__/g, '').replace(/&gt;/g, '>').replace(/&lt;/g, '<').replace(/&amp;/g, '&').replace(/[＞]/g, '>').replace(/[＜]/g, '<').replace(/[＝]/g, '=').replace(/\s+/g, ' ').trim(); }
   function qcRelation(choice) {
-    var t = qcPlain(choice).toLowerCase().replace(/^[a-e]\s*[:.)]\s+/, '').replace(/\bitems?\b|\bquantit(?:y|ies)\b|#|\bthe\b/g, ' ').replace(/^\s*if\s+/, '').replace(/\s+/g, ' ').trim();
+    var t = qcPlain(choice).toLowerCase().replace(/^[a-e]\s*(?:[:.)]|—|–|-)\s+/, '').replace(/\bitems?\b|\bquantit(?:y|ies)\b|#|\bthe\b/g, ' ').replace(/\bno\.\s*(?=\d)/g, '').replace(/(\d)\s*\)/g, '$1').replace(/\(\s*(\d)/g, '$1').replace(/^\s*if\s+/, '').replace(/\s+/g, ' ').trim();
     if (/cannot be determined|can'?t be determined|undetermined|not be determined/.test(t)) return '?';
-    var one = '(?:1|i|first)', two = '(?:2|ii|second)';
+    if (/^(?:1 )?(?:has )?no (?:fixed |consistent )?relationship(?: (?:with|to) 2)?$|^(?:are |is )?not related$|^(?:they |1 and 2 )?cannot be compared$|^1 and 2 (?:are )?not related$|^there is no relationship$|^no relationship between (?:two|1 and 2)$/.test(t)) return 'nr';
+    if (/^1\s*=\s*1$/.test(t)) return '=';
+    if (/^(?:there is )?no change$/.test(t)) return 'none';
+    if (/^increase$/.test(t)) return 'up';
+    if (/^decrease$/.test(t)) return 'down';
+    var one = '(?:1|i|first|a)', two = '(?:2|ii|second|b)';
     var gt = '(?:>|is greater than|greater than|is more than|more than|is higher than|higher than|is larger than|larger than)';
     var lt = '(?:<|is less than|less than|is lower than|lower than|is smaller than|smaller than)';
     if (new RegExp('^' + one + '\\s*' + gt + '\\s*' + two + '$').test(t) || new RegExp('^' + two + '\\s*' + lt + '\\s*' + one + '$').test(t)) return '>';
@@ -840,7 +845,7 @@
     if (/^(?:increase\s*\/\s*)?direct(?: relationship)?$/.test(t)) return 'up';
     if (/^(?:decrease\s*\/\s*)?(?:inverse|indirect)(?:\s*\/\s*indirect)?(?: relationship)?$/.test(t)) return 'down';
     if (/^no (?:consistent )?(?:relationship|effect|change)(?:\s*\/\s*no (?:relationship|effect|change))?$/.test(t)) return 'none';
-    var vr = /^(?:increase in 1|1 increases?)\b(.*)$/.exec(t) || /^(no change in 2)$/.exec(t);
+    var vr = /^(?:an )?(?:increase in 1|increasing 1|1 increases?)\b(.*)$/.exec(t) || /^(no change in 2)$/.exec(t);
     if (vr) {
       var rest = vr[1];
       if (/no (?:change|effect)|not (?:change|affect)|unchanged|does not|no relationship/.test(rest)) return 'none';
@@ -861,6 +866,32 @@
     s = s.replace(/^(?:shade|write|choose|mark)\b[^]*?(?:cannot be determined|1\s*=\s*2|equal|no (?:effect|relationship|change))\s*[.,;:]?\s*/i, '');
     s = s.replace(/\s*\ba\.\s*1\s*>\s*2\b.*$/i, '');
     s = s.replace(/^\s*(?:in|for)\s+/i, function (m) { return m; }).replace(/^\s*\d{1,3}\s*[.)]\s+/, '').trim();
+    /* Generic legends ("A - if item 1 is > than item 2 …", "D. They cannot be compared") */
+    s = s.replace(/(?:^|\s)[a-d]\s*(?:[-–—:.=)]|\bif\b)\s*(?:if\s+)?(?:item\s*(?:no\.?\s*)?)?1\)?\s*(?:is\s*)?(?:[<>=]|greater|less|more|equal|has no relationship|no relationship|and 2\)? are equal)[^()]*?(?:item\s*(?:no\.?\s*)?)?2\)?(?:\s*are equal)?(?=\s|$)[,;.]?/ig, ' ')
+      .replace(/(?:^|\s)[a-d]\s*[-–—:.)]\s*(?:if\s+)?(?:they|items?)?\s*cannot be (?:compared|determined)[.,;]?/ig, ' ')
+      .replace(/(?:^|\s)[a-d]\s*[-–—:.)]\s*(?:an\s+)?increase in (?:item\s*)?1\b[^.]*?\b2\b[.,;]?/ig, ' ')
+      .replace(/\bwith other determinants fixed[^.]*\.?/ig, ' ').replace(/\bidentify the relationship in words\.?/ig, ' ')
+      .replace(/\bhow does an? (?:increase|change|rise) in (?:item\s*)?1 (?:affect|change) (?:item\s*)?2\s*\??/ig, ' ').replace(/^\s*(?:variation\s+relationships?|quantitative\s+comparisons?|qc|vr)\s*[:—–-]*\s*/i, '')
+      .replace(/\s+/g, ' ').trim();
+    /* Other item markers: A) B), (A) (B), (a) (b), (3) (4) */
+    if (!/\(\s*1\s*\)/.test(s)) {
+      var mk = [[/\(\s*a\s*\)/i, /\(\s*b\s*\)/i], [/(?:^|\s)a\)\s*/i, /(?:^|\s)b\)\s*/i], [/\(\s*3\s*\)/, /\(\s*4\s*\)/], [/(?:^|\s)a\.\s+/i, /(?:^|\s)b\.\s+/i]];
+      for (var mi = 0; mi < mk.length; mi++) if (mk[mi][0].test(s) && mk[mi][1].test(s)) { s = s.replace(mk[mi][0], ' (1) ').replace(mk[mi][1], ' (2) ').replace(/\s+/g, ' ').trim(); break; }
+    }
+    /* "Prompt / X / 2) Y" on separate lines */
+    var lines = String(stem || '').replace(/<br\s*\/?>/gi, '\n').split(/\n+/).map(qcPlain).map(function (l) { return l.replace(/\s+/g, ' ').trim(); }).filter(Boolean);
+    if (!/\(\s*1\s*\)/.test(s) && lines.length >= 3 && /^2\s*[.)]\s*\S/.test(lines[lines.length - 1]) && !/^\(?\s*2/.test(lines[lines.length - 2])) {
+      s = lines.slice(0, -2).join(' ').replace(QC_LEAD, '') + ' (1) ' + lines[lines.length - 2].replace(/^1\s*[.)]\s*/, '') + ' (2) ' + lines[lines.length - 1].replace(/^2\s*[.)]\s*/, '');
+    }
+    var mm;
+    /* "Item 1: X. Item 2: Y. If item 1 increases …" */
+    if ((mm = /item\s*1\s*:\s*(.+?)\.\s*item\s*2\s*:\s*(.+?)\.\s*(.*)$/i.exec(s))) return qcDone(mm[3], mm[1], mm[2], kind);
+    /* "if X increases, what happens to Y" with no markers */
+    if (kind === 'vr' && !/\(\s*1\s*\)/.test(s) && (mm = /^(.*?)\bif\s+(?:the\s+)?(.{2,60}?)\s+(?:increases|rises|is increased),?\s+what happens to\s+(?:the\s+)?(.{2,60}?)\s*(?:,\s*(.*?))?\??$/i.exec(s))) return qcDone([mm[1], mm[4]].filter(Boolean).join(' '), mm[2], mm[3], kind);
+    /* "X: Y" pair alone */
+    if ((mm = /^\s*([^:()]{1,40}?)\s*:\s*([^:()]{1,40}?)\s*$/.exec(s))) return qcDone('', mm[1], mm[2], kind);
+    /* "(1) X and (2) Y, how does …" */
+    if ((mm = /^(.*?)\(\s*1\s*\)\s*(.+?)\s+and\s+\(\s*2\s*\)\s*(.+?),\s*(.+)$/i.exec(s)) && mm[3].length <= 60) return qcDone(mm[1] + ' ' + mm[4].replace(/how does increasing \(1\) affect \(2\)/i, ''), mm[2], mm[3], kind);
     var m, item1, item2, prompt;
     if (kind === 'vr' && (m = /^(.*?)\bif\s+(.+?)\s*\(\s*1\s*\)\s*(?:increases?|rises)?\b(.*)(?:what happens to|how does(?: the)?|happens to|\bon|\bin)\s+(.+?)\s*\(\s*2\s*\)/i.exec(s))) {
       /* keep any condition between the two items ("…solely from increased Vd while clearance stays constant") */
@@ -876,6 +907,9 @@
     else if ((m = /^(.*?)(?:^|[\s:])1\s*[.)]\s+(.+?)\s+2\s*[.)]\s+(.+)$/i.exec(s))) { prompt = m[1]; item1 = m[2]; item2 = m[3]; }
     else if ((m = /^(.*?)\b([^:;]+?)\s*\(\s*1\s*\)\s*(?:vs\.?|versus|and|compared with)\s*([^:;]+?)\s*\(\s*2\s*\)\s*(.*)$/i.exec(s))) { prompt = m[1] + ' ' + m[4]; item1 = m[2]; item2 = m[3]; }
     else return null;
+    return qcDone(prompt, item1, item2, kind);
+  }
+  function qcDone(prompt, item1, item2, kind) {
     if (kind === 'vr' && /^(?:increases?|decreases?)\b/i.test(String(item1).trim())) return null;
     prompt = String(prompt || '')
       .replace(/\b(?:write|shade|choose|mark)\b.*?(?:(?:item\s*)?1\s*=\s*(?:item\s*)?2|equal|cannot be determined)\s*[.,;:]?/ig, ' ')
@@ -903,11 +937,36 @@
     return { prompt: prompt, item1: item1, item2: item2 };
   }
   var QC_CACHE = typeof WeakMap === 'function' ? new WeakMap() : null;
+  /* Choices that name the two items ("PTU > methimazole", "T4 = T3"): read
+     which name is item (1) from the stem. */
+  function qcNamed(q, raw) {
+    var pairs = {}, names = null;
+    q.letters.forEach(function (l) {
+      var m = /^\s*(?:\(\s*1\s*\)\s*)?(.+?)\s*([<>=])\s*(?:\(\s*2\s*\)\s*)?(.+?)\s*$/.exec(qcPlain(r_(q, l)));
+      if (m) pairs[l] = [m[1].toLowerCase(), m[2], m[3].toLowerCase()];
+    });
+    function r_(q, l) { return q.raw.choices[l]; }
+    var ls = Object.keys(pairs); if (ls.length < 3) return;
+    var a = pairs[ls[0]][0], b = pairs[ls[0]][2];
+    if (!ls.every(function (l) { var p = pairs[l]; return (p[0] === a && p[2] === b) || (p[0] === b && p[2] === a); })) return;
+    var st = qcPlain(q.raw.stem).toLowerCase(), ia = st.indexOf(a), ib = st.indexOf(b);
+    var stem = qcStem(q.raw.stem, 'qc'), i1 = stem ? stem.item1.toLowerCase() : '';
+    var aFirst = i1 ? (i1.indexOf(a) >= 0 || a.indexOf(i1) >= 0) && !(i1.indexOf(b) >= 0) : (ia >= 0 && ib >= 0 && ia < ib);
+    if (!aFirst && !(i1 && (i1.indexOf(b) >= 0 || b.indexOf(i1) >= 0)) && !(ia >= 0 && ib >= 0)) return;
+    ls.forEach(function (l) {
+      var p = pairs[l], op = p[1], leftIs1 = (p[0] === a) === aFirst;
+      raw[l] = op === '=' ? '=' : (op === '>') === leftIs1 ? '>' : '<';
+    });
+  }
   function sxQC(q) {
     if (!q || q.open || !q.raw || !q.letters || q.letters.length < 3 || q.letters.length > 4) return null;
     if (QC_CACHE && QC_CACHE.has(q)) return QC_CACHE.get(q);
     var r = q.raw, rel = {}, by = {}, ok = true;
-    q.letters.forEach(function (l) { var v = qcRelation(r.choices[l]); if (!v || by[v]) ok = false; rel[l] = v; by[v] = l; });
+    var raw = {};
+    q.letters.forEach(function (l) { raw[l] = qcRelation(r.choices[l]); });
+    if (q.letters.some(function (l) { return !raw[l]; })) qcNamed(q, raw);
+    var hasQ = q.letters.some(function (l) { return ['>', '<', '='].indexOf(raw[l]) >= 0; });
+    q.letters.forEach(function (l) { var v = raw[l]; if (v === 'nr' || (v === 'none' && hasQ)) v = hasQ ? '?' : 'none'; if (!v || by[v]) ok = false; rel[l] = v; by[v] = l; });
     var kind = ok && by['>'] && by['<'] && by['='] && q.letters.length === (by['?'] ? 4 : 3) ? 'qc'
       : ok && by.up && by.down && by.none && q.letters.length === 3 ? 'vr' : '';
     var out = null;
