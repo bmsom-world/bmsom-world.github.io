@@ -1829,12 +1829,26 @@
     var content=index===at?p:q;
     return {rows:[x,y],key:JSON.stringify(['BMSOM-SAMPLEX-CASE-v1',a,b]),meta:{instructions:p.instructions,vignette:p.vignette,prompt:content.prompt,position:index-at+1}};
   }
+  // Approve against the same recorded pair even if filters hide its sibling.
+  // The exact-source digest still gates what is displayed.
+  function sxCaseEntries(q) {
+    var entries = [], seen = new Set();
+    [D, view].forEach(function (rows) {
+      var at = rows.indexOf(q);
+      if (at < 0) return;
+      [at - 1, at].forEach(function (i) {
+        var entry = sxCaseInput(rows, at, i);
+        if (entry && !seen.has(entry.key)) { seen.add(entry.key); entries.push(entry); }
+      });
+    });
+    return entries;
+  }
   function sxCaseContext(q) {
     if(SUBJ!=='PHARMA'||!q||!q.raw||!/^For numbers\s/i.test(String(q.raw.stem||''))||!sxCasePairApprovals.size||
         !window.isSecureContext||!window.crypto||!window.crypto.subtle||typeof TextEncoder!=='function')return null;
-    for(var i=idx-1;i<=idx;i++){
-      var entry=sxCaseInput(view,idx,i);
-      if(!entry)continue;
+    var entries=sxCaseEntries(q);
+    for(var i=0;i<entries.length;i++){
+      var entry=entries[i];
       var record=sxCasePairState.get(entry.rows[0]);
       if(record&&record.key===entry.key){if(record.allowed)return entry.meta;continue;}
       sxCaseDigest(entry);
@@ -1849,7 +1863,7 @@
       var hash=Array.prototype.map.call(new Uint8Array(buffer),function(n){return ('0'+n.toString(16)).slice(-2);}).join('');
       if(!sxCasePairApprovals.has(hash))return;
       state.allowed=true;
-      var candidate=[idx-1,idx].map(function(at){return sxCaseInput(view,idx,at);}).some(function(now){return now&&now.key===state.key;});
+      var candidate=sxCaseEntries(view[idx]).some(function(now){return now.key===state.key;});
       if(SUBJ==='PHARMA'&&candidate)renderCard();
     }).catch(function(){/* Incomplete or unsupported sessions keep the ordinary single question. */});
   }
