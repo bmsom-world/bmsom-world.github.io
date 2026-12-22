@@ -208,9 +208,48 @@
     });
     return t;
   }
+  /* Scanned papers were transcribed with the page's own line wraps. Join those
+     wraps so text fills the card; keep breaks that carry structure
+     (instructions, headings, lists, lab values, paired items). Display only. */
+  var SX_OPEN_END = /(?:^|[\s(])(?:an|the|both|all|such|each|any|of|to|in|on|at|by|for|from|with|without|and|or|nor|but|is|are|was|were|be|been|being|has|have|had|as|that|than|which|who|whose|when|while|if|because|due|her|his|their|its|this|these|those|into|after|before|during|between|about|will|would|can|could|may|should|must|not|no|most|more|per|via|through|against|under|over|following|dr\.|mr\.|mrs\.|ms\.|vs\.?)$/i;
+  var SX_MARKER = /^(?:[-•◦▪‣*+](?!\*)\s*|\(?(?:\d{1,3}|[A-Za-z]|[ivx]{1,4})[.)](?=\s|$)|\(\d{1,2}\)|\d{1,3}\)|[A-J]\s*[:=]|[A-J]\s+[–-]\s|[A-J]\s+if\b|(?:item|choice|column|answer|statement|assertion|reason)s?\b\s*(?:#|\d|[A-J]\b|:))/i;
+  var SX_INSTRUCTION = /^(?:\[|true or false|t\s*\/\s*f\b|match|matching|quantitative|for (?:items?|numbers?|questions?|nos?)\b|items?\b|questions?\s+\d|(?:choose|select|mark|shade|write|give|qc|vr)\b|directions?|instructions?|identif|classify|legend|use the|refer|case\b|answer\b|modified|give (?:one|the)\b)/i;
+  function sxBare(s) { return s.replace(/\*\*|__|<\/?(?:u|b|i|em|strong|mark|sup|sub)>/gi, '').replace(/\s+/g, ' ').trim(); }
+  function reflow(value) {
+    var raw = String(value == null ? '' : value);
+    if (!/[\r\n]|<br/i.test(raw)) return raw;
+    var lines = raw.replace(/\r\n?/g, '\n').replace(/<br\s*\/?>/gi, '\n').split('\n');
+    var bare = lines.map(sxBare), out = lines[0].trim();
+    /* A lower-case continuation elsewhere proves this text was page-wrapped. */
+    function sure(i) {
+      var a = bare[i], b = bare[i + 1];
+      if (!a || !b || /[:;=|]$/.test(a) || SX_MARKER.test(b)) return false;
+      if (/[|=]|\t/.test(a) && /[|=]|\t/.test(b)) return false;
+      if (SX_INSTRUCTION.test(b) && /^[A-Z[]/.test(b)) return false;
+      if (SX_OPEN_END.test(a) || /(?:^|\s)a$/.test(a) || /,$|\s\(\d\)$/.test(a) || /[a-z]-$/.test(a) && /^[a-z]/.test(b)) return true;
+      /* After an instruction the last line is the item itself, never a wrap. */
+      if (SX_INSTRUCTION.test(a) && (i + 1 >= last || a.length < 25 || !/^\S+\s+\S/.test(b))) return false;
+      return /^[(\u03b1-\u03c9a-z]/.test(b) && /[A-Za-z0-9%)]$/.test(a);
+    }
+    var last = bare.length - 1; while (last > 0 && !bare[last]) last--;
+    var wraps = 0, width = 0, instr = SX_INSTRUCTION.test(bare[0]);
+    for (var i = 0; i + 1 < lines.length; i++) if (sure(i)) { wraps++; width = Math.max(width, bare[i].length); }
+    for (i = 0; i + 1 < lines.length; i++) {
+      var a = bare[i], b = bare[i + 1], join = sure(i);
+      /* In wrapped prose, a full-width line also runs on into a capital or number. */
+      if (!join && a && b && wraps && !SX_MARKER.test(b) && !instr && !SX_INSTRUCTION.test(b) &&
+          !/[:;=|]$/.test(a) && a.length >= 20 && a.length >= width * 0.75 && /[A-Za-z0-9,.%)]$/.test(a) && /^[A-Z0-9(]/.test(b)) join = true;
+      var next = lines[i + 1].trim();
+      if (!join) { out += '\n' + next; instr = SX_INSTRUCTION.test(b); }
+      else if (/[a-z]-$/.test(a) && /^[a-z]/.test(b)) out += next;
+      else out += ' ' + next;
+    }
+    return out.replace(/\n{3,}/g, '\n\n').trim();
+  }
   // Keep question wording and semantic typography; omit authored answer cues.
   // Unknown/attributed HTML remains escaped just like the feedback renderer.
   function questionFace(value, answered) {
+    value = reflow(value);
     if (answered) return rich(value);
     return esc(value)
       .replace(/&lt;\/?(?:u|b|strong|mark)&gt;/gi, '')
@@ -1610,7 +1649,7 @@
   }
   function sxmBox(label,value,answered) {
     if(!value)return '';
-    return '<section class="sxXp rBlocks" aria-label="'+esc(label)+'"><strong>'+esc(label)+'</strong><p style="white-space:pre-wrap">'+(answered?esc(value):questionFace(value,false))+'</p></section>';
+    return '<section class="sxXp rBlocks" aria-label="'+esc(label)+'"><strong>'+esc(label)+'</strong><p style="white-space:pre-wrap">'+(answered?esc(reflow(value)):questionFace(value,false))+'</p></section>';
   }
   function sxmActive() {
     var q = view[idx], id = q && q.id;
