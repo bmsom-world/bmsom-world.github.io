@@ -1748,29 +1748,34 @@
     fillHub(SUBJ);
   }
   /* Load a subject's pack and render it into the mounted hub. */
+  var usLoadGeneration = 0;
   function fillHub(subj) {
     if(nbActive()){fillNbmsom();return;}
+    var generation = ++usLoadGeneration, mount = mounted;
+    function current() { return generation === usLoadGeneration && !!mount && mounted === mount && !nbActive() && mount.subj === subj; }
     loading = true;
     /* Let the lesson list paint first; the hub fills itself in a moment. */
     var idle = window.requestIdleCallback || function (f) { return setTimeout(f, 60); };
     new Promise(function (go) { idle(function () { go(); }, { timeout: 600 }); }).then(function () {
+      if (!current()) return [];
       if (PREPPED[subj]) return PREPPED[subj];
       var partialN = 0;
       return loadSubject(subj, function (n) {
-        if(!mounted||nbActive()||mounted.subj!==subj)return;
+        if(!current())return;
         var l = $('#usLoad'); if (l) l.textContent = n ? 'Downloading the question bank… ' + n.toLocaleString() + ' so far. Questions appear as soon as the first part arrives.' : 'Loading questions…';
         else if (partialN && mounted && mounted.subj === subj) { var sb = $('#usSub'); if (sb && !/still downloading/.test(sb.textContent)) sb.textContent += ' · still downloading, more questions will appear'; }
       }, function (rows) {
+        if (!current()) return;
         var p = rows.map(prep);
-        if (!p.length || !mounted || mounted.subj !== subj) return;
+        if (!p.length) return;
         partialN = p.length; show(subj, p, true);
-      }).then(function (rows) { var p = rows.map(prep); if (p.length && rows.complete !== false) PREPPED[subj] = p; return p; });
+      }).then(function (rows) { if (!current()) return []; var p = rows.map(prep); if (p.length && rows.complete !== false) PREPPED[subj] = p; return p; });
     }).then(function (prepped) {
-      if(!mounted||nbActive()||mounted.subj!==subj)return;
+      if(!current())return;
       loading = false;
       show(subj, prepped, false);
     }).catch(function () {
-      if(!mounted||nbActive()||mounted.subj!==subj)return;
+      if(!current())return;
       loading = false;
       var f = $('#usFilters'); if (f) { f.hidden = false; f.innerHTML = '<div class="usEmpty">Could not load the questions. Reload the page, then try again.<br><button class="usBtn" id="usRetry">Try again</button></div>'; }
     });
