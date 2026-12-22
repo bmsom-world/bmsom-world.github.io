@@ -12,6 +12,8 @@
     DOCK + '{bottom:calc(12px + env(safe-area-inset-bottom,0px))!important;translate:0 var(--bm-visible-dock-y,0px)!important}',
     /* The music button sat on top of the start of the Friends · Map pill. */
     '#bmw-radio .bmw-launch{bottom:calc(70px + env(safe-area-inset-bottom,0px))!important}',
+    /* Keep the generic save note small so it never hides an answer choice. */
+    '#bmsomSyncPill{font-size:11px!important;padding:3px 9px!important;line-height:1.4!important;opacity:.9}',
     // On phones the music button sat on top of labels; keep it smaller and faded until touched.
     '@media (max-width:640px){#bmw-radio .bmw-launch{width:38px!important;height:38px!important;left:10px!important;opacity:.55}#bmw-radio .bmw-launch:hover,#bmw-radio .bmw-launch:focus-visible,#bmw-radio .bmw-launch:active{opacity:1}#bmw-radio .bmw-launch svg{width:18px!important;height:18px!important}}',
     /* Question pictures in the main quiz: centred, never wider than the card. */
@@ -83,7 +85,10 @@
       var scaleY = el.offsetHeight > 0 ? rect.height / el.offsetHeight : 1;
       if (!isFinite(scaleY) || scaleY < .1) scaleY = 1;
       var prev = parseFloat(el.style.getPropertyValue('--bm-visible-dock-y')) || 0;
-      var next = Math.round(prev + delta / scaleY);
+      /* In iPad split views and Stage Manager windows the visual viewport can
+         report a short height, which lifted these pills into the middle of the
+         question. Never move them more than 80px from their normal place. */
+      var next = Math.max(-80, Math.min(80, Math.round(prev + delta / scaleY)));
       if (isFinite(next) && next !== prev) el.style.setProperty('--bm-visible-dock-y', next + 'px');
     }
   }

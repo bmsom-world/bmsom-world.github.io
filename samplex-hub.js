@@ -7,6 +7,43 @@
   if (window.__bmsomSamplexHub) return;
   window.__bmsomSamplexHub = true;
 
+  /* An open tab keeps running the code it loaded, so a student who leaves the
+     site open never sees fixes. The hub's own address carries its build
+     (samplex-hub.js?v=85); loader.js names the newest one. When loader.js
+     names a newer build, the page reloads the next time it comes back into
+     view (answers are already saved), or shows a reload note while open. */
+  (function () {
+    var me = document.currentScript, m = me && /\/([\w-]+\.js)\?v=(\d+)/.exec(me.src || '');
+    if (!m || !window.fetch) return;
+    var file = m[1], mine = +m[2], hidden = false, newer = 0, last = 0;
+    function check(then) {
+      if (Date.now() - last < 60000) { if (then) then(); return; }
+      last = Date.now();
+      fetch('/loader.js?nc=' + Date.now(), { cache: 'no-store' }).then(function (r) { return r.ok ? r.text() : ''; }).then(function (t) {
+        var v = new RegExp(file.replace('.', '\\.') + '\\?v=(\\d+)').exec(t || '');
+        if (v && +v[1] > mine) newer = +v[1];
+        if (then) then();
+      }, function () { if (then) then(); });
+    }
+    function note() {
+      if (!newer || document.getElementById('sxNewBuild')) return;
+      var b = document.createElement('button'); b.id = 'sxNewBuild'; b.type = 'button';
+      b.textContent = 'The Samplex Hub was updated. Tap to reload.';
+      b.style.cssText = 'position:fixed;left:50%;top:calc(10px + env(safe-area-inset-top,0px));transform:translateX(-50%);z-index:2147483646;padding:7px 14px;border-radius:999px;border:1px solid #73a8ff;background:#15143c;color:#edefff;font:600 13px/1.3 system-ui,sans-serif;cursor:pointer;box-shadow:0 3px 14px rgba(0,0,0,.35)';
+      b.onclick = function () { location.reload(); };
+      document.body.appendChild(b);
+    }
+    document.addEventListener('visibilitychange', function () {
+      if (document.hidden) { hidden = true; return; }
+      if (!hidden) return; hidden = false;
+      if (newer) { location.reload(); return; }
+      last = 0; check(function () { if (newer) location.reload(); });
+    });
+    window.addEventListener('pageshow', function (e) { if (e.persisted) { last = 0; check(function () { if (newer) location.reload(); }); } });
+    setInterval(function () { if (!document.hidden) check(note); }, 4 * 60000);
+    setTimeout(function () { check(note); }, 20000);
+  })();
+
   var DB_NAME = 'bmsom-question-cache-v2';
   var STORE_KEY = 'bmsom-samplex-hub-v1|';
   var $ = function (s, r) { return (r || document).querySelector(s); };
@@ -147,6 +184,7 @@
     '#sxHub .sxEmpty{text-align:center;color:var(--mute);padding:28px 0}',
     '#sxHub .sxGridBox{background:var(--p);border:1px solid var(--line);border-radius:6px;padding:11px}',
     '#sxHub .sxGh{display:flex;justify-content:space-between;font-size:12.5px;color:var(--mute);font-weight:700;margin-bottom:8px}',
+    '#sxHub .sxGh{align-items:center;gap:8px}#sxHub .sxSaveNote{margin-left:auto;padding:2px 9px;border-radius:999px;border:1px solid #6b5a2a;background:rgba(255,212,121,.12);color:#c99a2e;font:600 11.5px/1.4 Arial,Helvetica,sans-serif}body.darkMode #sxHub .sxSaveNote{color:#ffd479}#sxHub .sxSaveNote.s-wait{opacity:.8}#sxHub .sxSaveNote+#sxGstat{margin-left:0}',
     '#sxHub .sxGrid{display:grid;grid-template-columns:repeat(auto-fill,minmax(36px,1fr));gap:5px;max-height:240px;overflow-y:auto;overflow-x:hidden;padding:2px;scrollbar-color:var(--line2) var(--p);scrollbar-width:thin}',
     '#sxHub .sxSq{width:100%;padding:0;line-height:30px;text-align:center;border:1px solid var(--line);background:var(--p2);border-radius:3px;height:32px;font-size:11.5px;font-weight:700;color:var(--mute)}',
     '#sxHub .sxSq.s-ok{background:#2f855a;border-color:#2f855a;color:#fff}#sxHub .sxSq.s-bad{background:#c2414b;border-color:#c2414b;color:#fff}',
@@ -195,8 +233,8 @@
     '#sxHub .sxBtn.s-go{margin-top:10px}',
     '#sxHub .sxBarsWide li{grid-template-columns:1fr 150px 46px 40px}',
     '#sxHub .sxRepD{margin:-2px 0 10px;font-size:12.5px;color:var(--mute)}#sxHub .sxRepD summary{cursor:pointer;font-weight:700;color:var(--gold,#c9a84a)}#sxHub .sxRepD ul{margin:6px 0 0;padding-left:18px}#sxHub .sxRepD li{margin:2px 0}#sxHub .sxRepD li.s-me{font-weight:700;color:var(--ink)}',
-    '#sxHub .sxCl{border:1px solid var(--line);background:var(--p2);border-radius:6px;padding:10px 12px;margin:0 0 12px}#sxHub .sxClHead{display:flex;flex-wrap:wrap;gap:6px 12px;align-items:baseline;justify-content:space-between}#sxHub .sxClHead b{color:var(--gold,#c9a84a)}#sxHub .sxClHead .sxClT{font-weight:700;color:var(--ink);font-size:14px}#sxHub .sxClHead span{font-size:12px;color:var(--mute)}',
-    '#sxHub .sxClDots{display:flex;flex-wrap:wrap;gap:5px;margin:8px 0}#sxHub .sxClDots .sxSq{width:34px;flex:0 0 34px}#sxHub .sxClNav{display:flex;flex-wrap:wrap;gap:6px;align-items:center}#sxHub .sxClNav select{flex:1 1 12rem;min-width:0;max-width:100%;padding:6px;border:1px solid var(--line);border-radius:5px;background:var(--p);color:var(--ink);font:inherit;font-size:12.5px}',
+    '#sxHub .sxCl{border:1px solid var(--line);background:var(--p2);border-radius:8px;padding:12px 14px;margin:0 0 12px}#sxHub .sxClTop{display:flex;flex-wrap:wrap;gap:4px 12px;align-items:baseline;justify-content:space-between}#sxHub .sxClLes{font-weight:700;color:var(--gold,#c9a84a);font-size:14px}#sxHub .sxClMeta,#sxHub .sxClSub{font-size:12px;color:var(--mute)}#sxHub .sxClName{font-weight:700;font-size:16px;line-height:1.35;color:var(--ink);margin:4px 0 8px}#sxHub .sxClProg{height:5px;border-radius:3px;background:var(--line);overflow:hidden;margin:0 0 5px}#sxHub .sxClProg i{display:block;height:100%;background:var(--okln,#45c97a)}',
+    '#sxHub .sxClDots{display:flex;flex-wrap:wrap;gap:5px;margin:9px 0}#sxHub .sxClDots .sxSq{width:34px;flex:0 0 34px}#sxHub .sxClNav{display:flex;flex-wrap:wrap;gap:8px;align-items:flex-end}#sxHub .sxClSel{display:flex;flex-direction:column;gap:2px;flex:1 1 14rem;min-width:0;font-size:11px;font-weight:700;color:var(--mute);text-transform:uppercase;letter-spacing:.04em}#sxHub .sxClSel select{width:100%;min-width:0;max-width:100%;padding:7px;border:1px solid var(--line);border-radius:5px;background:var(--p);color:var(--ink);font:inherit;font-size:13px;font-weight:400;text-transform:none;letter-spacing:normal}#sxHub .sxClBtns{display:flex;gap:6px;flex:1 1 100%}#sxHub .sxClBtns .sxBtn{flex:1 1 0}',
     '#sxHub .sxQcHead{display:flex;flex-wrap:wrap;gap:8px;align-items:baseline;margin:6px 0 8px}#sxHub .sxQcK{font-size:11px;font-weight:800;letter-spacing:.06em;border:1px solid var(--line);border-radius:4px;padding:2px 6px;color:var(--mute)}#sxHub .sxQcP{font-size:16px;font-weight:700;color:var(--ink)}#sxHub .sxQcCond{margin:0 0 8px;color:var(--mute);font-size:13.5px}',
     '#sxHub .sxQcBoxes{display:grid;grid-template-columns:1fr 1fr;gap:10px;margin:0 0 12px}#sxHub .sxQcBox{border:1px solid var(--line);border-radius:8px;padding:12px 14px;background:var(--p2);font-size:15px;color:var(--ink);display:flex;gap:10px;align-items:baseline;min-width:0;overflow-wrap:anywhere}#sxHub .sxQcN{flex:0 0 auto;display:inline-grid;place-items:center;width:24px;height:24px;border-radius:50%;background:var(--blue);color:#fff;font-weight:800;font-size:12px}',
     '#sxHub .sxQcLeg{margin:0 0 10px;font-size:14px;color:var(--mute)}#sxHub .sxQcLeg b{color:var(--ink)}#sxHub .sxQcDot{margin:0 8px;opacity:.6}',
@@ -372,7 +410,7 @@
     }
     return out.join('');
   }
-  function plain(s) { return String(s || '').replace(/<[^>]+>/g, '').replace(/\*\*/g, ''); }
+  function plain(s) { return String(s || '').replace(/<\/?[a-z][a-z0-9]*(?:\s[^<>]*)?\/?>/gi, '').replace(/\*\*/g, ''); }
   /* True/False can carry the same source explanation in two fields. Flatten
      harmless formatting for comparison only; render the original untouched. */
   function tfRationaleKey(value) {
@@ -568,7 +606,7 @@
     .forEach(function (w) { RX_STOP[w] = 1; });
   var RX_TRIVIAL = /^(?:t|f|true|false|yes|no|both|neither|all of the above|none of the above|all of these|none of these|[a-e]|[a-e] and [a-e]|[ivx]+(?: and [ivx]+)*)$/;
   function rxWords(s) {
-    var t = String(s == null ? '' : s).replace(/<[^>]+>/g, ' ').replace(/\*\*|__/g, '')
+    var t = String(s == null ? '' : s).replace(/<\/?[a-z][a-z0-9]*(?:\s[^<>]*)?\/?>/gi, ' ').replace(/\*\*|__/g, '')
       .replace(/&nbsp;/g, ' ').replace(/&amp;/g, '&').toLowerCase();
     if (t.normalize) t = t.normalize('NFKD').replace(/[\u0300-\u036f]/g, '');
     t = t.replace(/^\s*(?:q(?:uestion)?\s*)?\(?\d{1,3}[.)\]:]\s+/, '');
@@ -740,7 +778,7 @@
    'statement statements true correct except none best least most likely what which with this that from into than').split(' ')
     .forEach(function (w) { SB_STOP[w] = 1; });
   function sbWords(s) {
-    var t = String(s == null ? '' : s).replace(/<[^>]+>/g, ' ').replace(/\*\*|__/g, '').toLowerCase();
+    var t = String(s == null ? '' : s).replace(/<\/?[a-z][a-z0-9]*(?:\s[^<>]*)?\/?>/gi, ' ').replace(/\*\*|__/g, '').toLowerCase();
     if (t.normalize) t = t.normalize('NFKD').replace(/[\u0300-\u036f]/g, '');
     return (t.match(/[a-z][a-z0-9-]*[a-z0-9]/g) || []).filter(function (w) { return w.length > 2 && !SB_STOP[w] && !RX_STOP[w]; });
   }
@@ -753,7 +791,7 @@
   /* SBR concepts are assigned question by question (read by hand, lesson by
      lesson) and published as samplex-concepts/<SUBJECT>.json. Lessons not
      done yet simply don't appear in SBR mode. */
-  var SB_FILE_VER = '12', SBF = {};
+  var SB_FILE_VER = '13', SBF = {};
   function sbLoad(subj, done) {
     var f = SBF[subj];
     if (f && f.data !== undefined) return done(f.data);
@@ -781,12 +819,16 @@
           var n = Object.keys(seenG).length;
           if (n < 2) return;
           var tp = Object.keys(tps).sort(function (u, v) { return tps[v] - tps[u]; })[0];
-          var cl = { tp: tp, label: String(c.n || ''), n: n, lesson: lesson };
+          var cl = { tp: tp, label: String(c.n || ''), n: n, lesson: lesson, short: String((data.short && data.short[lesson]) || lesson) };
           mem.forEach(function (q) { q.cl = cl; });
           clusters.push(cl);
         });
       });
-      clusters.sort(function (u, v) { return (TPO.indexOf(u.tp) < 0 ? 999 : TPO.indexOf(u.tp)) - (TPO.indexOf(v.tp) < 0 ? 999 : TPO.indexOf(v.tp)) || v.n - u.n || (u.label < v.label ? -1 : 1); });
+      /* Course order (the order lessons are listed in the concepts file),
+         then the biggest concepts first within each lesson. */
+      var LO = Object.keys((data && data.lessons) || {});
+      var lo = function (c) { var k = LO.indexOf(c.lesson); return k < 0 ? 999 : k; };
+      clusters.sort(function (u, v) { return lo(u) - lo(v) || (u.lesson < v.lesson ? -1 : u.lesson > v.lesson ? 1 : 0) || v.n - u.n || (u.label < v.label ? -1 : 1); });
       clusters.forEach(function (c, k) { c.id = 'cl' + k; c.k = k; });
       SB.clusters = clusters; SB.ready = true; SB.none = !clusters.length; SBC[key] = SB;
       if (mounted && mounted.subj === subj && SUBJ === subj && S.tab === 'sbr') all();
@@ -799,23 +841,42 @@
     var from = idx, to = idx;
     while (from > 0 && view[from - 1].cl === c) from--;
     while (to < view.length - 1 && view[to + 1].cl === c) to++;
-    var list = [], seen = {};
-    view.forEach(function (x, j) { if (x.cl && !seen[x.cl.id]) { seen[x.cl.id] = 1; list.push([x.cl, j]); } });
-    var at = 0; list.forEach(function (e, k) { if (e[0] === c) at = k; });
+    /* Lessons in course order, each with its concepts; counts and progress
+       come from the questions in the current view. */
+    var lessons = [], byL = {}, seen = {};
+    view.forEach(function (x, j) {
+      var k = x.cl; if (!k) return;
+      var L = byL[k.lesson];
+      if (!L) { L = byL[k.lesson] = { name: k.lesson, short: k.short || k.lesson, at: j, list: [], done: 0, total: 0 }; lessons.push(L); }
+      L.total++; if (visibleRecorded(x)) L.done++;
+      if (!seen[k.id]) { seen[k.id] = { c: k, at: j, n: 0, done: 0 }; L.list.push(seen[k.id]); }
+      seen[k.id].n++; if (visibleRecorded(x)) seen[k.id].done++;
+    });
+    var all = []; lessons.forEach(function (L) { L.list.forEach(function (e) { all.push(e); }); });
+    var at = 0; all.forEach(function (e, k) { if (e.c === c) at = k; });
+    var L = byL[c.lesson], li = lessons.indexOf(L), ci = 0;
+    L.list.forEach(function (e, k) { if (e.c === c) ci = k; });
     var dots = '';
     for (var j = from; j <= to; j++) {
       var r = visibleRecorded(view[j]);
       dots += '<button class="sxSq' + (r ? (r.ok ? ' s-ok' : ' s-bad') : '') + (j === idx ? ' s-cur' : '') + '" data-i="' + j + '" aria-label="Question ' + (j - from + 1) + ' of this concept">' + (j - from + 1) + '</button>';
     }
-    var cnt = to - from + 1;
-    return '<div class="sxCl" role="group" aria-label="Concept"><div class="sxClHead"><div><b>🧠 Concept ' + (at + 1) + ' of ' + list.length + '</b> <span class="sxClT">' + esc(c.label) + '</span></div>' +
-      '<span>' + esc(c.tp) + ' · question ' + (idx - from + 1) + ' of ' + cnt + '</span></div>' +
-      '<div class="sxClDots">' + dots + '</div><div class="sxClNav">' +
-      '<button type="button" class="sxBtn" data-clgo="' + (at > 0 ? list[at - 1][1] : '') + '"' + (at > 0 ? '' : ' disabled') + '>◀ Previous concept</button>' +
-      '<select id="sxClPick" aria-label="Jump to a concept">' + list.map(function (e, k) {
-        return '<option value="' + e[1] + '"' + (k === at ? ' selected' : '') + '>' + (k + 1) + '. ' + esc(e[0].label) + ' (' + e[0].tp + ')</option>';
-      }).join('') + '</select>' +
-      '<button type="button" class="sxBtn" data-clgo="' + (at < list.length - 1 ? list[at + 1][1] : '') + '"' + (at < list.length - 1 ? '' : ' disabled') + '>Next concept ▶</button></div></div>';
+    var pct = L.total ? Math.round(100 * L.done / L.total) : 0;
+    return '<div class="sxCl" role="group" aria-label="Concept">' +
+      '<div class="sxClTop"><span class="sxClLes">🧠 ' + esc(L.short) + '</span><span class="sxClMeta">Lesson ' + (li + 1) + ' of ' + lessons.length + ' · concept ' + (ci + 1) + ' of ' + L.list.length + '</span></div>' +
+      '<div class="sxClName">' + esc(c.label) + '</div>' +
+      '<div class="sxClProg" title="' + L.done + ' of ' + L.total + ' answered in ' + esc(L.short) + '"><i style="width:' + pct + '%"></i></div>' +
+      '<div class="sxClSub">Question ' + (idx - from + 1) + ' of ' + (to - from + 1) + ' in this concept · ' + L.done + ' of ' + L.total + ' answered in this lesson</div>' +
+      '<div class="sxClDots">' + dots + '</div>' +
+      '<div class="sxClNav">' +
+      '<label class="sxClSel"><span>Lesson</span><select id="sxLesPick">' + lessons.map(function (x, k) {
+        return '<option value="' + x.at + '"' + (x === L ? ' selected' : '') + '>' + (k + 1) + '. ' + esc(x.short) + ' · ' + x.done + '/' + x.total + '</option>';
+      }).join('') + '</select></label>' +
+      '<label class="sxClSel"><span>Concept</span><select id="sxClPick">' + L.list.map(function (e, k) {
+        return '<option value="' + e.at + '"' + (e.c === c ? ' selected' : '') + '>' + (k + 1) + '. ' + esc(e.c.label) + ' (' + (e.done ? e.done + '/' : '') + e.n + ')</option>';
+      }).join('') + '</select></label>' +
+      '<div class="sxClBtns"><button type="button" class="sxBtn" data-clgo="' + (at > 0 ? all[at - 1].at : '') + '"' + (at > 0 ? '' : ' disabled') + '>◀ Previous concept</button>' +
+      '<button type="button" class="sxBtn" data-clgo="' + (at < all.length - 1 ? all[at + 1].at : '') + '"' + (at < all.length - 1 ? '' : ' disabled') + '>Next concept ▶</button></div></div></div>';
   }
 
   /* ---------- QC and VR items: their own simple layout ----------
@@ -827,13 +888,18 @@
      and (2), VR asks about a decrease instead of an increase, so the right
      button moves and the answer has to come from understanding. The stored
      answer is always the original letter, so the key never changes. */
-  function qcPlain(s) { return String(s == null ? '' : s).replace(/<[^>]+>/g, ' ').replace(/\*\*|__/g, '').replace(/&gt;/g, '>').replace(/&lt;/g, '<').replace(/&amp;/g, '&').replace(/[＞]/g, '>').replace(/[＜]/g, '<').replace(/[＝]/g, '=').replace(/\s+/g, ' ').trim(); }
+  function qcPlain(s) { return String(s == null ? '' : s).replace(/<\/?[a-z][a-z0-9]*(?:\s[^<>]*)?\/?>/gi, ' ').replace(/\*\*|__/g, '').replace(/&gt;/g, '>').replace(/&lt;/g, '<').replace(/&amp;/g, '&').replace(/[＞]/g, '>').replace(/[＜]/g, '<').replace(/[＝≈]/g, '=').replace(/\s+/g, ' ').trim(); }
   function qcRelation(choice) {
     var t = qcPlain(choice).toLowerCase().replace(/^[a-e]\s*(?:[:.)]|—|–|-)\s+/, '').replace(/\bitems?\b|\bquantit(?:y|ies)\b|#|\bthe\b/g, ' ').replace(/\bno\.\s*(?=\d)/g, '').replace(/(\d)\s*\)/g, '$1').replace(/\(\s*(\d)/g, '$1').replace(/^\s*if\s+/, '').replace(/\s+/g, ' ').trim();
     if (/cannot be determined|can'?t be determined|undetermined|not be determined/.test(t)) return '?';
     if (/^(?:1 )?(?:has )?no (?:fixed |consistent )?relationship(?: (?:with|to) 2)?$|^(?:are |is )?not related$|^(?:they |1 and 2 )?cannot be compared$|^1 and 2 (?:are )?not related$|^there is no relationship$|^no relationship between (?:two|1 and 2)$/.test(t)) return 'nr';
     if (/^1\s*=\s*1$/.test(t)) return '=';
-    if (/^(?:there is )?no change$/.test(t)) return 'none';
+    /* "(1) GLP-1 agonist > (2) DPP-4 inhibitor" */
+    var named = /^\(?\s*1\s*\)?\s+[^<>=]{1,60}?\s*([<>=])\s*\(\s*2\s*\)/.exec(qcPlain(choice).replace(/^[a-e]\s*(?:[:.)]|—|–|-)\s+/i, ''));
+    if (named) return named[1];
+    if (/^(?:an )?increase in 2$/.test(t)) return 'up';
+    if (/^(?:a )?decrease in 2$/.test(t)) return 'down';
+    if (/^(?:there is )?no change(?: occurs| in 2)?$/.test(t)) return 'none';
     if (/^increase$/.test(t)) return 'up';
     if (/^decrease$/.test(t)) return 'down';
     var one = '(?:1|i|first|a)', two = '(?:2|ii|second|b)';
@@ -864,6 +930,12 @@
     /* answer-key legends: "(A = 1>2, B = 2>1, C = equal)", "Shade A: 1>2, …", "WRITE A if 1>2 …" */
     s = s.replace(/\((?:[^()]*\b[a-d]\s*(?:=|:|if)\s*[^()]*){2,}\)\s*:?\s*/ig, ' ');
     s = s.replace(/^(?:shade|write|choose|mark)\b[^]*?(?:cannot be determined|1\s*=\s*2|equal|no (?:effect|relationship|change))\s*[.,;:]?\s*/i, '');
+    /* Answer legends anywhere in the stem: "A. If 1>2 B. If 1<2 C. If 1=2", "Choose A if (1) > (2), …" */
+    s = s.replace(/\b(?:choose|write|shade|mark)\b[^.]*?\(\s*1\s*\)\s*[<>=]\s*\(\s*2\s*\)[^.]*\.?/ig, ' ')
+      .replace(/(?:^|\s)[a-d]\s*[.:)=-]?\s*(?:if\s+)?(?:item\s*(?:no\.?\s*)?#?\s*)?[12]\s*(?:>|<|=|is greater than|is less than|is equal (?:to|than))\s*(?:item\s*(?:no\.?\s*)?#?\s*)?[12]\b\s*[,;.]?(?:\s*(?:and|or)\b)?/ig, ' ')
+      .replace(/(?:^|\s)[a-d]\s*[.:)=-]?\s*(?:if\s+)?(?:item\s*(?:no\.?\s*)?#?\s*)?[12]\s*(?:>|<|=|is greater than|is less than|is equal (?:to|than))\s*(?:item\s*(?:no\.?\s*)?#?\s*)?[12]\b\s*[,;.]?(?:\s*(?:and|or)\b)?/ig, ' ')
+      .replace(/\.?\s*(?:choose\s+)?1\s*[<>]\s*2\s*,\s*1\s*[<>]\s*2\b.*$/i, '')
+      .replace(/\b(?:write|shade|choose|mark)\s*(?=\s|$)/ig, ' ').replace(/\s+/g, ' ').trim();
     s = s.replace(/\s*\ba\.\s*1\s*>\s*2\b.*$/i, '');
     s = s.replace(/^\s*(?:in|for)\s+/i, function (m) { return m; }).replace(/^\s*\d{1,3}\s*[.)]\s+/, '').trim();
     /* Generic legends ("A - if item 1 is > than item 2 …", "D. They cannot be compared") */
@@ -888,6 +960,11 @@
     if ((mm = /item\s*1\s*:\s*(.+?)\.\s*item\s*2\s*:\s*(.+?)\.\s*(.*)$/i.exec(s))) return qcDone(mm[3], mm[1], mm[2], kind);
     /* "if X increases, what happens to Y" with no markers */
     if (kind === 'vr' && !/\(\s*1\s*\)/.test(s) && (mm = /^(.*?)\bif\s+(?:the\s+)?(.{2,60}?)\s+(?:increases|rises|is increased),?\s+what happens to\s+(?:the\s+)?(.{2,60}?)\s*(?:,\s*(.*?))?\??$/i.exec(s))) return qcDone([mm[1], mm[4]].filter(Boolean).join(' '), mm[2], mm[3], kind);
+    /* "Pharmacokinetics of PTU vs Methimazole — potency" */
+    if (kind === 'qc' && !/\(\s*1\s*\)/.test(s) && (mm = /^(?:(.*?)\bof\s+)?([^:;,]{1,40}?)\s+(?:vs\.?|versus)\s+([^:;,—–]{1,40}?)\s*[—–:]\s*(.{2,80})$/i.exec(s))) return qcDone(mm[4], mm[2], mm[3], kind);
+    /* "With CL fixed, how does increasing Vd affect half-life?" */
+    if (kind === 'vr' && !/\(\s*1\s*\)/.test(s) && (mm = /^(.*?)\bhow does (?:an? )?(?:increasing|increase in|raising|rise in)\s+(?:the\s+)?(.{2,60}?)\s+(?:affect|change|alter|influence)\s+(?:the\s+)?(.{2,60}?)\s*\??$/i.exec(s))) return qcDone(mm[1], mm[2], mm[3], kind);
+    if (kind === 'vr' && !/\(\s*1\s*\)/.test(s) && (mm = /^(.*?)\bincreasing\s+(?:the\s+)?(.{2,60}?)\s+(?:changes|has what effect on|affects)\s+(?:the\s+)?(.{2,60}?)(?:\s+how)?\s*\??$/i.exec(s))) return qcDone(mm[1], mm[2], mm[3], kind);
     /* "X: Y" pair alone */
     if ((mm = /^\s*([^:()]{1,40}?)\s*:\s*([^:()]{1,40}?)\s*$/.exec(s))) return qcDone('', mm[1], mm[2], kind);
     /* "(1) X and (2) Y, how does …" */
@@ -916,6 +993,8 @@
       .replace(/\b[a-d]\s*[:=.]\s*(?:if\s+)?(?:item\s*)?[12]\s*[<>=]\s*(?:item\s*)?[12]\b\s*[,;]?/ig, ' ')
       .replace(/\b(?:[a-d]\s*[:=.]\s*)?(?:relationship\s+)?cannot be determined\b\s*[,;.]?/ig, ' ')
       .replace(/\bselect the best matching answer\s*:?/ig, ' ')
+      .replace(/\b(?:write\s+)?a\s+if\s+(?:an?\s+)?increas\w*\s+(?:in\s+)?(?:item|parameter)\s*1\b[^.]*\.?/ig, ' ')
+      .replace(/\bpredict (?:the )?effect of (?:an? )?increas\w* (?:in )?(?:item|parameter)\s*1 on (?:item|parameter)\s*2\s*:?/ig, ' ')
       .replace(/\bhow does an? (?:increase|decrease|change|rise) in (?:item\s*)?(?:\(\s*)?1(?:\s*\))? (?:affect|change|influence) (?:item\s*)?(?:\(\s*)?2(?:\s*\))?\s*\??/ig, ' ')
       .replace(/\bwhat happens to (?:item\s*)?(?:\(\s*)?2(?:\s*\))? (?:when|if|as) (?:item\s*)?(?:\(\s*)?1(?:\s*\))? (?:increases|rises)\s*\??/ig, ' ')
       .replace(/^\s*(?:variation\s+relationships?|quantitative\s+comparisons?|qc|vr)\s*[:—–-]*\s*/i, '')
@@ -924,8 +1003,10 @@
       .replace(/^\s*(?:quantitatively\s+)?compare\s+/i, '').replace(/\s*[:,]\s*compare\b.*$/i, '')
       .replace(/\s+(?:for|of|in|between)\s*$/i, '').replace(/\s+/g, ' ');
     item1 = String(item1).replace(/\s+(?:versus|vs\.?)\s+\w+\s*$/i, '');
-    var tidy = function (v) { return String(v || '').replace(/\s*[;.,:?]+\s*$/, '').replace(/^\s*[;.,:]+\s*/, '').trim(); };
+    var tidy = function (v) { return String(v || '').replace(/^\s*1\s*[<>=]\s*2\s+/, '').replace(/\s*[;.,:?]+\s*$/, '').replace(/^\s*[;.,:]+\s*/, '').trim(); };
     item1 = tidy(item1); item2 = tidy(item2); prompt = tidy(prompt).replace(/\s*(?:compare|quantitatively compare)\s*$/i, '');
+    /* "(1) GLP-1 agonist versus (2) DPP-4 inhibitor for risk of infection" */
+    var fm; if (!prompt && (fm = /^(.{2,40}?)\s+(?:for|regarding|in terms of|with respect to)\s+(.{3,})$/i.exec(item2))) { item2 = fm[1]; prompt = fm[2]; }
     if (kind === 'vr') {
       /* "(1) Plasma protein binding increases; effect on (2) Vd" → the two quantities */
       item1 = item1.replace(/\s+(?:increases?|is increased|rises|goes up)\b.*$/i, '').replace(/;?\s*effect on$/i, '');
@@ -1641,7 +1722,13 @@
     if (!run) { flushSoon(3000); return; } /* not signed in yet: look again shortly */
     var who=owner(),batch=outbox(subj,who).slice(0,BATCH);
     sending = true; showPending();
+    /* A reply that never comes (a dropped connection on iPad) used to leave
+       "Saving…" up for good. After 30 seconds the batch is treated as not
+       sent and retried; the commit id makes a late duplicate harmless. */
+    var live = true, stuck = setTimeout(function () { if (!live) return; live = false; sending = false; retryMs = Math.min(60000, retryMs ? retryMs * 2 : 5000); showPending(); flushSoon(retryMs); }, 30000);
+    var done = function () { var was = live; live = false; clearTimeout(stuck); return was; };
     run.withSuccessHandler(function (result) {
+      if (!done() && sending) return;
       if(result&&result.ok===false){sending=false;retryMs=Math.min(60000,retryMs?retryMs*2:5000);showPending();flushSoon(retryMs);return;}
       sending = false; retryMs = 0;
       /* Drop exactly the attempts that were sent, by id, from the subject they
@@ -1652,6 +1739,7 @@
       showPending();
       if (pendingSubjects().length) flushSoon(500);
     }).withFailureHandler(function (err) {
+      if (!done()) return;
       sending = false;
       retryMs = Math.min(60000, retryMs ? retryMs * 2 : 5000);
       try { console.warn('[samplex hub] save not accepted yet, retrying in ' + retryMs / 1000 + 's:', err && err.message || err); } catch (e) {}
@@ -1664,16 +1752,21 @@
      instead of silently waiting. */
   function showPending() {
     var n = 0; pendingSubjects().forEach(function (s) { n += outbox(s).length; });
-    var el = document.getElementById('sxSavePending');
-    if (!n) { if (el) el.remove(); return; }
+    var el = document.getElementById('sxSavePending'), inl = document.getElementById('sxSaveNote');
+    var msg = n ? (sending ? 'Saving ' : 'Waiting to save ') + n + ' answer' + (n === 1 ? '' : 's') + '…' : '';
+    /* Inside the hub the status sits in the "Jump to a question" row, so it
+       never covers a question. The floating note is only for pages without
+       the hub, as a small top-right note. */
+    if (inl) { inl.hidden = !n; inl.textContent = msg; inl.classList.toggle('s-wait', !sending); }
+    if (!n || inl) { if (el) el.remove(); return; }
     if (!el) {
       el = document.createElement('div'); el.id = 'sxSavePending';
-      el.style.cssText = 'position:fixed;right:14px;bottom:58px;z-index:9999;padding:6px 12px;border-radius:999px;font:600 12px/1.4 system-ui,sans-serif;background:#2a2340;color:#ffd479;border:1px solid #6b5a2a;cursor:pointer;box-shadow:0 2px 10px rgba(0,0,0,.4)';
+      el.style.cssText = 'position:fixed;right:10px;top:calc(10px + env(safe-area-inset-top,0px));z-index:9999;padding:3px 9px;border-radius:999px;font:600 11px/1.4 system-ui,sans-serif;background:rgba(42,35,64,.92);color:#ffd479;border:1px solid #6b5a2a;cursor:pointer;opacity:.9';
       el.title = 'Tap to retry now';
       el.onclick = function () { retryMs = 0; flush(); };
       document.body.appendChild(el);
     }
-    el.textContent = (sending ? 'Saving ' : 'Waiting to save ') + n + ' samplex answer' + (n === 1 ? '' : 's') + '…';
+    el.textContent = msg.replace('answer', 'samplex answer');
   }
 
   /* Last chance before the tab goes away: a normal request is cancelled when
@@ -2000,7 +2093,9 @@
        question answered elsewhere) also move behind, so the queue ahead stays
        unanswered. */
     if (!behind) behind = {};
-    if (!reviewing()) view.forEach(function (q) { if (behind[q.id]) return; var x = visibleRecorded(q); if (x) behind[q.id] = Number(x.at) || 1; });
+    /* SBR keeps each concept's questions together, so nothing moves there;
+       the cursor still lands on the next unanswered question. */
+    if (!reviewing() && S.tab !== 'sbr') view.forEach(function (q) { if (behind[q.id]) return; var x = visibleRecorded(q); if (x) behind[q.id] = Number(x.at) || 1; });
     var back = view.filter(function (q) { return behind[q.id] && visibleRecorded(q); });
     if (back.length) {
       back.sort(function (a, b) { return behind[a.id] - behind[b.id]; });
@@ -3302,7 +3397,7 @@ function comparisonBoxes(parts, neutralFace) {
       '<div class="sxFiltBar"><button class="sxBtn sxFiltT" id="sxFiltToggle" aria-controls="sxFilters" aria-expanded="true">Filters<b id="sxFiltN"></b></button></div>' +
       '<div class="sxFilters" id="sxFilters"><div class="sxLoad" id="sxLoad" style="margin:0">Loading questions…</div></div>' +
       '<section class="sxCard" id="sxCard" aria-live="polite"></section>' +
-      '<section class="sxGridBox"><div class="sxGh"><span>Jump to a question</span><span id="sxGstat"></span></div><div class="sxGrid" id="sxGrid"></div><div class="sxGpage" id="sxGpage"></div></section>' +
+      '<section class="sxGridBox"><div class="sxGh"><span>Jump to a question</span><button type="button" class="sxSaveNote" id="sxSaveNote" title="Tap to retry now" hidden></button><span id="sxGstat"></span></div><div class="sxGrid" id="sxGrid"></div><div class="sxGpage" id="sxGpage"></div></section>' +
       '<section class="sxLegend"><div class="sxKeys"><b style="color:var(--ink)">Shortcuts:</b> <kbd>A</kbd>–<kbd>E</kbd> answer · <kbd>←</kbd> <kbd>→</kbd> previous / next · <kbd>H</kbd> hint · <kbd>S</kbd> star · True/False: <kbd>A</kbd> = True, <kbd>B</kbd> = False</div>' +
       '<div>When you are signed in, answers, stars and your current round sync across your devices.</div></section>';
     return sec;
@@ -3517,6 +3612,7 @@ function comparisonBoxes(parts, neutralFace) {
     var t = e.target.closest && e.target.closest('#sxHub button');
     if (!t) return;
     if (t.dataset.ask) { askPick(t.dataset.ask); return; }
+    if (t.id === 'sxSaveNote') { retryMs = 0; flush(); return; }
     if (t.dataset.clgo) { idx = +t.dataset.clgo; asking = false; shownAt = Date.now(); soft(); touch(); $('#sxCard').scrollIntoView({ block: 'nearest' }); return; }
     if (t.classList.contains('sxTab')) { S.tab = t.dataset.tab; touch(); all(); return; }
     if (t.dataset.more) { chipOpen[t.dataset.more] = !chipOpen[t.dataset.more]; renderFilters(); return; }
@@ -3590,9 +3686,10 @@ function comparisonBoxes(parts, neutralFace) {
     }
   });
   document.addEventListener('change', function (e) {
-    if (!mounted || !e.target || e.target.id !== 'sxClPick') return;
+    if (!mounted || !e.target || (e.target.id !== 'sxClPick' && e.target.id !== 'sxLesPick')) return;
+    var pid = e.target.id;
     idx = +e.target.value || 0; asking = false; shownAt = Date.now(); soft(); touch();
-    var b = $('#sxClPick'); if (b) b.focus();
+    var b = $('#' + pid); if (b) b.focus();
   });
   var qxT = 0;
   document.addEventListener('input', function (e) {
