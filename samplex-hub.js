@@ -693,29 +693,69 @@
      spellings (DMARDS / Anti-Gout / ANTICONVULSANTS next to the catalog lesson).
      The lesson catalog is the single source of lesson names; the topic is only a
      fallback for questions no catalog lesson claims. */
-  var LES = {}, LESSH = {}, LESAL = {}, lesLoaded = {};
+  var LES = {}, LESSH = {}, LESAL = {}, lesLoaded = {}, lesSig = {};
+  /* Subjects whose lesson names carry their trans number ("11. Cardiovascular
+     Pathology"), so the chips read and sort like the trans list. */
+  var LESNUM = { PATHO: 1 };
   function alKey(v) { return String(v || '').toLowerCase().replace(/[^a-z0-9]+/g, ' ').trim(); }
+  /* Keep only what naming needs; true when the list differs from the last one. */
+  function takeLessons(subj, rows) {
+    var list = (rows || []).filter(function (l) { return l && l.id && l.label; }).map(function (l) {
+      return { id: String(l.id).trim(), label: String(l.label).trim(), aliases: l.aliases || [], shifting: l.shifting || 0, order: Number(l.order) || 999 };
+    });
+    if (!list.length) return false;
+    var sig = JSON.stringify(list);
+    if (sig === lesSig[subj]) return false;
+    var les = {}, sh = {}, al = {};
+    list.forEach(function (l) {
+      les[l.id] = (LESNUM[subj] && l.order < 900 ? Math.floor(l.order) + '. ' : '') + l.label;
+      if (l.shifting) sh[l.id] = l.shifting;
+      [l.label].concat(l.aliases).forEach(function (a) { var k = alKey(a); if (k && !al[k]) al[k] = l.id; });
+    });
+    LES[subj] = les; LESSH[subj] = sh; LESAL[subj] = al; lesSig[subj] = sig;
+    try { localStorage.setItem('bmsomSxLessons:' + subj, sig); } catch (e) {}
+    return true;
+  }
+  /* The lesson list can take longer than the questions. The last list this
+     browser saw is used at once; otherwise the hub waits a little. A list that
+     lands late renames the questions already on screen, instead of leaving the
+     raw topics up for the whole visit. */
   function seedLessons(subj) {
     if (lesLoaded[subj]) return Promise.resolve();
     var run = window.google && window.google.script && window.google.script.run;
     if (!run) return Promise.resolve();
     LES[subj] = LES[subj] || {}; LESSH[subj] = LESSH[subj] || {}; LESAL[subj] = LESAL[subj] || {};
+    if (!lesSig[subj]) { try { takeLessons(subj, JSON.parse(localStorage.getItem('bmsomSxLessons:' + subj) || '[]')); } catch (e) {} }
+    var cached = !!lesSig[subj];
     return new Promise(function (resolve) {
-      var done = false;
-      var fin = function () { if (!done) { done = true; lesLoaded[subj] = 1; resolve(); } };
-      setTimeout(fin, 8000);
+      var got = function (rows) {
+        if (rows && rows.length) lesLoaded[subj] = 1;
+        if (takeLessons(subj, rows)) relabel(subj);
+        resolve();
+      };
+      var full = function () {
+        try { run.withSuccessHandler(got).withFailureHandler(function () { resolve(); }).getSubjectLessons(subj, token()); } catch (e) { resolve(); }
+      };
+      if (cached) resolve(); else setTimeout(resolve, 8000);
       try {
-        run.withSuccessHandler(function (rows) {
-          (rows || []).forEach(function (l) {
-            var id = String(l && l.id || '').trim(), lb = String(l && l.label || '').trim();
-            if (id && lb) LES[subj][id] = lb;
-            if (id && l.shifting) LESSH[subj][id] = l.shifting;
-            if (id) [lb].concat(l.aliases || []).forEach(function (a) { var k = alKey(a); if (k && !LESAL[subj][k]) LESAL[subj][k] = id; });
-          });
-          fin();
-        }).withFailureHandler(fin).getSubjectLessons(subj, token());
-      } catch (e) { fin(); }
+        run.withSuccessHandler(function (rows) { if (rows && rows.length) got(rows); else full(); })
+          .withFailureHandler(full).getSubjectLessonOutline(subj);
+      } catch (e) { full(); }
     });
+  }
+  function relabel(subj) {
+    var renamed = {};
+    var fix = function (q) {
+      if (!q || !q.raw) return;
+      var t = lessonName(q.raw, subj);
+      if (t !== q.tp) renamed[q.tp] = t;
+      q.tp = t; q.sh = shiftOf(q.raw, subj);
+    };
+    if (PREPPED[subj]) PREPPED[subj].forEach(fix);
+    if (!mounted || mounted.subj !== subj || !D.length) return;
+    D.forEach(fix);
+    S.f.tp = S.f.tp.map(function (t) { return renamed[t] || t; }).filter(function (t, i, a) { return a.indexOf(t) === i; });
+    show(subj, D, loading);
   }
   /* The catalog lesson a question belongs to: its lessonId, or else a catalog
      lesson whose name or alias matches its lesson label, topic or lecture. */
@@ -2312,7 +2352,11 @@ function comparisonBoxes(parts, neutralFace) {
       var tyc = {}; D.forEach(function (q) { tyc[q.ty] = 1; }); TYN = Object.keys(tyc).length;
       SHO = Object.keys(shc).sort(function (a, b) { return (a === 'Other') - (b === 'Other') || parseInt(a, 10) - parseInt(b, 10); });
       D.forEach(function (q) { tc[q.tp] = (tc[q.tp] || 0) + 1; yc[q.yr] = 1; ec[q.as] = (ec[q.as] || 0) + 1; ey[q.as] = yearRank(q.yr); fc[q.sf] = (fc[q.sf] || 0) + 1; });
-      TPO = Object.keys(tc).sort(function (a, b) { var na = parseInt(a, 10), nb = parseInt(b, 10); return (isNaN(na) ? 999 : na) - (isNaN(nb) ? 999 : nb) || tc[b] - tc[a] || (a < b ? -1 : 1); });
+      TPO = Object.keys(tc).sort(function (a, b) { var na = parseInt(a, 10), nb = parseInt(b, 10); return (isNaN(na) ? 999 : na) - (isNaN(nb) ? 999 : nb) || (isNaN(na) ? tc[b] - tc[a] : 0) || (a < b ? -1 : 1); });
+      /* A saved lesson filter may still hold a lesson's earlier name. */
+      if (!partial && S.f.tp.length) S.f.tp = S.f.tp.map(function (t) {
+        return tc[t] ? t : lessonName({ topic: String(t).replace(/^\d+\.\s+/, '') }, subj);
+      }).filter(function (t, i, a) { return tc[t] && a.indexOf(t) === i; });
       YRO = Object.keys(yc).sort(function (a, b) { return yearRank(b) - yearRank(a) || (a < b ? -1 : 1); });
       EXO = Object.keys(ec).sort(function (a, b) { return ey[b] - ey[a] || (a < b ? -1 : a > b ? 1 : 0); });
       SFO = Object.keys(fc).sort(function (a, b) {
