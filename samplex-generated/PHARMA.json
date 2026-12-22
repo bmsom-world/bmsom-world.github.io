@@ -13201,19 +13201,19 @@
 "questionType": "MCQ",
 "stem": "Nitroglycerin relieves stable angina mainly by:",
 "choices": {
-"A": "Constricting coronary arteries",
-"B": "Increasing contractility",
-"C": "Dilating veins, lowering preload and wall stress",
-"D": "Raising heart rate"
+"A": "Reducing myocardial contractility",
+"B": "Blocking cardiac beta-1 receptors",
+"C": "Dilating veins to lower preload",
+"D": "Slowing the sinus node rate"
 },
 "correctAnswer": "C",
-"correctAnswerText": "Dilating veins, lowering preload and wall stress",
-"rationale": "Venodilation lowers ventricular volume and oxygen demand; it also dilates large coronary arteries.",
+"correctAnswerText": "Dilating veins to lower preload",
+"rationale": "Venodilation pools blood in capacitance veins, so ventricular volume, wall stress and oxygen demand fall. Dilating large epicardial coronaries adds a little supply.",
 "choiceRationales": {
-"A": "Nitrates dilate coronaries.",
-"B": "They do not increase contractility.",
-"C": "Correct. Lower preload reduces demand.",
-"D": "Reflex tachycardia is a side effect, not a benefit."
+"A": "Nitrates have no negative inotropic effect; lowering contractility is how beta blockers and verapamil reduce demand.",
+"B": "Beta-1 blockade belongs to beta blockers such as metoprolol; nitroglycerin acts through nitric oxide, not receptors.",
+"C": "Correct. Lower preload lowers wall stress and oxygen demand.",
+"D": "Nitrates do not slow the SA node; the fall in pressure actually triggers reflex tachycardia, which raises demand."
 },
 "questionBankCategory": "GENERATED",
 "origin": "GENERATED",
@@ -13230,19 +13230,19 @@
 "questionType": "MCQ",
 "stem": "Beta blockers reduce angina mainly by:",
 "choices": {
-"A": "Dilating veins",
-"B": "Raising preload",
-"C": "Lowering heart rate and contractility, which lowers oxygen demand and lengthens diastole",
-"D": "Dilating coronary arteries directly"
+"A": "Dilating capacitance veins",
+"B": "Shortening the diastolic period",
+"C": "Lowering heart rate and contractility",
+"D": "Dilating epicardial coronary arteries"
 },
 "correctAnswer": "C",
-"correctAnswerText": "Lowering heart rate and contractility, which lowers oxygen demand and lengthens diastole",
-"rationale": "Slower rates lower demand and give more diastolic time for coronary filling.",
+"correctAnswerText": "Lowering heart rate and contractility",
+"rationale": "A slower, less forceful heart uses less oxygen, and the longer diastole gives more time for coronary filling.",
 "choiceRationales": {
-"A": "Nitrates dilate veins.",
-"B": "They may raise preload slightly, which is unhelpful.",
-"C": "Correct. They lower demand.",
-"D": "They do not directly dilate coronaries."
+"A": "Venodilation is the main action of nitrates; beta blockers have no direct venous effect.",
+"B": "They lengthen diastole, not shorten it. A longer diastole is what improves subendocardial perfusion.",
+"C": "Correct. Lower rate and contractility cut oxygen demand.",
+"D": "Beta blockers do not dilate coronaries; unopposed alpha tone can even favor spasm in vasospastic angina."
 },
 "questionBankCategory": "GENERATED",
 "origin": "GENERATED",
@@ -13261,19 +13261,19 @@
 "questionType": "MCQ",
 "stem": "Nitroglycerin is given sublingually for an acute attack because:",
 "choices": {
-"A": "It avoids extensive first-pass metabolism and acts in minutes",
-"B": "It lasts 24 hours sublingually",
-"C": "It acts only on the tongue",
-"D": "It is inactive orally under any form"
+"A": "It bypasses hepatic first-pass loss",
+"B": "It acts locally on oral vessels",
+"C": "It lasts longer than the oral form",
+"D": "It needs no conversion to nitric oxide"
 },
 "correctAnswer": "A",
-"correctAnswerText": "It avoids extensive first-pass metabolism and acts in minutes",
-"rationale": "Oral nitroglycerin is mostly destroyed in the liver; sublingual absorption bypasses it.",
+"correctAnswerText": "It bypasses hepatic first-pass loss",
+"rationale": "Swallowed nitroglycerin is mostly broken down by the liver before it reaches the circulation. Sublingual absorption enters the systemic veins directly and acts within minutes.",
 "choiceRationales": {
-"A": "Correct. Sublingual avoids first-pass loss.",
-"B": "Sublingual effect lasts about 20–30 minutes.",
-"C": "It acts systemically.",
-"D": "Oral isosorbide forms are used, at higher doses."
+"A": "Correct. Sublingual absorption avoids the liver's first pass.",
+"B": "Its effect is systemic venodilation and coronary dilation, not a local action on the vessels of the mouth.",
+"C": "Sublingual nitroglycerin is short acting, about 20 to 30 minutes; long-acting forms are oral isosorbide or patches.",
+"D": "All organic nitrates must be denitrated to release nitric oxide; the route does not change that step."
 },
 "questionBankCategory": "GENERATED",
 "origin": "GENERATED",
@@ -13290,19 +13290,19 @@
 "questionType": "MCQ",
 "stem": "Nitrates relax vascular smooth muscle by:",
 "choices": {
-"A": "Opening potassium channels",
-"B": "Blocking alpha-1 receptors",
-"C": "Releasing nitric oxide, raising cGMP and dephosphorylating myosin light chains",
-"D": "Blocking calcium channels"
+"A": "Opening ATP-sensitive K+ channels",
+"B": "Blocking alpha-1 adrenoceptors",
+"C": "Raising cGMP through nitric oxide",
+"D": "Blocking L-type calcium channels"
 },
 "correctAnswer": "C",
-"correctAnswerText": "Releasing nitric oxide, raising cGMP and dephosphorylating myosin light chains",
-"rationale": "NO activates soluble guanylyl cyclase; cGMP leads to myosin light-chain dephosphorylation and relaxation.",
+"correctAnswerText": "Raising cGMP through nitric oxide",
+"rationale": "Released NO activates soluble guanylyl cyclase. The rise in cGMP leads to myosin light-chain dephosphorylation and relaxation.",
 "choiceRationales": {
-"A": "Nicorandil opens potassium channels.",
-"B": "Prazosin blocks alpha-1.",
-"C": "Correct. This is the NO–cGMP pathway.",
-"D": "Calcium blockers act differently."
+"A": "Opening K-ATP channels hyperpolarizes muscle; that is nicorandil's second action and minoxidil's main one.",
+"B": "Alpha-1 blockade, as with prazosin, removes sympathetic tone; nitrates do not act on adrenoceptors.",
+"C": "Correct. This is the NO, guanylyl cyclase and cGMP pathway.",
+"D": "Blocking L-type calcium channels is how nifedipine and verapamil relax smooth muscle, not how nitrates work."
 },
 "questionBankCategory": "GENERATED",
 "origin": "GENERATED",
@@ -13321,19 +13321,19 @@
 "questionType": "MCQ",
 "stem": "Nitrate tolerance is prevented by:",
 "choices": {
-"A": "Adding sildenafil",
-"B": "Increasing the dose every day",
-"C": "Using a continuous patch 24 hours a day",
-"D": "A daily nitrate-free interval of 8–12 hours"
+"A": "Switching to sublingual tablets",
+"B": "Steadily increasing the dose",
+"C": "Wearing the patch round the clock",
+"D": "A daily nitrate-free interval"
 },
 "correctAnswer": "D",
-"correctAnswerText": "A daily nitrate-free interval of 8–12 hours",
-"rationale": "A nightly break restores sensitivity, which is why patches are removed overnight.",
+"correctAnswerText": "A daily nitrate-free interval",
+"rationale": "An 8 to 12 hour break, usually overnight, restores sensitivity. Tolerance comes from sulfhydryl depletion and reflex sodium retention during continuous exposure.",
 "choiceRationales": {
-"A": "Sildenafil is dangerous with nitrates.",
-"B": "Higher doses do not prevent tolerance.",
-"C": "Continuous use causes tolerance.",
-"D": "Correct. A nitrate-free interval prevents tolerance."
+"A": "Changing the route does not help; any continuous nitrate exposure causes tolerance.",
+"B": "Higher doses do not overcome tolerance for long and add headache and hypotension.",
+"C": "Continuous 24-hour exposure is exactly what causes tolerance; patches are removed overnight.",
+"D": "Correct. A nitrate-free interval restores the response."
 },
 "questionBankCategory": "GENERATED",
 "origin": "GENERATED",
@@ -13352,19 +13352,19 @@
 "questionType": "MCQ",
 "stem": "Nitrates should be avoided in:",
 "choices": {
-"A": "Acute pulmonary edema",
-"B": "Hypertensive emergency with chest pain",
-"C": "Right ventricular infarction or recent PDE5 inhibitor use",
-"D": "Stable angina"
+"A": "Hypertensive emergency with chest pain",
+"B": "Chronic stable exertional angina",
+"C": "Right ventricular infarction",
+"D": "Acute cardiogenic pulmonary edema"
 },
 "correctAnswer": "C",
-"correctAnswerText": "Right ventricular infarction or recent PDE5 inhibitor use",
-"rationale": "Both depend on or worsen low preload, risking severe hypotension.",
+"correctAnswerText": "Right ventricular infarction",
+"rationale": "The infarcted right ventricle depends on preload. Venodilation drops preload and can cause severe hypotension. Recent PDE5 inhibitor use is the other classic contraindication.",
 "choiceRationales": {
-"A": "Pulmonary edema is an indication.",
-"B": "They are used here.",
-"C": "Correct. These are contraindications.",
-"D": "Stable angina is an indication."
+"A": "IV nitroglycerin is a standard choice when a hypertensive emergency comes with ischemia.",
+"B": "Stable angina is the main indication for nitrates, sublingual for attacks and long-acting for prevention.",
+"C": "Correct. Preload-dependent RV infarction is a contraindication.",
+"D": "Nitrates are used in acute pulmonary edema because lowering preload relieves congestion."
 },
 "questionBankCategory": "GENERATED",
 "origin": "GENERATED",
@@ -13381,21 +13381,21 @@
 "topic": "Antianginals, Antiplatelets, Fibrinolytics, Anticoagulants, and Antihyperlipidemic Drugs",
 "lectureLabel": "Antianginals, Antiplatelets, Fibrinolytics, Anticoagulants, and Antihyperlipidemic Drugs",
 "questionType": "MCQ",
-"stem": "Why is nifedipine short-acting avoided alone in angina?",
+"stem": "Why is short-acting nifedipine avoided alone in angina?",
 "choices": {
-"A": "It raises preload",
-"B": "It blocks AV conduction",
-"C": "Reflex tachycardia can worsen ischemia",
-"D": "It causes bradycardia"
+"A": "It strongly depresses contractility",
+"B": "It slows AV nodal conduction",
+"C": "It provokes reflex tachycardia",
+"D": "It causes marked bradycardia"
 },
 "correctAnswer": "C",
-"correctAnswerText": "Reflex tachycardia can worsen ischemia",
-"rationale": "Rapid vasodilation triggers the baroreflex. Long-acting DHPs or adding a beta blocker avoids this.",
+"correctAnswerText": "It provokes reflex tachycardia",
+"rationale": "Rapid vasodilation triggers the baroreflex, and the faster rate raises oxygen demand. Long-acting dihydropyridines or adding a beta blocker avoid this.",
 "choiceRationales": {
-"A": "That is not the problem.",
-"B": "DHPs have little AV effect.",
-"C": "Correct. Reflex tachycardia raises demand.",
-"D": "DHPs cause tachycardia."
+"A": "Dihydropyridines are vessel selective; strong negative inotropy is mainly seen with verapamil.",
+"B": "AV nodal slowing is a feature of verapamil and diltiazem; nifedipine has little nodal effect at usual doses.",
+"C": "Correct. Reflex tachycardia raises demand and can worsen ischemia.",
+"D": "Dihydropyridines speed the heart through the baroreflex; bradycardia is a verapamil and diltiazem effect."
 },
 "questionBankCategory": "GENERATED",
 "origin": "GENERATED",
@@ -13416,17 +13416,17 @@
 "choices": {
 "A": "Calcium channel blockers",
 "B": "Non-selective beta blockers",
-"C": "Aspirin at high dose",
-"D": "Triptans"
+"C": "Selective serotonin agonists",
+"D": "Cardioselective beta blockers"
 },
 "correctAnswer": "A",
 "correctAnswerText": "Calcium channel blockers",
-"rationale": "Calcium blockers prevent coronary spasm. Non-selective beta blockers can worsen it.",
+"rationale": "Calcium channel blockers relax coronary smooth muscle and prevent spasm; nitrates are added for attacks.",
 "choiceRationales": {
-"A": "Correct. CCBs prevent spasm.",
-"B": "They may worsen spasm through unopposed alpha.",
-"C": "High-dose aspirin may worsen it.",
-"D": "Triptans can cause coronary spasm."
+"A": "Correct. CCBs prevent coronary spasm.",
+"B": "Blocking beta-2 leaves alpha constriction unopposed, which can worsen coronary spasm.",
+"C": "Triptans are 5-HT1B/1D agonists that can themselves cause coronary vasospasm.",
+"D": "Even cardioselective beta blockers do not relieve spasm and are not first-line here."
 },
 "questionBankCategory": "GENERATED",
 "origin": "GENERATED",
@@ -13445,19 +13445,19 @@
 "questionType": "MCQ",
 "stem": "Ivabradine lowers heart rate by blocking:",
 "choices": {
-"A": "Late sodium current",
-"B": "L-type calcium channels",
-"C": "Beta-1 receptors",
-"D": "The funny current (If) in the SA node"
+"A": "The late sodium current",
+"B": "L-type calcium channels in the node",
+"C": "Beta-1 receptors on nodal cells",
+"D": "The funny current in the SA node"
 },
 "correctAnswer": "D",
-"correctAnswerText": "The funny current (If) in the SA node",
-"rationale": "It slows the SA node without lowering contractility or blood pressure.",
+"correctAnswerText": "The funny current in the SA node",
+"rationale": "Blocking If slows phase 4 depolarization in the SA node without lowering contractility or blood pressure.",
 "choiceRationales": {
-"A": "Ranolazine blocks late sodium current.",
-"B": "CCBs block L-type channels.",
-"C": "Beta blockers block beta-1.",
-"D": "Correct. It blocks If."
+"A": "Late sodium current block is ranolazine's mechanism; it does not slow the heart.",
+"B": "Nodal L-type channel block is how verapamil and diltiazem slow the heart, with negative inotropy as well.",
+"C": "Beta-1 blockade slows the heart too, but that is the beta blockers' mechanism, which also lowers contractility.",
+"D": "Correct. Ivabradine blocks the If (HCN) current."
 },
 "questionBankCategory": "GENERATED",
 "origin": "GENERATED",
@@ -13474,19 +13474,19 @@
 "questionType": "MCQ",
 "stem": "Ranolazine helps angina mainly by:",
 "choices": {
-"A": "Lowering blood pressure markedly",
-"B": "Lowering heart rate",
-"C": "Releasing nitric oxide",
-"D": "Inhibiting late sodium current, reducing calcium overload"
+"A": "Lowering arterial blood pressure",
+"B": "Slowing the sinus node rate",
+"C": "Releasing nitric oxide in vessels",
+"D": "Blocking the late sodium current"
 },
 "correctAnswer": "D",
-"correctAnswerText": "Inhibiting late sodium current, reducing calcium overload",
-"rationale": "It reduces diastolic wall tension without changing heart rate or blood pressure much; it can prolong QT.",
+"correctAnswerText": "Blocking the late sodium current",
+"rationale": "Less late sodium entry means less calcium overload through the exchanger, so diastolic wall tension falls. It can prolong the QT interval.",
 "choiceRationales": {
-"A": "It has little effect on pressure.",
-"B": "It does not slow the heart much.",
-"C": "It is not a nitrate.",
-"D": "Correct. Late sodium current block."
+"A": "It has little effect on blood pressure, unlike nitrates and calcium blockers.",
+"B": "Ranolazine barely changes heart rate, which is why it can be added when rate is already low.",
+"C": "Releasing nitric oxide is the nitrate mechanism; ranolazine is not a nitrate.",
+"D": "Correct. Late sodium current block reduces calcium overload."
 },
 "questionBankCategory": "GENERATED",
 "origin": "GENERATED",
@@ -13505,19 +13505,19 @@
 "questionType": "MCQ",
 "stem": "Which is an absolute contraindication to fibrinolysis in STEMI?",
 "choices": {
-"A": "Age over 65",
-"B": "Controlled hypertension",
-"C": "Diabetes",
-"D": "Previous intracranial hemorrhage"
+"A": "Age over 75 years",
+"B": "Type 2 diabetes with retinopathy",
+"C": "Well-controlled hypertension",
+"D": "Any prior intracranial hemorrhage"
 },
 "correctAnswer": "D",
-"correctAnswerText": "Previous intracranial hemorrhage",
-"rationale": "Prior ICH, recent ischemic stroke, active bleeding and suspected dissection rule out fibrinolytics.",
+"correctAnswerText": "Any prior intracranial hemorrhage",
+"rationale": "Prior ICH, ischemic stroke within 3 months, active bleeding and suspected aortic dissection rule out fibrinolytics.",
 "choiceRationales": {
-"A": "Age alone is not absolute.",
-"B": "Controlled hypertension is not absolute.",
-"C": "Diabetes is not a contraindication.",
-"D": "Correct. Prior ICH is absolute."
+"A": "Older age raises bleeding risk but is not by itself an absolute contraindication.",
+"B": "Diabetic retinopathy was once feared but is no longer considered a contraindication.",
+"C": "Only severe uncontrolled hypertension, above about 180/110, is a relative contraindication.",
+"D": "Correct. Any previous intracranial bleed is absolute."
 },
 "questionBankCategory": "GENERATED",
 "origin": "GENERATED",
@@ -13534,19 +13534,19 @@
 "questionType": "MCQ",
 "stem": "Alteplase is more clot-specific than streptokinase because it:",
 "choices": {
-"A": "Is derived from bacteria",
-"B": "Activates plasminogen bound to fibrin preferentially",
-"C": "Inhibits thrombin",
-"D": "Binds platelets"
+"A": "Comes from streptococcal bacteria",
+"B": "Prefers fibrin-bound plasminogen",
+"C": "Inhibits thrombin directly",
+"D": "Binds and inhibits platelets"
 },
 "correctAnswer": "B",
-"correctAnswerText": "Activates plasminogen bound to fibrin preferentially",
-"rationale": "tPA has low activity until bound to fibrin, so it causes less systemic fibrinogen breakdown.",
+"correctAnswerText": "Prefers fibrin-bound plasminogen",
+"rationale": "tPA has little activity until bound to fibrin, so it lyses the clot with less systemic fibrinogen breakdown.",
 "choiceRationales": {
-"A": "Streptokinase is bacterial.",
-"B": "Correct. It is fibrin-selective.",
-"C": "It does not inhibit thrombin.",
-"D": "It does not bind platelets."
+"A": "Streptokinase is the bacterial product, which is why it is antigenic and not clot selective.",
+"B": "Correct. tPA is fibrin selective.",
+"C": "Direct thrombin inhibition is the action of bivalirudin or dabigatran, not of plasminogen activators.",
+"D": "Alteplase acts on plasminogen; antiplatelet drugs are what act on platelets."
 },
 "questionBankCategory": "GENERATED",
 "origin": "GENERATED",
@@ -13566,18 +13566,18 @@
 "stem": "Clopidogrel may be less effective in patients who:",
 "choices": {
 "A": "Are CYP2C19 poor metabolizers",
-"B": "Take paracetamol",
+"B": "Have low VKORC1 activity",
 "C": "Have G6PD deficiency",
-"D": "Are fast acetylators"
+"D": "Are slow NAT2 acetylators"
 },
 "correctAnswer": "A",
 "correctAnswerText": "Are CYP2C19 poor metabolizers",
-"rationale": "Clopidogrel is a prodrug activated by CYP2C19; omeprazole may also reduce activation.",
+"rationale": "Clopidogrel is a prodrug activated mainly by CYP2C19, so poor metabolizers make less active drug. Omeprazole can also reduce activation.",
 "choiceRationales": {
 "A": "Correct. Poor CYP2C19 function lowers activation.",
-"B": "Paracetamol does not interact.",
-"C": "G6PD is unrelated.",
-"D": "Acetylator status is unrelated."
+"B": "VKORC1 variants change warfarin dose needs; they do not affect clopidogrel.",
+"C": "G6PD deficiency matters for oxidant drugs such as primaquine, not clopidogrel.",
+"D": "NAT2 acetylator status matters for isoniazid and hydralazine, not clopidogrel."
 },
 "questionBankCategory": "GENERATED",
 "origin": "GENERATED",
@@ -13592,7 +13592,7 @@
 "topic": "Antianginals, Antiplatelets, Fibrinolytics, Anticoagulants, and Antihyperlipidemic Drugs",
 "lectureLabel": "Antianginals, Antiplatelets, Fibrinolytics, Anticoagulants, and Antihyperlipidemic Drugs",
 "questionType": "MCQ",
-"stem": "Which P2Y12 inhibitor binds reversibly and does not need metabolic activation?",
+"stem": "Which P2Y12 inhibitor binds reversibly and needs no metabolic activation?",
 "choices": {
 "A": "Ticagrelor",
 "B": "Prasugrel",
@@ -13601,12 +13601,12 @@
 },
 "correctAnswer": "A",
 "correctAnswerText": "Ticagrelor",
-"rationale": "Ticagrelor acts directly and reversibly; dyspnea is a side effect.",
+"rationale": "Ticagrelor acts directly and reversibly on P2Y12; dyspnea is a typical side effect.",
 "choiceRationales": {
-"A": "Correct. Ticagrelor is direct and reversible.",
-"B": "Prasugrel is an irreversible prodrug.",
-"C": "Ticlopidine is an irreversible prodrug.",
-"D": "Clopidogrel is an irreversible prodrug."
+"A": "Correct. Ticagrelor is direct-acting and reversible.",
+"B": "Prasugrel is also an irreversible prodrug, though activated more reliably than clopidogrel.",
+"C": "Ticlopidine is an older irreversible prodrug, limited by neutropenia and TTP.",
+"D": "Clopidogrel is a prodrug that blocks P2Y12 irreversibly once activated by CYP2C19."
 },
 "questionBankCategory": "GENERATED",
 "origin": "GENERATED",
@@ -13625,19 +13625,19 @@
 "questionType": "MCQ",
 "stem": "Abciximab, eptifibatide and tirofiban inhibit platelets by:",
 "choices": {
-"A": "Inhibiting COX",
-"B": "Inhibiting PDE3",
-"C": "Blocking the GP IIb/IIIa receptor, the final common pathway of aggregation",
-"D": "Blocking ADP receptors"
+"A": "Inhibiting platelet COX-1",
+"B": "Inhibiting platelet PDE3",
+"C": "Blocking GP IIb/IIIa receptors",
+"D": "Blocking P2Y12 ADP receptors"
 },
 "correctAnswer": "C",
-"correctAnswerText": "Blocking the GP IIb/IIIa receptor, the final common pathway of aggregation",
-"rationale": "They prevent fibrinogen from cross-linking platelets.",
+"correctAnswerText": "Blocking GP IIb/IIIa receptors",
+"rationale": "They stop fibrinogen from bridging platelets, the final common step of aggregation.",
 "choiceRationales": {
-"A": "Aspirin inhibits COX.",
-"B": "Cilostazol inhibits PDE3.",
-"C": "Correct. They block GP IIb/IIIa.",
-"D": "P2Y12 inhibitors block ADP receptors."
+"A": "COX-1 inhibition, blocking thromboxane A2, is how aspirin works.",
+"B": "PDE3 inhibition, raising platelet cAMP, is how cilostazol works.",
+"C": "Correct. They block the GP IIb/IIIa receptor.",
+"D": "P2Y12 blockade is the action of clopidogrel, prasugrel and ticagrelor."
 },
 "questionBankCategory": "GENERATED",
 "origin": "GENERATED",
@@ -13654,19 +13654,19 @@
 "questionType": "MCQ",
 "stem": "Cilostazol is used for intermittent claudication and is contraindicated in:",
 "choices": {
-"A": "Diabetes",
-"B": "Hypertension",
-"C": "Gout",
+"A": "Type 2 diabetes",
+"B": "Essential hypertension",
+"C": "Chronic gout",
 "D": "Heart failure"
 },
 "correctAnswer": "D",
 "correctAnswerText": "Heart failure",
-"rationale": "PDE3 inhibitors increased mortality in heart failure.",
+"rationale": "Other oral PDE3 inhibitors such as milrinone raised mortality in heart failure, so cilostazol carries the same warning.",
 "choiceRationales": {
-"A": "Diabetes is not a contraindication.",
-"B": "Hypertension is not a contraindication.",
-"C": "Gout is not a contraindication.",
-"D": "Correct. It is contraindicated in heart failure."
+"A": "Diabetes is a common reason for claudication and is not a contraindication.",
+"B": "Hypertension is common in claudication patients and does not prevent cilostazol use.",
+"C": "Gout has no interaction with cilostazol's PDE3 inhibition.",
+"D": "Correct. Heart failure is a boxed contraindication."
 },
 "questionBankCategory": "GENERATED",
 "origin": "GENERATED",
@@ -13685,19 +13685,19 @@
 "questionType": "MCQ",
 "stem": "Unfractionated heparin works mainly by:",
 "choices": {
-"A": "Directly inhibiting thrombin without antithrombin",
-"B": "Binding antithrombin and speeding inhibition of thrombin and factor Xa",
-"C": "Activating plasminogen",
+"A": "Inhibiting thrombin directly",
+"B": "Speeding antithrombin's action",
+"C": "Activating plasminogen to plasmin",
 "D": "Blocking vitamin K recycling"
 },
 "correctAnswer": "B",
-"correctAnswerText": "Binding antithrombin and speeding inhibition of thrombin and factor Xa",
-"rationale": "Heparin's chains bridge antithrombin to thrombin; LMWH acts mainly on Xa.",
+"correctAnswerText": "Speeding antithrombin's action",
+"rationale": "Heparin's chains bridge antithrombin to thrombin and factor Xa, speeding their inactivation. LMWH acts mainly on Xa.",
 "choiceRationales": {
-"A": "Dabigatran directly inhibits thrombin.",
-"B": "Correct. It works through antithrombin.",
-"C": "Fibrinolytics activate plasminogen.",
-"D": "Warfarin blocks vitamin K recycling."
+"A": "Direct thrombin inhibition without antithrombin is the action of dabigatran and argatroban.",
+"B": "Correct. Heparin works through antithrombin.",
+"C": "Plasminogen activation is how fibrinolytics such as alteplase work.",
+"D": "Blocking vitamin K epoxide reductase is warfarin's mechanism."
 },
 "questionBankCategory": "GENERATED",
 "origin": "GENERATED",
@@ -13717,16 +13717,16 @@
 "A": "Dabigatran",
 "B": "Warfarin",
 "C": "Rivaroxaban",
-"D": "Heparin"
+"D": "Fondaparinux"
 },
 "correctAnswer": "C",
 "correctAnswerText": "Rivaroxaban",
-"rationale": "Rivaroxaban, apixaban and edoxaban are direct Xa inhibitors.",
+"rationale": "Rivaroxaban, apixaban and edoxaban are the oral direct Xa inhibitors.",
 "choiceRationales": {
-"A": "Dabigatran inhibits thrombin.",
-"B": "Warfarin reduces clotting factor synthesis.",
-"C": "Correct. Rivaroxaban inhibits Xa.",
-"D": "Heparin is not oral."
+"A": "Dabigatran is the oral direct thrombin inhibitor, not a Xa inhibitor.",
+"B": "Warfarin lowers synthesis of factors II, VII, IX and X rather than inhibiting Xa.",
+"C": "Correct. Rivaroxaban inhibits Xa directly.",
+"D": "Fondaparinux inhibits Xa indirectly through antithrombin and is given by injection."
 },
 "questionBankCategory": "GENERATED",
 "origin": "GENERATED",
@@ -13752,12 +13752,12 @@
 },
 "correctAnswer": "C",
 "correctAnswerText": "Warfarin",
-"rationale": "DOACs performed worse than warfarin with mechanical valves.",
+"rationale": "In mechanical valves, DOACs gave more clots and bleeding than warfarin, so warfarin remains the standard.",
 "choiceRationales": {
-"A": "Dabigatran caused more clots and bleeding.",
-"B": "DOACs are not used here.",
-"C": "Correct. Warfarin is required.",
-"D": "DOACs are not used here."
+"A": "Dabigatran caused more valve thrombosis and bleeding than warfarin in the RE-ALIGN trial.",
+"B": "Rivaroxaban is not approved for mechanical valves because of the same thrombosis concern.",
+"C": "Correct. Warfarin is required for mechanical valves.",
+"D": "Apixaban is also not approved for mechanical valves; warfarin stays the standard."
 },
 "questionBankCategory": "GENERATED",
 "origin": "GENERATED",
@@ -13777,16 +13777,16 @@
 "A": "Rivaroxaban",
 "B": "Warfarin",
 "C": "Dabigatran",
-"D": "Low-molecular-weight heparin"
+"D": "Enoxaparin"
 },
 "correctAnswer": "D",
-"correctAnswerText": "Low-molecular-weight heparin",
-"rationale": "Heparins do not cross the placenta; warfarin is teratogenic.",
+"correctAnswerText": "Enoxaparin",
+"rationale": "Heparins are large molecules that do not cross the placenta; warfarin is teratogenic.",
 "choiceRationales": {
-"A": "DOACs lack safety data.",
-"B": "Warfarin causes embryopathy.",
-"C": "DOACs lack safety data.",
-"D": "Correct. LMWH is preferred."
+"A": "Rivaroxaban crosses the placenta and lacks safety data in pregnancy.",
+"B": "Warfarin crosses the placenta and causes embryopathy with nasal hypoplasia and stippled epiphyses.",
+"C": "Dabigatran also crosses the placenta and has no safety data in pregnancy.",
+"D": "Correct. Enoxaparin, a low-molecular-weight heparin, does not cross the placenta."
 },
 "questionBankCategory": "GENERATED",
 "origin": "GENERATED",
@@ -13812,12 +13812,12 @@
 },
 "correctAnswer": "C",
 "correctAnswerText": "Protamine sulfate",
-"rationale": "Protamine binds heparin; it partially reverses LMWH.",
+"rationale": "Positively charged protamine binds negatively charged heparin. It only partly reverses LMWH.",
 "choiceRationales": {
-"A": "Vitamin K reverses warfarin.",
-"B": "Idarucizumab reverses dabigatran.",
+"A": "Vitamin K restores clotting factor synthesis and reverses warfarin, not heparin.",
+"B": "Idarucizumab is an antibody fragment that binds dabigatran.",
 "C": "Correct. Protamine neutralizes heparin.",
-"D": "Andexanet reverses Xa inhibitors."
+"D": "Andexanet alfa is a decoy Xa that reverses rivaroxaban and apixaban."
 },
 "questionBankCategory": "GENERATED",
 "origin": "GENERATED",
@@ -13834,19 +13834,19 @@
 "questionType": "MCQ",
 "stem": "Which test monitors warfarin therapy?",
 "choices": {
-"A": "aPTT",
-"B": "Bleeding time",
-"C": "Anti-Xa level",
-"D": "INR (prothrombin time)"
+"A": "Activated partial thromboplastin time",
+"B": "Platelet function assay",
+"C": "Anti-factor Xa activity",
+"D": "INR from the prothrombin time"
 },
 "correctAnswer": "D",
-"correctAnswerText": "INR (prothrombin time)",
-"rationale": "Warfarin lowers factors II, VII, IX and X; the INR tracks the extrinsic pathway.",
+"correctAnswerText": "INR from the prothrombin time",
+"rationale": "Factor VII has the shortest half-life, so the PT and INR, which reflect the extrinsic pathway, change first.",
 "choiceRationales": {
-"A": "aPTT monitors unfractionated heparin.",
-"B": "Bleeding time reflects platelets.",
-"C": "Anti-Xa monitors LMWH in some cases.",
-"D": "Correct. INR monitors warfarin."
+"A": "The aPTT is used to monitor unfractionated heparin.",
+"B": "Platelet function tests assess antiplatelet drugs, not warfarin's effect on clotting factors.",
+"C": "Anti-Xa levels are used for LMWH in special cases such as renal failure or pregnancy.",
+"D": "Correct. The INR monitors warfarin."
 },
 "questionBankCategory": "GENERATED",
 "origin": "GENERATED",
@@ -13865,19 +13865,19 @@
 "questionType": "MCQ",
 "stem": "Statins lower LDL mainly by:",
 "choices": {
-"A": "Inhibiting PCSK9",
-"B": "Blocking cholesterol absorption",
-"C": "Binding bile acids",
-"D": "Inhibiting HMG-CoA reductase, which increases hepatic LDL receptors"
+"A": "Inhibiting PCSK9 in plasma",
+"B": "Blocking intestinal NPC1L1",
+"C": "Binding bile acids in the gut",
+"D": "Inhibiting HMG-CoA reductase"
 },
 "correctAnswer": "D",
-"correctAnswerText": "Inhibiting HMG-CoA reductase, which increases hepatic LDL receptors",
-"rationale": "Less hepatic cholesterol synthesis up-regulates LDL receptors that clear LDL from blood.",
+"correctAnswerText": "Inhibiting HMG-CoA reductase",
+"rationale": "Less hepatic cholesterol synthesis up-regulates LDL receptors, which clear LDL from the blood.",
 "choiceRationales": {
-"A": "PCSK9 antibodies inhibit PCSK9.",
-"B": "Ezetimibe blocks absorption.",
-"C": "Resins bind bile acids.",
-"D": "Correct. LDL receptors increase."
+"A": "PCSK9 inhibition is the action of evolocumab and alirocumab.",
+"B": "Blocking NPC1L1 cholesterol absorption is ezetimibe's mechanism.",
+"C": "Binding bile acids is how resins such as cholestyramine lower LDL.",
+"D": "Correct. HMG-CoA reductase inhibition raises LDL receptors."
 },
 "questionBankCategory": "GENERATED",
 "origin": "GENERATED",
@@ -13896,19 +13896,19 @@
 "questionType": "MCQ",
 "stem": "Which combination most raises the risk of statin myopathy?",
 "choices": {
-"A": "Pravastatin with aspirin",
+"A": "Pravastatin with low-dose aspirin",
 "B": "Simvastatin with gemfibrozil",
-"C": "Rosuvastatin with omega-3",
+"C": "Rosuvastatin with omega-3 oil",
 "D": "Atorvastatin with ezetimibe"
 },
 "correctAnswer": "B",
 "correctAnswerText": "Simvastatin with gemfibrozil",
-"rationale": "Gemfibrozil inhibits statin glucuronidation and uptake; fenofibrate is safer with statins.",
+"rationale": "Gemfibrozil blocks statin glucuronidation and hepatic uptake, raising statin levels. Fenofibrate is the safer fibrate with statins.",
 "choiceRationales": {
-"A": "Aspirin does not raise myopathy risk.",
-"B": "Correct. This combination is risky.",
-"C": "Omega-3 adds little risk.",
-"D": "Ezetimibe adds little myopathy risk."
+"A": "Aspirin has no effect on statin metabolism or muscle toxicity.",
+"B": "Correct. This pairing has the highest myopathy risk.",
+"C": "Omega-3 fatty acids do not raise statin levels or myopathy risk.",
+"D": "Ezetimibe adds LDL lowering with little added muscle toxicity."
 },
 "questionBankCategory": "GENERATED",
 "origin": "GENERATED",
@@ -13927,19 +13927,19 @@
 "questionType": "MCQ",
 "stem": "Fibrates lower triglycerides by activating:",
 "choices": {
-"A": "NPC1L1",
+"A": "The NPC1L1 transporter",
 "B": "PPAR-gamma",
-"C": "PPAR-alpha, increasing lipoprotein lipase",
+"C": "PPAR-alpha",
 "D": "HMG-CoA reductase"
 },
 "correctAnswer": "C",
-"correctAnswerText": "PPAR-alpha, increasing lipoprotein lipase",
-"rationale": "PPAR-alpha activation increases fatty acid oxidation and lipoprotein lipase.",
+"correctAnswerText": "PPAR-alpha",
+"rationale": "PPAR-alpha activation increases lipoprotein lipase and fatty acid oxidation, clearing triglyceride-rich particles.",
 "choiceRationales": {
-"A": "Ezetimibe blocks NPC1L1.",
-"B": "TZDs act on PPAR-gamma.",
-"C": "Correct. Fibrates act on PPAR-alpha.",
-"D": "Statins inhibit HMG-CoA reductase."
+"A": "NPC1L1 is the cholesterol transporter blocked by ezetimibe.",
+"B": "PPAR-gamma is activated by thiazolidinediones such as pioglitazone to improve insulin sensitivity.",
+"C": "Correct. Fibrates are PPAR-alpha agonists.",
+"D": "HMG-CoA reductase is inhibited, not activated, by statins."
 },
 "questionBankCategory": "GENERATED",
 "origin": "GENERATED",
@@ -13956,19 +13956,19 @@
 "questionType": "MCQ",
 "stem": "Niacin flushing can be reduced by taking:",
 "choices": {
-"A": "A statin",
-"B": "Antihistamine after",
-"C": "Grapefruit juice",
+"A": "A statin at the same time",
+"B": "An antihistamine afterwards",
+"C": "The dose on an empty stomach",
 "D": "Aspirin 30 minutes before"
 },
 "correctAnswer": "D",
 "correctAnswerText": "Aspirin 30 minutes before",
-"rationale": "Flushing is prostaglandin-mediated, so aspirin blunts it.",
+"rationale": "Flushing is mediated by prostaglandin D2, so a COX inhibitor taken beforehand blunts it.",
 "choiceRationales": {
-"A": "Statins do not prevent flushing.",
-"B": "Antihistamines do not help much.",
-"C": "Grapefruit is irrelevant.",
-"D": "Correct. Aspirin reduces flushing."
+"A": "Statins do not affect the prostaglandin-mediated flush.",
+"B": "The flush is not histamine driven, so antihistamines help little.",
+"C": "Taking niacin with food, not on an empty stomach, makes flushing milder.",
+"D": "Correct. Aspirin blocks the prostaglandin that causes flushing."
 },
 "questionBankCategory": "GENERATED",
 "origin": "GENERATED",
@@ -13987,19 +13987,19 @@
 "questionType": "MCQ",
 "stem": "Ezetimibe lowers LDL by blocking:",
 "choices": {
-"A": "Bile acid reabsorption",
-"B": "HMG-CoA reductase",
-"C": "The NPC1L1 cholesterol transporter in the gut",
-"D": "PCSK9"
+"A": "Ileal bile acid reabsorption",
+"B": "Hepatic HMG-CoA reductase",
+"C": "Intestinal NPC1L1",
+"D": "Circulating PCSK9"
 },
 "correctAnswer": "C",
-"correctAnswerText": "The NPC1L1 cholesterol transporter in the gut",
-"rationale": "Less absorbed cholesterol up-regulates hepatic LDL receptors.",
+"correctAnswerText": "Intestinal NPC1L1",
+"rationale": "Less absorbed cholesterol reaches the liver, so hepatic LDL receptors increase.",
 "choiceRationales": {
-"A": "Resins bind bile acids.",
-"B": "Statins inhibit HMG-CoA reductase.",
-"C": "Correct. It blocks NPC1L1.",
-"D": "Evolocumab blocks PCSK9."
+"A": "Interrupting bile acid recycling is how resins such as cholestyramine work.",
+"B": "HMG-CoA reductase is the statin target in the liver.",
+"C": "Correct. Ezetimibe blocks the NPC1L1 transporter.",
+"D": "PCSK9 is blocked by monoclonal antibodies such as evolocumab."
 },
 "questionBankCategory": "GENERATED",
 "origin": "GENERATED",
@@ -14016,19 +14016,19 @@
 "questionType": "MCQ",
 "stem": "Bile acid resins such as cholestyramine can raise:",
 "choices": {
-"A": "LDL",
-"B": "Lp(a)",
-"C": "Triglycerides",
-"D": "HDL markedly"
+"A": "LDL cholesterol",
+"B": "Serum potassium",
+"C": "Serum triglycerides",
+"D": "Plasma Lp(a)"
 },
 "correctAnswer": "C",
-"correctAnswerText": "Triglycerides",
-"rationale": "Resins can increase VLDL production and are avoided when triglycerides are high.",
+"correctAnswerText": "Serum triglycerides",
+"rationale": "Resins can increase hepatic VLDL production, so they are avoided when triglycerides are already high.",
 "choiceRationales": {
-"A": "They lower LDL.",
-"B": "They do not raise Lp(a).",
-"C": "Correct. TG may rise.",
-"D": "They have little HDL effect."
+"A": "Resins lower LDL by forcing the liver to make more bile acids from cholesterol.",
+"B": "Resins do not retain potassium; their main problems are GI upset and binding of other drugs.",
+"C": "Correct. Triglycerides may rise on resins.",
+"D": "Resins do not raise Lp(a); niacin and PCSK9 inhibitors are the drugs that lower it."
 },
 "questionBankCategory": "GENERATED",
 "origin": "GENERATED",
@@ -14047,19 +14047,19 @@
 "questionType": "MCQ",
 "stem": "Which drugs given after MI limit ventricular remodeling and improve survival?",
 "choices": {
-"A": "Nitrates alone",
-"B": "ACE inhibitors, beta blockers and aldosterone antagonists",
-"C": "Inotropes",
+"A": "Long-acting oral nitrates",
+"B": "ACE inhibitors and beta blockers",
+"C": "Dobutamine and milrinone",
 "D": "Digoxin and loop diuretics"
 },
 "correctAnswer": "B",
-"correctAnswerText": "ACE inhibitors, beta blockers and aldosterone antagonists",
-"rationale": "These block neurohormonal activation that drives remodeling.",
+"correctAnswerText": "ACE inhibitors and beta blockers",
+"rationale": "They block angiotensin and sympathetic activation that drive remodeling. Aldosterone antagonists add benefit when the EF is low.",
 "choiceRationales": {
-"A": "Nitrates do not prevent remodeling.",
-"B": "Correct. They limit remodeling.",
-"C": "Inotropes do not improve survival.",
-"D": "These relieve symptoms only."
+"A": "Nitrates relieve ischemia and congestion but have not been shown to prevent remodeling.",
+"B": "Correct. These limit remodeling and lower mortality.",
+"C": "Inotropes support the failing heart short term but raise mortality with long-term use.",
+"D": "Digoxin and loop diuretics relieve symptoms but do not improve survival."
 },
 "questionBankCategory": "GENERATED",
 "origin": "GENERATED",
@@ -14076,19 +14076,19 @@
 "questionType": "MCQ",
 "stem": "Spironolactone limits cardiac remodeling mainly by:",
 "choices": {
-"A": "Dilating veins",
-"B": "Blocking aldosterone-driven myocardial fibrosis",
-"C": "Increasing contractility",
-"D": "Lowering heart rate"
+"A": "Dilating capacitance veins",
+"B": "Blocking aldosterone-driven fibrosis",
+"C": "Increasing myocardial contractility",
+"D": "Slowing the sinus node rate"
 },
 "correctAnswer": "B",
-"correctAnswerText": "Blocking aldosterone-driven myocardial fibrosis",
-"rationale": "Aldosterone promotes collagen deposition; blocking it reduces fibrosis.",
+"correctAnswerText": "Blocking aldosterone-driven fibrosis",
+"rationale": "Aldosterone promotes collagen deposition in the myocardium; blocking its receptor reduces fibrosis.",
 "choiceRationales": {
-"A": "It is not a venodilator.",
-"B": "Correct. It reduces fibrosis.",
-"C": "It is not an inotrope.",
-"D": "It does not slow the heart."
+"A": "Venodilation is a nitrate effect, not a mineralocorticoid antagonist effect.",
+"B": "Correct. It reduces myocardial fibrosis.",
+"C": "Spironolactone has no inotropic effect; digoxin and dobutamine raise contractility.",
+"D": "It does not slow the heart; beta blockers and ivabradine do."
 },
 "questionBankCategory": "GENERATED",
 "origin": "GENERATED",

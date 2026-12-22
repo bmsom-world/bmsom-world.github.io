@@ -3004,15 +3004,36 @@
   function sxgPromptClean(t) {
     return sxBare(String(t || '')).replace(/^\s*\d{1,3}\s*(?:-|–|to)\s*\d{1,3}\s*[.:)]?\s+/, '').replace(/^\s*(?:\[?\s*)?for\s+#?\s*(?:(?:questions|numbers|items|nos?\.?)\s*)?\d[\d\s,–—&-]*(?:(?:to|and)\s*\d+)?\s*\]?\s*[,:.]?\s*/i, '').replace(/^\s*(?:\[?\s*)?for\s+(?:questions|numbers|items|nos?\.?)\s*[\d\s,–—&-]*(?:to|and)?\s*[\d\s]*\]?\s*[,:.]?\s*/i, '')
       .replace(/\s*\(?(?:answers?|letters?|choices?|options?)\s+(?:can|may)\s+(?:only\s+)?be\s+used[^.)]*[.)]?\s*/ig, ' ')
-      .replace(/^\s*matching\s*(?:type)?\s*[:—–-]*\s*/i, '').replace(/\(\s*A\b[^()]*,\s*B\b[^()]*\)\s*:?/g, '').replace(/\s*\(\s*(?:nos?|numbers?|items?|questions?)\.?\s*\d+\s*(?:-|–|to)\s*\d+\s*\)/ig, '').replace(/\s+/g, ' ').replace(/^[\s:—–-]+|[\s:;,—–-]+$/g, '').replace(/^./, function (c) { return c.toUpperCase(); });
+      .replace(/^\s*matching\s*(?:type)?\s*[:.—–-]*\s*/i, '').replace(/^[\s.:;,—–-]+/, '').replace(/\(\s*A\b[^()]*,\s*B\b[^()]*\)\s*:?/g, '').replace(/\s*\(\s*(?:nos?|numbers?|items?|questions?)\.?\s*\d+\s*(?:-|–|to)\s*\d+\s*\)/ig, '').replace(/\s+/g, ' ').replace(/^[\s:—–-]+|[\s:;,—–-]+$/g, '').replace(/^./, function (c) { return c.toUpperCase(); });
   }
   /* Split the shared instruction from each item's own words. A side counts as
      shared only when it ends (or starts) at a colon or dash, so a drug name
      that two items happen to share never moves into the instruction. */
   function sxgItemClean(t) {
-    return String(t || '').replace(/^\s*matching\s*(?:type)?\s*[:—–-]*\s*/i, '').replace(/^\s*(?:no\.?\s*)?\d{1,3}\s*[.)]\s+/i, '').trim() || String(t || '');
+    var s = String(t || ''), was;
+    do { was = s; s = s.replace(/^\s*matching\s*(?:type)?\s*[:.—–-]*\s*/i, '').replace(/^[\s/:;.,]+/, '').replace(/^\s*(?:no\.?\s*)?\d{1,3}\s*[.)]\s+/i, '').trim(); } while (s !== was);
+    return s || String(t || '');
+  }
+  /* Printed legends ("A. First generation (…); B. Second generation (…).")
+     repeat the shared answer list; the card shows that list once, so the
+     legend comes out of the instruction and out of every item. */
+  function sxgLegend(text, r, ls) {
+    var T = '(?:\\*\\*|<\\/?u>)*', t = String(text || '');
+    if (!r || !ls || ls.length < 2) return t;
+    var parts = ls.map(function (l) {
+      var w = sxBare(String(r.choices[l] || '')).replace(/[.;,]+$/, '').split(' ').filter(Boolean);
+      if (!w.length) return null;
+      return '\\(?' + l + '\\s?[.):]\\s*' + w.map(function (x) { return T + x.replace(/[.*+?^${}()|[\]\\]/g, '\\$&') + T; }).join('\\s*');
+    });
+    if (parts.some(function (x) { return !x; })) return t;
+    var re = new RegExp('\\s*' + parts.join('[\\s;,.]*') + '[\\s;,.]*', 'i');
+    return t.replace(re, ' ').replace(/\s+([:.])/g, '$1').trim();
   }
   function sxgParts(rows) {
+    var out = sxgParts0(rows), r0 = rows[0] && rows[0].raw, ls = rows[0] && rows[0].letters;
+    return { prompt: sxgLegend(out.prompt, r0, ls).replace(/^[\s.:;,—–-]+/, ''), items: out.items.map(function (x) { return sxgItemClean(sxgLegend(x, r0, ls)); }) };
+  }
+  function sxgParts0(rows) {
     /* Stems written as "instruction, blank line, item" split at the line break. */
     var lines = rows.map(function (v) { var t = String(v.raw.stem || '').replace(/\r/g, ''), at = t.indexOf('\n'); return at < 0 ? null : [t.slice(0, at).trim(), t.slice(at + 1).trim()]; });
     if (lines.every(function (l) { return l && l[1] && sxBare(l[0]).toLowerCase() === sxBare(lines[0][0]).toLowerCase(); }) && sxBare(lines[0][0]).split(' ').filter(Boolean).length >= 3)
@@ -3028,7 +3049,7 @@
     var t0 = bare[0];
     while (suf > 0 && !/^[—–-]+$|^:/.test(t0[t0.length - suf])) suf--;
     var prompt = toks[0].slice(0, pre).concat(toks[0].slice(toks[0].length - suf)).join(' ')
-      .replace(/^\s*matching\s*(?:type)?\s*[:—–-]*\s*/i, '').replace(/^[\s:—–-]+|[\s:—–-]+$/g, '');
+      .replace(/^\s*matching\s*(?:type)?\s*[:.—–-]*\s*/i, '').replace(/^[\s:—–-]+|[\s:—–-]+$/g, '');
     if (sxBare(prompt).split(' ').filter(Boolean).length < 3) { prompt = ''; pre = 0; suf = 0; }
     if (!prompt) {
       /* Each stem "instruction: item", worded a little differently per row. */
@@ -3054,8 +3075,8 @@
     var html = (S.tab === 'sbr' ? sbBar(q0) : '') + '<div class="sxTags"><span class="sxTag s-yr">' + esc(q0.yr) + '</span>' +
       (g.solo && q0.rs ? '<span class="sxTag s-rep" title="Asked in these batches">🔁 Repeated ' + q0.rs.n + '×: ' + esc(q0.rs.yrs.join(' · ')) + '</span>' : '') +
       '<span class="sxTag">' + esc(q0.tp) + '</span>' +
-      (q0.ex && q0.as !== q0.tp ? '<span class="sxTag" title="' + esc(q0.exRaw || q0.ex) + '">' + esc(q0.as || q0.ex) + '</span>' : '') +
-      (q0.sf && q0.sf !== 'Source not recorded' ? '<span class="sxTag s-sf" title="Source file: ' + esc(String(r0.sourceTitle || q0.sf)) + '">\uD83D\uDCC4 ' + esc(q0.sf.length > 38 ? q0.sf.slice(0, 36) + '…' : q0.sf) + '</span>' : '') +
+      (q0.ex && q0.as && q0.as !== q0.tp ? '<span class="sxTag" title="' + esc(q0.exRaw || q0.ex) + '">' + esc(q0.as || q0.ex) + '</span>' : '') +
+      (!q0.gen && q0.sf && q0.sf !== 'Source not recorded' ? '<span class="sxTag s-sf" title="Source file: ' + esc(String(r0.sourceTitle || q0.sf)) + '">\uD83D\uDCC4 ' + esc(q0.sf.length > 38 ? q0.sf.slice(0, 36) + '…' : q0.sf) + '</span>' : '') +
       (g.solo ? '' : '<span class="sxGScore">' + done + ' of ' + g.rows.length + ' answered' + (done ? ' · ' + right + ' correct' : '') + '</span>') + '</div>';
     html += '<section class="sxGroup" aria-label="Matching set">';
     var gp = sxgPromptClean(g.parts.prompt);
@@ -3662,8 +3683,8 @@ function comparisonBoxes(parts, neutralFace) {
     var html = (S.tab === 'sbr' ? sbBar(q) : '') + '<div class="sxTags"><span class="sxTag s-yr">' + esc(q.yr) + '</span>' +
       (q.rs ? '<span class="sxTag s-rep" title="Asked in these batches">🔁 Repeated ' + q.rs.n + '×: ' + esc(q.rs.yrs.join(' · ')) + '</span>' : '') + (TYN > 1 ? '<span class="sxTag s-ty">' + esc(q.ty) + '</span>' : '') + '<span class="sxTag">' + esc(q.tp) + '</span>' +
       (r.subtopic && r.subtopic !== q.tp ? '<span class="sxTag">' + esc(r.subtopic) + '</span>' : '') +
-      (q.ex && q.as !== q.tp ? '<span class="sxTag" title="' + esc(q.exRaw || q.ex) + '">' + esc(q.as) + '</span>' : '') +
-      (q.sf && q.sf !== 'Source not recorded' && q.sf.toLowerCase() !== String(q.ex || '').toLowerCase() ? '<span class="sxTag s-sf" title="Source file: ' + esc(String(q.raw.sourceTitle || q.sf)) + '">\uD83D\uDCC4 ' + esc(q.sf.length > 38 ? q.sf.slice(0, 36) + '…' : q.sf) + '</span>' : '') +
+      (q.ex && q.as && q.as !== q.tp ? '<span class="sxTag" title="' + esc(q.exRaw || q.ex) + '">' + esc(q.as) + '</span>' : '') +
+      (!q.gen && q.sf && q.sf !== 'Source not recorded' && q.sf.toLowerCase() !== String(q.ex || '').toLowerCase() ? '<span class="sxTag s-sf" title="Source file: ' + esc(String(q.raw.sourceTitle || q.sf)) + '">\uD83D\uDCC4 ' + esc(q.sf.length > 38 ? q.sf.slice(0, 36) + '…' : q.sf) + '</span>' : '') +
       (q.hy ? '<span class="sxTag s-hy">★ High-yield</span>' : '') +
       '<button class="sxStar ' + (S.star[q.id] ? 's-on' : '') + '" id="sxStarBtn" aria-pressed="' + !!S.star[q.id] + '">' + (S.star[q.id] ? '★ Starred' : '☆ Star') + '</button></div>' +
       (qcs ? qcHead(q, qcs, x) : comparison ? comparisonBoxes(comparison,questionFace)+'<div class="sxQ"><span class="sxN">'+(idx+1)+'.</span>'+(comparison.prompt?questionFace(comparison.prompt,x):'<span class="sxSrOnly">Compare the displayed items.</span>')+'</div>' : caseBox ? sxCaseHeader(caseBox)+'<div class="sxQ"><span class="sxN">' + (idx + 1) + '.</span>' + questionFace(caseBox.prompt,x) + '</div>' : priorBox ? sxPriorHeader(priorBox,!!x)+'<div class="sxQ"><span class="sxN">'+(idx+1)+'.</span>'+questionFace(priorBox.followup,x)+'</div>' : cx ? sxcHead(cx,q)+'<div class="sxQ"><span class="sxN">'+(idx+1)+'.</span>'+questionFace(untangleOptions(sxTFClean(sxSimpleTFStem(printedMatchingStem(cx.prompt),simpleTF),!!tfl),r.choices,q.letters),x)+'</div>' : (function(){var m=sxmKnown(q,true), text=m?sxmCase(r.stem,m.directions,m.caseFoldDirections):r.stem, show=m&&text!==String(r.stem||"");return (show?sxmBox("Instructions",m.directions,x)+sxmBox("Shared case",m.sharedCaseText,x):"")+'<div class="sxQ"><span class="sxN">' + (idx + 1) + '.</span>' + questionFace(show?text:untangleOptions(sxTFClean(sxSimpleTFStem(printedMatchingStem(r.stem),simpleTF),!!tfl),r.choices,q.letters), x) + '</div>';})()) +
