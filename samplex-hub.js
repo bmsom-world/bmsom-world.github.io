@@ -688,7 +688,7 @@
       RX.sets = sets; RX.ready = true; RXC[key] = RX;
       sbStart(subj, list, key);
       if (!mounted || mounted.subj !== subj || SUBJ !== subj) return;
-      if (S.tab === 'rep' || S.tab === 'trend') all(); else if (!asking && view.length) soft();
+      if (S.tab === 'rep' || S.tab === 'trend') all(); else if (!asking && view.length) { computeView(); soft(); }
     }
     (function slice() {
       if (RX.job !== job) return;
@@ -1976,11 +1976,12 @@
     } else if (S.tab === 'rep') {
       view.sort(function (a, b) { return b.rs.n - a.rs.n || b.rs.members.length - a.rs.members.length || b.ry - a.ry || a.o - b.o; });
     } else view.sort(function (a, b) { return a.o - b.o; });
-    if (!behind) {
-      behind = {};
-      if (!reviewing()) view.forEach(function (q) { var x = visibleRecorded(q); if (x) behind[q.id] = Number(x.at) || 1; });
-    }
-    var back = view.filter(function (q) { return behind[q.id]; });
+    /* Answers that arrive later (another device, another tab, or a copy of the
+       question answered elsewhere) also move behind, so the queue ahead stays
+       unanswered. */
+    if (!behind) behind = {};
+    if (!reviewing()) view.forEach(function (q) { if (behind[q.id]) return; var x = visibleRecorded(q); if (x) behind[q.id] = Number(x.at) || 1; });
+    var back = view.filter(function (q) { return behind[q.id] && visibleRecorded(q); });
     if (back.length) {
       back.sort(function (a, b) { return behind[a.id] - behind[b.id]; });
       view = back.concat(view.filter(function (q) { return !behind[q.id]; }));
