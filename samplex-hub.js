@@ -190,6 +190,7 @@
     '#sxHub .sxSq.s-ok{background:#2f855a;border-color:#2f855a;color:#fff}#sxHub .sxSq.s-bad{background:#c2414b;border-color:#c2414b;color:#fff}',
     '#sxHub .sxSq.s-st{box-shadow:inset 0 -3px 0 #e0a92a}',
     '#sxHub .sxSq.s-cur{outline:2px solid var(--blue);outline-offset:1px;color:var(--blue)}',
+    '#sxHub .sxPadBar{margin:12px 0 6px}#sxHub .sxPadT.s-on{border-color:var(--blue);color:var(--blue)}#sxHub .sxPad{border:1px solid var(--line);border-radius:8px;background:var(--p2);padding:8px;margin:0 0 12px}#sxHub .sxPadTools{display:flex;flex-wrap:wrap;gap:6px;margin:0 0 8px}#sxHub .sxPadTools .sxBtn.s-on{border-color:var(--blue);color:var(--blue)}#sxHub .sxPadCv{display:block;width:100%;background:var(--p);border:1px dashed var(--line);border-radius:6px;touch-action:none;cursor:crosshair}#sxHub .sxPadNote{display:block;width:100%;margin:8px 0 0;padding:8px;border:1px solid var(--line);border-radius:6px;background:var(--p);color:var(--ink);font:14px/1.45 Arial,Helvetica,sans-serif;resize:vertical}',
     '#sxHub .sxSq.s-gen{border-color:#9b6bd6;background:rgba(155,107,214,.18);color:#7c4dbd;border-style:dashed}body.darkMode #sxHub .sxSq.s-gen{color:#c9a6ff}#sxHub .sxSq.s-gen.s-ok{background:#2f855a;border-color:#b48cf0;color:#fff;border-style:solid}#sxHub .sxSq.s-gen.s-bad{background:#c2414b;border-color:#b48cf0;color:#fff;border-style:solid}#sxHub .sxGenTxt{color:#9b6bd6;font-weight:700}body.darkMode #sxHub .sxGenTxt{color:#c9a6ff}#sxHub .sxGenRow{display:flex;flex-wrap:wrap;align-items:center;gap:6px 10px;margin:0 0 9px;font-size:12px;color:var(--mute)}#sxHub .sxGenBtn.s-on{border-color:#9b6bd6;color:#9b6bd6}body.darkMode #sxHub .sxGenBtn.s-on{color:#c9a6ff}',
     '#sxHub .sxLegend{margin:12px 0 4px;background:var(--p);border:1px solid var(--line);border-radius:6px;padding:11px 13px;font-size:12.5px;color:var(--mute);display:grid;gap:5px}',
     '#sxHub .sxLegend kbd{font:700 11.5px Arial,sans-serif;border:1px solid var(--line);border-bottom-width:2px;border-radius:3px;padding:1px 6px;color:var(--ink);background:var(--p2)}',
@@ -361,7 +362,14 @@
   }
   /* Rationale-only blocks. Text still passes through the existing escaping
      and inline emphasis renderer; supplied HTML never becomes a table/list. */
+  /* Generator disclaimers ("This is a fictional dose setup, not a clinical
+     prescription.") are not study content. */
+  function sxNoDisclaimer(v) {
+    return String(v || '').replace(/(^|[.!?]\s+|\n)\s*(?:This|It) is (?:a|an) (?:fictional|hypothetical|made-up|invented)\b[^.\n]*?\bnot (?:a |an )?(?:clinical |real )?(?:prescription|dosing advice|medical advice)\b[^.\n]*\.?/gi, '$1')
+      .replace(/(^|[.!?]\s+|\n)\s*The active question is [^.\n]*\bnot a clinical prescription\b[^.\n]*\.?/gi, '$1').replace(/[ \t]+$/gm, '');
+  }
   function rationaleRich(value) {
+    value = sxNoDisclaimer(value);
     var lines = String(value || '').replace(/\r\n?/g, '\n').replace(/<br\s*\/?>/gi, '\n').split('\n');
     var out = [], i = 0;
     function cells(line) {
@@ -922,6 +930,98 @@
       '<button type="button" class="sxBtn" data-clgo="' + (at < all.length - 1 ? all[at + 1].at : '') + '"' + (at < all.length - 1 ? '' : ' disabled') + '>Next concept ▶</button></div></div></div>';
   }
 
+  /* ---------- Scratchpad under every question ----------
+     A drawing area (Apple Pencil, finger or mouse) plus typed notes, one per
+     question. Once a pencil has been used, finger touches scroll the page
+     instead of drawing, so a resting palm leaves no marks. Notes travel with
+     the synced progress; drawings stay on this device. */
+  var PAD_KEY = 'bmsom-sx-pad|', padPencil = false, padTool = 'pen', padClearAt = 0, padNoteT = 0;
+  function padId(q) { return q ? String(q.id) : ''; }
+  function padLoad(id) { try { return JSON.parse(localStorage.getItem(PAD_KEY + id) || 'null') || { h: 260, s: [] }; } catch (e) { return { h: 260, s: [] }; } }
+  function padSave(id, d) { try { if (!d.s.length && d.h <= 260) localStorage.removeItem(PAD_KEY + id); else localStorage.setItem(PAD_KEY + id, JSON.stringify(d)); } catch (e) {} }
+  function padHtml(q) {
+    var id = padId(q); if (!id) return '';
+    var d = padLoad(id), note = (S.notes && S.notes[id]) || '', has = d.s.length || note;
+    var btn = '<div class="sxPadBar"><button type="button" class="sxBtn sxPadT' + (S.padOn ? ' s-on' : '') + '" data-pad="toggle" aria-expanded="' + (S.padOn ? 'true' : 'false') + '">✏️ Scratchpad' + (has && !S.padOn ? ' · has work' : '') + '</button></div>';
+    if (!S.padOn) return btn;
+    return btn + '<div class="sxPad" data-padid="' + esc(id) + '">' +
+      '<div class="sxPadTools" role="toolbar" aria-label="Scratchpad tools">' +
+      '<button type="button" class="sxBtn' + (padTool === 'pen' ? ' s-on' : '') + '" data-pad="pen">✒️ Pen</button>' +
+      '<button type="button" class="sxBtn' + (padTool === 'erase' ? ' s-on' : '') + '" data-pad="erase">🧽 Eraser</button>' +
+      '<button type="button" class="sxBtn" data-pad="undo">↶ Undo</button>' +
+      '<button type="button" class="sxBtn" data-pad="clear">' + (Date.now() - padClearAt < 3000 ? 'Tap again to clear' : '🗑 Clear') + '</button>' +
+      '<button type="button" class="sxBtn" data-pad="taller">↕ More space</button></div>' +
+      '<canvas class="sxPadCv" id="sxPadCv" style="height:' + d.h + 'px" aria-label="Drawing area for working this question"></canvas>' +
+      '<textarea class="sxPadNote" id="sxPadNote" rows="2" placeholder="Typed notes for this question">' + esc(note) + '</textarea></div>';
+  }
+  function padDraw(cv, d) {
+    var r = window.devicePixelRatio || 1, w = cv.clientWidth, h = d.h;
+    if (!w) return;
+    cv.width = Math.round(w * r); cv.height = Math.round(h * r);
+    var c = cv.getContext('2d'); if (!c) return;
+    c.setTransform(r, 0, 0, r, 0, 0); c.clearRect(0, 0, w, h);
+    c.lineCap = 'round'; c.lineJoin = 'round';
+    d.s.forEach(function (st) { padStroke(c, st, w); });
+  }
+  function padInk() { return document.body.classList.contains('darkMode') ? '#edefff' : '#111827'; }
+  function padStroke(c, st, w) {
+    var pts = st.p; if (!pts || pts.length < 2) return;
+    c.globalCompositeOperation = st.e ? 'destination-out' : 'source-over';
+    c.strokeStyle = padInk(); c.lineWidth = st.e ? 22 : 2.2;
+    c.beginPath(); c.moveTo(pts[0] / 1000 * w, pts[1]);
+    if (pts.length === 2) c.lineTo(pts[0] / 1000 * w + 0.1, pts[1]);
+    for (var i = 2; i < pts.length; i += 2) c.lineTo(pts[i] / 1000 * w, pts[i + 1]);
+    c.stroke(); c.globalCompositeOperation = 'source-over';
+  }
+  function padMount() {
+    var box = document.querySelector('#sxHub .sxPad'), cv = box && box.querySelector('#sxPadCv');
+    if (!cv) return;
+    var id = box.getAttribute('data-padid'), d = padLoad(id), cur = null;
+    padDraw(cv, d);
+    if (padPencil) cv.style.touchAction = 'pan-y';
+    function pt(e) { var b = cv.getBoundingClientRect(); return [Math.round((e.clientX - b.left) / b.width * 1000), Math.round(e.clientY - b.top)]; }
+    cv.addEventListener('pointerdown', function (e) {
+      if (e.pointerType === 'pen' && !padPencil) { padPencil = true; cv.style.touchAction = 'pan-y'; }
+      if (e.pointerType === 'touch' && padPencil) return;
+      e.preventDefault();
+      try { cv.setPointerCapture(e.pointerId); } catch (_) {}
+      var p = pt(e); cur = { p: p.slice() }; if (padTool === 'erase') cur.e = 1;
+    });
+    cv.addEventListener('pointermove', function (e) {
+      if (!cur) return; e.preventDefault();
+      var evs = e.getCoalescedEvents ? e.getCoalescedEvents() : [e]; if (!evs.length) evs = [e];
+      var c = cv.getContext('2d'), w = cv.clientWidth;
+      evs.forEach(function (ev) { var p = pt(ev); cur.p.push(p[0], p[1]); });
+      c.lineCap = 'round'; c.lineJoin = 'round';
+      padStroke(c, { p: cur.p.slice(-6 - 2 * evs.length), e: cur.e }, w);
+    });
+    var end = function () { if (!cur) return; d.s.push(cur); cur = null; padSave(id, d); padDraw(cv, d); };
+    cv.addEventListener('pointerup', end); cv.addEventListener('pointercancel', end);
+    cv.addEventListener('touchstart', function (e) { if (!padPencil || (e.touches[0] && e.touches[0].touchType === 'stylus')) e.preventDefault(); }, { passive: false });
+    var note = box.querySelector('#sxPadNote');
+    if (note) note.addEventListener('input', function () {
+      var v = note.value; S.notes = S.notes || {};
+      if (v.trim()) S.notes[id] = v.slice(0, 4000); else delete S.notes[id];
+      clearTimeout(padNoteT); padNoteT = setTimeout(touch, 700);
+    });
+  }
+  function padAct(a) {
+    var box = document.querySelector('#sxHub .sxPad'), id = box ? box.getAttribute('data-padid') : '';
+    if (a === 'toggle') { S.padOn = !S.padOn; touch(); soft(); return; }
+    if (a === 'pen' || a === 'erase') { padTool = a; soft(); return; }
+    if (!id) return;
+    var d = padLoad(id);
+    if (a === 'undo') { d.s.pop(); padSave(id, d); }
+    else if (a === 'taller') { d.h = Math.min(1200, d.h + 200); padSave(id, d); }
+    else if (a === 'clear') {
+      if (Date.now() - padClearAt < 3000) { padClearAt = 0; d.s = []; d.h = 260; padSave(id, d); }
+      else { padClearAt = Date.now(); setTimeout(function () { if (padClearAt && Date.now() - padClearAt >= 3000) { padClearAt = 0; soft(); } }, 3100); }
+    }
+    soft();
+  }
+  var padResizeT = 0;
+  window.addEventListener('resize', function () { clearTimeout(padResizeT); padResizeT = setTimeout(function () { var box = document.querySelector('#sxHub .sxPad'), cv = box && box.querySelector('#sxPadCv'); if (cv) padDraw(cv, padLoad(box.getAttribute('data-padid'))); }, 150); });
+
   /* ---------- QC and VR items: their own simple layout ----------
      Quantitative comparison (QC) and variation relationship (VR) items arrive
      in a dozen wordings ("Shade A: 1>2…", "If an increase in item #1 is
@@ -1232,6 +1332,8 @@
   }
   function prep(raw, i, subj) {
     var q = raw;
+    if (q && typeof q.rationale === 'string') q.rationale = sxNoDisclaimer(q.rationale);
+    if (q && q.choiceRationales) Object.keys(q.choiceRationales).forEach(function (l) { if (typeof q.choiceRationales[l] === 'string') q.choiceRationales[l] = sxNoDisclaimer(q.choiceRationales[l]); });
     var letters = ['A', 'B', 'C', 'D', 'E', 'F', 'G', 'H', 'I', 'J'].filter(function (l) { return q.choices && String(q.choices[l] || '').trim(); });
     var ty = typeOf(q);
     var open = !letters.length;
@@ -2873,8 +2975,9 @@
       }
       return row + '</li>';
     }).join('') + '</ol></section>';
+    html += padHtml(view[g.a]);
     html += '<div class="sxNav"><button class="sxNb" id="sxPrev"' + (g.a === 0 ? ' disabled' : '') + '>← Prev</button><span class="sxCtr">' + (g.a + 1) + '–' + (g.b + 1) + ' of ' + view.length + '</span><button class="sxNb" id="sxNext">' + (g.b === view.length - 1 ? 'Finish ✓' : 'Next →') + '</button></div>';
-    el.innerHTML = html;
+    el.innerHTML = html; padMount();
   }
   function sxgAnswer(i, l) {
     var g = sxgActive(), q = g && g.rows[i];
@@ -3343,10 +3446,11 @@ function comparisonBoxes(parts, neutralFace) {
         html += '<section class="sxXp rBlocks" aria-label="' + ratioLabel + '">' + (worked || tf ? '<div class="s-h"><strong>' + ratioLabel + '</strong></div>' : '') + sxOptInEquationLines(ratioDisplay, q, x, function(value){return sxWorkedRationale(value, worked);}) + (showRImgs ? '<div class="sxFig">' + rImgs.map(function (f) { return img(f, 'Rationale figure'); }).join('') + '</div>' : '') + diag + '</section>';
       }
     }
+    html += padHtml(view[idx]);
     html += '<div class="sxNav"><button class="sxNb" id="sxPrev" ' + (idx ? '' : 'disabled') + '>← Prev</button><span class="sxCtr">' + (idx + 1) + ' of ' + view.length + '</span><button class="sxNb" id="sxNext" >' + (idx < view.length - 1 ? 'Next →' : 'Finish ✓') + '</button></div>';
     if(mg&&mg.solo) html='<p class="sxNote"><button type="button" class="sxBtn" data-sxm-grouped="1">Return to grouped matching</button></p>'+html;
     if(mg&&mg.reason) html='<p class="sxNote">'+esc(mg.reason)+'</p>'+html;
-    el.innerHTML = html;
+    el.innerHTML = html; padMount();
     var inp = $('#sxIdIn'); if (inp && document.activeElement && document.activeElement.closest && document.activeElement.closest('#sxHub')) inp.focus({ preventScroll: true });
   }
   /* When the current card was first shown, so an attempt can carry a response
@@ -3666,6 +3770,7 @@ function comparisonBoxes(parts, neutralFace) {
     if (!t) return;
     if (t.dataset.ask) { askPick(t.dataset.ask); return; }
     if (t.id === 'sxSaveNote') { retryMs = 0; flush(); return; }
+    if (t.dataset.pad) { padAct(t.dataset.pad); return; }
     if (t.dataset.gen) { S.gen = !S.gen; var keep = view[idx]; touch(); all(); if (keep && view.indexOf(keep) >= 0) { idx = view.indexOf(keep); soft(); } return; }
     if (t.dataset.clgo) { idx = +t.dataset.clgo; asking = false; shownAt = Date.now(); soft(); touch(); $('#sxCard').scrollIntoView({ block: 'nearest' }); return; }
     if (t.classList.contains('sxTab')) { S.tab = t.dataset.tab; touch(); all(); return; }

@@ -4111,6 +4111,2903 @@
 "bookChapter": "Ch. 9 Adrenoceptor Agonists & Sympathomimetic Drugs"
 }
 ]
+},
+"Autacoids": {
+"Anaphylaxis: epinephrine first, H1 and H2 blockers as add-ons": [
+{
+"id": "GEN-PHARMA-AUT-001",
+"subject": "PHARMA",
+"topic": "Autacoids",
+"lectureLabel": "Autacoids",
+"questionType": "MCQ",
+"stem": "In anaphylaxis, H1 antihistamines are given mainly to:",
+"choices": {
+"A": "Relieve itch and urticaria after epinephrine",
+"B": "Reverse hypotension",
+"C": "Reverse bronchospasm quickly",
+"D": "Replace epinephrine when the patient is stable"
+},
+"correctAnswer": "A",
+"correctAnswerText": "Relieve itch and urticaria after epinephrine",
+"rationale": "H1 blockers help skin symptoms but are too slow and weak to reverse shock or bronchospasm. Epinephrine is always first.",
+"choiceRationales": {
+"A": "Correct. They are add-ons for skin symptoms.",
+"B": "Epinephrine reverses hypotension.",
+"C": "Epinephrine reverses bronchospasm.",
+"D": "Antihistamines never replace epinephrine."
+},
+"questionBankCategory": "GENERATED",
+"origin": "GENERATED",
+"generationSource": "Written by Claude, patterned on this concept's samplex questions",
+"bookTitle": "Katzung's Basic & Clinical Pharmacology",
+"bookEdition": "16e",
+"bookChapter": "Ch. 16 Histamine, Serotonin, & the Ergot Alkaloids"
+},
+{
+"id": "GEN-PHARMA-AUT-002",
+"subject": "PHARMA",
+"topic": "Autacoids",
+"lectureLabel": "Autacoids",
+"questionType": "MCQ",
+"stem": "Why is an H1 blocker alone inadequate for anaphylaxis?",
+"choices": {
+"A": "Many mediators besides histamine (leukotrienes, PAF) cause the shock and bronchospasm",
+"B": "H1 blockers have no effect on histamine",
+"C": "H1 blockers cause severe hypertension",
+"D": "Histamine plays no role in anaphylaxis"
+},
+"correctAnswer": "A",
+"correctAnswerText": "Many mediators besides histamine (leukotrienes, PAF) cause the shock and bronchospasm",
+"rationale": "Mast cells release many mediators, and an H1 blocker cannot reverse effects already under way. Epinephrine acts as a physiologic antagonist of all of them.",
+"choiceRationales": {
+"A": "Correct. Multiple mediators are involved.",
+"B": "They do block H1 receptors.",
+"C": "They do not cause hypertension.",
+"D": "Histamine is a key mediator."
+},
+"questionBankCategory": "GENERATED",
+"origin": "GENERATED",
+"generationSource": "Written by Claude, patterned on this concept's samplex questions",
+"bookTitle": "Katzung's Basic & Clinical Pharmacology",
+"bookEdition": "16e",
+"bookChapter": "Ch. 16 Histamine, Serotonin, & the Ergot Alkaloids"
+}
+],
+"First- vs second-generation H1 antihistamines": [
+{
+"id": "GEN-PHARMA-AUT-003",
+"subject": "PHARMA",
+"topic": "Autacoids",
+"lectureLabel": "Autacoids",
+"questionType": "MCQ",
+"stem": "A student wants an antihistamine for hay fever that will not make her drowsy during exams. Which is best?",
+"choices": {
+"A": "Loratadine",
+"B": "Diphenhydramine",
+"C": "Promethazine",
+"D": "Hydroxyzine"
+},
+"correctAnswer": "A",
+"correctAnswerText": "Loratadine",
+"rationale": "Second-generation agents are less lipid-soluble and are P-glycoprotein substrates, so little enters the brain.",
+"choiceRationales": {
+"A": "Correct. Loratadine is non-sedating.",
+"B": "Diphenhydramine is very sedating.",
+"C": "Promethazine is very sedating.",
+"D": "Hydroxyzine is sedating."
+},
+"questionBankCategory": "GENERATED",
+"origin": "GENERATED",
+"generationSource": "Written by Claude, patterned on this concept's samplex questions",
+"bookTitle": "Katzung's Basic & Clinical Pharmacology",
+"bookEdition": "16e",
+"bookChapter": "Ch. 16 Histamine, Serotonin, & the Ergot Alkaloids"
+},
+{
+"id": "GEN-PHARMA-AUT-004",
+"subject": "PHARMA",
+"topic": "Autacoids",
+"lectureLabel": "Autacoids",
+"questionType": "MCQ",
+"stem": "Which effects are typical of first-generation but not second-generation H1 blockers?",
+"choices": {
+"A": "Sedation and antimuscarinic effects such as dry mouth",
+"B": "Less itching",
+"C": "Blocking the wheal-and-flare response",
+"D": "Reducing sneezing"
+},
+"correctAnswer": "A",
+"correctAnswerText": "Sedation and antimuscarinic effects such as dry mouth",
+"rationale": "Older H1 blockers cross the blood–brain barrier and also block muscarinic, alpha and serotonin receptors.",
+"choiceRationales": {
+"A": "Correct. These side effects mark first-generation agents.",
+"B": "Both generations relieve itch.",
+"C": "Both block wheal and flare.",
+"D": "Both reduce sneezing."
+},
+"questionBankCategory": "GENERATED",
+"origin": "GENERATED",
+"generationSource": "Written by Claude, patterned on this concept's samplex questions",
+"bookTitle": "Katzung's Basic & Clinical Pharmacology",
+"bookEdition": "16e",
+"bookChapter": "Ch. 16 Histamine, Serotonin, & the Ergot Alkaloids"
+},
+{
+"id": "GEN-PHARMA-AUT-005",
+"subject": "PHARMA",
+"topic": "Autacoids",
+"lectureLabel": "Autacoids",
+"questionType": "MCQ",
+"stem": "QUANTITATIVE COMPARISON: Sedation: (1) cetirizine (2) chlorpheniramine",
+"choices": {
+"A": "1 > 2",
+"B": "1 < 2",
+"C": "1 = 2"
+},
+"correctAnswer": "B",
+"correctAnswerText": "1 < 2",
+"rationale": "Chlorpheniramine is a first-generation agent. Cetirizine causes mild sedation in a few patients but much less.",
+"choiceRationales": {
+"A": "Cetirizine is the less sedating of the two.",
+"B": "Correct. Chlorpheniramine sedates more.",
+"C": "Their sedation differs."
+},
+"questionBankCategory": "GENERATED",
+"origin": "GENERATED",
+"generationSource": "Written by Claude, patterned on this concept's samplex questions",
+"bookTitle": "Katzung's Basic & Clinical Pharmacology",
+"bookEdition": "16e",
+"bookChapter": "Ch. 16 Histamine, Serotonin, & the Ergot Alkaloids"
+}
+],
+"H1 antihistamines for motion sickness, pre-op, EPS and itch": [
+{
+"id": "GEN-PHARMA-AUT-006",
+"subject": "PHARMA",
+"topic": "Autacoids",
+"lectureLabel": "Autacoids",
+"questionType": "MCQ",
+"stem": "Which antihistamine is used for motion sickness?",
+"choices": {
+"A": "Meclizine",
+"B": "Fexofenadine",
+"C": "Cimetidine",
+"D": "Cromolyn"
+},
+"correctAnswer": "A",
+"correctAnswerText": "Meclizine",
+"rationale": "Meclizine, dimenhydrinate and promethazine have central antimuscarinic and H1 effects that help motion sickness.",
+"choiceRationales": {
+"A": "Correct. Meclizine prevents motion sickness.",
+"B": "Fexofenadine does not enter the brain.",
+"C": "Cimetidine is an H2 blocker.",
+"D": "Cromolyn stabilizes mast cells."
+},
+"questionBankCategory": "GENERATED",
+"origin": "GENERATED",
+"generationSource": "Written by Claude, patterned on this concept's samplex questions",
+"bookTitle": "Katzung's Basic & Clinical Pharmacology",
+"bookEdition": "16e",
+"bookChapter": "Ch. 16 Histamine, Serotonin, & the Ergot Alkaloids"
+},
+{
+"id": "GEN-PHARMA-AUT-007",
+"subject": "PHARMA",
+"topic": "Autacoids",
+"lectureLabel": "Autacoids",
+"questionType": "MCQ",
+"stem": "Diphenhydramine helps drug-induced acute dystonia because of its:",
+"choices": {
+"A": "Central antimuscarinic action",
+"B": "H2 blockade",
+"C": "Alpha-1 agonism",
+"D": "Serotonin release"
+},
+"correctAnswer": "A",
+"correctAnswerText": "Central antimuscarinic action",
+"rationale": "D2 blockade leaves striatal acetylcholine unopposed. Diphenhydramine's antimuscarinic action rebalances it, like benztropine.",
+"choiceRationales": {
+"A": "Correct. Its antimuscarinic effect treats dystonia.",
+"B": "It does not block H2.",
+"C": "It is not an alpha agonist.",
+"D": "It does not release serotonin."
+},
+"questionBankCategory": "GENERATED",
+"origin": "GENERATED",
+"generationSource": "Written by Claude, patterned on this concept's samplex questions",
+"bookTitle": "Katzung's Basic & Clinical Pharmacology",
+"bookEdition": "16e",
+"bookChapter": "Ch. 16 Histamine, Serotonin, & the Ergot Alkaloids"
+}
+],
+"H1 inverse agonism and receptor states": [
+{
+"id": "GEN-PHARMA-AUT-008",
+"subject": "PHARMA",
+"topic": "Autacoids",
+"lectureLabel": "Autacoids",
+"questionType": "MCQ",
+"stem": "Most H1 'antagonists' are actually:",
+"choices": {
+"A": "Inverse agonists that reduce constitutive H1 activity",
+"B": "Partial agonists",
+"C": "Irreversible antagonists",
+"D": "H1 agonists"
+},
+"correctAnswer": "A",
+"correctAnswerText": "Inverse agonists that reduce constitutive H1 activity",
+"rationale": "The H1 receptor has some activity without histamine. Antihistamines stabilize its inactive state.",
+"choiceRationales": {
+"A": "Correct. They are inverse agonists.",
+"B": "They do not activate the receptor.",
+"C": "They bind reversibly.",
+"D": "They block, not activate."
+},
+"questionBankCategory": "GENERATED",
+"origin": "GENERATED",
+"generationSource": "Written by Claude, patterned on this concept's samplex questions",
+"bookTitle": "Katzung's Basic & Clinical Pharmacology",
+"bookEdition": "16e",
+"bookChapter": "Ch. 16 Histamine, Serotonin, & the Ergot Alkaloids"
+},
+{
+"id": "GEN-PHARMA-AUT-009",
+"subject": "PHARMA",
+"topic": "Autacoids",
+"lectureLabel": "Autacoids",
+"questionType": "MCQ",
+"stem": "Fexofenadine at the H1 receptor acts as:",
+"choices": {
+"A": "An inverse agonist (functionally an antagonist)",
+"B": "A full agonist",
+"C": "A partial agonist",
+"D": "A releaser of histamine"
+},
+"correctAnswer": "A",
+"correctAnswerText": "An inverse agonist (functionally an antagonist)",
+"rationale": "Like other H1 blockers, fexofenadine favours the inactive state and blocks histamine.",
+"choiceRationales": {
+"A": "Correct. It is an inverse agonist.",
+"B": "It does not activate H1.",
+"C": "It has no agonist activity.",
+"D": "It does not release histamine."
+},
+"questionBankCategory": "GENERATED",
+"origin": "GENERATED",
+"generationSource": "Written by Claude, patterned on this concept's samplex questions",
+"bookTitle": "Katzung's Basic & Clinical Pharmacology",
+"bookEdition": "16e",
+"bookChapter": "Ch. 16 Histamine, Serotonin, & the Ergot Alkaloids"
+}
+],
+"Histamine receptors, H2 blockers and mast cell stabilizers": [
+{
+"id": "GEN-PHARMA-AUT-010",
+"subject": "PHARMA",
+"topic": "Autacoids",
+"lectureLabel": "Autacoids",
+"questionType": "MCQ",
+"stem": "Which drug blocks histamine at parietal cell H2 receptors?",
+"choices": {
+"A": "Famotidine",
+"B": "Omeprazole",
+"C": "Loratadine",
+"D": "Misoprostol"
+},
+"correctAnswer": "A",
+"correctAnswerText": "Famotidine",
+"rationale": "H2 blockers reduce histamine-stimulated acid secretion, especially at night.",
+"choiceRationales": {
+"A": "Correct. Famotidine is an H2 antagonist.",
+"B": "Omeprazole blocks the proton pump.",
+"C": "Loratadine is an H1 blocker.",
+"D": "Misoprostol is a PGE1 analog."
+},
+"questionBankCategory": "GENERATED",
+"origin": "GENERATED",
+"generationSource": "Written by Claude, patterned on this concept's samplex questions",
+"bookTitle": "Katzung's Basic & Clinical Pharmacology",
+"bookEdition": "16e",
+"bookChapter": "Ch. 16 Histamine, Serotonin, & the Ergot Alkaloids"
+},
+{
+"id": "GEN-PHARMA-AUT-011",
+"subject": "PHARMA",
+"topic": "Autacoids",
+"lectureLabel": "Autacoids",
+"questionType": "MCQ",
+"stem": "Which H2 blocker inhibits CYP enzymes and can cause gynecomastia?",
+"choices": {
+"A": "Cimetidine",
+"B": "Famotidine",
+"C": "Nizatidine",
+"D": "Ranitidine"
+},
+"correctAnswer": "A",
+"correctAnswerText": "Cimetidine",
+"rationale": "Cimetidine inhibits several CYPs and has anti-androgen effects. The newer H2 blockers lack these problems.",
+"choiceRationales": {
+"A": "Correct. Cimetidine has these effects.",
+"B": "Famotidine does not inhibit CYPs significantly.",
+"C": "Nizatidine does not.",
+"D": "Ranitidine does so far less."
+},
+"questionBankCategory": "GENERATED",
+"origin": "GENERATED",
+"generationSource": "Written by Claude, patterned on this concept's samplex questions",
+"bookTitle": "Katzung's Basic & Clinical Pharmacology",
+"bookEdition": "16e",
+"bookChapter": "Ch. 16 Histamine, Serotonin, & the Ergot Alkaloids"
+},
+{
+"id": "GEN-PHARMA-AUT-012",
+"subject": "PHARMA",
+"topic": "Autacoids",
+"lectureLabel": "Autacoids",
+"questionType": "MCQ",
+"stem": "Cromolyn sodium prevents allergic reactions by:",
+"choices": {
+"A": "Stabilizing mast cells so they release less histamine",
+"B": "Blocking H1 receptors",
+"C": "Blocking leukotriene receptors",
+"D": "Stimulating beta-2 receptors"
+},
+"correctAnswer": "A",
+"correctAnswerText": "Stabilizing mast cells so they release less histamine",
+"rationale": "Cromolyn prevents mediator release. It must be used before exposure and does not treat an attack once started.",
+"choiceRationales": {
+"A": "Correct. It stabilizes mast cells.",
+"B": "It does not block H1.",
+"C": "Montelukast blocks leukotriene receptors.",
+"D": "It has no beta agonist action."
+},
+"questionBankCategory": "GENERATED",
+"origin": "GENERATED",
+"generationSource": "Written by Claude, patterned on this concept's samplex questions",
+"bookTitle": "Katzung's Basic & Clinical Pharmacology",
+"bookEdition": "16e",
+"bookChapter": "Ch. 16 Histamine, Serotonin, & the Ergot Alkaloids"
+}
+],
+"Triptans and migraine": [
+{
+"id": "GEN-PHARMA-AUT-013",
+"subject": "PHARMA",
+"topic": "Autacoids",
+"lectureLabel": "Autacoids",
+"questionType": "MCQ",
+"stem": "Sumatriptan aborts migraine by acting as an agonist at:",
+"choices": {
+"A": "5-HT1B/1D receptors",
+"B": "5-HT3 receptors",
+"C": "5-HT2A receptors",
+"D": "D2 receptors"
+},
+"correctAnswer": "A",
+"correctAnswerText": "5-HT1B/1D receptors",
+"rationale": "5-HT1B constricts dilated cranial vessels and 5-HT1D inhibits release of CGRP and other peptides from trigeminal nerves.",
+"choiceRationales": {
+"A": "Correct. Triptans are 5-HT1B/1D agonists.",
+"B": "5-HT3 antagonists are antiemetics.",
+"C": "5-HT2A is blocked by some antipsychotics.",
+"D": "Dopamine receptors are not the triptan target."
+},
+"questionBankCategory": "GENERATED",
+"origin": "GENERATED",
+"generationSource": "Written by Claude, patterned on this concept's samplex questions",
+"bookTitle": "Katzung's Basic & Clinical Pharmacology",
+"bookEdition": "16e",
+"bookChapter": "Ch. 16 Histamine, Serotonin, & the Ergot Alkaloids"
+},
+{
+"id": "GEN-PHARMA-AUT-014",
+"subject": "PHARMA",
+"topic": "Autacoids",
+"lectureLabel": "Autacoids",
+"questionType": "MCQ",
+"stem": "Triptans are contraindicated in a patient with:",
+"choices": {
+"A": "Coronary artery disease",
+"B": "Asthma",
+"C": "Peptic ulcer disease",
+"D": "Gout"
+},
+"correctAnswer": "A",
+"correctAnswerText": "Coronary artery disease",
+"rationale": "5-HT1B receptors are also on coronary arteries, so triptans can cause vasospasm and ischemia.",
+"choiceRationales": {
+"A": "Correct. Coronary vasoconstriction is the risk.",
+"B": "Asthma is not a contraindication.",
+"C": "Peptic ulcer is not a contraindication.",
+"D": "Gout is not a contraindication."
+},
+"questionBankCategory": "GENERATED",
+"origin": "GENERATED",
+"generationSource": "Written by Claude, patterned on this concept's samplex questions",
+"bookTitle": "Katzung's Basic & Clinical Pharmacology",
+"bookEdition": "16e",
+"bookChapter": "Ch. 16 Histamine, Serotonin, & the Ergot Alkaloids"
+}
+],
+"Ergot alkaloids: migraine, postpartum bleeding and toxicity": [
+{
+"id": "GEN-PHARMA-AUT-015",
+"subject": "PHARMA",
+"topic": "Autacoids",
+"lectureLabel": "Autacoids",
+"questionType": "MCQ",
+"stem": "Ergotism (St Anthony's fire) is mainly due to:",
+"choices": {
+"A": "Intense prolonged vasoconstriction causing limb ischemia and gangrene",
+"B": "Severe hypotension",
+"C": "Bronchospasm",
+"D": "Hypoglycemia"
+},
+"correctAnswer": "A",
+"correctAnswerText": "Intense prolonged vasoconstriction causing limb ischemia and gangrene",
+"rationale": "Ergot alkaloids are partial agonists at alpha and 5-HT receptors. Excess causes vasospasm with burning pain and gangrene, plus CNS effects.",
+"choiceRationales": {
+"A": "Correct. Vasospasm causes ischemia and gangrene.",
+"B": "Ergots raise, not lower, vascular tone.",
+"C": "Bronchospasm is not typical.",
+"D": "Hypoglycemia is not typical."
+},
+"questionBankCategory": "GENERATED",
+"origin": "GENERATED",
+"generationSource": "Written by Claude, patterned on this concept's samplex questions",
+"bookTitle": "Katzung's Basic & Clinical Pharmacology",
+"bookEdition": "16e",
+"bookChapter": "Ch. 16 Histamine, Serotonin, & the Ergot Alkaloids"
+},
+{
+"id": "GEN-PHARMA-AUT-016",
+"subject": "PHARMA",
+"topic": "Autacoids",
+"lectureLabel": "Autacoids",
+"questionType": "MCQ",
+"stem": "Why is ergotamine avoided in pregnancy?",
+"choices": {
+"A": "It contracts the uterus",
+"B": "It causes neonatal hypoglycemia",
+"C": "It is teratogenic through folate antagonism",
+"D": "It lowers placental blood flow only after delivery"
+},
+"correctAnswer": "A",
+"correctAnswerText": "It contracts the uterus",
+"rationale": "Ergots are powerful uterine stimulants and can cause abortion, which is why methylergonovine is used only after delivery.",
+"choiceRationales": {
+"A": "Correct. Uterine contraction is the risk.",
+"B": "Hypoglycemia is not the issue.",
+"C": "Ergotamine is not a folate antagonist.",
+"D": "The danger is during pregnancy."
+},
+"questionBankCategory": "GENERATED",
+"origin": "GENERATED",
+"generationSource": "Written by Claude, patterned on this concept's samplex questions",
+"bookTitle": "Katzung's Basic & Clinical Pharmacology",
+"bookEdition": "16e",
+"bookChapter": "Ch. 16 Histamine, Serotonin, & the Ergot Alkaloids"
+}
+],
+"Dopamine agonists for prolactin (bromocriptine, cabergoline)": [
+{
+"id": "GEN-PHARMA-AUT-017",
+"subject": "PHARMA",
+"topic": "Autacoids",
+"lectureLabel": "Autacoids",
+"questionType": "MCQ",
+"stem": "Which drug is preferred for a prolactinoma because it is longer-acting and better tolerated than bromocriptine?",
+"choices": {
+"A": "Cabergoline",
+"B": "Haloperidol",
+"C": "Metoclopramide",
+"D": "Octreotide"
+},
+"correctAnswer": "A",
+"correctAnswerText": "Cabergoline",
+"rationale": "Cabergoline is a potent D2 agonist given once or twice weekly, with fewer GI side effects.",
+"choiceRationales": {
+"A": "Correct. Cabergoline is preferred.",
+"B": "Haloperidol raises prolactin.",
+"C": "Metoclopramide raises prolactin.",
+"D": "Octreotide treats acromegaly and GH tumours."
+},
+"questionBankCategory": "GENERATED",
+"origin": "GENERATED",
+"generationSource": "Written by Claude, patterned on this concept's samplex questions",
+"bookTitle": "Katzung's Basic & Clinical Pharmacology",
+"bookEdition": "16e",
+"bookChapter": "Ch. 37 Hypothalamic & Pituitary Hormones"
+},
+{
+"id": "GEN-PHARMA-AUT-018",
+"subject": "PHARMA",
+"topic": "Autacoids",
+"lectureLabel": "Autacoids",
+"questionType": "MCQ",
+"stem": "Bromocriptine reduces milk production because dopamine normally:",
+"choices": {
+"A": "Inhibits prolactin release from the pituitary",
+"B": "Stimulates prolactin release",
+"C": "Blocks oxytocin",
+"D": "Acts on breast tissue directly"
+},
+"correctAnswer": "A",
+"correctAnswerText": "Inhibits prolactin release from the pituitary",
+"rationale": "Dopamine from the hypothalamus acts on pituitary D2 receptors to suppress prolactin.",
+"choiceRationales": {
+"A": "Correct. Dopamine is the prolactin-inhibiting factor.",
+"B": "Dopamine suppresses, not stimulates, prolactin.",
+"C": "It does not block oxytocin.",
+"D": "Its action is on the pituitary."
+},
+"questionBankCategory": "GENERATED",
+"origin": "GENERATED",
+"generationSource": "Written by Claude, patterned on this concept's samplex questions",
+"bookTitle": "Katzung's Basic & Clinical Pharmacology",
+"bookEdition": "16e",
+"bookChapter": "Ch. 37 Hypothalamic & Pituitary Hormones"
+}
+],
+"5-HT3 antagonists and other antiemetics": [
+{
+"id": "GEN-PHARMA-AUT-019",
+"subject": "PHARMA",
+"topic": "Autacoids",
+"lectureLabel": "Autacoids",
+"questionType": "MCQ",
+"stem": "Ondansetron prevents chemotherapy-induced vomiting by blocking 5-HT3 receptors in the:",
+"choices": {
+"A": "Chemoreceptor trigger zone and vagal afferents in the gut",
+"B": "Striatum",
+"C": "Gastric parietal cells",
+"D": "Uterus"
+},
+"correctAnswer": "A",
+"correctAnswerText": "Chemoreceptor trigger zone and vagal afferents in the gut",
+"rationale": "Chemotherapy releases serotonin from gut enterochromaffin cells. It acts on vagal 5-HT3 receptors and the CTZ.",
+"choiceRationales": {
+"A": "Correct. Both sites are involved.",
+"B": "The striatum is not the target.",
+"C": "Parietal cells are not involved.",
+"D": "The uterus is not involved."
+},
+"questionBankCategory": "GENERATED",
+"origin": "GENERATED",
+"generationSource": "Written by Claude, patterned on this concept's samplex questions",
+"bookTitle": "Katzung's Basic & Clinical Pharmacology",
+"bookEdition": "16e",
+"bookChapter": "Ch. 62 Drugs Used in the Treatment of Gastrointestinal Diseases"
+},
+{
+"id": "GEN-PHARMA-AUT-020",
+"subject": "PHARMA",
+"topic": "Autacoids",
+"lectureLabel": "Autacoids",
+"questionType": "MCQ",
+"stem": "Which antiemetic blocks NK1 receptors and is added for delayed chemotherapy-induced vomiting?",
+"choices": {
+"A": "Aprepitant",
+"B": "Ondansetron",
+"C": "Metoclopramide",
+"D": "Meclizine"
+},
+"correctAnswer": "A",
+"correctAnswerText": "Aprepitant",
+"rationale": "Aprepitant blocks substance P at NK1 receptors and is combined with a 5-HT3 blocker and dexamethasone.",
+"choiceRationales": {
+"A": "Correct. Aprepitant is an NK1 antagonist.",
+"B": "Ondansetron blocks 5-HT3.",
+"C": "Metoclopramide blocks D2.",
+"D": "Meclizine is an H1 blocker."
+},
+"questionBankCategory": "GENERATED",
+"origin": "GENERATED",
+"generationSource": "Written by Claude, patterned on this concept's samplex questions",
+"bookTitle": "Katzung's Basic & Clinical Pharmacology",
+"bookEdition": "16e",
+"bookChapter": "Ch. 62 Drugs Used in the Treatment of Gastrointestinal Diseases"
+},
+{
+"id": "GEN-PHARMA-AUT-021",
+"subject": "PHARMA",
+"topic": "Autacoids",
+"lectureLabel": "Autacoids",
+"questionType": "MCQ",
+"stem": "Which adverse effect is linked to ondansetron?",
+"choices": {
+"A": "QT prolongation",
+"B": "Extrapyramidal reactions",
+"C": "Severe hypertension",
+"D": "Hyperprolactinemia"
+},
+"correctAnswer": "A",
+"correctAnswerText": "QT prolongation",
+"rationale": "5-HT3 antagonists can prolong the QT interval, especially at high IV doses. Constipation and headache are common.",
+"choiceRationales": {
+"A": "Correct. QT prolongation is a known risk.",
+"B": "EPS are typical of D2 blockers.",
+"C": "Hypertension is not typical.",
+"D": "Hyperprolactinemia is typical of D2 blockers."
+},
+"questionBankCategory": "GENERATED",
+"origin": "GENERATED",
+"generationSource": "Written by Claude, patterned on this concept's samplex questions",
+"bookTitle": "Katzung's Basic & Clinical Pharmacology",
+"bookEdition": "16e",
+"bookChapter": "Ch. 62 Drugs Used in the Treatment of Gastrointestinal Diseases"
+}
+],
+"Other serotonin drugs: buspirone, cyproheptadine, ketanserin, tegaserod, SSRIs": [
+{
+"id": "GEN-PHARMA-AUT-022",
+"subject": "PHARMA",
+"topic": "Autacoids",
+"lectureLabel": "Autacoids",
+"questionType": "MCQ",
+"stem": "Which anxiolytic is a 5-HT1A partial agonist that does not cause sedation or dependence?",
+"choices": {
+"A": "Buspirone",
+"B": "Diazepam",
+"C": "Alprazolam",
+"D": "Zolpidem"
+},
+"correctAnswer": "A",
+"correctAnswerText": "Buspirone",
+"rationale": "Buspirone takes 1–2 weeks to work and has little abuse potential.",
+"choiceRationales": {
+"A": "Correct. Buspirone acts on 5-HT1A.",
+"B": "Diazepam is a benzodiazepine.",
+"C": "Alprazolam is a benzodiazepine.",
+"D": "Zolpidem acts on GABA-A receptors."
+},
+"questionBankCategory": "GENERATED",
+"origin": "GENERATED",
+"generationSource": "Written by Claude, patterned on this concept's samplex questions",
+"bookTitle": "Katzung's Basic & Clinical Pharmacology",
+"bookEdition": "16e",
+"bookChapter": "Ch. 16 Histamine, Serotonin, & the Ergot Alkaloids"
+},
+{
+"id": "GEN-PHARMA-AUT-023",
+"subject": "PHARMA",
+"topic": "Autacoids",
+"lectureLabel": "Autacoids",
+"questionType": "MCQ",
+"stem": "Which drug is used to treat serotonin syndrome?",
+"choices": {
+"A": "Cyproheptadine",
+"B": "Sumatriptan",
+"C": "Ondansetron",
+"D": "Buspirone"
+},
+"correctAnswer": "A",
+"correctAnswerText": "Cyproheptadine",
+"rationale": "Cyproheptadine blocks 5-HT2 (and H1) receptors. Supportive care and benzodiazepines are also used.",
+"choiceRationales": {
+"A": "Correct. Cyproheptadine is a 5-HT2 antagonist.",
+"B": "Sumatriptan is a serotonin agonist.",
+"C": "Ondansetron does not help serotonin syndrome.",
+"D": "Buspirone is a serotonin agonist."
+},
+"questionBankCategory": "GENERATED",
+"origin": "GENERATED",
+"generationSource": "Written by Claude, patterned on this concept's samplex questions",
+"bookTitle": "Katzung's Basic & Clinical Pharmacology",
+"bookEdition": "16e",
+"bookChapter": "Ch. 16 Histamine, Serotonin, & the Ergot Alkaloids"
+}
+],
+"Prostaglandin analogs and their uses": [
+{
+"id": "GEN-PHARMA-AUT-024",
+"subject": "PHARMA",
+"topic": "Autacoids",
+"lectureLabel": "Autacoids",
+"questionType": "MCQ",
+"stem": "Which drug is a PGE1 analog that protects against NSAID-induced gastric ulcers?",
+"choices": {
+"A": "Misoprostol",
+"B": "Dinoprostone",
+"C": "Latanoprost",
+"D": "Epoprostenol"
+},
+"correctAnswer": "A",
+"correctAnswerText": "Misoprostol",
+"rationale": "Misoprostol reduces acid and increases mucus and bicarbonate. It also contracts the uterus, so it is avoided in pregnancy unless that is the aim.",
+"choiceRationales": {
+"A": "Correct. Misoprostol is a PGE1 analog.",
+"B": "Dinoprostone is PGE2, used for cervical ripening.",
+"C": "Latanoprost is a PGF2-alpha analog for glaucoma.",
+"D": "Epoprostenol is PGI2 for pulmonary hypertension."
+},
+"questionBankCategory": "GENERATED",
+"origin": "GENERATED",
+"generationSource": "Written by Claude, patterned on this concept's samplex questions",
+"bookTitle": "Katzung's Basic & Clinical Pharmacology",
+"bookEdition": "16e",
+"bookChapter": "Ch. 18 The Eicosanoids: Prostaglandins, Thromboxanes, Leukotrienes, & Related Compounds"
+},
+{
+"id": "GEN-PHARMA-AUT-025",
+"subject": "PHARMA",
+"topic": "Autacoids",
+"lectureLabel": "Autacoids",
+"questionType": "MCQ",
+"stem": "Alprostadil (PGE1) is given to a newborn with a duct-dependent cardiac lesion to:",
+"choices": {
+"A": "Keep the ductus arteriosus open",
+"B": "Close the ductus arteriosus",
+"C": "Reduce pulmonary blood flow",
+"D": "Treat neonatal infection"
+},
+"correctAnswer": "A",
+"correctAnswerText": "Keep the ductus arteriosus open",
+"rationale": "PGE1 keeps the ductus open until surgery. Indomethacin or ibuprofen are used to close it.",
+"choiceRationales": {
+"A": "Correct. PGE1 maintains ductal patency.",
+"B": "NSAIDs close the ductus.",
+"C": "Keeping the duct open usually increases the needed flow.",
+"D": "It is not an antibiotic."
+},
+"questionBankCategory": "GENERATED",
+"origin": "GENERATED",
+"generationSource": "Written by Claude, patterned on this concept's samplex questions",
+"bookTitle": "Katzung's Basic & Clinical Pharmacology",
+"bookEdition": "16e",
+"bookChapter": "Ch. 18 The Eicosanoids: Prostaglandins, Thromboxanes, Leukotrienes, & Related Compounds"
+},
+{
+"id": "GEN-PHARMA-AUT-026",
+"subject": "PHARMA",
+"topic": "Autacoids",
+"lectureLabel": "Autacoids",
+"questionType": "MCQ",
+"stem": "Which prostanoid is used by continuous infusion for pulmonary arterial hypertension?",
+"choices": {
+"A": "Epoprostenol (PGI2)",
+"B": "Misoprostol (PGE1)",
+"C": "Dinoprostone (PGE2)",
+"D": "Carboprost (PGF2-alpha)"
+},
+"correctAnswer": "A",
+"correctAnswerText": "Epoprostenol (PGI2)",
+"rationale": "Prostacyclin dilates pulmonary vessels and inhibits platelets. It has a very short half-life, so it is infused continuously.",
+"choiceRationales": {
+"A": "Correct. Epoprostenol is PGI2.",
+"B": "Misoprostol is for ulcers.",
+"C": "Dinoprostone is for cervical ripening.",
+"D": "Carboprost is for postpartum hemorrhage."
+},
+"questionBankCategory": "GENERATED",
+"origin": "GENERATED",
+"generationSource": "Written by Claude, patterned on this concept's samplex questions",
+"bookTitle": "Katzung's Basic & Clinical Pharmacology",
+"bookEdition": "16e",
+"bookChapter": "Ch. 18 The Eicosanoids: Prostaglandins, Thromboxanes, Leukotrienes, & Related Compounds"
+}
+],
+"COX-1 vs COX-2, aspirin and thromboxane": [
+{
+"id": "GEN-PHARMA-AUT-027",
+"subject": "PHARMA",
+"topic": "Autacoids",
+"lectureLabel": "Autacoids",
+"questionType": "MCQ",
+"stem": "Low-dose aspirin prevents clots because it:",
+"choices": {
+"A": "Irreversibly inhibits platelet COX-1, lowering thromboxane A2 for the platelet's life",
+"B": "Reversibly blocks COX-2",
+"C": "Blocks ADP receptors",
+"D": "Inhibits thrombin"
+},
+"correctAnswer": "A",
+"correctAnswerText": "Irreversibly inhibits platelet COX-1, lowering thromboxane A2 for the platelet's life",
+"rationale": "Platelets have no nucleus, so they cannot make new COX. The effect lasts the 7–10 day platelet lifespan.",
+"choiceRationales": {
+"A": "Correct. Irreversible COX-1 inhibition lowers TXA2.",
+"B": "Aspirin is irreversible and mainly COX-1 at low dose.",
+"C": "ADP receptor blockers include clopidogrel.",
+"D": "Direct thrombin inhibitors include dabigatran."
+},
+"questionBankCategory": "GENERATED",
+"origin": "GENERATED",
+"generationSource": "Written by Claude, patterned on this concept's samplex questions",
+"bookTitle": "Katzung's Basic & Clinical Pharmacology",
+"bookEdition": "16e",
+"bookChapter": "Ch. 18 The Eicosanoids: Prostaglandins, Thromboxanes, Leukotrienes, & Related Compounds"
+},
+{
+"id": "GEN-PHARMA-AUT-028",
+"subject": "PHARMA",
+"topic": "Autacoids",
+"lectureLabel": "Autacoids",
+"questionType": "MCQ",
+"stem": "Why do selective COX-2 inhibitors carry a higher risk of heart attack and stroke?",
+"choices": {
+"A": "They reduce vascular prostacyclin but leave platelet thromboxane unchanged",
+"B": "They irreversibly block platelets",
+"C": "They raise HDL",
+"D": "They lower blood pressure too much"
+},
+"correctAnswer": "A",
+"correctAnswerText": "They reduce vascular prostacyclin but leave platelet thromboxane unchanged",
+"rationale": "COX-2 makes protective PGI2 in endothelium, while platelets use COX-1 for TXA2. Tipping the balance favours thrombosis.",
+"choiceRationales": {
+"A": "Correct. The PGI2–TXA2 balance shifts toward clotting.",
+"B": "They do not inhibit platelets.",
+"C": "They do not raise HDL.",
+"D": "They can raise, not lower, blood pressure."
+},
+"questionBankCategory": "GENERATED",
+"origin": "GENERATED",
+"generationSource": "Written by Claude, patterned on this concept's samplex questions",
+"bookTitle": "Katzung's Basic & Clinical Pharmacology",
+"bookEdition": "16e",
+"bookChapter": "Ch. 18 The Eicosanoids: Prostaglandins, Thromboxanes, Leukotrienes, & Related Compounds"
+},
+{
+"id": "GEN-PHARMA-AUT-029",
+"subject": "PHARMA",
+"topic": "Autacoids",
+"lectureLabel": "Autacoids",
+"questionType": "MCQ",
+"stem": "QUANTITATIVE COMPARISON: Risk of gastric ulcer: (1) celecoxib (2) naproxen",
+"choices": {
+"A": "1 > 2",
+"B": "1 < 2",
+"C": "1 = 2"
+},
+"correctAnswer": "B",
+"correctAnswerText": "1 < 2",
+"rationale": "COX-1 makes protective gastric prostaglandins. Non-selective NSAIDs like naproxen block it; celecoxib largely spares it.",
+"choiceRationales": {
+"A": "Celecoxib has the lower ulcer risk.",
+"B": "Correct. Naproxen carries more GI risk.",
+"C": "Their GI risks differ."
+},
+"questionBankCategory": "GENERATED",
+"origin": "GENERATED",
+"generationSource": "Written by Claude, patterned on this concept's samplex questions",
+"bookTitle": "Katzung's Basic & Clinical Pharmacology",
+"bookEdition": "16e",
+"bookChapter": "Ch. 18 The Eicosanoids: Prostaglandins, Thromboxanes, Leukotrienes, & Related Compounds"
+}
+],
+"Leukotrienes, aspirin-exacerbated asthma and montelukast": [
+{
+"id": "GEN-PHARMA-AUT-030",
+"subject": "PHARMA",
+"topic": "Autacoids",
+"lectureLabel": "Autacoids",
+"questionType": "MCQ",
+"stem": "Montelukast acts by:",
+"choices": {
+"A": "Blocking the CysLT1 leukotriene receptor",
+"B": "Inhibiting 5-lipoxygenase",
+"C": "Stabilizing mast cells",
+"D": "Stimulating beta-2 receptors"
+},
+"correctAnswer": "A",
+"correctAnswerText": "Blocking the CysLT1 leukotriene receptor",
+"rationale": "Montelukast and zafirlukast block cysteinyl leukotriene receptors, reducing bronchoconstriction and inflammation.",
+"choiceRationales": {
+"A": "Correct. It is a receptor antagonist.",
+"B": "Zileuton inhibits 5-lipoxygenase.",
+"C": "Cromolyn stabilizes mast cells.",
+"D": "Salbutamol stimulates beta-2."
+},
+"questionBankCategory": "GENERATED",
+"origin": "GENERATED",
+"generationSource": "Written by Claude, patterned on this concept's samplex questions",
+"bookTitle": "Katzung's Basic & Clinical Pharmacology",
+"bookEdition": "16e",
+"bookChapter": "Ch. 18 The Eicosanoids: Prostaglandins, Thromboxanes, Leukotrienes, & Related Compounds"
+},
+{
+"id": "GEN-PHARMA-AUT-031",
+"subject": "PHARMA",
+"topic": "Autacoids",
+"lectureLabel": "Autacoids",
+"questionType": "MCQ",
+"stem": "Why can aspirin trigger asthma attacks in some patients?",
+"choices": {
+"A": "Blocking COX shunts arachidonic acid to the lipoxygenase pathway, raising leukotrienes",
+"B": "Aspirin releases histamine directly",
+"C": "Aspirin is a beta blocker",
+"D": "Aspirin raises prostaglandin E2"
+},
+"correctAnswer": "A",
+"correctAnswerText": "Blocking COX shunts arachidonic acid to the lipoxygenase pathway, raising leukotrienes",
+"rationale": "With COX blocked, more arachidonic acid is turned into bronchoconstricting leukotrienes. Leukotriene modifiers help.",
+"choiceRationales": {
+"A": "Correct. Leukotrienes rise.",
+"B": "Direct histamine release is not the mechanism.",
+"C": "Aspirin has no beta-blocking effect.",
+"D": "Aspirin lowers prostaglandins."
+},
+"questionBankCategory": "GENERATED",
+"origin": "GENERATED",
+"generationSource": "Written by Claude, patterned on this concept's samplex questions",
+"bookTitle": "Katzung's Basic & Clinical Pharmacology",
+"bookEdition": "16e",
+"bookChapter": "Ch. 18 The Eicosanoids: Prostaglandins, Thromboxanes, Leukotrienes, & Related Compounds"
+}
+],
+"ACE inhibitors, ARBs and angiotensin receptors": [
+{
+"id": "GEN-PHARMA-AUT-032",
+"subject": "PHARMA",
+"topic": "Autacoids",
+"lectureLabel": "Autacoids",
+"questionType": "MCQ",
+"stem": "Why do ACE inhibitors cause dry cough and angioedema but ARBs rarely do?",
+"choices": {
+"A": "ACE also breaks down bradykinin, which builds up with ACE inhibition",
+"B": "ARBs block bradykinin receptors",
+"C": "ACE inhibitors stimulate histamine release",
+"D": "ARBs inhibit ACE more strongly"
+},
+"correctAnswer": "A",
+"correctAnswerText": "ACE also breaks down bradykinin, which builds up with ACE inhibition",
+"rationale": "ACE is the same enzyme as kininase II. Bradykinin and substance P accumulate when it is inhibited.",
+"choiceRationales": {
+"A": "Correct. Bradykinin accumulates.",
+"B": "ARBs block AT1, not bradykinin receptors.",
+"C": "Histamine is not the main cause.",
+"D": "ARBs do not inhibit ACE."
+},
+"questionBankCategory": "GENERATED",
+"origin": "GENERATED",
+"generationSource": "Written by Claude, patterned on this concept's samplex questions",
+"bookTitle": "Katzung's Basic & Clinical Pharmacology",
+"bookEdition": "16e",
+"bookChapter": "Ch. 17 Vasoactive Peptides"
+},
+{
+"id": "GEN-PHARMA-AUT-033",
+"subject": "PHARMA",
+"topic": "Autacoids",
+"lectureLabel": "Autacoids",
+"questionType": "MCQ",
+"stem": "ACE inhibitors and ARBs are contraindicated in pregnancy because they:",
+"choices": {
+"A": "Damage fetal kidney development",
+"B": "Cause neural tube defects",
+"C": "Cause neonatal hypoglycemia",
+"D": "Cause premature ductus closure"
+},
+"correctAnswer": "A",
+"correctAnswerText": "Damage fetal kidney development",
+"rationale": "In the second and third trimesters they cause fetal renal failure, oligohydramnios and skull defects.",
+"choiceRationales": {
+"A": "Correct. They are fetotoxic to the kidney.",
+"B": "Neural tube defects are linked to valproate.",
+"C": "Hypoglycemia is not the issue.",
+"D": "Premature duct closure is an NSAID risk."
+},
+"questionBankCategory": "GENERATED",
+"origin": "GENERATED",
+"generationSource": "Written by Claude, patterned on this concept's samplex questions",
+"bookTitle": "Katzung's Basic & Clinical Pharmacology",
+"bookEdition": "16e",
+"bookChapter": "Ch. 17 Vasoactive Peptides"
+},
+{
+"id": "GEN-PHARMA-AUT-034",
+"subject": "PHARMA",
+"topic": "Autacoids",
+"lectureLabel": "Autacoids",
+"questionType": "MCQ",
+"stem": "Losartan lowers blood pressure by blocking:",
+"choices": {
+"A": "AT1 receptors",
+"B": "ACE",
+"C": "Renin",
+"D": "AT2 receptors"
+},
+"correctAnswer": "A",
+"correctAnswerText": "AT1 receptors",
+"rationale": "ARBs block AT1, preventing angiotensin II vasoconstriction and aldosterone release.",
+"choiceRationales": {
+"A": "Correct. Losartan is an AT1 blocker.",
+"B": "ACE inhibitors such as enalapril block ACE.",
+"C": "Aliskiren blocks renin.",
+"D": "AT2 is not the target."
+},
+"questionBankCategory": "GENERATED",
+"origin": "GENERATED",
+"generationSource": "Written by Claude, patterned on this concept's samplex questions",
+"bookTitle": "Katzung's Basic & Clinical Pharmacology",
+"bookEdition": "16e",
+"bookChapter": "Ch. 17 Vasoactive Peptides"
+}
+],
+"Bradykinin, icatibant and hereditary angioedema": [
+{
+"id": "GEN-PHARMA-AUT-035",
+"subject": "PHARMA",
+"topic": "Autacoids",
+"lectureLabel": "Autacoids",
+"questionType": "MCQ",
+"stem": "Icatibant treats acute hereditary angioedema by:",
+"choices": {
+"A": "Blocking bradykinin B2 receptors",
+"B": "Inhibiting ACE",
+"C": "Blocking H1 receptors",
+"D": "Replacing C1 esterase inhibitor"
+},
+"correctAnswer": "A",
+"correctAnswerText": "Blocking bradykinin B2 receptors",
+"rationale": "Hereditary angioedema is driven by bradykinin. Icatibant is a B2 receptor antagonist given subcutaneously.",
+"choiceRationales": {
+"A": "Correct. Icatibant is a B2 antagonist.",
+"B": "ACE inhibitors raise bradykinin and are dangerous here.",
+"C": "Antihistamines do not work in HAE.",
+"D": "C1-INH concentrate is a different treatment."
+},
+"questionBankCategory": "GENERATED",
+"origin": "GENERATED",
+"generationSource": "Written by Claude, patterned on this concept's samplex questions",
+"bookTitle": "Katzung's Basic & Clinical Pharmacology",
+"bookEdition": "16e",
+"bookChapter": "Ch. 17 Vasoactive Peptides"
+},
+{
+"id": "GEN-PHARMA-AUT-036",
+"subject": "PHARMA",
+"topic": "Autacoids",
+"lectureLabel": "Autacoids",
+"questionType": "MCQ",
+"stem": "Which drug class should be avoided in a patient with hereditary angioedema?",
+"choices": {
+"A": "ACE inhibitors",
+"B": "Beta blockers",
+"C": "Calcium channel blockers",
+"D": "Thiazides"
+},
+"correctAnswer": "A",
+"correctAnswerText": "ACE inhibitors",
+"rationale": "ACE inhibitors reduce bradykinin breakdown and can trigger severe swelling.",
+"choiceRationales": {
+"A": "Correct. ACE inhibitors raise bradykinin.",
+"B": "Beta blockers do not affect bradykinin.",
+"C": "Calcium blockers do not affect bradykinin.",
+"D": "Thiazides do not affect bradykinin."
+},
+"questionBankCategory": "GENERATED",
+"origin": "GENERATED",
+"generationSource": "Written by Claude, patterned on this concept's samplex questions",
+"bookTitle": "Katzung's Basic & Clinical Pharmacology",
+"bookEdition": "16e",
+"bookChapter": "Ch. 17 Vasoactive Peptides"
+}
+],
+"Vasopressin, desmopressin and V2 drugs": [
+{
+"id": "GEN-PHARMA-AUT-037",
+"subject": "PHARMA",
+"topic": "Autacoids",
+"lectureLabel": "Autacoids",
+"questionType": "MCQ",
+"stem": "Desmopressin is preferred to vasopressin for central diabetes insipidus because it:",
+"choices": {
+"A": "Is V2-selective and longer-acting, with little vasoconstriction",
+"B": "Is a V1 agonist",
+"C": "Is a V2 antagonist",
+"D": "Raises blood pressure more"
+},
+"correctAnswer": "A",
+"correctAnswerText": "Is V2-selective and longer-acting, with little vasoconstriction",
+"rationale": "Desmopressin acts on renal V2 receptors to insert aquaporins, with minimal V1 vasoconstriction.",
+"choiceRationales": {
+"A": "Correct. It is V2-selective.",
+"B": "V1 agonism causes vasoconstriction.",
+"C": "V2 antagonists cause water loss.",
+"D": "It has little pressor effect."
+},
+"questionBankCategory": "GENERATED",
+"origin": "GENERATED",
+"generationSource": "Written by Claude, patterned on this concept's samplex questions",
+"bookTitle": "Katzung's Basic & Clinical Pharmacology",
+"bookEdition": "16e",
+"bookChapter": "Ch. 37 Hypothalamic & Pituitary Hormones"
+},
+{
+"id": "GEN-PHARMA-AUT-038",
+"subject": "PHARMA",
+"topic": "Autacoids",
+"lectureLabel": "Autacoids",
+"questionType": "MCQ",
+"stem": "Tolvaptan treats hyponatremia from SIADH by:",
+"choices": {
+"A": "Blocking V2 receptors, causing free-water loss",
+"B": "Stimulating V2 receptors",
+"C": "Blocking aldosterone",
+"D": "Inhibiting NKCC2"
+},
+"correctAnswer": "A",
+"correctAnswerText": "Blocking V2 receptors, causing free-water loss",
+"rationale": "V2 antagonists (vaptans) cause aquaresis. Sodium must be corrected slowly to avoid osmotic demyelination.",
+"choiceRationales": {
+"A": "Correct. It is a V2 antagonist.",
+"B": "Stimulating V2 would worsen water retention.",
+"C": "Spironolactone blocks aldosterone.",
+"D": "Loop diuretics inhibit NKCC2."
+},
+"questionBankCategory": "GENERATED",
+"origin": "GENERATED",
+"generationSource": "Written by Claude, patterned on this concept's samplex questions",
+"bookTitle": "Katzung's Basic & Clinical Pharmacology",
+"bookEdition": "16e",
+"bookChapter": "Ch. 37 Hypothalamic & Pituitary Hormones"
+}
+],
+"Vasoactive peptides: endothelin, VIP, NPY, CGRP": [
+{
+"id": "GEN-PHARMA-AUT-039",
+"subject": "PHARMA",
+"topic": "Autacoids",
+"lectureLabel": "Autacoids",
+"questionType": "MCQ",
+"stem": "Bosentan treats pulmonary arterial hypertension by blocking:",
+"choices": {
+"A": "Endothelin receptors",
+"B": "CGRP receptors",
+"C": "Angiotensin receptors",
+"D": "Bradykinin receptors"
+},
+"correctAnswer": "A",
+"correctAnswerText": "Endothelin receptors",
+"rationale": "Endothelin-1 is a potent vasoconstrictor. Bosentan blocks ETA and ETB receptors; liver function must be monitored.",
+"choiceRationales": {
+"A": "Correct. Bosentan is an endothelin antagonist.",
+"B": "CGRP antagonists treat migraine.",
+"C": "Losartan blocks angiotensin receptors.",
+"D": "Icatibant blocks bradykinin receptors."
+},
+"questionBankCategory": "GENERATED",
+"origin": "GENERATED",
+"generationSource": "Written by Claude, patterned on this concept's samplex questions",
+"bookTitle": "Katzung's Basic & Clinical Pharmacology",
+"bookEdition": "16e",
+"bookChapter": "Ch. 17 Vasoactive Peptides"
+},
+{
+"id": "GEN-PHARMA-AUT-040",
+"subject": "PHARMA",
+"topic": "Autacoids",
+"lectureLabel": "Autacoids",
+"questionType": "MCQ",
+"stem": "Which newer migraine drugs target CGRP or its receptor?",
+"choices": {
+"A": "Erenumab and fremanezumab",
+"B": "Sumatriptan and rizatriptan",
+"C": "Propranolol and timolol",
+"D": "Ergotamine and dihydroergotamine"
+},
+"correctAnswer": "A",
+"correctAnswerText": "Erenumab and fremanezumab",
+"rationale": "These monoclonal antibodies block CGRP or its receptor and are used for migraine prevention.",
+"choiceRationales": {
+"A": "Correct. They are anti-CGRP antibodies.",
+"B": "Triptans are 5-HT1B/1D agonists.",
+"C": "Beta blockers prevent migraine by other means.",
+"D": "Ergots act on 5-HT and alpha receptors."
+},
+"questionBankCategory": "GENERATED",
+"origin": "GENERATED",
+"generationSource": "Written by Claude, patterned on this concept's samplex questions",
+"bookTitle": "Katzung's Basic & Clinical Pharmacology",
+"bookEdition": "16e",
+"bookChapter": "Ch. 17 Vasoactive Peptides"
+}
+],
+"Histamine vs epinephrine: physiologic antagonism": [
+{
+"id": "GEN-PHARMA-AUT-041",
+"subject": "PHARMA",
+"topic": "Autacoids",
+"lectureLabel": "Autacoids",
+"questionType": "MCQ",
+"stem": "Histamine and epinephrine produce opposite effects on bronchial smooth muscle through different receptors. This is:",
+"choices": {
+"A": "Physiologic antagonism",
+"B": "Competitive antagonism",
+"C": "Chemical antagonism",
+"D": "Pharmacokinetic antagonism"
+},
+"correctAnswer": "A",
+"correctAnswerText": "Physiologic antagonism",
+"rationale": "Histamine acts on H1 to constrict, epinephrine on beta-2 to relax; neither blocks the other's receptor.",
+"choiceRationales": {
+"A": "Correct. Different receptors, opposite effects.",
+"B": "Competitive antagonism is at the same receptor.",
+"C": "Chemical antagonism means direct binding.",
+"D": "Pharmacokinetic antagonism changes drug levels."
+},
+"questionBankCategory": "GENERATED",
+"origin": "GENERATED",
+"generationSource": "Written by Claude, patterned on this concept's samplex questions",
+"bookTitle": "Katzung's Basic & Clinical Pharmacology",
+"bookEdition": "16e",
+"bookChapter": "Ch. 16 Histamine, Serotonin, & the Ergot Alkaloids"
+},
+{
+"id": "GEN-PHARMA-AUT-042",
+"subject": "PHARMA",
+"topic": "Autacoids",
+"lectureLabel": "Autacoids",
+"questionType": "MCQ",
+"stem": "Which pair shows competitive rather than physiologic antagonism?",
+"choices": {
+"A": "Histamine and diphenhydramine",
+"B": "Histamine and epinephrine",
+"C": "Insulin and glucagon",
+"D": "Acetylcholine and norepinephrine on heart rate"
+},
+"correctAnswer": "A",
+"correctAnswerText": "Histamine and diphenhydramine",
+"rationale": "Diphenhydramine competes with histamine at the same H1 receptor.",
+"choiceRationales": {
+"A": "Correct. They compete at H1.",
+"B": "Epinephrine opposes histamine through beta-2.",
+"C": "Insulin and glucagon act on different receptors.",
+"D": "ACh and norepinephrine act on different receptors."
+},
+"questionBankCategory": "GENERATED",
+"origin": "GENERATED",
+"generationSource": "Written by Claude, patterned on this concept's samplex questions",
+"bookTitle": "Katzung's Basic & Clinical Pharmacology",
+"bookEdition": "16e",
+"bookChapter": "Ch. 16 Histamine, Serotonin, & the Ergot Alkaloids"
+}
+],
+"Prokinetics: metoclopramide and 5-HT4 drugs": [
+{
+"id": "GEN-PHARMA-AUT-043",
+"subject": "PHARMA",
+"topic": "Autacoids",
+"lectureLabel": "Autacoids",
+"questionType": "MCQ",
+"stem": "Metoclopramide speeds gastric emptying mainly by:",
+"choices": {
+"A": "Blocking D2 receptors and stimulating 5-HT4 receptors in the gut",
+"B": "Blocking muscarinic receptors",
+"C": "Blocking 5-HT3 receptors only",
+"D": "Acting on motilin receptors"
+},
+"correctAnswer": "A",
+"correctAnswerText": "Blocking D2 receptors and stimulating 5-HT4 receptors in the gut",
+"rationale": "D2 blockade removes dopamine's inhibition of ACh release in the myenteric plexus, and 5-HT4 agonism enhances it.",
+"choiceRationales": {
+"A": "Correct. Both mechanisms raise ACh release.",
+"B": "Antimuscarinics slow the gut.",
+"C": "Its 5-HT3 effect is weak and mainly antiemetic.",
+"D": "Erythromycin acts on motilin receptors."
+},
+"questionBankCategory": "GENERATED",
+"origin": "GENERATED",
+"generationSource": "Written by Claude, patterned on this concept's samplex questions",
+"bookTitle": "Katzung's Basic & Clinical Pharmacology",
+"bookEdition": "16e",
+"bookChapter": "Ch. 62 Drugs Used in the Treatment of Gastrointestinal Diseases"
+},
+{
+"id": "GEN-PHARMA-AUT-044",
+"subject": "PHARMA",
+"topic": "Autacoids",
+"lectureLabel": "Autacoids",
+"questionType": "MCQ",
+"stem": "Which antibiotic is used at low doses as a prokinetic for gastroparesis?",
+"choices": {
+"A": "Erythromycin",
+"B": "Amoxicillin",
+"C": "Ciprofloxacin",
+"D": "Metronidazole"
+},
+"correctAnswer": "A",
+"correctAnswerText": "Erythromycin",
+"rationale": "Erythromycin is a motilin receptor agonist and stimulates strong gastric contractions; tolerance develops.",
+"choiceRationales": {
+"A": "Correct. Erythromycin stimulates motilin receptors.",
+"B": "Amoxicillin has no prokinetic effect.",
+"C": "Ciprofloxacin has no prokinetic effect.",
+"D": "Metronidazole has no prokinetic effect."
+},
+"questionBankCategory": "GENERATED",
+"origin": "GENERATED",
+"generationSource": "Written by Claude, patterned on this concept's samplex questions",
+"bookTitle": "Katzung's Basic & Clinical Pharmacology",
+"bookEdition": "16e",
+"bookChapter": "Ch. 62 Drugs Used in the Treatment of Gastrointestinal Diseases"
+}
+]
+},
+"Prescription Writing": {
+"Writing a full prescription for a case": [
+{
+"id": "GEN-PHARMA-RX-001",
+"subject": "PHARMA",
+"topic": "Prescription Writing",
+"lectureLabel": "Prescription Writing",
+"questionType": "MCQ",
+"stem": "In a prescription, the 'Signa' (Sig) is the part that:",
+"choices": {
+"A": "Tells the patient how to take the drug",
+"B": "Lists the drug name and strength",
+"C": "Tells the pharmacist how many units to dispense",
+"D": "Shows the prescriber's license number"
+},
+"correctAnswer": "A",
+"correctAnswerText": "Tells the patient how to take the drug",
+"rationale": "The Signa gives the directions to the patient: dose, route, frequency and duration, written in plain language.",
+"choiceRationales": {
+"A": "Correct. Sig is the patient's directions.",
+"B": "That is the Inscription.",
+"C": "That is the Subscription.",
+"D": "That belongs in the prescriber's details."
+},
+"questionBankCategory": "GENERATED",
+"origin": "GENERATED",
+"generationSource": "Written by Claude, patterned on this concept's samplex questions",
+"bookTitle": "Katzung's Basic & Clinical Pharmacology",
+"bookEdition": "16e",
+"bookChapter": "Ch. 65 Rational Prescribing & Prescription Writing"
+},
+{
+"id": "GEN-PHARMA-RX-002",
+"subject": "PHARMA",
+"topic": "Prescription Writing",
+"lectureLabel": "Prescription Writing",
+"questionType": "MCQ",
+"stem": "Which instruction is clearest for a patient taking amoxicillin 500 mg capsules?",
+"choices": {
+"A": "Take 1 capsule by mouth every 8 hours for 7 days",
+"B": "Take as directed",
+"C": "1 cap t.i.d.",
+"D": "Use when needed"
+},
+"correctAnswer": "A",
+"correctAnswerText": "Take 1 capsule by mouth every 8 hours for 7 days",
+"rationale": "Directions should give dose, route, frequency and duration in words, so the patient does not have to guess.",
+"choiceRationales": {
+"A": "Correct. It is complete and plain.",
+"B": "'As directed' gives no information.",
+"C": "Abbreviations should not be used in the patient's directions.",
+"D": "An antibiotic course should not be taken as needed."
+},
+"questionBankCategory": "GENERATED",
+"origin": "GENERATED",
+"generationSource": "Written by Claude, patterned on this concept's samplex questions",
+"bookTitle": "Katzung's Basic & Clinical Pharmacology",
+"bookEdition": "16e",
+"bookChapter": "Ch. 65 Rational Prescribing & Prescription Writing"
+}
+],
+"Parts of a prescription and abbreviations": [
+{
+"id": "GEN-PHARMA-RX-003",
+"subject": "PHARMA",
+"topic": "Prescription Writing",
+"lectureLabel": "Prescription Writing",
+"questionType": "MCQ",
+"stem": "The abbreviation 'h.s.' on a chart order means:",
+"choices": {
+"A": "At bedtime",
+"B": "Every hour",
+"C": "Half strength",
+"D": "Twice a day"
+},
+"correctAnswer": "A",
+"correctAnswerText": "At bedtime",
+"rationale": "h.s. (hora somni) means at bedtime. Such abbreviations are best avoided because they are easily misread.",
+"choiceRationales": {
+"A": "Correct. h.s. means at bedtime.",
+"B": "Every hour is q.h.",
+"C": "Half strength is not h.s.",
+"D": "Twice a day is b.i.d."
+},
+"questionBankCategory": "GENERATED",
+"origin": "GENERATED",
+"generationSource": "Written by Claude, patterned on this concept's samplex questions",
+"bookTitle": "Katzung's Basic & Clinical Pharmacology",
+"bookEdition": "16e",
+"bookChapter": "Ch. 65 Rational Prescribing & Prescription Writing"
+},
+{
+"id": "GEN-PHARMA-RX-004",
+"subject": "PHARMA",
+"topic": "Prescription Writing",
+"lectureLabel": "Prescription Writing",
+"questionType": "MCQ",
+"stem": "Which part of the prescription tells the pharmacist how many tablets to dispense?",
+"choices": {
+"A": "Subscription",
+"B": "Inscription",
+"C": "Superscription",
+"D": "Signa"
+},
+"correctAnswer": "A",
+"correctAnswerText": "Subscription",
+"rationale": "The Subscription gives dispensing directions to the pharmacist, such as '#21'.",
+"choiceRationales": {
+"A": "Correct. It tells the pharmacist the quantity.",
+"B": "The Inscription is the drug name and strength.",
+"C": "The Superscription is the Rx symbol.",
+"D": "The Signa is for the patient."
+},
+"questionBankCategory": "GENERATED",
+"origin": "GENERATED",
+"generationSource": "Written by Claude, patterned on this concept's samplex questions",
+"bookTitle": "Katzung's Basic & Clinical Pharmacology",
+"bookEdition": "16e",
+"bookChapter": "Ch. 65 Rational Prescribing & Prescription Writing"
+}
+],
+"Good prescribing practice and compliance": [
+{
+"id": "GEN-PHARMA-RX-005",
+"subject": "PHARMA",
+"topic": "Prescription Writing",
+"lectureLabel": "Prescription Writing",
+"questionType": "MCQ",
+"stem": "Which way of writing a dose follows good prescribing practice?",
+"choices": {
+"A": "0.5 mg",
+"B": ".5 mg",
+"C": "5.0 mg",
+"D": "5 mgs."
+},
+"correctAnswer": "A",
+"correctAnswerText": "0.5 mg",
+"rationale": "Always use a leading zero and never a trailing zero, so the decimal point cannot be missed.",
+"choiceRationales": {
+"A": "Correct. A leading zero prevents a tenfold error.",
+"B": "A missing leading zero can be read as 5 mg.",
+"C": "A trailing zero can be read as 50 mg.",
+"D": "Write 'mg' without an added s or period."
+},
+"questionBankCategory": "GENERATED",
+"origin": "GENERATED",
+"generationSource": "Written by Claude, patterned on this concept's samplex questions",
+"bookTitle": "Katzung's Basic & Clinical Pharmacology",
+"bookEdition": "16e",
+"bookChapter": "Ch. 65 Rational Prescribing & Prescription Writing"
+},
+{
+"id": "GEN-PHARMA-RX-006",
+"subject": "PHARMA",
+"topic": "Prescription Writing",
+"lectureLabel": "Prescription Writing",
+"questionType": "MCQ",
+"stem": "Which step most improves a patient's adherence to a prescription?",
+"choices": {
+"A": "Using the simplest regimen and explaining it clearly",
+"B": "Prescribing as many drugs as possible",
+"C": "Using abbreviations in the Signa",
+"D": "Avoiding any discussion of side effects"
+},
+"correctAnswer": "A",
+"correctAnswerText": "Using the simplest regimen and explaining it clearly",
+"rationale": "Fewer daily doses, clear instructions and explaining what to expect all improve adherence.",
+"choiceRationales": {
+"A": "Correct. Simplicity and explanation help most.",
+"B": "More drugs lower adherence.",
+"C": "Abbreviations confuse patients.",
+"D": "Patients who know the side effects are less likely to stop."
+},
+"questionBankCategory": "GENERATED",
+"origin": "GENERATED",
+"generationSource": "Written by Claude, patterned on this concept's samplex questions",
+"bookTitle": "Katzung's Basic & Clinical Pharmacology",
+"bookEdition": "16e",
+"bookChapter": "Ch. 65 Rational Prescribing & Prescription Writing"
+}
+],
+"Generic prescribing: what it does and doesn't do": [
+{
+"id": "GEN-PHARMA-RX-007",
+"subject": "PHARMA",
+"topic": "Prescription Writing",
+"lectureLabel": "Prescription Writing",
+"questionType": "MCQ",
+"stem": "Prescribing by generic name mainly:",
+"choices": {
+"A": "Lowers cost and avoids confusion between brand names",
+"B": "Prevents all drug interactions",
+"C": "Guarantees higher bioavailability",
+"D": "Eliminates side effects"
+},
+"correctAnswer": "A",
+"correctAnswerText": "Lowers cost and avoids confusion between brand names",
+"rationale": "Generic names are uniform and usually cheaper. They do not change interactions or side effects.",
+"choiceRationales": {
+"A": "Correct. It reduces cost and confusion.",
+"B": "Interactions depend on the drug, not its name.",
+"C": "Bioequivalent products have similar availability.",
+"D": "Side effects come from the drug itself."
+},
+"questionBankCategory": "GENERATED",
+"origin": "GENERATED",
+"generationSource": "Written by Claude, patterned on this concept's samplex questions",
+"bookTitle": "Katzung's Basic & Clinical Pharmacology",
+"bookEdition": "16e",
+"bookChapter": "Ch. 65 Rational Prescribing & Prescription Writing"
+},
+{
+"id": "GEN-PHARMA-RX-008",
+"subject": "PHARMA",
+"topic": "Prescription Writing",
+"lectureLabel": "Prescription Writing",
+"questionType": "TRUE_FALSE",
+"stem": "TRUE OR FALSE: A generic product approved as bioequivalent should give a clinical effect similar to the innovator brand.",
+"choices": {
+"A": "True",
+"B": "False"
+},
+"correctAnswer": "A",
+"correctAnswerText": "True",
+"rationale": "Bioequivalence means similar rate and extent of absorption, so similar effect is expected.",
+"choiceRationales": {
+"A": "Correct. That is the point of bioequivalence.",
+"B": "Approved bioequivalent generics are expected to work alike."
+},
+"questionBankCategory": "GENERATED",
+"origin": "GENERATED",
+"generationSource": "Written by Claude, patterned on this concept's samplex questions",
+"bookTitle": "Katzung's Basic & Clinical Pharmacology",
+"bookEdition": "16e",
+"bookChapter": "Ch. 65 Rational Prescribing & Prescription Writing"
+}
+],
+"Drug choice for patients with other conditions": [
+{
+"id": "GEN-PHARMA-RX-009",
+"subject": "PHARMA",
+"topic": "Prescription Writing",
+"lectureLabel": "Prescription Writing",
+"questionType": "MCQ",
+"stem": "A man taking isosorbide mononitrate for angina asks for sildenafil. What is the concern?",
+"choices": {
+"A": "Severe hypotension from combining nitrates with a PDE5 inhibitor",
+"B": "Hyperkalemia",
+"C": "Bradycardia only",
+"D": "Loss of nitrate effect"
+},
+"correctAnswer": "A",
+"correctAnswerText": "Severe hypotension from combining nitrates with a PDE5 inhibitor",
+"rationale": "Both raise cGMP in vascular smooth muscle, and together they can cause a dangerous fall in blood pressure.",
+"choiceRationales": {
+"A": "Correct. The combination is contraindicated.",
+"B": "Hyperkalemia is not the issue.",
+"C": "The main danger is hypotension.",
+"D": "The effects add, they do not cancel."
+},
+"questionBankCategory": "GENERATED",
+"origin": "GENERATED",
+"generationSource": "Written by Claude, patterned on this concept's samplex questions",
+"bookTitle": "Katzung's Basic & Clinical Pharmacology",
+"bookEdition": "16e",
+"bookChapter": "Ch. 65 Rational Prescribing & Prescription Writing"
+},
+{
+"id": "GEN-PHARMA-RX-010",
+"subject": "PHARMA",
+"topic": "Prescription Writing",
+"lectureLabel": "Prescription Writing",
+"questionType": "MCQ",
+"stem": "For pain in a patient with active peptic ulcer disease, which is the safest choice?",
+"choices": {
+"A": "Paracetamol",
+"B": "Ibuprofen",
+"C": "Naproxen",
+"D": "Aspirin"
+},
+"correctAnswer": "A",
+"correctAnswerText": "Paracetamol",
+"rationale": "Paracetamol does not inhibit gastric COX-1 enough to harm the mucosa, unlike non-selective NSAIDs.",
+"choiceRationales": {
+"A": "Correct. Paracetamol spares the stomach.",
+"B": "Ibuprofen can worsen ulcers.",
+"C": "Naproxen can worsen ulcers.",
+"D": "Aspirin can worsen ulcers and bleeding."
+},
+"questionBankCategory": "GENERATED",
+"origin": "GENERATED",
+"generationSource": "Written by Claude, patterned on this concept's samplex questions",
+"bookTitle": "Katzung's Basic & Clinical Pharmacology",
+"bookEdition": "16e",
+"bookChapter": "Ch. 65 Rational Prescribing & Prescription Writing"
+}
+]
+},
+"NSAIDs, Analgesia and Anesthesia": {
+"Aspirin: irreversible COX inhibition, uses and antiplatelet effect": [
+{
+"id": "GEN-PHARMA-NSA-001",
+"subject": "PHARMA",
+"topic": "NSAIDs, Analgesia and Anesthesia",
+"lectureLabel": "NSAIDs, Analgesia and Anesthesia",
+"questionType": "MCQ",
+"stem": "How does aspirin differ from other NSAIDs in its action on COX?",
+"choices": {
+"A": "It acetylates COX irreversibly",
+"B": "It is a selective COX-2 inhibitor",
+"C": "It inhibits lipoxygenase",
+"D": "It blocks prostaglandin receptors"
+},
+"correctAnswer": "A",
+"correctAnswerText": "It acetylates COX irreversibly",
+"rationale": "Aspirin transfers an acetyl group to a serine in COX, permanently inactivating it. Other NSAIDs inhibit COX reversibly.",
+"choiceRationales": {
+"A": "Correct. Irreversible acetylation is unique to aspirin.",
+"B": "It is non-selective and mainly COX-1 at low doses.",
+"C": "It does not inhibit lipoxygenase.",
+"D": "It acts on the enzyme, not receptors."
+},
+"questionBankCategory": "GENERATED",
+"origin": "GENERATED",
+"generationSource": "Written by Claude, patterned on this concept's samplex questions",
+"bookTitle": "Katzung's Basic & Clinical Pharmacology",
+"bookEdition": "16e",
+"bookChapter": "Ch. 36 Nonsteroidal Anti-Inflammatory Drugs, Disease-Modifying Antirheumatic Drugs, Nonopioid Analgesics, & Drugs Used in Gout"
+},
+{
+"id": "GEN-PHARMA-NSA-002",
+"subject": "PHARMA",
+"topic": "NSAIDs, Analgesia and Anesthesia",
+"lectureLabel": "NSAIDs, Analgesia and Anesthesia",
+"questionType": "MCQ",
+"stem": "A patient on low-dose aspirin needs elective surgery. How long before surgery is aspirin usually stopped when bleeding risk must be minimized?",
+"choices": {
+"A": "About 7 days",
+"B": "About 12 hours",
+"C": "About 1 day",
+"D": "It never needs stopping"
+},
+"correctAnswer": "A",
+"correctAnswerText": "About 7 days",
+"rationale": "Because platelet COX-1 is inhibited for the life of the platelet, about a week is needed for enough new platelets to form.",
+"choiceRationales": {
+"A": "Correct. It matches the platelet lifespan.",
+"B": "Its antiplatelet effect lasts much longer than its half-life.",
+"C": "One day is too short for new platelets.",
+"D": "It is stopped when bleeding risk outweighs thrombotic risk."
+},
+"questionBankCategory": "GENERATED",
+"origin": "GENERATED",
+"generationSource": "Written by Claude, patterned on this concept's samplex questions",
+"bookTitle": "Katzung's Basic & Clinical Pharmacology",
+"bookEdition": "16e",
+"bookChapter": "Ch. 36 Nonsteroidal Anti-Inflammatory Drugs, Disease-Modifying Antirheumatic Drugs, Nonopioid Analgesics, & Drugs Used in Gout"
+}
+],
+"Reye syndrome and aspirin in children": [
+{
+"id": "GEN-PHARMA-NSA-003",
+"subject": "PHARMA",
+"topic": "NSAIDs, Analgesia and Anesthesia",
+"lectureLabel": "NSAIDs, Analgesia and Anesthesia",
+"questionType": "MCQ",
+"stem": "Why is aspirin avoided in children with influenza or chickenpox?",
+"choices": {
+"A": "Risk of Reye syndrome: acute encephalopathy with liver failure",
+"B": "Risk of Stevens–Johnson syndrome",
+"C": "Risk of aplastic anemia",
+"D": "Risk of gray baby syndrome"
+},
+"correctAnswer": "A",
+"correctAnswerText": "Risk of Reye syndrome: acute encephalopathy with liver failure",
+"rationale": "Aspirin during a viral illness is linked to Reye syndrome. Paracetamol or ibuprofen are used for fever instead.",
+"choiceRationales": {
+"A": "Correct. Reye syndrome is the concern.",
+"B": "SJS is not the classic aspirin risk in children.",
+"C": "Aplastic anemia is linked to chloramphenicol.",
+"D": "Gray baby syndrome is linked to chloramphenicol."
+},
+"questionBankCategory": "GENERATED",
+"origin": "GENERATED",
+"generationSource": "Written by Claude, patterned on this concept's samplex questions",
+"bookTitle": "Katzung's Basic & Clinical Pharmacology",
+"bookEdition": "16e",
+"bookChapter": "Ch. 36 Nonsteroidal Anti-Inflammatory Drugs, Disease-Modifying Antirheumatic Drugs, Nonopioid Analgesics, & Drugs Used in Gout"
+},
+{
+"id": "GEN-PHARMA-NSA-004",
+"subject": "PHARMA",
+"topic": "NSAIDs, Analgesia and Anesthesia",
+"lectureLabel": "NSAIDs, Analgesia and Anesthesia",
+"questionType": "MCQ",
+"stem": "Which antipyretic is preferred for a 6-year-old with chickenpox and fever?",
+"choices": {
+"A": "Paracetamol",
+"B": "Aspirin",
+"C": "Salicylic acid",
+"D": "Diflunisal"
+},
+"correctAnswer": "A",
+"correctAnswerText": "Paracetamol",
+"rationale": "Paracetamol has no link to Reye syndrome and is safe at correct weight-based doses.",
+"choiceRationales": {
+"A": "Correct. Paracetamol is safe here.",
+"B": "Aspirin risks Reye syndrome.",
+"C": "Salicylic acid is a salicylate.",
+"D": "Diflunisal is a salicylate derivative."
+},
+"questionBankCategory": "GENERATED",
+"origin": "GENERATED",
+"generationSource": "Written by Claude, patterned on this concept's samplex questions",
+"bookTitle": "Katzung's Basic & Clinical Pharmacology",
+"bookEdition": "16e",
+"bookChapter": "Ch. 36 Nonsteroidal Anti-Inflammatory Drugs, Disease-Modifying Antirheumatic Drugs, Nonopioid Analgesics, & Drugs Used in Gout"
+}
+],
+"Salicylate toxicity and its treatment": [
+{
+"id": "GEN-PHARMA-NSA-005",
+"subject": "PHARMA",
+"topic": "NSAIDs, Analgesia and Anesthesia",
+"lectureLabel": "NSAIDs, Analgesia and Anesthesia",
+"questionType": "MCQ",
+"stem": "An adult with aspirin overdose has tinnitus, hyperventilation and later metabolic acidosis. Which treatment speeds salicylate excretion?",
+"choices": {
+"A": "Urinary alkalinization with sodium bicarbonate",
+"B": "Ammonium chloride",
+"C": "Naloxone",
+"D": "N-acetylcysteine"
+},
+"correctAnswer": "A",
+"correctAnswerText": "Urinary alkalinization with sodium bicarbonate",
+"rationale": "Salicylate is a weak acid. Alkaline urine traps it in ionized form; hemodialysis is used for severe cases.",
+"choiceRationales": {
+"A": "Correct. Alkalinization traps salicylate in urine.",
+"B": "Acidifying the urine would keep it.",
+"C": "Naloxone is for opioids.",
+"D": "NAC is for paracetamol."
+},
+"questionBankCategory": "GENERATED",
+"origin": "GENERATED",
+"generationSource": "Written by Claude, patterned on this concept's samplex questions",
+"bookTitle": "Katzung's Basic & Clinical Pharmacology",
+"bookEdition": "16e",
+"bookChapter": "Ch. 36 Nonsteroidal Anti-Inflammatory Drugs, Disease-Modifying Antirheumatic Drugs, Nonopioid Analgesics, & Drugs Used in Gout"
+},
+{
+"id": "GEN-PHARMA-NSA-006",
+"subject": "PHARMA",
+"topic": "NSAIDs, Analgesia and Anesthesia",
+"lectureLabel": "NSAIDs, Analgesia and Anesthesia",
+"questionType": "MCQ",
+"stem": "At toxic doses, aspirin elimination shifts from first-order to:",
+"choices": {
+"A": "Zero-order, so levels fall slowly and disproportionately",
+"B": "Faster first-order",
+"C": "Renal only, with no metabolism",
+"D": "Biliary excretion"
+},
+"correctAnswer": "A",
+"correctAnswerText": "Zero-order, so levels fall slowly and disproportionately",
+"rationale": "Its metabolism (glycine and glucuronide conjugation) saturates, so a fixed amount is cleared per hour and the half-life lengthens.",
+"choiceRationales": {
+"A": "Correct. Saturation causes zero-order elimination.",
+"B": "Elimination slows, not speeds.",
+"C": "Metabolism still occurs but is saturated.",
+"D": "Biliary excretion is minor."
+},
+"questionBankCategory": "GENERATED",
+"origin": "GENERATED",
+"generationSource": "Written by Claude, patterned on this concept's samplex questions",
+"bookTitle": "Katzung's Basic & Clinical Pharmacology",
+"bookEdition": "16e",
+"bookChapter": "Ch. 36 Nonsteroidal Anti-Inflammatory Drugs, Disease-Modifying Antirheumatic Drugs, Nonopioid Analgesics, & Drugs Used in Gout"
+}
+],
+"Paracetamol: no anti-inflammatory effect and overdose (NAPQI, NAC)": [
+{
+"id": "GEN-PHARMA-NSA-007",
+"subject": "PHARMA",
+"topic": "NSAIDs, Analgesia and Anesthesia",
+"lectureLabel": "NSAIDs, Analgesia and Anesthesia",
+"questionType": "MCQ",
+"stem": "Paracetamol overdose damages the liver because:",
+"choices": {
+"A": "Glutathione is used up and the toxic metabolite NAPQI builds up",
+"B": "It inhibits hepatic COX-1",
+"C": "It causes cholestasis",
+"D": "It is metabolized to salicylate"
+},
+"correctAnswer": "A",
+"correctAnswerText": "Glutathione is used up and the toxic metabolite NAPQI builds up",
+"rationale": "Normally most paracetamol is conjugated. In overdose more goes through CYP2E1 to NAPQI, which binds liver proteins once glutathione is gone.",
+"choiceRationales": {
+"A": "Correct. NAPQI causes centrilobular necrosis.",
+"B": "COX inhibition is not the mechanism.",
+"C": "Cholestasis is not the mechanism.",
+"D": "It is not converted to salicylate."
+},
+"questionBankCategory": "GENERATED",
+"origin": "GENERATED",
+"generationSource": "Written by Claude, patterned on this concept's samplex questions",
+"bookTitle": "Katzung's Basic & Clinical Pharmacology",
+"bookEdition": "16e",
+"bookChapter": "Ch. 36 Nonsteroidal Anti-Inflammatory Drugs, Disease-Modifying Antirheumatic Drugs, Nonopioid Analgesics, & Drugs Used in Gout"
+},
+{
+"id": "GEN-PHARMA-NSA-008",
+"subject": "PHARMA",
+"topic": "NSAIDs, Analgesia and Anesthesia",
+"lectureLabel": "NSAIDs, Analgesia and Anesthesia",
+"questionType": "MCQ",
+"stem": "Paracetamol is a poor choice for rheumatoid arthritis inflammation because:",
+"choices": {
+"A": "It has weak peripheral anti-inflammatory activity",
+"B": "It is too ulcerogenic",
+"C": "It irreversibly blocks platelets",
+"D": "It causes Reye syndrome in adults"
+},
+"correctAnswer": "A",
+"correctAnswerText": "It has weak peripheral anti-inflammatory activity",
+"rationale": "Paracetamol inhibits COX weakly where peroxide levels are high, as in inflamed tissue, so it relieves pain and fever but not inflammation.",
+"choiceRationales": {
+"A": "Correct. It is analgesic and antipyretic but not anti-inflammatory.",
+"B": "Paracetamol spares the stomach.",
+"C": "It has no meaningful antiplatelet effect.",
+"D": "Reye syndrome is linked to aspirin in children."
+},
+"questionBankCategory": "GENERATED",
+"origin": "GENERATED",
+"generationSource": "Written by Claude, patterned on this concept's samplex questions",
+"bookTitle": "Katzung's Basic & Clinical Pharmacology",
+"bookEdition": "16e",
+"bookChapter": "Ch. 36 Nonsteroidal Anti-Inflammatory Drugs, Disease-Modifying Antirheumatic Drugs, Nonopioid Analgesics, & Drugs Used in Gout"
+}
+],
+"COX-2 selective inhibitors: GI sparing, CV risk, no platelet effect": [
+{
+"id": "GEN-PHARMA-NSA-009",
+"subject": "PHARMA",
+"topic": "NSAIDs, Analgesia and Anesthesia",
+"lectureLabel": "NSAIDs, Analgesia and Anesthesia",
+"questionType": "MCQ",
+"stem": "Celecoxib differs from aspirin because it:",
+"choices": {
+"A": "Has no antiplatelet effect at usual doses",
+"B": "Irreversibly inhibits platelet COX-1",
+"C": "Causes more GI ulcers",
+"D": "Is used for cardiovascular prevention"
+},
+"correctAnswer": "A",
+"correctAnswerText": "Has no antiplatelet effect at usual doses",
+"rationale": "Platelets make thromboxane through COX-1, which celecoxib spares. It cannot replace aspirin for heart protection.",
+"choiceRationales": {
+"A": "Correct. It does not inhibit platelets.",
+"B": "Aspirin is the irreversible COX-1 inhibitor.",
+"C": "It causes fewer ulcers.",
+"D": "It is not used to prevent heart attacks."
+},
+"questionBankCategory": "GENERATED",
+"origin": "GENERATED",
+"generationSource": "Written by Claude, patterned on this concept's samplex questions",
+"bookTitle": "Katzung's Basic & Clinical Pharmacology",
+"bookEdition": "16e",
+"bookChapter": "Ch. 36 Nonsteroidal Anti-Inflammatory Drugs, Disease-Modifying Antirheumatic Drugs, Nonopioid Analgesics, & Drugs Used in Gout"
+},
+{
+"id": "GEN-PHARMA-NSA-010",
+"subject": "PHARMA",
+"topic": "NSAIDs, Analgesia and Anesthesia",
+"lectureLabel": "NSAIDs, Analgesia and Anesthesia",
+"questionType": "MCQ",
+"stem": "Which COX-2 selective inhibitor contains a sulfonamide group and is avoided in sulfa allergy?",
+"choices": {
+"A": "Celecoxib",
+"B": "Etoricoxib",
+"C": "Meloxicam",
+"D": "Naproxen"
+},
+"correctAnswer": "A",
+"correctAnswerText": "Celecoxib",
+"rationale": "Celecoxib has a sulfonamide group; cross-reactivity in sulfonamide allergy is a labelled caution.",
+"choiceRationales": {
+"A": "Correct. Celecoxib is a sulfonamide.",
+"B": "Etoricoxib is not a sulfonamide.",
+"C": "Meloxicam is an oxicam.",
+"D": "Naproxen is a propionic acid derivative."
+},
+"questionBankCategory": "GENERATED",
+"origin": "GENERATED",
+"generationSource": "Written by Claude, patterned on this concept's samplex questions",
+"bookTitle": "Katzung's Basic & Clinical Pharmacology",
+"bookEdition": "16e",
+"bookChapter": "Ch. 36 Nonsteroidal Anti-Inflammatory Drugs, Disease-Modifying Antirheumatic Drugs, Nonopioid Analgesics, & Drugs Used in Gout"
+}
+],
+"NSAID adverse effects: GI bleeding and kidney injury": [
+{
+"id": "GEN-PHARMA-NSA-011",
+"subject": "PHARMA",
+"topic": "NSAIDs, Analgesia and Anesthesia",
+"lectureLabel": "NSAIDs, Analgesia and Anesthesia",
+"questionType": "MCQ",
+"stem": "Why can NSAIDs cause acute kidney injury in a dehydrated or heart-failure patient?",
+"choices": {
+"A": "They block prostaglandins that keep the afferent arteriole dilated",
+"B": "They directly poison tubular cells",
+"C": "They block aldosterone",
+"D": "They cause urinary obstruction"
+},
+"correctAnswer": "A",
+"correctAnswerText": "They block prostaglandins that keep the afferent arteriole dilated",
+"rationale": "When renal blood flow is low, prostaglandins maintain glomerular filtration. NSAIDs remove that support, so GFR falls.",
+"choiceRationales": {
+"A": "Correct. Afferent vasodilation is lost.",
+"B": "Direct tubular toxicity is not the main mechanism.",
+"C": "They do not block aldosterone.",
+"D": "They do not obstruct the urinary tract."
+},
+"questionBankCategory": "GENERATED",
+"origin": "GENERATED",
+"generationSource": "Written by Claude, patterned on this concept's samplex questions",
+"bookTitle": "Katzung's Basic & Clinical Pharmacology",
+"bookEdition": "16e",
+"bookChapter": "Ch. 36 Nonsteroidal Anti-Inflammatory Drugs, Disease-Modifying Antirheumatic Drugs, Nonopioid Analgesics, & Drugs Used in Gout"
+},
+{
+"id": "GEN-PHARMA-NSA-012",
+"subject": "PHARMA",
+"topic": "NSAIDs, Analgesia and Anesthesia",
+"lectureLabel": "NSAIDs, Analgesia and Anesthesia",
+"questionType": "MCQ",
+"stem": "Which drug is co-prescribed to protect the stomach in a high-risk patient needing long-term NSAIDs?",
+"choices": {
+"A": "Omeprazole",
+"B": "Sucralfate alone at bedtime",
+"C": "Aluminum hydroxide",
+"D": "Bismuth"
+},
+"correctAnswer": "A",
+"correctAnswerText": "Omeprazole",
+"rationale": "Proton pump inhibitors reduce NSAID ulcers. Misoprostol also works but causes diarrhea.",
+"choiceRationales": {
+"A": "Correct. PPIs are the usual choice.",
+"B": "Sucralfate is less effective for prevention.",
+"C": "Antacids do not prevent NSAID ulcers.",
+"D": "Bismuth is used against H. pylori."
+},
+"questionBankCategory": "GENERATED",
+"origin": "GENERATED",
+"generationSource": "Written by Claude, patterned on this concept's samplex questions",
+"bookTitle": "Katzung's Basic & Clinical Pharmacology",
+"bookEdition": "16e",
+"bookChapter": "Ch. 36 Nonsteroidal Anti-Inflammatory Drugs, Disease-Modifying Antirheumatic Drugs, Nonopioid Analgesics, & Drugs Used in Gout"
+}
+],
+"Specific NSAIDs: ketorolac, piroxicam, nabumetone, mefenamic acid, sulindac": [
+{
+"id": "GEN-PHARMA-NSA-013",
+"subject": "PHARMA",
+"topic": "NSAIDs, Analgesia and Anesthesia",
+"lectureLabel": "NSAIDs, Analgesia and Anesthesia",
+"questionType": "MCQ",
+"stem": "Which NSAID is given IV or IM for short-term severe pain and is limited to 5 days?",
+"choices": {
+"A": "Ketorolac",
+"B": "Piroxicam",
+"C": "Celecoxib",
+"D": "Sulindac"
+},
+"correctAnswer": "A",
+"correctAnswerText": "Ketorolac",
+"rationale": "Ketorolac is a strong analgesic but its GI and renal toxicity limits use to 5 days.",
+"choiceRationales": {
+"A": "Correct. Ketorolac is used short-term.",
+"B": "Piroxicam is oral and long-acting.",
+"C": "Celecoxib is oral.",
+"D": "Sulindac is an oral prodrug."
+},
+"questionBankCategory": "GENERATED",
+"origin": "GENERATED",
+"generationSource": "Written by Claude, patterned on this concept's samplex questions",
+"bookTitle": "Katzung's Basic & Clinical Pharmacology",
+"bookEdition": "16e",
+"bookChapter": "Ch. 36 Nonsteroidal Anti-Inflammatory Drugs, Disease-Modifying Antirheumatic Drugs, Nonopioid Analgesics, & Drugs Used in Gout"
+},
+{
+"id": "GEN-PHARMA-NSA-014",
+"subject": "PHARMA",
+"topic": "NSAIDs, Analgesia and Anesthesia",
+"lectureLabel": "NSAIDs, Analgesia and Anesthesia",
+"questionType": "MCQ",
+"stem": "Which NSAID has a long half-life that allows once-daily dosing?",
+"choices": {
+"A": "Piroxicam",
+"B": "Ibuprofen",
+"C": "Ketorolac",
+"D": "Diclofenac"
+},
+"correctAnswer": "A",
+"correctAnswerText": "Piroxicam",
+"rationale": "Piroxicam's half-life is about 50 hours. It carries a higher risk of GI bleeding, especially in the elderly.",
+"choiceRationales": {
+"A": "Correct. Piroxicam is once daily.",
+"B": "Ibuprofen's half-life is about 2 hours.",
+"C": "Ketorolac is short-acting.",
+"D": "Diclofenac is short-acting."
+},
+"questionBankCategory": "GENERATED",
+"origin": "GENERATED",
+"generationSource": "Written by Claude, patterned on this concept's samplex questions",
+"bookTitle": "Katzung's Basic & Clinical Pharmacology",
+"bookEdition": "16e",
+"bookChapter": "Ch. 36 Nonsteroidal Anti-Inflammatory Drugs, Disease-Modifying Antirheumatic Drugs, Nonopioid Analgesics, & Drugs Used in Gout"
+}
+],
+"Ibuprofen–aspirin interaction": [
+{
+"id": "GEN-PHARMA-NSA-015",
+"subject": "PHARMA",
+"topic": "NSAIDs, Analgesia and Anesthesia",
+"lectureLabel": "NSAIDs, Analgesia and Anesthesia",
+"questionType": "MCQ",
+"stem": "Taking ibuprofen just before low-dose aspirin can:",
+"choices": {
+"A": "Reduce aspirin's antiplatelet effect",
+"B": "Increase aspirin's antiplatelet effect",
+"C": "Cause Reye syndrome",
+"D": "Have no effect"
+},
+"correctAnswer": "A",
+"correctAnswerText": "Reduce aspirin's antiplatelet effect",
+"rationale": "Ibuprofen reversibly occupies COX-1 and blocks aspirin from acetylating it. Aspirin should be taken first.",
+"choiceRationales": {
+"A": "Correct. Ibuprofen blocks aspirin's access to COX-1.",
+"B": "The effect is reduced.",
+"C": "Reye syndrome is unrelated.",
+"D": "The interaction is real."
+},
+"questionBankCategory": "GENERATED",
+"origin": "GENERATED",
+"generationSource": "Written by Claude, patterned on this concept's samplex questions",
+"bookTitle": "Katzung's Basic & Clinical Pharmacology",
+"bookEdition": "16e",
+"bookChapter": "Ch. 36 Nonsteroidal Anti-Inflammatory Drugs, Disease-Modifying Antirheumatic Drugs, Nonopioid Analgesics, & Drugs Used in Gout"
+},
+{
+"id": "GEN-PHARMA-NSA-016",
+"subject": "PHARMA",
+"topic": "NSAIDs, Analgesia and Anesthesia",
+"lectureLabel": "NSAIDs, Analgesia and Anesthesia",
+"questionType": "MCQ",
+"stem": "To avoid the ibuprofen–aspirin interaction, a patient should:",
+"choices": {
+"A": "Take aspirin at least 30 minutes before ibuprofen",
+"B": "Take ibuprofen first",
+"C": "Take them together",
+"D": "Double the aspirin dose"
+},
+"correctAnswer": "A",
+"correctAnswerText": "Take aspirin at least 30 minutes before ibuprofen",
+"rationale": "Giving aspirin first lets it acetylate COX-1 before ibuprofen occupies the site.",
+"choiceRationales": {
+"A": "Correct. Aspirin goes first.",
+"B": "That causes the interaction.",
+"C": "Together still risks interference.",
+"D": "More aspirin increases bleeding risk."
+},
+"questionBankCategory": "GENERATED",
+"origin": "GENERATED",
+"generationSource": "Written by Claude, patterned on this concept's samplex questions",
+"bookTitle": "Katzung's Basic & Clinical Pharmacology",
+"bookEdition": "16e",
+"bookChapter": "Ch. 36 Nonsteroidal Anti-Inflammatory Drugs, Disease-Modifying Antirheumatic Drugs, Nonopioid Analgesics, & Drugs Used in Gout"
+}
+],
+"NSAIDs for closing patent ductus arteriosus": [
+{
+"id": "GEN-PHARMA-NSA-017",
+"subject": "PHARMA",
+"topic": "NSAIDs, Analgesia and Anesthesia",
+"lectureLabel": "NSAIDs, Analgesia and Anesthesia",
+"questionType": "MCQ",
+"stem": "Indomethacin closes a patent ductus arteriosus in a preterm baby by:",
+"choices": {
+"A": "Reducing prostaglandin E2 that keeps the duct open",
+"B": "Stimulating prostaglandin E1",
+"C": "Blocking beta receptors",
+"D": "Acting as a vasodilator"
+},
+"correctAnswer": "A",
+"correctAnswerText": "Reducing prostaglandin E2 that keeps the duct open",
+"rationale": "PGE2 keeps the ductus open. Inhibiting COX removes it so the duct constricts.",
+"choiceRationales": {
+"A": "Correct. Lower PGE2 lets the duct close.",
+"B": "Alprostadil (PGE1) keeps the duct open.",
+"C": "Beta blockade is not involved.",
+"D": "Closing the duct needs constriction."
+},
+"questionBankCategory": "GENERATED",
+"origin": "GENERATED",
+"generationSource": "Written by Claude, patterned on this concept's samplex questions",
+"bookTitle": "Katzung's Basic & Clinical Pharmacology",
+"bookEdition": "16e",
+"bookChapter": "Ch. 36 Nonsteroidal Anti-Inflammatory Drugs, Disease-Modifying Antirheumatic Drugs, Nonopioid Analgesics, & Drugs Used in Gout"
+},
+{
+"id": "GEN-PHARMA-NSA-018",
+"subject": "PHARMA",
+"topic": "NSAIDs, Analgesia and Anesthesia",
+"lectureLabel": "NSAIDs, Analgesia and Anesthesia",
+"questionType": "MCQ",
+"stem": "Besides indomethacin, which drug is commonly used to close a PDA?",
+"choices": {
+"A": "Ibuprofen IV",
+"B": "Alprostadil",
+"C": "Aspirin",
+"D": "Celecoxib"
+},
+"correctAnswer": "A",
+"correctAnswerText": "Ibuprofen IV",
+"rationale": "IV ibuprofen works as well with fewer kidney effects. Paracetamol is also used.",
+"choiceRationales": {
+"A": "Correct. IV ibuprofen is an alternative.",
+"B": "Alprostadil keeps the duct open.",
+"C": "Aspirin is not used for PDA.",
+"D": "Celecoxib is not used for PDA."
+},
+"questionBankCategory": "GENERATED",
+"origin": "GENERATED",
+"generationSource": "Written by Claude, patterned on this concept's samplex questions",
+"bookTitle": "Katzung's Basic & Clinical Pharmacology",
+"bookEdition": "16e",
+"bookChapter": "Ch. 36 Nonsteroidal Anti-Inflammatory Drugs, Disease-Modifying Antirheumatic Drugs, Nonopioid Analgesics, & Drugs Used in Gout"
+}
+],
+"Gout: colchicine, allopurinol, febuxostat, uricosurics": [
+{
+"id": "GEN-PHARMA-NSA-019",
+"subject": "PHARMA",
+"topic": "NSAIDs, Analgesia and Anesthesia",
+"lectureLabel": "NSAIDs, Analgesia and Anesthesia",
+"questionType": "MCQ",
+"stem": "Allopurinol lowers uric acid by:",
+"choices": {
+"A": "Inhibiting xanthine oxidase",
+"B": "Increasing renal urate excretion",
+"C": "Blocking neutrophil migration",
+"D": "Converting urate to allantoin"
+},
+"correctAnswer": "A",
+"correctAnswerText": "Inhibiting xanthine oxidase",
+"rationale": "Allopurinol and its active metabolite oxypurinol inhibit xanthine oxidase, reducing uric acid production.",
+"choiceRationales": {
+"A": "Correct. It blocks urate production.",
+"B": "Probenecid increases urate excretion.",
+"C": "Colchicine blocks neutrophil migration.",
+"D": "Pegloticase converts urate to allantoin."
+},
+"questionBankCategory": "GENERATED",
+"origin": "GENERATED",
+"generationSource": "Written by Claude, patterned on this concept's samplex questions",
+"bookTitle": "Katzung's Basic & Clinical Pharmacology",
+"bookEdition": "16e",
+"bookChapter": "Ch. 36 Nonsteroidal Anti-Inflammatory Drugs, Disease-Modifying Antirheumatic Drugs, Nonopioid Analgesics, & Drugs Used in Gout"
+},
+{
+"id": "GEN-PHARMA-NSA-020",
+"subject": "PHARMA",
+"topic": "NSAIDs, Analgesia and Anesthesia",
+"lectureLabel": "NSAIDs, Analgesia and Anesthesia",
+"questionType": "MCQ",
+"stem": "Why should allopurinol doses be reduced in a patient on azathioprine?",
+"choices": {
+"A": "Xanthine oxidase inactivates azathioprine's active metabolite, so toxicity rises",
+"B": "Allopurinol induces azathioprine metabolism",
+"C": "Allopurinol causes hyperkalemia with azathioprine",
+"D": "They compete for renal excretion"
+},
+"correctAnswer": "A",
+"correctAnswerText": "Xanthine oxidase inactivates azathioprine's active metabolite, so toxicity rises",
+"rationale": "6-Mercaptopurine is broken down by xanthine oxidase. Blocking it raises levels and causes bone marrow suppression.",
+"choiceRationales": {
+"A": "Correct. 6-MP accumulates.",
+"B": "It inhibits, not induces, metabolism.",
+"C": "Hyperkalemia is not the issue.",
+"D": "The interaction is metabolic."
+},
+"questionBankCategory": "GENERATED",
+"origin": "GENERATED",
+"generationSource": "Written by Claude, patterned on this concept's samplex questions",
+"bookTitle": "Katzung's Basic & Clinical Pharmacology",
+"bookEdition": "16e",
+"bookChapter": "Ch. 36 Nonsteroidal Anti-Inflammatory Drugs, Disease-Modifying Antirheumatic Drugs, Nonopioid Analgesics, & Drugs Used in Gout"
+}
+],
+"DMARDs for rheumatoid arthritis": [
+{
+"id": "GEN-PHARMA-NSA-021",
+"subject": "PHARMA",
+"topic": "NSAIDs, Analgesia and Anesthesia",
+"lectureLabel": "NSAIDs, Analgesia and Anesthesia",
+"questionType": "MCQ",
+"stem": "Which drug is the first-line DMARD for rheumatoid arthritis?",
+"choices": {
+"A": "Methotrexate",
+"B": "Prednisone",
+"C": "Ibuprofen",
+"D": "Paracetamol"
+},
+"correctAnswer": "A",
+"correctAnswerText": "Methotrexate",
+"rationale": "Low-dose weekly methotrexate slows joint damage. Folic acid reduces its side effects.",
+"choiceRationales": {
+"A": "Correct. Methotrexate is first-line.",
+"B": "Steroids bridge but do not replace DMARDs.",
+"C": "NSAIDs relieve symptoms but do not change the disease.",
+"D": "Paracetamol only relieves pain."
+},
+"questionBankCategory": "GENERATED",
+"origin": "GENERATED",
+"generationSource": "Written by Claude, patterned on this concept's samplex questions",
+"bookTitle": "Katzung's Basic & Clinical Pharmacology",
+"bookEdition": "16e",
+"bookChapter": "Ch. 36 Nonsteroidal Anti-Inflammatory Drugs, Disease-Modifying Antirheumatic Drugs, Nonopioid Analgesics, & Drugs Used in Gout"
+},
+{
+"id": "GEN-PHARMA-NSA-022",
+"subject": "PHARMA",
+"topic": "NSAIDs, Analgesia and Anesthesia",
+"lectureLabel": "NSAIDs, Analgesia and Anesthesia",
+"questionType": "MCQ",
+"stem": "Which DMARD requires regular eye examinations because of retinal toxicity?",
+"choices": {
+"A": "Hydroxychloroquine",
+"B": "Methotrexate",
+"C": "Sulfasalazine",
+"D": "Leflunomide"
+},
+"correctAnswer": "A",
+"correctAnswerText": "Hydroxychloroquine",
+"rationale": "Hydroxychloroquine can accumulate in the retina and cause irreversible maculopathy with long-term use.",
+"choiceRationales": {
+"A": "Correct. Retinal screening is needed.",
+"B": "Methotrexate is monitored for liver and blood toxicity.",
+"C": "Sulfasalazine is monitored for blood counts.",
+"D": "Leflunomide is monitored for liver toxicity."
+},
+"questionBankCategory": "GENERATED",
+"origin": "GENERATED",
+"generationSource": "Written by Claude, patterned on this concept's samplex questions",
+"bookTitle": "Katzung's Basic & Clinical Pharmacology",
+"bookEdition": "16e",
+"bookChapter": "Ch. 36 Nonsteroidal Anti-Inflammatory Drugs, Disease-Modifying Antirheumatic Drugs, Nonopioid Analgesics, & Drugs Used in Gout"
+}
+],
+"Opioid receptors and mechanisms": [
+{
+"id": "GEN-PHARMA-NSA-023",
+"subject": "PHARMA",
+"topic": "NSAIDs, Analgesia and Anesthesia",
+"lectureLabel": "NSAIDs, Analgesia and Anesthesia",
+"questionType": "MCQ",
+"stem": "Opioids reduce pain transmission in the spinal cord mainly by:",
+"choices": {
+"A": "Closing presynaptic calcium channels and opening postsynaptic potassium channels",
+"B": "Blocking sodium channels",
+"C": "Blocking NMDA receptors",
+"D": "Stimulating GABA-A receptors directly"
+},
+"correctAnswer": "A",
+"correctAnswerText": "Closing presynaptic calcium channels and opening postsynaptic potassium channels",
+"rationale": "Opioid receptors are Gi/Go-coupled. Less transmitter is released and the postsynaptic neuron is hyperpolarized.",
+"choiceRationales": {
+"A": "Correct. Both actions reduce transmission.",
+"B": "Local anesthetics block sodium channels.",
+"C": "Ketamine blocks NMDA receptors.",
+"D": "Benzodiazepines act on GABA-A."
+},
+"questionBankCategory": "GENERATED",
+"origin": "GENERATED",
+"generationSource": "Written by Claude, patterned on this concept's samplex questions",
+"bookTitle": "Katzung's Basic & Clinical Pharmacology",
+"bookEdition": "16e",
+"bookChapter": "Ch. 31 Opioid Agonists & Antagonists"
+},
+{
+"id": "GEN-PHARMA-NSA-024",
+"subject": "PHARMA",
+"topic": "NSAIDs, Analgesia and Anesthesia",
+"lectureLabel": "NSAIDs, Analgesia and Anesthesia",
+"questionType": "MCQ",
+"stem": "Which opioid receptor mainly mediates analgesia, respiratory depression and euphoria?",
+"choices": {
+"A": "Mu",
+"B": "Kappa",
+"C": "Delta",
+"D": "Nociceptin"
+},
+"correctAnswer": "A",
+"correctAnswerText": "Mu",
+"rationale": "Mu receptors account for most of morphine's effects, including dependence.",
+"choiceRationales": {
+"A": "Correct. Mu is the main opioid receptor.",
+"B": "Kappa causes analgesia with dysphoria.",
+"C": "Delta contributes to analgesia.",
+"D": "Nociceptin receptors have different effects."
+},
+"questionBankCategory": "GENERATED",
+"origin": "GENERATED",
+"generationSource": "Written by Claude, patterned on this concept's samplex questions",
+"bookTitle": "Katzung's Basic & Clinical Pharmacology",
+"bookEdition": "16e",
+"bookChapter": "Ch. 31 Opioid Agonists & Antagonists"
+}
+],
+"Opioid effects, tolerance and adverse effects": [
+{
+"id": "GEN-PHARMA-NSA-025",
+"subject": "PHARMA",
+"topic": "NSAIDs, Analgesia and Anesthesia",
+"lectureLabel": "NSAIDs, Analgesia and Anesthesia",
+"questionType": "MCQ",
+"stem": "Which opioid effect does NOT develop tolerance with long-term use?",
+"choices": {
+"A": "Constipation and miosis",
+"B": "Analgesia",
+"C": "Euphoria",
+"D": "Respiratory depression"
+},
+"correctAnswer": "A",
+"correctAnswerText": "Constipation and miosis",
+"rationale": "Tolerance develops to analgesia and respiratory depression but not to constipation or miosis.",
+"choiceRationales": {
+"A": "Correct. Constipation and miosis persist.",
+"B": "Tolerance to analgesia does develop.",
+"C": "Tolerance to euphoria develops.",
+"D": "Tolerance to respiratory depression develops."
+},
+"questionBankCategory": "GENERATED",
+"origin": "GENERATED",
+"generationSource": "Written by Claude, patterned on this concept's samplex questions",
+"bookTitle": "Katzung's Basic & Clinical Pharmacology",
+"bookEdition": "16e",
+"bookChapter": "Ch. 31 Opioid Agonists & Antagonists"
+},
+{
+"id": "GEN-PHARMA-NSA-026",
+"subject": "PHARMA",
+"topic": "NSAIDs, Analgesia and Anesthesia",
+"lectureLabel": "NSAIDs, Analgesia and Anesthesia",
+"questionType": "MCQ",
+"stem": "VARIATION RELATIONSHIP: (1) opioid dose (2) respiratory rate",
+"choices": {
+"A": "An increase in 1 will increase 2",
+"B": "An increase in 1 will decrease 2",
+"C": "An increase in 1 will have no change in 2"
+},
+"correctAnswer": "B",
+"correctAnswerText": "An increase in 1 will decrease 2",
+"rationale": "Opioids reduce the brainstem response to carbon dioxide, so breathing slows as the dose rises.",
+"choiceRationales": {
+"A": "Opioids depress, not stimulate, breathing.",
+"B": "Correct. Respiratory rate falls.",
+"C": "Respiratory depression is dose-related."
+},
+"questionBankCategory": "GENERATED",
+"origin": "GENERATED",
+"generationSource": "Written by Claude, patterned on this concept's samplex questions",
+"bookTitle": "Katzung's Basic & Clinical Pharmacology",
+"bookEdition": "16e",
+"bookChapter": "Ch. 31 Opioid Agonists & Antagonists"
+}
+],
+"Opioid agents: morphine metabolites, meperidine, methadone, tramadol, mixed agonists": [
+{
+"id": "GEN-PHARMA-NSA-027",
+"subject": "PHARMA",
+"topic": "NSAIDs, Analgesia and Anesthesia",
+"lectureLabel": "NSAIDs, Analgesia and Anesthesia",
+"questionType": "MCQ",
+"stem": "Repeated meperidine doses in renal failure can cause seizures because of:",
+"choices": {
+"A": "Accumulation of normeperidine",
+"B": "Morphine-6-glucuronide",
+"C": "Serotonin release",
+"D": "Histamine release"
+},
+"correctAnswer": "A",
+"correctAnswerText": "Accumulation of normeperidine",
+"rationale": "Normeperidine is an excitatory metabolite that builds up in kidney failure.",
+"choiceRationales": {
+"A": "Correct. Normeperidine causes seizures.",
+"B": "M6G is morphine's active metabolite.",
+"C": "Serotonin syndrome is a separate risk.",
+"D": "Histamine causes itch and hypotension."
+},
+"questionBankCategory": "GENERATED",
+"origin": "GENERATED",
+"generationSource": "Written by Claude, patterned on this concept's samplex questions",
+"bookTitle": "Katzung's Basic & Clinical Pharmacology",
+"bookEdition": "16e",
+"bookChapter": "Ch. 31 Opioid Agonists & Antagonists"
+},
+{
+"id": "GEN-PHARMA-NSA-028",
+"subject": "PHARMA",
+"topic": "NSAIDs, Analgesia and Anesthesia",
+"lectureLabel": "NSAIDs, Analgesia and Anesthesia",
+"questionType": "MCQ",
+"stem": "Methadone is used for opioid maintenance because it:",
+"choices": {
+"A": "Is orally active with a long half-life",
+"B": "Is a pure antagonist",
+"C": "Has no risk of overdose",
+"D": "Has no QT effects"
+},
+"correctAnswer": "A",
+"correctAnswerText": "Is orally active with a long half-life",
+"rationale": "Once-daily dosing prevents withdrawal and craving. It can prolong the QT interval.",
+"choiceRationales": {
+"A": "Correct. Its long action suits maintenance.",
+"B": "It is a mu agonist.",
+"C": "Overdose is possible.",
+"D": "QT prolongation is a known risk."
+},
+"questionBankCategory": "GENERATED",
+"origin": "GENERATED",
+"generationSource": "Written by Claude, patterned on this concept's samplex questions",
+"bookTitle": "Katzung's Basic & Clinical Pharmacology",
+"bookEdition": "16e",
+"bookChapter": "Ch. 31 Opioid Agonists & Antagonists"
+}
+],
+"Naloxone and opioid antagonism": [
+{
+"id": "GEN-PHARMA-NSA-029",
+"subject": "PHARMA",
+"topic": "NSAIDs, Analgesia and Anesthesia",
+"lectureLabel": "NSAIDs, Analgesia and Anesthesia",
+"questionType": "MCQ",
+"stem": "Why may a patient need repeated naloxone doses after a methadone overdose?",
+"choices": {
+"A": "Naloxone's action is shorter than methadone's",
+"B": "Naloxone is a partial agonist",
+"C": "Methadone is not reversed by naloxone",
+"D": "Naloxone is only given orally"
+},
+"correctAnswer": "A",
+"correctAnswerText": "Naloxone's action is shorter than methadone's",
+"rationale": "Naloxone lasts about 1–2 hours, so respiratory depression can return; repeated doses or an infusion are needed.",
+"choiceRationales": {
+"A": "Correct. Its short action can wear off first.",
+"B": "Naloxone is a pure antagonist.",
+"C": "Naloxone reverses methadone.",
+"D": "Naloxone is given IV, IM or intranasally."
+},
+"questionBankCategory": "GENERATED",
+"origin": "GENERATED",
+"generationSource": "Written by Claude, patterned on this concept's samplex questions",
+"bookTitle": "Katzung's Basic & Clinical Pharmacology",
+"bookEdition": "16e",
+"bookChapter": "Ch. 31 Opioid Agonists & Antagonists"
+},
+{
+"id": "GEN-PHARMA-NSA-030",
+"subject": "PHARMA",
+"topic": "NSAIDs, Analgesia and Anesthesia",
+"lectureLabel": "NSAIDs, Analgesia and Anesthesia",
+"questionType": "MCQ",
+"stem": "Naloxone given to an opioid-dependent patient will:",
+"choices": {
+"A": "Precipitate withdrawal",
+"B": "Cause euphoria",
+"C": "Deepen sedation",
+"D": "Have no effect"
+},
+"correctAnswer": "A",
+"correctAnswerText": "Precipitate withdrawal",
+"rationale": "Displacing the opioid causes sudden withdrawal, so naloxone is titrated to breathing rather than full reversal.",
+"choiceRationales": {
+"A": "Correct. It triggers withdrawal.",
+"B": "It has no euphoric effect.",
+"C": "It reverses sedation.",
+"D": "It has a strong effect in dependence."
+},
+"questionBankCategory": "GENERATED",
+"origin": "GENERATED",
+"generationSource": "Written by Claude, patterned on this concept's samplex questions",
+"bookTitle": "Katzung's Basic & Clinical Pharmacology",
+"bookEdition": "16e",
+"bookChapter": "Ch. 31 Opioid Agonists & Antagonists"
+}
+],
+"Opioids plus NSAIDs: multimodal pain control": [
+{
+"id": "GEN-PHARMA-NSA-031",
+"subject": "PHARMA",
+"topic": "NSAIDs, Analgesia and Anesthesia",
+"lectureLabel": "NSAIDs, Analgesia and Anesthesia",
+"questionType": "MCQ",
+"stem": "Combining paracetamol or an NSAID with an opioid after surgery mainly:",
+"choices": {
+"A": "Lowers the opioid dose needed and its side effects",
+"B": "Prevents all opioid side effects",
+"C": "Reverses opioid tolerance",
+"D": "Increases respiratory depression"
+},
+"correctAnswer": "A",
+"correctAnswerText": "Lowers the opioid dose needed and its side effects",
+"rationale": "Drugs acting by different mechanisms add analgesia, so less opioid is needed.",
+"choiceRationales": {
+"A": "Correct. This is the basis of multimodal analgesia.",
+"B": "Some opioid effects remain.",
+"C": "Tolerance is not reversed.",
+"D": "Less opioid means less respiratory depression."
+},
+"questionBankCategory": "GENERATED",
+"origin": "GENERATED",
+"generationSource": "Written by Claude, patterned on this concept's samplex questions",
+"bookTitle": "Katzung's Basic & Clinical Pharmacology",
+"bookEdition": "16e",
+"bookChapter": "Ch. 31 Opioid Agonists & Antagonists"
+},
+{
+"id": "GEN-PHARMA-NSA-032",
+"subject": "PHARMA",
+"topic": "NSAIDs, Analgesia and Anesthesia",
+"lectureLabel": "NSAIDs, Analgesia and Anesthesia",
+"questionType": "MCQ",
+"stem": "Which effect of an opioid, but not of an NSAID, is reversed by naloxone?",
+"choices": {
+"A": "Analgesia",
+"B": "Anti-inflammatory action",
+"C": "Antipyretic action",
+"D": "Antiplatelet action"
+},
+"correctAnswer": "A",
+"correctAnswerText": "Analgesia",
+"rationale": "Naloxone blocks opioid receptors, so only opioid effects are reversed.",
+"choiceRationales": {
+"A": "Correct. Opioid analgesia is reversed.",
+"B": "NSAID actions are not opioid-mediated.",
+"C": "Antipyresis is a COX effect.",
+"D": "Platelet effects are COX-mediated."
+},
+"questionBankCategory": "GENERATED",
+"origin": "GENERATED",
+"generationSource": "Written by Claude, patterned on this concept's samplex questions",
+"bookTitle": "Katzung's Basic & Clinical Pharmacology",
+"bookEdition": "16e",
+"bookChapter": "Ch. 31 Opioid Agonists & Antagonists"
+}
+],
+"Local anesthetics: potency, duration and toxicity": [
+{
+"id": "GEN-PHARMA-NSA-033",
+"subject": "PHARMA",
+"topic": "NSAIDs, Analgesia and Anesthesia",
+"lectureLabel": "NSAIDs, Analgesia and Anesthesia",
+"questionType": "MCQ",
+"stem": "Adding epinephrine to lidocaine:",
+"choices": {
+"A": "Prolongs the block and reduces systemic toxicity",
+"B": "Shortens the block",
+"C": "Increases the speed of absorption",
+"D": "Makes it safe for digital blocks in every patient"
+},
+"correctAnswer": "A",
+"correctAnswerText": "Prolongs the block and reduces systemic toxicity",
+"rationale": "Vasoconstriction slows removal from the site. Caution is still used in end-arteries and in patients with poor circulation.",
+"choiceRationales": {
+"A": "Correct. It lengthens the block and lowers peak levels.",
+"B": "It lengthens the block.",
+"C": "It slows absorption.",
+"D": "Care is still needed in fingers and toes in some patients."
+},
+"questionBankCategory": "GENERATED",
+"origin": "GENERATED",
+"generationSource": "Written by Claude, patterned on this concept's samplex questions",
+"bookTitle": "Katzung's Basic & Clinical Pharmacology",
+"bookEdition": "16e",
+"bookChapter": "Ch. 26 Local Anesthetics"
+},
+{
+"id": "GEN-PHARMA-NSA-034",
+"subject": "PHARMA",
+"topic": "NSAIDs, Analgesia and Anesthesia",
+"lectureLabel": "NSAIDs, Analgesia and Anesthesia",
+"questionType": "MCQ",
+"stem": "Local anesthetics work less well in infected tissue because:",
+"choices": {
+"A": "The acidic pH keeps more drug ionized, so less crosses the nerve membrane",
+"B": "Bacteria break down the drug",
+"C": "Pus blocks sodium channels",
+"D": "Infection raises nerve sodium channel numbers"
+},
+"correctAnswer": "A",
+"correctAnswerText": "The acidic pH keeps more drug ionized, so less crosses the nerve membrane",
+"rationale": "Local anesthetics are weak bases. In acidic tissue more is charged and cannot enter the axon.",
+"choiceRationales": {
+"A": "Correct. Ion trapping outside the nerve reduces effect.",
+"B": "Bacterial breakdown is not the reason.",
+"C": "Pus does not block channels.",
+"D": "Channel numbers are not the reason."
+},
+"questionBankCategory": "GENERATED",
+"origin": "GENERATED",
+"generationSource": "Written by Claude, patterned on this concept's samplex questions",
+"bookTitle": "Katzung's Basic & Clinical Pharmacology",
+"bookEdition": "16e",
+"bookChapter": "Ch. 26 Local Anesthetics"
+},
+{
+"id": "GEN-PHARMA-NSA-035",
+"subject": "PHARMA",
+"topic": "NSAIDs, Analgesia and Anesthesia",
+"lectureLabel": "NSAIDs, Analgesia and Anesthesia",
+"questionType": "MCQ",
+"stem": "Which local anesthetic is most cardiotoxic if given intravenously by mistake?",
+"choices": {
+"A": "Bupivacaine",
+"B": "Lidocaine",
+"C": "Procaine",
+"D": "Benzocaine"
+},
+"correctAnswer": "A",
+"correctAnswerText": "Bupivacaine",
+"rationale": "Bupivacaine binds cardiac sodium channels strongly and dissociates slowly, causing hard-to-treat arrhythmias; lipid emulsion is used.",
+"choiceRationales": {
+"A": "Correct. Bupivacaine is the most cardiotoxic.",
+"B": "Lidocaine is used as an antiarrhythmic.",
+"C": "Procaine is short-acting and less toxic.",
+"D": "Benzocaine is topical."
+},
+"questionBankCategory": "GENERATED",
+"origin": "GENERATED",
+"generationSource": "Written by Claude, patterned on this concept's samplex questions",
+"bookTitle": "Katzung's Basic & Clinical Pharmacology",
+"bookEdition": "16e",
+"bookChapter": "Ch. 26 Local Anesthetics"
+}
+],
+"Inhaled anesthetics: MAC and speed of induction": [
+{
+"id": "GEN-PHARMA-NSA-036",
+"subject": "PHARMA",
+"topic": "NSAIDs, Analgesia and Anesthesia",
+"lectureLabel": "NSAIDs, Analgesia and Anesthesia",
+"questionType": "MCQ",
+"stem": "A low blood:gas partition coefficient means an inhaled anesthetic:",
+"choices": {
+"A": "Has a fast onset and fast recovery",
+"B": "Is more potent",
+"C": "Has a slow onset",
+"D": "Is highly metabolized"
+},
+"correctAnswer": "A",
+"correctAnswerText": "Has a fast onset and fast recovery",
+"rationale": "Low blood solubility lets the partial pressure in blood and brain rise quickly. Desflurane and nitrous oxide are examples.",
+"choiceRationales": {
+"A": "Correct. Low solubility means rapid induction and recovery.",
+"B": "Potency is reflected by MAC, not blood solubility.",
+"C": "High solubility slows onset.",
+"D": "Solubility does not measure metabolism."
+},
+"questionBankCategory": "GENERATED",
+"origin": "GENERATED",
+"generationSource": "Written by Claude, patterned on this concept's samplex questions",
+"bookTitle": "Katzung's Basic & Clinical Pharmacology",
+"bookEdition": "16e",
+"bookChapter": "Ch. 25 General Anesthetics"
+},
+{
+"id": "GEN-PHARMA-NSA-037",
+"subject": "PHARMA",
+"topic": "NSAIDs, Analgesia and Anesthesia",
+"lectureLabel": "NSAIDs, Analgesia and Anesthesia",
+"questionType": "MCQ",
+"stem": "QUANTITATIVE COMPARISON: Potency: (1) anesthetic with MAC 0.75% (2) anesthetic with MAC 104%",
+"choices": {
+"A": "1 > 2",
+"B": "1 < 2",
+"C": "1 = 2"
+},
+"correctAnswer": "A",
+"correctAnswerText": "1 > 2",
+"rationale": "Potency is inversely related to MAC. Isoflurane (MAC about 1.2%) is far more potent than nitrous oxide (MAC over 100%).",
+"choiceRationales": {
+"A": "Correct. The lower MAC is more potent.",
+"B": "A MAC over 100% is very weak.",
+"C": "Their potencies differ greatly."
+},
+"questionBankCategory": "GENERATED",
+"origin": "GENERATED",
+"generationSource": "Written by Claude, patterned on this concept's samplex questions",
+"bookTitle": "Katzung's Basic & Clinical Pharmacology",
+"bookEdition": "16e",
+"bookChapter": "Ch. 25 General Anesthetics"
+}
+],
+"IV anesthetics: propofol, ketamine, dexmedetomidine": [
+{
+"id": "GEN-PHARMA-NSA-038",
+"subject": "PHARMA",
+"topic": "NSAIDs, Analgesia and Anesthesia",
+"lectureLabel": "NSAIDs, Analgesia and Anesthesia",
+"questionType": "MCQ",
+"stem": "Which IV anesthetic raises blood pressure and heart rate and keeps airway reflexes, making it useful in shock?",
+"choices": {
+"A": "Ketamine",
+"B": "Propofol",
+"C": "Thiopental",
+"D": "Midazolam"
+},
+"correctAnswer": "A",
+"correctAnswerText": "Ketamine",
+"rationale": "Ketamine stimulates the sympathetic system and causes dissociative anesthesia. Emergence reactions are a drawback.",
+"choiceRationales": {
+"A": "Correct. Ketamine supports blood pressure.",
+"B": "Propofol lowers blood pressure.",
+"C": "Thiopental lowers blood pressure.",
+"D": "Midazolam can lower blood pressure."
+},
+"questionBankCategory": "GENERATED",
+"origin": "GENERATED",
+"generationSource": "Written by Claude, patterned on this concept's samplex questions",
+"bookTitle": "Katzung's Basic & Clinical Pharmacology",
+"bookEdition": "16e",
+"bookChapter": "Ch. 25 General Anesthetics"
+},
+{
+"id": "GEN-PHARMA-NSA-039",
+"subject": "PHARMA",
+"topic": "NSAIDs, Analgesia and Anesthesia",
+"lectureLabel": "NSAIDs, Analgesia and Anesthesia",
+"questionType": "MCQ",
+"stem": "Which IV anesthetic is popular for day surgery because of quick, clear-headed recovery and an antiemetic effect?",
+"choices": {
+"A": "Propofol",
+"B": "Ketamine",
+"C": "Etomidate",
+"D": "Diazepam"
+},
+"correctAnswer": "A",
+"correctAnswerText": "Propofol",
+"rationale": "Propofol is rapidly cleared and has an antiemetic effect. Pain on injection and hypotension are drawbacks.",
+"choiceRationales": {
+"A": "Correct. Propofol gives rapid recovery.",
+"B": "Ketamine has emergence reactions.",
+"C": "Etomidate causes nausea and adrenal suppression.",
+"D": "Diazepam has a long half-life."
+},
+"questionBankCategory": "GENERATED",
+"origin": "GENERATED",
+"generationSource": "Written by Claude, patterned on this concept's samplex questions",
+"bookTitle": "Katzung's Basic & Clinical Pharmacology",
+"bookEdition": "16e",
+"bookChapter": "Ch. 25 General Anesthetics"
+}
+],
+"Neuromuscular blockers and malignant hyperthermia": [
+{
+"id": "GEN-PHARMA-NSA-040",
+"subject": "PHARMA",
+"topic": "NSAIDs, Analgesia and Anesthesia",
+"lectureLabel": "NSAIDs, Analgesia and Anesthesia",
+"questionType": "MCQ",
+"stem": "Succinylcholine causes paralysis by:",
+"choices": {
+"A": "Persistent depolarization of the motor end plate",
+"B": "Competitive block of nicotinic receptors",
+"C": "Inhibiting acetylcholine release",
+"D": "Blocking calcium release in muscle"
+},
+"correctAnswer": "A",
+"correctAnswerText": "Persistent depolarization of the motor end plate",
+"rationale": "It acts like ACh but is not broken down by acetylcholinesterase, so the end plate stays depolarized (phase I block).",
+"choiceRationales": {
+"A": "Correct. It is a depolarizing blocker.",
+"B": "Competitive block describes rocuronium.",
+"C": "Botulinum toxin blocks release.",
+"D": "Dantrolene blocks calcium release."
+},
+"questionBankCategory": "GENERATED",
+"origin": "GENERATED",
+"generationSource": "Written by Claude, patterned on this concept's samplex questions",
+"bookTitle": "Katzung's Basic & Clinical Pharmacology",
+"bookEdition": "16e",
+"bookChapter": "Ch. 27 Skeletal Muscle Relaxants"
+},
+{
+"id": "GEN-PHARMA-NSA-041",
+"subject": "PHARMA",
+"topic": "NSAIDs, Analgesia and Anesthesia",
+"lectureLabel": "NSAIDs, Analgesia and Anesthesia",
+"questionType": "MCQ",
+"stem": "Prolonged apnea after succinylcholine suggests:",
+"choices": {
+"A": "Atypical plasma cholinesterase",
+"B": "Malignant hyperthermia",
+"C": "Myasthenia gravis",
+"D": "Liver induction"
+},
+"correctAnswer": "A",
+"correctAnswerText": "Atypical plasma cholinesterase",
+"rationale": "Succinylcholine is normally broken down quickly by plasma (pseudo)cholinesterase. Genetic variants slow this for hours.",
+"choiceRationales": {
+"A": "Correct. Low enzyme activity prolongs the block.",
+"B": "Malignant hyperthermia causes rigidity and fever.",
+"C": "Myasthenia patients are resistant to succinylcholine.",
+"D": "Induction would shorten the effect."
+},
+"questionBankCategory": "GENERATED",
+"origin": "GENERATED",
+"generationSource": "Written by Claude, patterned on this concept's samplex questions",
+"bookTitle": "Katzung's Basic & Clinical Pharmacology",
+"bookEdition": "16e",
+"bookChapter": "Ch. 27 Skeletal Muscle Relaxants"
+}
+],
+"Spasmolytics: baclofen, diazepam, botulinum": [
+{
+"id": "GEN-PHARMA-NSA-042",
+"subject": "PHARMA",
+"topic": "NSAIDs, Analgesia and Anesthesia",
+"lectureLabel": "NSAIDs, Analgesia and Anesthesia",
+"questionType": "MCQ",
+"stem": "Baclofen reduces spasticity by acting as an agonist at:",
+"choices": {
+"A": "GABA-B receptors in the spinal cord",
+"B": "GABA-A receptors",
+"C": "Nicotinic receptors",
+"D": "Ryanodine receptors"
+},
+"correctAnswer": "A",
+"correctAnswerText": "GABA-B receptors in the spinal cord",
+"rationale": "Baclofen activates GABA-B receptors, reducing release of excitatory transmitters. Abrupt withdrawal can cause seizures.",
+"choiceRationales": {
+"A": "Correct. Baclofen is a GABA-B agonist.",
+"B": "Diazepam acts on GABA-A.",
+"C": "Neuromuscular blockers act on nicotinic receptors.",
+"D": "Dantrolene acts on ryanodine receptors."
+},
+"questionBankCategory": "GENERATED",
+"origin": "GENERATED",
+"generationSource": "Written by Claude, patterned on this concept's samplex questions",
+"bookTitle": "Katzung's Basic & Clinical Pharmacology",
+"bookEdition": "16e",
+"bookChapter": "Ch. 27 Skeletal Muscle Relaxants"
+},
+{
+"id": "GEN-PHARMA-NSA-043",
+"subject": "PHARMA",
+"topic": "NSAIDs, Analgesia and Anesthesia",
+"lectureLabel": "NSAIDs, Analgesia and Anesthesia",
+"questionType": "MCQ",
+"stem": "Which spasmolytic acts directly on skeletal muscle rather than in the spinal cord?",
+"choices": {
+"A": "Dantrolene",
+"B": "Baclofen",
+"C": "Tizanidine",
+"D": "Diazepam"
+},
+"correctAnswer": "A",
+"correctAnswerText": "Dantrolene",
+"rationale": "Dantrolene blocks calcium release from the sarcoplasmic reticulum. It can cause muscle weakness and liver toxicity.",
+"choiceRationales": {
+"A": "Correct. Dantrolene acts in muscle.",
+"B": "Baclofen acts in the spinal cord.",
+"C": "Tizanidine is a central alpha-2 agonist.",
+"D": "Diazepam acts centrally."
+},
+"questionBankCategory": "GENERATED",
+"origin": "GENERATED",
+"generationSource": "Written by Claude, patterned on this concept's samplex questions",
+"bookTitle": "Katzung's Basic & Clinical Pharmacology",
+"bookEdition": "16e",
+"bookChapter": "Ch. 27 Skeletal Muscle Relaxants"
+}
+]
 }
 }
 }
