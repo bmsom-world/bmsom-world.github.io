@@ -1,0 +1,5150 @@
+{
+"v": 1,
+"subject": "PATHO",
+"note": "Generated practice questions patterned on the samplex questions of each SBR concept. Not part of the question banks.",
+"lessons": {
+"Cellular Adaptation, Injury and Death": {
+"Hypertrophy and hyperplasia: hormonal, compensatory and pathologic": [
+{
+"id": "GEN-PATHO-CA-001",
+"subject": "PATHO",
+"topic": "Cellular Adaptation, Injury and Death",
+"lectureLabel": "Cellular Adaptation, Injury and Death",
+"questionType": "MCQ",
+"stem": "The uterus enlarges during pregnancy mainly through:",
+"choices": {
+"A": "Hyperplasia alone",
+"B": "Hypertrophy alone",
+"C": "Metaplasia of smooth muscle",
+"D": "Both hypertrophy and hyperplasia of smooth muscle"
+},
+"correctAnswer": "D",
+"correctAnswerText": "Both hypertrophy and hyperplasia of smooth muscle",
+"rationale": "Estrogen drives smooth muscle cells to both enlarge and divide.",
+"choiceRationales": {
+"A": "Cells also enlarge.",
+"B": "Cells also divide.",
+"C": "No change of cell type occurs.",
+"D": "Correct."
+},
+"questionBankCategory": "GENERATED",
+"origin": "GENERATED",
+"generationSource": "Written by Claude, patterned on this concept's samplex questions",
+"bookTitle": "Robbins & Cotran Pathologic Basis of Disease",
+"bookEdition": "10e",
+"bookChapter": "Ch. 2 Cell Injury, Cell Death, and Adaptations"
+},
+{
+"id": "GEN-PATHO-CA-002",
+"subject": "PATHO",
+"topic": "Cellular Adaptation, Injury and Death",
+"lectureLabel": "Cellular Adaptation, Injury and Death",
+"questionType": "MCQ",
+"stem": "Cardiac muscle enlarges in chronic hypertension by hypertrophy alone because cardiomyocytes:",
+"choices": {
+"A": "Lack contractile proteins",
+"B": "Respond only to estrogen",
+"C": "Are labile cells",
+"D": "Have very limited ability to divide"
+},
+"correctAnswer": "D",
+"correctAnswerText": "Have very limited ability to divide",
+"rationale": "Permanent cells add proteins and myofilaments instead of dividing.",
+"choiceRationales": {
+"A": "They add contractile proteins.",
+"B": "Workload, not estrogen, is the stimulus.",
+"C": "They are permanent, not labile.",
+"D": "Correct."
+},
+"questionBankCategory": "GENERATED",
+"origin": "GENERATED",
+"generationSource": "Written by Claude, patterned on this concept's samplex questions",
+"bookTitle": "Robbins & Cotran Pathologic Basis of Disease",
+"bookEdition": "10e",
+"bookChapter": "Ch. 2 Cell Injury, Cell Death, and Adaptations"
+}
+],
+"Atrophy: causes and accompanying fibrosis": [
+{
+"id": "GEN-PATHO-CA-003",
+"subject": "PATHO",
+"topic": "Cellular Adaptation, Injury and Death",
+"lectureLabel": "Cellular Adaptation, Injury and Death",
+"questionType": "MCQ",
+"stem": "A leg kept in a cast for 6 weeks becomes thinner. This is atrophy due to:",
+"choices": {
+"A": "Loss of blood supply",
+"B": "Loss of innervation",
+"C": "Loss of endocrine stimulation",
+"D": "Decreased workload"
+},
+"correctAnswer": "D",
+"correctAnswerText": "Decreased workload",
+"rationale": "Disuse atrophy follows reduced workload; cells shrink by autophagy and proteasomal breakdown.",
+"choiceRationales": {
+"A": "Blood supply is normal.",
+"B": "The nerve is intact.",
+"C": "No hormone is lost.",
+"D": "Correct."
+},
+"questionBankCategory": "GENERATED",
+"origin": "GENERATED",
+"generationSource": "Written by Claude, patterned on this concept's samplex questions",
+"bookTitle": "Robbins & Cotran Pathologic Basis of Disease",
+"bookEdition": "10e",
+"bookChapter": "Ch. 2 Cell Injury, Cell Death, and Adaptations"
+},
+{
+"id": "GEN-PATHO-CA-004",
+"subject": "PATHO",
+"topic": "Cellular Adaptation, Injury and Death",
+"lectureLabel": "Cellular Adaptation, Injury and Death",
+"questionType": "MCQ",
+"stem": "The brain of an elderly patient with long-standing atherosclerosis shows shrunken gyri. This atrophy is due to:",
+"choices": {
+"A": "Increased workload",
+"B": "Pressure from a tumor",
+"C": "Denervation",
+"D": "Diminished blood supply"
+},
+"correctAnswer": "D",
+"correctAnswerText": "Diminished blood supply",
+"rationale": "Senile atrophy reflects chronic ischemia from narrowed arteries.",
+"choiceRationales": {
+"A": "Workload is not increased.",
+"B": "No mass is described.",
+"C": "Neurons are not denervated.",
+"D": "Correct."
+},
+"questionBankCategory": "GENERATED",
+"origin": "GENERATED",
+"generationSource": "Written by Claude, patterned on this concept's samplex questions",
+"bookTitle": "Robbins & Cotran Pathologic Basis of Disease",
+"bookEdition": "10e",
+"bookChapter": "Ch. 2 Cell Injury, Cell Death, and Adaptations"
+}
+],
+"Metaplasia: Barrett esophagus, squamous metaplasia, stem cell reprogramming": [
+{
+"id": "GEN-PATHO-CA-005",
+"subject": "PATHO",
+"topic": "Cellular Adaptation, Injury and Death",
+"lectureLabel": "Cellular Adaptation, Injury and Death",
+"questionType": "MCQ",
+"stem": "In a chronic smoker, the bronchial epithelium changes from ciliated columnar to stratified squamous. This is:",
+"choices": {
+"A": "Dysplasia",
+"B": "Hyperplasia",
+"C": "Squamous metaplasia",
+"D": "Atrophy"
+},
+"correctAnswer": "C",
+"correctAnswerText": "Squamous metaplasia",
+"rationale": "Reprogrammed stem cells produce a tougher epithelium that loses mucus and cilia.",
+"choiceRationales": {
+"A": "No atypia is described.",
+"B": "Cell type changes, not just number.",
+"C": "Correct.",
+"D": "Cells are replaced, not shrunk."
+},
+"questionBankCategory": "GENERATED",
+"origin": "GENERATED",
+"generationSource": "Written by Claude, patterned on this concept's samplex questions",
+"bookTitle": "Robbins & Cotran Pathologic Basis of Disease",
+"bookEdition": "10e",
+"bookChapter": "Ch. 2 Cell Injury, Cell Death, and Adaptations"
+},
+{
+"id": "GEN-PATHO-CA-006",
+"subject": "PATHO",
+"topic": "Cellular Adaptation, Injury and Death",
+"lectureLabel": "Cellular Adaptation, Injury and Death",
+"questionType": "MCQ",
+"stem": "Metaplasia arises from:",
+"choices": {
+"A": "Transformation of mature cells into another type",
+"B": "Invasion of cells from another organ",
+"C": "Fusion of different cells",
+"D": "Reprogramming of stem or reserve cells"
+},
+"correctAnswer": "D",
+"correctAnswerText": "Reprogramming of stem or reserve cells",
+"rationale": "Mature differentiated cells do not change type; the stem cells change their program.",
+"choiceRationales": {
+"A": "Mature cells do not switch.",
+"B": "Not invasion.",
+"C": "Not a fusion process.",
+"D": "Correct."
+},
+"questionBankCategory": "GENERATED",
+"origin": "GENERATED",
+"generationSource": "Written by Claude, patterned on this concept's samplex questions",
+"bookTitle": "Robbins & Cotran Pathologic Basis of Disease",
+"bookEdition": "10e",
+"bookChapter": "Ch. 2 Cell Injury, Cell Death, and Adaptations"
+}
+],
+"Reversible vs irreversible injury: light and electron microscopic signs": [
+{
+"id": "GEN-PATHO-CA-007",
+"subject": "PATHO",
+"topic": "Cellular Adaptation, Injury and Death",
+"lectureLabel": "Cellular Adaptation, Injury and Death",
+"questionType": "MCQ",
+"stem": "Which finding shows that cell injury is still reversible?",
+"choices": {
+"A": "Karyolysis",
+"B": "Large amorphous densities in mitochondria",
+"C": "Rupture of lysosomes",
+"D": "Cellular swelling with small cytoplasmic blebs"
+},
+"correctAnswer": "D",
+"correctAnswerText": "Cellular swelling with small cytoplasmic blebs",
+"rationale": "Swelling and fatty change are reversible; nuclear loss and lysosome rupture are not.",
+"choiceRationales": {
+"A": "Nuclear dissolution means death.",
+"B": "Amorphous mitochondrial densities mean irreversible injury.",
+"C": "Lysosomal rupture means death.",
+"D": "Correct."
+},
+"questionBankCategory": "GENERATED",
+"origin": "GENERATED",
+"generationSource": "Written by Claude, patterned on this concept's samplex questions",
+"bookTitle": "Robbins & Cotran Pathologic Basis of Disease",
+"bookEdition": "10e",
+"bookChapter": "Ch. 2 Cell Injury, Cell Death, and Adaptations"
+},
+{
+"id": "GEN-PATHO-CA-008",
+"subject": "PATHO",
+"topic": "Cellular Adaptation, Injury and Death",
+"lectureLabel": "Cellular Adaptation, Injury and Death",
+"questionType": "MCQ",
+"stem": "The two events that best mark irreversible injury are:",
+"choices": {
+"A": "Glycogen loss and fatty change",
+"B": "Ribosome detachment and blebbing",
+"C": "Mitochondrial dysfunction that cannot be restored and profound membrane damage",
+"D": "Cell swelling and ER dilation"
+},
+"correctAnswer": "C",
+"correctAnswerText": "Mitochondrial dysfunction that cannot be restored and profound membrane damage",
+"rationale": "Once mitochondria fail and membranes break, the cell cannot recover.",
+"choiceRationales": {
+"A": "These are reversible changes.",
+"B": "These are reversible changes.",
+"C": "Correct.",
+"D": "These are reversible changes."
+},
+"questionBankCategory": "GENERATED",
+"origin": "GENERATED",
+"generationSource": "Written by Claude, patterned on this concept's samplex questions",
+"bookTitle": "Robbins & Cotran Pathologic Basis of Disease",
+"bookEdition": "10e",
+"bookChapter": "Ch. 2 Cell Injury, Cell Death, and Adaptations"
+}
+],
+"Causes and mechanisms of cell injury: hypoxia and ATP loss": [
+{
+"id": "GEN-PATHO-CA-009",
+"subject": "PATHO",
+"topic": "Cellular Adaptation, Injury and Death",
+"lectureLabel": "Cellular Adaptation, Injury and Death",
+"questionType": "MCQ",
+"stem": "The first biochemical effect of hypoxia in a cell is:",
+"choices": {
+"A": "DNA fragmentation",
+"B": "Reduced oxidative phosphorylation and ATP production",
+"C": "Calcium efflux from the cell",
+"D": "Lysosomal enzyme release"
+},
+"correctAnswer": "B",
+"correctAnswerText": "Reduced oxidative phosphorylation and ATP production",
+"rationale": "Falling ATP slows the sodium pump, so the cell swells.",
+"choiceRationales": {
+"A": "This comes later.",
+"B": "Correct.",
+"C": "Calcium flows in, not out.",
+"D": "This comes later."
+},
+"questionBankCategory": "GENERATED",
+"origin": "GENERATED",
+"generationSource": "Written by Claude, patterned on this concept's samplex questions",
+"bookTitle": "Robbins & Cotran Pathologic Basis of Disease",
+"bookEdition": "10e",
+"bookChapter": "Ch. 2 Cell Injury, Cell Death, and Adaptations"
+},
+{
+"id": "GEN-PATHO-CA-010",
+"subject": "PATHO",
+"topic": "Cellular Adaptation, Injury and Death",
+"lectureLabel": "Cellular Adaptation, Injury and Death",
+"questionType": "MCQ",
+"stem": "Failure of the Na+/K+ ATPase in hypoxic injury leads first to:",
+"choices": {
+"A": "Apoptosis",
+"B": "Calcification",
+"C": "Nuclear pyknosis",
+"D": "Cell swelling from water entry"
+},
+"correctAnswer": "D",
+"correctAnswerText": "Cell swelling from water entry",
+"rationale": "Sodium and water accumulate inside the cell.",
+"choiceRationales": {
+"A": "Not the first effect.",
+"B": "A late change.",
+"C": "A later sign of death.",
+"D": "Correct."
+},
+"questionBankCategory": "GENERATED",
+"origin": "GENERATED",
+"generationSource": "Written by Claude, patterned on this concept's samplex questions",
+"bookTitle": "Robbins & Cotran Pathologic Basis of Disease",
+"bookEdition": "10e",
+"bookChapter": "Ch. 2 Cell Injury, Cell Death, and Adaptations"
+}
+],
+"Coagulative necrosis: infarcts and ghost outlines": [
+{
+"id": "GEN-PATHO-CA-011",
+"subject": "PATHO",
+"topic": "Cellular Adaptation, Injury and Death",
+"lectureLabel": "Cellular Adaptation, Injury and Death",
+"questionType": "MCQ",
+"stem": "Coagulative necrosis is the typical pattern in infarcts of the:",
+"choices": {
+"A": "Lung abscess",
+"B": "Pancreas",
+"C": "Brain",
+"D": "Kidney, heart and spleen"
+},
+"correctAnswer": "D",
+"correctAnswerText": "Kidney, heart and spleen",
+"rationale": "Ischemia in solid organs denatures proteins and preserves cell outlines; the brain is the exception.",
+"choiceRationales": {
+"A": "Abscesses liquefy.",
+"B": "Pancreatitis gives fat necrosis.",
+"C": "The brain liquefies.",
+"D": "Correct."
+},
+"questionBankCategory": "GENERATED",
+"origin": "GENERATED",
+"generationSource": "Written by Claude, patterned on this concept's samplex questions",
+"bookTitle": "Robbins & Cotran Pathologic Basis of Disease",
+"bookEdition": "10e",
+"bookChapter": "Ch. 2 Cell Injury, Cell Death, and Adaptations"
+},
+{
+"id": "GEN-PATHO-CA-012",
+"subject": "PATHO",
+"topic": "Cellular Adaptation, Injury and Death",
+"lectureLabel": "Cellular Adaptation, Injury and Death",
+"questionType": "MCQ",
+"stem": "Cell outlines are preserved for days in coagulative necrosis because:",
+"choices": {
+"A": "The cells are still alive",
+"B": "Proteins and enzymes are denatured, so the cells are not digested",
+"C": "Calcium is deposited",
+"D": "Neutrophils are absent"
+},
+"correctAnswer": "B",
+"correctAnswerText": "Proteins and enzymes are denatured, so the cells are not digested",
+"rationale": "Denatured enzymes cannot break down the dead cells.",
+"choiceRationales": {
+"A": "The cells are dead.",
+"B": "Correct.",
+"C": "Calcification is not the reason.",
+"D": "Neutrophils do arrive."
+},
+"questionBankCategory": "GENERATED",
+"origin": "GENERATED",
+"generationSource": "Written by Claude, patterned on this concept's samplex questions",
+"bookTitle": "Robbins & Cotran Pathologic Basis of Disease",
+"bookEdition": "10e",
+"bookChapter": "Ch. 2 Cell Injury, Cell Death, and Adaptations"
+}
+],
+"Liquefactive necrosis and abscesses": [
+{
+"id": "GEN-PATHO-CA-013",
+"subject": "PATHO",
+"topic": "Cellular Adaptation, Injury and Death",
+"lectureLabel": "Cellular Adaptation, Injury and Death",
+"questionType": "MCQ",
+"stem": "A brain infarct becomes liquefactive because:",
+"choices": {
+"A": "Microglia lay down collagen",
+"B": "Brain tissue has much lipid and little stroma and is digested by enzymes",
+"C": "Brain proteins cannot denature",
+"D": "Neutrophils never enter the brain"
+},
+"correctAnswer": "B",
+"correctAnswerText": "Brain tissue has much lipid and little stroma and is digested by enzymes",
+"rationale": "The dead tissue becomes a fluid-filled cavity.",
+"choiceRationales": {
+"A": "Gliosis, not collagen, follows.",
+"B": "Correct.",
+"C": "Not the reason.",
+"D": "Inflammatory cells do enter."
+},
+"questionBankCategory": "GENERATED",
+"origin": "GENERATED",
+"generationSource": "Written by Claude, patterned on this concept's samplex questions",
+"bookTitle": "Robbins & Cotran Pathologic Basis of Disease",
+"bookEdition": "10e",
+"bookChapter": "Ch. 2 Cell Injury, Cell Death, and Adaptations"
+},
+{
+"id": "GEN-PATHO-CA-014",
+"subject": "PATHO",
+"topic": "Cellular Adaptation, Injury and Death",
+"lectureLabel": "Cellular Adaptation, Injury and Death",
+"questionType": "MCQ",
+"stem": "A bacterial abscess shows liquefactive necrosis mainly because:",
+"choices": {
+"A": "Proteins are denatured",
+"B": "Neutrophil enzymes digest the dead tissue",
+"C": "Fat is saponified",
+"D": "Caseous material forms"
+},
+"correctAnswer": "B",
+"correctAnswerText": "Neutrophil enzymes digest the dead tissue",
+"rationale": "Pus is liquefied tissue plus neutrophils.",
+"choiceRationales": {
+"A": "That is coagulative.",
+"B": "Correct.",
+"C": "That is fat necrosis.",
+"D": "That is caseous necrosis."
+},
+"questionBankCategory": "GENERATED",
+"origin": "GENERATED",
+"generationSource": "Written by Claude, patterned on this concept's samplex questions",
+"bookTitle": "Robbins & Cotran Pathologic Basis of Disease",
+"bookEdition": "10e",
+"bookChapter": "Ch. 2 Cell Injury, Cell Death, and Adaptations"
+}
+],
+"Caseous necrosis and tuberculosis": [
+{
+"id": "GEN-PATHO-CA-015",
+"subject": "PATHO",
+"topic": "Cellular Adaptation, Injury and Death",
+"lectureLabel": "Cellular Adaptation, Injury and Death",
+"questionType": "MCQ",
+"stem": "Caseous necrosis looks under the microscope like:",
+"choices": {
+"A": "Fat cells with chalky deposits",
+"B": "Ghost outlines of cells",
+"C": "Amorphous granular pink debris surrounded by a granuloma",
+"D": "A cavity of neutrophils"
+},
+"correctAnswer": "C",
+"correctAnswerText": "Amorphous granular pink debris surrounded by a granuloma",
+"rationale": "Tissue architecture is lost; the cheesy material sits within epithelioid cells and giant cells.",
+"choiceRationales": {
+"A": "That is fat necrosis.",
+"B": "That is coagulative.",
+"C": "Correct.",
+"D": "That is an abscess."
+},
+"questionBankCategory": "GENERATED",
+"origin": "GENERATED",
+"generationSource": "Written by Claude, patterned on this concept's samplex questions",
+"bookTitle": "Robbins & Cotran Pathologic Basis of Disease",
+"bookEdition": "10e",
+"bookChapter": "Ch. 2 Cell Injury, Cell Death, and Adaptations"
+},
+{
+"id": "GEN-PATHO-CA-016",
+"subject": "PATHO",
+"topic": "Cellular Adaptation, Injury and Death",
+"lectureLabel": "Cellular Adaptation, Injury and Death",
+"questionType": "MCQ",
+"stem": "Caseous necrosis is most typical of:",
+"choices": {
+"A": "Tuberculosis",
+"B": "Bacterial pneumonia",
+"C": "Acute pancreatitis",
+"D": "Myocardial infarction"
+},
+"correctAnswer": "A",
+"correctAnswerText": "Tuberculosis",
+"rationale": "Some fungal infections can also cause it.",
+"choiceRationales": {
+"A": "Correct.",
+"B": "Liquefactive.",
+"C": "Fat necrosis.",
+"D": "Coagulative."
+},
+"questionBankCategory": "GENERATED",
+"origin": "GENERATED",
+"generationSource": "Written by Claude, patterned on this concept's samplex questions",
+"bookTitle": "Robbins & Cotran Pathologic Basis of Disease",
+"bookEdition": "10e",
+"bookChapter": "Ch. 2 Cell Injury, Cell Death, and Adaptations"
+}
+],
+"Fat necrosis: enzymatic and traumatic": [
+{
+"id": "GEN-PATHO-CA-017",
+"subject": "PATHO",
+"topic": "Cellular Adaptation, Injury and Death",
+"lectureLabel": "Cellular Adaptation, Injury and Death",
+"questionType": "MCQ",
+"stem": "In acute pancreatitis, chalky white spots in the fat are due to:",
+"choices": {
+"A": "Coagulation of proteins",
+"B": "Iron deposition",
+"C": "Lipase release and saponification of fatty acids with calcium",
+"D": "Caseation"
+},
+"correctAnswer": "C",
+"correctAnswerText": "Lipase release and saponification of fatty acids with calcium",
+"rationale": "This enzymatic fat necrosis is visible at surgery.",
+"choiceRationales": {
+"A": "Not the mechanism.",
+"B": "Not iron.",
+"C": "Correct.",
+"D": "Not the mechanism."
+},
+"questionBankCategory": "GENERATED",
+"origin": "GENERATED",
+"generationSource": "Written by Claude, patterned on this concept's samplex questions",
+"bookTitle": "Robbins & Cotran Pathologic Basis of Disease",
+"bookEdition": "10e",
+"bookChapter": "Ch. 2 Cell Injury, Cell Death, and Adaptations"
+},
+{
+"id": "GEN-PATHO-CA-018",
+"subject": "PATHO",
+"topic": "Cellular Adaptation, Injury and Death",
+"lectureLabel": "Cellular Adaptation, Injury and Death",
+"questionType": "MCQ",
+"stem": "Fat necrosis in the breast usually follows:",
+"choices": {
+"A": "Infection with mycobacteria",
+"B": "Trauma",
+"C": "Pancreatitis",
+"D": "Ischemia from atherosclerosis"
+},
+"correctAnswer": "B",
+"correctAnswerText": "Trauma",
+"rationale": "It can form a firm mass that mimics cancer.",
+"choiceRationales": {
+"A": "Not the usual cause.",
+"B": "Correct.",
+"C": "Pancreatitis affects peripancreatic fat.",
+"D": "Not the usual cause."
+},
+"questionBankCategory": "GENERATED",
+"origin": "GENERATED",
+"generationSource": "Written by Claude, patterned on this concept's samplex questions",
+"bookTitle": "Robbins & Cotran Pathologic Basis of Disease",
+"bookEdition": "10e",
+"bookChapter": "Ch. 2 Cell Injury, Cell Death, and Adaptations"
+}
+],
+"Gangrene: dry vs wet": [
+{
+"id": "GEN-PATHO-CA-019",
+"subject": "PATHO",
+"topic": "Cellular Adaptation, Injury and Death",
+"lectureLabel": "Cellular Adaptation, Injury and Death",
+"questionType": "MCQ",
+"stem": "Wet gangrene differs from dry gangrene in that wet gangrene has:",
+"choices": {
+"A": "Caseous necrosis",
+"B": "Only coagulative necrosis",
+"C": "No loss of blood supply",
+"D": "Superimposed bacterial infection with liquefactive necrosis"
+},
+"correctAnswer": "D",
+"correctAnswerText": "Superimposed bacterial infection with liquefactive necrosis",
+"rationale": "Dry gangrene is mainly coagulative necrosis from ischemia.",
+"choiceRationales": {
+"A": "Not typical.",
+"B": "That is dry gangrene.",
+"C": "Both start with ischemia.",
+"D": "Correct."
+},
+"questionBankCategory": "GENERATED",
+"origin": "GENERATED",
+"generationSource": "Written by Claude, patterned on this concept's samplex questions",
+"bookTitle": "Robbins & Cotran Pathologic Basis of Disease",
+"bookEdition": "10e",
+"bookChapter": "Ch. 2 Cell Injury, Cell Death, and Adaptations"
+},
+{
+"id": "GEN-PATHO-CA-020",
+"subject": "PATHO",
+"topic": "Cellular Adaptation, Injury and Death",
+"lectureLabel": "Cellular Adaptation, Injury and Death",
+"questionType": "MCQ",
+"stem": "Gangrene of a diabetic foot begins with:",
+"choices": {
+"A": "Autoimmune attack",
+"B": "Ischemia from vascular disease",
+"C": "Viral infection",
+"D": "Fat necrosis"
+},
+"correctAnswer": "B",
+"correctAnswerText": "Ischemia from vascular disease",
+"rationale": "Coagulative necrosis comes first; infection may add liquefaction.",
+"choiceRationales": {
+"A": "Not the mechanism.",
+"B": "Correct.",
+"C": "Not the start.",
+"D": "Not the mechanism."
+},
+"questionBankCategory": "GENERATED",
+"origin": "GENERATED",
+"generationSource": "Written by Claude, patterned on this concept's samplex questions",
+"bookTitle": "Robbins & Cotran Pathologic Basis of Disease",
+"bookEdition": "10e",
+"bookChapter": "Ch. 2 Cell Injury, Cell Death, and Adaptations"
+}
+],
+"Apoptosis vs necrosis and necroptosis": [
+{
+"id": "GEN-PATHO-CA-021",
+"subject": "PATHO",
+"topic": "Cellular Adaptation, Injury and Death",
+"lectureLabel": "Cellular Adaptation, Injury and Death",
+"questionType": "MCQ",
+"stem": "A key feature that distinguishes apoptosis from necrosis is:",
+"choices": {
+"A": "Apoptosis ruptures the plasma membrane",
+"B": "Apoptosis causes cell swelling",
+"C": "Apoptosis always follows ischemia",
+"D": "Apoptosis has no inflammatory reaction"
+},
+"correctAnswer": "D",
+"correctAnswerText": "Apoptosis has no inflammatory reaction",
+"rationale": "Apoptotic bodies are eaten quickly before their contents leak.",
+"choiceRationales": {
+"A": "The membrane stays intact.",
+"B": "Apoptotic cells shrink.",
+"C": "It is often physiologic.",
+"D": "Correct."
+},
+"questionBankCategory": "GENERATED",
+"origin": "GENERATED",
+"generationSource": "Written by Claude, patterned on this concept's samplex questions",
+"bookTitle": "Robbins & Cotran Pathologic Basis of Disease",
+"bookEdition": "10e",
+"bookChapter": "Ch. 2 Cell Injury, Cell Death, and Adaptations"
+},
+{
+"id": "GEN-PATHO-CA-022",
+"subject": "PATHO",
+"topic": "Cellular Adaptation, Injury and Death",
+"lectureLabel": "Cellular Adaptation, Injury and Death",
+"questionType": "MCQ",
+"stem": "BCL-2 protects cells from apoptosis by:",
+"choices": {
+"A": "Preventing mitochondrial release of cytochrome c",
+"B": "Activating caspases",
+"C": "Binding Fas ligand",
+"D": "Cleaving DNA"
+},
+"correctAnswer": "A",
+"correctAnswerText": "Preventing mitochondrial release of cytochrome c",
+"rationale": "BAX and BAK promote cytochrome c release; BCL-2 blocks them.",
+"choiceRationales": {
+"A": "Correct.",
+"B": "It inhibits caspase activation.",
+"C": "Not its role.",
+"D": "Not its role."
+},
+"questionBankCategory": "GENERATED",
+"origin": "GENERATED",
+"generationSource": "Written by Claude, patterned on this concept's samplex questions",
+"bookTitle": "Robbins & Cotran Pathologic Basis of Disease",
+"bookEdition": "10e",
+"bookChapter": "Ch. 2 Cell Injury, Cell Death, and Adaptations"
+},
+{
+"id": "GEN-PATHO-CA-023",
+"subject": "PATHO",
+"topic": "Cellular Adaptation, Injury and Death",
+"lectureLabel": "Cellular Adaptation, Injury and Death",
+"questionType": "MCQ",
+"stem": "Necroptosis differs from apoptosis because it:",
+"choices": {
+"A": "Never occurs in disease",
+"B": "Produces apoptotic bodies",
+"C": "Depends on caspase-8 activity",
+"D": "Is programmed but ends with membrane rupture and inflammation"
+},
+"correctAnswer": "D",
+"correctAnswerText": "Is programmed but ends with membrane rupture and inflammation",
+"rationale": "It uses RIPK1 and RIPK3 and is caspase-independent.",
+"choiceRationales": {
+"A": "It occurs in several diseases.",
+"B": "No apoptotic bodies.",
+"C": "It occurs when caspase-8 is not active.",
+"D": "Correct."
+},
+"questionBankCategory": "GENERATED",
+"origin": "GENERATED",
+"generationSource": "Written by Claude, patterned on this concept's samplex questions",
+"bookTitle": "Robbins & Cotran Pathologic Basis of Disease",
+"bookEdition": "10e",
+"bookChapter": "Ch. 2 Cell Injury, Cell Death, and Adaptations"
+}
+],
+"Intracellular accumulations: fatty change, lipofuscin and other pigments": [
+{
+"id": "GEN-PATHO-CA-024",
+"subject": "PATHO",
+"topic": "Cellular Adaptation, Injury and Death",
+"lectureLabel": "Cellular Adaptation, Injury and Death",
+"questionType": "MCQ",
+"stem": "Fatty change of the liver in a heavy drinker is:",
+"choices": {
+"A": "A form of apoptosis",
+"B": "Reversible if drinking stops",
+"C": "A type of calcification",
+"D": "Always permanent"
+},
+"correctAnswer": "B",
+"correctAnswerText": "Reversible if drinking stops",
+"rationale": "Triglycerides build up in hepatocytes but can clear.",
+"choiceRationales": {
+"A": "Not cell death.",
+"B": "Correct.",
+"C": "Not calcification.",
+"D": "It can reverse."
+},
+"questionBankCategory": "GENERATED",
+"origin": "GENERATED",
+"generationSource": "Written by Claude, patterned on this concept's samplex questions",
+"bookTitle": "Robbins & Cotran Pathologic Basis of Disease",
+"bookEdition": "10e",
+"bookChapter": "Ch. 2 Cell Injury, Cell Death, and Adaptations"
+},
+{
+"id": "GEN-PATHO-CA-025",
+"subject": "PATHO",
+"topic": "Cellular Adaptation, Injury and Death",
+"lectureLabel": "Cellular Adaptation, Injury and Death",
+"questionType": "MCQ",
+"stem": "Lipofuscin is best described as:",
+"choices": {
+"A": "Iron from broken-down hemoglobin",
+"B": "An exogenous pigment from smoke",
+"C": "Bile pigment",
+"D": "A wear-and-tear pigment from lipid peroxidation, seen in aging heart and liver"
+},
+"correctAnswer": "D",
+"correctAnswerText": "A wear-and-tear pigment from lipid peroxidation, seen in aging heart and liver",
+"rationale": "It is golden-brown and harmless, but marks free-radical injury.",
+"choiceRationales": {
+"A": "That is hemosiderin.",
+"B": "That is carbon.",
+"C": "That is bilirubin.",
+"D": "Correct."
+},
+"questionBankCategory": "GENERATED",
+"origin": "GENERATED",
+"generationSource": "Written by Claude, patterned on this concept's samplex questions",
+"bookTitle": "Robbins & Cotran Pathologic Basis of Disease",
+"bookEdition": "10e",
+"bookChapter": "Ch. 2 Cell Injury, Cell Death, and Adaptations"
+},
+{
+"id": "GEN-PATHO-CA-026",
+"subject": "PATHO",
+"topic": "Cellular Adaptation, Injury and Death",
+"lectureLabel": "Cellular Adaptation, Injury and Death",
+"questionType": "MCQ",
+"stem": "Heart failure cells in the lungs contain:",
+"choices": {
+"A": "Lipofuscin",
+"B": "Carbon",
+"C": "Hemosiderin",
+"D": "Melanin"
+},
+"correctAnswer": "C",
+"correctAnswerText": "Hemosiderin",
+"rationale": "Macrophages engulf red cells leaking from congested capillaries.",
+"choiceRationales": {
+"A": "Not lipofuscin.",
+"B": "Not carbon.",
+"C": "Correct.",
+"D": "Not melanin."
+},
+"questionBankCategory": "GENERATED",
+"origin": "GENERATED",
+"generationSource": "Written by Claude, patterned on this concept's samplex questions",
+"bookTitle": "Robbins & Cotran Pathologic Basis of Disease",
+"bookEdition": "10e",
+"bookChapter": "Ch. 2 Cell Injury, Cell Death, and Adaptations"
+}
+],
+"Pathologic calcification: dystrophic vs metastatic": [
+{
+"id": "GEN-PATHO-CA-027",
+"subject": "PATHO",
+"topic": "Cellular Adaptation, Injury and Death",
+"lectureLabel": "Cellular Adaptation, Injury and Death",
+"questionType": "MCQ",
+"stem": "Dystrophic calcification occurs:",
+"choices": {
+"A": "In dead or dying tissue with normal serum calcium",
+"B": "Only in the kidney",
+"C": "Only in healthy tissue",
+"D": "Only when serum calcium is high"
+},
+"correctAnswer": "A",
+"correctAnswerText": "In dead or dying tissue with normal serum calcium",
+"rationale": "Examples include atheromas, damaged valves and caseous foci.",
+"choiceRationales": {
+"A": "Correct.",
+"B": "Occurs in many sites.",
+"C": "Requires injured tissue.",
+"D": "That is metastatic."
+},
+"questionBankCategory": "GENERATED",
+"origin": "GENERATED",
+"generationSource": "Written by Claude, patterned on this concept's samplex questions",
+"bookTitle": "Robbins & Cotran Pathologic Basis of Disease",
+"bookEdition": "10e",
+"bookChapter": "Ch. 2 Cell Injury, Cell Death, and Adaptations"
+},
+{
+"id": "GEN-PATHO-CA-028",
+"subject": "PATHO",
+"topic": "Cellular Adaptation, Injury and Death",
+"lectureLabel": "Cellular Adaptation, Injury and Death",
+"questionType": "MCQ",
+"stem": "Metastatic calcification is expected in a patient with:",
+"choices": {
+"A": "An old tuberculous lesion",
+"B": "A psammomatous ovarian tumor",
+"C": "Hyperparathyroidism",
+"D": "Calcific aortic stenosis"
+},
+"correctAnswer": "C",
+"correctAnswerText": "Hyperparathyroidism",
+"rationale": "High serum calcium deposits calcium in normal tissues such as lung and kidney.",
+"choiceRationales": {
+"A": "Dystrophic.",
+"B": "Dystrophic.",
+"C": "Correct.",
+"D": "Dystrophic."
+},
+"questionBankCategory": "GENERATED",
+"origin": "GENERATED",
+"generationSource": "Written by Claude, patterned on this concept's samplex questions",
+"bookTitle": "Robbins & Cotran Pathologic Basis of Disease",
+"bookEdition": "10e",
+"bookChapter": "Ch. 2 Cell Injury, Cell Death, and Adaptations"
+}
+],
+"Subcellular responses: SER induction and organelle changes": [
+{
+"id": "GEN-PATHO-CA-029",
+"subject": "PATHO",
+"topic": "Cellular Adaptation, Injury and Death",
+"lectureLabel": "Cellular Adaptation, Injury and Death",
+"questionType": "MCQ",
+"stem": "Long-term phenobarbital use enlarges hepatocytes because of:",
+"choices": {
+"A": "Mitochondrial swelling",
+"B": "Hypertrophy of smooth endoplasmic reticulum",
+"C": "Lysosomal rupture",
+"D": "Fatty change"
+},
+"correctAnswer": "B",
+"correctAnswerText": "Hypertrophy of smooth endoplasmic reticulum",
+"rationale": "More SER means more cytochrome P450 for drug metabolism.",
+"choiceRationales": {
+"A": "Not the change.",
+"B": "Correct.",
+"C": "Not the change.",
+"D": "Not the change."
+},
+"questionBankCategory": "GENERATED",
+"origin": "GENERATED",
+"generationSource": "Written by Claude, patterned on this concept's samplex questions",
+"bookTitle": "Robbins & Cotran Pathologic Basis of Disease",
+"bookEdition": "10e",
+"bookChapter": "Ch. 2 Cell Injury, Cell Death, and Adaptations"
+},
+{
+"id": "GEN-PATHO-CA-030",
+"subject": "PATHO",
+"topic": "Cellular Adaptation, Injury and Death",
+"lectureLabel": "Cellular Adaptation, Injury and Death",
+"questionType": "MCQ",
+"stem": "Autophagy in starving cells helps them survive by:",
+"choices": {
+"A": "Activating inflammation",
+"B": "Digesting their own organelles to recycle nutrients",
+"C": "Releasing cytochrome c",
+"D": "Increasing cell division"
+},
+"correctAnswer": "B",
+"correctAnswerText": "Digesting their own organelles to recycle nutrients",
+"rationale": "It is a key process in atrophy.",
+"choiceRationales": {
+"A": "Not its role.",
+"B": "Correct.",
+"C": "That triggers apoptosis.",
+"D": "Not its role."
+},
+"questionBankCategory": "GENERATED",
+"origin": "GENERATED",
+"generationSource": "Written by Claude, patterned on this concept's samplex questions",
+"bookTitle": "Robbins & Cotran Pathologic Basis of Disease",
+"bookEdition": "10e",
+"bookChapter": "Ch. 2 Cell Injury, Cell Death, and Adaptations"
+}
+]
+},
+"Inflammation & Repair": {
+"What inflammation is: steps, outcomes, acute vs chronic": [
+{
+"id": "GEN-PATHO-INF-001",
+"subject": "PATHO",
+"topic": "Inflammation & Repair",
+"lectureLabel": "Inflammation & Repair",
+"questionType": "MCQ",
+"stem": "The usual sequence of an inflammatory response is:",
+"choices": {
+"A": "Recruitment, repair, recognition, removal, regulation",
+"B": "Recognition, recruitment, removal, regulation, repair",
+"C": "Repair, recognition, removal, recruitment, regulation",
+"D": "Removal, recognition, recruitment, repair, regulation"
+},
+"correctAnswer": "B",
+"correctAnswerText": "Recognition, recruitment, removal, regulation, repair",
+"rationale": "The five Rs of inflammation run in this order.",
+"choiceRationales": {
+"A": "Recognition comes first.",
+"B": "Correct.",
+"C": "Repair comes last.",
+"D": "Recognition comes first."
+},
+"questionBankCategory": "GENERATED",
+"origin": "GENERATED",
+"generationSource": "Written by Claude, patterned on this concept's samplex questions",
+"bookTitle": "Robbins & Cotran Pathologic Basis of Disease",
+"bookEdition": "10e",
+"bookChapter": "Ch. 3 Inflammation and Repair"
+},
+{
+"id": "GEN-PATHO-INF-002",
+"subject": "PATHO",
+"topic": "Inflammation & Repair",
+"lectureLabel": "Inflammation & Repair",
+"questionType": "MCQ",
+"stem": "Chronic inflammation differs from acute inflammation mainly by:",
+"choices": {
+"A": "Neutrophils and edema",
+"B": "No fibrosis",
+"C": "Sudden onset and short duration",
+"D": "Lymphocytes and macrophages with simultaneous tissue destruction and repair"
+},
+"correctAnswer": "D",
+"correctAnswerText": "Lymphocytes and macrophages with simultaneous tissue destruction and repair",
+"rationale": "Fibrosis and new vessels are common in chronic inflammation.",
+"choiceRationales": {
+"A": "That is acute.",
+"B": "Fibrosis is typical of chronic inflammation.",
+"C": "That is acute.",
+"D": "Correct."
+},
+"questionBankCategory": "GENERATED",
+"origin": "GENERATED",
+"generationSource": "Written by Claude, patterned on this concept's samplex questions",
+"bookTitle": "Robbins & Cotran Pathologic Basis of Disease",
+"bookEdition": "10e",
+"bookChapter": "Ch. 3 Inflammation and Repair"
+}
+],
+"Vascular changes: vasodilation, permeability, exudate vs transudate": [
+{
+"id": "GEN-PATHO-INF-003",
+"subject": "PATHO",
+"topic": "Inflammation & Repair",
+"lectureLabel": "Inflammation & Repair",
+"questionType": "MCQ",
+"stem": "A blister from a mild burn contains fluid that is:",
+"choices": {
+"A": "Pure blood",
+"B": "A transudate-like serous fluid, low in cells",
+"C": "A fibrinous exudate",
+"D": "A purulent exudate"
+},
+"correctAnswer": "B",
+"correctAnswerText": "A transudate-like serous fluid, low in cells",
+"rationale": "Mild injury causes serous inflammation with few cells.",
+"choiceRationales": {
+"A": "Not hemorrhage.",
+"B": "Correct.",
+"C": "Fibrin needs larger leaks.",
+"D": "Pus needs neutrophils."
+},
+"questionBankCategory": "GENERATED",
+"origin": "GENERATED",
+"generationSource": "Written by Claude, patterned on this concept's samplex questions",
+"bookTitle": "Robbins & Cotran Pathologic Basis of Disease",
+"bookEdition": "10e",
+"bookChapter": "Ch. 3 Inflammation and Repair"
+},
+{
+"id": "GEN-PATHO-INF-004",
+"subject": "PATHO",
+"topic": "Inflammation & Repair",
+"lectureLabel": "Inflammation & Repair",
+"questionType": "MCQ",
+"stem": "The most common mechanism of increased vascular permeability in acute inflammation is:",
+"choices": {
+"A": "Endothelial cell contraction in postcapillary venules",
+"B": "New vessel formation",
+"C": "Direct endothelial injury",
+"D": "Leukocyte-mediated injury"
+},
+"correctAnswer": "A",
+"correctAnswerText": "Endothelial cell contraction in postcapillary venules",
+"rationale": "Histamine and similar mediators cause a rapid, short-lived leak.",
+"choiceRationales": {
+"A": "Correct.",
+"B": "Leaky new vessels are seen in repair.",
+"C": "This occurs in severe injury like burns.",
+"D": "Occurs later."
+},
+"questionBankCategory": "GENERATED",
+"origin": "GENERATED",
+"generationSource": "Written by Claude, patterned on this concept's samplex questions",
+"bookTitle": "Robbins & Cotran Pathologic Basis of Disease",
+"bookEdition": "10e",
+"bookChapter": "Ch. 3 Inflammation and Repair"
+}
+],
+"Leukocyte recruitment: margination, rolling, adhesion, transmigration, chemotaxis": [
+{
+"id": "GEN-PATHO-INF-005",
+"subject": "PATHO",
+"topic": "Inflammation & Repair",
+"lectureLabel": "Inflammation & Repair",
+"questionType": "MCQ",
+"stem": "Rolling of leukocytes along the endothelium is mediated mainly by:",
+"choices": {
+"A": "PECAM-1",
+"B": "Chemokine receptors only",
+"C": "Integrins",
+"D": "Selectins"
+},
+"correctAnswer": "D",
+"correctAnswerText": "Selectins",
+"rationale": "Selectins bind sialyl-Lewis X loosely; integrins then cause firm adhesion.",
+"choiceRationales": {
+"A": "PECAM-1 helps transmigration.",
+"B": "Chemokines activate integrins.",
+"C": "Integrins cause firm adhesion.",
+"D": "Correct."
+},
+"questionBankCategory": "GENERATED",
+"origin": "GENERATED",
+"generationSource": "Written by Claude, patterned on this concept's samplex questions",
+"bookTitle": "Robbins & Cotran Pathologic Basis of Disease",
+"bookEdition": "10e",
+"bookChapter": "Ch. 3 Inflammation and Repair"
+},
+{
+"id": "GEN-PATHO-INF-006",
+"subject": "PATHO",
+"topic": "Inflammation & Repair",
+"lectureLabel": "Inflammation & Repair",
+"questionType": "MCQ",
+"stem": "Firm adhesion of neutrophils to endothelium depends on:",
+"choices": {
+"A": "Integrins binding ICAM-1",
+"B": "Complement C3b",
+"C": "Selectins binding sialyl-Lewis X",
+"D": "Fc receptors"
+},
+"correctAnswer": "A",
+"correctAnswerText": "Integrins binding ICAM-1",
+"rationale": "Chemokines switch integrins to a high-affinity state.",
+"choiceRationales": {
+"A": "Correct.",
+"B": "An opsonin.",
+"C": "That is rolling.",
+"D": "Not adhesion."
+},
+"questionBankCategory": "GENERATED",
+"origin": "GENERATED",
+"generationSource": "Written by Claude, patterned on this concept's samplex questions",
+"bookTitle": "Robbins & Cotran Pathologic Basis of Disease",
+"bookEdition": "10e",
+"bookChapter": "Ch. 3 Inflammation and Repair"
+},
+{
+"id": "GEN-PATHO-INF-007",
+"subject": "PATHO",
+"topic": "Inflammation & Repair",
+"lectureLabel": "Inflammation & Repair",
+"questionType": "MCQ",
+"stem": "Leukocytes cross the vessel wall mainly at intercellular junctions using:",
+"choices": {
+"A": "Fibronectin",
+"B": "Sialyl-Lewis X",
+"C": "PECAM-1 (CD31)",
+"D": "E-selectin"
+},
+"correctAnswer": "C",
+"correctAnswerText": "PECAM-1 (CD31)",
+"rationale": "Diapedesis occurs mainly in postcapillary venules.",
+"choiceRationales": {
+"A": "Matrix protein.",
+"B": "Rolling ligand.",
+"C": "Correct.",
+"D": "Rolling."
+},
+"questionBankCategory": "GENERATED",
+"origin": "GENERATED",
+"generationSource": "Written by Claude, patterned on this concept's samplex questions",
+"bookTitle": "Robbins & Cotran Pathologic Basis of Disease",
+"bookEdition": "10e",
+"bookChapter": "Ch. 3 Inflammation and Repair"
+}
+],
+"Phagocytosis and microbial killing": [
+{
+"id": "GEN-PATHO-INF-008",
+"subject": "PATHO",
+"topic": "Inflammation & Repair",
+"lectureLabel": "Inflammation & Repair",
+"questionType": "MCQ",
+"stem": "The most efficient bactericidal system in neutrophils is:",
+"choices": {
+"A": "Major basic protein",
+"B": "Lysozyme alone",
+"C": "The H2O2-myeloperoxidase-halide system producing hypochlorite",
+"D": "Nitric oxide alone"
+},
+"correctAnswer": "C",
+"correctAnswerText": "The H2O2-myeloperoxidase-halide system producing hypochlorite",
+"rationale": "Myeloperoxidase converts H2O2 and chloride to HOCl.",
+"choiceRationales": {
+"A": "Eosinophil protein for parasites.",
+"B": "Weaker.",
+"C": "Correct.",
+"D": "Important but less efficient in neutrophils."
+},
+"questionBankCategory": "GENERATED",
+"origin": "GENERATED",
+"generationSource": "Written by Claude, patterned on this concept's samplex questions",
+"bookTitle": "Robbins & Cotran Pathologic Basis of Disease",
+"bookEdition": "10e",
+"bookChapter": "Ch. 3 Inflammation and Repair"
+},
+{
+"id": "GEN-PATHO-INF-009",
+"subject": "PATHO",
+"topic": "Inflammation & Repair",
+"lectureLabel": "Inflammation & Repair",
+"questionType": "MCQ",
+"stem": "Chronic granulomatous disease results from a defect in:",
+"choices": {
+"A": "Integrins",
+"B": "Lysosome fusion",
+"C": "NADPH oxidase",
+"D": "Myeloperoxidase"
+},
+"correctAnswer": "C",
+"correctAnswerText": "NADPH oxidase",
+"rationale": "Without the respiratory burst, catalase-positive organisms survive.",
+"choiceRationales": {
+"A": "Leukocyte adhesion deficiency.",
+"B": "Chediak-Higashi.",
+"C": "Correct.",
+"D": "Milder disease."
+},
+"questionBankCategory": "GENERATED",
+"origin": "GENERATED",
+"generationSource": "Written by Claude, patterned on this concept's samplex questions",
+"bookTitle": "Robbins & Cotran Pathologic Basis of Disease",
+"bookEdition": "10e",
+"bookChapter": "Ch. 3 Inflammation and Repair"
+}
+],
+"Recognizing microbes: toll-like receptors, inflammasome, CD14": [
+{
+"id": "GEN-PATHO-INF-010",
+"subject": "PATHO",
+"topic": "Inflammation & Repair",
+"lectureLabel": "Inflammation & Repair",
+"questionType": "MCQ",
+"stem": "Toll-like receptors on dendritic cells and macrophages recognize:",
+"choices": {
+"A": "Only self proteins",
+"B": "Pathogen-associated molecular patterns such as LPS",
+"C": "MHC molecules",
+"D": "Antibody-antigen complexes only"
+},
+"correctAnswer": "B",
+"correctAnswerText": "Pathogen-associated molecular patterns such as LPS",
+"rationale": "TLR4 with CD14 recognizes LPS.",
+"choiceRationales": {
+"A": "They detect microbes and damage signals.",
+"B": "Correct.",
+"C": "Not their role.",
+"D": "That is Fc receptors."
+},
+"questionBankCategory": "GENERATED",
+"origin": "GENERATED",
+"generationSource": "Written by Claude, patterned on this concept's samplex questions",
+"bookTitle": "Robbins & Cotran Pathologic Basis of Disease",
+"bookEdition": "10e",
+"bookChapter": "Ch. 3 Inflammation and Repair"
+},
+{
+"id": "GEN-PATHO-INF-011",
+"subject": "PATHO",
+"topic": "Inflammation & Repair",
+"lectureLabel": "Inflammation & Repair",
+"questionType": "MCQ",
+"stem": "The inflammasome responds to uric acid crystals by activating:",
+"choices": {
+"A": "Histamine release",
+"B": "Caspase-1, which produces active IL-1",
+"C": "Interferon-gamma",
+"D": "Complement C3"
+},
+"correctAnswer": "B",
+"correctAnswerText": "Caspase-1, which produces active IL-1",
+"rationale": "This explains acute inflammation in gout.",
+"choiceRationales": {
+"A": "Not the inflammasome.",
+"B": "Correct.",
+"C": "Not the inflammasome.",
+"D": "Not the inflammasome."
+},
+"questionBankCategory": "GENERATED",
+"origin": "GENERATED",
+"generationSource": "Written by Claude, patterned on this concept's samplex questions",
+"bookTitle": "Robbins & Cotran Pathologic Basis of Disease",
+"bookEdition": "10e",
+"bookChapter": "Ch. 3 Inflammation and Repair"
+}
+],
+"Chemical mediators: histamine and arachidonic acid metabolites": [
+{
+"id": "GEN-PATHO-INF-012",
+"subject": "PATHO",
+"topic": "Inflammation & Repair",
+"lectureLabel": "Inflammation & Repair",
+"questionType": "MCQ",
+"stem": "Histamine causes which early change in acute inflammation?",
+"choices": {
+"A": "Fever",
+"B": "Fibrosis",
+"C": "Chemotaxis of neutrophils",
+"D": "Arteriolar dilation and increased venular permeability"
+},
+"correctAnswer": "D",
+"correctAnswerText": "Arteriolar dilation and increased venular permeability",
+"rationale": "It is released from mast cells within seconds.",
+"choiceRationales": {
+"A": "IL-1 and TNF cause fever.",
+"B": "Not its role.",
+"C": "Not a main chemoattractant.",
+"D": "Correct."
+},
+"questionBankCategory": "GENERATED",
+"origin": "GENERATED",
+"generationSource": "Written by Claude, patterned on this concept's samplex questions",
+"bookTitle": "Robbins & Cotran Pathologic Basis of Disease",
+"bookEdition": "10e",
+"bookChapter": "Ch. 3 Inflammation and Repair"
+},
+{
+"id": "GEN-PATHO-INF-013",
+"subject": "PATHO",
+"topic": "Inflammation & Repair",
+"lectureLabel": "Inflammation & Repair",
+"questionType": "MCQ",
+"stem": "Leukotrienes C4, D4 and E4 mainly cause:",
+"choices": {
+"A": "Neutrophil chemotaxis",
+"B": "Vasodilation and fever",
+"C": "Bronchospasm and increased vascular permeability",
+"D": "Platelet aggregation"
+},
+"correctAnswer": "C",
+"correctAnswerText": "Bronchospasm and increased vascular permeability",
+"rationale": "LTB4 is the chemotactic leukotriene.",
+"choiceRationales": {
+"A": "That is LTB4.",
+"B": "Prostaglandins cause these.",
+"C": "Correct.",
+"D": "That is thromboxane."
+},
+"questionBankCategory": "GENERATED",
+"origin": "GENERATED",
+"generationSource": "Written by Claude, patterned on this concept's samplex questions",
+"bookTitle": "Robbins & Cotran Pathologic Basis of Disease",
+"bookEdition": "10e",
+"bookChapter": "Ch. 3 Inflammation and Repair"
+},
+{
+"id": "GEN-PATHO-INF-014",
+"subject": "PATHO",
+"topic": "Inflammation & Repair",
+"lectureLabel": "Inflammation & Repair",
+"questionType": "MCQ",
+"stem": "Aspirin reduces inflammation mainly by inhibiting:",
+"choices": {
+"A": "Histamine release",
+"B": "Lipoxygenase",
+"C": "Cyclooxygenase, lowering prostaglandin production",
+"D": "Phospholipase A2"
+},
+"correctAnswer": "C",
+"correctAnswerText": "Cyclooxygenase, lowering prostaglandin production",
+"rationale": "Less prostaglandin means less vasodilation, pain and fever.",
+"choiceRationales": {
+"A": "Not its action.",
+"B": "Not affected by aspirin.",
+"C": "Correct.",
+"D": "Steroids act there."
+},
+"questionBankCategory": "GENERATED",
+"origin": "GENERATED",
+"generationSource": "Written by Claude, patterned on this concept's samplex questions",
+"bookTitle": "Robbins & Cotran Pathologic Basis of Disease",
+"bookEdition": "10e",
+"bookChapter": "Ch. 3 Inflammation and Repair"
+}
+],
+"Complement system: pathways, opsonins, MAC": [
+{
+"id": "GEN-PATHO-INF-015",
+"subject": "PATHO",
+"topic": "Inflammation & Repair",
+"lectureLabel": "Inflammation & Repair",
+"questionType": "MCQ",
+"stem": "The main opsonin of the complement system is:",
+"choices": {
+"A": "C3b",
+"B": "C5a",
+"C": "C5b-9",
+"D": "C3a"
+},
+"correctAnswer": "A",
+"correctAnswerText": "C3b",
+"rationale": "It coats microbes for phagocytosis.",
+"choiceRationales": {
+"A": "Correct.",
+"B": "Chemotaxis.",
+"C": "Membrane attack complex.",
+"D": "Anaphylatoxin."
+},
+"questionBankCategory": "GENERATED",
+"origin": "GENERATED",
+"generationSource": "Written by Claude, patterned on this concept's samplex questions",
+"bookTitle": "Robbins & Cotran Pathologic Basis of Disease",
+"bookEdition": "10e",
+"bookChapter": "Ch. 3 Inflammation and Repair"
+},
+{
+"id": "GEN-PATHO-INF-016",
+"subject": "PATHO",
+"topic": "Inflammation & Repair",
+"lectureLabel": "Inflammation & Repair",
+"questionType": "MCQ",
+"stem": "The classical complement pathway starts when:",
+"choices": {
+"A": "C3 is hydrolysed on microbial surfaces",
+"B": "C5a binds neutrophils",
+"C": "C1 binds antibody attached to antigen",
+"D": "Mannose-binding lectin binds sugars"
+},
+"correctAnswer": "C",
+"correctAnswerText": "C1 binds antibody attached to antigen",
+"rationale": "The alternative and lectin pathways do not need antibody.",
+"choiceRationales": {
+"A": "Alternative pathway.",
+"B": "Not initiation.",
+"C": "Correct.",
+"D": "Lectin pathway."
+},
+"questionBankCategory": "GENERATED",
+"origin": "GENERATED",
+"generationSource": "Written by Claude, patterned on this concept's samplex questions",
+"bookTitle": "Robbins & Cotran Pathologic Basis of Disease",
+"bookEdition": "10e",
+"bookChapter": "Ch. 3 Inflammation and Repair"
+}
+],
+"Cytokines and systemic effects: TNF, IL-1, IL-17, acute phase, sepsis": [
+{
+"id": "GEN-PATHO-INF-017",
+"subject": "PATHO",
+"topic": "Inflammation & Repair",
+"lectureLabel": "Inflammation & Repair",
+"questionType": "MCQ",
+"stem": "Fever in acute inflammation is caused mainly by:",
+"choices": {
+"A": "Complement C3b",
+"B": "Bradykinin",
+"C": "Histamine",
+"D": "IL-1 and TNF raising hypothalamic prostaglandin E2"
+},
+"correctAnswer": "D",
+"correctAnswerText": "IL-1 and TNF raising hypothalamic prostaglandin E2",
+"rationale": "NSAIDs lower fever by blocking prostaglandin synthesis.",
+"choiceRationales": {
+"A": "An opsonin.",
+"B": "Causes pain.",
+"C": "Not systemic.",
+"D": "Correct."
+},
+"questionBankCategory": "GENERATED",
+"origin": "GENERATED",
+"generationSource": "Written by Claude, patterned on this concept's samplex questions",
+"bookTitle": "Robbins & Cotran Pathologic Basis of Disease",
+"bookEdition": "10e",
+"bookChapter": "Ch. 3 Inflammation and Repair"
+},
+{
+"id": "GEN-PATHO-INF-018",
+"subject": "PATHO",
+"topic": "Inflammation & Repair",
+"lectureLabel": "Inflammation & Repair",
+"questionType": "MCQ",
+"stem": "Anemia of chronic inflammation is caused by:",
+"choices": {
+"A": "Vitamin B12 deficiency",
+"B": "Hemolysis",
+"C": "Hepcidin, which traps iron in stores",
+"D": "Bone marrow fibrosis"
+},
+"correctAnswer": "C",
+"correctAnswerText": "Hepcidin, which traps iron in stores",
+"rationale": "IL-6 stimulates hepcidin production in the liver.",
+"choiceRationales": {
+"A": "Not the mechanism.",
+"B": "Not the mechanism.",
+"C": "Correct.",
+"D": "Not the mechanism."
+},
+"questionBankCategory": "GENERATED",
+"origin": "GENERATED",
+"generationSource": "Written by Claude, patterned on this concept's samplex questions",
+"bookTitle": "Robbins & Cotran Pathologic Basis of Disease",
+"bookEdition": "10e",
+"bookChapter": "Ch. 3 Inflammation and Repair"
+}
+],
+"Morphologic patterns: serous, fibrinous, purulent, ulcer": [
+{
+"id": "GEN-PATHO-INF-019",
+"subject": "PATHO",
+"topic": "Inflammation & Repair",
+"lectureLabel": "Inflammation & Repair",
+"questionType": "MCQ",
+"stem": "Bread-and-butter pericarditis is an example of:",
+"choices": {
+"A": "Serous inflammation",
+"B": "Purulent inflammation",
+"C": "Fibrinous inflammation",
+"D": "Granulomatous inflammation"
+},
+"correctAnswer": "C",
+"correctAnswerText": "Fibrinous inflammation",
+"rationale": "Large leaks let fibrinogen escape and form fibrin on serosal surfaces.",
+"choiceRationales": {
+"A": "Thin fluid only.",
+"B": "Needs pus.",
+"C": "Correct.",
+"D": "Needs granulomas."
+},
+"questionBankCategory": "GENERATED",
+"origin": "GENERATED",
+"generationSource": "Written by Claude, patterned on this concept's samplex questions",
+"bookTitle": "Robbins & Cotran Pathologic Basis of Disease",
+"bookEdition": "10e",
+"bookChapter": "Ch. 3 Inflammation and Repair"
+},
+{
+"id": "GEN-PATHO-INF-020",
+"subject": "PATHO",
+"topic": "Inflammation & Repair",
+"lectureLabel": "Inflammation & Repair",
+"questionType": "MCQ",
+"stem": "An ulcer is defined as:",
+"choices": {
+"A": "Fluid within a body cavity",
+"B": "A local loss of the surface epithelium with inflamed, necrotic tissue beneath",
+"C": "A collection of pus within tissue",
+"D": "A fibrous scar"
+},
+"correctAnswer": "B",
+"correctAnswerText": "A local loss of the surface epithelium with inflamed, necrotic tissue beneath",
+"rationale": "Peptic ulcers are a classic example.",
+"choiceRationales": {
+"A": "That is an effusion.",
+"B": "Correct.",
+"C": "That is an abscess.",
+"D": "That is repair."
+},
+"questionBankCategory": "GENERATED",
+"origin": "GENERATED",
+"generationSource": "Written by Claude, patterned on this concept's samplex questions",
+"bookTitle": "Robbins & Cotran Pathologic Basis of Disease",
+"bookEdition": "10e",
+"bookChapter": "Ch. 3 Inflammation and Repair"
+}
+],
+"Inflammatory cells: neutrophils, macrophages, eosinophils, lymphocytes": [
+{
+"id": "GEN-PATHO-INF-021",
+"subject": "PATHO",
+"topic": "Inflammation & Repair",
+"lectureLabel": "Inflammation & Repair",
+"questionType": "MCQ",
+"stem": "In acute inflammation, neutrophils are replaced by macrophages after about:",
+"choices": {
+"A": "24 to 48 hours",
+"B": "2 weeks",
+"C": "30 minutes",
+"D": "7 days"
+},
+"correctAnswer": "A",
+"correctAnswerText": "24 to 48 hours",
+"rationale": "Neutrophils are short-lived; monocytes arrive later and last longer.",
+"choiceRationales": {
+"A": "Correct.",
+"B": "Too late.",
+"C": "Too early.",
+"D": "Too late."
+},
+"questionBankCategory": "GENERATED",
+"origin": "GENERATED",
+"generationSource": "Written by Claude, patterned on this concept's samplex questions",
+"bookTitle": "Robbins & Cotran Pathologic Basis of Disease",
+"bookEdition": "10e",
+"bookChapter": "Ch. 3 Inflammation and Repair"
+},
+{
+"id": "GEN-PATHO-INF-022",
+"subject": "PATHO",
+"topic": "Inflammation & Repair",
+"lectureLabel": "Inflammation & Repair",
+"questionType": "MCQ",
+"stem": "Eosinophils are especially prominent in:",
+"choices": {
+"A": "Viral hepatitis",
+"B": "Tuberculosis",
+"C": "Parasitic infections and allergic reactions",
+"D": "Acute bacterial meningitis"
+},
+"correctAnswer": "C",
+"correctAnswerText": "Parasitic infections and allergic reactions",
+"rationale": "Major basic protein kills helminths.",
+"choiceRationales": {
+"A": "Lymphocytes.",
+"B": "Granulomas.",
+"C": "Correct.",
+"D": "Neutrophils."
+},
+"questionBankCategory": "GENERATED",
+"origin": "GENERATED",
+"generationSource": "Written by Claude, patterned on this concept's samplex questions",
+"bookTitle": "Robbins & Cotran Pathologic Basis of Disease",
+"bookEdition": "10e",
+"bookChapter": "Ch. 3 Inflammation and Repair"
+}
+],
+"Chronic and granulomatous inflammation": [
+{
+"id": "GEN-PATHO-INF-023",
+"subject": "PATHO",
+"topic": "Inflammation & Repair",
+"lectureLabel": "Inflammation & Repair",
+"questionType": "MCQ",
+"stem": "In a tuberculous granuloma, epithelioid cells are activated by:",
+"choices": {
+"A": "Interferon-gamma from Th1 cells",
+"B": "IgE",
+"C": "IL-4",
+"D": "IL-10"
+},
+"correctAnswer": "A",
+"correctAnswerText": "Interferon-gamma from Th1 cells",
+"rationale": "IFN-gamma activates macrophages, which may fuse into giant cells.",
+"choiceRationales": {
+"A": "Correct.",
+"B": "Allergy.",
+"C": "Promotes alternative activation.",
+"D": "Anti-inflammatory."
+},
+"questionBankCategory": "GENERATED",
+"origin": "GENERATED",
+"generationSource": "Written by Claude, patterned on this concept's samplex questions",
+"bookTitle": "Robbins & Cotran Pathologic Basis of Disease",
+"bookEdition": "10e",
+"bookChapter": "Ch. 3 Inflammation and Repair"
+},
+{
+"id": "GEN-PATHO-INF-024",
+"subject": "PATHO",
+"topic": "Inflammation & Repair",
+"lectureLabel": "Inflammation & Repair",
+"questionType": "MCQ",
+"stem": "A foreign body granuloma forms around:",
+"choices": {
+"A": "Allergens",
+"B": "Mycobacteria only",
+"C": "Immune complexes",
+"D": "Inert material such as suture that cannot be digested"
+},
+"correctAnswer": "D",
+"correctAnswerText": "Inert material such as suture that cannot be digested",
+"rationale": "Immune granulomas form against persistent antigens like TB.",
+"choiceRationales": {
+"A": "Not granulomatous.",
+"B": "That is an immune granuloma.",
+"C": "Not granulomatous.",
+"D": "Correct."
+},
+"questionBankCategory": "GENERATED",
+"origin": "GENERATED",
+"generationSource": "Written by Claude, patterned on this concept's samplex questions",
+"bookTitle": "Robbins & Cotran Pathologic Basis of Disease",
+"bookEdition": "10e",
+"bookChapter": "Ch. 3 Inflammation and Repair"
+}
+],
+"Repair: regeneration, granulation tissue, first and second intention": [
+{
+"id": "GEN-PATHO-INF-025",
+"subject": "PATHO",
+"topic": "Inflammation & Repair",
+"lectureLabel": "Inflammation & Repair",
+"questionType": "MCQ",
+"stem": "Granulation tissue is made of:",
+"choices": {
+"A": "New capillaries, fibroblasts and loose connective tissue with inflammatory cells",
+"B": "Epithelioid cells and giant cells",
+"C": "Mature collagen only",
+"D": "Neutrophils and fibrin only"
+},
+"correctAnswer": "A",
+"correctAnswerText": "New capillaries, fibroblasts and loose connective tissue with inflammatory cells",
+"rationale": "It is pink, soft and granular on the surface of healing wounds.",
+"choiceRationales": {
+"A": "Correct.",
+"B": "That is a granuloma.",
+"C": "That is a scar.",
+"D": "That is an exudate."
+},
+"questionBankCategory": "GENERATED",
+"origin": "GENERATED",
+"generationSource": "Written by Claude, patterned on this concept's samplex questions",
+"bookTitle": "Robbins & Cotran Pathologic Basis of Disease",
+"bookEdition": "10e",
+"bookChapter": "Ch. 3 Inflammation and Repair"
+},
+{
+"id": "GEN-PATHO-INF-026",
+"subject": "PATHO",
+"topic": "Inflammation & Repair",
+"lectureLabel": "Inflammation & Repair",
+"questionType": "MCQ",
+"stem": "Healing by second intention differs from first intention by:",
+"choices": {
+"A": "More granulation tissue and wound contraction",
+"B": "No scar",
+"C": "Faster closure",
+"D": "Less inflammation"
+},
+"correctAnswer": "A",
+"correctAnswerText": "More granulation tissue and wound contraction",
+"rationale": "Large wounds need myofibroblasts to pull the edges together.",
+"choiceRationales": {
+"A": "Correct.",
+"B": "A larger scar forms.",
+"C": "Closure is slower.",
+"D": "Inflammation is greater."
+},
+"questionBankCategory": "GENERATED",
+"origin": "GENERATED",
+"generationSource": "Written by Claude, patterned on this concept's samplex questions",
+"bookTitle": "Robbins & Cotran Pathologic Basis of Disease",
+"bookEdition": "10e",
+"bookChapter": "Ch. 3 Inflammation and Repair"
+}
+],
+"Growth factors in repair: TGF-beta, myofibroblasts, fibrosis": [
+{
+"id": "GEN-PATHO-INF-027",
+"subject": "PATHO",
+"topic": "Inflammation & Repair",
+"lectureLabel": "Inflammation & Repair",
+"questionType": "MCQ",
+"stem": "The most important cytokine for collagen synthesis and fibrosis is:",
+"choices": {
+"A": "VEGF",
+"B": "TGF-beta",
+"C": "IL-8",
+"D": "Histamine"
+},
+"correctAnswer": "B",
+"correctAnswerText": "TGF-beta",
+"rationale": "It also has anti-inflammatory effects.",
+"choiceRationales": {
+"A": "Drives angiogenesis.",
+"B": "Correct.",
+"C": "A chemokine.",
+"D": "Not fibrogenic."
+},
+"questionBankCategory": "GENERATED",
+"origin": "GENERATED",
+"generationSource": "Written by Claude, patterned on this concept's samplex questions",
+"bookTitle": "Robbins & Cotran Pathologic Basis of Disease",
+"bookEdition": "10e",
+"bookChapter": "Ch. 3 Inflammation and Repair"
+},
+{
+"id": "GEN-PATHO-INF-028",
+"subject": "PATHO",
+"topic": "Inflammation & Repair",
+"lectureLabel": "Inflammation & Repair",
+"questionType": "MCQ",
+"stem": "Wound contraction is carried out by:",
+"choices": {
+"A": "Plasma cells",
+"B": "Myofibroblasts",
+"C": "Endothelial cells",
+"D": "Neutrophils"
+},
+"correctAnswer": "B",
+"correctAnswerText": "Myofibroblasts",
+"rationale": "They are fibroblasts with smooth muscle features.",
+"choiceRationales": {
+"A": "Not their role.",
+"B": "Correct.",
+"C": "Not their role.",
+"D": "Not their role."
+},
+"questionBankCategory": "GENERATED",
+"origin": "GENERATED",
+"generationSource": "Written by Claude, patterned on this concept's samplex questions",
+"bookTitle": "Robbins & Cotran Pathologic Basis of Disease",
+"bookEdition": "10e",
+"bookChapter": "Ch. 3 Inflammation and Repair"
+}
+],
+"Abnormal healing: keloid, hypertrophic scar, dehiscence, steroids": [
+{
+"id": "GEN-PATHO-INF-029",
+"subject": "PATHO",
+"topic": "Inflammation & Repair",
+"lectureLabel": "Inflammation & Repair",
+"questionType": "MCQ",
+"stem": "A keloid differs from a hypertrophic scar in that a keloid:",
+"choices": {
+"A": "Has no collagen",
+"B": "Usually regresses",
+"C": "Stays within the wound",
+"D": "Extends beyond the original wound edges"
+},
+"correctAnswer": "D",
+"correctAnswerText": "Extends beyond the original wound edges",
+"rationale": "Keloids are more common in people of African descent.",
+"choiceRationales": {
+"A": "Collagen is abundant.",
+"B": "Hypertrophic scars may regress.",
+"C": "That is a hypertrophic scar.",
+"D": "Correct."
+},
+"questionBankCategory": "GENERATED",
+"origin": "GENERATED",
+"generationSource": "Written by Claude, patterned on this concept's samplex questions",
+"bookTitle": "Robbins & Cotran Pathologic Basis of Disease",
+"bookEdition": "10e",
+"bookChapter": "Ch. 3 Inflammation and Repair"
+},
+{
+"id": "GEN-PATHO-INF-030",
+"subject": "PATHO",
+"topic": "Inflammation & Repair",
+"lectureLabel": "Inflammation & Repair",
+"questionType": "MCQ",
+"stem": "Long-term glucocorticoid therapy delays wound healing mainly because it:",
+"choices": {
+"A": "Inhibits TGF-beta production and fibrosis",
+"B": "Raises neutrophil counts",
+"C": "Increases collagen",
+"D": "Speeds angiogenesis"
+},
+"correctAnswer": "A",
+"correctAnswerText": "Inhibits TGF-beta production and fibrosis",
+"rationale": "Steroids also impair inflammation.",
+"choiceRationales": {
+"A": "Correct.",
+"B": "Not the mechanism.",
+"C": "Collagen falls.",
+"D": "Not the effect."
+},
+"questionBankCategory": "GENERATED",
+"origin": "GENERATED",
+"generationSource": "Written by Claude, patterned on this concept's samplex questions",
+"bookTitle": "Robbins & Cotran Pathologic Basis of Disease",
+"bookEdition": "10e",
+"bookChapter": "Ch. 3 Inflammation and Repair"
+}
+]
+},
+"Fluid and Hemodynamics": {
+"Edema: Starling forces, transudate vs exudate, and causes": [
+{
+"id": "GEN-PATHO-HEM-001",
+"subject": "PATHO",
+"topic": "Fluid and Hemodynamics",
+"lectureLabel": "Fluid and Hemodynamics",
+"questionType": "MCQ",
+"stem": "Edema in nephrotic syndrome is caused mainly by:",
+"choices": {
+"A": "Increased hydrostatic pressure",
+"B": "Reduced plasma oncotic pressure from protein loss",
+"C": "Increased vascular permeability",
+"D": "Lymphatic obstruction"
+},
+"correctAnswer": "B",
+"correctAnswerText": "Reduced plasma oncotic pressure from protein loss",
+"rationale": "Albumin is lost in the urine.",
+"choiceRationales": {
+"A": "Seen in heart failure.",
+"B": "Correct.",
+"C": "Seen in inflammation.",
+"D": "Seen after node dissection."
+},
+"questionBankCategory": "GENERATED",
+"origin": "GENERATED",
+"generationSource": "Written by Claude, patterned on this concept's samplex questions",
+"bookTitle": "Robbins & Cotran Pathologic Basis of Disease",
+"bookEdition": "10e",
+"bookChapter": "Ch. 4 Hemodynamic Disorders, Thromboembolic Disease, and Shock"
+},
+{
+"id": "GEN-PATHO-HEM-002",
+"subject": "PATHO",
+"topic": "Fluid and Hemodynamics",
+"lectureLabel": "Fluid and Hemodynamics",
+"questionType": "MCQ",
+"stem": "Compared with a transudate, an exudate has:",
+"choices": {
+"A": "Specific gravity below 1.012",
+"B": "High protein and specific gravity above 1.020",
+"C": "No inflammatory cells",
+"D": "Low protein and few cells"
+},
+"correctAnswer": "B",
+"correctAnswerText": "High protein and specific gravity above 1.020",
+"rationale": "Exudates form when vessels become leaky in inflammation.",
+"choiceRationales": {
+"A": "That is a transudate.",
+"B": "Correct.",
+"C": "Cells are present.",
+"D": "That is a transudate."
+},
+"questionBankCategory": "GENERATED",
+"origin": "GENERATED",
+"generationSource": "Written by Claude, patterned on this concept's samplex questions",
+"bookTitle": "Robbins & Cotran Pathologic Basis of Disease",
+"bookEdition": "10e",
+"bookChapter": "Ch. 4 Hemodynamic Disorders, Thromboembolic Disease, and Shock"
+}
+],
+"Hyperemia and congestion: nutmeg liver, heart failure cells": [
+{
+"id": "GEN-PATHO-HEM-003",
+"subject": "PATHO",
+"topic": "Fluid and Hemodynamics",
+"lectureLabel": "Fluid and Hemodynamics",
+"questionType": "MCQ",
+"stem": "Nutmeg liver in chronic right heart failure shows:",
+"choices": {
+"A": "Congested, dark centrilobular areas with paler periportal zones",
+"B": "Diffuse fatty change",
+"C": "Portal fibrosis only",
+"D": "Periportal necrosis"
+},
+"correctAnswer": "A",
+"correctAnswerText": "Congested, dark centrilobular areas with paler periportal zones",
+"rationale": "Centrilobular cells are farthest from the blood supply.",
+"choiceRationales": {
+"A": "Correct.",
+"B": "Not the pattern.",
+"C": "Not the main finding.",
+"D": "Centrilobular, not periportal."
+},
+"questionBankCategory": "GENERATED",
+"origin": "GENERATED",
+"generationSource": "Written by Claude, patterned on this concept's samplex questions",
+"bookTitle": "Robbins & Cotran Pathologic Basis of Disease",
+"bookEdition": "10e",
+"bookChapter": "Ch. 4 Hemodynamic Disorders, Thromboembolic Disease, and Shock"
+},
+{
+"id": "GEN-PATHO-HEM-004",
+"subject": "PATHO",
+"topic": "Fluid and Hemodynamics",
+"lectureLabel": "Fluid and Hemodynamics",
+"questionType": "MCQ",
+"stem": "Active hyperemia differs from congestion in that active hyperemia is:",
+"choices": {
+"A": "Caused by impaired venous outflow",
+"B": "Caused by arteriolar dilation, making tissue red and warm",
+"C": "Bluish in color",
+"D": "Always chronic"
+},
+"correctAnswer": "B",
+"correctAnswerText": "Caused by arteriolar dilation, making tissue red and warm",
+"rationale": "Exercise and inflammation cause active hyperemia.",
+"choiceRationales": {
+"A": "That is congestion.",
+"B": "Correct.",
+"C": "Congestion is cyanotic.",
+"D": "It is usually brief."
+},
+"questionBankCategory": "GENERATED",
+"origin": "GENERATED",
+"generationSource": "Written by Claude, patterned on this concept's samplex questions",
+"bookTitle": "Robbins & Cotran Pathologic Basis of Disease",
+"bookEdition": "10e",
+"bookChapter": "Ch. 4 Hemodynamic Disorders, Thromboembolic Disease, and Shock"
+}
+],
+"Hemorrhage: patterns, terms and vessel fragility": [
+{
+"id": "GEN-PATHO-HEM-005",
+"subject": "PATHO",
+"topic": "Fluid and Hemodynamics",
+"lectureLabel": "Fluid and Hemodynamics",
+"questionType": "MCQ",
+"stem": "Purpura are hemorrhages measuring:",
+"choices": {
+"A": "More than 2 cm",
+"B": "Only in internal organs",
+"C": "Less than 1 to 2 mm",
+"D": "About 3 mm to 1 cm"
+},
+"correctAnswer": "D",
+"correctAnswerText": "About 3 mm to 1 cm",
+"rationale": "Petechiae are smaller; ecchymoses are larger.",
+"choiceRationales": {
+"A": "Ecchymoses.",
+"B": "Skin and mucosa too.",
+"C": "Petechiae.",
+"D": "Correct."
+},
+"questionBankCategory": "GENERATED",
+"origin": "GENERATED",
+"generationSource": "Written by Claude, patterned on this concept's samplex questions",
+"bookTitle": "Robbins & Cotran Pathologic Basis of Disease",
+"bookEdition": "10e",
+"bookChapter": "Ch. 4 Hemodynamic Disorders, Thromboembolic Disease, and Shock"
+},
+{
+"id": "GEN-PATHO-HEM-006",
+"subject": "PATHO",
+"topic": "Fluid and Hemodynamics",
+"lectureLabel": "Fluid and Hemodynamics",
+"questionType": "MCQ",
+"stem": "Scurvy causes bleeding because vitamin C deficiency:",
+"choices": {
+"A": "Weakens collagen in vessel walls",
+"B": "Lowers platelet count",
+"C": "Inhibits clotting factor synthesis",
+"D": "Activates fibrinolysis"
+},
+"correctAnswer": "A",
+"correctAnswerText": "Weakens collagen in vessel walls",
+"rationale": "Hydroxylation of collagen needs vitamin C.",
+"choiceRationales": {
+"A": "Correct.",
+"B": "Platelets are normal.",
+"C": "That is vitamin K.",
+"D": "Not the mechanism."
+},
+"questionBankCategory": "GENERATED",
+"origin": "GENERATED",
+"generationSource": "Written by Claude, patterned on this concept's samplex questions",
+"bookTitle": "Robbins & Cotran Pathologic Basis of Disease",
+"bookEdition": "10e",
+"bookChapter": "Ch. 4 Hemodynamic Disorders, Thromboembolic Disease, and Shock"
+}
+],
+"Primary hemostasis: platelets, vWF, adhesion and aggregation": [
+{
+"id": "GEN-PATHO-HEM-007",
+"subject": "PATHO",
+"topic": "Fluid and Hemodynamics",
+"lectureLabel": "Fluid and Hemodynamics",
+"questionType": "MCQ",
+"stem": "Platelet adhesion to subendothelial collagen depends mainly on:",
+"choices": {
+"A": "Fibrinogen binding GpIIb-IIIa",
+"B": "von Willebrand factor binding GpIb",
+"C": "Factor VIII",
+"D": "Thromboxane A2"
+},
+"correctAnswer": "B",
+"correctAnswerText": "von Willebrand factor binding GpIb",
+"rationale": "Bernard-Soulier syndrome lacks GpIb.",
+"choiceRationales": {
+"A": "That is aggregation.",
+"B": "Correct.",
+"C": "Carried by vWF but not the bridge.",
+"D": "Promotes aggregation."
+},
+"questionBankCategory": "GENERATED",
+"origin": "GENERATED",
+"generationSource": "Written by Claude, patterned on this concept's samplex questions",
+"bookTitle": "Robbins & Cotran Pathologic Basis of Disease",
+"bookEdition": "10e",
+"bookChapter": "Ch. 4 Hemodynamic Disorders, Thromboembolic Disease, and Shock"
+},
+{
+"id": "GEN-PATHO-HEM-008",
+"subject": "PATHO",
+"topic": "Fluid and Hemodynamics",
+"lectureLabel": "Fluid and Hemodynamics",
+"questionType": "MCQ",
+"stem": "Glanzmann thrombasthenia causes bleeding because of a deficiency of:",
+"choices": {
+"A": "GpIIb-IIIa",
+"B": "GpIb",
+"C": "Factor IX",
+"D": "von Willebrand factor"
+},
+"correctAnswer": "A",
+"correctAnswerText": "GpIIb-IIIa",
+"rationale": "Platelets cannot aggregate via fibrinogen bridges.",
+"choiceRationales": {
+"A": "Correct.",
+"B": "Bernard-Soulier.",
+"C": "Hemophilia B.",
+"D": "von Willebrand disease."
+},
+"questionBankCategory": "GENERATED",
+"origin": "GENERATED",
+"generationSource": "Written by Claude, patterned on this concept's samplex questions",
+"bookTitle": "Robbins & Cotran Pathologic Basis of Disease",
+"bookEdition": "10e",
+"bookChapter": "Ch. 4 Hemodynamic Disorders, Thromboembolic Disease, and Shock"
+}
+],
+"Coagulation cascade and its natural brakes": [
+{
+"id": "GEN-PATHO-HEM-009",
+"subject": "PATHO",
+"topic": "Fluid and Hemodynamics",
+"lectureLabel": "Fluid and Hemodynamics",
+"questionType": "MCQ",
+"stem": "Prothrombin time mainly tests the:",
+"choices": {
+"A": "Fibrinolysis",
+"B": "Intrinsic pathway only",
+"C": "Extrinsic and common pathways (factors VII, X, V, II, fibrinogen)",
+"D": "Platelet function"
+},
+"correctAnswer": "C",
+"correctAnswerText": "Extrinsic and common pathways (factors VII, X, V, II, fibrinogen)",
+"rationale": "PTT tests the intrinsic and common pathways.",
+"choiceRationales": {
+"A": "Not measured.",
+"B": "That is PTT.",
+"C": "Correct.",
+"D": "That is bleeding time."
+},
+"questionBankCategory": "GENERATED",
+"origin": "GENERATED",
+"generationSource": "Written by Claude, patterned on this concept's samplex questions",
+"bookTitle": "Robbins & Cotran Pathologic Basis of Disease",
+"bookEdition": "10e",
+"bookChapter": "Ch. 4 Hemodynamic Disorders, Thromboembolic Disease, and Shock"
+},
+{
+"id": "GEN-PATHO-HEM-010",
+"subject": "PATHO",
+"topic": "Fluid and Hemodynamics",
+"lectureLabel": "Fluid and Hemodynamics",
+"questionType": "MCQ",
+"stem": "Protein C, activated with protein S, inactivates:",
+"choices": {
+"A": "Factors Va and VIIIa",
+"B": "Fibrinogen",
+"C": "Platelets",
+"D": "Factors II and X"
+},
+"correctAnswer": "A",
+"correctAnswerText": "Factors Va and VIIIa",
+"rationale": "Thrombomodulin on endothelium helps activate protein C.",
+"choiceRationales": {
+"A": "Correct.",
+"B": "Not its target.",
+"C": "Not its target.",
+"D": "Antithrombin targets these."
+},
+"questionBankCategory": "GENERATED",
+"origin": "GENERATED",
+"generationSource": "Written by Claude, patterned on this concept's samplex questions",
+"bookTitle": "Robbins & Cotran Pathologic Basis of Disease",
+"bookEdition": "10e",
+"bookChapter": "Ch. 4 Hemodynamic Disorders, Thromboembolic Disease, and Shock"
+}
+],
+"Thrombosis: Virchow's triad and hypercoagulable states": [
+{
+"id": "GEN-PATHO-HEM-011",
+"subject": "PATHO",
+"topic": "Fluid and Hemodynamics",
+"lectureLabel": "Fluid and Hemodynamics",
+"questionType": "MCQ",
+"stem": "Virchow's triad consists of:",
+"choices": {
+"A": "Hypertension, diabetes and smoking",
+"B": "Fever, anemia and bleeding",
+"C": "Hypoxia, acidosis and shock",
+"D": "Endothelial injury, abnormal blood flow and hypercoagulability"
+},
+"correctAnswer": "D",
+"correctAnswerText": "Endothelial injury, abnormal blood flow and hypercoagulability",
+"rationale": "Endothelial injury dominates in arteries and the heart.",
+"choiceRationales": {
+"A": "Risk factors for atherosclerosis.",
+"B": "Not the triad.",
+"C": "Not the triad.",
+"D": "Correct."
+},
+"questionBankCategory": "GENERATED",
+"origin": "GENERATED",
+"generationSource": "Written by Claude, patterned on this concept's samplex questions",
+"bookTitle": "Robbins & Cotran Pathologic Basis of Disease",
+"bookEdition": "10e",
+"bookChapter": "Ch. 4 Hemodynamic Disorders, Thromboembolic Disease, and Shock"
+},
+{
+"id": "GEN-PATHO-HEM-012",
+"subject": "PATHO",
+"topic": "Fluid and Hemodynamics",
+"lectureLabel": "Fluid and Hemodynamics",
+"questionType": "MCQ",
+"stem": "Factor V Leiden causes thrombosis because the mutant factor V:",
+"choices": {
+"A": "Resists inactivation by activated protein C",
+"B": "Inhibits antithrombin",
+"C": "Binds platelets more strongly",
+"D": "Is not produced"
+},
+"correctAnswer": "A",
+"correctAnswerText": "Resists inactivation by activated protein C",
+"rationale": "It is the most common inherited hypercoagulable state in people of European ancestry.",
+"choiceRationales": {
+"A": "Correct.",
+"B": "Not the mechanism.",
+"C": "Not the mechanism.",
+"D": "It is produced."
+},
+"questionBankCategory": "GENERATED",
+"origin": "GENERATED",
+"generationSource": "Written by Claude, patterned on this concept's samplex questions",
+"bookTitle": "Robbins & Cotran Pathologic Basis of Disease",
+"bookEdition": "10e",
+"bookChapter": "Ch. 4 Hemodynamic Disorders, Thromboembolic Disease, and Shock"
+}
+],
+"Fate of thrombi and antemortem vs postmortem clots": [
+{
+"id": "GEN-PATHO-HEM-013",
+"subject": "PATHO",
+"topic": "Fluid and Hemodynamics",
+"lectureLabel": "Fluid and Hemodynamics",
+"questionType": "MCQ",
+"stem": "Lines of Zahn indicate that a thrombus:",
+"choices": {
+"A": "Formed in flowing blood before death",
+"B": "Formed after death",
+"C": "Is infected",
+"D": "Is made only of red cells"
+},
+"correctAnswer": "A",
+"correctAnswerText": "Formed in flowing blood before death",
+"rationale": "Alternating platelet-fibrin and red cell layers form in moving blood.",
+"choiceRationales": {
+"A": "Correct.",
+"B": "Postmortem clots lack them.",
+"C": "Not the meaning.",
+"D": "They contain layers."
+},
+"questionBankCategory": "GENERATED",
+"origin": "GENERATED",
+"generationSource": "Written by Claude, patterned on this concept's samplex questions",
+"bookTitle": "Robbins & Cotran Pathologic Basis of Disease",
+"bookEdition": "10e",
+"bookChapter": "Ch. 4 Hemodynamic Disorders, Thromboembolic Disease, and Shock"
+},
+{
+"id": "GEN-PATHO-HEM-014",
+"subject": "PATHO",
+"topic": "Fluid and Hemodynamics",
+"lectureLabel": "Fluid and Hemodynamics",
+"questionType": "MCQ",
+"stem": "Over weeks, an organized thrombus may develop new channels. This is called:",
+"choices": {
+"A": "Recanalization",
+"B": "Dissolution",
+"C": "Propagation",
+"D": "Embolization"
+},
+"correctAnswer": "A",
+"correctAnswerText": "Recanalization",
+"rationale": "Channels partly restore blood flow.",
+"choiceRationales": {
+"A": "Correct.",
+"B": "Early fibrinolysis.",
+"C": "Growth of the thrombus.",
+"D": "Breaking off."
+},
+"questionBankCategory": "GENERATED",
+"origin": "GENERATED",
+"generationSource": "Written by Claude, patterned on this concept's samplex questions",
+"bookTitle": "Robbins & Cotran Pathologic Basis of Disease",
+"bookEdition": "10e",
+"bookChapter": "Ch. 4 Hemodynamic Disorders, Thromboembolic Disease, and Shock"
+}
+],
+"Pulmonary embolism and deep vein thrombosis": [
+{
+"id": "GEN-PATHO-HEM-015",
+"subject": "PATHO",
+"topic": "Fluid and Hemodynamics",
+"lectureLabel": "Fluid and Hemodynamics",
+"questionType": "MCQ",
+"stem": "Most pulmonary emboli arise from:",
+"choices": {
+"A": "Superficial leg veins",
+"B": "Carotid plaques",
+"C": "Deep veins of the legs above the knee",
+"D": "The left atrium"
+},
+"correctAnswer": "C",
+"correctAnswerText": "Deep veins of the legs above the knee",
+"rationale": "Iliac, femoral and popliteal veins are the main sources.",
+"choiceRationales": {
+"A": "Rarely embolize.",
+"B": "Systemic.",
+"C": "Correct.",
+"D": "Systemic emboli."
+},
+"questionBankCategory": "GENERATED",
+"origin": "GENERATED",
+"generationSource": "Written by Claude, patterned on this concept's samplex questions",
+"bookTitle": "Robbins & Cotran Pathologic Basis of Disease",
+"bookEdition": "10e",
+"bookChapter": "Ch. 4 Hemodynamic Disorders, Thromboembolic Disease, and Shock"
+},
+{
+"id": "GEN-PATHO-HEM-016",
+"subject": "PATHO",
+"topic": "Fluid and Hemodynamics",
+"lectureLabel": "Fluid and Hemodynamics",
+"questionType": "MCQ",
+"stem": "A large saddle embolus at the pulmonary artery bifurcation usually causes:",
+"choices": {
+"A": "Small asymptomatic infarcts",
+"B": "Sudden death or acute cor pulmonale",
+"C": "Chronic pulmonary hypertension only",
+"D": "Lung abscess"
+},
+"correctAnswer": "B",
+"correctAnswerText": "Sudden death or acute cor pulmonale",
+"rationale": "Blocking more than 60% of the pulmonary circulation is often fatal.",
+"choiceRationales": {
+"A": "That is small emboli.",
+"B": "Correct.",
+"C": "That follows many small emboli.",
+"D": "Not typical."
+},
+"questionBankCategory": "GENERATED",
+"origin": "GENERATED",
+"generationSource": "Written by Claude, patterned on this concept's samplex questions",
+"bookTitle": "Robbins & Cotran Pathologic Basis of Disease",
+"bookEdition": "10e",
+"bookChapter": "Ch. 4 Hemodynamic Disorders, Thromboembolic Disease, and Shock"
+}
+],
+"Systemic and paradoxical emboli": [
+{
+"id": "GEN-PATHO-HEM-017",
+"subject": "PATHO",
+"topic": "Fluid and Hemodynamics",
+"lectureLabel": "Fluid and Hemodynamics",
+"questionType": "MCQ",
+"stem": "Most systemic arterial emboli come from:",
+"choices": {
+"A": "Intracardiac mural thrombi",
+"B": "Pulmonary veins",
+"C": "Deep leg veins",
+"D": "The liver"
+},
+"correctAnswer": "A",
+"correctAnswerText": "Intracardiac mural thrombi",
+"rationale": "Left ventricular infarcts and atrial fibrillation are common causes.",
+"choiceRationales": {
+"A": "Correct.",
+"B": "Rare.",
+"C": "Usually go to the lung.",
+"D": "Not a source."
+},
+"questionBankCategory": "GENERATED",
+"origin": "GENERATED",
+"generationSource": "Written by Claude, patterned on this concept's samplex questions",
+"bookTitle": "Robbins & Cotran Pathologic Basis of Disease",
+"bookEdition": "10e",
+"bookChapter": "Ch. 4 Hemodynamic Disorders, Thromboembolic Disease, and Shock"
+},
+{
+"id": "GEN-PATHO-HEM-018",
+"subject": "PATHO",
+"topic": "Fluid and Hemodynamics",
+"lectureLabel": "Fluid and Hemodynamics",
+"questionType": "MCQ",
+"stem": "A venous embolus reaches the brain as a paradoxical embolus through:",
+"choices": {
+"A": "The thoracic duct",
+"B": "A right-to-left shunt such as a patent foramen ovale",
+"C": "The portal vein",
+"D": "The pulmonary capillaries"
+},
+"correctAnswer": "B",
+"correctAnswerText": "A right-to-left shunt such as a patent foramen ovale",
+"rationale": "Right heart pressure rises and pushes the embolus across.",
+"choiceRationales": {
+"A": "Not a route.",
+"B": "Correct.",
+"C": "Not a route.",
+"D": "Capillaries filter emboli."
+},
+"questionBankCategory": "GENERATED",
+"origin": "GENERATED",
+"generationSource": "Written by Claude, patterned on this concept's samplex questions",
+"bookTitle": "Robbins & Cotran Pathologic Basis of Disease",
+"bookEdition": "10e",
+"bookChapter": "Ch. 4 Hemodynamic Disorders, Thromboembolic Disease, and Shock"
+}
+],
+"Fat, air and amniotic fluid embolism": [
+{
+"id": "GEN-PATHO-HEM-019",
+"subject": "PATHO",
+"topic": "Fluid and Hemodynamics",
+"lectureLabel": "Fluid and Hemodynamics",
+"questionType": "MCQ",
+"stem": "Fat embolism syndrome typically appears:",
+"choices": {
+"A": "Immediately after minor bruising",
+"B": "1 to 3 days after long bone fractures, with breathing trouble, confusion and petechiae",
+"C": "After air travel",
+"D": "Only in childbirth"
+},
+"correctAnswer": "B",
+"correctAnswerText": "1 to 3 days after long bone fractures, with breathing trouble, confusion and petechiae",
+"rationale": "Microemboli of fat and marrow block small vessels.",
+"choiceRationales": {
+"A": "Not the timing.",
+"B": "Correct.",
+"C": "Not the setting.",
+"D": "That is amniotic fluid embolism."
+},
+"questionBankCategory": "GENERATED",
+"origin": "GENERATED",
+"generationSource": "Written by Claude, patterned on this concept's samplex questions",
+"bookTitle": "Robbins & Cotran Pathologic Basis of Disease",
+"bookEdition": "10e",
+"bookChapter": "Ch. 4 Hemodynamic Disorders, Thromboembolic Disease, and Shock"
+},
+{
+"id": "GEN-PATHO-HEM-020",
+"subject": "PATHO",
+"topic": "Fluid and Hemodynamics",
+"lectureLabel": "Fluid and Hemodynamics",
+"questionType": "MCQ",
+"stem": "Decompression sickness in divers is caused by:",
+"choices": {
+"A": "Air entering veins during descent",
+"B": "Carbon dioxide retention",
+"C": "Nitrogen bubbles forming during rapid ascent",
+"D": "Oxygen toxicity"
+},
+"correctAnswer": "C",
+"correctAnswerText": "Nitrogen bubbles forming during rapid ascent",
+"rationale": "Gas dissolved at high pressure comes out of solution.",
+"choiceRationales": {
+"A": "Ascent, not descent.",
+"B": "Not the cause.",
+"C": "Correct.",
+"D": "Not the cause."
+},
+"questionBankCategory": "GENERATED",
+"origin": "GENERATED",
+"generationSource": "Written by Claude, patterned on this concept's samplex questions",
+"bookTitle": "Robbins & Cotran Pathologic Basis of Disease",
+"bookEdition": "10e",
+"bookChapter": "Ch. 4 Hemodynamic Disorders, Thromboembolic Disease, and Shock"
+}
+],
+"Infarction: red vs pale": [
+{
+"id": "GEN-PATHO-HEM-021",
+"subject": "PATHO",
+"topic": "Fluid and Hemodynamics",
+"lectureLabel": "Fluid and Hemodynamics",
+"questionType": "MCQ",
+"stem": "A red infarct is expected in:",
+"choices": {
+"A": "The kidney",
+"B": "The lung, with its dual blood supply",
+"C": "The heart",
+"D": "The spleen"
+},
+"correctAnswer": "B",
+"correctAnswerText": "The lung, with its dual blood supply",
+"rationale": "Red infarcts form with venous occlusion, dual circulation or loose tissue.",
+"choiceRationales": {
+"A": "Pale.",
+"B": "Correct.",
+"C": "Pale.",
+"D": "Pale."
+},
+"questionBankCategory": "GENERATED",
+"origin": "GENERATED",
+"generationSource": "Written by Claude, patterned on this concept's samplex questions",
+"bookTitle": "Robbins & Cotran Pathologic Basis of Disease",
+"bookEdition": "10e",
+"bookChapter": "Ch. 4 Hemodynamic Disorders, Thromboembolic Disease, and Shock"
+},
+{
+"id": "GEN-PATHO-HEM-022",
+"subject": "PATHO",
+"topic": "Fluid and Hemodynamics",
+"lectureLabel": "Fluid and Hemodynamics",
+"questionType": "MCQ",
+"stem": "Pale infarcts occur in solid organs with:",
+"choices": {
+"A": "End-arterial circulation, such as the kidney",
+"B": "Dual blood supply",
+"C": "Loose tissue",
+"D": "Venous occlusion"
+},
+"correctAnswer": "A",
+"correctAnswerText": "End-arterial circulation, such as the kidney",
+"rationale": "Little blood flows back into the dead area.",
+"choiceRationales": {
+"A": "Correct.",
+"B": "Gives red infarcts.",
+"C": "Gives red infarcts.",
+"D": "Gives red infarcts."
+},
+"questionBankCategory": "GENERATED",
+"origin": "GENERATED",
+"generationSource": "Written by Claude, patterned on this concept's samplex questions",
+"bookTitle": "Robbins & Cotran Pathologic Basis of Disease",
+"bookEdition": "10e",
+"bookChapter": "Ch. 4 Hemodynamic Disorders, Thromboembolic Disease, and Shock"
+}
+],
+"Disseminated intravascular coagulation": [
+{
+"id": "GEN-PATHO-HEM-023",
+"subject": "PATHO",
+"topic": "Fluid and Hemodynamics",
+"lectureLabel": "Fluid and Hemodynamics",
+"questionType": "MCQ",
+"stem": "DIC is best described as:",
+"choices": {
+"A": "Inherited factor deficiency",
+"B": "Widespread microthrombi that consume platelets and factors, leading to bleeding",
+"C": "A local thrombus in one vessel",
+"D": "Isolated platelet loss"
+},
+"correctAnswer": "B",
+"correctAnswerText": "Widespread microthrombi that consume platelets and factors, leading to bleeding",
+"rationale": "Sepsis, obstetric complications and cancer are common causes.",
+"choiceRationales": {
+"A": "It is acquired.",
+"B": "Correct.",
+"C": "Not disseminated.",
+"D": "Factors are also consumed."
+},
+"questionBankCategory": "GENERATED",
+"origin": "GENERATED",
+"generationSource": "Written by Claude, patterned on this concept's samplex questions",
+"bookTitle": "Robbins & Cotran Pathologic Basis of Disease",
+"bookEdition": "10e",
+"bookChapter": "Ch. 4 Hemodynamic Disorders, Thromboembolic Disease, and Shock"
+},
+{
+"id": "GEN-PATHO-HEM-024",
+"subject": "PATHO",
+"topic": "Fluid and Hemodynamics",
+"lectureLabel": "Fluid and Hemodynamics",
+"questionType": "MCQ",
+"stem": "Laboratory findings in DIC include:",
+"choices": {
+"A": "High fibrinogen and normal PT",
+"B": "Low platelets, prolonged PT and PTT, high D-dimer",
+"C": "High platelets and short PT",
+"D": "Normal D-dimer"
+},
+"correctAnswer": "B",
+"correctAnswerText": "Low platelets, prolonged PT and PTT, high D-dimer",
+"rationale": "Fibrinolysis raises D-dimer.",
+"choiceRationales": {
+"A": "Fibrinogen falls.",
+"B": "Correct.",
+"C": "The opposite.",
+"D": "D-dimer rises."
+},
+"questionBankCategory": "GENERATED",
+"origin": "GENERATED",
+"generationSource": "Written by Claude, patterned on this concept's samplex questions",
+"bookTitle": "Robbins & Cotran Pathologic Basis of Disease",
+"bookEdition": "10e",
+"bookChapter": "Ch. 4 Hemodynamic Disorders, Thromboembolic Disease, and Shock"
+}
+],
+"Shock: types, stages and morphology": [
+{
+"id": "GEN-PATHO-HEM-025",
+"subject": "PATHO",
+"topic": "Fluid and Hemodynamics",
+"lectureLabel": "Fluid and Hemodynamics",
+"questionType": "MCQ",
+"stem": "Septic shock causes warm, flushed skin early because of:",
+"choices": {
+"A": "Peripheral vasodilation from inflammatory mediators",
+"B": "Obstruction of the pulmonary artery",
+"C": "Heart pump failure",
+"D": "Massive blood loss"
+},
+"correctAnswer": "A",
+"correctAnswerText": "Peripheral vasodilation from inflammatory mediators",
+"rationale": "Low vascular resistance pools blood in the periphery.",
+"choiceRationales": {
+"A": "Correct.",
+"B": "Obstructive shock.",
+"C": "Cardiogenic shock causes cold skin.",
+"D": "Hypovolemic shock causes cold skin."
+},
+"questionBankCategory": "GENERATED",
+"origin": "GENERATED",
+"generationSource": "Written by Claude, patterned on this concept's samplex questions",
+"bookTitle": "Robbins & Cotran Pathologic Basis of Disease",
+"bookEdition": "10e",
+"bookChapter": "Ch. 4 Hemodynamic Disorders, Thromboembolic Disease, and Shock"
+},
+{
+"id": "GEN-PATHO-HEM-026",
+"subject": "PATHO",
+"topic": "Fluid and Hemodynamics",
+"lectureLabel": "Fluid and Hemodynamics",
+"questionType": "MCQ",
+"stem": "In the progressive stage of shock:",
+"choices": {
+"A": "Organ damage is permanent",
+"B": "Compensatory reflexes keep perfusion normal",
+"C": "Tissue hypoxia leads to anaerobic glycolysis and lactic acidosis",
+"D": "Heart rate falls"
+},
+"correctAnswer": "C",
+"correctAnswerText": "Tissue hypoxia leads to anaerobic glycolysis and lactic acidosis",
+"rationale": "Acidosis weakens vasomotor tone and worsens pooling.",
+"choiceRationales": {
+"A": "That is the irreversible stage.",
+"B": "That is the nonprogressive stage.",
+"C": "Correct.",
+"D": "Heart rate rises."
+},
+"questionBankCategory": "GENERATED",
+"origin": "GENERATED",
+"generationSource": "Written by Claude, patterned on this concept's samplex questions",
+"bookTitle": "Robbins & Cotran Pathologic Basis of Disease",
+"bookEdition": "10e",
+"bookChapter": "Ch. 4 Hemodynamic Disorders, Thromboembolic Disease, and Shock"
+}
+]
+},
+"Diseases of the Immune System": {
+"Innate vs adaptive immunity, immune cells and MHC antigen presentation": [
+{
+"id": "GEN-PATHO-IMM-001",
+"subject": "PATHO",
+"topic": "Diseases of the Immune System",
+"lectureLabel": "Diseases of the Immune System",
+"questionType": "MCQ",
+"stem": "MHC class I molecules present:",
+"choices": {
+"A": "Extracellular antigens to CD4+ T cells",
+"B": "Lipids to NK cells",
+"C": "Peptides from intracellular proteins to CD8+ T cells",
+"D": "Antigens to B cells only"
+},
+"correctAnswer": "C",
+"correctAnswerText": "Peptides from intracellular proteins to CD8+ T cells",
+"rationale": "Viral and tumor peptides are shown this way.",
+"choiceRationales": {
+"A": "That is class II.",
+"B": "Not their role.",
+"C": "Correct.",
+"D": "Not their role."
+},
+"questionBankCategory": "GENERATED",
+"origin": "GENERATED",
+"generationSource": "Written by Claude, patterned on this concept's samplex questions",
+"bookTitle": "Robbins & Cotran Pathologic Basis of Disease",
+"bookEdition": "10e",
+"bookChapter": "Ch. 6 Diseases of the Immune System"
+},
+{
+"id": "GEN-PATHO-IMM-002",
+"subject": "PATHO",
+"topic": "Diseases of the Immune System",
+"lectureLabel": "Diseases of the Immune System",
+"questionType": "MCQ",
+"stem": "The innate immune system differs from the adaptive system in that it:",
+"choices": {
+"A": "Depends on T helper cells",
+"B": "Improves with each exposure",
+"C": "Uses rearranged antigen receptors",
+"D": "Has no memory and responds the same way each time"
+},
+"correctAnswer": "D",
+"correctAnswerText": "Has no memory and responds the same way each time",
+"rationale": "Memory belongs to adaptive immunity.",
+"choiceRationales": {
+"A": "Adaptive feature.",
+"B": "Adaptive feature.",
+"C": "Adaptive feature.",
+"D": "Correct."
+},
+"questionBankCategory": "GENERATED",
+"origin": "GENERATED",
+"generationSource": "Written by Claude, patterned on this concept's samplex questions",
+"bookTitle": "Robbins & Cotran Pathologic Basis of Disease",
+"bookEdition": "10e",
+"bookChapter": "Ch. 6 Diseases of the Immune System"
+}
+],
+"Type I hypersensitivity: anaphylaxis, mast cells, IgE, leukotrienes": [
+{
+"id": "GEN-PATHO-IMM-003",
+"subject": "PATHO",
+"topic": "Diseases of the Immune System",
+"lectureLabel": "Diseases of the Immune System",
+"questionType": "MCQ",
+"stem": "Within minutes of a bee sting, a sensitized child develops hives and wheezing. The key cells are:",
+"choices": {
+"A": "Macrophages activated by IFN-gamma",
+"B": "Neutrophils with immune complexes",
+"C": "Mast cells coated with IgE",
+"D": "Cytotoxic T cells"
+},
+"correctAnswer": "C",
+"correctAnswerText": "Mast cells coated with IgE",
+"rationale": "Cross-linked IgE triggers degranulation.",
+"choiceRationales": {
+"A": "Type IV.",
+"B": "Type III.",
+"C": "Correct.",
+"D": "Type IV."
+},
+"questionBankCategory": "GENERATED",
+"origin": "GENERATED",
+"generationSource": "Written by Claude, patterned on this concept's samplex questions",
+"bookTitle": "Robbins & Cotran Pathologic Basis of Disease",
+"bookEdition": "10e",
+"bookChapter": "Ch. 6 Diseases of the Immune System"
+},
+{
+"id": "GEN-PATHO-IMM-004",
+"subject": "PATHO",
+"topic": "Diseases of the Immune System",
+"lectureLabel": "Diseases of the Immune System",
+"questionType": "MCQ",
+"stem": "The late-phase reaction of type I hypersensitivity is driven mainly by:",
+"choices": {
+"A": "Recruited eosinophils and other leukocytes",
+"B": "Antibodies against cell surfaces",
+"C": "Complement",
+"D": "Pre-formed histamine"
+},
+"correctAnswer": "A",
+"correctAnswerText": "Recruited eosinophils and other leukocytes",
+"rationale": "It appears 2 to 8 hours later and lasts for days.",
+"choiceRationales": {
+"A": "Correct.",
+"B": "Type II.",
+"C": "Not the main driver.",
+"D": "The immediate phase."
+},
+"questionBankCategory": "GENERATED",
+"origin": "GENERATED",
+"generationSource": "Written by Claude, patterned on this concept's samplex questions",
+"bookTitle": "Robbins & Cotran Pathologic Basis of Disease",
+"bookEdition": "10e",
+"bookChapter": "Ch. 6 Diseases of the Immune System"
+}
+],
+"Type II hypersensitivity: antibodies against cells and receptors": [
+{
+"id": "GEN-PATHO-IMM-005",
+"subject": "PATHO",
+"topic": "Diseases of the Immune System",
+"lectureLabel": "Diseases of the Immune System",
+"questionType": "MCQ",
+"stem": "Graves disease is a type II reaction in which antibodies:",
+"choices": {
+"A": "Stimulate the TSH receptor",
+"B": "Destroy red cells",
+"C": "Block the acetylcholine receptor",
+"D": "Form immune complexes in kidneys"
+},
+"correctAnswer": "A",
+"correctAnswerText": "Stimulate the TSH receptor",
+"rationale": "This is non-cytotoxic, receptor-stimulating type II hypersensitivity.",
+"choiceRationales": {
+"A": "Correct.",
+"B": "Autoimmune hemolytic anemia.",
+"C": "Myasthenia gravis.",
+"D": "Type III."
+},
+"questionBankCategory": "GENERATED",
+"origin": "GENERATED",
+"generationSource": "Written by Claude, patterned on this concept's samplex questions",
+"bookTitle": "Robbins & Cotran Pathologic Basis of Disease",
+"bookEdition": "10e",
+"bookChapter": "Ch. 6 Diseases of the Immune System"
+},
+{
+"id": "GEN-PATHO-IMM-006",
+"subject": "PATHO",
+"topic": "Diseases of the Immune System",
+"lectureLabel": "Diseases of the Immune System",
+"questionType": "MCQ",
+"stem": "Hemolytic disease of the newborn from Rh incompatibility is a type II reaction because:",
+"choices": {
+"A": "Maternal IgG binds fetal red cells and leads to their destruction",
+"B": "T cells kill red cells",
+"C": "Immune complexes deposit in vessels",
+"D": "IgE triggers mast cells"
+},
+"correctAnswer": "A",
+"correctAnswerText": "Maternal IgG binds fetal red cells and leads to their destruction",
+"rationale": "Opsonization and complement destroy fetal red cells.",
+"choiceRationales": {
+"A": "Correct.",
+"B": "Type IV.",
+"C": "Type III.",
+"D": "Type I."
+},
+"questionBankCategory": "GENERATED",
+"origin": "GENERATED",
+"generationSource": "Written by Claude, patterned on this concept's samplex questions",
+"bookTitle": "Robbins & Cotran Pathologic Basis of Disease",
+"bookEdition": "10e",
+"bookChapter": "Ch. 6 Diseases of the Immune System"
+}
+],
+"Type III hypersensitivity: immune complex disease": [
+{
+"id": "GEN-PATHO-IMM-007",
+"subject": "PATHO",
+"topic": "Diseases of the Immune System",
+"lectureLabel": "Diseases of the Immune System",
+"questionType": "MCQ",
+"stem": "Post-streptococcal glomerulonephritis is a type III reaction because injury comes from:",
+"choices": {
+"A": "IgE on mast cells",
+"B": "Cytotoxic T cells",
+"C": "Antibodies against the basement membrane",
+"D": "Immune complexes deposited in glomeruli that activate complement"
+},
+"correctAnswer": "D",
+"correctAnswerText": "Immune complexes deposited in glomeruli that activate complement",
+"rationale": "Serum C3 is low during the acute phase.",
+"choiceRationales": {
+"A": "Type I.",
+"B": "Type IV.",
+"C": "That is anti-GBM disease, type II.",
+"D": "Correct."
+},
+"questionBankCategory": "GENERATED",
+"origin": "GENERATED",
+"generationSource": "Written by Claude, patterned on this concept's samplex questions",
+"bookTitle": "Robbins & Cotran Pathologic Basis of Disease",
+"bookEdition": "10e",
+"bookChapter": "Ch. 6 Diseases of the Immune System"
+},
+{
+"id": "GEN-PATHO-IMM-008",
+"subject": "PATHO",
+"topic": "Diseases of the Immune System",
+"lectureLabel": "Diseases of the Immune System",
+"questionType": "MCQ",
+"stem": "The Arthus reaction is a:",
+"choices": {
+"A": "Transfusion reaction",
+"B": "Systemic anaphylaxis",
+"C": "Delayed T-cell reaction",
+"D": "Local immune complex vasculitis at an injection site"
+},
+"correctAnswer": "D",
+"correctAnswerText": "Local immune complex vasculitis at an injection site",
+"rationale": "It peaks several hours after injection.",
+"choiceRationales": {
+"A": "Type II.",
+"B": "Type I.",
+"C": "Type IV.",
+"D": "Correct."
+},
+"questionBankCategory": "GENERATED",
+"origin": "GENERATED",
+"generationSource": "Written by Claude, patterned on this concept's samplex questions",
+"bookTitle": "Robbins & Cotran Pathologic Basis of Disease",
+"bookEdition": "10e",
+"bookChapter": "Ch. 6 Diseases of the Immune System"
+}
+],
+"Comparing the hypersensitivity types": [
+{
+"id": "GEN-PATHO-IMM-009",
+"subject": "PATHO",
+"topic": "Diseases of the Immune System",
+"lectureLabel": "Diseases of the Immune System",
+"questionType": "MCQ",
+"stem": "The basic difference between type II and type III hypersensitivity is:",
+"choices": {
+"A": "The antibody class involved",
+"B": "Where the antigen-antibody complex forms",
+"C": "Whether complement is used",
+"D": "Whether T cells are involved"
+},
+"correctAnswer": "B",
+"correctAnswerText": "Where the antigen-antibody complex forms",
+"rationale": "Type II: on the cell or tissue; type III: in the circulation, then deposits.",
+"choiceRationales": {
+"A": "Both use IgG or IgM.",
+"B": "Correct.",
+"C": "Both can use complement.",
+"D": "Neither depends on T cells."
+},
+"questionBankCategory": "GENERATED",
+"origin": "GENERATED",
+"generationSource": "Written by Claude, patterned on this concept's samplex questions",
+"bookTitle": "Robbins & Cotran Pathologic Basis of Disease",
+"bookEdition": "10e",
+"bookChapter": "Ch. 6 Diseases of the Immune System"
+},
+{
+"id": "GEN-PATHO-IMM-010",
+"subject": "PATHO",
+"topic": "Diseases of the Immune System",
+"lectureLabel": "Diseases of the Immune System",
+"questionType": "MCQ",
+"stem": "Hypersensitivity types I and IV are similar in that both:",
+"choices": {
+"A": "Develop within minutes",
+"B": "Are mediated by antibodies",
+"C": "Need a sensitization phase before the effector phase",
+"D": "Use immune complexes"
+},
+"correctAnswer": "C",
+"correctAnswerText": "Need a sensitization phase before the effector phase",
+"rationale": "Type IV is T-cell mediated and delayed.",
+"choiceRationales": {
+"A": "Type IV is delayed.",
+"B": "Type IV is cellular.",
+"C": "Correct.",
+"D": "Type III."
+},
+"questionBankCategory": "GENERATED",
+"origin": "GENERATED",
+"generationSource": "Written by Claude, patterned on this concept's samplex questions",
+"bookTitle": "Robbins & Cotran Pathologic Basis of Disease",
+"bookEdition": "10e",
+"bookChapter": "Ch. 6 Diseases of the Immune System"
+}
+],
+"Type IV hypersensitivity and the tuberculin test": [
+{
+"id": "GEN-PATHO-IMM-011",
+"subject": "PATHO",
+"topic": "Diseases of the Immune System",
+"lectureLabel": "Diseases of the Immune System",
+"questionType": "MCQ",
+"stem": "A tuberculin test read at 48 hours shows induration. The reaction is mediated by:",
+"choices": {
+"A": "Memory CD4+ T cells and activated macrophages",
+"B": "IgE and mast cells",
+"C": "Neutrophils and complement",
+"D": "NK cells alone"
+},
+"correctAnswer": "A",
+"correctAnswerText": "Memory CD4+ T cells and activated macrophages",
+"rationale": "It is a delayed-type hypersensitivity.",
+"choiceRationales": {
+"A": "Correct.",
+"B": "Type I.",
+"C": "Type III.",
+"D": "Not the main cells."
+},
+"questionBankCategory": "GENERATED",
+"origin": "GENERATED",
+"generationSource": "Written by Claude, patterned on this concept's samplex questions",
+"bookTitle": "Robbins & Cotran Pathologic Basis of Disease",
+"bookEdition": "10e",
+"bookChapter": "Ch. 6 Diseases of the Immune System"
+},
+{
+"id": "GEN-PATHO-IMM-012",
+"subject": "PATHO",
+"topic": "Diseases of the Immune System",
+"lectureLabel": "Diseases of the Immune System",
+"questionType": "MCQ",
+"stem": "Contact dermatitis from poison ivy is an example of:",
+"choices": {
+"A": "Type IV hypersensitivity",
+"B": "Type I hypersensitivity",
+"C": "Type III hypersensitivity",
+"D": "Type II hypersensitivity"
+},
+"correctAnswer": "A",
+"correctAnswerText": "Type IV hypersensitivity",
+"rationale": "Small chemicals bind skin proteins and are presented to T cells.",
+"choiceRationales": {
+"A": "Correct.",
+"B": "Not IgE.",
+"C": "Not immune complexes.",
+"D": "Not antibody to cells."
+},
+"questionBankCategory": "GENERATED",
+"origin": "GENERATED",
+"generationSource": "Written by Claude, patterned on this concept's samplex questions",
+"bookTitle": "Robbins & Cotran Pathologic Basis of Disease",
+"bookEdition": "10e",
+"bookChapter": "Ch. 6 Diseases of the Immune System"
+}
+],
+"Type 1 diabetes: T-cell insulitis": [
+{
+"id": "GEN-PATHO-IMM-013",
+"subject": "PATHO",
+"topic": "Diseases of the Immune System",
+"lectureLabel": "Diseases of the Immune System",
+"questionType": "MCQ",
+"stem": "Insulitis in type 1 diabetes is caused mainly by:",
+"choices": {
+"A": "Amyloid deposits",
+"B": "Immune complexes",
+"C": "IgE-mediated injury",
+"D": "T cells destroying beta cells"
+},
+"correctAnswer": "D",
+"correctAnswerText": "T cells destroying beta cells",
+"rationale": "Autoantibodies to islet antigens are markers, not the main cause.",
+"choiceRationales": {
+"A": "Seen in type 2.",
+"B": "Not the mechanism.",
+"C": "Not the mechanism.",
+"D": "Correct."
+},
+"questionBankCategory": "GENERATED",
+"origin": "GENERATED",
+"generationSource": "Written by Claude, patterned on this concept's samplex questions",
+"bookTitle": "Robbins & Cotran Pathologic Basis of Disease",
+"bookEdition": "10e",
+"bookChapter": "Ch. 6 Diseases of the Immune System"
+}
+],
+"Tolerance and how autoimmunity starts: anergy, molecular mimicry, HLA": [
+{
+"id": "GEN-PATHO-IMM-014",
+"subject": "PATHO",
+"topic": "Diseases of the Immune System",
+"lectureLabel": "Diseases of the Immune System",
+"questionType": "MCQ",
+"stem": "Rheumatic fever is a classic example of autoimmunity triggered by:",
+"choices": {
+"A": "Failure of thymic deletion",
+"B": "Release of sequestered antigens",
+"C": "Molecular mimicry between streptococcal antigens and heart proteins",
+"D": "Polyclonal B-cell activation"
+},
+"correctAnswer": "C",
+"correctAnswerText": "Molecular mimicry between streptococcal antigens and heart proteins",
+"rationale": "Antibodies and T cells cross-react with cardiac tissue.",
+"choiceRationales": {
+"A": "Not the trigger.",
+"B": "Seen after eye injury.",
+"C": "Correct.",
+"D": "Seen with EBV."
+},
+"questionBankCategory": "GENERATED",
+"origin": "GENERATED",
+"generationSource": "Written by Claude, patterned on this concept's samplex questions",
+"bookTitle": "Robbins & Cotran Pathologic Basis of Disease",
+"bookEdition": "10e",
+"bookChapter": "Ch. 6 Diseases of the Immune System"
+},
+{
+"id": "GEN-PATHO-IMM-015",
+"subject": "PATHO",
+"topic": "Diseases of the Immune System",
+"lectureLabel": "Diseases of the Immune System",
+"questionType": "MCQ",
+"stem": "Anergy refers to:",
+"choices": {
+"A": "Death of self-reactive B cells in marrow",
+"B": "Rearrangement of receptor genes",
+"C": "Suppression by regulatory T cells",
+"D": "Long-lasting unresponsiveness of lymphocytes to an antigen"
+},
+"correctAnswer": "D",
+"correctAnswerText": "Long-lasting unresponsiveness of lymphocytes to an antigen",
+"rationale": "T cells that see antigen without costimulation become anergic.",
+"choiceRationales": {
+"A": "That is deletion.",
+"B": "That is receptor editing.",
+"C": "That is regulation.",
+"D": "Correct."
+},
+"questionBankCategory": "GENERATED",
+"origin": "GENERATED",
+"generationSource": "Written by Claude, patterned on this concept's samplex questions",
+"bookTitle": "Robbins & Cotran Pathologic Basis of Disease",
+"bookEdition": "10e",
+"bookChapter": "Ch. 6 Diseases of the Immune System"
+}
+],
+"Systemic lupus erythematosus": [
+{
+"id": "GEN-PATHO-IMM-016",
+"subject": "PATHO",
+"topic": "Diseases of the Immune System",
+"lectureLabel": "Diseases of the Immune System",
+"questionType": "MCQ",
+"stem": "The antibody most specific for systemic lupus erythematosus is:",
+"choices": {
+"A": "Anti-histone",
+"B": "Anti-double-stranded DNA",
+"C": "Rheumatoid factor",
+"D": "Antinuclear antibody"
+},
+"correctAnswer": "B",
+"correctAnswerText": "Anti-double-stranded DNA",
+"rationale": "Anti-Smith antibody is also highly specific.",
+"choiceRationales": {
+"A": "Drug-induced lupus.",
+"B": "Correct.",
+"C": "Rheumatoid arthritis.",
+"D": "Sensitive but not specific."
+},
+"questionBankCategory": "GENERATED",
+"origin": "GENERATED",
+"generationSource": "Written by Claude, patterned on this concept's samplex questions",
+"bookTitle": "Robbins & Cotran Pathologic Basis of Disease",
+"bookEdition": "10e",
+"bookChapter": "Ch. 6 Diseases of the Immune System"
+},
+{
+"id": "GEN-PATHO-IMM-017",
+"subject": "PATHO",
+"topic": "Diseases of the Immune System",
+"lectureLabel": "Diseases of the Immune System",
+"questionType": "MCQ",
+"stem": "Libman-Sacks endocarditis in lupus consists of:",
+"choices": {
+"A": "Small sterile vegetations on either or both sides of the valve leaflets",
+"B": "Small beady vegetations along closure lines only",
+"C": "Large friable infected vegetations",
+"D": "Calcified nodules"
+},
+"correctAnswer": "A",
+"correctAnswerText": "Small sterile vegetations on either or both sides of the valve leaflets",
+"rationale": "They are nonbacterial.",
+"choiceRationales": {
+"A": "Correct.",
+"B": "Rheumatic fever.",
+"C": "Infective endocarditis.",
+"D": "Calcific stenosis."
+},
+"questionBankCategory": "GENERATED",
+"origin": "GENERATED",
+"generationSource": "Written by Claude, patterned on this concept's samplex questions",
+"bookTitle": "Robbins & Cotran Pathologic Basis of Disease",
+"bookEdition": "10e",
+"bookChapter": "Ch. 6 Diseases of the Immune System"
+}
+],
+"Sjögren syndrome": [
+{
+"id": "GEN-PATHO-IMM-018",
+"subject": "PATHO",
+"topic": "Diseases of the Immune System",
+"lectureLabel": "Diseases of the Immune System",
+"questionType": "MCQ",
+"stem": "Sjögren syndrome is marked by:",
+"choices": {
+"A": "Lymphocytic infiltration of salivary and lacrimal glands with anti-SS-A and SS-B",
+"B": "Granulomas in the lungs",
+"C": "Vasculitis of large arteries",
+"D": "Skin fibrosis"
+},
+"correctAnswer": "A",
+"correctAnswerText": "Lymphocytic infiltration of salivary and lacrimal glands with anti-SS-A and SS-B",
+"rationale": "Patients have dry eyes and dry mouth and a higher risk of lymphoma.",
+"choiceRationales": {
+"A": "Correct.",
+"B": "Sarcoidosis.",
+"C": "Takayasu.",
+"D": "Systemic sclerosis."
+},
+"questionBankCategory": "GENERATED",
+"origin": "GENERATED",
+"generationSource": "Written by Claude, patterned on this concept's samplex questions",
+"bookTitle": "Robbins & Cotran Pathologic Basis of Disease",
+"bookEdition": "10e",
+"bookChapter": "Ch. 6 Diseases of the Immune System"
+},
+{
+"id": "GEN-PATHO-IMM-019",
+"subject": "PATHO",
+"topic": "Diseases of the Immune System",
+"lectureLabel": "Diseases of the Immune System",
+"questionType": "MCQ",
+"stem": "Patients with long-standing Sjögren syndrome have a higher risk of:",
+"choices": {
+"A": "Hepatocellular carcinoma",
+"B": "Glioma",
+"C": "Melanoma",
+"D": "Marginal zone (MALT) B-cell lymphoma"
+},
+"correctAnswer": "D",
+"correctAnswerText": "Marginal zone (MALT) B-cell lymphoma",
+"rationale": "Chronic B-cell stimulation in the glands drives it.",
+"choiceRationales": {
+"A": "Not linked.",
+"B": "Not linked.",
+"C": "Not linked.",
+"D": "Correct."
+},
+"questionBankCategory": "GENERATED",
+"origin": "GENERATED",
+"generationSource": "Written by Claude, patterned on this concept's samplex questions",
+"bookTitle": "Robbins & Cotran Pathologic Basis of Disease",
+"bookEdition": "10e",
+"bookChapter": "Ch. 6 Diseases of the Immune System"
+}
+],
+"Systemic sclerosis and CREST": [
+{
+"id": "GEN-PATHO-IMM-020",
+"subject": "PATHO",
+"topic": "Diseases of the Immune System",
+"lectureLabel": "Diseases of the Immune System",
+"questionType": "MCQ",
+"stem": "Limited systemic sclerosis (CREST) is associated with:",
+"choices": {
+"A": "Anti-centromere antibodies",
+"B": "Anti-Jo-1",
+"C": "Anti-Scl-70",
+"D": "Anti-dsDNA"
+},
+"correctAnswer": "A",
+"correctAnswerText": "Anti-centromere antibodies",
+"rationale": "Calcinosis, Raynaud, esophageal dysmotility, sclerodactyly, telangiectasia.",
+"choiceRationales": {
+"A": "Correct.",
+"B": "Myositis.",
+"C": "Diffuse scleroderma.",
+"D": "Lupus."
+},
+"questionBankCategory": "GENERATED",
+"origin": "GENERATED",
+"generationSource": "Written by Claude, patterned on this concept's samplex questions",
+"bookTitle": "Robbins & Cotran Pathologic Basis of Disease",
+"bookEdition": "10e",
+"bookChapter": "Ch. 6 Diseases of the Immune System"
+},
+{
+"id": "GEN-PATHO-IMM-021",
+"subject": "PATHO",
+"topic": "Diseases of the Immune System",
+"lectureLabel": "Diseases of the Immune System",
+"questionType": "MCQ",
+"stem": "The main cause of death in diffuse systemic sclerosis is involvement of:",
+"choices": {
+"A": "Lungs and kidneys",
+"B": "Bone marrow",
+"C": "Skin only",
+"D": "Liver"
+},
+"correctAnswer": "A",
+"correctAnswerText": "Lungs and kidneys",
+"rationale": "Interstitial fibrosis and scleroderma renal crisis are serious.",
+"choiceRationales": {
+"A": "Correct.",
+"B": "Rarely affected.",
+"C": "Skin is not fatal.",
+"D": "Rarely affected."
+},
+"questionBankCategory": "GENERATED",
+"origin": "GENERATED",
+"generationSource": "Written by Claude, patterned on this concept's samplex questions",
+"bookTitle": "Robbins & Cotran Pathologic Basis of Disease",
+"bookEdition": "10e",
+"bookChapter": "Ch. 6 Diseases of the Immune System"
+}
+],
+"Complement deficiencies and complement-mediated lysis": [
+{
+"id": "GEN-PATHO-IMM-022",
+"subject": "PATHO",
+"topic": "Diseases of the Immune System",
+"lectureLabel": "Diseases of the Immune System",
+"questionType": "MCQ",
+"stem": "Deficiency of C5 to C9 causes recurrent infection with:",
+"choices": {
+"A": "Fungi",
+"B": "Viruses",
+"C": "Staphylococcus aureus",
+"D": "Neisseria species"
+},
+"correctAnswer": "D",
+"correctAnswerText": "Neisseria species",
+"rationale": "The membrane attack complex is needed to kill Neisseria.",
+"choiceRationales": {
+"A": "Not linked.",
+"B": "Not linked.",
+"C": "Not specific.",
+"D": "Correct."
+},
+"questionBankCategory": "GENERATED",
+"origin": "GENERATED",
+"generationSource": "Written by Claude, patterned on this concept's samplex questions",
+"bookTitle": "Robbins & Cotran Pathologic Basis of Disease",
+"bookEdition": "10e",
+"bookChapter": "Ch. 6 Diseases of the Immune System"
+},
+{
+"id": "GEN-PATHO-IMM-023",
+"subject": "PATHO",
+"topic": "Diseases of the Immune System",
+"lectureLabel": "Diseases of the Immune System",
+"questionType": "MCQ",
+"stem": "Hereditary angioedema results from deficiency of:",
+"choices": {
+"A": "Factor H",
+"B": "C1 inhibitor",
+"C": "C3",
+"D": "C9"
+},
+"correctAnswer": "B",
+"correctAnswerText": "C1 inhibitor",
+"rationale": "Uncontrolled bradykinin causes swelling of skin and mucosa.",
+"choiceRationales": {
+"A": "Atypical HUS.",
+"B": "Correct.",
+"C": "Causes pyogenic infections.",
+"D": "Neisseria infections."
+},
+"questionBankCategory": "GENERATED",
+"origin": "GENERATED",
+"generationSource": "Written by Claude, patterned on this concept's samplex questions",
+"bookTitle": "Robbins & Cotran Pathologic Basis of Disease",
+"bookEdition": "10e",
+"bookChapter": "Ch. 6 Diseases of the Immune System"
+}
+],
+"Primary immunodeficiencies: SCID, Bruton, DiGeorge, CGD, IgA deficiency": [
+{
+"id": "GEN-PATHO-IMM-024",
+"subject": "PATHO",
+"topic": "Diseases of the Immune System",
+"lectureLabel": "Diseases of the Immune System",
+"questionType": "MCQ",
+"stem": "X-linked agammaglobulinemia (Bruton) results from a defect in:",
+"choices": {
+"A": "The common gamma chain",
+"B": "Adenosine deaminase",
+"C": "NADPH oxidase",
+"D": "Bruton tyrosine kinase, blocking B-cell maturation"
+},
+"correctAnswer": "D",
+"correctAnswerText": "Bruton tyrosine kinase, blocking B-cell maturation",
+"rationale": "Infections begin after maternal antibodies wane, around 6 months.",
+"choiceRationales": {
+"A": "X-linked SCID.",
+"B": "Autosomal SCID.",
+"C": "CGD.",
+"D": "Correct."
+},
+"questionBankCategory": "GENERATED",
+"origin": "GENERATED",
+"generationSource": "Written by Claude, patterned on this concept's samplex questions",
+"bookTitle": "Robbins & Cotran Pathologic Basis of Disease",
+"bookEdition": "10e",
+"bookChapter": "Ch. 6 Diseases of the Immune System"
+},
+{
+"id": "GEN-PATHO-IMM-025",
+"subject": "PATHO",
+"topic": "Diseases of the Immune System",
+"lectureLabel": "Diseases of the Immune System",
+"questionType": "MCQ",
+"stem": "DiGeorge syndrome causes infections and tetany because of:",
+"choices": {
+"A": "Thymic and parathyroid hypoplasia from a 22q11 deletion",
+"B": "Absent B cells",
+"C": "NADPH oxidase defect",
+"D": "Complement deficiency"
+},
+"correctAnswer": "A",
+"correctAnswerText": "Thymic and parathyroid hypoplasia from a 22q11 deletion",
+"rationale": "T cells are low; calcium is low.",
+"choiceRationales": {
+"A": "Correct.",
+"B": "Bruton.",
+"C": "CGD.",
+"D": "Not the cause."
+},
+"questionBankCategory": "GENERATED",
+"origin": "GENERATED",
+"generationSource": "Written by Claude, patterned on this concept's samplex questions",
+"bookTitle": "Robbins & Cotran Pathologic Basis of Disease",
+"bookEdition": "10e",
+"bookChapter": "Ch. 6 Diseases of the Immune System"
+},
+{
+"id": "GEN-PATHO-IMM-026",
+"subject": "PATHO",
+"topic": "Diseases of the Immune System",
+"lectureLabel": "Diseases of the Immune System",
+"questionType": "MCQ",
+"stem": "The most common primary immunodeficiency is:",
+"choices": {
+"A": "Selective IgA deficiency",
+"B": "Bruton agammaglobulinemia",
+"C": "SCID",
+"D": "Wiskott-Aldrich syndrome"
+},
+"correctAnswer": "A",
+"correctAnswerText": "Selective IgA deficiency",
+"rationale": "Many patients have no symptoms; anaphylaxis can follow blood transfusion.",
+"choiceRationales": {
+"A": "Correct.",
+"B": "Rare.",
+"C": "Rare.",
+"D": "Rare."
+},
+"questionBankCategory": "GENERATED",
+"origin": "GENERATED",
+"generationSource": "Written by Claude, patterned on this concept's samplex questions",
+"bookTitle": "Robbins & Cotran Pathologic Basis of Disease",
+"bookEdition": "10e",
+"bookChapter": "Ch. 6 Diseases of the Immune System"
+}
+],
+"HIV/AIDS, opportunistic infections and Kaposi sarcoma": [
+{
+"id": "GEN-PATHO-IMM-027",
+"subject": "PATHO",
+"topic": "Diseases of the Immune System",
+"lectureLabel": "Diseases of the Immune System",
+"questionType": "MCQ",
+"stem": "HIV binds CD4 using the viral protein:",
+"choices": {
+"A": "gp120",
+"B": "Reverse transcriptase",
+"C": "gp41",
+"D": "p24"
+},
+"correctAnswer": "A",
+"correctAnswerText": "gp120",
+"rationale": "CCR5 or CXCR4 act as coreceptors; gp41 mediates fusion.",
+"choiceRationales": {
+"A": "Correct.",
+"B": "Enzyme.",
+"C": "Fusion.",
+"D": "Capsid."
+},
+"questionBankCategory": "GENERATED",
+"origin": "GENERATED",
+"generationSource": "Written by Claude, patterned on this concept's samplex questions",
+"bookTitle": "Robbins & Cotran Pathologic Basis of Disease",
+"bookEdition": "10e",
+"bookChapter": "Ch. 6 Diseases of the Immune System"
+},
+{
+"id": "GEN-PATHO-IMM-028",
+"subject": "PATHO",
+"topic": "Diseases of the Immune System",
+"lectureLabel": "Diseases of the Immune System",
+"questionType": "MCQ",
+"stem": "Kaposi sarcoma in AIDS is caused by:",
+"choices": {
+"A": "HPV",
+"B": "Human herpesvirus 8",
+"C": "Cytomegalovirus",
+"D": "Epstein-Barr virus"
+},
+"correctAnswer": "B",
+"correctAnswerText": "Human herpesvirus 8",
+"rationale": "Tumor cells are of endothelial origin.",
+"choiceRationales": {
+"A": "Linked to anogenital cancers.",
+"B": "Correct.",
+"C": "Opportunistic infection.",
+"D": "Linked to lymphomas."
+},
+"questionBankCategory": "GENERATED",
+"origin": "GENERATED",
+"generationSource": "Written by Claude, patterned on this concept's samplex questions",
+"bookTitle": "Robbins & Cotran Pathologic Basis of Disease",
+"bookEdition": "10e",
+"bookChapter": "Ch. 6 Diseases of the Immune System"
+}
+]
+},
+"Neoplasia & Cancer Genetics": {
+"Naming tumors: benign vs malignant, epithelial vs mesenchymal": [
+{
+"id": "GEN-PATHO-NEO-001",
+"subject": "PATHO",
+"topic": "Neoplasia & Cancer Genetics",
+"lectureLabel": "Neoplasia & Cancer Genetics",
+"questionType": "MCQ",
+"stem": "A malignant tumor of fat is called:",
+"choices": {
+"A": "Lipoblastoma",
+"B": "Lipoma",
+"C": "Lipocarcinoma",
+"D": "Liposarcoma"
+},
+"correctAnswer": "D",
+"correctAnswerText": "Liposarcoma",
+"rationale": "Malignant mesenchymal tumors end in -sarcoma.",
+"choiceRationales": {
+"A": "A benign childhood tumor.",
+"B": "Benign.",
+"C": "Not a term.",
+"D": "Correct."
+},
+"questionBankCategory": "GENERATED",
+"origin": "GENERATED",
+"generationSource": "Written by Claude, patterned on this concept's samplex questions",
+"bookTitle": "Robbins & Cotran Pathologic Basis of Disease",
+"bookEdition": "10e",
+"bookChapter": "Ch. 7 Neoplasia"
+},
+{
+"id": "GEN-PATHO-NEO-002",
+"subject": "PATHO",
+"topic": "Neoplasia & Cancer Genetics",
+"lectureLabel": "Neoplasia & Cancer Genetics",
+"questionType": "MCQ",
+"stem": "Which of these names a malignant tumor despite ending in -oma?",
+"choices": {
+"A": "Hemangioma",
+"B": "Leiomyoma",
+"C": "Melanoma",
+"D": "Adenoma"
+},
+"correctAnswer": "C",
+"correctAnswerText": "Melanoma",
+"rationale": "Lymphoma, mesothelioma and seminoma are other exceptions.",
+"choiceRationales": {
+"A": "Benign.",
+"B": "Benign.",
+"C": "Correct.",
+"D": "Benign."
+},
+"questionBankCategory": "GENERATED",
+"origin": "GENERATED",
+"generationSource": "Written by Claude, patterned on this concept's samplex questions",
+"bookTitle": "Robbins & Cotran Pathologic Basis of Disease",
+"bookEdition": "10e",
+"bookChapter": "Ch. 7 Neoplasia"
+}
+],
+"Mixed tumors, teratoma, hamartoma and choristoma": [
+{
+"id": "GEN-PATHO-NEO-003",
+"subject": "PATHO",
+"topic": "Neoplasia & Cancer Genetics",
+"lectureLabel": "Neoplasia & Cancer Genetics",
+"questionType": "MCQ",
+"stem": "A mature cystic teratoma of the ovary contains:",
+"choices": {
+"A": "Only glandular epithelium",
+"B": "Only smooth muscle",
+"C": "Normal pancreas in an abnormal site",
+"D": "Tissues from more than one germ layer, such as skin, hair and teeth"
+},
+"correctAnswer": "D",
+"correctAnswerText": "Tissues from more than one germ layer, such as skin, hair and teeth",
+"rationale": "It arises from totipotent germ cells.",
+"choiceRationales": {
+"A": "Not a teratoma.",
+"B": "Not a teratoma.",
+"C": "That is a choristoma.",
+"D": "Correct."
+},
+"questionBankCategory": "GENERATED",
+"origin": "GENERATED",
+"generationSource": "Written by Claude, patterned on this concept's samplex questions",
+"bookTitle": "Robbins & Cotran Pathologic Basis of Disease",
+"bookEdition": "10e",
+"bookChapter": "Ch. 7 Neoplasia"
+},
+{
+"id": "GEN-PATHO-NEO-004",
+"subject": "PATHO",
+"topic": "Neoplasia & Cancer Genetics",
+"lectureLabel": "Neoplasia & Cancer Genetics",
+"questionType": "MCQ",
+"stem": "A hamartoma is:",
+"choices": {
+"A": "Normal tissue in an abnormal site",
+"B": "A malignant mixed tumor",
+"C": "A tumor of germ cells",
+"D": "A disorganized mass of tissue native to that site"
+},
+"correctAnswer": "D",
+"correctAnswerText": "A disorganized mass of tissue native to that site",
+"rationale": "Pulmonary hamartoma is a common example.",
+"choiceRationales": {
+"A": "That is a choristoma.",
+"B": "Not a hamartoma.",
+"C": "That is a teratoma.",
+"D": "Correct."
+},
+"questionBankCategory": "GENERATED",
+"origin": "GENERATED",
+"generationSource": "Written by Claude, patterned on this concept's samplex questions",
+"bookTitle": "Robbins & Cotran Pathologic Basis of Disease",
+"bookEdition": "10e",
+"bookChapter": "Ch. 7 Neoplasia"
+}
+],
+"Benign vs malignant features: differentiation, anaplasia and invasion": [
+{
+"id": "GEN-PATHO-NEO-005",
+"subject": "PATHO",
+"topic": "Neoplasia & Cancer Genetics",
+"lectureLabel": "Neoplasia & Cancer Genetics",
+"questionType": "MCQ",
+"stem": "The single most reliable sign that a tumor is malignant is:",
+"choices": {
+"A": "Metastasis",
+"B": "Pleomorphism",
+"C": "Rapid growth",
+"D": "Large size"
+},
+"correctAnswer": "A",
+"correctAnswerText": "Metastasis",
+"rationale": "Only malignant tumors metastasize.",
+"choiceRationales": {
+"A": "Correct.",
+"B": "Can occur in benign tumors.",
+"C": "Some benign tumors grow fast.",
+"D": "Benign tumors can be large."
+},
+"questionBankCategory": "GENERATED",
+"origin": "GENERATED",
+"generationSource": "Written by Claude, patterned on this concept's samplex questions",
+"bookTitle": "Robbins & Cotran Pathologic Basis of Disease",
+"bookEdition": "10e",
+"bookChapter": "Ch. 7 Neoplasia"
+},
+{
+"id": "GEN-PATHO-NEO-006",
+"subject": "PATHO",
+"topic": "Neoplasia & Cancer Genetics",
+"lectureLabel": "Neoplasia & Cancer Genetics",
+"questionType": "MCQ",
+"stem": "Anaplasia refers to:",
+"choices": {
+"A": "Lack of differentiation in tumor cells",
+"B": "Change of one cell type to another",
+"C": "Shrinkage of cells",
+"D": "Increase in cell number"
+},
+"correctAnswer": "A",
+"correctAnswerText": "Lack of differentiation in tumor cells",
+"rationale": "Pleomorphism, hyperchromasia and atypical mitoses are features.",
+"choiceRationales": {
+"A": "Correct.",
+"B": "Metaplasia.",
+"C": "Atrophy.",
+"D": "Hyperplasia."
+},
+"questionBankCategory": "GENERATED",
+"origin": "GENERATED",
+"generationSource": "Written by Claude, patterned on this concept's samplex questions",
+"bookTitle": "Robbins & Cotran Pathologic Basis of Disease",
+"bookEdition": "10e",
+"bookChapter": "Ch. 7 Neoplasia"
+}
+],
+"Recognizing carcinoma types on histology": [
+{
+"id": "GEN-PATHO-NEO-007",
+"subject": "PATHO",
+"topic": "Neoplasia & Cancer Genetics",
+"lectureLabel": "Neoplasia & Cancer Genetics",
+"questionType": "MCQ",
+"stem": "Keratin pearls and intercellular bridges indicate:",
+"choices": {
+"A": "Small cell carcinoma",
+"B": "Adenocarcinoma",
+"C": "Squamous cell carcinoma",
+"D": "Urothelial carcinoma"
+},
+"correctAnswer": "C",
+"correctAnswerText": "Squamous cell carcinoma",
+"rationale": "They show squamous differentiation.",
+"choiceRationales": {
+"A": "Small blue cells.",
+"B": "Glands and mucin.",
+"C": "Correct.",
+"D": "Not typical."
+},
+"questionBankCategory": "GENERATED",
+"origin": "GENERATED",
+"generationSource": "Written by Claude, patterned on this concept's samplex questions",
+"bookTitle": "Robbins & Cotran Pathologic Basis of Disease",
+"bookEdition": "10e",
+"bookChapter": "Ch. 7 Neoplasia"
+},
+{
+"id": "GEN-PATHO-NEO-008",
+"subject": "PATHO",
+"topic": "Neoplasia & Cancer Genetics",
+"lectureLabel": "Neoplasia & Cancer Genetics",
+"questionType": "MCQ",
+"stem": "Back-to-back glands invading stroma point to:",
+"choices": {
+"A": "Squamous cell carcinoma",
+"B": "Sarcoma",
+"C": "Adenocarcinoma",
+"D": "Lymphoma"
+},
+"correctAnswer": "C",
+"correctAnswerText": "Adenocarcinoma",
+"rationale": "Gland formation shows glandular differentiation.",
+"choiceRationales": {
+"A": "Keratin.",
+"B": "Spindle cells.",
+"C": "Correct.",
+"D": "Sheets of lymphoid cells."
+},
+"questionBankCategory": "GENERATED",
+"origin": "GENERATED",
+"generationSource": "Written by Claude, patterned on this concept's samplex questions",
+"bookTitle": "Robbins & Cotran Pathologic Basis of Disease",
+"bookEdition": "10e",
+"bookChapter": "Ch. 7 Neoplasia"
+}
+],
+"Grading and staging": [
+{
+"id": "GEN-PATHO-NEO-009",
+"subject": "PATHO",
+"topic": "Neoplasia & Cancer Genetics",
+"lectureLabel": "Neoplasia & Cancer Genetics",
+"questionType": "MCQ",
+"stem": "Tumor grade is based on:",
+"choices": {
+"A": "Size of the primary tumor",
+"B": "Degree of differentiation and number of mitoses",
+"C": "Lymph node spread",
+"D": "Distant metastasis"
+},
+"correctAnswer": "B",
+"correctAnswerText": "Degree of differentiation and number of mitoses",
+"rationale": "Stage, not grade, uses size and spread.",
+"choiceRationales": {
+"A": "Stage.",
+"B": "Correct.",
+"C": "Stage.",
+"D": "Stage."
+},
+"questionBankCategory": "GENERATED",
+"origin": "GENERATED",
+"generationSource": "Written by Claude, patterned on this concept's samplex questions",
+"bookTitle": "Robbins & Cotran Pathologic Basis of Disease",
+"bookEdition": "10e",
+"bookChapter": "Ch. 7 Neoplasia"
+},
+{
+"id": "GEN-PATHO-NEO-010",
+"subject": "PATHO",
+"topic": "Neoplasia & Cancer Genetics",
+"lectureLabel": "Neoplasia & Cancer Genetics",
+"questionType": "MCQ",
+"stem": "The best predictor of prognosis for most cancers is:",
+"choices": {
+"A": "Stage",
+"B": "Tumor color",
+"C": "Patient age",
+"D": "Grade"
+},
+"correctAnswer": "A",
+"correctAnswerText": "Stage",
+"rationale": "TNM staging reflects size, nodes and metastasis.",
+"choiceRationales": {
+"A": "Correct.",
+"B": "Not relevant.",
+"C": "Less predictive.",
+"D": "Less predictive."
+},
+"questionBankCategory": "GENERATED",
+"origin": "GENERATED",
+"generationSource": "Written by Claude, patterned on this concept's samplex questions",
+"bookTitle": "Robbins & Cotran Pathologic Basis of Disease",
+"bookEdition": "10e",
+"bookChapter": "Ch. 7 Neoplasia"
+}
+],
+"Routes of spread and metastasis": [
+{
+"id": "GEN-PATHO-NEO-011",
+"subject": "PATHO",
+"topic": "Neoplasia & Cancer Genetics",
+"lectureLabel": "Neoplasia & Cancer Genetics",
+"questionType": "MCQ",
+"stem": "Sarcomas typically spread first by:",
+"choices": {
+"A": "Direct implantation",
+"B": "The bloodstream",
+"C": "Seeding of body cavities",
+"D": "Lymphatics"
+},
+"correctAnswer": "B",
+"correctAnswerText": "The bloodstream",
+"rationale": "Carcinomas typically spread first by lymphatics.",
+"choiceRationales": {
+"A": "Rare.",
+"B": "Correct.",
+"C": "Ovarian carcinoma.",
+"D": "Carcinomas."
+},
+"questionBankCategory": "GENERATED",
+"origin": "GENERATED",
+"generationSource": "Written by Claude, patterned on this concept's samplex questions",
+"bookTitle": "Robbins & Cotran Pathologic Basis of Disease",
+"bookEdition": "10e",
+"bookChapter": "Ch. 7 Neoplasia"
+},
+{
+"id": "GEN-PATHO-NEO-012",
+"subject": "PATHO",
+"topic": "Neoplasia & Cancer Genetics",
+"lectureLabel": "Neoplasia & Cancer Genetics",
+"questionType": "MCQ",
+"stem": "Pseudomyxoma peritonei is an example of spread by:",
+"choices": {
+"A": "Lymphatic spread",
+"B": "Seeding of body cavities",
+"C": "Perineural spread",
+"D": "Hematogenous spread"
+},
+"correctAnswer": "B",
+"correctAnswerText": "Seeding of body cavities",
+"rationale": "Mucinous tumors of appendix or ovary fill the peritoneum with mucin.",
+"choiceRationales": {
+"A": "Not the route.",
+"B": "Correct.",
+"C": "Not the route.",
+"D": "Not the route."
+},
+"questionBankCategory": "GENERATED",
+"origin": "GENERATED",
+"generationSource": "Written by Claude, patterned on this concept's samplex questions",
+"bookTitle": "Robbins & Cotran Pathologic Basis of Disease",
+"bookEdition": "10e",
+"bookChapter": "Ch. 7 Neoplasia"
+}
+],
+"Diagnosing cancer: biopsy, FNA, Pap smear, IHC and tumor markers": [
+{
+"id": "GEN-PATHO-NEO-013",
+"subject": "PATHO",
+"topic": "Neoplasia & Cancer Genetics",
+"lectureLabel": "Neoplasia & Cancer Genetics",
+"questionType": "MCQ",
+"stem": "Fine needle aspiration cannot show:",
+"choices": {
+"A": "Invasion of the stroma",
+"B": "Mitoses",
+"C": "Cell atypia",
+"D": "Cell type"
+},
+"correctAnswer": "A",
+"correctAnswerText": "Invasion of the stroma",
+"rationale": "FNA gives cells, not tissue architecture.",
+"choiceRationales": {
+"A": "Correct.",
+"B": "Can be seen.",
+"C": "Can be seen.",
+"D": "Can be seen."
+},
+"questionBankCategory": "GENERATED",
+"origin": "GENERATED",
+"generationSource": "Written by Claude, patterned on this concept's samplex questions",
+"bookTitle": "Robbins & Cotran Pathologic Basis of Disease",
+"bookEdition": "10e",
+"bookChapter": "Ch. 7 Neoplasia"
+},
+{
+"id": "GEN-PATHO-NEO-014",
+"subject": "PATHO",
+"topic": "Neoplasia & Cancer Genetics",
+"lectureLabel": "Neoplasia & Cancer Genetics",
+"questionType": "MCQ",
+"stem": "Carcinoembryonic antigen (CEA) is a tumor marker most often used for:",
+"choices": {
+"A": "Colorectal carcinoma",
+"B": "Germ cell tumors",
+"C": "Hepatocellular carcinoma",
+"D": "Prostate cancer"
+},
+"correctAnswer": "A",
+"correctAnswerText": "Colorectal carcinoma",
+"rationale": "It is used to follow treatment more than to diagnose.",
+"choiceRationales": {
+"A": "Correct.",
+"B": "AFP and hCG.",
+"C": "Alpha-fetoprotein.",
+"D": "PSA."
+},
+"questionBankCategory": "GENERATED",
+"origin": "GENERATED",
+"generationSource": "Written by Claude, patterned on this concept's samplex questions",
+"bookTitle": "Robbins & Cotran Pathologic Basis of Disease",
+"bookEdition": "10e",
+"bookChapter": "Ch. 7 Neoplasia"
+}
+],
+"Oncogenes and growth factor receptors": [
+{
+"id": "GEN-PATHO-NEO-015",
+"subject": "PATHO",
+"topic": "Neoplasia & Cancer Genetics",
+"lectureLabel": "Neoplasia & Cancer Genetics",
+"questionType": "MCQ",
+"stem": "KRAS mutations drive cancer because the mutant protein:",
+"choices": {
+"A": "Loses its kinase activity",
+"B": "Blocks apoptosis directly",
+"C": "Stays bound to GTP and keeps signaling",
+"D": "Repairs DNA poorly"
+},
+"correctAnswer": "C",
+"correctAnswerText": "Stays bound to GTP and keeps signaling",
+"rationale": "RAS is the most commonly mutated oncogene.",
+"choiceRationales": {
+"A": "RAS is a GTPase.",
+"B": "Not its role.",
+"C": "Correct.",
+"D": "Not its role."
+},
+"questionBankCategory": "GENERATED",
+"origin": "GENERATED",
+"generationSource": "Written by Claude, patterned on this concept's samplex questions",
+"bookTitle": "Robbins & Cotran Pathologic Basis of Disease",
+"bookEdition": "10e",
+"bookChapter": "Ch. 7 Neoplasia"
+},
+{
+"id": "GEN-PATHO-NEO-016",
+"subject": "PATHO",
+"topic": "Neoplasia & Cancer Genetics",
+"lectureLabel": "Neoplasia & Cancer Genetics",
+"questionType": "MCQ",
+"stem": "EGFR is an example of an oncogene encoding a:",
+"choices": {
+"A": "Tumor suppressor",
+"B": "Cyclin",
+"C": "Growth factor receptor",
+"D": "Transcription factor"
+},
+"correctAnswer": "C",
+"correctAnswerText": "Growth factor receptor",
+"rationale": "Mutated EGFR is common in lung adenocarcinoma of non-smokers.",
+"choiceRationales": {
+"A": "It is an oncogene.",
+"B": "Cyclin D.",
+"C": "Correct.",
+"D": "MYC."
+},
+"questionBankCategory": "GENERATED",
+"origin": "GENERATED",
+"generationSource": "Written by Claude, patterned on this concept's samplex questions",
+"bookTitle": "Robbins & Cotran Pathologic Basis of Disease",
+"bookEdition": "10e",
+"bookChapter": "Ch. 7 Neoplasia"
+}
+],
+"Tumor suppressors: RB, p53, APC and the two-hit hypothesis": [
+{
+"id": "GEN-PATHO-NEO-017",
+"subject": "PATHO",
+"topic": "Neoplasia & Cancer Genetics",
+"lectureLabel": "Neoplasia & Cancer Genetics",
+"questionType": "MCQ",
+"stem": "RB stops the cell cycle by:",
+"choices": {
+"A": "Binding p53",
+"B": "Activating telomerase",
+"C": "Binding E2F when hypophosphorylated",
+"D": "Phosphorylating cyclins"
+},
+"correctAnswer": "C",
+"correctAnswerText": "Binding E2F when hypophosphorylated",
+"rationale": "Cyclin D-CDK4 phosphorylates RB, releasing E2F.",
+"choiceRationales": {
+"A": "Not its role.",
+"B": "Not its role.",
+"C": "Correct.",
+"D": "Not its role."
+},
+"questionBankCategory": "GENERATED",
+"origin": "GENERATED",
+"generationSource": "Written by Claude, patterned on this concept's samplex questions",
+"bookTitle": "Robbins & Cotran Pathologic Basis of Disease",
+"bookEdition": "10e",
+"bookChapter": "Ch. 7 Neoplasia"
+},
+{
+"id": "GEN-PATHO-NEO-018",
+"subject": "PATHO",
+"topic": "Neoplasia & Cancer Genetics",
+"lectureLabel": "Neoplasia & Cancer Genetics",
+"questionType": "MCQ",
+"stem": "Knudson's two-hit hypothesis explains why inherited retinoblastoma:",
+"choices": {
+"A": "Is caused by an oncogene",
+"B": "Is often bilateral and occurs earlier",
+"C": "Is always unilateral",
+"D": "Needs no mutation"
+},
+"correctAnswer": "B",
+"correctAnswerText": "Is often bilateral and occurs earlier",
+"rationale": "One hit is inherited; only one more is needed in any retinal cell.",
+"choiceRationales": {
+"A": "RB is a tumor suppressor.",
+"B": "Correct.",
+"C": "Sporadic cases are unilateral.",
+"D": "Two hits are needed."
+},
+"questionBankCategory": "GENERATED",
+"origin": "GENERATED",
+"generationSource": "Written by Claude, patterned on this concept's samplex questions",
+"bookTitle": "Robbins & Cotran Pathologic Basis of Disease",
+"bookEdition": "10e",
+"bookChapter": "Ch. 7 Neoplasia"
+}
+],
+"Hallmarks: evading apoptosis, immortality, angiogenesis, Warburg metabolism": [
+{
+"id": "GEN-PATHO-NEO-019",
+"subject": "PATHO",
+"topic": "Neoplasia & Cancer Genetics",
+"lectureLabel": "Neoplasia & Cancer Genetics",
+"questionType": "MCQ",
+"stem": "Tumors grow beyond 1 to 2 mm only after they induce:",
+"choices": {
+"A": "Angiogenesis, mainly through VEGF",
+"B": "Senescence",
+"C": "Metaplasia",
+"D": "Apoptosis"
+},
+"correctAnswer": "A",
+"correctAnswerText": "Angiogenesis, mainly through VEGF",
+"rationale": "Oxygen cannot diffuse farther without new vessels.",
+"choiceRationales": {
+"A": "Correct.",
+"B": "Blocks growth.",
+"C": "Not relevant.",
+"D": "Blocks growth."
+},
+"questionBankCategory": "GENERATED",
+"origin": "GENERATED",
+"generationSource": "Written by Claude, patterned on this concept's samplex questions",
+"bookTitle": "Robbins & Cotran Pathologic Basis of Disease",
+"bookEdition": "10e",
+"bookChapter": "Ch. 7 Neoplasia"
+},
+{
+"id": "GEN-PATHO-NEO-020",
+"subject": "PATHO",
+"topic": "Neoplasia & Cancer Genetics",
+"lectureLabel": "Neoplasia & Cancer Genetics",
+"questionType": "MCQ",
+"stem": "Cancer cells use aerobic glycolysis (the Warburg effect) because it:",
+"choices": {
+"A": "Supplies building blocks for new cells",
+"B": "Prevents angiogenesis",
+"C": "Needs no glucose",
+"D": "Makes more ATP than oxidative phosphorylation"
+},
+"correctAnswer": "A",
+"correctAnswerText": "Supplies building blocks for new cells",
+"rationale": "Intermediates feed synthesis of lipids, proteins and nucleotides.",
+"choiceRationales": {
+"A": "Correct.",
+"B": "Not its role.",
+"C": "Glucose use rises.",
+"D": "It makes less ATP."
+},
+"questionBankCategory": "GENERATED",
+"origin": "GENERATED",
+"generationSource": "Written by Claude, patterned on this concept's samplex questions",
+"bookTitle": "Robbins & Cotran Pathologic Basis of Disease",
+"bookEdition": "10e",
+"bookChapter": "Ch. 7 Neoplasia"
+}
+],
+"Invasion and cell adhesion: E-cadherin and anoikis": [
+{
+"id": "GEN-PATHO-NEO-021",
+"subject": "PATHO",
+"topic": "Neoplasia & Cancer Genetics",
+"lectureLabel": "Neoplasia & Cancer Genetics",
+"questionType": "MCQ",
+"stem": "Loss of E-cadherin helps carcinoma cells to:",
+"choices": {
+"A": "Divide faster",
+"B": "Avoid apoptosis",
+"C": "Recruit blood vessels",
+"D": "Detach from each other and invade"
+},
+"correctAnswer": "D",
+"correctAnswerText": "Detach from each other and invade",
+"rationale": "It is the first step of invasion.",
+"choiceRationales": {
+"A": "Not its role.",
+"B": "Not its role.",
+"C": "Not its role.",
+"D": "Correct."
+},
+"questionBankCategory": "GENERATED",
+"origin": "GENERATED",
+"generationSource": "Written by Claude, patterned on this concept's samplex questions",
+"bookTitle": "Robbins & Cotran Pathologic Basis of Disease",
+"bookEdition": "10e",
+"bookChapter": "Ch. 7 Neoplasia"
+}
+],
+"DNA repair defects: BRCA, mismatch repair, microsatellite instability": [
+{
+"id": "GEN-PATHO-NEO-022",
+"subject": "PATHO",
+"topic": "Neoplasia & Cancer Genetics",
+"lectureLabel": "Neoplasia & Cancer Genetics",
+"questionType": "MCQ",
+"stem": "Microsatellite instability is the hallmark of tumors with defects in:",
+"choices": {
+"A": "BRCA1",
+"B": "p53",
+"C": "RB",
+"D": "DNA mismatch repair genes such as MLH1"
+},
+"correctAnswer": "D",
+"correctAnswerText": "DNA mismatch repair genes such as MLH1",
+"rationale": "Seen in Lynch syndrome colon cancers.",
+"choiceRationales": {
+"A": "Homologous recombination.",
+"B": "Checkpoint.",
+"C": "Cell cycle.",
+"D": "Correct."
+},
+"questionBankCategory": "GENERATED",
+"origin": "GENERATED",
+"generationSource": "Written by Claude, patterned on this concept's samplex questions",
+"bookTitle": "Robbins & Cotran Pathologic Basis of Disease",
+"bookEdition": "10e",
+"bookChapter": "Ch. 7 Neoplasia"
+},
+{
+"id": "GEN-PATHO-NEO-023",
+"subject": "PATHO",
+"topic": "Neoplasia & Cancer Genetics",
+"lectureLabel": "Neoplasia & Cancer Genetics",
+"questionType": "MCQ",
+"stem": "BRCA1 and BRCA2 are needed for:",
+"choices": {
+"A": "Telomere maintenance",
+"B": "Nucleotide excision repair",
+"C": "Mismatch repair",
+"D": "Homologous recombination repair of double-strand breaks"
+},
+"correctAnswer": "D",
+"correctAnswerText": "Homologous recombination repair of double-strand breaks",
+"rationale": "Carriers have high risks of breast and ovarian cancer.",
+"choiceRationales": {
+"A": "Telomerase.",
+"B": "Xeroderma pigmentosum.",
+"C": "MLH1, MSH2.",
+"D": "Correct."
+},
+"questionBankCategory": "GENERATED",
+"origin": "GENERATED",
+"generationSource": "Written by Claude, patterned on this concept's samplex questions",
+"bookTitle": "Robbins & Cotran Pathologic Basis of Disease",
+"bookEdition": "10e",
+"bookChapter": "Ch. 7 Neoplasia"
+}
+],
+"Oncogenic viruses and UV: HPV E6/E7, EBV": [
+{
+"id": "GEN-PATHO-NEO-024",
+"subject": "PATHO",
+"topic": "Neoplasia & Cancer Genetics",
+"lectureLabel": "Neoplasia & Cancer Genetics",
+"questionType": "MCQ",
+"stem": "HPV E7 protein promotes cervical cancer by:",
+"choices": {
+"A": "Degrading p53",
+"B": "Blocking telomerase",
+"C": "Binding and inactivating RB",
+"D": "Activating EGFR"
+},
+"correctAnswer": "C",
+"correctAnswerText": "Binding and inactivating RB",
+"rationale": "E6 degrades p53.",
+"choiceRationales": {
+"A": "That is E6.",
+"B": "Not its action.",
+"C": "Correct.",
+"D": "Not its action."
+},
+"questionBankCategory": "GENERATED",
+"origin": "GENERATED",
+"generationSource": "Written by Claude, patterned on this concept's samplex questions",
+"bookTitle": "Robbins & Cotran Pathologic Basis of Disease",
+"bookEdition": "10e",
+"bookChapter": "Ch. 7 Neoplasia"
+},
+{
+"id": "GEN-PATHO-NEO-025",
+"subject": "PATHO",
+"topic": "Neoplasia & Cancer Genetics",
+"lectureLabel": "Neoplasia & Cancer Genetics",
+"questionType": "MCQ",
+"stem": "Epstein-Barr virus is associated with:",
+"choices": {
+"A": "Kaposi sarcoma",
+"B": "Burkitt lymphoma and nasopharyngeal carcinoma",
+"C": "Hepatocellular carcinoma",
+"D": "Cervical carcinoma"
+},
+"correctAnswer": "B",
+"correctAnswerText": "Burkitt lymphoma and nasopharyngeal carcinoma",
+"rationale": "It infects B cells and some epithelial cells.",
+"choiceRationales": {
+"A": "HHV-8.",
+"B": "Correct.",
+"C": "HBV and HCV.",
+"D": "HPV."
+},
+"questionBankCategory": "GENERATED",
+"origin": "GENERATED",
+"generationSource": "Written by Claude, patterned on this concept's samplex questions",
+"bookTitle": "Robbins & Cotran Pathologic Basis of Disease",
+"bookEdition": "10e",
+"bookChapter": "Ch. 7 Neoplasia"
+}
+],
+"Immune response to tumors: CD8 T cells and checkpoints": [
+{
+"id": "GEN-PATHO-NEO-026",
+"subject": "PATHO",
+"topic": "Neoplasia & Cancer Genetics",
+"lectureLabel": "Neoplasia & Cancer Genetics",
+"questionType": "MCQ",
+"stem": "Tumor cells escape immune attack by expressing:",
+"choices": {
+"A": "PD-L1, which inhibits T cells through PD-1",
+"B": "IL-2",
+"C": "More tumor antigens",
+"D": "More MHC class I"
+},
+"correctAnswer": "A",
+"correctAnswerText": "PD-L1, which inhibits T cells through PD-1",
+"rationale": "Checkpoint inhibitors block PD-1 or PD-L1.",
+"choiceRationales": {
+"A": "Correct.",
+"B": "Would stimulate T cells.",
+"C": "Would help immunity.",
+"D": "Would help T cells see them."
+},
+"questionBankCategory": "GENERATED",
+"origin": "GENERATED",
+"generationSource": "Written by Claude, patterned on this concept's samplex questions",
+"bookTitle": "Robbins & Cotran Pathologic Basis of Disease",
+"bookEdition": "10e",
+"bookChapter": "Ch. 7 Neoplasia"
+}
+],
+"Cachexia and paraneoplastic syndromes": [
+{
+"id": "GEN-PATHO-NEO-027",
+"subject": "PATHO",
+"topic": "Neoplasia & Cancer Genetics",
+"lectureLabel": "Neoplasia & Cancer Genetics",
+"questionType": "MCQ",
+"stem": "The most common paraneoplastic syndrome is:",
+"choices": {
+"A": "Hypercalcemia",
+"B": "SIADH",
+"C": "Cushing syndrome",
+"D": "Acanthosis nigricans"
+},
+"correctAnswer": "A",
+"correctAnswerText": "Hypercalcemia",
+"rationale": "It is often due to PTH-related protein from squamous carcinomas.",
+"choiceRationales": {
+"A": "Correct.",
+"B": "Less common.",
+"C": "Less common.",
+"D": "Less common."
+},
+"questionBankCategory": "GENERATED",
+"origin": "GENERATED",
+"generationSource": "Written by Claude, patterned on this concept's samplex questions",
+"bookTitle": "Robbins & Cotran Pathologic Basis of Disease",
+"bookEdition": "10e",
+"bookChapter": "Ch. 7 Neoplasia"
+},
+{
+"id": "GEN-PATHO-NEO-028",
+"subject": "PATHO",
+"topic": "Neoplasia & Cancer Genetics",
+"lectureLabel": "Neoplasia & Cancer Genetics",
+"questionType": "MCQ",
+"stem": "Cushing syndrome as a paraneoplastic effect is most typical of:",
+"choices": {
+"A": "Renal cell carcinoma",
+"B": "Hepatocellular carcinoma",
+"C": "Squamous cell lung carcinoma",
+"D": "Small cell lung carcinoma making ACTH"
+},
+"correctAnswer": "D",
+"correctAnswerText": "Small cell lung carcinoma making ACTH",
+"rationale": "Small cell carcinoma also causes SIADH.",
+"choiceRationales": {
+"A": "Makes erythropoietin.",
+"B": "Not typical.",
+"C": "Makes PTHrP.",
+"D": "Correct."
+},
+"questionBankCategory": "GENERATED",
+"origin": "GENERATED",
+"generationSource": "Written by Claude, patterned on this concept's samplex questions",
+"bookTitle": "Robbins & Cotran Pathologic Basis of Disease",
+"bookEdition": "10e",
+"bookChapter": "Ch. 7 Neoplasia"
+}
+]
+},
+"Genetic Diseases and Molecular Pathology": {
+"Types of mutations: missense, nonsense, frameshift, silent": [
+{
+"id": "GEN-PATHO-GEN-001",
+"subject": "PATHO",
+"topic": "Genetic Diseases and Molecular Pathology",
+"lectureLabel": "Genetic Diseases and Molecular Pathology",
+"questionType": "MCQ",
+"stem": "A point mutation that changes a codon into a stop codon is a:",
+"choices": {
+"A": "Frameshift mutation",
+"B": "Nonsense mutation",
+"C": "Missense mutation",
+"D": "Silent mutation"
+},
+"correctAnswer": "B",
+"correctAnswerText": "Nonsense mutation",
+"rationale": "The protein is cut short.",
+"choiceRationales": {
+"A": "Insertion or deletion not in multiples of three.",
+"B": "Correct.",
+"C": "Changes one amino acid.",
+"D": "No amino acid change."
+},
+"questionBankCategory": "GENERATED",
+"origin": "GENERATED",
+"generationSource": "Written by Claude, patterned on this concept's samplex questions",
+"bookTitle": "Robbins & Cotran Pathologic Basis of Disease",
+"bookEdition": "10e",
+"bookChapter": "Ch. 5 Genetic Disorders"
+},
+{
+"id": "GEN-PATHO-GEN-002",
+"subject": "PATHO",
+"topic": "Genetic Diseases and Molecular Pathology",
+"lectureLabel": "Genetic Diseases and Molecular Pathology",
+"questionType": "MCQ",
+"stem": "A deletion of two nucleotides in an exon usually causes:",
+"choices": {
+"A": "Loss of one amino acid only",
+"B": "A frameshift that changes all downstream codons",
+"C": "A single amino acid change",
+"D": "No change in the protein"
+},
+"correctAnswer": "B",
+"correctAnswerText": "A frameshift that changes all downstream codons",
+"rationale": "Deletions in multiples of three keep the reading frame.",
+"choiceRationales": {
+"A": "That is a 3-base deletion.",
+"B": "Correct.",
+"C": "Missense.",
+"D": "Silent."
+},
+"questionBankCategory": "GENERATED",
+"origin": "GENERATED",
+"generationSource": "Written by Claude, patterned on this concept's samplex questions",
+"bookTitle": "Robbins & Cotran Pathologic Basis of Disease",
+"bookEdition": "10e",
+"bookChapter": "Ch. 5 Genetic Disorders"
+}
+],
+"Mendelian inheritance: autosomal dominant, recessive and X-linked": [
+{
+"id": "GEN-PATHO-GEN-003",
+"subject": "PATHO",
+"topic": "Genetic Diseases and Molecular Pathology",
+"lectureLabel": "Genetic Diseases and Molecular Pathology",
+"questionType": "MCQ",
+"stem": "Two carrier parents of an autosomal recessive disease have a child. The chance the child is affected is:",
+"choices": {
+"A": "100%",
+"B": "75%",
+"C": "25%",
+"D": "50%"
+},
+"correctAnswer": "C",
+"correctAnswerText": "25%",
+"rationale": "Half of their children are carriers.",
+"choiceRationales": {
+"A": "Not right.",
+"B": "Not right.",
+"C": "Correct.",
+"D": "Carrier risk."
+},
+"questionBankCategory": "GENERATED",
+"origin": "GENERATED",
+"generationSource": "Written by Claude, patterned on this concept's samplex questions",
+"bookTitle": "Robbins & Cotran Pathologic Basis of Disease",
+"bookEdition": "10e",
+"bookChapter": "Ch. 5 Genetic Disorders"
+},
+{
+"id": "GEN-PATHO-GEN-004",
+"subject": "PATHO",
+"topic": "Genetic Diseases and Molecular Pathology",
+"lectureLabel": "Genetic Diseases and Molecular Pathology",
+"questionType": "MCQ",
+"stem": "Autosomal dominant disorders often show variable expressivity, meaning:",
+"choices": {
+"A": "Carriers of the same mutation show different severity",
+"B": "Some carriers show no disease at all",
+"C": "Only males are affected",
+"D": "Both alleles must be mutated"
+},
+"correctAnswer": "A",
+"correctAnswerText": "Carriers of the same mutation show different severity",
+"rationale": "Incomplete penetrance is when some carriers have no disease.",
+"choiceRationales": {
+"A": "Correct.",
+"B": "That is incomplete penetrance.",
+"C": "X-linked pattern.",
+"D": "Recessive pattern."
+},
+"questionBankCategory": "GENERATED",
+"origin": "GENERATED",
+"generationSource": "Written by Claude, patterned on this concept's samplex questions",
+"bookTitle": "Robbins & Cotran Pathologic Basis of Disease",
+"bookEdition": "10e",
+"bookChapter": "Ch. 5 Genetic Disorders"
+}
+],
+"Marfan and Ehlers-Danlos syndromes": [
+{
+"id": "GEN-PATHO-GEN-005",
+"subject": "PATHO",
+"topic": "Genetic Diseases and Molecular Pathology",
+"lectureLabel": "Genetic Diseases and Molecular Pathology",
+"questionType": "MCQ",
+"stem": "Marfan syndrome is caused by mutations in:",
+"choices": {
+"A": "Type I collagen",
+"B": "Type V collagen",
+"C": "Elastin",
+"D": "Fibrillin-1, which increases TGF-beta activity"
+},
+"correctAnswer": "D",
+"correctAnswerText": "Fibrillin-1, which increases TGF-beta activity",
+"rationale": "Aortic root dilation and lens dislocation are typical.",
+"choiceRationales": {
+"A": "Osteogenesis imperfecta.",
+"B": "Classic Ehlers-Danlos.",
+"C": "Williams syndrome.",
+"D": "Correct."
+},
+"questionBankCategory": "GENERATED",
+"origin": "GENERATED",
+"generationSource": "Written by Claude, patterned on this concept's samplex questions",
+"bookTitle": "Robbins & Cotran Pathologic Basis of Disease",
+"bookEdition": "10e",
+"bookChapter": "Ch. 5 Genetic Disorders"
+},
+{
+"id": "GEN-PATHO-GEN-006",
+"subject": "PATHO",
+"topic": "Genetic Diseases and Molecular Pathology",
+"lectureLabel": "Genetic Diseases and Molecular Pathology",
+"questionType": "MCQ",
+"stem": "The usual cause of death in Marfan syndrome is:",
+"choices": {
+"A": "Lens dislocation",
+"B": "Joint dislocation",
+"C": "Aortic dissection or rupture",
+"D": "Pneumothorax"
+},
+"correctAnswer": "C",
+"correctAnswerText": "Aortic dissection or rupture",
+"rationale": "Cystic medial degeneration weakens the aorta.",
+"choiceRationales": {
+"A": "Not fatal.",
+"B": "Not fatal.",
+"C": "Correct.",
+"D": "Not the usual cause."
+},
+"questionBankCategory": "GENERATED",
+"origin": "GENERATED",
+"generationSource": "Written by Claude, patterned on this concept's samplex questions",
+"bookTitle": "Robbins & Cotran Pathologic Basis of Disease",
+"bookEdition": "10e",
+"bookChapter": "Ch. 5 Genetic Disorders"
+}
+],
+"Familial hypercholesterolemia: LDL receptor mutation classes": [
+{
+"id": "GEN-PATHO-GEN-007",
+"subject": "PATHO",
+"topic": "Genetic Diseases and Molecular Pathology",
+"lectureLabel": "Genetic Diseases and Molecular Pathology",
+"questionType": "MCQ",
+"stem": "Familial hypercholesterolemia is caused by mutations in the gene for the:",
+"choices": {
+"A": "LDL receptor",
+"B": "Apolipoprotein E only",
+"C": "HMG-CoA reductase",
+"D": "Lipoprotein lipase"
+},
+"correctAnswer": "A",
+"correctAnswerText": "LDL receptor",
+"rationale": "Homozygotes may have heart attacks in childhood.",
+"choiceRationales": {
+"A": "Correct.",
+"B": "Not the main cause.",
+"C": "Not the cause.",
+"D": "Causes high triglycerides."
+},
+"questionBankCategory": "GENERATED",
+"origin": "GENERATED",
+"generationSource": "Written by Claude, patterned on this concept's samplex questions",
+"bookTitle": "Robbins & Cotran Pathologic Basis of Disease",
+"bookEdition": "10e",
+"bookChapter": "Ch. 5 Genetic Disorders"
+}
+],
+"Lysosomal and glycogen storage diseases": [
+{
+"id": "GEN-PATHO-GEN-008",
+"subject": "PATHO",
+"topic": "Genetic Diseases and Molecular Pathology",
+"lectureLabel": "Genetic Diseases and Molecular Pathology",
+"questionType": "MCQ",
+"stem": "Tay-Sachs disease is caused by deficiency of:",
+"choices": {
+"A": "Hexosaminidase A",
+"B": "Alpha-galactosidase A",
+"C": "Sphingomyelinase",
+"D": "Glucocerebrosidase"
+},
+"correctAnswer": "A",
+"correctAnswerText": "Hexosaminidase A",
+"rationale": "GM2 ganglioside builds up in neurons, with a cherry-red macula.",
+"choiceRationales": {
+"A": "Correct.",
+"B": "Fabry.",
+"C": "Niemann-Pick.",
+"D": "Gaucher."
+},
+"questionBankCategory": "GENERATED",
+"origin": "GENERATED",
+"generationSource": "Written by Claude, patterned on this concept's samplex questions",
+"bookTitle": "Robbins & Cotran Pathologic Basis of Disease",
+"bookEdition": "10e",
+"bookChapter": "Ch. 5 Genetic Disorders"
+},
+{
+"id": "GEN-PATHO-GEN-009",
+"subject": "PATHO",
+"topic": "Genetic Diseases and Molecular Pathology",
+"lectureLabel": "Genetic Diseases and Molecular Pathology",
+"questionType": "MCQ",
+"stem": "Von Gierke disease (type I glycogen storage) is caused by deficiency of:",
+"choices": {
+"A": "Lysosomal acid maltase",
+"B": "Glucose-6-phosphatase",
+"C": "Muscle phosphorylase",
+"D": "Branching enzyme"
+},
+"correctAnswer": "B",
+"correctAnswerText": "Glucose-6-phosphatase",
+"rationale": "Patients have hepatomegaly and severe fasting hypoglycemia.",
+"choiceRationales": {
+"A": "Pompe.",
+"B": "Correct.",
+"C": "McArdle.",
+"D": "Andersen."
+},
+"questionBankCategory": "GENERATED",
+"origin": "GENERATED",
+"generationSource": "Written by Claude, patterned on this concept's samplex questions",
+"bookTitle": "Robbins & Cotran Pathologic Basis of Disease",
+"bookEdition": "10e",
+"bookChapter": "Ch. 5 Genetic Disorders"
+}
+],
+"Cystic fibrosis": [
+{
+"id": "GEN-PATHO-GEN-010",
+"subject": "PATHO",
+"topic": "Genetic Diseases and Molecular Pathology",
+"lectureLabel": "Genetic Diseases and Molecular Pathology",
+"questionType": "MCQ",
+"stem": "Cystic fibrosis results from mutations in CFTR, which encodes a:",
+"choices": {
+"A": "Water channel",
+"B": "Potassium channel",
+"C": "Sodium pump",
+"D": "Chloride channel"
+},
+"correctAnswer": "D",
+"correctAnswerText": "Chloride channel",
+"rationale": "Thick secretions block airways and pancreatic ducts.",
+"choiceRationales": {
+"A": "Not CFTR.",
+"B": "Not CFTR.",
+"C": "Not CFTR.",
+"D": "Correct."
+},
+"questionBankCategory": "GENERATED",
+"origin": "GENERATED",
+"generationSource": "Written by Claude, patterned on this concept's samplex questions",
+"bookTitle": "Robbins & Cotran Pathologic Basis of Disease",
+"bookEdition": "10e",
+"bookChapter": "Ch. 5 Genetic Disorders"
+},
+{
+"id": "GEN-PATHO-GEN-011",
+"subject": "PATHO",
+"topic": "Genetic Diseases and Molecular Pathology",
+"lectureLabel": "Genetic Diseases and Molecular Pathology",
+"questionType": "MCQ",
+"stem": "Fat malabsorption in cystic fibrosis is due to:",
+"choices": {
+"A": "Liver failure",
+"B": "Pancreatic duct obstruction and loss of exocrine enzymes",
+"C": "Small bowel atrophy",
+"D": "Gastric achlorhydria"
+},
+"correctAnswer": "B",
+"correctAnswerText": "Pancreatic duct obstruction and loss of exocrine enzymes",
+"rationale": "Steatorrhea and fat-soluble vitamin deficiency follow.",
+"choiceRationales": {
+"A": "Usually not.",
+"B": "Correct.",
+"C": "Not the cause.",
+"D": "Not the cause."
+},
+"questionBankCategory": "GENERATED",
+"origin": "GENERATED",
+"generationSource": "Written by Claude, patterned on this concept's samplex questions",
+"bookTitle": "Robbins & Cotran Pathologic Basis of Disease",
+"bookEdition": "10e",
+"bookChapter": "Ch. 5 Genetic Disorders"
+}
+],
+"Sickle cell disease and thalassemias": [
+{
+"id": "GEN-PATHO-GEN-012",
+"subject": "PATHO",
+"topic": "Genetic Diseases and Molecular Pathology",
+"lectureLabel": "Genetic Diseases and Molecular Pathology",
+"questionType": "MCQ",
+"stem": "Sickle hemoglobin results from:",
+"choices": {
+"A": "A frameshift in beta-globin",
+"B": "Deletion of alpha genes",
+"C": "Valine replacing glutamic acid at position 6 of beta-globin",
+"D": "Lysine replacing glutamic acid"
+},
+"correctAnswer": "C",
+"correctAnswerText": "Valine replacing glutamic acid at position 6 of beta-globin",
+"rationale": "HbS polymerizes when deoxygenated.",
+"choiceRationales": {
+"A": "Not the mutation.",
+"B": "Alpha-thalassemia.",
+"C": "Correct.",
+"D": "That is HbC."
+},
+"questionBankCategory": "GENERATED",
+"origin": "GENERATED",
+"generationSource": "Written by Claude, patterned on this concept's samplex questions",
+"bookTitle": "Robbins & Cotran Pathologic Basis of Disease",
+"bookEdition": "10e",
+"bookChapter": "Ch. 5 Genetic Disorders"
+},
+{
+"id": "GEN-PATHO-GEN-013",
+"subject": "PATHO",
+"topic": "Genetic Diseases and Molecular Pathology",
+"lectureLabel": "Genetic Diseases and Molecular Pathology",
+"questionType": "MCQ",
+"stem": "Deletion of all four alpha-globin genes causes:",
+"choices": {
+"A": "Silent carrier state",
+"B": "HbH disease",
+"C": "Sickle cell disease",
+"D": "Hydrops fetalis with hemoglobin Barts"
+},
+"correctAnswer": "D",
+"correctAnswerText": "Hydrops fetalis with hemoglobin Barts",
+"rationale": "Hb Barts is made of four gamma chains and cannot release oxygen.",
+"choiceRationales": {
+"A": "One gene deletion.",
+"B": "Three gene deletion.",
+"C": "Beta-globin mutation.",
+"D": "Correct."
+},
+"questionBankCategory": "GENERATED",
+"origin": "GENERATED",
+"generationSource": "Written by Claude, patterned on this concept's samplex questions",
+"bookTitle": "Robbins & Cotran Pathologic Basis of Disease",
+"bookEdition": "10e",
+"bookChapter": "Ch. 5 Genetic Disorders"
+}
+],
+"Chromosome structural changes: deletion, ring, inversion, translocation, isochromosome": [
+{
+"id": "GEN-PATHO-GEN-014",
+"subject": "PATHO",
+"topic": "Genetic Diseases and Molecular Pathology",
+"lectureLabel": "Genetic Diseases and Molecular Pathology",
+"questionType": "MCQ",
+"stem": "In chronic myeloid leukemia, the Philadelphia chromosome results from:",
+"choices": {
+"A": "Inversion of chromosome 9",
+"B": "Trisomy 8",
+"C": "A balanced translocation between chromosomes 9 and 22",
+"D": "Deletion of chromosome 22"
+},
+"correctAnswer": "C",
+"correctAnswerText": "A balanced translocation between chromosomes 9 and 22",
+"rationale": "It creates the BCR-ABL fusion gene.",
+"choiceRationales": {
+"A": "Not an inversion.",
+"B": "Not the defect.",
+"C": "Correct.",
+"D": "Not a deletion."
+},
+"questionBankCategory": "GENERATED",
+"origin": "GENERATED",
+"generationSource": "Written by Claude, patterned on this concept's samplex questions",
+"bookTitle": "Robbins & Cotran Pathologic Basis of Disease",
+"bookEdition": "10e",
+"bookChapter": "Ch. 5 Genetic Disorders"
+},
+{
+"id": "GEN-PATHO-GEN-015",
+"subject": "PATHO",
+"topic": "Genetic Diseases and Molecular Pathology",
+"lectureLabel": "Genetic Diseases and Molecular Pathology",
+"questionType": "MCQ",
+"stem": "A ring chromosome forms after:",
+"choices": {
+"A": "Duplication of one arm",
+"B": "A single break and inversion",
+"C": "Exchange between two chromosomes",
+"D": "Deletions at both ends of a chromosome that then join"
+},
+"correctAnswer": "D",
+"correctAnswerText": "Deletions at both ends of a chromosome that then join",
+"rationale": "Ring chromosomes may be lost in cell division.",
+"choiceRationales": {
+"A": "Isochromosome is different.",
+"B": "Not a ring.",
+"C": "Translocation.",
+"D": "Correct."
+},
+"questionBankCategory": "GENERATED",
+"origin": "GENERATED",
+"generationSource": "Written by Claude, patterned on this concept's samplex questions",
+"bookTitle": "Robbins & Cotran Pathologic Basis of Disease",
+"bookEdition": "10e",
+"bookChapter": "Ch. 5 Genetic Disorders"
+}
+],
+"Autosomal trisomies: Down, Edwards, Patau": [
+{
+"id": "GEN-PATHO-GEN-016",
+"subject": "PATHO",
+"topic": "Genetic Diseases and Molecular Pathology",
+"lectureLabel": "Genetic Diseases and Molecular Pathology",
+"questionType": "MCQ",
+"stem": "The most common cause of Down syndrome is:",
+"choices": {
+"A": "Paternal deletion",
+"B": "Meiotic nondisjunction, often linked to older maternal age",
+"C": "Robertsonian translocation",
+"D": "Mosaicism"
+},
+"correctAnswer": "B",
+"correctAnswerText": "Meiotic nondisjunction, often linked to older maternal age",
+"rationale": "About 95% have trisomy 21 from nondisjunction.",
+"choiceRationales": {
+"A": "Not the cause.",
+"B": "Correct.",
+"C": "About 4%.",
+"D": "About 1%."
+},
+"questionBankCategory": "GENERATED",
+"origin": "GENERATED",
+"generationSource": "Written by Claude, patterned on this concept's samplex questions",
+"bookTitle": "Robbins & Cotran Pathologic Basis of Disease",
+"bookEdition": "10e",
+"bookChapter": "Ch. 5 Genetic Disorders"
+},
+{
+"id": "GEN-PATHO-GEN-017",
+"subject": "PATHO",
+"topic": "Genetic Diseases and Molecular Pathology",
+"lectureLabel": "Genetic Diseases and Molecular Pathology",
+"questionType": "MCQ",
+"stem": "Rocker-bottom feet, clenched hands with overlapping fingers and a prominent occiput suggest:",
+"choices": {
+"A": "Down syndrome",
+"B": "Turner syndrome",
+"C": "Patau syndrome",
+"D": "Edwards syndrome (trisomy 18)"
+},
+"correctAnswer": "D",
+"correctAnswerText": "Edwards syndrome (trisomy 18)",
+"rationale": "Most infants die within the first year.",
+"choiceRationales": {
+"A": "Has flat face and simian crease.",
+"B": "Has short stature and webbed neck.",
+"C": "Has cleft lip and holoprosencephaly.",
+"D": "Correct."
+},
+"questionBankCategory": "GENERATED",
+"origin": "GENERATED",
+"generationSource": "Written by Claude, patterned on this concept's samplex questions",
+"bookTitle": "Robbins & Cotran Pathologic Basis of Disease",
+"bookEdition": "10e",
+"bookChapter": "Ch. 5 Genetic Disorders"
+}
+],
+"Sex chromosome disorders and sexual development: Klinefelter, Turner, SRY": [
+{
+"id": "GEN-PATHO-GEN-018",
+"subject": "PATHO",
+"topic": "Genetic Diseases and Molecular Pathology",
+"lectureLabel": "Genetic Diseases and Molecular Pathology",
+"questionType": "MCQ",
+"stem": "Klinefelter syndrome (47,XXY) typically causes:",
+"choices": {
+"A": "Early puberty",
+"B": "Short stature and webbed neck",
+"C": "Intellectual disability in all cases",
+"D": "Tall stature, small testes and infertility"
+},
+"correctAnswer": "D",
+"correctAnswerText": "Tall stature, small testes and infertility",
+"rationale": "Testosterone is low and gonadotropins are high.",
+"choiceRationales": {
+"A": "Puberty is incomplete.",
+"B": "Turner.",
+"C": "Usually mild or none.",
+"D": "Correct."
+},
+"questionBankCategory": "GENERATED",
+"origin": "GENERATED",
+"generationSource": "Written by Claude, patterned on this concept's samplex questions",
+"bookTitle": "Robbins & Cotran Pathologic Basis of Disease",
+"bookEdition": "10e",
+"bookChapter": "Ch. 5 Genetic Disorders"
+},
+{
+"id": "GEN-PATHO-GEN-019",
+"subject": "PATHO",
+"topic": "Genetic Diseases and Molecular Pathology",
+"lectureLabel": "Genetic Diseases and Molecular Pathology",
+"questionType": "MCQ",
+"stem": "Short stature in Turner syndrome is due to:",
+"choices": {
+"A": "Hypothyroidism",
+"B": "Extra X chromosome",
+"C": "Growth hormone deficiency",
+"D": "Loss of one copy of the SHOX gene"
+},
+"correctAnswer": "D",
+"correctAnswerText": "Loss of one copy of the SHOX gene",
+"rationale": "SHOX lies in the pseudoautosomal region.",
+"choiceRationales": {
+"A": "Not the cause.",
+"B": "Turner has one X.",
+"C": "Not the cause.",
+"D": "Correct."
+},
+"questionBankCategory": "GENERATED",
+"origin": "GENERATED",
+"generationSource": "Written by Claude, patterned on this concept's samplex questions",
+"bookTitle": "Robbins & Cotran Pathologic Basis of Disease",
+"bookEdition": "10e",
+"bookChapter": "Ch. 5 Genetic Disorders"
+}
+],
+"22q11.2 deletion (DiGeorge, velocardiofacial)": [
+{
+"id": "GEN-PATHO-GEN-020",
+"subject": "PATHO",
+"topic": "Genetic Diseases and Molecular Pathology",
+"lectureLabel": "Genetic Diseases and Molecular Pathology",
+"questionType": "MCQ",
+"stem": "22q11.2 deletion syndrome typically includes:",
+"choices": {
+"A": "Intellectual disability and macroorchidism",
+"B": "Thymic hypoplasia, hypocalcemia, conotruncal heart defects and facial anomalies",
+"C": "Hepatosplenomegaly and corneal clouding",
+"D": "Lens dislocation and tall stature"
+},
+"correctAnswer": "B",
+"correctAnswerText": "Thymic hypoplasia, hypocalcemia, conotruncal heart defects and facial anomalies",
+"rationale": "It includes DiGeorge and velocardiofacial syndromes.",
+"choiceRationales": {
+"A": "Fragile X.",
+"B": "Correct.",
+"C": "Mucopolysaccharidosis.",
+"D": "Marfan."
+},
+"questionBankCategory": "GENERATED",
+"origin": "GENERATED",
+"generationSource": "Written by Claude, patterned on this concept's samplex questions",
+"bookTitle": "Robbins & Cotran Pathologic Basis of Disease",
+"bookEdition": "10e",
+"bookChapter": "Ch. 5 Genetic Disorders"
+}
+],
+"Trinucleotide repeat disorders: fragile X, Huntington, Friedreich": [
+{
+"id": "GEN-PATHO-GEN-021",
+"subject": "PATHO",
+"topic": "Genetic Diseases and Molecular Pathology",
+"lectureLabel": "Genetic Diseases and Molecular Pathology",
+"questionType": "MCQ",
+"stem": "Fragile X syndrome is caused by expansion of:",
+"choices": {
+"A": "GAA repeats in frataxin",
+"B": "CTG repeats in DMPK",
+"C": "CGG repeats in FMR1",
+"D": "CAG repeats in huntingtin"
+},
+"correctAnswer": "C",
+"correctAnswerText": "CGG repeats in FMR1",
+"rationale": "Premutations expand to full mutations through the mother.",
+"choiceRationales": {
+"A": "Friedreich ataxia.",
+"B": "Myotonic dystrophy.",
+"C": "Correct.",
+"D": "Huntington."
+},
+"questionBankCategory": "GENERATED",
+"origin": "GENERATED",
+"generationSource": "Written by Claude, patterned on this concept's samplex questions",
+"bookTitle": "Robbins & Cotran Pathologic Basis of Disease",
+"bookEdition": "10e",
+"bookChapter": "Ch. 5 Genetic Disorders"
+},
+{
+"id": "GEN-PATHO-GEN-022",
+"subject": "PATHO",
+"topic": "Genetic Diseases and Molecular Pathology",
+"lectureLabel": "Genetic Diseases and Molecular Pathology",
+"questionType": "MCQ",
+"stem": "Anticipation in Huntington disease means:",
+"choices": {
+"A": "Only females transmit it",
+"B": "Earlier onset in later generations, especially through the father",
+"C": "Later onset in each generation",
+"D": "Skipped generations"
+},
+"correctAnswer": "B",
+"correctAnswerText": "Earlier onset in later generations, especially through the father",
+"rationale": "CAG repeats expand during spermatogenesis.",
+"choiceRationales": {
+"A": "Not true.",
+"B": "Correct.",
+"C": "The opposite.",
+"D": "Not anticipation."
+},
+"questionBankCategory": "GENERATED",
+"origin": "GENERATED",
+"generationSource": "Written by Claude, patterned on this concept's samplex questions",
+"bookTitle": "Robbins & Cotran Pathologic Basis of Disease",
+"bookEdition": "10e",
+"bookChapter": "Ch. 5 Genetic Disorders"
+}
+],
+"Imprinting, X inactivation and mitochondrial inheritance": [
+{
+"id": "GEN-PATHO-GEN-023",
+"subject": "PATHO",
+"topic": "Genetic Diseases and Molecular Pathology",
+"lectureLabel": "Genetic Diseases and Molecular Pathology",
+"questionType": "MCQ",
+"stem": "Prader-Willi syndrome results from loss of the:",
+"choices": {
+"A": "Paternal 15q11-13 region",
+"B": "Maternal 15q11-13 region",
+"C": "Maternal X chromosome",
+"D": "Paternal chromosome 7"
+},
+"correctAnswer": "A",
+"correctAnswerText": "Paternal 15q11-13 region",
+"rationale": "Angelman results from maternal loss (UBE3A).",
+"choiceRationales": {
+"A": "Correct.",
+"B": "Angelman.",
+"C": "Not linked.",
+"D": "Not linked."
+},
+"questionBankCategory": "GENERATED",
+"origin": "GENERATED",
+"generationSource": "Written by Claude, patterned on this concept's samplex questions",
+"bookTitle": "Robbins & Cotran Pathologic Basis of Disease",
+"bookEdition": "10e",
+"bookChapter": "Ch. 5 Genetic Disorders"
+},
+{
+"id": "GEN-PATHO-GEN-024",
+"subject": "PATHO",
+"topic": "Genetic Diseases and Molecular Pathology",
+"lectureLabel": "Genetic Diseases and Molecular Pathology",
+"questionType": "MCQ",
+"stem": "Leber hereditary optic neuropathy is passed on:",
+"choices": {
+"A": "Only through the father",
+"B": "Only through the mother, because it is mitochondrial",
+"C": "As autosomal dominant",
+"D": "As X-linked recessive"
+},
+"correctAnswer": "B",
+"correctAnswerText": "Only through the mother, because it is mitochondrial",
+"rationale": "Severity varies with heteroplasmy.",
+"choiceRationales": {
+"A": "Sperm do not pass mitochondria.",
+"B": "Correct.",
+"C": "Not the pattern.",
+"D": "Not the pattern."
+},
+"questionBankCategory": "GENERATED",
+"origin": "GENERATED",
+"generationSource": "Written by Claude, patterned on this concept's samplex questions",
+"bookTitle": "Robbins & Cotran Pathologic Basis of Disease",
+"bookEdition": "10e",
+"bookChapter": "Ch. 5 Genetic Disorders"
+}
+],
+"Hereditary cancer genes and neurofibromatosis": [
+{
+"id": "GEN-PATHO-GEN-025",
+"subject": "PATHO",
+"topic": "Genetic Diseases and Molecular Pathology",
+"lectureLabel": "Genetic Diseases and Molecular Pathology",
+"questionType": "MCQ",
+"stem": "Neurofibromatosis type 1 typically shows:",
+"choices": {
+"A": "Retinoblastoma",
+"B": "Bilateral acoustic schwannomas",
+"C": "Medullary thyroid cancer",
+"D": "Café-au-lait spots, neurofibromas and Lisch nodules"
+},
+"correctAnswer": "D",
+"correctAnswerText": "Café-au-lait spots, neurofibromas and Lisch nodules",
+"rationale": "It is caused by NF1 mutations on chromosome 17.",
+"choiceRationales": {
+"A": "RB.",
+"B": "NF2.",
+"C": "MEN2.",
+"D": "Correct."
+},
+"questionBankCategory": "GENERATED",
+"origin": "GENERATED",
+"generationSource": "Written by Claude, patterned on this concept's samplex questions",
+"bookTitle": "Robbins & Cotran Pathologic Basis of Disease",
+"bookEdition": "10e",
+"bookChapter": "Ch. 5 Genetic Disorders"
+},
+{
+"id": "GEN-PATHO-GEN-026",
+"subject": "PATHO",
+"topic": "Genetic Diseases and Molecular Pathology",
+"lectureLabel": "Genetic Diseases and Molecular Pathology",
+"questionType": "MCQ",
+"stem": "Li-Fraumeni syndrome is caused by germline mutations in:",
+"choices": {
+"A": "APC",
+"B": "BRCA1",
+"C": "RB1",
+"D": "TP53"
+},
+"correctAnswer": "D",
+"correctAnswerText": "TP53",
+"rationale": "Patients develop many cancer types at young ages.",
+"choiceRationales": {
+"A": "FAP.",
+"B": "Breast and ovary.",
+"C": "Retinoblastoma.",
+"D": "Correct."
+},
+"questionBankCategory": "GENERATED",
+"origin": "GENERATED",
+"generationSource": "Written by Claude, patterned on this concept's samplex questions",
+"bookTitle": "Robbins & Cotran Pathologic Basis of Disease",
+"bookEdition": "10e",
+"bookChapter": "Ch. 5 Genetic Disorders"
+}
+],
+"Molecular diagnostic techniques": [
+{
+"id": "GEN-PATHO-GEN-027",
+"subject": "PATHO",
+"topic": "Genetic Diseases and Molecular Pathology",
+"lectureLabel": "Genetic Diseases and Molecular Pathology",
+"questionType": "MCQ",
+"stem": "FISH (fluorescence in situ hybridization) is especially useful for detecting:",
+"choices": {
+"A": "Antibody levels",
+"B": "Single base mutations in every gene",
+"C": "Specific deletions, translocations and copy number changes",
+"D": "Protein expression"
+},
+"correctAnswer": "C",
+"correctAnswerText": "Specific deletions, translocations and copy number changes",
+"rationale": "It uses fluorescent DNA probes on cells.",
+"choiceRationales": {
+"A": "Serology.",
+"B": "Sequencing.",
+"C": "Correct.",
+"D": "Immunohistochemistry."
+},
+"questionBankCategory": "GENERATED",
+"origin": "GENERATED",
+"generationSource": "Written by Claude, patterned on this concept's samplex questions",
+"bookTitle": "Robbins & Cotran Pathologic Basis of Disease",
+"bookEdition": "10e",
+"bookChapter": "Ch. 5 Genetic Disorders"
+}
+],
+"Congenital anomalies and perinatal disease": [
+{
+"id": "GEN-PATHO-GEN-028",
+"subject": "PATHO",
+"topic": "Genetic Diseases and Molecular Pathology",
+"lectureLabel": "Genetic Diseases and Molecular Pathology",
+"questionType": "MCQ",
+"stem": "A sequence anomaly is one in which:",
+"choices": {
+"A": "Unrelated defects occur together",
+"B": "Tissue is torn apart after formation",
+"C": "A defect arises from external force",
+"D": "A single primary defect leads to a cascade of secondary effects"
+},
+"correctAnswer": "D",
+"correctAnswerText": "A single primary defect leads to a cascade of secondary effects",
+"rationale": "Potter sequence follows oligohydramnios.",
+"choiceRationales": {
+"A": "Association.",
+"B": "Disruption.",
+"C": "Deformation.",
+"D": "Correct."
+},
+"questionBankCategory": "GENERATED",
+"origin": "GENERATED",
+"generationSource": "Written by Claude, patterned on this concept's samplex questions",
+"bookTitle": "Robbins & Cotran Pathologic Basis of Disease",
+"bookEdition": "10e",
+"bookChapter": "Ch. 10 Diseases of Infancy and Childhood"
+},
+{
+"id": "GEN-PATHO-GEN-029",
+"subject": "PATHO",
+"topic": "Genetic Diseases and Molecular Pathology",
+"lectureLabel": "Genetic Diseases and Molecular Pathology",
+"questionType": "MCQ",
+"stem": "Rubella causes the most severe congenital malformations when infection occurs:",
+"choices": {
+"A": "During delivery",
+"B": "In the third trimester",
+"C": "In the first trimester",
+"D": "After birth"
+},
+"correctAnswer": "C",
+"correctAnswerText": "In the first trimester",
+"rationale": "Organogenesis is most vulnerable early.",
+"choiceRationales": {
+"A": "Not the timing.",
+"B": "Less severe.",
+"C": "Correct.",
+"D": "Not congenital."
+},
+"questionBankCategory": "GENERATED",
+"origin": "GENERATED",
+"generationSource": "Written by Claude, patterned on this concept's samplex questions",
+"bookTitle": "Robbins & Cotran Pathologic Basis of Disease",
+"bookEdition": "10e",
+"bookChapter": "Ch. 10 Diseases of Infancy and Childhood"
+}
+]
+}
+}
+}
