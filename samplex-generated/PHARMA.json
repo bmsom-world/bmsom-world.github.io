@@ -16702,10 +16702,10 @@
 "correctAnswerText": "Pyrazinamide",
 "rationale": "Pyrazinamide works at acid pH, which is why it shortens therapy to 6 months.",
 "choiceRationales": {
-"A": "Isoniazid targets rapidly dividing bacilli.",
-"B": "Correct. Pyrazinamide targets acidic sites.",
-"C": "Streptomycin acts extracellularly.",
-"D": "Ethambutol is mainly bacteriostatic."
+"A": "Isoniazid works best on rapidly dividing bacilli in cavities rather than dormant ones in acidic sites.",
+"B": "Correct. Pyrazinamide works best at low pH, so it kills slow bacilli inside macrophages and caseous areas.",
+"C": "Streptomycin is polar and acts mainly on extracellular bacilli; it enters macrophages poorly.",
+"D": "Ethambutol is mainly bacteriostatic and is given to protect the other drugs from resistance."
 },
 "questionBankCategory": "GENERATED",
 "origin": "GENERATED",
@@ -16724,19 +16724,19 @@
 "questionType": "MCQ",
 "stem": "TB is always treated with multiple drugs because:",
 "choices": {
-"A": "They need to be absorbed together",
-"B": "One drug causes too many side effects",
-"C": "It shortens therapy to one week",
-"D": "Resistant mutants exist in large bacillary populations"
+"A": "The drugs must be absorbed together",
+"B": "A single drug causes too many side effects",
+"C": "It shortens therapy to about one week",
+"D": "Resistant mutants exist in large populations"
 },
 "correctAnswer": "D",
-"correctAnswerText": "Resistant mutants exist in large bacillary populations",
+"correctAnswerText": "Resistant mutants exist in large populations",
 "rationale": "A second drug kills mutants resistant to the first.",
 "choiceRationales": {
-"A": "Absorption is not the reason.",
-"B": "Toxicity is not the reason.",
-"C": "Therapy is still months long.",
-"D": "Correct. Combinations prevent resistance."
+"A": "Each drug is absorbed on its own; fixed-dose tablets only make adherence easier.",
+"B": "Combination therapy adds side effects; it is used to prevent resistance, not to lower toxicity.",
+"C": "Even with four drugs, drug-sensitive TB needs at least 6 months of treatment.",
+"D": "Correct. A large bacillary load already holds resistant mutants, and only combinations kill them all."
 },
 "questionBankCategory": "GENERATED",
 "origin": "GENERATED",
@@ -16756,18 +16756,18 @@
 "stem": "Isoniazid works by:",
 "choices": {
 "A": "Inhibiting arabinosyl transferase",
-"B": "Inhibiting RNA polymerase",
-"C": "Binding the 30S ribosome",
-"D": "Inhibiting mycolic acid synthesis after activation by KatG"
+"B": "Inhibiting DNA-dependent RNA polymerase",
+"C": "Binding the 30S ribosomal subunit",
+"D": "Blocking mycolic acid synthesis via KatG"
 },
 "correctAnswer": "D",
-"correctAnswerText": "Inhibiting mycolic acid synthesis after activation by KatG",
+"correctAnswerText": "Blocking mycolic acid synthesis via KatG",
 "rationale": "It is a prodrug activated by mycobacterial catalase-peroxidase.",
 "choiceRationales": {
-"A": "Ethambutol inhibits arabinosyl transferase.",
-"B": "Rifampin inhibits RNA polymerase.",
-"C": "Streptomycin binds 30S.",
-"D": "Correct. It blocks mycolic acid synthesis."
+"A": "Arabinosyl transferase is blocked by ethambutol, which stops arabinogalactan synthesis.",
+"B": "Blocking DNA-dependent RNA polymerase is how rifampicin works.",
+"C": "The 30S subunit is the target of streptomycin and other aminoglycosides.",
+"D": "Correct. Isoniazid is activated by the bacterial catalase-peroxidase KatG and then blocks mycolic acid synthesis."
 },
 "questionBankCategory": "GENERATED",
 "origin": "GENERATED",
@@ -16795,10 +16795,10 @@
 "correctAnswerText": "rpoB",
 "rationale": "rpoB encodes the RNA polymerase beta subunit; it is detected by GeneXpert.",
 "choiceRationales": {
-"A": "embB relates to ethambutol.",
-"B": "pncA relates to pyrazinamide.",
-"C": "katG relates to isoniazid.",
-"D": "Correct. rpoB mutations cause rifampicin resistance."
+"A": "embB mutations alter arabinosyl transferase and cause ethambutol resistance.",
+"B": "pncA mutations stop the conversion of pyrazinamide to pyrazinoic acid, causing PZA resistance.",
+"C": "katG mutations stop the activation of isoniazid and cause isoniazid resistance.",
+"D": "Correct. Mutations in rpoB alter RNA polymerase so rifampicin can no longer bind."
 },
 "questionBankCategory": "GENERATED",
 "origin": "GENERATED",
@@ -16826,10 +16826,10 @@
 "correctAnswerText": "Peripheral neuropathy",
 "rationale": "Isoniazid increases vitamin B6 loss.",
 "choiceRationales": {
-"A": "Hyperuricemia is from pyrazinamide.",
-"B": "Optic neuritis is from ethambutol.",
-"C": "B6 does not prevent hepatitis.",
-"D": "Correct. B6 prevents neuropathy."
+"A": "Hyperuricemia comes from pyrazinamide and is not affected by pyridoxine.",
+"B": "Optic neuritis comes from ethambutol and is not prevented by pyridoxine.",
+"C": "Pyridoxine does not prevent isoniazid hepatitis, which needs liver test monitoring.",
+"D": "Correct. Isoniazid depletes pyridoxine, so vitamin B6 prevents its peripheral neuropathy."
 },
 "questionBankCategory": "GENERATED",
 "origin": "GENERATED",
@@ -16857,10 +16857,10 @@
 "correctAnswerText": "It is a weaker CYP3A4 inducer",
 "rationale": "Rifampicin lowers protease inhibitor levels too much.",
 "choiceRationales": {
-"A": "Cost is not the reason.",
-"B": "Potency is similar.",
-"C": "Correct. Less induction.",
-"D": "It still has side effects."
+"A": "Rifabutin usually costs more than rifampicin, so cost is not the reason.",
+"B": "Rifabutin and rifampicin are similarly active against TB, so potency is not the reason.",
+"C": "Correct. Rifabutin induces CYP3A4 much less than rifampicin, so protease inhibitor levels stay useful.",
+"D": "Rifabutin still causes side effects such as uveitis and neutropenia."
 },
 "questionBankCategory": "GENERATED",
 "origin": "GENERATED",
@@ -16880,18 +16880,18 @@
 "stem": "Before starting ethambutol, which test is done?",
 "choices": {
 "A": "Liver biopsy",
-"B": "Visual acuity and red-green color vision",
-"C": "Hearing test",
-"D": "Uric acid"
+"B": "Visual acuity and color vision",
+"C": "Audiometry (hearing test)",
+"D": "Serum uric acid level"
 },
 "correctAnswer": "B",
-"correctAnswerText": "Visual acuity and red-green color vision",
+"correctAnswerText": "Visual acuity and color vision",
 "rationale": "Ethambutol can cause optic neuritis.",
 "choiceRationales": {
-"A": "Biopsy is not needed.",
-"B": "Correct. Vision is checked.",
-"C": "Hearing is checked with streptomycin.",
-"D": "Uric acid relates to pyrazinamide."
+"A": "Liver biopsy is never needed before TB treatment; baseline liver tests are enough.",
+"B": "Correct. Ethambutol can cause optic neuritis, first seen as loss of red-green color vision.",
+"C": "Hearing is checked before streptomycin and other aminoglycosides, not ethambutol.",
+"D": "Uric acid is checked for pyrazinamide, which can cause hyperuricemia and gout."
 },
 "questionBankCategory": "GENERATED",
 "origin": "GENERATED",
@@ -16910,19 +16910,19 @@
 "questionType": "MCQ",
 "stem": "Which first-line TB drugs are hepatotoxic?",
 "choices": {
-"A": "None of them",
-"B": "Ethambutol only",
-"C": "Streptomycin only",
-"D": "Isoniazid, rifampicin and pyrazinamide"
+"A": "None of the first-line drugs",
+"B": "Ethambutol and streptomycin only",
+"C": "Ethambutol only, at any dose",
+"D": "Isoniazid, rifampicin, pyrazinamide"
 },
 "correctAnswer": "D",
-"correctAnswerText": "Isoniazid, rifampicin and pyrazinamide",
+"correctAnswerText": "Isoniazid, rifampicin, pyrazinamide",
 "rationale": "Ethambutol is not hepatotoxic and can be continued during an LFT flare.",
 "choiceRationales": {
-"A": "Three of them are.",
-"B": "Ethambutol is not hepatotoxic.",
-"C": "Streptomycin is not hepatotoxic.",
-"D": "Correct. These three are hepatotoxic."
+"A": "Three of the first-line drugs are hepatotoxic, so drug-induced hepatitis is a real risk.",
+"B": "Neither is hepatotoxic; ethambutol affects the optic nerve and streptomycin the ear and kidney.",
+"C": "Ethambutol is not hepatotoxic at any dose; its dose-related toxicity is optic neuritis.",
+"D": "Correct. Isoniazid, rifampicin and pyrazinamide can all cause hepatitis, so liver tests are monitored."
 },
 "questionBankCategory": "GENERATED",
 "origin": "GENERATED",
@@ -16950,10 +16950,10 @@
 "correctAnswerText": "Isoniazid and rifampicin",
 "rationale": "Bedaquiline, linezolid and fluoroquinolones are used in MDR regimens.",
 "choiceRationales": {
-"A": "That is not MDR.",
-"B": "Correct. INH and RIF resistance defines MDR-TB.",
-"C": "That is not MDR.",
-"D": "That is not MDR."
+"A": "Resistance to streptomycin alone is single-drug resistance, not MDR-TB.",
+"B": "Correct. MDR-TB is defined as resistance to at least isoniazid and rifampicin.",
+"C": "Resistance to pyrazinamide alone is single-drug resistance, not MDR-TB.",
+"D": "Resistance to ethambutol alone is single-drug resistance, not MDR-TB."
 },
 "questionBankCategory": "GENERATED",
 "origin": "GENERATED",
@@ -16981,10 +16981,10 @@
 "correctAnswerText": "2 months HRZE then 4 months HR",
 "rationale": "The intensive phase kills most bacilli; the continuation phase sterilizes.",
 "choiceRationales": {
-"A": "Correct. 2HRZE/4HR is standard.",
-"B": "Monotherapy breeds resistance.",
-"C": "Far too short.",
-"D": "Not standard therapy."
+"A": "Correct. Four drugs (HRZE) for 2 months, then isoniazid and rifampicin for 4 months, is standard.",
+"B": "Isoniazid alone is used only to treat latent TB; for active TB it would breed resistance.",
+"C": "Two weeks of a single drug cannot sterilize active TB and would breed resistance.",
+"D": "Streptomycin alone is not a standard regimen and would quickly lead to resistance."
 },
 "questionBankCategory": "GENERATED",
 "origin": "GENERATED",
@@ -17012,10 +17012,10 @@
 "correctAnswerText": "On an empty stomach",
 "rationale": "Food lowers their absorption.",
 "choiceRationales": {
-"A": "Antacids reduce absorption.",
-"B": "Correct. Empty stomach is best.",
-"C": "Milk is not recommended.",
-"D": "Food reduces absorption."
+"A": "Antacids lower isoniazid absorption, so they should be taken apart from it.",
+"B": "Correct. Both are absorbed best on an empty stomach, about an hour before breakfast.",
+"C": "Milk is not recommended with these doses; an empty stomach is best.",
+"D": "A fatty meal lowers rifampicin and isoniazid absorption."
 },
 "questionBankCategory": "GENERATED",
 "origin": "GENERATED",
@@ -17043,10 +17043,10 @@
 "correctAnswerText": "Clofazimine",
 "rationale": "Clofazimine is a dye that deposits in skin.",
 "choiceRationales": {
-"A": "Thalidomide treats ENL.",
-"B": "Dapsone causes hemolysis.",
-"C": "Rifampicin colors secretions orange.",
-"D": "Correct. Clofazimine discolors skin."
+"A": "Thalidomide treats erythema nodosum leprosum and is known for teratogenicity, not skin color.",
+"B": "Dapsone causes hemolysis and methemoglobinemia, not skin discoloration.",
+"C": "Rifampicin turns urine, tears and sweat orange-red but does not stain the skin itself.",
+"D": "Correct. Clofazimine builds up in the skin and gives a red-brown to black discoloration."
 },
 "questionBankCategory": "GENERATED",
 "origin": "GENERATED",
@@ -17063,19 +17063,19 @@
 "questionType": "MCQ",
 "stem": "Dapsone can cause hemolysis in patients with:",
 "choices": {
-"A": "Penicillin allergy",
-"B": "HLA-B*1502",
+"A": "A history of penicillin allergy",
+"B": "The HLA-B*1502 allele",
 "C": "G6PD deficiency",
-"D": "Slow acetylator status only"
+"D": "Slow acetylator status"
 },
 "correctAnswer": "C",
 "correctAnswerText": "G6PD deficiency",
 "rationale": "Dapsone also causes methemoglobinemia.",
 "choiceRationales": {
-"A": "Not related.",
-"B": "That relates to carbamazepine.",
-"C": "Correct. G6PD deficiency raises hemolysis risk.",
-"D": "That is not the main risk."
+"A": "Penicillin allergy has no link to dapsone hemolysis.",
+"B": "HLA-B*1502 predicts Stevens-Johnson syndrome with carbamazepine.",
+"C": "Correct. Dapsone is an oxidant drug, so G6PD-deficient red cells hemolyze.",
+"D": "Slow acetylation matters for isoniazid and hydralazine toxicity, not dapsone hemolysis."
 },
 "questionBankCategory": "GENERATED",
 "origin": "GENERATED",
@@ -17094,19 +17094,19 @@
 "questionType": "MCQ",
 "stem": "Echinocandins such as caspofungin act by:",
 "choices": {
-"A": "Inhibiting beta-1,3-glucan synthesis in the fungal cell wall",
-"B": "Inhibiting ergosterol synthesis",
-"C": "Inhibiting fungal DNA synthesis",
-"D": "Binding ergosterol"
+"A": "Blocking beta-1,3-glucan synthesis",
+"B": "Blocking ergosterol synthesis",
+"C": "Blocking fungal DNA and RNA synthesis",
+"D": "Binding ergosterol in the membrane"
 },
 "correctAnswer": "A",
-"correctAnswerText": "Inhibiting beta-1,3-glucan synthesis in the fungal cell wall",
+"correctAnswerText": "Blocking beta-1,3-glucan synthesis",
 "rationale": "They are used for invasive candidiasis.",
 "choiceRationales": {
-"A": "Correct. They block glucan synthesis.",
-"B": "Azoles inhibit ergosterol synthesis.",
-"C": "Flucytosine inhibits DNA and RNA synthesis.",
-"D": "Amphotericin binds ergosterol."
+"A": "Correct. Echinocandins block glucan synthase, weakening the fungal cell wall.",
+"B": "Blocking ergosterol synthesis (lanosterol demethylase) is how the azoles work.",
+"C": "Flucytosine is converted to 5-FU inside fungi and blocks DNA and RNA synthesis.",
+"D": "Binding ergosterol to form pores is how amphotericin B and nystatin work."
 },
 "questionBankCategory": "GENERATED",
 "origin": "GENERATED",
@@ -17134,10 +17134,10 @@
 "correctAnswerText": "Reduce nephrotoxicity",
 "rationale": "They deliver drug to tissues with less kidney exposure.",
 "choiceRationales": {
-"A": "Correct. Less nephrotoxicity.",
-"B": "Their main benefit is renal.",
-"C": "They do not cover bacteria.",
-"D": "They are not oral."
+"A": "Correct. Lipid formulations deliver less drug to the kidney, so they cause less nephrotoxicity.",
+"B": "Lipid formulations cause fewer infusion reactions too, but their main benefit is less kidney damage.",
+"C": "Amphotericin B has no antibacterial activity because bacteria have no ergosterol.",
+"D": "Amphotericin B is not absorbed orally in any form, so it is always given IV for systemic infection."
 },
 "questionBankCategory": "GENERATED",
 "origin": "GENERATED",
@@ -17165,10 +17165,10 @@
 "correctAnswerText": "Inhibits human steroid synthesis",
 "rationale": "It inhibits CYP enzymes in adrenal and gonadal steroidogenesis.",
 "choiceRationales": {
-"A": "That is not the main effect.",
-"B": "Correct. It blocks steroid synthesis.",
-"C": "It does not raise prolactin.",
-"D": "It does not block estrogen receptors."
+"A": "Ketoconazole blocks several steroidogenic enzymes, not aromatase alone.",
+"B": "Correct. Ketoconazole blocks human CYP enzymes for steroid synthesis, lowering testosterone.",
+"C": "Ketoconazole does not raise prolactin; drugs such as dopamine antagonists do.",
+"D": "Ketoconazole does not block estrogen receptors; that is how tamoxifen works."
 },
 "questionBankCategory": "GENERATED",
 "origin": "GENERATED",
@@ -17188,18 +17188,18 @@
 "stem": "Induction therapy for cryptococcal meningitis uses:",
 "choices": {
 "A": "Amphotericin B with flucytosine",
-"B": "Terbinafine",
-"C": "Fluconazole alone",
-"D": "Caspofungin"
+"B": "Terbinafine with flucytosine",
+"C": "Fluconazole as a single drug",
+"D": "Caspofungin with fluconazole"
 },
 "correctAnswer": "A",
 "correctAnswerText": "Amphotericin B with flucytosine",
 "rationale": "Fluconazole is used for consolidation and maintenance.",
 "choiceRationales": {
-"A": "Correct. This is the induction combination.",
-"B": "Terbinafine is for dermatophytes.",
-"C": "Fluconazole alone is less effective.",
-"D": "Echinocandins do not work on Cryptococcus."
+"A": "Correct. Amphotericin B with flucytosine clears the CSF fastest and is standard induction therapy.",
+"B": "Terbinafine treats dermatophyte infections of skin and nails and does not reach useful CSF levels.",
+"C": "Fluconazole alone is slower; it is used for consolidation and maintenance after induction.",
+"D": "Echinocandins such as caspofungin have no useful activity against Cryptococcus."
 },
 "questionBankCategory": "GENERATED",
 "origin": "GENERATED",
@@ -17227,10 +17227,10 @@
 "correctAnswerText": "Bone marrow suppression",
 "rationale": "It is converted to 5-FU, especially when kidney function is poor.",
 "choiceRationales": {
-"A": "Correct. Marrow suppression is the main risk.",
-"B": "Not typical.",
-"C": "That is ethambutol.",
-"D": "That is vancomycin."
+"A": "Correct. Flucytosine is partly converted to 5-FU, which suppresses the bone marrow.",
+"B": "Ototoxicity is linked to aminoglycosides and loop diuretics, not flucytosine.",
+"C": "Optic neuritis is linked to ethambutol, not flucytosine.",
+"D": "Red man syndrome is a histamine reaction to fast vancomycin infusion."
 },
 "questionBankCategory": "GENERATED",
 "origin": "GENERATED",
@@ -17258,10 +17258,10 @@
 "correctAnswerText": "Oral terbinafine",
 "rationale": "Terbinafine inhibits squalene epoxidase and accumulates in nails.",
 "choiceRationales": {
-"A": "Nystatin is topical for Candida.",
-"B": "Griseofulvin is less effective.",
-"C": "Amphotericin is for systemic infection.",
-"D": "Correct. Terbinafine is preferred."
+"A": "Nystatin is not absorbed and treats Candida of the mouth and skin, not nail dermatophytes.",
+"B": "Griseofulvin needs a much longer course and cures nail infection less often than terbinafine.",
+"C": "Amphotericin B is kept for severe systemic fungal infections, not nail infection.",
+"D": "Correct. Oral terbinafine reaches the nail well and has the highest cure rate for onychomycosis."
 },
 "questionBankCategory": "GENERATED",
 "origin": "GENERATED",
@@ -17283,16 +17283,16 @@
 "A": "Fluconazole",
 "B": "Voriconazole",
 "C": "Nystatin",
-"D": "Caspofungin first-line"
+"D": "Caspofungin"
 },
 "correctAnswer": "B",
 "correctAnswerText": "Voriconazole",
 "rationale": "Fluconazole does not cover Aspergillus.",
 "choiceRationales": {
-"A": "Fluconazole does not cover Aspergillus.",
-"B": "Correct. Voriconazole is first-line.",
-"C": "Nystatin is topical.",
-"D": "Echinocandins are salvage options."
+"A": "Fluconazole has no useful activity against Aspergillus.",
+"B": "Correct. Voriconazole is first-line for invasive aspergillosis.",
+"C": "Nystatin is not absorbed and is used only topically for Candida.",
+"D": "Caspofungin is a salvage option for aspergillosis, not first-line."
 },
 "questionBankCategory": "GENERATED",
 "origin": "GENERATED",
@@ -17320,10 +17320,10 @@
 "correctAnswerText": "Pyrazinamide — hyperuricemia",
 "rationale": "Pyrazinamide reduces urate excretion and can cause gout.",
 "choiceRationales": {
-"A": "Orange urine is from rifampicin.",
-"B": "Optic neuritis is from ethambutol.",
-"C": "Ototoxicity is from streptomycin.",
-"D": "Correct. This pairing is right."
+"A": "Orange urine, tears and sweat come from rifampicin, not ethambutol.",
+"B": "Optic neuritis comes from ethambutol, not rifampicin.",
+"C": "Ototoxicity comes from streptomycin, while isoniazid causes neuropathy and hepatitis.",
+"D": "Correct. Pyrazinamide blocks uric acid excretion and can cause hyperuricemia and gout."
 },
 "questionBankCategory": "GENERATED",
 "origin": "GENERATED",
@@ -17342,19 +17342,19 @@
 "questionType": "MCQ",
 "stem": "MAC infection is treated with a regimen based on:",
 "choices": {
-"A": "Clarithromycin or azithromycin with ethambutol",
-"B": "Isoniazid alone",
-"C": "Penicillin",
-"D": "Fluconazole"
+"A": "A macrolide plus ethambutol",
+"B": "Isoniazid as a single drug",
+"C": "High-dose IV penicillin G",
+"D": "Fluconazole with rifampicin"
 },
 "correctAnswer": "A",
-"correctAnswerText": "Clarithromycin or azithromycin with ethambutol",
+"correctAnswerText": "A macrolide plus ethambutol",
 "rationale": "Macrolides are the core of MAC therapy; rifabutin is often added.",
 "choiceRationales": {
-"A": "Correct. A macrolide plus ethambutol.",
-"B": "Isoniazid is not effective.",
-"C": "Penicillin is not effective.",
-"D": "Fluconazole is an antifungal."
+"A": "Correct. MAC is treated with clarithromycin or azithromycin plus ethambutol, often with a rifamycin.",
+"B": "Mycobacterium avium complex is naturally resistant to isoniazid.",
+"C": "Penicillin has no activity against mycobacteria, which have a waxy mycolic acid wall.",
+"D": "Fluconazole is an antifungal with no effect on mycobacteria, and rifampicin alone breeds resistance."
 },
 "questionBankCategory": "GENERATED",
 "origin": "GENERATED",
@@ -17818,10 +17818,10 @@
 "correctAnswerText": "Dormant liver hypnozoites",
 "rationale": "Blood schizonticides do not kill hypnozoites; primaquine does.",
 "choiceRationales": {
-"A": "Correct. Hypnozoites cause relapse.",
-"B": "Reinfection is a new bite.",
-"C": "That is recrudescence.",
-"D": "Gametocytes do not cause relapse."
+"A": "Correct. P. vivax and P. ovale leave dormant hypnozoites in the liver that wake up months later.",
+"B": "Reinfection needs a new mosquito bite; relapse comes from parasites already in the liver.",
+"C": "Surviving blood forms cause recrudescence, which comes back within weeks, not a relapse months later.",
+"D": "Gametocytes infect mosquitoes; they do not restart a blood-stage infection in the patient."
 },
 "questionBankCategory": "GENERATED",
 "origin": "GENERATED",
@@ -17849,10 +17849,10 @@
 "correctAnswerText": "G6PD activity",
 "rationale": "Primaquine causes hemolysis in G6PD deficiency.",
 "choiceRationales": {
-"A": "Not relevant.",
-"B": "That relates to allopurinol.",
-"C": "Not the key test.",
-"D": "Correct. G6PD must be checked."
+"A": "Hearing tests matter for aminoglycosides; primaquine does not cause ototoxicity.",
+"B": "HLA-B*5801 is screened before allopurinol, not before primaquine.",
+"C": "Kidney function is not the main concern with primaquine; hemolysis in G6PD deficiency is.",
+"D": "Correct. Primaquine causes hemolysis in G6PD deficiency, so G6PD activity must be checked first."
 },
 "questionBankCategory": "GENERATED",
 "origin": "GENERATED",
@@ -17880,10 +17880,10 @@
 "correctAnswerText": "Blocking heme polymerization to hemozoin",
 "rationale": "Toxic free heme builds up in the parasite's food vacuole.",
 "choiceRationales": {
-"A": "Correct. Heme detoxification is blocked.",
-"B": "Primaquine kills hypnozoites.",
-"C": "Pyrimethamine inhibits DHFR.",
-"D": "Atovaquone acts on mitochondria."
+"A": "Correct. Chloroquine blocks heme polymerase, so toxic free heme builds up and kills the parasite.",
+"B": "Hypnozoites are killed by primaquine or tafenoquine; chloroquine acts only on blood stages.",
+"C": "DHFR is inhibited by pyrimethamine and proguanil, which block parasite folate synthesis.",
+"D": "Mitochondrial electron transport is blocked by atovaquone at the cytochrome bc1 complex."
 },
 "questionBankCategory": "GENERATED",
 "origin": "GENERATED",
@@ -17911,10 +17911,10 @@
 "correctAnswerText": "Cinchonism",
 "rationale": "Cinchonism is a dose-related toxicity of quinine; hypoglycemia is another risk.",
 "choiceRationales": {
-"A": "Correct. This is cinchonism.",
-"B": "Not a disulfiram reaction.",
-"C": "Not hemolysis.",
-"D": "Not serotonin syndrome."
+"A": "Correct. Cinchonism is the quinine toxicity syndrome of tinnitus, headache, nausea and blurred vision.",
+"B": "A disulfiram reaction follows alcohol with metronidazole, causing flushing and vomiting.",
+"C": "Hemolysis in G6PD deficiency causes dark urine and anemia, not tinnitus and blurred vision.",
+"D": "Serotonin syndrome causes agitation, clonus and fever after serotonergic drugs, not quinine."
 },
 "questionBankCategory": "GENERATED",
 "origin": "GENERATED",
@@ -17931,19 +17931,19 @@
 "questionType": "MCQ",
 "stem": "Mefloquine should be avoided in patients with:",
 "choices": {
-"A": "Gout",
-"B": "Asthma",
-"C": "Hypertension",
-"D": "Psychiatric illness or seizures"
+"A": "Gout on allopurinol",
+"B": "Mild intermittent asthma",
+"C": "Well-controlled hypertension",
+"D": "A history of psychosis or seizures"
 },
 "correctAnswer": "D",
-"correctAnswerText": "Psychiatric illness or seizures",
+"correctAnswerText": "A history of psychosis or seizures",
 "rationale": "Mefloquine can cause anxiety, psychosis and seizures.",
 "choiceRationales": {
-"A": "Not a contraindication.",
-"B": "Not a contraindication.",
-"C": "Not a contraindication.",
-"D": "Correct. Neuropsychiatric history is a contraindication."
+"A": "Gout and allopurinol do not interact with mefloquine.",
+"B": "Asthma is not a contraindication; the concern with mefloquine is the brain and the heart rhythm.",
+"C": "Hypertension is not a contraindication to mefloquine.",
+"D": "Correct. Mefloquine can cause anxiety, psychosis and seizures, so these histories are contraindications."
 },
 "questionBankCategory": "GENERATED",
 "origin": "GENERATED",
@@ -17962,19 +17962,19 @@
 "questionType": "MCQ",
 "stem": "Artemisinins are always combined with a partner drug because:",
 "choices": {
-"A": "Their very short half-life allows recrudescence and resistance",
-"B": "They are inactive orally",
-"C": "They do not kill blood stages",
-"D": "They are toxic alone"
+"A": "A short half-life lets parasites regrow",
+"B": "They are not absorbed when taken orally",
+"C": "They do not kill blood-stage parasites",
+"D": "They are too toxic to use alone"
 },
 "correctAnswer": "A",
-"correctAnswerText": "Their very short half-life allows recrudescence and resistance",
+"correctAnswerText": "A short half-life lets parasites regrow",
 "rationale": "The partner drug (e.g. lumefantrine) clears remaining parasites.",
 "choiceRationales": {
-"A": "Correct. Combination prevents recrudescence.",
-"B": "They work orally.",
-"C": "They kill blood stages rapidly.",
-"D": "They are well tolerated."
+"A": "Correct. Artemisinins clear parasites fast but last only hours, so a long-acting partner kills the rest.",
+"B": "Artemether and artesunate are given orally in combination tablets and are well absorbed.",
+"C": "They kill blood-stage parasites very quickly, which is their main strength.",
+"D": "Artemisinins are well tolerated; the partner drug is for parasites left behind, not for toxicity."
 },
 "questionBankCategory": "GENERATED",
 "origin": "GENERATED",
@@ -18033,10 +18033,10 @@
 "correctAnswerText": "Parasite dihydrofolate reductase",
 "rationale": "It is combined with sulfadoxine for sequential folate blockade.",
 "choiceRationales": {
-"A": "Not a parasite target.",
-"B": "That is atovaquone.",
-"C": "That is chloroquine.",
-"D": "Correct. It inhibits DHFR."
+"A": "Neuraminidase is an influenza enzyme blocked by oseltamivir; parasites do not use it.",
+"B": "Cytochrome bc1 in parasite mitochondria is blocked by atovaquone.",
+"C": "Heme polymerization is blocked by chloroquine and related quinolines.",
+"D": "Correct. Pyrimethamine blocks parasite dihydrofolate reductase, so the parasite cannot make DNA."
 },
 "questionBankCategory": "GENERATED",
 "origin": "GENERATED",
@@ -18064,10 +18064,10 @@
 "correctAnswerText": "Primaquine",
 "rationale": "The fetus may be G6PD deficient; radical cure is delayed until after delivery.",
 "choiceRationales": {
-"A": "Quinine with clindamycin is used.",
-"B": "ACTs are used after the first trimester.",
-"C": "Correct. Primaquine is avoided.",
-"D": "Chloroquine is safe."
+"A": "Quinine with clindamycin is a standard treatment for falciparum malaria in the first trimester.",
+"B": "Artemisinin combinations are recommended in the second and third trimesters.",
+"C": "Correct. Primaquine can cause hemolysis in a G6PD-deficient fetus, so it is not given in pregnancy.",
+"D": "Chloroquine is considered safe in pregnancy and is used for prophylaxis and treatment."
 },
 "questionBankCategory": "GENERATED",
 "origin": "GENERATED",
@@ -18086,19 +18086,19 @@
 "questionType": "MCQ",
 "stem": "Uncomplicated vivax malaria in a G6PD-normal patient is treated with:",
 "choices": {
-"A": "Primaquine alone",
-"B": "Doxycycline alone",
-"C": "No treatment",
+"A": "Primaquine alone for 14 days",
+"B": "Doxycycline alone for 7 days",
+"C": "No drug, since vivax is mild",
 "D": "A blood schizonticide plus primaquine"
 },
 "correctAnswer": "D",
 "correctAnswerText": "A blood schizonticide plus primaquine",
 "rationale": "Chloroquine or an ACT clears the blood; primaquine prevents relapse.",
 "choiceRationales": {
-"A": "Primaquine alone does not clear blood stages.",
-"B": "Doxycycline alone is not standard.",
-"C": "Treatment is needed.",
-"D": "Correct. Both stages must be treated."
+"A": "Primaquine is weak against blood stages, so used alone it would not clear the acute attack.",
+"B": "Doxycycline acts slowly and is used only as a partner drug or for prophylaxis, never alone.",
+"C": "Vivax malaria can be severe and relapses, so it always needs treatment.",
+"D": "Correct. A blood schizonticide clears the attack and primaquine kills liver hypnozoites to prevent relapse."
 },
 "questionBankCategory": "GENERATED",
 "origin": "GENERATED",
@@ -18117,19 +18117,19 @@
 "questionType": "MCQ",
 "stem": "After metronidazole for amebic liver abscess, which drug is added?",
 "choices": {
-"A": "A luminal agent such as paromomycin",
+"A": "Paromomycin",
 "B": "Chloroquine",
 "C": "Albendazole",
 "D": "Praziquantel"
 },
 "correctAnswer": "A",
-"correctAnswerText": "A luminal agent such as paromomycin",
+"correctAnswerText": "Paromomycin",
 "rationale": "Metronidazole does not clear cysts in the bowel lumen.",
 "choiceRationales": {
-"A": "Correct. A luminal agent is added.",
-"B": "Not used for this.",
-"C": "Not used for this.",
-"D": "Not used for this."
+"A": "Correct. A luminal agent such as paromomycin clears cysts left in the colon after metronidazole.",
+"B": "Chloroquine was once used for hepatic amebiasis but does not clear luminal cysts.",
+"C": "Albendazole treats roundworms and some tapeworms; it has no activity against Entamoeba.",
+"D": "Praziquantel treats flukes and tapeworms, not amebae."
 },
 "questionBankCategory": "GENERATED",
 "origin": "GENERATED",
@@ -18148,19 +18148,19 @@
 "questionType": "MCQ",
 "stem": "Patients on metronidazole should avoid alcohol because of:",
 "choices": {
-"A": "Seizures",
+"A": "New-onset seizures",
 "B": "A disulfiram-like reaction",
-"C": "Hypoglycemia",
-"D": "Hepatic necrosis"
+"C": "Severe hypoglycemia",
+"D": "Acute liver necrosis"
 },
 "correctAnswer": "B",
 "correctAnswerText": "A disulfiram-like reaction",
 "rationale": "Flushing, nausea and palpitations occur.",
 "choiceRationales": {
-"A": "Not the main risk.",
-"B": "Correct. Disulfiram-like reaction.",
-"C": "Not the main risk.",
-"D": "Not the main risk."
+"A": "Seizures are a rare effect of high-dose metronidazole, but they are not why alcohol is avoided.",
+"B": "Correct. Metronidazole blocks aldehyde dehydrogenase, so alcohol causes flushing, vomiting and headache.",
+"C": "Hypoglycemia with alcohol is linked to sulfonylureas, not metronidazole.",
+"D": "Liver necrosis is linked to acetaminophen overdose, not to metronidazole with alcohol."
 },
 "questionBankCategory": "GENERATED",
 "origin": "GENERATED",
@@ -18179,19 +18179,19 @@
 "questionType": "MCQ",
 "stem": "Albendazole kills worms by:",
 "choices": {
-"A": "Depolarizing neuromuscular junctions",
-"B": "Binding beta-tubulin and blocking microtubule formation",
+"A": "Depolarizing the neuromuscular junction",
+"B": "Binding beta-tubulin in the worm",
 "C": "Opening glutamate-gated chloride channels",
-"D": "Increasing calcium permeability"
+"D": "Raising calcium entry into the tegument"
 },
 "correctAnswer": "B",
-"correctAnswerText": "Binding beta-tubulin and blocking microtubule formation",
+"correctAnswerText": "Binding beta-tubulin in the worm",
 "rationale": "It is avoided in the first trimester.",
 "choiceRationales": {
-"A": "Pyrantel depolarizes the NMJ.",
-"B": "Correct. It blocks tubulin.",
-"C": "Ivermectin opens chloride channels.",
-"D": "Praziquantel increases calcium permeability."
+"A": "Depolarizing nicotinic blockade at the neuromuscular junction is how pyrantel paralyzes worms.",
+"B": "Correct. Albendazole binds worm beta-tubulin, so microtubules cannot form and glucose uptake fails.",
+"C": "Opening glutamate-gated chloride channels is how ivermectin paralyzes worms.",
+"D": "Raising calcium entry into the tegument is how praziquantel kills flukes and tapeworms."
 },
 "questionBankCategory": "GENERATED",
 "origin": "GENERATED",
@@ -18210,19 +18210,19 @@
 "questionType": "MCQ",
 "stem": "Praziquantel kills schistosomes by:",
 "choices": {
-"A": "Increasing calcium permeability, causing contraction and paralysis",
-"B": "Inhibiting DHFR",
-"C": "Blocking tubulin",
-"D": "Opening chloride channels"
+"A": "Raising calcium entry, causing paralysis",
+"B": "Inhibiting worm dihydrofolate reductase",
+"C": "Binding beta-tubulin in the worm",
+"D": "Opening glutamate-gated chloride channels"
 },
 "correctAnswer": "A",
-"correctAnswerText": "Increasing calcium permeability, causing contraction and paralysis",
+"correctAnswerText": "Raising calcium entry, causing paralysis",
 "rationale": "It is the drug of choice for schistosomiasis.",
 "choiceRationales": {
-"A": "Correct. Calcium influx paralyzes the worm.",
-"B": "Not its mechanism.",
-"C": "Albendazole blocks tubulin.",
-"D": "Ivermectin opens chloride channels."
+"A": "Correct. Praziquantel lets calcium flood into the worm, causing spastic paralysis and tegument damage.",
+"B": "Helminths are not treated by DHFR inhibition; that targets protozoa such as Plasmodium and Toxoplasma.",
+"C": "Beta-tubulin binding is how albendazole and mebendazole work.",
+"D": "Opening glutamate-gated chloride channels is how ivermectin works."
 },
 "questionBankCategory": "GENERATED",
 "origin": "GENERATED",
@@ -18250,10 +18250,10 @@
 "correctAnswerText": "Ivermectin",
 "rationale": "Ivermectin is preferred; albendazole is an alternative.",
 "choiceRationales": {
-"A": "Praziquantel is for flukes and tapeworms.",
-"B": "Pyrantel is for roundworms and pinworms.",
-"C": "Metronidazole is for protozoa.",
-"D": "Correct. Ivermectin is first-line."
+"A": "Praziquantel treats flukes such as schistosomes and tapeworms, not Strongyloides.",
+"B": "Pyrantel treats pinworm and roundworm but is not effective against Strongyloides.",
+"C": "Metronidazole treats protozoa such as Giardia and Entamoeba; it has no effect on nematodes.",
+"D": "Correct. Ivermectin is first-line for Strongyloides and prevents hyperinfection in at-risk patients."
 },
 "questionBankCategory": "GENERATED",
 "origin": "GENERATED",
@@ -18281,10 +18281,10 @@
 "correctAnswerText": "Chloroquine — retinopathy",
 "rationale": "Long-term chloroquine can damage the retina.",
 "choiceRationales": {
-"A": "Gray baby is chloramphenicol.",
-"B": "Disulfiram reaction is metronidazole.",
-"C": "Correct. This pairing is right.",
-"D": "Cinchonism is quinine."
+"A": "Gray baby syndrome is caused by chloramphenicol in newborns, not praziquantel.",
+"B": "A disulfiram-like reaction with alcohol is linked to metronidazole, not albendazole.",
+"C": "Correct. Long-term chloroquine can damage the retina, so regular eye checks are advised.",
+"D": "Cinchonism is the toxicity of quinine and quinidine, not ivermectin."
 },
 "questionBankCategory": "GENERATED",
 "origin": "GENERATED",
