@@ -4131,10 +4131,10 @@
 "correctAnswerText": "Relieve itch and urticaria after epinephrine",
 "rationale": "H1 blockers help skin symptoms but are too slow and weak to reverse shock or bronchospasm. Epinephrine is always first.",
 "choiceRationales": {
-"A": "Antihistamines never replace epinephrine.",
-"B": "Epinephrine reverses hypotension.",
-"C": "Correct. They are add-ons for skin symptoms.",
-"D": "Epinephrine reverses bronchospasm."
+"A": "H1 blockers are only add-ons; epinephrine is never replaced, even when the patient looks stable.",
+"B": "Hypotension in anaphylaxis is reversed by epinephrine and IV fluids; H1 blockers act too slowly and too narrowly.",
+"C": "Correct. After epinephrine, H1 blockers ease itch, hives and flushing, which are histamine-driven skin effects.",
+"D": "Bronchospasm is driven by leukotrienes and other mediators too, so epinephrine (and inhaled beta-2 agonists) reverse it."
 },
 "questionBankCategory": "GENERATED",
 "origin": "GENERATED",
@@ -4151,19 +4151,19 @@
 "questionType": "MCQ",
 "stem": "Why is an H1 blocker alone inadequate for anaphylaxis?",
 "choices": {
-"A": "Histamine plays no role in anaphylaxis",
-"B": "H1 blockers have no effect on histamine",
-"C": "H1 blockers cause severe hypertension",
-"D": "Many mediators besides histamine (leukotrienes, PAF) cause the shock and bronchospasm"
+"A": "Histamine has no part in an anaphylactic reaction",
+"B": "H1 blockers do not block histamine at its receptor",
+"C": "H1 blockers raise the blood pressure far too much",
+"D": "Leukotrienes and PAF also drive the shock"
 },
 "correctAnswer": "D",
-"correctAnswerText": "Many mediators besides histamine (leukotrienes, PAF) cause the shock and bronchospasm",
+"correctAnswerText": "Leukotrienes and PAF also drive the shock",
 "rationale": "Mast cells release many mediators, and an H1 blocker cannot reverse effects already under way. Epinephrine acts as a physiologic antagonist of all of them.",
 "choiceRationales": {
-"A": "Histamine is a key mediator.",
-"B": "They do block H1 receptors.",
-"C": "They do not cause hypertension.",
-"D": "Correct. Multiple mediators are involved."
+"A": "Histamine is a major early mediator of anaphylaxis, causing urticaria, flushing and vasodilation.",
+"B": "H1 blockers do block (inverse agonism) histamine at H1; the problem is that histamine is only one of many mediators.",
+"C": "H1 blockers do not cause hypertension; first-generation agents can even lower pressure slightly.",
+"D": "Correct. Leukotrienes, PAF and prostaglandins also cause vasodilation and bronchospasm, so blocking H1 alone cannot reverse shock."
 },
 "questionBankCategory": "GENERATED",
 "origin": "GENERATED",
@@ -4191,10 +4191,10 @@
 "correctAnswerText": "Loratadine",
 "rationale": "Second-generation agents are less lipid-soluble and are P-glycoprotein substrates, so little enters the brain.",
 "choiceRationales": {
-"A": "Hydroxyzine is sedating.",
-"B": "Promethazine is very sedating.",
-"C": "Correct. Loratadine is non-sedating.",
-"D": "Diphenhydramine is very sedating."
+"A": "Hydroxyzine is a first-generation agent used for anxiety and itch, and it causes marked drowsiness.",
+"B": "Promethazine is a phenothiazine-type first-generation antihistamine and is strongly sedating.",
+"C": "Correct. Loratadine is a second-generation agent that barely crosses the blood-brain barrier, so it rarely causes drowsiness.",
+"D": "Diphenhydramine is a first-generation agent that enters the brain and is sedating enough to be sold as a sleep aid."
 },
 "questionBankCategory": "GENERATED",
 "origin": "GENERATED",
@@ -4211,19 +4211,19 @@
 "questionType": "MCQ",
 "stem": "Which effects are typical of first-generation but not second-generation H1 blockers?",
 "choices": {
-"A": "Reducing sneezing",
-"B": "Blocking the wheal-and-flare response",
-"C": "Sedation and antimuscarinic effects such as dry mouth",
-"D": "Less itching"
+"A": "Less sneezing",
+"B": "Blocking the wheal and flare",
+"C": "Sedation and dry mouth",
+"D": "Relief of itching"
 },
 "correctAnswer": "C",
-"correctAnswerText": "Sedation and antimuscarinic effects such as dry mouth",
+"correctAnswerText": "Sedation and dry mouth",
 "rationale": "Older H1 blockers cross the blood–brain barrier and also block muscarinic, alpha and serotonin receptors.",
 "choiceRationales": {
-"A": "Both reduce sneezing.",
-"B": "Both block wheal and flare.",
-"C": "Correct. These side effects mark first-generation agents.",
-"D": "Both generations relieve itch."
+"A": "Both generations reduce sneezing in allergic rhinitis.",
+"B": "Both generations suppress the histamine wheal-and-flare response in the skin.",
+"C": "Correct. First-generation agents enter the brain (sedation) and block muscarinic receptors (dry mouth, urinary retention).",
+"D": "Both generations relieve histamine-driven itch, so this does not tell them apart."
 },
 "questionBankCategory": "GENERATED",
 "origin": "GENERATED",
@@ -4278,10 +4278,10 @@
 "correctAnswerText": "Meclizine",
 "rationale": "Meclizine, dimenhydrinate and promethazine have central antimuscarinic and H1 effects that help motion sickness.",
 "choiceRationales": {
-"A": "Correct. Meclizine prevents motion sickness.",
-"B": "Cromolyn stabilizes mast cells.",
-"C": "Fexofenadine does not enter the brain.",
-"D": "Cimetidine is an H2 blocker."
+"A": "Correct. Meclizine is a first-generation H1 blocker with central antimuscarinic action that prevents motion sickness.",
+"B": "Cromolyn stabilizes mast cells for allergy prevention and does not act on vestibular pathways.",
+"C": "Fexofenadine hardly enters the brain, so it does not act on the vestibular pathways behind motion sickness.",
+"D": "Cimetidine is an H2 blocker for acid reduction and has no role in motion sickness."
 },
 "questionBankCategory": "GENERATED",
 "origin": "GENERATED",
@@ -4299,18 +4299,18 @@
 "stem": "Diphenhydramine helps drug-induced acute dystonia because of its:",
 "choices": {
 "A": "Central antimuscarinic action",
-"B": "H2 blockade",
-"C": "Serotonin release",
-"D": "Alpha-1 agonism"
+"B": "Blockade of H2 receptors",
+"C": "Release of serotonin",
+"D": "Alpha-1 agonist action"
 },
 "correctAnswer": "A",
 "correctAnswerText": "Central antimuscarinic action",
 "rationale": "D2 blockade leaves striatal acetylcholine unopposed. Diphenhydramine's antimuscarinic action rebalances it, like benztropine.",
 "choiceRationales": {
-"A": "Correct. Its antimuscarinic effect treats dystonia.",
-"B": "It does not block H2.",
-"C": "It does not release serotonin.",
-"D": "It is not an alpha agonist."
+"A": "Correct. Its central antimuscarinic effect restores the dopamine-acetylcholine balance in the striatum.",
+"B": "Diphenhydramine is an H1 blocker; H2 receptors are in the stomach and play no part in dystonia.",
+"C": "It does not release serotonin; its benefit comes from blocking muscarinic receptors.",
+"D": "Diphenhydramine has no alpha-1 agonist effect, and alpha agonism would not relieve dystonia."
 },
 "questionBankCategory": "GENERATED",
 "origin": "GENERATED",
@@ -4318,6 +4318,66 @@
 "bookTitle": "Katzung's Basic & Clinical Pharmacology",
 "bookEdition": "16e",
 "bookChapter": "Ch. 16 Histamine, Serotonin, & the Ergot Alkaloids"
+},
+{
+"id": "GEN-PHARMA-AUT-051",
+"subject": "PHARMA",
+"topic": "Autacoids",
+"lectureLabel": "Autacoids",
+"questionType": "MCQ",
+"stem": "Which phenothiazine H1 blocker is used before surgery for its sedative and antiemetic effects?",
+"choices": {
+"A": "Ebastine",
+"B": "Loratadine",
+"C": "Promethazine",
+"D": "Fexofenadine"
+},
+"correctAnswer": "C",
+"correctAnswerText": "Promethazine",
+"rationale": "Same choices as a past samplex question, but the stem now points to a different answer. Promethazine is a first-generation phenothiazine antihistamine with strong sedative, antiemetic and antimuscarinic effects.",
+"choiceRationales": {
+"A": "Ebastine is a non-sedating second-generation agent.",
+"B": "Loratadine is a non-sedating second-generation agent.",
+"C": "Correct. Promethazine is a sedating phenothiazine antihistamine.",
+"D": "Fexofenadine is second-generation and barely enters the brain, so it does not sedate."
+},
+"questionBankCategory": "GENERATED",
+"origin": "GENERATED",
+"generationSource": "Written by Claude: a past samplex question with the stem changed so another choice is the answer",
+"bookTitle": "Katzung's Basic & Clinical Pharmacology",
+"bookEdition": "16e",
+"bookChapter": "Ch. 16 Histamine, Serotonin, & the Ergot Alkaloids",
+"variantOf": "YL2-PHARMA-B2029-LE1-016"
+},
+{
+"id": "GEN-PHARMA-AUT-055",
+"subject": "PHARMA",
+"topic": "Autacoids",
+"lectureLabel": "Autacoids",
+"questionType": "MCQ",
+"stem": "A patient on haloperidol develops acute dystonia. Which drug can be given IV or IM to relieve it?",
+"choices": {
+"A": "Diphenhydramine",
+"B": "Cyproheptadine",
+"C": "Ondansetron",
+"D": "Icatibant"
+},
+"correctAnswer": "A",
+"correctAnswerText": "Diphenhydramine",
+"rationale": "Same choices as a past samplex question, but the stem now points to a different answer. Diphenhydramine's central antimuscarinic action rebalances striatal dopamine and acetylcholine; benztropine works the same way.",
+"choiceRationales": {
+"A": "Correct. Diphenhydramine relieves drug-induced dystonia.",
+"B": "Cyproheptadine is a 5-HT2 and H1 blocker used for serotonin syndrome, not dystonia.",
+"C": "Ondansetron is a 5-HT3 blocker antiemetic and does not treat dystonia.",
+"D": "Icatibant blocks bradykinin receptors in hereditary angioedema."
+},
+"questionBankCategory": "GENERATED",
+"origin": "GENERATED",
+"generationSource": "Written by Claude: a past samplex question with the stem changed so another choice is the answer",
+"bookTitle": "Katzung's Basic & Clinical Pharmacology",
+"bookEdition": "16e",
+"bookChapter": "Ch. 16 Histamine, Serotonin, & the Ergot Alkaloids",
+"variantOf": "YL2-PHARMA-B2029-LE1-025"
 }
 ],
 "H1 inverse agonism and receptor states": [
@@ -4330,18 +4390,18 @@
 "stem": "Most H1 'antagonists' are actually:",
 "choices": {
 "A": "Irreversible antagonists",
-"B": "H1 agonists",
+"B": "Full H1 agonists",
 "C": "Partial agonists",
-"D": "Inverse agonists that reduce constitutive H1 activity"
+"D": "Inverse agonists"
 },
 "correctAnswer": "D",
-"correctAnswerText": "Inverse agonists that reduce constitutive H1 activity",
+"correctAnswerText": "Inverse agonists",
 "rationale": "The H1 receptor has some activity without histamine. Antihistamines stabilize its inactive state.",
 "choiceRationales": {
-"A": "They bind reversibly.",
-"B": "They block, not activate.",
-"C": "They do not activate the receptor.",
-"D": "Correct. They are inverse agonists."
+"A": "H1 blockers bind reversibly, and their effect wears off as the drug is cleared.",
+"B": "A full agonist would mimic histamine, which is the opposite of what these drugs do.",
+"C": "A partial agonist would cause some receptor activation; H1 blockers reduce activity below baseline.",
+"D": "Correct. They stabilize the inactive receptor and lower its constitutive activity, which makes them inverse agonists."
 },
 "questionBankCategory": "GENERATED",
 "origin": "GENERATED",
@@ -4358,19 +4418,19 @@
 "questionType": "MCQ",
 "stem": "Fexofenadine at the H1 receptor acts as:",
 "choices": {
-"A": "An inverse agonist (functionally an antagonist)",
+"A": "An inverse agonist",
 "B": "A partial agonist",
-"C": "A releaser of histamine",
+"C": "A histamine releaser",
 "D": "A full agonist"
 },
 "correctAnswer": "A",
-"correctAnswerText": "An inverse agonist (functionally an antagonist)",
+"correctAnswerText": "An inverse agonist",
 "rationale": "Like other H1 blockers, fexofenadine favours the inactive state and blocks histamine.",
 "choiceRationales": {
-"A": "Correct. It is an inverse agonist.",
-"B": "It has no agonist activity.",
-"C": "It does not release histamine.",
-"D": "It does not activate H1."
+"A": "Correct. Like other H1 blockers, fexofenadine is an inverse agonist that works as an antagonist in practice.",
+"B": "A partial agonist would still activate H1 to some degree; fexofenadine has no agonist activity.",
+"C": "Fexofenadine does not release histamine from mast cells; some opioids and vancomycin do.",
+"D": "A full agonist would trigger maximal H1 signalling, like histamine itself."
 },
 "questionBankCategory": "GENERATED",
 "origin": "GENERATED",
@@ -4398,10 +4458,10 @@
 "correctAnswerText": "Famotidine",
 "rationale": "H2 blockers reduce histamine-stimulated acid secretion, especially at night.",
 "choiceRationales": {
-"A": "Misoprostol is a PGE1 analog.",
-"B": "Omeprazole blocks the proton pump.",
-"C": "Correct. Famotidine is an H2 antagonist.",
-"D": "Loratadine is an H1 blocker."
+"A": "Misoprostol is a PGE1 analog that lowers acid and protects the mucosa through prostaglandin receptors.",
+"B": "Omeprazole is a proton pump inhibitor that blocks H+/K+ ATPase, not the H2 receptor.",
+"C": "Correct. Famotidine competitively blocks H2 receptors on parietal cells and lowers acid secretion.",
+"D": "Loratadine is a second-generation H1 blocker used for allergy, with no acid-lowering effect."
 },
 "questionBankCategory": "GENERATED",
 "origin": "GENERATED",
@@ -4427,10 +4487,10 @@
 "correctAnswerText": "Cimetidine",
 "rationale": "Cimetidine inhibits several CYPs and has anti-androgen effects. The newer H2 blockers lack these problems.",
 "choiceRationales": {
-"A": "Correct. Cimetidine has these effects.",
-"B": "Famotidine does not inhibit CYPs significantly.",
-"C": "Nizatidine does not.",
-"D": "Ranitidine does so far less."
+"A": "Correct. Cimetidine inhibits several CYP enzymes and has antiandrogen effects that cause gynecomastia.",
+"B": "Famotidine does not inhibit CYP enzymes in a meaningful way and has no antiandrogen effect.",
+"C": "Nizatidine has negligible CYP inhibition and does not cause gynecomastia.",
+"D": "Ranitidine inhibits CYP enzymes far less than cimetidine and lacks its antiandrogen effect."
 },
 "questionBankCategory": "GENERATED",
 "origin": "GENERATED",
@@ -4450,16 +4510,16 @@
 "A": "Stimulating beta-2 receptors",
 "B": "Blocking leukotriene receptors",
 "C": "Blocking H1 receptors",
-"D": "Stabilizing mast cells so they release less histamine"
+"D": "Stabilizing mast cells"
 },
 "correctAnswer": "D",
-"correctAnswerText": "Stabilizing mast cells so they release less histamine",
+"correctAnswerText": "Stabilizing mast cells",
 "rationale": "Cromolyn prevents mediator release. It must be used before exposure and does not treat an attack once started.",
 "choiceRationales": {
-"A": "It has no beta agonist action.",
-"B": "Montelukast blocks leukotriene receptors.",
-"C": "It does not block H1.",
-"D": "Correct. It stabilizes mast cells."
+"A": "Cromolyn has no beta agonist action; salbutamol stimulates beta-2 receptors.",
+"B": "Montelukast and zafirlukast block CysLT1 leukotriene receptors, not cromolyn.",
+"C": "Cromolyn does not block H1 receptors; loratadine and cetirizine do.",
+"D": "Correct. Cromolyn stabilizes mast cell membranes so less histamine and other mediators are released."
 },
 "questionBankCategory": "GENERATED",
 "origin": "GENERATED",
@@ -4487,10 +4547,10 @@
 "correctAnswerText": "5-HT1B/1D receptors",
 "rationale": "5-HT1B constricts dilated cranial vessels and 5-HT1D inhibits release of CGRP and other peptides from trigeminal nerves.",
 "choiceRationales": {
-"A": "Dopamine receptors are not the triptan target.",
-"B": "Correct. Triptans are 5-HT1B/1D agonists.",
-"C": "5-HT3 antagonists are antiemetics.",
-"D": "5-HT2A is blocked by some antipsychotics."
+"A": "D2 receptors are targeted by antipsychotics and antiemetics, not by triptans.",
+"B": "Correct. Triptans stimulate 5-HT1B/1D receptors, constricting cranial vessels and reducing neuropeptide release.",
+"C": "5-HT3 antagonists such as ondansetron are antiemetics, not migraine abortives.",
+"D": "Some atypical antipsychotics block 5-HT2A; triptans do not act there."
 },
 "questionBankCategory": "GENERATED",
 "origin": "GENERATED",
@@ -4509,17 +4569,17 @@
 "choices": {
 "A": "Peptic ulcer disease",
 "B": "Coronary artery disease",
-"C": "Asthma",
-"D": "Gout"
+"C": "Bronchial asthma",
+"D": "Gouty arthritis"
 },
 "correctAnswer": "B",
 "correctAnswerText": "Coronary artery disease",
 "rationale": "5-HT1B receptors are also on coronary arteries, so triptans can cause vasospasm and ischemia.",
 "choiceRationales": {
-"A": "Peptic ulcer is not a contraindication.",
-"B": "Correct. Coronary vasoconstriction is the risk.",
-"C": "Asthma is not a contraindication.",
-"D": "Gout is not a contraindication."
+"A": "Peptic ulcer disease does not limit triptan use; it limits NSAIDs.",
+"B": "Correct. Triptans can constrict coronary arteries and trigger angina or infarction.",
+"C": "Asthma is not a triptan contraindication; it is a reason to avoid non-selective beta blockers.",
+"D": "Gout does not limit triptan use; thiazides and low-dose aspirin can worsen it."
 },
 "questionBankCategory": "GENERATED",
 "origin": "GENERATED",
@@ -4538,19 +4598,19 @@
 "questionType": "MCQ",
 "stem": "Ergotism (St Anthony's fire) is mainly due to:",
 "choices": {
-"A": "Severe hypotension",
-"B": "Bronchospasm",
-"C": "Hypoglycemia",
-"D": "Intense prolonged vasoconstriction causing limb ischemia and gangrene"
+"A": "Severe low blood pressure",
+"B": "Spasm of the airways",
+"C": "Low blood glucose",
+"D": "Prolonged vasoconstriction"
 },
 "correctAnswer": "D",
-"correctAnswerText": "Intense prolonged vasoconstriction causing limb ischemia and gangrene",
+"correctAnswerText": "Prolonged vasoconstriction",
 "rationale": "Ergot alkaloids are partial agonists at alpha and 5-HT receptors. Excess causes vasospasm with burning pain and gangrene, plus CNS effects.",
 "choiceRationales": {
-"A": "Ergots raise, not lower, vascular tone.",
-"B": "Bronchospasm is not typical.",
-"C": "Hypoglycemia is not typical.",
-"D": "Correct. Vasospasm causes ischemia and gangrene."
+"A": "Ergots raise vascular tone, so hypotension is not their typical toxicity.",
+"B": "Bronchospasm is not a feature of ergotism; its harm is vascular.",
+"C": "Ergots do not lower blood glucose; ergotism is an ischemic disorder.",
+"D": "Correct. Ergot alkaloids cause intense, prolonged vasospasm that leads to limb ischemia and gangrene."
 },
 "questionBankCategory": "GENERATED",
 "origin": "GENERATED",
@@ -4576,10 +4636,10 @@
 "correctAnswerText": "It contracts the uterus",
 "rationale": "Ergots are powerful uterine stimulants and can cause abortion, which is why methylergonovine is used only after delivery.",
 "choiceRationales": {
-"A": "The danger is during pregnancy.",
-"B": "Correct. Uterine contraction is the risk.",
-"C": "Ergotamine is not a folate antagonist.",
-"D": "Hypoglycemia is not the issue."
+"A": "The uterine stimulation is dangerous throughout pregnancy, not only after delivery.",
+"B": "Correct. Ergotamine strongly contracts the uterus and can cause abortion or fetal harm.",
+"C": "Folate antagonism is the problem with methotrexate and trimethoprim, not ergotamine.",
+"D": "Neonatal hypoglycemia is linked to sulfonylureas and beta blockers, not ergotamine."
 },
 "questionBankCategory": "GENERATED",
 "origin": "GENERATED",
@@ -4587,6 +4647,36 @@
 "bookTitle": "Katzung's Basic & Clinical Pharmacology",
 "bookEdition": "16e",
 "bookChapter": "Ch. 16 Histamine, Serotonin, & the Ergot Alkaloids"
+},
+{
+"id": "GEN-PHARMA-AUT-045",
+"subject": "PHARMA",
+"topic": "Autacoids",
+"lectureLabel": "Autacoids",
+"questionType": "MCQ",
+"stem": "This ergot alkaloid contracts the uterus and is given to control postpartum bleeding.",
+"choices": {
+"A": "Bromocriptine",
+"B": "Ergotamine",
+"C": "Lorcaserin",
+"D": "Ergonovine"
+},
+"correctAnswer": "D",
+"correctAnswerText": "Ergonovine",
+"rationale": "Same choices as a past samplex question, but the stem now points to a different answer. Ergonovine (and methylergonovine) strongly contract uterine smooth muscle, mainly through alpha-1 and 5-HT2 receptors.",
+"choiceRationales": {
+"A": "Bromocriptine is a D2 agonist that lowers prolactin and has no role in postpartum bleeding.",
+"B": "Ergotamine is the vasoconstrictor ergot used for migraine, not for uterine bleeding.",
+"C": "Lorcaserin was a 5-HT2C agonist for weight loss and has no uterine use.",
+"D": "Correct. Ergonovine is the oxytocic ergot used for postpartum hemorrhage."
+},
+"questionBankCategory": "GENERATED",
+"origin": "GENERATED",
+"generationSource": "Written by Claude: a past samplex question with the stem changed so another choice is the answer",
+"bookTitle": "Katzung's Basic & Clinical Pharmacology",
+"bookEdition": "16e",
+"bookChapter": "Ch. 16 Histamine, Serotonin, & the Ergot Alkaloids",
+"variantOf": "SF26-P0091-N9-b35b32"
 }
 ],
 "Dopamine agonists for prolactin (bromocriptine, cabergoline)": [
@@ -4607,10 +4697,10 @@
 "correctAnswerText": "Cabergoline",
 "rationale": "Cabergoline is a potent D2 agonist given once or twice weekly, with fewer GI side effects.",
 "choiceRationales": {
-"A": "Correct. Cabergoline is preferred.",
-"B": "Octreotide treats acromegaly and GH tumours.",
-"C": "Haloperidol raises prolactin.",
-"D": "Metoclopramide raises prolactin."
+"A": "Correct. Cabergoline is a long-acting D2 agonist that shrinks prolactinomas with fewer side effects than bromocriptine.",
+"B": "Octreotide is a somatostatin analog used for acromegaly, not for prolactinomas.",
+"C": "Haloperidol is a D2 blocker, so it raises prolactin and would worsen the problem.",
+"D": "Metoclopramide blocks D2 receptors and raises prolactin."
 },
 "questionBankCategory": "GENERATED",
 "origin": "GENERATED",
@@ -4627,19 +4717,19 @@
 "questionType": "MCQ",
 "stem": "Bromocriptine reduces milk production because dopamine normally:",
 "choices": {
-"A": "Blocks oxytocin",
+"A": "Blocks the action of oxytocin",
 "B": "Stimulates prolactin release",
-"C": "Inhibits prolactin release from the pituitary",
+"C": "Inhibits pituitary prolactin release",
 "D": "Acts on breast tissue directly"
 },
 "correctAnswer": "C",
-"correctAnswerText": "Inhibits prolactin release from the pituitary",
+"correctAnswerText": "Inhibits pituitary prolactin release",
 "rationale": "Dopamine from the hypothalamus acts on pituitary D2 receptors to suppress prolactin.",
 "choiceRationales": {
-"A": "It does not block oxytocin.",
-"B": "Dopamine suppresses, not stimulates, prolactin.",
-"C": "Correct. Dopamine is the prolactin-inhibiting factor.",
-"D": "Its action is on the pituitary."
+"A": "Dopamine does not block oxytocin, which controls milk ejection, not milk production.",
+"B": "Dopamine suppresses prolactin; drugs that block dopamine raise it.",
+"C": "Correct. Dopamine is the prolactin-inhibiting factor, so a D2 agonist suppresses prolactin and milk production.",
+"D": "The effect is at the pituitary lactotrophs, not on breast tissue itself."
 },
 "questionBankCategory": "GENERATED",
 "origin": "GENERATED",
@@ -4647,6 +4737,36 @@
 "bookTitle": "Katzung's Basic & Clinical Pharmacology",
 "bookEdition": "16e",
 "bookChapter": "Ch. 37 Hypothalamic & Pituitary Hormones"
+},
+{
+"id": "GEN-PHARMA-AUT-054",
+"subject": "PHARMA",
+"topic": "Autacoids",
+"lectureLabel": "Autacoids",
+"questionType": "MCQ",
+"stem": "Bromocriptine shrinks a prolactinoma mainly through:",
+"choices": {
+"A": "D2 dopamine receptor agonism",
+"B": "5-HT3 receptor blockade",
+"C": "5-HT1B/1D receptor agonism",
+"D": "5-HT2A receptor antagonism"
+},
+"correctAnswer": "A",
+"correctAnswerText": "D2 dopamine receptor agonism",
+"rationale": "Same choices as a past samplex question, but the stem now points to a different answer. Dopamine inhibits prolactin release, so a D2 agonist lowers prolactin and shrinks the tumour.",
+"choiceRationales": {
+"A": "Correct. Bromocriptine is a D2 agonist.",
+"B": "5-HT3 blockade is how ondansetron prevents vomiting.",
+"C": "5-HT1B/1D agonism is how triptans abort migraine.",
+"D": "5-HT2A antagonism belongs to drugs such as ketanserin and some antipsychotics."
+},
+"questionBankCategory": "GENERATED",
+"origin": "GENERATED",
+"generationSource": "Written by Claude: a past samplex question with the stem changed so another choice is the answer",
+"bookTitle": "Katzung's Basic & Clinical Pharmacology",
+"bookEdition": "16e",
+"bookChapter": "Ch. 37 Hypothalamic & Pituitary Hormones",
+"variantOf": "YL2-PHARMA-B2029-LE1-021"
 }
 ],
 "5-HT3 antagonists and other antiemetics": [
@@ -4658,19 +4778,19 @@
 "questionType": "MCQ",
 "stem": "Ondansetron prevents chemotherapy-induced vomiting by blocking 5-HT3 receptors in the:",
 "choices": {
-"A": "Striatum",
-"B": "Gastric parietal cells",
-"C": "Chemoreceptor trigger zone and vagal afferents in the gut",
-"D": "Uterus"
+"A": "The basal ganglia",
+"B": "The gastric parietal cells",
+"C": "The CTZ and gut vagal nerves",
+"D": "The uterine muscle"
 },
 "correctAnswer": "C",
-"correctAnswerText": "Chemoreceptor trigger zone and vagal afferents in the gut",
+"correctAnswerText": "The CTZ and gut vagal nerves",
 "rationale": "Chemotherapy releases serotonin from gut enterochromaffin cells. It acts on vagal 5-HT3 receptors and the CTZ.",
 "choiceRationales": {
-"A": "The striatum is not the target.",
-"B": "Parietal cells are not involved.",
-"C": "Correct. Both sites are involved.",
-"D": "The uterus is not involved."
+"A": "The striatum is involved in movement, and drugs acting there cause extrapyramidal effects, not antiemesis.",
+"B": "Parietal cells secrete acid through H2, muscarinic and gastrin receptors, not 5-HT3.",
+"C": "Correct. Chemotherapy releases serotonin from gut cells, which acts on 5-HT3 on vagal afferents and in the chemoreceptor trigger zone.",
+"D": "The uterus has no role in chemotherapy-induced vomiting."
 },
 "questionBankCategory": "GENERATED",
 "origin": "GENERATED",
@@ -4696,10 +4816,10 @@
 "correctAnswerText": "Aprepitant",
 "rationale": "Aprepitant blocks substance P at NK1 receptors and is combined with a 5-HT3 blocker and dexamethasone.",
 "choiceRationales": {
-"A": "Ondansetron blocks 5-HT3.",
-"B": "Meclizine is an H1 blocker.",
-"C": "Metoclopramide blocks D2.",
-"D": "Correct. Aprepitant is an NK1 antagonist."
+"A": "Ondansetron blocks 5-HT3 and works best for acute, not delayed, vomiting.",
+"B": "Meclizine is an H1 blocker used for motion sickness and vertigo.",
+"C": "Metoclopramide blocks D2 receptors and speeds gastric emptying.",
+"D": "Correct. Aprepitant blocks substance P at NK1 receptors and helps most in delayed vomiting."
 },
 "questionBankCategory": "GENERATED",
 "origin": "GENERATED",
@@ -4725,10 +4845,10 @@
 "correctAnswerText": "QT prolongation",
 "rationale": "5-HT3 antagonists can prolong the QT interval, especially at high IV doses. Constipation and headache are common.",
 "choiceRationales": {
-"A": "EPS are typical of D2 blockers.",
-"B": "Hypertension is not typical.",
-"C": "Correct. QT prolongation is a known risk.",
-"D": "Hyperprolactinemia is typical of D2 blockers."
+"A": "Extrapyramidal reactions come from D2 blockers such as metoclopramide and prochlorperazine.",
+"B": "Ondansetron does not typically raise blood pressure; headache and constipation are more common.",
+"C": "Correct. Ondansetron can prolong the QT interval, so ECG checks matter in at-risk patients.",
+"D": "Hyperprolactinemia comes from D2 blockers, not from 5-HT3 antagonists."
 },
 "questionBankCategory": "GENERATED",
 "origin": "GENERATED",
@@ -4736,6 +4856,96 @@
 "bookTitle": "Katzung's Basic & Clinical Pharmacology",
 "bookEdition": "16e",
 "bookChapter": "Ch. 62 Drugs Used in the Treatment of Gastrointestinal Diseases"
+},
+{
+"id": "GEN-PHARMA-AUT-046",
+"subject": "PHARMA",
+"topic": "Autacoids",
+"lectureLabel": "Autacoids",
+"questionType": "MCQ",
+"stem": "Which antiemetic is a D2 blocker that can prolong the QT interval and cause extrapyramidal effects?",
+"choices": {
+"A": "Droperidol",
+"B": "Diphenhydramine",
+"C": "Scopolamine",
+"D": "Ondansetron"
+},
+"correctAnswer": "A",
+"correctAnswerText": "Droperidol",
+"rationale": "Same choices as a past samplex question, but the stem now points to a different answer. Droperidol is a butyrophenone D2 antagonist used for postoperative nausea; QT prolongation and EPS limit its use.",
+"choiceRationales": {
+"A": "Correct. Droperidol blocks D2 receptors in the chemoreceptor trigger zone.",
+"B": "Diphenhydramine is an H1 blocker; its antimuscarinic action relieves EPS rather than causing them.",
+"C": "Scopolamine is a muscarinic blocker used as a patch for motion sickness.",
+"D": "Ondansetron blocks 5-HT3 receptors; it can prolong QT but does not cause EPS."
+},
+"questionBankCategory": "GENERATED",
+"origin": "GENERATED",
+"generationSource": "Written by Claude: a past samplex question with the stem changed so another choice is the answer",
+"bookTitle": "Katzung's Basic & Clinical Pharmacology",
+"bookEdition": "16e",
+"bookChapter": "Ch. 62 Drugs Used in the Treatment of Gastrointestinal Diseases",
+"variantOf": "PHA-FULL-P1720-Q21-ada2e"
+},
+{
+"id": "GEN-PHARMA-AUT-047",
+"subject": "PHARMA",
+"topic": "Autacoids",
+"lectureLabel": "Autacoids",
+"questionType": "MCQ",
+"stem": "Which antiemetic is applied as a skin patch behind the ear before travel to prevent motion sickness?",
+"choices": {
+"A": "Droperidol",
+"B": "Scopolamine",
+"C": "Diphenhydramine",
+"D": "Ondansetron"
+},
+"correctAnswer": "B",
+"correctAnswerText": "Scopolamine",
+"rationale": "Same choices as a past samplex question, but the stem now points to a different answer. Transdermal scopolamine blocks muscarinic receptors in the vestibular pathway; dry mouth and blurred vision are common.",
+"choiceRationales": {
+"A": "Droperidol is a D2 blocker for postoperative nausea, not a travel patch.",
+"B": "Correct. Scopolamine is given as a transdermal patch for motion sickness.",
+"C": "Diphenhydramine can help motion sickness but is taken by mouth, not as a patch.",
+"D": "Ondansetron works poorly for motion sickness, which is vestibular rather than serotonin-driven."
+},
+"questionBankCategory": "GENERATED",
+"origin": "GENERATED",
+"generationSource": "Written by Claude: a past samplex question with the stem changed so another choice is the answer",
+"bookTitle": "Katzung's Basic & Clinical Pharmacology",
+"bookEdition": "16e",
+"bookChapter": "Ch. 62 Drugs Used in the Treatment of Gastrointestinal Diseases",
+"variantOf": "PHA-FULL-P1720-Q21-ada2e"
+},
+{
+"id": "GEN-PHARMA-AUT-057",
+"subject": "PHARMA",
+"topic": "Autacoids",
+"lectureLabel": "Autacoids",
+"questionType": "MCQ",
+"stem": "Which antiemetic blocks D2 receptors and also speeds gastric emptying?",
+"choices": {
+"A": "Ondansetron",
+"B": "Metoclopramide",
+"C": "Aprepitant",
+"D": "Promethazine"
+},
+"correctAnswer": "B",
+"correctAnswerText": "Metoclopramide",
+"rationale": "Same choices as a past samplex question, but the stem now points to a different answer. Metoclopramide blocks D2 receptors centrally and in the gut and stimulates 5-HT4, so it is both antiemetic and prokinetic.",
+"choiceRationales": {
+"A": "Ondansetron blocks 5-HT3 and does not speed gastric emptying.",
+"B": "Correct. Metoclopramide is an antiemetic and prokinetic D2 blocker.",
+"C": "Aprepitant blocks NK1 receptors and has no prokinetic effect.",
+"D": "Promethazine is a sedating H1 blocker and has no prokinetic effect."
+},
+"questionBankCategory": "GENERATED",
+"origin": "GENERATED",
+"generationSource": "Written by Claude: a past samplex question with the stem changed so another choice is the answer",
+"bookTitle": "Katzung's Basic & Clinical Pharmacology",
+"bookEdition": "16e",
+"bookChapter": "Ch. 62 Drugs Used in the Treatment of Gastrointestinal Diseases",
+"variantOf": "YL2-PHARMA-B2029-SE1-082"
 }
 ],
 "Other serotonin drugs: buspirone, cyproheptadine, ketanserin, tegaserod, SSRIs": [
@@ -4756,10 +4966,10 @@
 "correctAnswerText": "Buspirone",
 "rationale": "Buspirone takes 1–2 weeks to work and has little abuse potential.",
 "choiceRationales": {
-"A": "Correct. Buspirone acts on 5-HT1A.",
-"B": "Zolpidem acts on GABA-A receptors.",
-"C": "Alprazolam is a benzodiazepine.",
-"D": "Diazepam is a benzodiazepine."
+"A": "Correct. Buspirone is a 5-HT1A partial agonist with slow onset and no sedation or dependence.",
+"B": "Zolpidem is a non-benzodiazepine hypnotic acting at GABA-A, used for sleep.",
+"C": "Alprazolam is a short-acting benzodiazepine with a high risk of dependence.",
+"D": "Diazepam is a benzodiazepine that enhances GABA-A and causes sedation and dependence."
 },
 "questionBankCategory": "GENERATED",
 "origin": "GENERATED",
@@ -4785,10 +4995,10 @@
 "correctAnswerText": "Cyproheptadine",
 "rationale": "Cyproheptadine blocks 5-HT2 (and H1) receptors. Supportive care and benzodiazepines are also used.",
 "choiceRationales": {
-"A": "Sumatriptan is a serotonin agonist.",
-"B": "Correct. Cyproheptadine is a 5-HT2 antagonist.",
-"C": "Buspirone is a serotonin agonist.",
-"D": "Ondansetron does not help serotonin syndrome."
+"A": "Sumatriptan is a 5-HT1B/1D agonist and can add to serotonin toxicity.",
+"B": "Correct. Cyproheptadine blocks 5-HT2 receptors and is the antidote for serotonin syndrome.",
+"C": "Buspirone is a 5-HT1A partial agonist and can contribute to serotonin syndrome.",
+"D": "Ondansetron blocks 5-HT3 receptors and does not reverse the 5-HT2A effects of serotonin syndrome."
 },
 "questionBankCategory": "GENERATED",
 "origin": "GENERATED",
@@ -4796,6 +5006,36 @@
 "bookTitle": "Katzung's Basic & Clinical Pharmacology",
 "bookEdition": "16e",
 "bookChapter": "Ch. 16 Histamine, Serotonin, & the Ergot Alkaloids"
+},
+{
+"id": "GEN-PHARMA-AUT-059",
+"subject": "PHARMA",
+"topic": "Autacoids",
+"lectureLabel": "Autacoids",
+"questionType": "MCQ",
+"stem": "Which anxiolytic acts as a 5-HT1A partial agonist and takes weeks to work?",
+"choices": {
+"A": "Ergotamine",
+"B": "Cabergoline",
+"C": "Buspirone",
+"D": "Methylergonovine"
+},
+"correctAnswer": "C",
+"correctAnswerText": "Buspirone",
+"rationale": "Same choices as a past samplex question, but the stem now points to a different answer. Buspirone is a 5-HT1A partial agonist for generalized anxiety; it does not sedate or cause dependence.",
+"choiceRationales": {
+"A": "Ergotamine is a vasoconstrictor ergot used for migraine.",
+"B": "Cabergoline is a D2 agonist used for hyperprolactinemia.",
+"C": "Correct. Buspirone is a 5-HT1A partial agonist.",
+"D": "Methylergonovine is an oxytocic ergot for postpartum bleeding."
+},
+"questionBankCategory": "GENERATED",
+"origin": "GENERATED",
+"generationSource": "Written by Claude: a past samplex question with the stem changed so another choice is the answer",
+"bookTitle": "Katzung's Basic & Clinical Pharmacology",
+"bookEdition": "16e",
+"bookChapter": "Ch. 16 Histamine, Serotonin, & the Ergot Alkaloids",
+"variantOf": "YL2-PHARMA-B2029-SE1-085"
 }
 ],
 "Prostaglandin analogs and their uses": [
@@ -4845,10 +5085,10 @@
 "correctAnswerText": "Keep the ductus arteriosus open",
 "rationale": "PGE1 keeps the ductus open until surgery. Indomethacin or ibuprofen are used to close it.",
 "choiceRationales": {
-"A": "NSAIDs close the ductus.",
-"B": "Correct. PGE1 maintains ductal patency.",
-"C": "It is not an antibiotic.",
-"D": "Keeping the duct open usually increases the needed flow."
+"A": "Closing the ductus is done with indomethacin or ibuprofen, which block prostaglandin synthesis.",
+"B": "Correct. PGE1 relaxes ductal smooth muscle and keeps the ductus open until surgery.",
+"C": "Alprostadil is a prostaglandin, not an antibiotic, and does not treat infection.",
+"D": "In duct-dependent lesions, keeping the ductus open maintains the pulmonary or systemic flow that the baby needs."
 },
 "questionBankCategory": "GENERATED",
 "origin": "GENERATED",
@@ -4874,10 +5114,10 @@
 "correctAnswerText": "Epoprostenol (PGI2)",
 "rationale": "Prostacyclin dilates pulmonary vessels and inhibits platelets. It has a very short half-life, so it is infused continuously.",
 "choiceRationales": {
-"A": "Carboprost is for postpartum hemorrhage.",
-"B": "Correct. Epoprostenol is PGI2.",
-"C": "Misoprostol is for ulcers.",
-"D": "Dinoprostone is for cervical ripening."
+"A": "Carboprost is a PGF2-alpha analog that contracts the uterus in postpartum hemorrhage.",
+"B": "Correct. Epoprostenol is PGI2, a short-acting vasodilator given by continuous IV infusion for PAH.",
+"C": "Misoprostol is a PGE1 analog used to protect the stomach and to ripen the cervix.",
+"D": "Dinoprostone is PGE2, used for cervical ripening and labour induction."
 },
 "questionBankCategory": "GENERATED",
 "origin": "GENERATED",
@@ -4885,6 +5125,96 @@
 "bookTitle": "Katzung's Basic & Clinical Pharmacology",
 "bookEdition": "16e",
 "bookChapter": "Ch. 18 The Eicosanoids: Prostaglandins, Thromboxanes, Leukotrienes, & Related Compounds"
+},
+{
+"id": "GEN-PHARMA-AUT-048",
+"subject": "PHARMA",
+"topic": "Autacoids",
+"lectureLabel": "Autacoids",
+"questionType": "MCQ",
+"stem": "Which PGE1 analog is taken by mouth to prevent NSAID-induced gastric ulcers?",
+"choices": {
+"A": "Epoprostenol",
+"B": "Latanoprost",
+"C": "Alprostadil",
+"D": "Misoprostol"
+},
+"correctAnswer": "D",
+"correctAnswerText": "Misoprostol",
+"rationale": "Same choices as a past samplex question, but the stem now points to a different answer. Misoprostol lowers acid secretion and boosts mucus and bicarbonate; it is contraindicated in pregnancy because it contracts the uterus.",
+"choiceRationales": {
+"A": "Epoprostenol is PGI2, given by infusion for pulmonary hypertension.",
+"B": "Latanoprost is a PGF2-alpha analog eye drop for glaucoma.",
+"C": "Alprostadil is also PGE1 but is used for erectile dysfunction and to keep the ductus open.",
+"D": "Correct. Misoprostol protects the gastric mucosa in NSAID users."
+},
+"questionBankCategory": "GENERATED",
+"origin": "GENERATED",
+"generationSource": "Written by Claude: a past samplex question with the stem changed so another choice is the answer",
+"bookTitle": "Katzung's Basic & Clinical Pharmacology",
+"bookEdition": "16e",
+"bookChapter": "Ch. 18 The Eicosanoids: Prostaglandins, Thromboxanes, Leukotrienes, & Related Compounds",
+"variantOf": "PHA-B2029-QZ3-A-Q02"
+},
+{
+"id": "GEN-PHARMA-AUT-049",
+"subject": "PHARMA",
+"topic": "Autacoids",
+"lectureLabel": "Autacoids",
+"questionType": "MCQ",
+"stem": "Which prostaglandin is infused in a newborn to keep the ductus arteriosus open until heart surgery?",
+"choices": {
+"A": "Misoprostol",
+"B": "Latanoprost",
+"C": "Alprostadil",
+"D": "Epoprostenol"
+},
+"correctAnswer": "C",
+"correctAnswerText": "Alprostadil",
+"rationale": "Same choices as a past samplex question, but the stem now points to a different answer. Alprostadil (PGE1) relaxes ductal smooth muscle in duct-dependent congenital heart disease; apnea is a key side effect.",
+"choiceRationales": {
+"A": "Misoprostol is an oral PGE1 analog for ulcer prevention, not a neonatal infusion.",
+"B": "Latanoprost is an eye drop for glaucoma.",
+"C": "Correct. Alprostadil keeps the ductus arteriosus patent.",
+"D": "Epoprostenol is PGI2, used for pulmonary arterial hypertension."
+},
+"questionBankCategory": "GENERATED",
+"origin": "GENERATED",
+"generationSource": "Written by Claude: a past samplex question with the stem changed so another choice is the answer",
+"bookTitle": "Katzung's Basic & Clinical Pharmacology",
+"bookEdition": "16e",
+"bookChapter": "Ch. 18 The Eicosanoids: Prostaglandins, Thromboxanes, Leukotrienes, & Related Compounds",
+"variantOf": "PHA-B2029-QZ3-A-Q02"
+},
+{
+"id": "GEN-PHARMA-AUT-058",
+"subject": "PHARMA",
+"topic": "Autacoids",
+"lectureLabel": "Autacoids",
+"questionType": "MCQ",
+"stem": "Which PGF2-alpha analog is given IM for postpartum hemorrhage but is avoided in asthma?",
+"choices": {
+"A": "Misoprostol",
+"B": "Alprostadil",
+"C": "Carboprost",
+"D": "Dinoprostone"
+},
+"correctAnswer": "C",
+"correctAnswerText": "Carboprost",
+"rationale": "Same choices as a past samplex question, but the stem now points to a different answer. Carboprost contracts the uterus strongly; PGF2-alpha also constricts bronchi, so it is avoided in asthma.",
+"choiceRationales": {
+"A": "Misoprostol is PGE1 given by mouth or rectum, not IM.",
+"B": "Alprostadil is PGE1 for erectile dysfunction and the ductus.",
+"C": "Correct. Carboprost is the IM PGF2-alpha analog for uterine atony.",
+"D": "Dinoprostone is PGE2 for cervical ripening and labour induction."
+},
+"questionBankCategory": "GENERATED",
+"origin": "GENERATED",
+"generationSource": "Written by Claude: a past samplex question with the stem changed so another choice is the answer",
+"bookTitle": "Katzung's Basic & Clinical Pharmacology",
+"bookEdition": "16e",
+"bookChapter": "Ch. 18 The Eicosanoids: Prostaglandins, Thromboxanes, Leukotrienes, & Related Compounds",
+"variantOf": "YL2-PHARMA-B2029-SE1-084"
 }
 ],
 "COX-1 vs COX-2, aspirin and thromboxane": [
@@ -4896,19 +5226,19 @@
 "questionType": "MCQ",
 "stem": "Low-dose aspirin prevents clots because it:",
 "choices": {
-"A": "Irreversibly inhibits platelet COX-1, lowering thromboxane A2 for the platelet's life",
+"A": "Irreversibly blocks platelet COX-1",
 "B": "Reversibly blocks COX-2",
-"C": "Inhibits thrombin",
-"D": "Blocks ADP receptors"
+"C": "Directly inhibits thrombin",
+"D": "Blocks platelet ADP receptors"
 },
 "correctAnswer": "A",
-"correctAnswerText": "Irreversibly inhibits platelet COX-1, lowering thromboxane A2 for the platelet's life",
+"correctAnswerText": "Irreversibly blocks platelet COX-1",
 "rationale": "Platelets have no nucleus, so they cannot make new COX. The effect lasts the 7–10 day platelet lifespan.",
 "choiceRationales": {
-"A": "Correct. Irreversible COX-1 inhibition lowers TXA2.",
-"B": "Aspirin is irreversible and mainly COX-1 at low dose.",
-"C": "Direct thrombin inhibitors include dabigatran.",
-"D": "ADP receptor blockers include clopidogrel."
+"A": "Correct. Aspirin acetylates platelet COX-1, cutting thromboxane A2 for the platelet life span of about 7 to 10 days.",
+"B": "Aspirin is irreversible, and at low dose it acts mainly on platelet COX-1.",
+"C": "Direct thrombin inhibitors include dabigatran and argatroban.",
+"D": "ADP (P2Y12) receptor blockers include clopidogrel and ticagrelor."
 },
 "questionBankCategory": "GENERATED",
 "origin": "GENERATED",
@@ -4925,19 +5255,19 @@
 "questionType": "MCQ",
 "stem": "Why do selective COX-2 inhibitors carry a higher risk of heart attack and stroke?",
 "choices": {
-"A": "They reduce vascular prostacyclin but leave platelet thromboxane unchanged",
+"A": "They lower prostacyclin but spare thromboxane",
 "B": "They lower blood pressure too much",
-"C": "They irreversibly block platelets",
-"D": "They raise HDL"
+"C": "They irreversibly inhibit platelets",
+"D": "They raise HDL cholesterol levels"
 },
 "correctAnswer": "A",
-"correctAnswerText": "They reduce vascular prostacyclin but leave platelet thromboxane unchanged",
+"correctAnswerText": "They lower prostacyclin but spare thromboxane",
 "rationale": "COX-2 makes protective PGI2 in endothelium, while platelets use COX-1 for TXA2. Tipping the balance favours thrombosis.",
 "choiceRationales": {
-"A": "Correct. The PGI2–TXA2 balance shifts toward clotting.",
-"B": "They can raise, not lower, blood pressure.",
-"C": "They do not inhibit platelets.",
-"D": "They do not raise HDL."
+"A": "Correct. COX-2 inhibitors cut vascular PGI2 while platelet TXA2 (made by COX-1) continues, tilting the balance toward clotting.",
+"B": "COX-2 inhibitors can raise blood pressure through salt and water retention, not lower it.",
+"C": "COX-2 inhibitors do not inhibit platelet COX-1, so they have no antiplatelet effect.",
+"D": "COX-2 inhibitors do not raise HDL; this is not the reason for their cardiovascular risk."
 },
 "questionBankCategory": "GENERATED",
 "origin": "GENERATED",
@@ -4983,19 +5313,19 @@
 "questionType": "MCQ",
 "stem": "Montelukast acts by:",
 "choices": {
-"A": "Blocking the CysLT1 leukotriene receptor",
+"A": "Blocking CysLT1 receptors",
 "B": "Stimulating beta-2 receptors",
 "C": "Stabilizing mast cells",
 "D": "Inhibiting 5-lipoxygenase"
 },
 "correctAnswer": "A",
-"correctAnswerText": "Blocking the CysLT1 leukotriene receptor",
+"correctAnswerText": "Blocking CysLT1 receptors",
 "rationale": "Montelukast and zafirlukast block cysteinyl leukotriene receptors, reducing bronchoconstriction and inflammation.",
 "choiceRationales": {
-"A": "Correct. It is a receptor antagonist.",
-"B": "Salbutamol stimulates beta-2.",
-"C": "Cromolyn stabilizes mast cells.",
-"D": "Zileuton inhibits 5-lipoxygenase."
+"A": "Correct. Montelukast blocks the CysLT1 receptor for leukotrienes C4, D4 and E4.",
+"B": "Salbutamol stimulates beta-2 receptors to relax airway smooth muscle.",
+"C": "Cromolyn stabilizes mast cells and stops mediator release.",
+"D": "Zileuton inhibits 5-lipoxygenase, the enzyme that makes leukotrienes."
 },
 "questionBankCategory": "GENERATED",
 "origin": "GENERATED",
@@ -5012,19 +5342,19 @@
 "questionType": "MCQ",
 "stem": "Why can aspirin trigger asthma attacks in some patients?",
 "choices": {
-"A": "Aspirin releases histamine directly",
-"B": "Aspirin raises prostaglandin E2",
-"C": "Aspirin is a beta blocker",
-"D": "Blocking COX shunts arachidonic acid to the lipoxygenase pathway, raising leukotrienes"
+"A": "It releases histamine from mast cells directly",
+"B": "It raises airway prostaglandin E2 levels",
+"C": "It blocks beta-2 receptors in the airways",
+"D": "It shifts arachidonic acid to leukotrienes"
 },
 "correctAnswer": "D",
-"correctAnswerText": "Blocking COX shunts arachidonic acid to the lipoxygenase pathway, raising leukotrienes",
+"correctAnswerText": "It shifts arachidonic acid to leukotrienes",
 "rationale": "With COX blocked, more arachidonic acid is turned into bronchoconstricting leukotrienes. Leukotriene modifiers help.",
 "choiceRationales": {
-"A": "Direct histamine release is not the mechanism.",
-"B": "Aspirin lowers prostaglandins.",
-"C": "Aspirin has no beta-blocking effect.",
-"D": "Correct. Leukotrienes rise."
+"A": "Aspirin-exacerbated asthma is not caused by direct histamine release.",
+"B": "Aspirin lowers PGE2, and the loss of protective PGE2 is part of the problem.",
+"C": "Aspirin has no beta-blocking effect on the airways.",
+"D": "Correct. With COX blocked, arachidonic acid is shunted to 5-lipoxygenase, raising bronchoconstricting leukotrienes."
 },
 "questionBankCategory": "GENERATED",
 "origin": "GENERATED",
@@ -5032,6 +5362,66 @@
 "bookTitle": "Katzung's Basic & Clinical Pharmacology",
 "bookEdition": "16e",
 "bookChapter": "Ch. 18 The Eicosanoids: Prostaglandins, Thromboxanes, Leukotrienes, & Related Compounds"
+},
+{
+"id": "GEN-PHARMA-AUT-056",
+"subject": "PHARMA",
+"topic": "Autacoids",
+"lectureLabel": "Autacoids",
+"questionType": "MCQ",
+"stem": "Zileuton lowers leukotriene production by inhibiting which enzyme?",
+"choices": {
+"A": "Thromboxane synthase",
+"B": "5-Lipoxygenase",
+"C": "Phospholipase A2",
+"D": "Cyclooxygenase-1"
+},
+"correctAnswer": "B",
+"correctAnswerText": "5-Lipoxygenase",
+"rationale": "Same choices as a past samplex question, but the stem now points to a different answer. Zileuton blocks 5-lipoxygenase, so leukotrienes B4, C4, D4 and E4 are not formed; liver enzymes need monitoring.",
+"choiceRationales": {
+"A": "Thromboxane synthase makes TXA2 in platelets.",
+"B": "Correct. Zileuton is a 5-lipoxygenase inhibitor.",
+"C": "Phospholipase A2 releases arachidonic acid and is indirectly inhibited by corticosteroids.",
+"D": "Cyclooxygenase-1 makes prostaglandins and thromboxane and is blocked by aspirin and NSAIDs."
+},
+"questionBankCategory": "GENERATED",
+"origin": "GENERATED",
+"generationSource": "Written by Claude: a past samplex question with the stem changed so another choice is the answer",
+"bookTitle": "Katzung's Basic & Clinical Pharmacology",
+"bookEdition": "16e",
+"bookChapter": "Ch. 18 The Eicosanoids: Prostaglandins, Thromboxanes, Leukotrienes, & Related Compounds",
+"variantOf": "YL2-PHARMA-B2029-QZ-AUT"
+},
+{
+"id": "GEN-PHARMA-AUT-060",
+"subject": "PHARMA",
+"topic": "Autacoids",
+"lectureLabel": "Autacoids",
+"questionType": "MCQ",
+"stem": "Which asthma drug blocks the CysLT1 leukotriene receptor?",
+"choices": {
+"A": "Montelukast",
+"B": "Meclofenamate",
+"C": "Zileuton",
+"D": "Methylprednisolone"
+},
+"correctAnswer": "A",
+"correctAnswerText": "Montelukast",
+"rationale": "Same choices as a past samplex question, but the stem now points to a different answer. Montelukast competitively blocks CysLT1, the receptor for leukotrienes C4, D4 and E4; neuropsychiatric effects carry a warning.",
+"choiceRationales": {
+"A": "Correct. Montelukast is a CysLT1 receptor antagonist.",
+"B": "Meclofenamate is an NSAID that inhibits COX.",
+"C": "Zileuton inhibits 5-lipoxygenase rather than blocking the receptor.",
+"D": "Methylprednisolone is a corticosteroid that reduces arachidonic acid release."
+},
+"questionBankCategory": "GENERATED",
+"origin": "GENERATED",
+"generationSource": "Written by Claude: a past samplex question with the stem changed so another choice is the answer",
+"bookTitle": "Katzung's Basic & Clinical Pharmacology",
+"bookEdition": "16e",
+"bookChapter": "Ch. 18 The Eicosanoids: Prostaglandins, Thromboxanes, Leukotrienes, & Related Compounds",
+"variantOf": "B2028-S1-PHARMA-700F3863"
 }
 ],
 "ACE inhibitors, ARBs and angiotensin receptors": [
@@ -5043,19 +5433,19 @@
 "questionType": "MCQ",
 "stem": "Why do ACE inhibitors cause dry cough and angioedema but ARBs rarely do?",
 "choices": {
-"A": "ACE inhibitors stimulate histamine release",
-"B": "ARBs block bradykinin receptors",
-"C": "ACE also breaks down bradykinin, which builds up with ACE inhibition",
+"A": "ACE inhibitors release histamine",
+"B": "ARBs block the bradykinin receptors",
+"C": "Bradykinin builds up when ACE is blocked",
 "D": "ARBs inhibit ACE more strongly"
 },
 "correctAnswer": "C",
-"correctAnswerText": "ACE also breaks down bradykinin, which builds up with ACE inhibition",
+"correctAnswerText": "Bradykinin builds up when ACE is blocked",
 "rationale": "ACE is the same enzyme as kininase II. Bradykinin and substance P accumulate when it is inhibited.",
 "choiceRationales": {
-"A": "Histamine is not the main cause.",
-"B": "ARBs block AT1, not bradykinin receptors.",
-"C": "Correct. Bradykinin accumulates.",
-"D": "ARBs do not inhibit ACE."
+"A": "ACE inhibitor cough and angioedema come from bradykinin, not histamine release.",
+"B": "ARBs block AT1 receptors and leave bradykinin breakdown untouched.",
+"C": "Correct. ACE (kininase II) also breaks down bradykinin, so ACE inhibition lets bradykinin accumulate.",
+"D": "ARBs do not inhibit ACE at all; they act after angiotensin II is formed."
 },
 "questionBankCategory": "GENERATED",
 "origin": "GENERATED",
@@ -5081,10 +5471,10 @@
 "correctAnswerText": "Damage fetal kidney development",
 "rationale": "In the second and third trimesters they cause fetal renal failure, oligohydramnios and skull defects.",
 "choiceRationales": {
-"A": "Neural tube defects are linked to valproate.",
-"B": "Premature duct closure is an NSAID risk.",
-"C": "Hypoglycemia is not the issue.",
-"D": "Correct. They are fetotoxic to the kidney."
+"A": "Neural tube defects are linked to valproate and folate antagonists.",
+"B": "Premature ductus closure is a risk of NSAIDs late in pregnancy.",
+"C": "Neonatal hypoglycemia is linked to sulfonylureas and beta blockers, not ACE inhibitors.",
+"D": "Correct. They impair fetal kidney development, causing oligohydramnios and renal failure."
 },
 "questionBankCategory": "GENERATED",
 "origin": "GENERATED",
@@ -5110,10 +5500,10 @@
 "correctAnswerText": "AT1 receptors",
 "rationale": "ARBs block AT1, preventing angiotensin II vasoconstriction and aldosterone release.",
 "choiceRationales": {
-"A": "AT2 is not the target.",
-"B": "Correct. Losartan is an AT1 blocker.",
-"C": "ACE inhibitors such as enalapril block ACE.",
-"D": "Aliskiren blocks renin."
+"A": "AT2 receptors are left unblocked by losartan, and blocking them is not how it lowers pressure.",
+"B": "Correct. Losartan blocks AT1 receptors, preventing angiotensin II vasoconstriction and aldosterone release.",
+"C": "ACE inhibitors such as enalapril block ACE; losartan does not.",
+"D": "Aliskiren is the direct renin inhibitor."
 },
 "questionBankCategory": "GENERATED",
 "origin": "GENERATED",
@@ -5121,6 +5511,36 @@
 "bookTitle": "Katzung's Basic & Clinical Pharmacology",
 "bookEdition": "16e",
 "bookChapter": "Ch. 17 Vasoactive Peptides"
+},
+{
+"id": "GEN-PHARMA-AUT-052",
+"subject": "PHARMA",
+"topic": "Autacoids",
+"lectureLabel": "Autacoids",
+"questionType": "MCQ",
+"stem": "Which drug lowers blood pressure by directly inhibiting renin?",
+"choices": {
+"A": "Bosentan",
+"B": "Nesiritide",
+"C": "Sacubitril",
+"D": "Aliskiren"
+},
+"correctAnswer": "D",
+"correctAnswerText": "Aliskiren",
+"rationale": "Same choices as a past samplex question, but the stem now points to a different answer. Aliskiren blocks renin, so less angiotensin I is made; like ACE inhibitors and ARBs it is contraindicated in pregnancy.",
+"choiceRationales": {
+"A": "Bosentan blocks endothelin receptors in pulmonary hypertension.",
+"B": "Nesiritide is recombinant BNP for acute heart failure.",
+"C": "Sacubitril inhibits neprilysin and is paired with valsartan for heart failure.",
+"D": "Correct. Aliskiren is the direct renin inhibitor."
+},
+"questionBankCategory": "GENERATED",
+"origin": "GENERATED",
+"generationSource": "Written by Claude: a past samplex question with the stem changed so another choice is the answer",
+"bookTitle": "Katzung's Basic & Clinical Pharmacology",
+"bookEdition": "16e",
+"bookChapter": "Ch. 17 Vasoactive Peptides",
+"variantOf": "YL2-PHARMA-B2029-LE1-017"
 }
 ],
 "Bradykinin, icatibant and hereditary angioedema": [
@@ -5141,10 +5561,10 @@
 "correctAnswerText": "Blocking bradykinin B2 receptors",
 "rationale": "Hereditary angioedema is driven by bradykinin. Icatibant is a B2 receptor antagonist given subcutaneously.",
 "choiceRationales": {
-"A": "Correct. Icatibant is a B2 antagonist.",
-"B": "C1-INH concentrate is a different treatment.",
-"C": "ACE inhibitors raise bradykinin and are dangerous here.",
-"D": "Antihistamines do not work in HAE."
+"A": "Correct. Icatibant blocks bradykinin B2 receptors, the main cause of swelling in hereditary angioedema.",
+"B": "C1 esterase inhibitor concentrate replaces the missing protein, which is a different treatment.",
+"C": "ACE inhibitors raise bradykinin and can cause angioedema, so they are dangerous here.",
+"D": "Antihistamines do not work in HAE, because the swelling is bradykinin-driven, not histamine-driven."
 },
 "questionBankCategory": "GENERATED",
 "origin": "GENERATED",
@@ -5181,6 +5601,36 @@
 "bookTitle": "Katzung's Basic & Clinical Pharmacology",
 "bookEdition": "16e",
 "bookChapter": "Ch. 17 Vasoactive Peptides"
+},
+{
+"id": "GEN-PHARMA-AUT-053",
+"subject": "PHARMA",
+"topic": "Autacoids",
+"lectureLabel": "Autacoids",
+"questionType": "MCQ",
+"stem": "Which drug treats acute hereditary angioedema by inhibiting plasma kallikrein?",
+"choices": {
+"A": "Ecallantide",
+"B": "Icatibant",
+"C": "Aprepitant",
+"D": "Bosentan"
+},
+"correctAnswer": "A",
+"correctAnswerText": "Ecallantide",
+"rationale": "Same choices as a past samplex question, but the stem now points to a different answer. Ecallantide blocks kallikrein, so less bradykinin is formed; it can cause anaphylaxis and is given under observation.",
+"choiceRationales": {
+"A": "Correct. Ecallantide is a kallikrein inhibitor.",
+"B": "Icatibant also treats HAE but blocks bradykinin B2 receptors rather than kallikrein.",
+"C": "Aprepitant is an NK1 antagonist antiemetic.",
+"D": "Bosentan is an endothelin receptor antagonist for pulmonary hypertension."
+},
+"questionBankCategory": "GENERATED",
+"origin": "GENERATED",
+"generationSource": "Written by Claude: a past samplex question with the stem changed so another choice is the answer",
+"bookTitle": "Katzung's Basic & Clinical Pharmacology",
+"bookEdition": "16e",
+"bookChapter": "Ch. 17 Vasoactive Peptides",
+"variantOf": "YL2-PHARMA-B2029-LE1-020"
 }
 ],
 "Vasopressin, desmopressin and V2 drugs": [
@@ -5192,19 +5642,19 @@
 "questionType": "MCQ",
 "stem": "Desmopressin is preferred to vasopressin for central diabetes insipidus because it:",
 "choices": {
-"A": "Is a V2 antagonist",
-"B": "Raises blood pressure more",
-"C": "Is a V1 agonist",
-"D": "Is V2-selective and longer-acting, with little vasoconstriction"
+"A": "It is a V2 receptor antagonist",
+"B": "It raises blood pressure more",
+"C": "It acts mainly at V1 receptors",
+"D": "It is V2-selective and longer-acting"
 },
 "correctAnswer": "D",
-"correctAnswerText": "Is V2-selective and longer-acting, with little vasoconstriction",
+"correctAnswerText": "It is V2-selective and longer-acting",
 "rationale": "Desmopressin acts on renal V2 receptors to insert aquaporins, with minimal V1 vasoconstriction.",
 "choiceRationales": {
-"A": "V2 antagonists cause water loss.",
-"B": "It has little pressor effect.",
-"C": "V1 agonism causes vasoconstriction.",
-"D": "Correct. It is V2-selective."
+"A": "V2 antagonists such as tolvaptan cause water loss, the opposite of what DI needs.",
+"B": "Desmopressin has little pressor effect because it spares V1 receptors.",
+"C": "V1 agonism causes vasoconstriction and is the reason vasopressin raises blood pressure.",
+"D": "Correct. Desmopressin is V2-selective and longer-acting, with little V1 vasoconstriction."
 },
 "questionBankCategory": "GENERATED",
 "origin": "GENERATED",
@@ -5223,17 +5673,17 @@
 "choices": {
 "A": "Blocking aldosterone",
 "B": "Inhibiting NKCC2",
-"C": "Blocking V2 receptors, causing free-water loss",
+"C": "Blocking V2 receptors",
 "D": "Stimulating V2 receptors"
 },
 "correctAnswer": "C",
-"correctAnswerText": "Blocking V2 receptors, causing free-water loss",
+"correctAnswerText": "Blocking V2 receptors",
 "rationale": "V2 antagonists (vaptans) cause aquaresis. Sodium must be corrected slowly to avoid osmotic demyelination.",
 "choiceRationales": {
-"A": "Spironolactone blocks aldosterone.",
-"B": "Loop diuretics inhibit NKCC2.",
-"C": "Correct. It is a V2 antagonist.",
-"D": "Stimulating V2 would worsen water retention."
+"A": "Spironolactone and eplerenone block aldosterone receptors.",
+"B": "Loop diuretics such as furosemide inhibit NKCC2.",
+"C": "Correct. Tolvaptan blocks V2 receptors in the collecting duct and causes free-water loss.",
+"D": "Stimulating V2 (as desmopressin does) would retain more water and worsen hyponatremia."
 },
 "questionBankCategory": "GENERATED",
 "origin": "GENERATED",
@@ -5241,6 +5691,36 @@
 "bookTitle": "Katzung's Basic & Clinical Pharmacology",
 "bookEdition": "16e",
 "bookChapter": "Ch. 37 Hypothalamic & Pituitary Hormones"
+},
+{
+"id": "GEN-PHARMA-AUT-050",
+"subject": "PHARMA",
+"topic": "Autacoids",
+"lectureLabel": "Autacoids",
+"questionType": "MCQ",
+"stem": "Which drug is recombinant BNP given IV for acutely decompensated heart failure?",
+"choices": {
+"A": "Tolvaptan",
+"B": "Enalapril",
+"C": "Sacubitril",
+"D": "Nesiritide"
+},
+"correctAnswer": "D",
+"correctAnswerText": "Nesiritide",
+"rationale": "Same choices as a past samplex question, but the stem now points to a different answer. Nesiritide is recombinant B-type natriuretic peptide; it raises cGMP, dilates vessels and promotes natriuresis. Hypotension is the main risk.",
+"choiceRationales": {
+"A": "Tolvaptan is an oral V2 antagonist for hyponatremia.",
+"B": "Enalapril is an ACE inhibitor for chronic heart failure.",
+"C": "Sacubitril inhibits neprilysin, the enzyme that breaks down natriuretic peptides, but it is not BNP itself.",
+"D": "Correct. Nesiritide is recombinant BNP."
+},
+"questionBankCategory": "GENERATED",
+"origin": "GENERATED",
+"generationSource": "Written by Claude: a past samplex question with the stem changed so another choice is the answer",
+"bookTitle": "Katzung's Basic & Clinical Pharmacology",
+"bookEdition": "16e",
+"bookChapter": "Ch. 17 Vasoactive Peptides",
+"variantOf": "PHA-B2029-QZ3-D-Q03"
 }
 ],
 "Vasoactive peptides: endothelin, VIP, NPY, CGRP": [
@@ -5261,10 +5741,10 @@
 "correctAnswerText": "Endothelin receptors",
 "rationale": "Endothelin-1 is a potent vasoconstrictor. Bosentan blocks ETA and ETB receptors; liver function must be monitored.",
 "choiceRationales": {
-"A": "Icatibant blocks bradykinin receptors.",
-"B": "Losartan blocks angiotensin receptors.",
-"C": "CGRP antagonists treat migraine.",
-"D": "Correct. Bosentan is an endothelin antagonist."
+"A": "Icatibant blocks bradykinin B2 receptors in hereditary angioedema.",
+"B": "Losartan blocks AT1 angiotensin receptors for systemic hypertension.",
+"C": "CGRP antagonists such as the gepants treat migraine, not PAH.",
+"D": "Correct. Bosentan blocks endothelin ETA and ETB receptors and lowers pulmonary vascular resistance."
 },
 "questionBankCategory": "GENERATED",
 "origin": "GENERATED",
@@ -5290,10 +5770,10 @@
 "correctAnswerText": "Erenumab and fremanezumab",
 "rationale": "These monoclonal antibodies block CGRP or its receptor and are used for migraine prevention.",
 "choiceRationales": {
-"A": "Correct. They are anti-CGRP antibodies.",
-"B": "Ergots act on 5-HT and alpha receptors.",
-"C": "Triptans are 5-HT1B/1D agonists.",
-"D": "Beta blockers prevent migraine by other means."
+"A": "Correct. Erenumab blocks the CGRP receptor and fremanezumab binds CGRP itself.",
+"B": "Ergotamine and dihydroergotamine act on 5-HT, alpha and dopamine receptors.",
+"C": "Sumatriptan and rizatriptan are triptans that act as 5-HT1B/1D agonists.",
+"D": "Propranolol and timolol are beta blockers used to prevent migraine."
 },
 "questionBankCategory": "GENERATED",
 "origin": "GENERATED",
@@ -5372,19 +5852,19 @@
 "questionType": "MCQ",
 "stem": "Metoclopramide speeds gastric emptying mainly by:",
 "choices": {
-"A": "Blocking D2 receptors and stimulating 5-HT4 receptors in the gut",
-"B": "Blocking muscarinic receptors",
-"C": "Acting on motilin receptors",
-"D": "Blocking 5-HT3 receptors only"
+"A": "D2 block and 5-HT4 stimulation",
+"B": "Muscarinic receptor blockade",
+"C": "Motilin receptor stimulation",
+"D": "5-HT3 blockade on its own"
 },
 "correctAnswer": "A",
-"correctAnswerText": "Blocking D2 receptors and stimulating 5-HT4 receptors in the gut",
+"correctAnswerText": "D2 block and 5-HT4 stimulation",
 "rationale": "D2 blockade removes dopamine's inhibition of ACh release in the myenteric plexus, and 5-HT4 agonism enhances it.",
 "choiceRationales": {
-"A": "Correct. Both mechanisms raise ACh release.",
-"B": "Antimuscarinics slow the gut.",
-"C": "Erythromycin acts on motilin receptors.",
-"D": "Its 5-HT3 effect is weak and mainly antiemetic."
+"A": "Correct. Blocking D2 and stimulating 5-HT4 both raise acetylcholine release in the gut and speed emptying.",
+"B": "Antimuscarinics slow gastric emptying, which is the opposite effect.",
+"C": "Erythromycin speeds emptying through motilin receptors; metoclopramide does not act there.",
+"D": "Metoclopramide has weak 5-HT3 blocking action, which adds to its antiemetic effect, not its prokinetic one."
 },
 "questionBankCategory": "GENERATED",
 "origin": "GENERATED",
