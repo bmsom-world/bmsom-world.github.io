@@ -11339,6 +11339,1857 @@
 "bookChapter": "Ch. 36 Nonsteroidal Anti-Inflammatory Drugs, Disease-Modifying Antirheumatic Drugs, Nonopioid Analgesics, & Drugs Used in Gout"
 }
 ]
+},
+"Diuretics": {
+"Where each diuretic acts along the nephron": [
+{
+"id": "GEN-PHARMA-DIU-001",
+"subject": "PHARMA",
+"topic": "Diuretics",
+"lectureLabel": "Diuretics",
+"questionType": "MCQ",
+"stem": "Where does hydrochlorothiazide act?",
+"choices": {
+"A": "Distal convoluted tubule (NCC)",
+"B": "Thick ascending limb (NKCC2)",
+"C": "Proximal tubule (carbonic anhydrase)",
+"D": "Collecting duct (ENaC)"
+},
+"correctAnswer": "A",
+"correctAnswerText": "Distal convoluted tubule (NCC)",
+"rationale": "Thiazides block the Na+/Cl− cotransporter in the early distal tubule.",
+"choiceRationales": {
+"A": "Correct. Thiazides block NCC.",
+"B": "Loop diuretics block NKCC2.",
+"C": "Acetazolamide acts in the proximal tubule.",
+"D": "Amiloride blocks ENaC."
+},
+"questionBankCategory": "GENERATED",
+"origin": "GENERATED",
+"generationSource": "Written by Claude, patterned on this concept's samplex questions",
+"bookTitle": "Katzung's Basic & Clinical Pharmacology",
+"bookEdition": "16e",
+"bookChapter": "Ch. 15 Diuretic Agents"
+},
+{
+"id": "GEN-PHARMA-DIU-002",
+"subject": "PHARMA",
+"topic": "Diuretics",
+"lectureLabel": "Diuretics",
+"questionType": "MCQ",
+"stem": "Most diuretics reach their site of action by:",
+"choices": {
+"A": "Secretion into the proximal tubule by organic acid or base transporters",
+"B": "Filtration only",
+"C": "Diffusion from the interstitium",
+"D": "Reabsorption from the collecting duct"
+},
+"correctAnswer": "A",
+"correctAnswerText": "Secretion into the proximal tubule by organic acid or base transporters",
+"rationale": "Loops and thiazides are highly protein-bound, so they reach the lumen by proximal secretion. Spironolactone acts from the blood side.",
+"choiceRationales": {
+"A": "Correct. Proximal secretion delivers them.",
+"B": "Protein binding limits filtration.",
+"C": "They act from the lumen.",
+"D": "That is not how they arrive."
+},
+"questionBankCategory": "GENERATED",
+"origin": "GENERATED",
+"generationSource": "Written by Claude, patterned on this concept's samplex questions",
+"bookTitle": "Katzung's Basic & Clinical Pharmacology",
+"bookEdition": "16e",
+"bookChapter": "Ch. 15 Diuretic Agents"
+}
+],
+"Loop diuretics: NKCC2 block, TAL and why they are high-ceiling": [
+{
+"id": "GEN-PHARMA-DIU-003",
+"subject": "PHARMA",
+"topic": "Diuretics",
+"lectureLabel": "Diuretics",
+"questionType": "MCQ",
+"stem": "Loop diuretics are 'high-ceiling' because the thick ascending limb:",
+"choices": {
+"A": "Reabsorbs about 25% of filtered sodium",
+"B": "Reabsorbs about 5% of filtered sodium",
+"C": "Reabsorbs only water",
+"D": "Has no sodium transport"
+},
+"correctAnswer": "A",
+"correctAnswerText": "Reabsorbs about 25% of filtered sodium",
+"rationale": "Blocking a segment that handles a large share of sodium gives a large diuresis.",
+"choiceRationales": {
+"A": "Correct. The TAL handles about a quarter of filtered sodium.",
+"B": "5% describes the distal tubule.",
+"C": "The TAL is impermeable to water.",
+"D": "The TAL actively moves sodium."
+},
+"questionBankCategory": "GENERATED",
+"origin": "GENERATED",
+"generationSource": "Written by Claude, patterned on this concept's samplex questions",
+"bookTitle": "Katzung's Basic & Clinical Pharmacology",
+"bookEdition": "16e",
+"bookChapter": "Ch. 15 Diuretic Agents"
+}
+],
+"Natriuretic efficacy and potency comparisons": [
+{
+"id": "GEN-PHARMA-DIU-004",
+"subject": "PHARMA",
+"topic": "Diuretics",
+"lectureLabel": "Diuretics",
+"questionType": "MCQ",
+"stem": "QUANTITATIVE COMPARISON: Potency per mg: (1) bumetanide (2) furosemide",
+"choices": {
+"A": "1 > 2",
+"B": "1 < 2",
+"C": "1 = 2"
+},
+"correctAnswer": "A",
+"correctAnswerText": "1 > 2",
+"rationale": "Bumetanide 1 mg is about equal to furosemide 40 mg, but their maximal effects are similar.",
+"choiceRationales": {
+"A": "Correct. Bumetanide is about 40 times as potent.",
+"B": "Furosemide is less potent per mg.",
+"C": "Their potencies differ, though efficacy is similar."
+},
+"questionBankCategory": "GENERATED",
+"origin": "GENERATED",
+"generationSource": "Written by Claude, patterned on this concept's samplex questions",
+"bookTitle": "Katzung's Basic & Clinical Pharmacology",
+"bookEdition": "16e",
+"bookChapter": "Ch. 15 Diuretic Agents"
+},
+{
+"id": "GEN-PHARMA-DIU-005",
+"subject": "PHARMA",
+"topic": "Diuretics",
+"lectureLabel": "Diuretics",
+"questionType": "MCQ",
+"stem": "Which diuretic class has the lowest natriuretic efficacy on its own?",
+"choices": {
+"A": "Potassium-sparing diuretics",
+"B": "Loop diuretics",
+"C": "Thiazides",
+"D": "Osmotic diuretics"
+},
+"correctAnswer": "A",
+"correctAnswerText": "Potassium-sparing diuretics",
+"rationale": "The collecting duct reabsorbs only about 2–5% of filtered sodium.",
+"choiceRationales": {
+"A": "Correct. They are weak diuretics.",
+"B": "Loops are the most effective.",
+"C": "Thiazides are moderate.",
+"D": "Osmotic diuretics can be strong."
+},
+"questionBankCategory": "GENERATED",
+"origin": "GENERATED",
+"generationSource": "Written by Claude, patterned on this concept's samplex questions",
+"bookTitle": "Katzung's Basic & Clinical Pharmacology",
+"bookEdition": "16e",
+"bookChapter": "Ch. 15 Diuretic Agents"
+}
+],
+"Loop diuretics in pulmonary edema and heart failure congestion": [
+{
+"id": "GEN-PHARMA-DIU-006",
+"subject": "PHARMA",
+"topic": "Diuretics",
+"lectureLabel": "Diuretics",
+"questionType": "MCQ",
+"stem": "IV furosemide relieves dyspnea in acute pulmonary edema even before diuresis because it:",
+"choices": {
+"A": "Increases venous capacitance, lowering preload",
+"B": "Is a direct bronchodilator",
+"C": "Increases contractility",
+"D": "Blocks beta receptors"
+},
+"correctAnswer": "A",
+"correctAnswerText": "Increases venous capacitance, lowering preload",
+"rationale": "Prostaglandin-mediated venodilation lowers pulmonary pressure within minutes.",
+"choiceRationales": {
+"A": "Correct. Early venodilation helps.",
+"B": "It is not a bronchodilator.",
+"C": "It does not increase contractility.",
+"D": "It does not block beta receptors."
+},
+"questionBankCategory": "GENERATED",
+"origin": "GENERATED",
+"generationSource": "Written by Claude, patterned on this concept's samplex questions",
+"bookTitle": "Katzung's Basic & Clinical Pharmacology",
+"bookEdition": "16e",
+"bookChapter": "Ch. 15 Diuretic Agents"
+},
+{
+"id": "GEN-PHARMA-DIU-007",
+"subject": "PHARMA",
+"topic": "Diuretics",
+"lectureLabel": "Diuretics",
+"questionType": "MCQ",
+"stem": "Loop diuretics in chronic heart failure mainly:",
+"choices": {
+"A": "Relieve congestion and symptoms but do not lower mortality",
+"B": "Lower mortality like ACE inhibitors",
+"C": "Raise contractility",
+"D": "Prevent remodeling"
+},
+"correctAnswer": "A",
+"correctAnswerText": "Relieve congestion and symptoms but do not lower mortality",
+"rationale": "They control fluid overload. Survival benefit comes from RAAS blockers, beta blockers and SGLT2 inhibitors.",
+"choiceRationales": {
+"A": "Correct. They are for symptoms.",
+"B": "They do not lower mortality.",
+"C": "They do not raise contractility.",
+"D": "They do not prevent remodeling."
+},
+"questionBankCategory": "GENERATED",
+"origin": "GENERATED",
+"generationSource": "Written by Claude, patterned on this concept's samplex questions",
+"bookTitle": "Katzung's Basic & Clinical Pharmacology",
+"bookEdition": "16e",
+"bookChapter": "Ch. 15 Diuretic Agents"
+}
+],
+"Loop diuretics for hypercalcemia, hyperkalemia and toxin elimination": [
+{
+"id": "GEN-PHARMA-DIU-008",
+"subject": "PHARMA",
+"topic": "Diuretics",
+"lectureLabel": "Diuretics",
+"questionType": "MCQ",
+"stem": "In hypercalcemia, furosemide is given:",
+"choices": {
+"A": "After the patient is rehydrated with saline",
+"B": "Before any fluids",
+"C": "Instead of saline",
+"D": "With a thiazide to boost calcium loss"
+},
+"correctAnswer": "A",
+"correctAnswerText": "After the patient is rehydrated with saline",
+"rationale": "Volume depletion increases proximal calcium reabsorption, so saline comes first; thiazides would reduce calcium loss.",
+"choiceRationales": {
+"A": "Correct. Rehydrate first.",
+"B": "Giving it first worsens dehydration.",
+"C": "Saline is essential.",
+"D": "Thiazides retain calcium."
+},
+"questionBankCategory": "GENERATED",
+"origin": "GENERATED",
+"generationSource": "Written by Claude, patterned on this concept's samplex questions",
+"bookTitle": "Katzung's Basic & Clinical Pharmacology",
+"bookEdition": "16e",
+"bookChapter": "Ch. 15 Diuretic Agents"
+}
+],
+"Ototoxicity, sulfa allergy and ethacrynic acid": [
+{
+"id": "GEN-PHARMA-DIU-009",
+"subject": "PHARMA",
+"topic": "Diuretics",
+"lectureLabel": "Diuretics",
+"questionType": "MCQ",
+"stem": "Which loop diuretic can be used in a patient with sulfonamide allergy?",
+"choices": {
+"A": "Ethacrynic acid",
+"B": "Furosemide",
+"C": "Bumetanide",
+"D": "Torsemide"
+},
+"correctAnswer": "A",
+"correctAnswerText": "Ethacrynic acid",
+"rationale": "Ethacrynic acid is not a sulfonamide but has the highest ototoxicity risk.",
+"choiceRationales": {
+"A": "Correct. It is not a sulfonamide.",
+"B": "Furosemide is a sulfonamide.",
+"C": "Bumetanide is a sulfonamide.",
+"D": "Torsemide is a sulfonamide."
+},
+"questionBankCategory": "GENERATED",
+"origin": "GENERATED",
+"generationSource": "Written by Claude, patterned on this concept's samplex questions",
+"bookTitle": "Katzung's Basic & Clinical Pharmacology",
+"bookEdition": "16e",
+"bookChapter": "Ch. 15 Diuretic Agents"
+},
+{
+"id": "GEN-PHARMA-DIU-010",
+"subject": "PHARMA",
+"topic": "Diuretics",
+"lectureLabel": "Diuretics",
+"questionType": "MCQ",
+"stem": "The risk of loop diuretic ototoxicity rises with:",
+"choices": {
+"A": "Rapid high IV doses and use with aminoglycosides",
+"B": "Oral low doses",
+"C": "Use with thiazides only",
+"D": "Use in young healthy patients"
+},
+"correctAnswer": "A",
+"correctAnswerText": "Rapid high IV doses and use with aminoglycosides",
+"rationale": "High peak levels, kidney disease and other ototoxic drugs raise the risk.",
+"choiceRationales": {
+"A": "Correct. These raise the risk.",
+"B": "Low oral doses are lower risk.",
+"C": "Thiazides are not ototoxic.",
+"D": "Risk is higher in kidney disease."
+},
+"questionBankCategory": "GENERATED",
+"origin": "GENERATED",
+"generationSource": "Written by Claude, patterned on this concept's samplex questions",
+"bookTitle": "Katzung's Basic & Clinical Pharmacology",
+"bookEdition": "16e",
+"bookChapter": "Ch. 15 Diuretic Agents"
+}
+],
+"Calcium and magnesium handling: loop vs thiazide": [
+{
+"id": "GEN-PHARMA-DIU-011",
+"subject": "PHARMA",
+"topic": "Diuretics",
+"lectureLabel": "Diuretics",
+"questionType": "MCQ",
+"stem": "Which diuretic is used to reduce calcium kidney stones in hypercalciuria?",
+"choices": {
+"A": "Hydrochlorothiazide",
+"B": "Furosemide",
+"C": "Acetazolamide",
+"D": "Mannitol"
+},
+"correctAnswer": "A",
+"correctAnswerText": "Hydrochlorothiazide",
+"rationale": "Thiazides increase distal calcium reabsorption, lowering urine calcium.",
+"choiceRationales": {
+"A": "Correct. Thiazides lower urine calcium.",
+"B": "Loops increase calcium loss.",
+"C": "Acetazolamide promotes calcium phosphate stones.",
+"D": "Mannitol does not lower urine calcium."
+},
+"questionBankCategory": "GENERATED",
+"origin": "GENERATED",
+"generationSource": "Written by Claude, patterned on this concept's samplex questions",
+"bookTitle": "Katzung's Basic & Clinical Pharmacology",
+"bookEdition": "16e",
+"bookChapter": "Ch. 15 Diuretic Agents"
+},
+{
+"id": "GEN-PHARMA-DIU-012",
+"subject": "PHARMA",
+"topic": "Diuretics",
+"lectureLabel": "Diuretics",
+"questionType": "MCQ",
+"stem": "QUANTITATIVE COMPARISON: Urinary calcium excretion: (1) furosemide (2) hydrochlorothiazide",
+"choices": {
+"A": "1 > 2",
+"B": "1 < 2",
+"C": "1 = 2"
+},
+"correctAnswer": "A",
+"correctAnswerText": "1 > 2",
+"rationale": "Loops abolish the lumen-positive potential that drives paracellular calcium uptake in the TAL. Thiazides increase calcium uptake.",
+"choiceRationales": {
+"A": "Correct. Loops increase calcium loss.",
+"B": "Thiazides reduce calcium loss.",
+"C": "Their effects are opposite."
+},
+"questionBankCategory": "GENERATED",
+"origin": "GENERATED",
+"generationSource": "Written by Claude, patterned on this concept's samplex questions",
+"bookTitle": "Katzung's Basic & Clinical Pharmacology",
+"bookEdition": "16e",
+"bookChapter": "Ch. 15 Diuretic Agents"
+}
+],
+"Diuretic-induced hyperuricemia and gout": [
+{
+"id": "GEN-PHARMA-DIU-013",
+"subject": "PHARMA",
+"topic": "Diuretics",
+"lectureLabel": "Diuretics",
+"questionType": "MCQ",
+"stem": "Thiazides and loop diuretics raise uric acid mainly because:",
+"choices": {
+"A": "Volume depletion increases proximal urate reabsorption and they compete for secretion",
+"B": "They inhibit xanthine oxidase",
+"C": "They increase purine intake",
+"D": "They block urate filtration"
+},
+"correctAnswer": "A",
+"correctAnswerText": "Volume depletion increases proximal urate reabsorption and they compete for secretion",
+"rationale": "Both mechanisms raise serum urate and can trigger gout.",
+"choiceRationales": {
+"A": "Correct. Both mechanisms contribute.",
+"B": "They do not inhibit xanthine oxidase.",
+"C": "Diet is not the reason.",
+"D": "Filtration is not blocked."
+},
+"questionBankCategory": "GENERATED",
+"origin": "GENERATED",
+"generationSource": "Written by Claude, patterned on this concept's samplex questions",
+"bookTitle": "Katzung's Basic & Clinical Pharmacology",
+"bookEdition": "16e",
+"bookChapter": "Ch. 15 Diuretic Agents"
+}
+],
+"Thiazide metabolic effects: glucose, lipids, hyponatremia": [
+{
+"id": "GEN-PHARMA-DIU-014",
+"subject": "PHARMA",
+"topic": "Diuretics",
+"lectureLabel": "Diuretics",
+"questionType": "MCQ",
+"stem": "Thiazides are a common cause of hyponatremia, especially in elderly women, because they:",
+"choices": {
+"A": "Impair urinary dilution in the distal tubule",
+"B": "Increase sodium intake",
+"C": "Block ADH release",
+"D": "Act on the collecting duct ENaC"
+},
+"correctAnswer": "A",
+"correctAnswerText": "Impair urinary dilution in the distal tubule",
+"rationale": "The distal tubule dilutes urine. Blocking it while ADH and thirst persist lowers sodium.",
+"choiceRationales": {
+"A": "Correct. They impair dilution.",
+"B": "Intake is not the issue.",
+"C": "They do not block ADH.",
+"D": "ENaC is the amiloride target."
+},
+"questionBankCategory": "GENERATED",
+"origin": "GENERATED",
+"generationSource": "Written by Claude, patterned on this concept's samplex questions",
+"bookTitle": "Katzung's Basic & Clinical Pharmacology",
+"bookEdition": "16e",
+"bookChapter": "Ch. 15 Diuretic Agents"
+},
+{
+"id": "GEN-PHARMA-DIU-015",
+"subject": "PHARMA",
+"topic": "Diuretics",
+"lectureLabel": "Diuretics",
+"questionType": "MCQ",
+"stem": "Thiazides can raise blood glucose partly because:",
+"choices": {
+"A": "Hypokalemia reduces insulin secretion",
+"B": "They block insulin receptors",
+"C": "They stimulate glucagon directly",
+"D": "They inhibit glucose excretion"
+},
+"correctAnswer": "A",
+"correctAnswerText": "Hypokalemia reduces insulin secretion",
+"rationale": "Potassium loss impairs insulin release; keeping potassium normal reduces the effect.",
+"choiceRationales": {
+"A": "Correct. Low potassium reduces insulin release.",
+"B": "They do not block insulin receptors.",
+"C": "That is not the main mechanism.",
+"D": "That is not the mechanism."
+},
+"questionBankCategory": "GENERATED",
+"origin": "GENERATED",
+"generationSource": "Written by Claude, patterned on this concept's samplex questions",
+"bookTitle": "Katzung's Basic & Clinical Pharmacology",
+"bookEdition": "16e",
+"bookChapter": "Ch. 15 Diuretic Agents"
+}
+],
+"Sodium disturbances with loop diuretics and mannitol": [
+{
+"id": "GEN-PHARMA-DIU-016",
+"subject": "PHARMA",
+"topic": "Diuretics",
+"lectureLabel": "Diuretics",
+"questionType": "MCQ",
+"stem": "Early after IV mannitol, serum sodium may fall because:",
+"choices": {
+"A": "Water moves out of cells into the plasma",
+"B": "Mannitol causes sodium loss in stool",
+"C": "Mannitol blocks ADH",
+"D": "Mannitol inhibits NKCC2"
+},
+"correctAnswer": "A",
+"correctAnswerText": "Water moves out of cells into the plasma",
+"rationale": "Mannitol stays outside cells and draws water out, diluting sodium before diuresis follows.",
+"choiceRationales": {
+"A": "Correct. Water shifts dilute sodium.",
+"B": "Stool loss is not the cause.",
+"C": "It does not block ADH.",
+"D": "It does not block NKCC2."
+},
+"questionBankCategory": "GENERATED",
+"origin": "GENERATED",
+"generationSource": "Written by Claude, patterned on this concept's samplex questions",
+"bookTitle": "Katzung's Basic & Clinical Pharmacology",
+"bookEdition": "16e",
+"bookChapter": "Ch. 15 Diuretic Agents"
+}
+],
+"Acid-base disturbances by diuretic class": [
+{
+"id": "GEN-PHARMA-DIU-017",
+"subject": "PHARMA",
+"topic": "Diuretics",
+"lectureLabel": "Diuretics",
+"questionType": "MCQ",
+"stem": "Which diuretic causes hyperchloremic metabolic acidosis?",
+"choices": {
+"A": "Acetazolamide",
+"B": "Furosemide",
+"C": "Hydrochlorothiazide",
+"D": "Mannitol"
+},
+"correctAnswer": "A",
+"correctAnswerText": "Acetazolamide",
+"rationale": "Blocking proximal bicarbonate reabsorption causes bicarbonate loss and acidosis.",
+"choiceRationales": {
+"A": "Correct. Acetazolamide causes acidosis.",
+"B": "Loops cause alkalosis.",
+"C": "Thiazides cause alkalosis.",
+"D": "Mannitol does not typically cause acidosis."
+},
+"questionBankCategory": "GENERATED",
+"origin": "GENERATED",
+"generationSource": "Written by Claude, patterned on this concept's samplex questions",
+"bookTitle": "Katzung's Basic & Clinical Pharmacology",
+"bookEdition": "16e",
+"bookChapter": "Ch. 15 Diuretic Agents"
+},
+{
+"id": "GEN-PHARMA-DIU-018",
+"subject": "PHARMA",
+"topic": "Diuretics",
+"lectureLabel": "Diuretics",
+"questionType": "MCQ",
+"stem": "Loop and thiazide diuretics cause metabolic alkalosis mainly because:",
+"choices": {
+"A": "Volume loss and more distal sodium delivery increase H+ and K+ secretion",
+"B": "They block bicarbonate secretion",
+"C": "They inhibit carbonic anhydrase",
+"D": "They retain chloride"
+},
+"correctAnswer": "A",
+"correctAnswerText": "Volume loss and more distal sodium delivery increase H+ and K+ secretion",
+"rationale": "Aldosterone rises and the collecting duct secretes more H+ and K+ (contraction alkalosis).",
+"choiceRationales": {
+"A": "Correct. Distal H+ secretion rises.",
+"B": "That is not the main mechanism.",
+"C": "Acetazolamide inhibits carbonic anhydrase.",
+"D": "They cause chloride loss."
+},
+"questionBankCategory": "GENERATED",
+"origin": "GENERATED",
+"generationSource": "Written by Claude, patterned on this concept's samplex questions",
+"bookTitle": "Katzung's Basic & Clinical Pharmacology",
+"bookEdition": "16e",
+"bookChapter": "Ch. 15 Diuretic Agents"
+}
+],
+"Potassium: hypokalemia, hyperkalemia and digitalis toxicity": [
+{
+"id": "GEN-PHARMA-DIU-019",
+"subject": "PHARMA",
+"topic": "Diuretics",
+"lectureLabel": "Diuretics",
+"questionType": "MCQ",
+"stem": "Why is diuretic-induced hypokalemia dangerous in a patient on digoxin?",
+"choices": {
+"A": "Low potassium increases digoxin binding and arrhythmia risk",
+"B": "It lowers digoxin levels",
+"C": "It slows the heart",
+"D": "It reduces digoxin absorption"
+},
+"correctAnswer": "A",
+"correctAnswerText": "Low potassium increases digoxin binding and arrhythmia risk",
+"rationale": "Digoxin competes with potassium at Na/K ATPase, so hypokalemia increases its toxicity.",
+"choiceRationales": {
+"A": "Correct. Toxicity rises.",
+"B": "Levels are not lowered.",
+"C": "Arrhythmias, not just slowing, are the concern.",
+"D": "Absorption is unchanged."
+},
+"questionBankCategory": "GENERATED",
+"origin": "GENERATED",
+"generationSource": "Written by Claude, patterned on this concept's samplex questions",
+"bookTitle": "Katzung's Basic & Clinical Pharmacology",
+"bookEdition": "16e",
+"bookChapter": "Ch. 15 Diuretic Agents"
+},
+{
+"id": "GEN-PHARMA-DIU-020",
+"subject": "PHARMA",
+"topic": "Diuretics",
+"lectureLabel": "Diuretics",
+"questionType": "MCQ",
+"stem": "Combining spironolactone with an ACE inhibitor in kidney disease mainly risks:",
+"choices": {
+"A": "Hyperkalemia",
+"B": "Hypokalemia",
+"C": "Hypercalcemia",
+"D": "Metabolic alkalosis"
+},
+"correctAnswer": "A",
+"correctAnswerText": "Hyperkalemia",
+"rationale": "Both reduce aldosterone effect and potassium excretion.",
+"choiceRationales": {
+"A": "Correct. Potassium can rise dangerously.",
+"B": "Potassium rises, not falls.",
+"C": "Calcium is not the issue.",
+"D": "Acidosis is more likely."
+},
+"questionBankCategory": "GENERATED",
+"origin": "GENERATED",
+"generationSource": "Written by Claude, patterned on this concept's samplex questions",
+"bookTitle": "Katzung's Basic & Clinical Pharmacology",
+"bookEdition": "16e",
+"bookChapter": "Ch. 15 Diuretic Agents"
+}
+],
+"Signature adverse effect of each diuretic": [
+{
+"id": "GEN-PHARMA-DIU-021",
+"subject": "PHARMA",
+"topic": "Diuretics",
+"lectureLabel": "Diuretics",
+"questionType": "MCQ",
+"stem": "Which diuretic adverse effect is matched correctly?",
+"choices": {
+"A": "Spironolactone — gynecomastia",
+"B": "Mannitol — ototoxicity",
+"C": "Acetazolamide — hyperkalemia",
+"D": "Furosemide — hypercalcemia"
+},
+"correctAnswer": "A",
+"correctAnswerText": "Spironolactone — gynecomastia",
+"rationale": "Spironolactone blocks androgen receptors, causing gynecomastia.",
+"choiceRationales": {
+"A": "Correct. This pairing is right.",
+"B": "Mannitol causes volume shifts and pulmonary edema.",
+"C": "Acetazolamide causes hypokalemia and acidosis.",
+"D": "Furosemide causes hypocalcemia."
+},
+"questionBankCategory": "GENERATED",
+"origin": "GENERATED",
+"generationSource": "Written by Claude, patterned on this concept's samplex questions",
+"bookTitle": "Katzung's Basic & Clinical Pharmacology",
+"bookEdition": "16e",
+"bookChapter": "Ch. 15 Diuretic Agents"
+}
+],
+"Aldosterone antagonists in heart failure, cirrhosis and hyperaldosteronism": [
+{
+"id": "GEN-PHARMA-DIU-022",
+"subject": "PHARMA",
+"topic": "Diuretics",
+"lectureLabel": "Diuretics",
+"questionType": "MCQ",
+"stem": "Spironolactone is the diuretic of choice for ascites in cirrhosis because:",
+"choices": {
+"A": "Secondary hyperaldosteronism drives sodium retention",
+"B": "It is the strongest diuretic",
+"C": "It lowers ammonia",
+"D": "It causes no hyperkalemia"
+},
+"correctAnswer": "A",
+"correctAnswerText": "Secondary hyperaldosteronism drives sodium retention",
+"rationale": "Cirrhosis activates the RAAS, so blocking aldosterone works well; furosemide is often added.",
+"choiceRationales": {
+"A": "Correct. Aldosterone excess drives retention.",
+"B": "It is weak alone.",
+"C": "It does not lower ammonia.",
+"D": "It can cause hyperkalemia."
+},
+"questionBankCategory": "GENERATED",
+"origin": "GENERATED",
+"generationSource": "Written by Claude, patterned on this concept's samplex questions",
+"bookTitle": "Katzung's Basic & Clinical Pharmacology",
+"bookEdition": "16e",
+"bookChapter": "Ch. 15 Diuretic Agents"
+}
+],
+"Spironolactone vs eplerenone: gynecomastia and antiandrogen effects": [
+{
+"id": "GEN-PHARMA-DIU-023",
+"subject": "PHARMA",
+"topic": "Diuretics",
+"lectureLabel": "Diuretics",
+"questionType": "MCQ",
+"stem": "Eplerenone causes less gynecomastia than spironolactone because it:",
+"choices": {
+"A": "Is more selective for the mineralocorticoid receptor",
+"B": "Is a stronger androgen blocker",
+"C": "Blocks ENaC instead",
+"D": "Is a loop diuretic"
+},
+"correctAnswer": "A",
+"correctAnswerText": "Is more selective for the mineralocorticoid receptor",
+"rationale": "Eplerenone has little affinity for androgen and progesterone receptors.",
+"choiceRationales": {
+"A": "Correct. It is more selective.",
+"B": "It has weak antiandrogen action.",
+"C": "Amiloride blocks ENaC.",
+"D": "It is a potassium-sparing diuretic."
+},
+"questionBankCategory": "GENERATED",
+"origin": "GENERATED",
+"generationSource": "Written by Claude, patterned on this concept's samplex questions",
+"bookTitle": "Katzung's Basic & Clinical Pharmacology",
+"bookEdition": "16e",
+"bookChapter": "Ch. 15 Diuretic Agents"
+}
+],
+"ENaC blockers and MR antagonists: how K+ is spared": [
+{
+"id": "GEN-PHARMA-DIU-024",
+"subject": "PHARMA",
+"topic": "Diuretics",
+"lectureLabel": "Diuretics",
+"questionType": "MCQ",
+"stem": "Amiloride spares potassium by:",
+"choices": {
+"A": "Blocking ENaC, which lowers the lumen-negative potential that drives K+ secretion",
+"B": "Blocking aldosterone receptors",
+"C": "Blocking NKCC2",
+"D": "Inhibiting carbonic anhydrase"
+},
+"correctAnswer": "A",
+"correctAnswerText": "Blocking ENaC, which lowers the lumen-negative potential that drives K+ secretion",
+"rationale": "Less sodium entry means less driving force for potassium secretion.",
+"choiceRationales": {
+"A": "Correct. ENaC blockade spares potassium.",
+"B": "Spironolactone blocks aldosterone receptors.",
+"C": "Loops block NKCC2.",
+"D": "Acetazolamide inhibits carbonic anhydrase."
+},
+"questionBankCategory": "GENERATED",
+"origin": "GENERATED",
+"generationSource": "Written by Claude, patterned on this concept's samplex questions",
+"bookTitle": "Katzung's Basic & Clinical Pharmacology",
+"bookEdition": "16e",
+"bookChapter": "Ch. 15 Diuretic Agents"
+},
+{
+"id": "GEN-PHARMA-DIU-025",
+"subject": "PHARMA",
+"topic": "Diuretics",
+"lectureLabel": "Diuretics",
+"questionType": "MCQ",
+"stem": "Which potassium-sparing diuretic treats lithium-induced nephrogenic diabetes insipidus?",
+"choices": {
+"A": "Amiloride",
+"B": "Spironolactone",
+"C": "Eplerenone",
+"D": "Triamterene"
+},
+"correctAnswer": "A",
+"correctAnswerText": "Amiloride",
+"rationale": "Amiloride blocks lithium entry through ENaC into collecting duct cells.",
+"choiceRationales": {
+"A": "Correct. Amiloride blocks lithium entry.",
+"B": "Spironolactone does not block ENaC.",
+"C": "Eplerenone does not block ENaC.",
+"D": "Triamterene is not used for this."
+},
+"questionBankCategory": "GENERATED",
+"origin": "GENERATED",
+"generationSource": "Written by Claude, patterned on this concept's samplex questions",
+"bookTitle": "Katzung's Basic & Clinical Pharmacology",
+"bookEdition": "16e",
+"bookChapter": "Ch. 15 Diuretic Agents"
+}
+],
+"Mannitol and osmotic diuretics": [
+{
+"id": "GEN-PHARMA-DIU-026",
+"subject": "PHARMA",
+"topic": "Diuretics",
+"lectureLabel": "Diuretics",
+"questionType": "MCQ",
+"stem": "Mannitol is contraindicated in:",
+"choices": {
+"A": "Anuric renal failure and heart failure",
+"B": "Raised intracranial pressure",
+"C": "Acute glaucoma",
+"D": "Early rhabdomyolysis with good urine flow"
+},
+"correctAnswer": "A",
+"correctAnswerText": "Anuric renal failure and heart failure",
+"rationale": "If it cannot be excreted, mannitol expands blood volume and can cause pulmonary edema.",
+"choiceRationales": {
+"A": "Correct. It can cause fluid overload.",
+"B": "Raised ICP is an indication.",
+"C": "Acute glaucoma is an indication.",
+"D": "Some use it there with good urine flow."
+},
+"questionBankCategory": "GENERATED",
+"origin": "GENERATED",
+"generationSource": "Written by Claude, patterned on this concept's samplex questions",
+"bookTitle": "Katzung's Basic & Clinical Pharmacology",
+"bookEdition": "16e",
+"bookChapter": "Ch. 15 Diuretic Agents"
+},
+{
+"id": "GEN-PHARMA-DIU-027",
+"subject": "PHARMA",
+"topic": "Diuretics",
+"lectureLabel": "Diuretics",
+"questionType": "MCQ",
+"stem": "VARIATION RELATIONSHIP: (1) plasma mannitol concentration (2) water movement out of brain cells",
+"choices": {
+"A": "An increase in 1 will increase 2",
+"B": "An increase in 1 will decrease 2",
+"C": "An increase in 1 will have no change in 2"
+},
+"correctAnswer": "A",
+"correctAnswerText": "An increase in 1 will increase 2",
+"rationale": "Higher plasma osmolality draws more water out of cells, lowering intracranial pressure.",
+"choiceRationales": {
+"A": "Correct. More mannitol draws more water out.",
+"B": "It draws water out, not in.",
+"C": "Osmolality directly drives water movement."
+},
+"questionBankCategory": "GENERATED",
+"origin": "GENERATED",
+"generationSource": "Written by Claude, patterned on this concept's samplex questions",
+"bookTitle": "Katzung's Basic & Clinical Pharmacology",
+"bookEdition": "16e",
+"bookChapter": "Ch. 15 Diuretic Agents"
+}
+],
+"Acetazolamide: mechanism, uses and toxicity": [
+{
+"id": "GEN-PHARMA-DIU-028",
+"subject": "PHARMA",
+"topic": "Diuretics",
+"lectureLabel": "Diuretics",
+"questionType": "MCQ",
+"stem": "Acetazolamide prevents acute mountain sickness mainly by:",
+"choices": {
+"A": "Causing metabolic acidosis that stimulates breathing",
+"B": "Dilating pulmonary arteries",
+"C": "Raising hemoglobin",
+"D": "Lowering cerebral blood flow"
+},
+"correctAnswer": "A",
+"correctAnswerText": "Causing metabolic acidosis that stimulates breathing",
+"rationale": "Bicarbonate loss lowers blood pH, increasing ventilation and oxygenation at altitude.",
+"choiceRationales": {
+"A": "Correct. Acidosis drives ventilation.",
+"B": "That is not its main action.",
+"C": "It does not raise hemoglobin.",
+"D": "That is not the main mechanism."
+},
+"questionBankCategory": "GENERATED",
+"origin": "GENERATED",
+"generationSource": "Written by Claude, patterned on this concept's samplex questions",
+"bookTitle": "Katzung's Basic & Clinical Pharmacology",
+"bookEdition": "16e",
+"bookChapter": "Ch. 15 Diuretic Agents"
+},
+{
+"id": "GEN-PHARMA-DIU-029",
+"subject": "PHARMA",
+"topic": "Diuretics",
+"lectureLabel": "Diuretics",
+"questionType": "MCQ",
+"stem": "Why does acetazolamide's diuretic effect fade after a few days?",
+"choices": {
+"A": "Bicarbonate depletion reduces the filtered load it acts on",
+"B": "It is rapidly excreted",
+"C": "Tolerance at the receptor",
+"D": "It causes hyperkalemia"
+},
+"correctAnswer": "A",
+"correctAnswerText": "Bicarbonate depletion reduces the filtered load it acts on",
+"rationale": "With less filtered bicarbonate, carbonic anhydrase inhibition has less to act on.",
+"choiceRationales": {
+"A": "Correct. The effect is self-limiting.",
+"B": "Its half-life is not the reason.",
+"C": "It has no receptor.",
+"D": "It causes hypokalemia."
+},
+"questionBankCategory": "GENERATED",
+"origin": "GENERATED",
+"generationSource": "Written by Claude, patterned on this concept's samplex questions",
+"bookTitle": "Katzung's Basic & Clinical Pharmacology",
+"bookEdition": "16e",
+"bookChapter": "Ch. 15 Diuretic Agents"
+}
+],
+"Thiazides: mechanism and first-line use in hypertension": [
+{
+"id": "GEN-PHARMA-DIU-030",
+"subject": "PHARMA",
+"topic": "Diuretics",
+"lectureLabel": "Diuretics",
+"questionType": "MCQ",
+"stem": "Which diuretic is preferred for long-term blood pressure control?",
+"choices": {
+"A": "Chlorthalidone or hydrochlorothiazide",
+"B": "Furosemide",
+"C": "Mannitol",
+"D": "Acetazolamide"
+},
+"correctAnswer": "A",
+"correctAnswerText": "Chlorthalidone or hydrochlorothiazide",
+"rationale": "Thiazides lower blood pressure with long-term outcome benefit; chlorthalidone is longer-acting.",
+"choiceRationales": {
+"A": "Correct. Thiazides are first-line.",
+"B": "Loops are used when GFR is low.",
+"C": "Mannitol is not an antihypertensive.",
+"D": "Acetazolamide is not used for hypertension."
+},
+"questionBankCategory": "GENERATED",
+"origin": "GENERATED",
+"generationSource": "Written by Claude, patterned on this concept's samplex questions",
+"bookTitle": "Katzung's Basic & Clinical Pharmacology",
+"bookEdition": "16e",
+"bookChapter": "Ch. 15 Diuretic Agents"
+},
+{
+"id": "GEN-PHARMA-DIU-031",
+"subject": "PHARMA",
+"topic": "Diuretics",
+"lectureLabel": "Diuretics",
+"questionType": "MCQ",
+"stem": "Thiazides lose much of their effect when GFR falls below about:",
+"choices": {
+"A": "30 mL/min",
+"B": "90 mL/min",
+"C": "60 mL/min",
+"D": "120 mL/min"
+},
+"correctAnswer": "A",
+"correctAnswerText": "30 mL/min",
+"rationale": "With advanced kidney disease, loops are used instead (metolazone is an exception).",
+"choiceRationales": {
+"A": "Correct. Below about 30 mL/min they work poorly.",
+"B": "They still work at 90.",
+"C": "They usually still work at 60.",
+"D": "Normal GFR is fine."
+},
+"questionBankCategory": "GENERATED",
+"origin": "GENERATED",
+"generationSource": "Written by Claude, patterned on this concept's samplex questions",
+"bookTitle": "Katzung's Basic & Clinical Pharmacology",
+"bookEdition": "16e",
+"bookChapter": "Ch. 15 Diuretic Agents"
+}
+],
+"Thiazides and desmopressin in diabetes insipidus": [
+{
+"id": "GEN-PHARMA-DIU-032",
+"subject": "PHARMA",
+"topic": "Diuretics",
+"lectureLabel": "Diuretics",
+"questionType": "MCQ",
+"stem": "How do thiazides reduce urine volume in nephrogenic diabetes insipidus?",
+"choices": {
+"A": "Mild volume loss increases proximal sodium and water reabsorption",
+"B": "They act like ADH",
+"C": "They block aquaporins",
+"D": "They increase ADH release"
+},
+"correctAnswer": "A",
+"correctAnswerText": "Mild volume loss increases proximal sodium and water reabsorption",
+"rationale": "Less fluid reaches the distal nephron, so less dilute urine is produced.",
+"choiceRationales": {
+"A": "Correct. Proximal reabsorption increases.",
+"B": "They do not act like ADH.",
+"C": "They do not block aquaporins.",
+"D": "ADH is ineffective in nephrogenic DI."
+},
+"questionBankCategory": "GENERATED",
+"origin": "GENERATED",
+"generationSource": "Written by Claude, patterned on this concept's samplex questions",
+"bookTitle": "Katzung's Basic & Clinical Pharmacology",
+"bookEdition": "16e",
+"bookChapter": "Ch. 15 Diuretic Agents"
+}
+],
+"Choosing a diuretic by clinical indication": [
+{
+"id": "GEN-PHARMA-DIU-033",
+"subject": "PHARMA",
+"topic": "Diuretics",
+"lectureLabel": "Diuretics",
+"questionType": "MCQ",
+"stem": "A patient with glaucoma needs a drug to lower intraocular pressure by reducing aqueous production. Which diuretic is used?",
+"choices": {
+"A": "Acetazolamide",
+"B": "Furosemide",
+"C": "Spironolactone",
+"D": "Hydrochlorothiazide"
+},
+"correctAnswer": "A",
+"correctAnswerText": "Acetazolamide",
+"rationale": "Carbonic anhydrase inhibition reduces aqueous humor formation; dorzolamide is a topical form.",
+"choiceRationales": {
+"A": "Correct. Acetazolamide lowers IOP.",
+"B": "Furosemide does not.",
+"C": "Spironolactone does not.",
+"D": "Thiazides do not."
+},
+"questionBankCategory": "GENERATED",
+"origin": "GENERATED",
+"generationSource": "Written by Claude, patterned on this concept's samplex questions",
+"bookTitle": "Katzung's Basic & Clinical Pharmacology",
+"bookEdition": "16e",
+"bookChapter": "Ch. 15 Diuretic Agents"
+}
+],
+"Diuretic drug interactions and diuretic resistance": [
+{
+"id": "GEN-PHARMA-DIU-034",
+"subject": "PHARMA",
+"topic": "Diuretics",
+"lectureLabel": "Diuretics",
+"questionType": "MCQ",
+"stem": "Adding metolazone to furosemide in diuretic resistance works by:",
+"choices": {
+"A": "Blocking distal sodium reabsorption that compensates for loop blockade",
+"B": "Increasing furosemide absorption",
+"C": "Blocking aldosterone",
+"D": "Raising GFR"
+},
+"correctAnswer": "A",
+"correctAnswerText": "Blocking distal sodium reabsorption that compensates for loop blockade",
+"rationale": "Sequential nephron blockade overcomes distal adaptation, but electrolytes must be watched closely.",
+"choiceRationales": {
+"A": "Correct. It blocks the distal compensation.",
+"B": "It does not change absorption.",
+"C": "It does not block aldosterone.",
+"D": "It does not raise GFR."
+},
+"questionBankCategory": "GENERATED",
+"origin": "GENERATED",
+"generationSource": "Written by Claude, patterned on this concept's samplex questions",
+"bookTitle": "Katzung's Basic & Clinical Pharmacology",
+"bookEdition": "16e",
+"bookChapter": "Ch. 15 Diuretic Agents"
+},
+{
+"id": "GEN-PHARMA-DIU-035",
+"subject": "PHARMA",
+"topic": "Diuretics",
+"lectureLabel": "Diuretics",
+"questionType": "MCQ",
+"stem": "Which drug class reduces the effect of loop diuretics?",
+"choices": {
+"A": "NSAIDs",
+"B": "ACE inhibitors",
+"C": "Beta blockers",
+"D": "Statins"
+},
+"correctAnswer": "A",
+"correctAnswerText": "NSAIDs",
+"rationale": "NSAIDs block prostaglandins that support renal blood flow and loop diuretic action.",
+"choiceRationales": {
+"A": "Correct. NSAIDs blunt diuresis.",
+"B": "ACE inhibitors are often combined with loops.",
+"C": "Beta blockers do not blunt diuresis.",
+"D": "Statins do not interact this way."
+},
+"questionBankCategory": "GENERATED",
+"origin": "GENERATED",
+"generationSource": "Written by Claude, patterned on this concept's samplex questions",
+"bookTitle": "Katzung's Basic & Clinical Pharmacology",
+"bookEdition": "16e",
+"bookChapter": "Ch. 15 Diuretic Agents"
+}
+]
+},
+"Antihypertensives": {
+"How blood pressure is regulated and raised in hypertension": [
+{
+"id": "GEN-PHARMA-AHT-001",
+"subject": "PHARMA",
+"topic": "Antihypertensives",
+"lectureLabel": "Antihypertensives",
+"questionType": "MCQ",
+"stem": "Blood pressure equals cardiac output times:",
+"choices": {
+"A": "Peripheral vascular resistance",
+"B": "Heart rate",
+"C": "Stroke volume",
+"D": "Venous return"
+},
+"correctAnswer": "A",
+"correctAnswerText": "Peripheral vascular resistance",
+"rationale": "Antihypertensives lower one or both: cardiac output or resistance.",
+"choiceRationales": {
+"A": "Correct. BP = CO × PVR.",
+"B": "Heart rate is part of cardiac output.",
+"C": "Stroke volume is part of cardiac output.",
+"D": "Venous return affects preload."
+},
+"questionBankCategory": "GENERATED",
+"origin": "GENERATED",
+"generationSource": "Written by Claude, patterned on this concept's samplex questions",
+"bookTitle": "Katzung's Basic & Clinical Pharmacology",
+"bookEdition": "16e",
+"bookChapter": "Ch. 11 Antihypertensive Agents"
+},
+{
+"id": "GEN-PHARMA-AHT-002",
+"subject": "PHARMA",
+"topic": "Antihypertensives",
+"lectureLabel": "Antihypertensives",
+"questionType": "MCQ",
+"stem": "Which four sites do antihypertensive drugs act on to control pressure?",
+"choices": {
+"A": "Arterioles, veins, heart and kidney",
+"B": "Lungs, liver, gut and skin",
+"C": "Bone, muscle, fat and brain only",
+"D": "Spleen, pancreas, thyroid and adrenal only"
+},
+"correctAnswer": "A",
+"correctAnswerText": "Arterioles, veins, heart and kidney",
+"rationale": "These are the anatomic sites that set resistance, capacitance, output and volume, with the baroreflex and RAAS as controllers.",
+"choiceRationales": {
+"A": "Correct. These are the four effector sites.",
+"B": "These are not the main sites.",
+"C": "These are not the main sites.",
+"D": "These are not the main sites."
+},
+"questionBankCategory": "GENERATED",
+"origin": "GENERATED",
+"generationSource": "Written by Claude, patterned on this concept's samplex questions",
+"bookTitle": "Katzung's Basic & Clinical Pharmacology",
+"bookEdition": "16e",
+"bookChapter": "Ch. 11 Antihypertensive Agents"
+}
+],
+"Does the drug lower cardiac output or peripheral resistance?": [
+{
+"id": "GEN-PHARMA-AHT-003",
+"subject": "PHARMA",
+"topic": "Antihypertensives",
+"lectureLabel": "Antihypertensives",
+"questionType": "MCQ",
+"stem": "Which antihypertensive lowers pressure mainly by reducing cardiac output?",
+"choices": {
+"A": "Metoprolol",
+"B": "Hydralazine",
+"C": "Amlodipine",
+"D": "Prazosin"
+},
+"correctAnswer": "A",
+"correctAnswerText": "Metoprolol",
+"rationale": "Beta blockers lower heart rate and contractility; long-term they also lower renin.",
+"choiceRationales": {
+"A": "Correct. Beta blockers lower cardiac output.",
+"B": "Hydralazine dilates arterioles.",
+"C": "Amlodipine dilates arterioles.",
+"D": "Prazosin lowers resistance."
+},
+"questionBankCategory": "GENERATED",
+"origin": "GENERATED",
+"generationSource": "Written by Claude, patterned on this concept's samplex questions",
+"bookTitle": "Katzung's Basic & Clinical Pharmacology",
+"bookEdition": "16e",
+"bookChapter": "Ch. 11 Antihypertensive Agents"
+}
+],
+"ACE inhibitors: mechanism, cough, angioedema, hyperkalemia": [
+{
+"id": "GEN-PHARMA-AHT-004",
+"subject": "PHARMA",
+"topic": "Antihypertensives",
+"lectureLabel": "Antihypertensives",
+"questionType": "MCQ",
+"stem": "Which lab change should be checked after starting an ACE inhibitor?",
+"choices": {
+"A": "Serum potassium and creatinine",
+"B": "Serum calcium",
+"C": "Serum uric acid",
+"D": "Blood glucose only"
+},
+"correctAnswer": "A",
+"correctAnswerText": "Serum potassium and creatinine",
+"rationale": "Less aldosterone raises potassium, and reduced efferent constriction can raise creatinine.",
+"choiceRationales": {
+"A": "Correct. Potassium and creatinine are checked.",
+"B": "Calcium is not the key test.",
+"C": "Uric acid is not the key test.",
+"D": "Glucose is not the key test."
+},
+"questionBankCategory": "GENERATED",
+"origin": "GENERATED",
+"generationSource": "Written by Claude, patterned on this concept's samplex questions",
+"bookTitle": "Katzung's Basic & Clinical Pharmacology",
+"bookEdition": "16e",
+"bookChapter": "Ch. 11 Antihypertensive Agents"
+},
+{
+"id": "GEN-PHARMA-AHT-005",
+"subject": "PHARMA",
+"topic": "Antihypertensives",
+"lectureLabel": "Antihypertensives",
+"questionType": "MCQ",
+"stem": "A patient develops a dry cough on enalapril. The best switch is to:",
+"choices": {
+"A": "An ARB such as losartan",
+"B": "Another ACE inhibitor",
+"C": "A higher dose",
+"D": "A cough suppressant"
+},
+"correctAnswer": "A",
+"correctAnswerText": "An ARB such as losartan",
+"rationale": "Cough is a class effect of ACE inhibitors from bradykinin; ARBs rarely cause it.",
+"choiceRationales": {
+"A": "Correct. ARBs avoid bradykinin build-up.",
+"B": "Other ACE inhibitors also cause cough.",
+"C": "A higher dose worsens it.",
+"D": "Suppressants do not fix the cause."
+},
+"questionBankCategory": "GENERATED",
+"origin": "GENERATED",
+"generationSource": "Written by Claude, patterned on this concept's samplex questions",
+"bookTitle": "Katzung's Basic & Clinical Pharmacology",
+"bookEdition": "16e",
+"bookChapter": "Ch. 11 Antihypertensive Agents"
+}
+],
+"ACE inhibitors vs ARBs: bradykinin, chymase and complete blockade": [
+{
+"id": "GEN-PHARMA-AHT-006",
+"subject": "PHARMA",
+"topic": "Antihypertensives",
+"lectureLabel": "Antihypertensives",
+"questionType": "MCQ",
+"stem": "Why can angiotensin II levels creep back up on long-term ACE inhibitor therapy?",
+"choices": {
+"A": "Chymase and other enzymes make angiotensin II without ACE",
+"B": "ACE inhibitors stimulate renin",
+"C": "ARBs block chymase",
+"D": "The kidney stops making renin"
+},
+"correctAnswer": "A",
+"correctAnswerText": "Chymase and other enzymes make angiotensin II without ACE",
+"rationale": "Non-ACE pathways allow some angiotensin II formation (ACE escape). ARBs block its effect at AT1 whatever the source.",
+"choiceRationales": {
+"A": "Correct. Chymase bypasses ACE.",
+"B": "Renin rises but is not the main reason.",
+"C": "ARBs do not block chymase.",
+"D": "Renin increases."
+},
+"questionBankCategory": "GENERATED",
+"origin": "GENERATED",
+"generationSource": "Written by Claude, patterned on this concept's samplex questions",
+"bookTitle": "Katzung's Basic & Clinical Pharmacology",
+"bookEdition": "16e",
+"bookChapter": "Ch. 11 Antihypertensive Agents"
+}
+],
+"ARBs: AT1 blockade": [
+{
+"id": "GEN-PHARMA-AHT-007",
+"subject": "PHARMA",
+"topic": "Antihypertensives",
+"lectureLabel": "Antihypertensives",
+"questionType": "MCQ",
+"stem": "ARBs leave which receptor unblocked, possibly giving extra vasodilation?",
+"choices": {
+"A": "AT2",
+"B": "AT1",
+"C": "Beta-1",
+"D": "Alpha-1"
+},
+"correctAnswer": "A",
+"correctAnswerText": "AT2",
+"rationale": "With AT1 blocked, higher angiotensin II levels act on AT2 receptors, which may cause vasodilation.",
+"choiceRationales": {
+"A": "Correct. AT2 remains free.",
+"B": "AT1 is the blocked receptor.",
+"C": "Beta-1 is not involved.",
+"D": "Alpha-1 is not involved."
+},
+"questionBankCategory": "GENERATED",
+"origin": "GENERATED",
+"generationSource": "Written by Claude, patterned on this concept's samplex questions",
+"bookTitle": "Katzung's Basic & Clinical Pharmacology",
+"bookEdition": "16e",
+"bookChapter": "Ch. 11 Antihypertensive Agents"
+}
+],
+"RAS blockers in pregnancy and renal failure": [
+{
+"id": "GEN-PHARMA-AHT-008",
+"subject": "PHARMA",
+"topic": "Antihypertensives",
+"lectureLabel": "Antihypertensives",
+"questionType": "MCQ",
+"stem": "ACE inhibitors and ARBs can cause acute kidney injury in:",
+"choices": {
+"A": "Bilateral renal artery stenosis",
+"B": "Diabetic nephropathy",
+"C": "Mild hypertension",
+"D": "Heart failure with normal kidneys"
+},
+"correctAnswer": "A",
+"correctAnswerText": "Bilateral renal artery stenosis",
+"rationale": "In renal artery stenosis, GFR depends on angiotensin II constricting the efferent arteriole.",
+"choiceRationales": {
+"A": "Correct. They remove efferent support.",
+"B": "They protect the kidney here.",
+"C": "They are safe here.",
+"D": "They are indicated here."
+},
+"questionBankCategory": "GENERATED",
+"origin": "GENERATED",
+"generationSource": "Written by Claude, patterned on this concept's samplex questions",
+"bookTitle": "Katzung's Basic & Clinical Pharmacology",
+"bookEdition": "16e",
+"bookChapter": "Ch. 11 Antihypertensive Agents"
+}
+],
+"RAS blockers in diabetic kidney disease and proteinuria": [
+{
+"id": "GEN-PHARMA-AHT-009",
+"subject": "PHARMA",
+"topic": "Antihypertensives",
+"lectureLabel": "Antihypertensives",
+"questionType": "MCQ",
+"stem": "ACE inhibitors slow diabetic kidney disease mainly by:",
+"choices": {
+"A": "Dilating the efferent arteriole and reducing glomerular pressure and proteinuria",
+"B": "Lowering blood glucose",
+"C": "Increasing GFR permanently",
+"D": "Blocking aldosterone receptors"
+},
+"correctAnswer": "A",
+"correctAnswerText": "Dilating the efferent arteriole and reducing glomerular pressure and proteinuria",
+"rationale": "Lower intraglomerular pressure reduces proteinuria and slows progression.",
+"choiceRationales": {
+"A": "Correct. They lower glomerular pressure.",
+"B": "They do not treat glucose.",
+"C": "GFR may dip slightly.",
+"D": "That is spironolactone's action."
+},
+"questionBankCategory": "GENERATED",
+"origin": "GENERATED",
+"generationSource": "Written by Claude, patterned on this concept's samplex questions",
+"bookTitle": "Katzung's Basic & Clinical Pharmacology",
+"bookEdition": "16e",
+"bookChapter": "Ch. 11 Antihypertensive Agents"
+}
+],
+"Compelling indications: heart failure, post-MI, diabetes": [
+{
+"id": "GEN-PHARMA-AHT-010",
+"subject": "PHARMA",
+"topic": "Antihypertensives",
+"lectureLabel": "Antihypertensives",
+"questionType": "MCQ",
+"stem": "Which antihypertensive class is preferred in a patient with hypertension and heart failure with reduced ejection fraction?",
+"choices": {
+"A": "ACE inhibitor or ARB (or ARNI) plus beta blocker",
+"B": "Non-DHP calcium blocker",
+"C": "Alpha-1 blocker",
+"D": "Hydralazine alone"
+},
+"correctAnswer": "A",
+"correctAnswerText": "ACE inhibitor or ARB (or ARNI) plus beta blocker",
+"rationale": "These lower mortality in HFrEF; MRAs and SGLT2 inhibitors are added.",
+"choiceRationales": {
+"A": "Correct. These have outcome benefit.",
+"B": "Verapamil and diltiazem can worsen HFrEF.",
+"C": "Alpha blockers have no outcome benefit there.",
+"D": "Hydralazine alone is not preferred."
+},
+"questionBankCategory": "GENERATED",
+"origin": "GENERATED",
+"generationSource": "Written by Claude, patterned on this concept's samplex questions",
+"bookTitle": "Katzung's Basic & Clinical Pharmacology",
+"bookEdition": "16e",
+"bookChapter": "Ch. 11 Antihypertensive Agents"
+}
+],
+"Beta-blockers: selectivity, ISA, solubility and vasodilating types": [
+{
+"id": "GEN-PHARMA-AHT-011",
+"subject": "PHARMA",
+"topic": "Antihypertensives",
+"lectureLabel": "Antihypertensives",
+"questionType": "MCQ",
+"stem": "Which beta blocker has intrinsic sympathomimetic activity, causing less resting bradycardia?",
+"choices": {
+"A": "Pindolol",
+"B": "Metoprolol",
+"C": "Atenolol",
+"D": "Propranolol"
+},
+"correctAnswer": "A",
+"correctAnswerText": "Pindolol",
+"rationale": "Pindolol is a partial agonist, so it lowers resting heart rate less.",
+"choiceRationales": {
+"A": "Correct. Pindolol has ISA.",
+"B": "Metoprolol lacks ISA.",
+"C": "Atenolol lacks ISA.",
+"D": "Propranolol lacks ISA."
+},
+"questionBankCategory": "GENERATED",
+"origin": "GENERATED",
+"generationSource": "Written by Claude, patterned on this concept's samplex questions",
+"bookTitle": "Katzung's Basic & Clinical Pharmacology",
+"bookEdition": "16e",
+"bookChapter": "Ch. 11 Antihypertensive Agents"
+},
+{
+"id": "GEN-PHARMA-AHT-012",
+"subject": "PHARMA",
+"topic": "Antihypertensives",
+"lectureLabel": "Antihypertensives",
+"questionType": "MCQ",
+"stem": "Which beta blocker is water-soluble, renally cleared and causes fewer CNS effects?",
+"choices": {
+"A": "Atenolol",
+"B": "Propranolol",
+"C": "Metoprolol",
+"D": "Carvedilol"
+},
+"correctAnswer": "A",
+"correctAnswerText": "Atenolol",
+"rationale": "Atenolol crosses into the brain less and needs dose reduction in kidney disease.",
+"choiceRationales": {
+"A": "Correct. Atenolol is hydrophilic.",
+"B": "Propranolol is lipophilic.",
+"C": "Metoprolol is moderately lipophilic.",
+"D": "Carvedilol is lipophilic."
+},
+"questionBankCategory": "GENERATED",
+"origin": "GENERATED",
+"generationSource": "Written by Claude, patterned on this concept's samplex questions",
+"bookTitle": "Katzung's Basic & Clinical Pharmacology",
+"bookEdition": "16e",
+"bookChapter": "Ch. 11 Antihypertensive Agents"
+}
+],
+"Beta-blocker or non-DHP CCB: bradycardia and AV block": [
+{
+"id": "GEN-PHARMA-AHT-013",
+"subject": "PHARMA",
+"topic": "Antihypertensives",
+"lectureLabel": "Antihypertensives",
+"questionType": "MCQ",
+"stem": "Combining verapamil with a beta blocker risks:",
+"choices": {
+"A": "Severe bradycardia and AV block",
+"B": "Reflex tachycardia",
+"C": "Hyperkalemia",
+"D": "Hypercalcemia"
+},
+"correctAnswer": "A",
+"correctAnswerText": "Severe bradycardia and AV block",
+"rationale": "Both slow the SA and AV nodes, and their effects add.",
+"choiceRationales": {
+"A": "Correct. Heart block can result.",
+"B": "They slow the heart.",
+"C": "Hyperkalemia is not the issue.",
+"D": "Calcium levels are not affected."
+},
+"questionBankCategory": "GENERATED",
+"origin": "GENERATED",
+"generationSource": "Written by Claude, patterned on this concept's samplex questions",
+"bookTitle": "Katzung's Basic & Clinical Pharmacology",
+"bookEdition": "16e",
+"bookChapter": "Ch. 11 Antihypertensive Agents"
+}
+],
+"Calcium channel blockers: DHP vs non-DHP, edema and constipation": [
+{
+"id": "GEN-PHARMA-AHT-014",
+"subject": "PHARMA",
+"topic": "Antihypertensives",
+"lectureLabel": "Antihypertensives",
+"questionType": "MCQ",
+"stem": "Which side effect is typical of amlodipine?",
+"choices": {
+"A": "Ankle edema",
+"B": "Constipation as the main effect",
+"C": "Bradycardia",
+"D": "Cough"
+},
+"correctAnswer": "A",
+"correctAnswerText": "Ankle edema",
+"rationale": "Arteriolar dilation raises capillary pressure, causing edema not relieved by diuretics.",
+"choiceRationales": {
+"A": "Correct. Edema is typical.",
+"B": "Constipation is typical of verapamil.",
+"C": "DHPs can cause reflex tachycardia.",
+"D": "Cough is an ACE inhibitor effect."
+},
+"questionBankCategory": "GENERATED",
+"origin": "GENERATED",
+"generationSource": "Written by Claude, patterned on this concept's samplex questions",
+"bookTitle": "Katzung's Basic & Clinical Pharmacology",
+"bookEdition": "16e",
+"bookChapter": "Ch. 11 Antihypertensive Agents"
+},
+{
+"id": "GEN-PHARMA-AHT-015",
+"subject": "PHARMA",
+"topic": "Antihypertensives",
+"lectureLabel": "Antihypertensives",
+"questionType": "MCQ",
+"stem": "Which calcium channel blocker has the greatest effect on the heart and causes constipation?",
+"choices": {
+"A": "Verapamil",
+"B": "Nifedipine",
+"C": "Amlodipine",
+"D": "Felodipine"
+},
+"correctAnswer": "A",
+"correctAnswerText": "Verapamil",
+"rationale": "Verapamil acts mostly on cardiac conduction; dihydropyridines act mostly on vessels.",
+"choiceRationales": {
+"A": "Correct. Verapamil is the most cardioselective.",
+"B": "Nifedipine acts mainly on vessels.",
+"C": "Amlodipine acts mainly on vessels.",
+"D": "Felodipine acts mainly on vessels."
+},
+"questionBankCategory": "GENERATED",
+"origin": "GENERATED",
+"generationSource": "Written by Claude, patterned on this concept's samplex questions",
+"bookTitle": "Katzung's Basic & Clinical Pharmacology",
+"bookEdition": "16e",
+"bookChapter": "Ch. 11 Antihypertensive Agents"
+}
+],
+"Reflex tachycardia and adding a beta-blocker to a vasodilator": [
+{
+"id": "GEN-PHARMA-AHT-016",
+"subject": "PHARMA",
+"topic": "Antihypertensives",
+"lectureLabel": "Antihypertensives",
+"questionType": "MCQ",
+"stem": "Why is hydralazine often given with a beta blocker and a diuretic?",
+"choices": {
+"A": "To counter reflex tachycardia and salt and water retention",
+"B": "To increase its absorption",
+"C": "To prevent lupus",
+"D": "To boost its arteriolar action directly"
+},
+"correctAnswer": "A",
+"correctAnswerText": "To counter reflex tachycardia and salt and water retention",
+"rationale": "Arteriolar dilation triggers the baroreflex and the RAAS; the other drugs block those responses.",
+"choiceRationales": {
+"A": "Correct. They block the compensations.",
+"B": "Absorption is unaffected.",
+"C": "They do not prevent drug-induced lupus.",
+"D": "They counter compensation, not the drug itself."
+},
+"questionBankCategory": "GENERATED",
+"origin": "GENERATED",
+"generationSource": "Written by Claude, patterned on this concept's samplex questions",
+"bookTitle": "Katzung's Basic & Clinical Pharmacology",
+"bookEdition": "16e",
+"bookChapter": "Ch. 11 Antihypertensive Agents"
+}
+],
+"Hydralazine, minoxidil and diazoxide": [
+{
+"id": "GEN-PHARMA-AHT-017",
+"subject": "PHARMA",
+"topic": "Antihypertensives",
+"lectureLabel": "Antihypertensives",
+"questionType": "MCQ",
+"stem": "Which vasodilator causes hypertrichosis and is used topically for hair loss?",
+"choices": {
+"A": "Minoxidil",
+"B": "Hydralazine",
+"C": "Nitroprusside",
+"D": "Diazoxide"
+},
+"correctAnswer": "A",
+"correctAnswerText": "Minoxidil",
+"rationale": "Minoxidil opens potassium channels in arteriolar smooth muscle; hair growth is a side effect.",
+"choiceRationales": {
+"A": "Correct. Minoxidil causes hair growth.",
+"B": "Hydralazine causes drug-induced lupus.",
+"C": "Nitroprusside causes cyanide toxicity.",
+"D": "Diazoxide causes hyperglycemia."
+},
+"questionBankCategory": "GENERATED",
+"origin": "GENERATED",
+"generationSource": "Written by Claude, patterned on this concept's samplex questions",
+"bookTitle": "Katzung's Basic & Clinical Pharmacology",
+"bookEdition": "16e",
+"bookChapter": "Ch. 11 Antihypertensive Agents"
+},
+{
+"id": "GEN-PHARMA-AHT-018",
+"subject": "PHARMA",
+"topic": "Antihypertensives",
+"lectureLabel": "Antihypertensives",
+"questionType": "MCQ",
+"stem": "Hydralazine can cause a lupus-like syndrome, especially in:",
+"choices": {
+"A": "Slow acetylators",
+"B": "Fast acetylators",
+"C": "Children only",
+"D": "Patients on diuretics"
+},
+"correctAnswer": "A",
+"correctAnswerText": "Slow acetylators",
+"rationale": "Slow acetylators reach higher levels and form antinuclear antibodies more often.",
+"choiceRationales": {
+"A": "Correct. Slow acetylators are at risk.",
+"B": "Fast acetylators are at lower risk.",
+"C": "It is not limited to children.",
+"D": "Diuretics do not cause it."
+},
+"questionBankCategory": "GENERATED",
+"origin": "GENERATED",
+"generationSource": "Written by Claude, patterned on this concept's samplex questions",
+"bookTitle": "Katzung's Basic & Clinical Pharmacology",
+"bookEdition": "16e",
+"bookChapter": "Ch. 11 Antihypertensive Agents"
+}
+],
+"Hypertensive emergencies, aortic dissection and nitroprusside": [
+{
+"id": "GEN-PHARMA-AHT-019",
+"subject": "PHARMA",
+"topic": "Antihypertensives",
+"lectureLabel": "Antihypertensives",
+"questionType": "MCQ",
+"stem": "In acute aortic dissection, which drug is given first to lower heart rate and shear stress?",
+"choices": {
+"A": "IV esmolol or labetalol",
+"B": "IV hydralazine",
+"C": "Oral nifedipine",
+"D": "IV furosemide"
+},
+"correctAnswer": "A",
+"correctAnswerText": "IV esmolol or labetalol",
+"rationale": "Beta blockade lowers the force of each beat before vasodilators are added.",
+"choiceRationales": {
+"A": "Correct. Beta blockade comes first.",
+"B": "Hydralazine alone causes reflex tachycardia.",
+"C": "Oral nifedipine is unpredictable.",
+"D": "Furosemide is not first."
+},
+"questionBankCategory": "GENERATED",
+"origin": "GENERATED",
+"generationSource": "Written by Claude, patterned on this concept's samplex questions",
+"bookTitle": "Katzung's Basic & Clinical Pharmacology",
+"bookEdition": "16e",
+"bookChapter": "Ch. 11 Antihypertensive Agents"
+},
+{
+"id": "GEN-PHARMA-AHT-020",
+"subject": "PHARMA",
+"topic": "Antihypertensives",
+"lectureLabel": "Antihypertensives",
+"questionType": "MCQ",
+"stem": "Prolonged high-dose nitroprusside can cause:",
+"choices": {
+"A": "Cyanide toxicity",
+"B": "Hyperkalemia",
+"C": "Lupus",
+"D": "Hair growth"
+},
+"correctAnswer": "A",
+"correctAnswerText": "Cyanide toxicity",
+"rationale": "Nitroprusside releases cyanide; thiosulfate or hydroxocobalamin are used to prevent or treat it.",
+"choiceRationales": {
+"A": "Correct. Cyanide builds up.",
+"B": "Hyperkalemia is not typical.",
+"C": "Lupus is a hydralazine effect.",
+"D": "Hair growth is a minoxidil effect."
+},
+"questionBankCategory": "GENERATED",
+"origin": "GENERATED",
+"generationSource": "Written by Claude, patterned on this concept's samplex questions",
+"bookTitle": "Katzung's Basic & Clinical Pharmacology",
+"bookEdition": "16e",
+"bookChapter": "Ch. 11 Antihypertensive Agents"
+}
+],
+"Hypertension in pregnancy": [
+{
+"id": "GEN-PHARMA-AHT-021",
+"subject": "PHARMA",
+"topic": "Antihypertensives",
+"lectureLabel": "Antihypertensives",
+"questionType": "MCQ",
+"stem": "Which antihypertensive is preferred for chronic hypertension in pregnancy?",
+"choices": {
+"A": "Labetalol, nifedipine or methyldopa",
+"B": "Enalapril",
+"C": "Losartan",
+"D": "Aliskiren"
+},
+"correctAnswer": "A",
+"correctAnswerText": "Labetalol, nifedipine or methyldopa",
+"rationale": "These are safe in pregnancy; RAAS blockers are fetotoxic.",
+"choiceRationales": {
+"A": "Correct. These are recommended options.",
+"B": "ACE inhibitors are contraindicated.",
+"C": "ARBs are contraindicated.",
+"D": "Renin inhibitors are contraindicated."
+},
+"questionBankCategory": "GENERATED",
+"origin": "GENERATED",
+"generationSource": "Written by Claude, patterned on this concept's samplex questions",
+"bookTitle": "Katzung's Basic & Clinical Pharmacology",
+"bookEdition": "16e",
+"bookChapter": "Ch. 11 Antihypertensive Agents"
+}
+],
+"Central alpha-2 agonists and reserpine": [
+{
+"id": "GEN-PHARMA-AHT-022",
+"subject": "PHARMA",
+"topic": "Antihypertensives",
+"lectureLabel": "Antihypertensives",
+"questionType": "MCQ",
+"stem": "Reserpine lowers blood pressure by:",
+"choices": {
+"A": "Blocking VMAT and depleting stored catecholamines",
+"B": "Blocking alpha-1 receptors",
+"C": "Stimulating alpha-2 receptors",
+"D": "Blocking ACE"
+},
+"correctAnswer": "A",
+"correctAnswerText": "Blocking VMAT and depleting stored catecholamines",
+"rationale": "Depletion of norepinephrine and serotonin can also cause depression.",
+"choiceRationales": {
+"A": "Correct. It depletes stores.",
+"B": "Prazosin blocks alpha-1.",
+"C": "Clonidine stimulates alpha-2.",
+"D": "Enalapril blocks ACE."
+},
+"questionBankCategory": "GENERATED",
+"origin": "GENERATED",
+"generationSource": "Written by Claude, patterned on this concept's samplex questions",
+"bookTitle": "Katzung's Basic & Clinical Pharmacology",
+"bookEdition": "16e",
+"bookChapter": "Ch. 11 Antihypertensive Agents"
+}
+],
+"Alpha-1 blockers: BPH, first-dose hypotension and lipids": [
+{
+"id": "GEN-PHARMA-AHT-023",
+"subject": "PHARMA",
+"topic": "Antihypertensives",
+"lectureLabel": "Antihypertensives",
+"questionType": "MCQ",
+"stem": "Which antihypertensive also improves urine flow in benign prostatic hyperplasia?",
+"choices": {
+"A": "Doxazosin",
+"B": "Atenolol",
+"C": "Amlodipine",
+"D": "Hydrochlorothiazide"
+},
+"correctAnswer": "A",
+"correctAnswerText": "Doxazosin",
+"rationale": "Alpha-1 blockade relaxes prostate and bladder neck smooth muscle.",
+"choiceRationales": {
+"A": "Correct. Doxazosin helps both.",
+"B": "Atenolol does not help BPH.",
+"C": "Amlodipine does not help BPH.",
+"D": "Thiazides may worsen urinary frequency."
+},
+"questionBankCategory": "GENERATED",
+"origin": "GENERATED",
+"generationSource": "Written by Claude, patterned on this concept's samplex questions",
+"bookTitle": "Katzung's Basic & Clinical Pharmacology",
+"bookEdition": "16e",
+"bookChapter": "Ch. 11 Antihypertensive Agents"
+}
+],
+"Metabolic adverse effects: diabetes, gout and lipids": [
+{
+"id": "GEN-PHARMA-AHT-024",
+"subject": "PHARMA",
+"topic": "Antihypertensives",
+"lectureLabel": "Antihypertensives",
+"questionType": "MCQ",
+"stem": "Which antihypertensive should be avoided in a patient with gout?",
+"choices": {
+"A": "Hydrochlorothiazide",
+"B": "Losartan",
+"C": "Amlodipine",
+"D": "Prazosin"
+},
+"correctAnswer": "A",
+"correctAnswerText": "Hydrochlorothiazide",
+"rationale": "Thiazides raise uric acid. Losartan modestly lowers it.",
+"choiceRationales": {
+"A": "Correct. Thiazides raise urate.",
+"B": "Losartan is uricosuric.",
+"C": "Amlodipine is neutral.",
+"D": "Prazosin is neutral."
+},
+"questionBankCategory": "GENERATED",
+"origin": "GENERATED",
+"generationSource": "Written by Claude, patterned on this concept's samplex questions",
+"bookTitle": "Katzung's Basic & Clinical Pharmacology",
+"bookEdition": "16e",
+"bookChapter": "Ch. 11 Antihypertensive Agents"
+}
+],
+"Renin inhibitors and aldosterone antagonists": [
+{
+"id": "GEN-PHARMA-AHT-025",
+"subject": "PHARMA",
+"topic": "Antihypertensives",
+"lectureLabel": "Antihypertensives",
+"questionType": "MCQ",
+"stem": "Aliskiren lowers blood pressure by:",
+"choices": {
+"A": "Directly inhibiting renin",
+"B": "Blocking AT1 receptors",
+"C": "Inhibiting ACE",
+"D": "Blocking aldosterone receptors"
+},
+"correctAnswer": "A",
+"correctAnswerText": "Directly inhibiting renin",
+"rationale": "It reduces angiotensin I formation. It should not be combined with ACE inhibitors or ARBs in diabetes.",
+"choiceRationales": {
+"A": "Correct. It is a renin inhibitor.",
+"B": "Losartan blocks AT1.",
+"C": "Enalapril inhibits ACE.",
+"D": "Spironolactone blocks aldosterone receptors."
+},
+"questionBankCategory": "GENERATED",
+"origin": "GENERATED",
+"generationSource": "Written by Claude, patterned on this concept's samplex questions",
+"bookTitle": "Katzung's Basic & Clinical Pharmacology",
+"bookEdition": "16e",
+"bookChapter": "Ch. 11 Antihypertensive Agents"
+}
+],
+"Thiazides as antihypertensives": [
+{
+"id": "GEN-PHARMA-AHT-026",
+"subject": "PHARMA",
+"topic": "Antihypertensives",
+"lectureLabel": "Antihypertensives",
+"questionType": "MCQ",
+"stem": "Thiazides lower blood pressure long-term mainly by:",
+"choices": {
+"A": "Reducing peripheral vascular resistance after initial volume loss",
+"B": "Keeping plasma volume permanently low",
+"C": "Increasing cardiac output",
+"D": "Blocking beta receptors"
+},
+"correctAnswer": "A",
+"correctAnswerText": "Reducing peripheral vascular resistance after initial volume loss",
+"rationale": "Volume falls early, then partly returns while resistance stays lower.",
+"choiceRationales": {
+"A": "Correct. Resistance falls in the long term.",
+"B": "Volume largely recovers.",
+"C": "Cardiac output is not increased.",
+"D": "They do not block beta receptors."
+},
+"questionBankCategory": "GENERATED",
+"origin": "GENERATED",
+"generationSource": "Written by Claude, patterned on this concept's samplex questions",
+"bookTitle": "Katzung's Basic & Clinical Pharmacology",
+"bookEdition": "16e",
+"bookChapter": "Ch. 11 Antihypertensive Agents"
+}
+]
 }
 }
 }
