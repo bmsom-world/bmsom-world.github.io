@@ -192,9 +192,9 @@
 "correctAnswerText": "It is extensively bound or sequestered in tissues",
 "rationale": "Vd relates the amount in the body to the plasma concentration. A Vd far larger than total body water (about 42 L) means most of the drug sits outside the plasma, in tissues.",
 "choiceRationales": {
-"A": "A drug confined to plasma has a Vd near 3 L.",
-"B": "Extracellular fluid is about 14 L.",
-"C": "Correct. A Vd many times body water reflects tissue binding or partitioning.",
+"A": "A drug held in the plasma has a Vd near 3 L, the plasma volume.",
+"B": "A drug limited to extracellular fluid has a Vd of about 14 L, far below 500 L.",
+"C": "Correct. A Vd many times total body water reflects binding or partitioning into tissues.",
 "D": "High plasma protein binding keeps drug in plasma and gives a small Vd."
 },
 "questionBankCategory": "GENERATED",
@@ -268,19 +268,19 @@
 "questionType": "MCQ",
 "stem": "Displacement from albumin is most likely to matter clinically for a drug that is:",
 "choices": {
-"A": "Highly bound (over 90%), with a small Vd and a narrow therapeutic index",
-"B": "Bound about 50%, with a wide therapeutic index",
-"C": "Bound about 20%, with a large Vd",
-"D": "Not bound, and renally excreted unchanged"
+"A": "Highly bound with a narrow margin",
+"B": "Half bound with a wide margin",
+"C": "Lightly bound with a large Vd",
+"D": "Unbound and excreted unchanged"
 },
 "correctAnswer": "A",
-"correctAnswerText": "Highly bound (over 90%), with a small Vd and a narrow therapeutic index",
+"correctAnswerText": "Highly bound with a narrow margin",
 "rationale": "When most of a drug is bound, a small loss of binding produces a large relative rise in free drug. A small Vd and narrow therapeutic index make that rise more likely to show up as toxicity, though clearance usually brings free levels back down.",
 "choiceRationales": {
-"A": "Correct. This is the profile where displacement interactions can matter, such as warfarin.",
-"B": "Moderate binding and a wide margin make displacement trivial.",
-"C": "Little bound drug means displacement barely changes free levels.",
-"D": "Unbound drugs cannot be displaced."
+"A": "Correct. Over 90% binding, a small Vd and a narrow therapeutic index is the profile where displacement can matter, as with warfarin.",
+"B": "Moderate binding plus a wide margin of safety makes any rise in free drug clinically trivial.",
+"C": "With little drug bound, displacement barely changes the free level, and a large Vd dilutes what is freed.",
+"D": "A drug that is not protein bound has nothing to be displaced from albumin."
 },
 "questionBankCategory": "GENERATED",
 "origin": "GENERATED",
@@ -366,10 +366,10 @@
 "correctAnswerText": "Clarithromycin",
 "rationale": "Macrolides such as clarithromycin and erythromycin inhibit CYP3A4. Simvastatin levels rise, increasing the risk of myopathy.",
 "choiceRationales": {
-"A": "Phenytoin induces several CYP enzymes.",
-"B": "Rifampin induces CYP3A4.",
-"C": "Carbamazepine induces CYP3A4.",
-"D": "Correct. Clarithromycin inhibits CYP3A4."
+"A": "Phenytoin induces several CYP enzymes and would lower, not raise, simvastatin levels.",
+"B": "Rifampin induces CYP3A4, which lowers simvastatin levels rather than raising them.",
+"C": "Carbamazepine induces CYP3A4 and speeds simvastatin metabolism.",
+"D": "Correct. Clarithromycin inhibits CYP3A4 and raises simvastatin levels, risking myopathy."
 },
 "questionBankCategory": "GENERATED",
 "origin": "GENERATED",
@@ -386,19 +386,19 @@
 "questionType": "MCQ",
 "stem": "Compared with enzyme inhibition, the effect of enzyme INDUCTION on another drug's levels usually:",
 "choices": {
-"A": "Takes days to weeks to appear and to wear off",
+"A": "Develops and fades over days to weeks",
 "B": "Appears within hours of the first dose",
-"C": "Affects only phase II enzymes",
-"D": "Is irreversible"
+"C": "Affects only the phase II enzymes",
+"D": "Persists permanently after the inducer stops"
 },
 "correctAnswer": "A",
-"correctAnswerText": "Takes days to weeks to appear and to wear off",
+"correctAnswerText": "Develops and fades over days to weeks",
 "rationale": "Induction needs new enzyme to be made, so it builds over days to weeks and fades as the extra enzyme is broken down. Inhibition is usually seen as soon as the inhibitor reaches the liver.",
 "choiceRationales": {
-"A": "Correct. Induction is slow in onset and offset.",
-"B": "A fast onset is typical of inhibition.",
-"C": "Inducers raise both phase I and phase II enzymes.",
-"D": "Induction wears off once the inducer is stopped."
+"A": "Correct. Induction needs new enzyme synthesis, so it takes days to weeks to appear and to wear off.",
+"B": "An effect within hours is typical of enzyme inhibition, which needs no new protein.",
+"C": "Inducers such as rifampin raise both CYP (phase I) and conjugating (phase II) enzymes.",
+"D": "Induction is reversible; enzyme levels return to baseline once the inducer is stopped."
 },
 "questionBankCategory": "GENERATED",
 "origin": "GENERATED",
@@ -427,9 +427,9 @@
 "rationale": "Phase II reactions attach an endogenous group (glucuronic acid, sulfate, acetyl, glutathione) and usually give a polar product that is excreted easily.",
 "choiceRationales": {
 "A": "Correct. Glucuronidation is the most common phase II reaction.",
-"B": "Hydroxylation is a phase I oxidation by CYP enzymes.",
-"C": "Reduction is a phase I reaction.",
-"D": "Dealkylation is a phase I oxidation."
+"B": "Hydroxylation is a phase I oxidation carried out by CYP enzymes.",
+"C": "Reduction, such as of nitro groups, is a phase I reaction, not a conjugation.",
+"D": "N-dealkylation is a phase I oxidation, also mostly by CYP enzymes."
 },
 "questionBankCategory": "GENERATED",
 "origin": "GENERATED",
@@ -515,7 +515,7 @@
 "rationale": "Css = dosing rate ÷ clearance, so a higher clearance gives a lower steady-state concentration.",
 "choiceRationales": {
 "A": "A higher clearance removes more drug, which lowers Css.",
-"B": "Css depends directly on clearance.",
+"B": "Css equals dosing rate divided by clearance, so it cannot stay the same when clearance changes.",
 "C": "Correct. Css falls as clearance rises."
 },
 "questionBankCategory": "GENERATED",
@@ -544,7 +544,7 @@
 "choiceRationales": {
 "A": "Halving follows from halving the rate.",
 "B": "Correct. Css rises in proportion to dosing rate.",
-"C": "Css changes with dosing rate.",
+"C": "Css equals dosing rate divided by clearance, so changing the rate changes Css.",
 "D": "A fourfold rise happens only with saturable (zero-order) kinetics, not linear kinetics."
 },
 "questionBankCategory": "GENERATED",
@@ -573,10 +573,10 @@
 "correctAnswerText": "About 7 hours",
 "rationale": "t½ = 0.693 × Vd ÷ CL = 0.693 × 100 ÷ 10 = 6.9 hours.",
 "choiceRationales": {
-"A": "This puts the decimal in the wrong place.",
-"B": "This leaves out the 0.693 factor.",
+"A": "70 hours puts the decimal in the wrong place.",
+"B": "10 hours is Vd ÷ CL without the 0.693 factor.",
 "C": "Correct. 0.693 × 100 ÷ 10 ≈ 7 hours.",
-"D": "This divides clearance by Vd."
+"D": "1 hour comes from dividing clearance by Vd, which inverts the equation."
 },
 "questionBankCategory": "GENERATED",
 "origin": "GENERATED",
@@ -602,10 +602,10 @@
 "correctAnswerText": "4 hours",
 "rationale": "80 → 40 → 20 → 10 is three half-lives. 12 hours ÷ 3 = 4 hours.",
 "choiceRationales": {
-"A": "That would be two halvings.",
-"B": "Correct. Three halvings in 12 hours gives 4 hours.",
-"C": "That would be one halving.",
-"D": "That would take four halvings in 12 hours."
+"A": "6 hours gives only two halvings in 12 hours, ending at 20 mg/L.",
+"B": "Correct. 80 to 40 to 20 to 10 is three halvings in 12 hours, so 4 hours each.",
+"C": "12 hours gives one halving, ending at 40 mg/L, not 10.",
+"D": "3 hours would need four halvings in 12 hours, ending at 5 mg/L."
 },
 "questionBankCategory": "GENERATED",
 "origin": "GENERATED",
@@ -718,10 +718,10 @@
 "correctAnswerText": "32 hours",
 "rationale": "Each half-life closes half the remaining gap: 50%, 75%, 87.5%, 93.75%. Four half-lives (32 hours) gives about 94%.",
 "choiceRationales": {
-"A": "Two half-lives give 75%.",
-"B": "Eight half-lives gives over 99%.",
+"A": "16 hours is two half-lives, which reaches 75% of steady state.",
+"B": "64 hours is eight half-lives, over 99%, well past the 94% point.",
 "C": "Correct. Four half-lives give 93.75%.",
-"D": "One half-life gives 50%."
+"D": "8 hours is one half-life, which reaches only 50% of steady state."
 },
 "questionBankCategory": "GENERATED",
 "origin": "GENERATED",
@@ -765,19 +765,19 @@
 "questionType": "MCQ",
 "stem": "Why is a loading dose often given for amiodarone?",
 "choices": {
-"A": "It has a very short half-life",
-"B": "It has a small Vd",
-"C": "Its very long half-life would delay steady state by weeks to months",
-"D": "It is cleared only by dialysis"
+"A": "Its short half-life clears it too quickly",
+"B": "Its small Vd keeps levels too high",
+"C": "Its long half-life delays steady state",
+"D": "It is removed mainly by hemodialysis"
 },
 "correctAnswer": "C",
-"correctAnswerText": "Its very long half-life would delay steady state by weeks to months",
+"correctAnswerText": "Its long half-life delays steady state",
 "rationale": "Amiodarone's half-life is weeks long, so maintenance dosing alone would take months to reach a therapeutic level. A loading dose fills its very large Vd quickly.",
 "choiceRationales": {
-"A": "A short half-life reaches steady state quickly without loading.",
-"B": "Amiodarone has a very large Vd, not a small one.",
-"C": "Correct. A long half-life is why loading doses are used.",
-"D": "Dialysis has nothing to do with loading."
+"A": "A short half-life reaches steady state quickly on its own, so no loading dose would be needed.",
+"B": "Amiodarone has a very large Vd, which is exactly why so much drug is needed to load.",
+"C": "Correct. With a half-life of weeks, reaching steady state would take months, so a loading dose fills the large Vd sooner.",
+"D": "Amiodarone is not dialyzable; it is highly lipophilic and tissue bound."
 },
 "questionBankCategory": "GENERATED",
 "origin": "GENERATED",
@@ -806,9 +806,9 @@
 "rationale": "Loading dose = target concentration × Vd ÷ F = 5 mg/L × 40 L = 200 mg (F = 1 for IV).",
 "choiceRationales": {
 "A": "Correct. 5 × 40 = 200 mg.",
-"B": "This divides the target by Vd.",
-"C": "This divides Vd by the target.",
-"D": "This adds instead of multiplying."
+"B": "0.125 mg comes from dividing the target by Vd.",
+"C": "8 mg comes from dividing Vd by the target concentration.",
+"D": "45 mg comes from adding the two values instead of multiplying."
 },
 "questionBankCategory": "GENERATED",
 "origin": "GENERATED",
@@ -951,8 +951,8 @@
 "rationale": "F = fraction absorbed × (1 − extraction ratio) = 1 × (1 − 0.8) = 0.2.",
 "choiceRationales": {
 "A": "Bioavailability would be 100% only with no first-pass loss.",
-"B": "80% is the fraction removed by the liver.",
-"C": "This misplaces the decimal.",
+"B": "80% is the fraction removed by the liver, not the fraction that gets through.",
+"C": "8% misplaces the decimal; F = 1 − ER = 0.2, or 20%.",
 "D": "Correct. Only 20% escapes the liver on the first pass."
 },
 "questionBankCategory": "GENERATED",
@@ -999,19 +999,19 @@
 "questionType": "MCQ",
 "stem": "Two products of the same drug are bioequivalent when they have similar:",
 "choices": {
-"A": "Rate and extent of absorption (Cmax, Tmax and AUC)",
-"B": "Price and packaging",
-"C": "Inactive ingredients",
-"D": "Half-life only"
+"A": "Rate and extent of absorption",
+"B": "Price and package design",
+"C": "Identical inactive ingredients",
+"D": "Elimination half-life only"
 },
 "correctAnswer": "A",
-"correctAnswerText": "Rate and extent of absorption (Cmax, Tmax and AUC)",
+"correctAnswerText": "Rate and extent of absorption",
 "rationale": "Bioequivalence means similar rate and extent of availability, judged from Cmax, Tmax and AUC within accepted limits.",
 "choiceRationales": {
-"A": "Correct. These are the measures used for bioequivalence.",
-"B": "Cost has nothing to do with bioequivalence.",
-"C": "Excipients may differ between bioequivalent products.",
-"D": "Half-life is a property of the drug, not of the product."
+"A": "Correct. Similar Cmax, Tmax and AUC, the rate and extent of absorption, define bioequivalence.",
+"B": "Cost and packaging have no bearing on how a product delivers drug to the blood.",
+"C": "Bioequivalent products often use different excipients; only drug delivery must match.",
+"D": "Half-life is a property of the drug itself, so it says nothing about how two products compare."
 },
 "questionBankCategory": "GENERATED",
 "origin": "GENERATED",
@@ -1028,19 +1028,19 @@
 "questionType": "MCQ",
 "stem": "Oral bioavailability is calculated by comparing the oral and intravenous values of which measure, after equal doses?",
 "choices": {
-"A": "Time to peak concentration (Tmax)",
-"B": "Half-life",
+"A": "Time to peak level (Tmax)",
+"B": "Elimination half-life",
 "C": "Volume of distribution",
-"D": "Area under the concentration–time curve (AUC)"
+"D": "Area under the curve (AUC)"
 },
 "correctAnswer": "D",
-"correctAnswerText": "Area under the concentration–time curve (AUC)",
+"correctAnswerText": "Area under the curve (AUC)",
 "rationale": "F = AUC(oral) ÷ AUC(IV) for the same dose, because AUC reflects the total amount that reached the circulation.",
 "choiceRationales": {
-"A": "Tmax describes the rate of absorption, not the extent.",
-"B": "Half-life is the same whatever the route.",
-"C": "Vd does not measure how much drug was absorbed.",
-"D": "Correct. The AUC ratio gives the extent of absorption."
+"A": "Tmax reflects the rate of absorption, not how much drug was absorbed.",
+"B": "Half-life is a property of elimination and is the same whatever the route.",
+"C": "Vd describes distribution after absorption and does not measure the amount absorbed.",
+"D": "Correct. Oral AUC ÷ IV AUC after equal doses gives the fraction absorbed, F."
 },
 "questionBankCategory": "GENERATED",
 "origin": "GENERATED",
@@ -1128,10 +1128,10 @@
 "correctAnswerText": "8 mg/L",
 "rationale": "12 hours is three half-lives: 64 → 32 → 16 → 8 mg/L.",
 "choiceRationales": {
-"A": "This is two half-lives.",
-"B": "This is one half-life.",
+"A": "16 mg/L is after two half-lives, or 8 hours.",
+"B": "32 mg/L is after one half-life, or 4 hours.",
 "C": "Correct. Three halvings give 8 mg/L.",
-"D": "This is four half-lives."
+"D": "4 mg/L is after four half-lives, or 16 hours."
 },
 "questionBankCategory": "GENERATED",
 "origin": "GENERATED",
@@ -1157,9 +1157,9 @@
 "correctAnswerText": "Two half-lives",
 "rationale": "After one half-life 50% remains and after two 25% remains, which is a 75% fall.",
 "choiceRationales": {
-"A": "Four half-lives leave 6.25%.",
-"B": "One half-life leaves 50%.",
-"C": "Three half-lives leave 12.5%.",
+"A": "Four half-lives leave 6.25%, about a 94% fall.",
+"B": "One half-life leaves 50%, a 50% fall, not 75%.",
+"C": "Three half-lives leave 12.5%, an 87.5% fall.",
 "D": "Correct. Two half-lives leave 25%."
 },
 "questionBankCategory": "GENERATED",
@@ -1188,10 +1188,10 @@
 "correctAnswerText": "20 mg/L",
 "rationale": "C0 = dose ÷ Vd = 500 mg ÷ 25 L = 20 mg/L.",
 "choiceRationales": {
-"A": "This divides Vd by the dose.",
-"B": "This adds the two values.",
+"A": "0.05 mg/L comes from dividing Vd by the dose.",
+"B": "525 mg/L comes from adding the two values.",
 "C": "Correct. 500 ÷ 25 = 20 mg/L.",
-"D": "This multiplies instead of dividing."
+"D": "12,500 comes from multiplying dose by Vd instead of dividing."
 },
 "questionBankCategory": "GENERATED",
 "origin": "GENERATED",
@@ -1239,19 +1239,19 @@
 "questionType": "MCQ",
 "stem": "Most orally given drugs are absorbed mainly in the small intestine because it:",
 "choices": {
-"A": "Has a very large surface area and good blood flow",
-"B": "Is where drugs are most ionized",
-"C": "Has the lowest pH in the gut",
-"D": "Lacks drug-metabolizing enzymes"
+"A": "Its large surface and blood flow",
+"B": "Drugs are most ionized there",
+"C": "Its pH is the lowest in the gut",
+"D": "It lacks drug-metabolizing enzymes"
 },
 "correctAnswer": "A",
-"correctAnswerText": "Has a very large surface area and good blood flow",
+"correctAnswerText": "Its large surface and blood flow",
 "rationale": "The villi and microvilli give the small intestine a huge absorptive surface with rich blood flow, so even weak acids are mostly absorbed there.",
 "choiceRationales": {
-"A": "Correct. Surface area and blood flow dominate absorption.",
-"B": "Ionization reduces absorption; it is not why the small intestine absorbs well.",
-"C": "The stomach has the lowest pH.",
-"D": "The gut wall does have metabolizing enzymes such as CYP3A4."
+"A": "Correct. The huge surface area of villi and microvilli and rich blood flow dominate absorption.",
+"B": "Ionization reduces membrane crossing, so it cannot explain good absorption.",
+"C": "The stomach, not the small intestine, has the lowest pH in the gut.",
+"D": "The gut wall does contain metabolizing enzymes such as CYP3A4 and P-glycoprotein."
 },
 "questionBankCategory": "GENERATED",
 "origin": "GENERATED",
@@ -1278,8 +1278,8 @@
 "rationale": "IV drug enters the circulation directly, with no absorption step, so it acts fastest and F is 100%.",
 "choiceRationales": {
 "A": "Correct. IV has no absorption phase.",
-"B": "SC absorption is slower than IM.",
-"C": "IM must first be absorbed from muscle.",
+"B": "SC absorption is slower than IM because subcutaneous tissue has less blood flow.",
+"C": "IM drug must first be absorbed from muscle into the blood.",
 "D": "Oral drugs must dissolve, be absorbed and pass the liver."
 },
 "questionBankCategory": "GENERATED",
@@ -1370,7 +1370,7 @@
 "choiceRationales": {
 "A": "Digoxin binds skeletal and heart muscle.",
 "B": "Correct. Tetracycline binds calcium in bone and teeth.",
-"C": "Thiopental accumulates in fat.",
+"C": "Thiopental redistributes into and accumulates in body fat.",
 "D": "Chloroquine accumulates in the liver and retina."
 },
 "questionBankCategory": "GENERATED",
@@ -1457,10 +1457,10 @@
 "correctAnswerText": "20",
 "rationale": "TI = TD50 ÷ ED50 = 400 ÷ 20 = 20. A larger TI means a wider margin of safety.",
 "choiceRationales": {
-"A": "This divides ED50 by TD50.",
+"A": "0.05 comes from dividing ED50 by TD50, which inverts the ratio.",
 "B": "Correct. 400 ÷ 20 = 20.",
-"C": "This subtracts instead of dividing.",
-"D": "This multiplies instead of dividing."
+"C": "380 comes from subtracting instead of dividing.",
+"D": "8,000 comes from multiplying instead of dividing."
 },
 "questionBankCategory": "GENERATED",
 "origin": "GENERATED",
@@ -1493,7 +1493,7 @@
 "A": "Correct. LD50 is a population, all-or-none measure.",
 "B": "A graded curve describes one tissue or subject.",
 "C": "Intensity in one subject is a graded measure.",
-"D": "Emax comes from a graded curve."
+"D": "Emax is read from a graded curve, the plateau of response in one subject or tissue."
 },
 "questionBankCategory": "GENERATED",
 "origin": "GENERATED",
@@ -1510,19 +1510,19 @@
 "questionType": "MCQ",
 "stem": "A graded dose–response curve describes:",
 "choices": {
-"A": "The percentage of a population that responds at each dose",
-"B": "How the size of the response in one subject or tissue changes with dose",
-"C": "The variation in sensitivity across a population",
+"A": "Percent of a population responding",
+"B": "Response size versus dose in one tissue",
+"C": "Spread of sensitivity across a population",
 "D": "The dose that kills half the animals"
 },
 "correctAnswer": "B",
-"correctAnswerText": "How the size of the response in one subject or tissue changes with dose",
+"correctAnswerText": "Response size versus dose in one tissue",
 "rationale": "Graded curves relate dose to the magnitude of effect in a single system, giving Emax and EC50.",
 "choiceRationales": {
-"A": "That describes a quantal curve.",
-"B": "Correct. Graded curves measure how big the response is.",
-"C": "Population variation is shown by a quantal curve.",
-"D": "LD50 comes from a quantal curve."
+"A": "The percentage of a population that responds at each dose is what a quantal curve plots.",
+"B": "Correct. A graded curve plots how big the response is in one subject or tissue as dose rises.",
+"C": "Variation in sensitivity between individuals is shown by the spread of a quantal curve.",
+"D": "LD50 is a median dose read from a quantal, all-or-none curve."
 },
 "questionBankCategory": "GENERATED",
 "origin": "GENERATED",
@@ -1549,9 +1549,9 @@
 "rationale": "Potency (the dose needed for a given effect: EC50 in a graded curve, ED50 in a quantal one) can be read from either curve.",
 "choiceRationales": {
 "A": "Correct. Both curves show the dose needed for a set effect.",
-"B": "LD50 is a quantal measure.",
+"B": "LD50 is a quantal measure; graded curves show response size, not deaths in a population.",
 "C": "TI needs quantal data for both effect and toxicity.",
-"D": "Emax needs a graded curve."
+"D": "Maximal efficacy needs a graded curve, because a quantal curve always tops out at 100% of subjects."
 },
 "questionBankCategory": "GENERATED",
 "origin": "GENERATED",
@@ -1579,8 +1579,8 @@
 "correctAnswerText": "X is more potent; Y is more efficacious",
 "rationale": "Potency reflects the EC50 (lower = more potent). Efficacy is the maximal effect. X works at lower concentrations but cannot reach Y's maximum.",
 "choiceRationales": {
-"A": "Their Emax values differ.",
-"B": "X's Emax is only 60%.",
+"A": "Their maximal effects are 60% and 100%, so they are not equally efficacious.",
+"B": "X's Emax is only 60%, below Y's 100%, so X cannot be the more efficacious drug.",
 "C": "Correct. X has the lower EC50; Y has the higher Emax.",
 "D": "Y needs a hundredfold higher concentration."
 },
@@ -1599,19 +1599,19 @@
 "questionType": "MCQ",
 "stem": "For clinical decisions, which property of a drug usually matters more?",
 "choices": {
-"A": "Efficacy, the maximum effect it can produce",
-"B": "Potency, as long as the dose is practical",
+"A": "Efficacy, the maximum effect",
+"B": "Potency, when the dose is practical",
 "C": "The molecular weight",
-"D": "The EC50 alone"
+"D": "The EC50 value on its own"
 },
 "correctAnswer": "A",
-"correctAnswerText": "Efficacy, the maximum effect it can produce",
+"correctAnswerText": "Efficacy, the maximum effect",
 "rationale": "A more potent drug just needs a smaller dose. Efficacy decides whether a drug can produce the size of effect the patient needs, for example a loop vs a thiazide diuretic.",
 "choiceRationales": {
-"A": "Correct. Efficacy sets how much effect is achievable.",
-"B": "Potency matters only if the dose becomes impractical.",
-"C": "Molecular weight is not a pharmacodynamic property.",
-"D": "EC50 is potency, not the maximal effect."
+"A": "Correct. Efficacy sets how much effect a drug can achieve, which usually decides clinical choice.",
+"B": "Potency matters only when the dose needed becomes impractically large.",
+"C": "Molecular weight is a chemical property and does not describe drug effect.",
+"D": "The EC50 is a measure of potency, not of the maximal effect achievable."
 },
 "questionBankCategory": "GENERATED",
 "origin": "GENERATED",
@@ -1666,10 +1666,10 @@
 "correctAnswerText": "Drug B (TI = 4)",
 "rationale": "TI = TD50 ÷ ED50. Drug A = 3, Drug B = 4, so B has the wider margin.",
 "choiceRationales": {
-"A": "A's TI of 3 is smaller.",
+"A": "A's TI is 300 ÷ 100 = 3, smaller than B's 4, so A has the narrower margin.",
 "B": "Correct. 800 ÷ 200 = 4 is larger than 300 ÷ 100 = 3.",
-"C": "These data are enough to calculate TI.",
-"D": "The TIs differ."
+"C": "TD50 and ED50 are all that is needed to calculate the TI.",
+"D": "The TIs are 3 and 4, so the two drugs are not equally safe."
 },
 "questionBankCategory": "GENERATED",
 "origin": "GENERATED",
@@ -1714,18 +1714,18 @@
 "stem": "Why is the therapeutic window more useful in practice than the therapeutic index?",
 "choices": {
 "A": "It is always larger than the TI",
-"B": "It is derived only from animal LD50 data",
-"C": "It ignores toxicity",
-"D": "It is the range between the lowest effective and the lowest toxic concentrations in patients"
+"B": "It comes only from animal LD50 data",
+"C": "It leaves toxicity out entirely",
+"D": "It is a range measured in patients"
 },
 "correctAnswer": "D",
-"correctAnswerText": "It is the range between the lowest effective and the lowest toxic concentrations in patients",
+"correctAnswerText": "It is a range measured in patients",
 "rationale": "The therapeutic window uses clinical concentration ranges that give benefit without unacceptable toxicity, so it guides dosing and level monitoring.",
 "choiceRationales": {
-"A": "The two are different measures and are not compared that way.",
-"B": "TI, not the window, is based on median doses, often from animals.",
-"C": "The window is defined by toxicity as well as effect.",
-"D": "Correct. It is a clinical range for dosing."
+"A": "The two are different kinds of measure, a ratio and a range, so one is not always larger.",
+"B": "The TI, not the window, is built from median doses that often come from animal studies.",
+"C": "The window is bounded by toxicity at its upper end, so toxicity is part of it.",
+"D": "Correct. The window spans the lowest effective to the lowest toxic concentration in patients, which guides dosing."
 },
 "questionBankCategory": "GENERATED",
 "origin": "GENERATED",
@@ -1800,19 +1800,19 @@
 "questionType": "MCQ",
 "stem": "An irreversible antagonist is added in small amounts to a tissue with many spare receptors. What happens to the full agonist's curve at first?",
 "choices": {
-"A": "It shifts left",
-"B": "Emax falls at once",
-"C": "Nothing changes at any dose",
-"D": "It shifts right with no fall in Emax"
+"A": "A shift of the curve to the left",
+"B": "An immediate fall in Emax",
+"C": "No change at any agonist dose",
+"D": "A right shift with Emax kept"
 },
 "correctAnswer": "D",
-"correctAnswerText": "It shifts right with no fall in Emax",
+"correctAnswerText": "A right shift with Emax kept",
 "rationale": "While spare receptors remain, the agonist can still reach its maximal response at higher concentrations, so the curve moves right. Emax falls only after the spares are used up.",
 "choiceRationales": {
-"A": "Fewer receptors never make the agonist more potent.",
-"B": "Emax falls only once the spares are exhausted.",
-"C": "Losing receptors does change the curve.",
-"D": "Correct. Spare receptors keep Emax at first."
+"A": "Losing receptors can only lower apparent potency; it never shifts the curve left.",
+"B": "Emax falls only once the irreversible antagonist has used up the spare receptors.",
+"C": "Some receptors are lost, so more agonist is needed and the curve does change.",
+"D": "Correct. Spare receptors let a full agonist still reach Emax at higher doses, so the curve first shifts right."
 },
 "questionBankCategory": "GENERATED",
 "origin": "GENERATED",
@@ -1831,19 +1831,19 @@
 "questionType": "MCQ",
 "stem": "When a partial agonist is added to a high concentration of a full agonist, the response:",
 "choices": {
-"A": "Rises to the sum of the two effects",
-"B": "Increases above the full agonist's maximum",
-"C": "Is unchanged",
-"D": "Decreases toward the partial agonist's own maximum"
+"A": "Rises to the sum of both effects",
+"B": "Rises above the full agonist's maximum",
+"C": "Stays exactly the same",
+"D": "Falls to the partial agonist's maximum"
 },
 "correctAnswer": "D",
-"correctAnswerText": "Decreases toward the partial agonist's own maximum",
+"correctAnswerText": "Falls to the partial agonist's maximum",
 "rationale": "The partial agonist competes for the same receptors but activates them less well, so in the presence of a full agonist it acts like an antagonist.",
 "choiceRationales": {
-"A": "Effects at one receptor do not simply add.",
-"B": "A partial agonist cannot exceed the full agonist's effect.",
-"C": "Competition for the receptor changes the response.",
-"D": "Correct. It displaces the full agonist and lowers the response."
+"A": "Two agonists at one receptor population compete; their effects do not simply add.",
+"B": "A partial agonist has lower efficacy, so it cannot push the response above the full agonist's maximum.",
+"C": "The two drugs compete for the same receptor, so the response must change.",
+"D": "Correct. The partial agonist displaces the full agonist and pulls the response down toward its own lower maximum."
 },
 "questionBankCategory": "GENERATED",
 "origin": "GENERATED",
@@ -1870,9 +1870,9 @@
 "rationale": "Buprenorphine binds mu receptors tightly but activates them only partly, which gives a ceiling to respiratory depression and can precipitate withdrawal in people on full agonists.",
 "choiceRationales": {
 "A": "Correct. Buprenorphine is a mu partial agonist.",
-"B": "Fentanyl is a full mu agonist.",
+"B": "Fentanyl is a potent full mu agonist, not a partial one.",
 "C": "Naloxone is a competitive antagonist.",
-"D": "Morphine is a full mu agonist."
+"D": "Morphine is a full mu agonist that can produce the maximal opioid effect."
 },
 "questionBankCategory": "GENERATED",
 "origin": "GENERATED",
@@ -1919,18 +1919,18 @@
 "stem": "In the two-state receptor model, an inverse agonist:",
 "choices": {
 "A": "Binds both states equally",
-"B": "Destroys the receptor",
-"C": "Prefers the active state",
-"D": "Prefers the inactive state and lowers constitutive activity"
+"B": "Destroys the receptor protein",
+"C": "Prefers the active receptor state",
+"D": "Prefers the inactive receptor state"
 },
 "correctAnswer": "D",
-"correctAnswerText": "Prefers the inactive state and lowers constitutive activity",
+"correctAnswerText": "Prefers the inactive receptor state",
 "rationale": "An inverse agonist binds the inactive (Ri) state more strongly, shifting the equilibrium away from Ra and reducing activity below the baseline seen with no drug.",
 "choiceRationales": {
-"A": "A neutral antagonist binds both states equally.",
-"B": "Inverse agonists bind reversibly.",
-"C": "Agonists prefer the active state.",
-"D": "Correct. It reduces activity below baseline."
+"A": "Equal affinity for both states describes a neutral antagonist, which leaves baseline activity unchanged.",
+"B": "Inverse agonists bind reversibly; they do not destroy or inactivate the receptor protein.",
+"C": "Preferring the active state is what defines an agonist.",
+"D": "Correct. By favoring the inactive state, an inverse agonist lowers constitutive activity below baseline."
 },
 "questionBankCategory": "GENERATED",
 "origin": "GENERATED",
@@ -1983,7 +1983,7 @@
 "correctAnswerText": "No effect",
 "rationale": "A neutral antagonist binds without favouring either state, so it does nothing on its own. It acts only by blocking agonists or inverse agonists.",
 "choiceRationales": {
-"A": "Only an agonist gives a response.",
+"A": "Only an agonist, which activates the receptor, can produce a maximal response.",
 "B": "Correct. It has no intrinsic activity.",
 "C": "Lowering activity below baseline is what an inverse agonist does.",
 "D": "A partial response needs a partial agonist."
@@ -2005,19 +2005,19 @@
 "questionType": "MCQ",
 "stem": "A competitive reversible antagonist shifts the agonist dose–response curve:",
 "choices": {
-"A": "To the right, with the same maximum",
-"B": "Upward",
+"A": "Right, with the same maximum",
+"B": "Upward above the control maximum",
 "C": "Down, with a lower maximum",
-"D": "To the left"
+"D": "To the left of the control"
 },
 "correctAnswer": "A",
-"correctAnswerText": "To the right, with the same maximum",
+"correctAnswerText": "Right, with the same maximum",
 "rationale": "Raising the agonist concentration can outcompete a reversible antagonist, so the same Emax is reached at higher doses (a parallel shift to the right).",
 "choiceRationales": {
-"A": "Correct. Potency falls but efficacy is preserved.",
-"B": "Antagonists do not raise the maximal response.",
-"C": "A lower maximum suggests an irreversible or noncompetitive antagonist.",
-"D": "A left shift means increased potency."
+"A": "Correct. More agonist can outcompete the antagonist, so potency falls while the maximum is kept.",
+"B": "Antagonists cannot raise the maximal response above what the agonist alone achieves.",
+"C": "A lower maximum suggests an irreversible or noncompetitive antagonist that more agonist cannot overcome.",
+"D": "A left shift means increased potency, which an antagonist does not produce."
 },
 "questionBankCategory": "GENERATED",
 "origin": "GENERATED",
@@ -2280,9 +2280,9 @@
 "rationale": "Kd is the equilibrium dissociation constant. A lower Kd means higher affinity.",
 "choiceRationales": {
 "A": "Correct. Kd is the concentration for half-maximal binding.",
-"B": "That is LD50.",
-"C": "That is Bmax.",
-"D": "That is EC50."
+"B": "The dose that kills half the animals is LD50, a quantal toxicity measure.",
+"C": "The maximal number of binding sites is Bmax, read from the plateau of a binding curve.",
+"D": "The concentration for 50% of maximal effect is EC50, a measure from a response curve."
 },
 "questionBankCategory": "GENERATED",
 "origin": "GENERATED",
@@ -2307,9 +2307,9 @@
 "correctAnswerText": "An increase in 1 will decrease 2",
 "rationale": "Kd and affinity are inversely related; a high-affinity drug occupies half the receptors at a lower concentration.",
 "choiceRationales": {
-"A": "Kd is a direct measure of affinity.",
+"A": "Kd is a direct, inverse measure of affinity, so it must change when affinity changes.",
 "B": "Correct. Kd falls as affinity rises.",
-"C": "Higher affinity means a lower Kd."
+"C": "Higher affinity means a lower Kd, because less drug is needed to occupy half the receptors."
 },
 "questionBankCategory": "GENERATED",
 "origin": "GENERATED",
@@ -2357,19 +2357,19 @@
 "questionType": "MCQ",
 "stem": "Long-term use of a beta-blocker can lead to:",
 "choices": {
-"A": "Up-regulation of beta receptors and rebound on abrupt withdrawal",
-"B": "Down-regulation of beta receptors",
+"A": "Receptor up-regulation and rebound",
+"B": "Receptor down-regulation",
 "C": "No change in receptor number",
 "D": "Loss of all beta receptors"
 },
 "correctAnswer": "A",
-"correctAnswerText": "Up-regulation of beta receptors and rebound on abrupt withdrawal",
+"correctAnswerText": "Receptor up-regulation and rebound",
 "rationale": "Chronic blockade increases receptor number. Stopping suddenly exposes the extra receptors to catecholamines, causing tachycardia, hypertension or angina.",
 "choiceRationales": {
-"A": "Correct. Antagonists tend to up-regulate receptors.",
-"B": "Down-regulation follows chronic agonist exposure.",
-"C": "Chronic blockade does change receptor number.",
-"D": "Receptors are not lost with blockers."
+"A": "Correct. Chronic blockade up-regulates beta receptors, so stopping suddenly can cause rebound tachycardia and angina.",
+"B": "Down-regulation follows chronic agonist exposure, not chronic blockade.",
+"C": "Chronic blockade does change receptor number; the cell adds receptors to compensate.",
+"D": "Blockers occupy receptors reversibly; they do not remove them."
 },
 "questionBankCategory": "GENERATED",
 "origin": "GENERATED",
@@ -2398,7 +2398,7 @@
 "rationale": "Variation in response at the same concentration reflects pharmacodynamic differences, such as receptor number, receptor variants or downstream signalling.",
 "choiceRationales": {
 "A": "Correct. Receptor differences change sensitivity.",
-"B": "Price has no effect on response.",
+"B": "The price paid for a brand does not change how receptors respond to the drug.",
 "C": "The drug's molecular weight is the same for every patient.",
 "D": "Tablet colour has no pharmacologic effect."
 },
@@ -2458,7 +2458,7 @@
 "rationale": "Phenylephrine is an alpha-1 agonist used for vasoconstriction and mydriasis.",
 "choiceRationales": {
 "A": "Clonidine acts on central alpha-2 receptors.",
-"B": "Dobutamine acts mainly on beta-1.",
+"B": "Dobutamine acts mainly on beta-1 receptors in the heart.",
 "C": "Correct. Phenylephrine acts on alpha-1.",
 "D": "Isoproterenol acts on beta-1 and beta-2."
 },
@@ -2580,7 +2580,7 @@
 "A": "Levetiracetam has few CYP interactions.",
 "B": "Gabapentin is renally excreted with few interactions.",
 "C": "Correct. Carbamazepine is a strong inducer.",
-"D": "Valproate is an enzyme inhibitor."
+"D": "Valproate inhibits, rather than induces, drug-metabolizing enzymes."
 },
 "questionBankCategory": "GENERATED",
 "origin": "GENERATED",
@@ -2598,18 +2598,18 @@
 "stem": "Phenytoin and carbamazepine control seizures mainly by:",
 "choices": {
 "A": "Blocking T-type calcium channels",
-"B": "Prolonging inactivation of voltage-gated sodium channels",
-"C": "Binding SV2A synaptic vesicle protein",
-"D": "Enhancing GABA-A chloride channel opening"
+"B": "Slowing sodium channel recovery",
+"C": "Binding the SV2A vesicle protein",
+"D": "Enhancing GABA-A chloride opening"
 },
 "correctAnswer": "B",
-"correctAnswerText": "Prolonging inactivation of voltage-gated sodium channels",
+"correctAnswerText": "Slowing sodium channel recovery",
 "rationale": "Both stabilise the inactive state of sodium channels and limit repetitive firing.",
 "choiceRationales": {
-"A": "T-type calcium blockade is ethosuximide's mechanism.",
-"B": "Correct. They are sodium channel blockers.",
-"C": "SV2A binding is levetiracetam's mechanism.",
-"D": "That is how benzodiazepines and barbiturates act."
+"A": "Blocking thalamic T-type calcium channels is ethosuximide's mechanism for absence seizures.",
+"B": "Correct. They prolong the inactivated state of voltage-gated sodium channels and limit rapid repetitive firing.",
+"C": "Binding the synaptic vesicle protein SV2A is levetiracetam's mechanism.",
+"D": "Enhancing GABA-A chloride flow is how benzodiazepines and barbiturates act."
 },
 "questionBankCategory": "GENERATED",
 "origin": "GENERATED",
@@ -2688,19 +2688,19 @@
 "questionType": "MCQ",
 "stem": "Why must pralidoxime be given early in organophosphate poisoning?",
 "choices": {
-"A": "It is absorbed slowly",
-"B": "The phosphorylated enzyme 'ages' and can no longer be reactivated",
-"C": "It is inactivated by atropine",
-"D": "It crosses the blood–brain barrier only early"
+"A": "It is absorbed too slowly",
+"B": "The inhibited enzyme ages",
+"C": "Atropine inactivates it later",
+"D": "It enters the brain only early on"
 },
 "correctAnswer": "B",
-"correctAnswerText": "The phosphorylated enzyme 'ages' and can no longer be reactivated",
+"correctAnswerText": "The inhibited enzyme ages",
 "rationale": "Over time the phosphorylated enzyme loses an alkyl group (aging), forming a very stable bond that oximes cannot break.",
 "choiceRationales": {
-"A": "Speed of absorption is not the reason.",
-"B": "Correct. Aging makes the inhibition permanent.",
-"C": "Atropine and pralidoxime are given together.",
-"D": "Pralidoxime crosses the blood–brain barrier poorly at any time."
+"A": "Speed of absorption is not the issue; the window closes because the enzyme itself changes.",
+"B": "Correct. Once the phosphorylated enzyme loses an alkyl group (\"ages\"), the bond becomes permanent and pralidoxime cannot reactivate it.",
+"C": "Atropine and pralidoxime are given together and do not inactivate each other.",
+"D": "Pralidoxime is quaternary and crosses the blood–brain barrier poorly at any time."
 },
 "questionBankCategory": "GENERATED",
 "origin": "GENERATED",
@@ -2748,19 +2748,19 @@
 "questionType": "MCQ",
 "stem": "Mushroom poisoning that begins 6–12 hours after ingestion, with later liver failure, is usually due to:",
 "choices": {
-"A": "Muscarine from Inocybe",
-"B": "Ibotenic acid",
-"C": "Amatoxins from Amanita phalloides",
-"D": "Psilocybin"
+"A": "Muscarine (Inocybe)",
+"B": "Ibotenic acid (A. muscaria)",
+"C": "Amatoxins (Amanita)",
+"D": "Psilocybin (Psilocybe)"
 },
 "correctAnswer": "C",
-"correctAnswerText": "Amatoxins from Amanita phalloides",
+"correctAnswerText": "Amatoxins (Amanita)",
 "rationale": "Delayed-onset poisoning points to amatoxins, which inhibit RNA polymerase and cause liver and kidney failure. Atropine does not help.",
 "choiceRationales": {
-"A": "Muscarine causes rapid cholinergic signs.",
-"B": "Ibotenic acid causes rapid antimuscarinic-like signs.",
-"C": "Correct. Amatoxins cause delayed hepatotoxicity.",
-"D": "Psilocybin causes hallucinations."
+"A": "Muscarine causes cholinergic signs within 30 minutes to 2 hours, not a delayed liver injury.",
+"B": "Ibotenic acid and muscimol act within hours on the brain, without later liver failure.",
+"C": "Correct. Amatoxins inhibit RNA polymerase II, so symptoms start late and liver failure follows days later.",
+"D": "Psilocybin causes hallucinations within an hour and does not damage the liver."
 },
 "questionBankCategory": "GENERATED",
 "origin": "GENERATED",
@@ -2817,7 +2817,7 @@
 "correctAnswerText": "Angle-closure glaucoma",
 "rationale": "Mydriasis can block aqueous outflow and trigger acute angle closure. Older men with prostatic enlargement are also at risk of urinary retention.",
 "choiceRationales": {
-"A": "Atropine is a key antidote there.",
+"A": "Atropine is the key antidote for muscarinic excess in organophosphate poisoning.",
 "B": "Atropine is used for symptomatic bradycardia.",
 "C": "Reducing secretions is a standard use.",
 "D": "Correct. Pupil dilation can precipitate angle closure."
@@ -2875,7 +2875,7 @@
 "correctAnswerText": "Scopolamine",
 "rationale": "Scopolamine crosses the blood–brain barrier and acts on vestibular pathways; a patch behind the ear lasts about 3 days.",
 "choiceRationales": {
-"A": "Tiotropium is inhaled for COPD.",
+"A": "Tiotropium is an inhaled long-acting antimuscarinic for COPD, not motion sickness.",
 "B": "Glycopyrrolate is quaternary and barely enters the brain.",
 "C": "Correct. Scopolamine patches prevent motion sickness.",
 "D": "Oxybutynin is for overactive bladder."
@@ -2895,19 +2895,19 @@
 "questionType": "MCQ",
 "stem": "Why is ipratropium preferred over atropine for bronchospasm in COPD?",
 "choices": {
-"A": "It crosses into the brain",
+"A": "It acts mainly on the brain",
 "B": "It is a beta-2 agonist",
-"C": "It is longer acting than tiotropium",
-"D": "It is a quaternary amine with little systemic absorption when inhaled"
+"C": "It lasts longer than tiotropium",
+"D": "It is poorly absorbed when inhaled"
 },
 "correctAnswer": "D",
-"correctAnswerText": "It is a quaternary amine with little systemic absorption when inhaled",
+"correctAnswerText": "It is poorly absorbed when inhaled",
 "rationale": "Ipratropium is charged, so inhaled doses act in the airway with few systemic antimuscarinic effects.",
 "choiceRationales": {
-"A": "Being quaternary, it does not enter the brain.",
-"B": "It is an antimuscarinic, not a beta agonist.",
-"C": "Tiotropium lasts longer, allowing once-daily use.",
-"D": "Correct. Its charge limits absorption and side effects."
+"A": "Being quaternary, ipratropium does not enter the brain.",
+"B": "Ipratropium is an antimuscarinic, not a beta-2 agonist like salbutamol.",
+"C": "Tiotropium is the longer-acting drug, which is why it is given once daily.",
+"D": "Correct. As a charged quaternary amine, inhaled ipratropium stays in the airways with few systemic antimuscarinic effects."
 },
 "questionBankCategory": "GENERATED",
 "origin": "GENERATED",
@@ -2967,7 +2967,7 @@
 "A": "It acts directly, not through cholinesterase inhibition.",
 "B": "Alpha-1 blockade describes tamsulosin.",
 "C": "Correct. It is a muscarinic agonist.",
-"D": "It does not block receptors."
+"D": "Bethanechol activates muscarinic receptors; it does not block nicotinic ones."
 },
 "questionBankCategory": "GENERATED",
 "origin": "GENERATED",
@@ -2984,19 +2984,19 @@
 "questionType": "MCQ",
 "stem": "Pilocarpine lowers intraocular pressure by:",
 "choices": {
-"A": "Blocking beta receptors on the ciliary body",
-"B": "Contracting the ciliary muscle to open the trabecular meshwork",
+"A": "Blocking ciliary beta receptors",
+"B": "Opening the trabecular meshwork",
 "C": "Dilating the pupil",
-"D": "Reducing aqueous humor production"
+"D": "Lowering aqueous humor production"
 },
 "correctAnswer": "B",
-"correctAnswerText": "Contracting the ciliary muscle to open the trabecular meshwork",
+"correctAnswerText": "Opening the trabecular meshwork",
 "rationale": "Ciliary muscle contraction pulls on the trabecular meshwork and improves aqueous outflow; it also causes miosis.",
 "choiceRationales": {
-"A": "That describes timolol.",
-"B": "Correct. It improves outflow.",
-"C": "Pilocarpine constricts the pupil.",
-"D": "Reduced production describes timolol or acetazolamide."
+"A": "Blocking ciliary beta receptors is timolol's mechanism.",
+"B": "Correct. Ciliary muscle contraction pulls on the scleral spur and opens the trabecular meshwork, improving outflow.",
+"C": "Pilocarpine constricts the pupil (miosis); dilation would worsen angle-closure glaucoma.",
+"D": "Lowering production is how timolol and acetazolamide work, not pilocarpine."
 },
 "questionBankCategory": "GENERATED",
 "origin": "GENERATED",
@@ -3082,10 +3082,10 @@
 "correctAnswerText": "Physostigmine",
 "rationale": "Physostigmine is a tertiary amine. The others are quaternary and stay out of the brain.",
 "choiceRationales": {
-"A": "Edrophonium is quaternary.",
+"A": "Edrophonium is quaternary and very short acting, used only for diagnosis.",
 "B": "Correct. Physostigmine enters the CNS.",
-"C": "Neostigmine is quaternary.",
-"D": "Pyridostigmine is quaternary."
+"C": "Neostigmine is a quaternary amine, so it cannot cross into the brain.",
+"D": "Pyridostigmine is quaternary and acts only peripherally, as in myasthenia."
 },
 "questionBankCategory": "GENERATED",
 "origin": "GENERATED",
@@ -3102,19 +3102,19 @@
 "questionType": "MCQ",
 "stem": "Neostigmine is given at the end of surgery to:",
 "choices": {
-"A": "Reverse a nondepolarizing neuromuscular block",
-"B": "Reverse succinylcholine block in phase I",
+"A": "Reverse a nondepolarizing block",
+"B": "Reverse a phase I succinylcholine block",
 "C": "Treat malignant hyperthermia",
-"D": "Induce anesthesia"
+"D": "Induce general anesthesia"
 },
 "correctAnswer": "A",
-"correctAnswerText": "Reverse a nondepolarizing neuromuscular block",
+"correctAnswerText": "Reverse a nondepolarizing block",
 "rationale": "Raising ACh at the junction outcompetes nondepolarizing blockers such as rocuronium. Glycopyrrolate is given with it to block muscarinic effects.",
 "choiceRationales": {
-"A": "Correct. It reverses competitive blockers.",
-"B": "It would deepen a phase I depolarizing block.",
-"C": "Dantrolene treats malignant hyperthermia.",
-"D": "Neostigmine is not an anesthetic."
+"A": "Correct. More acetylcholine at the end plate outcompetes competitive blockers such as rocuronium.",
+"B": "In phase I, extra acetylcholine adds to the depolarization and deepens the succinylcholine block.",
+"C": "Malignant hyperthermia is treated with dantrolene, which blocks ryanodine receptors.",
+"D": "Neostigmine has no anesthetic action."
 },
 "questionBankCategory": "GENERATED",
 "origin": "GENERATED",
@@ -3142,7 +3142,7 @@
 "correctAnswerText": "Timolol",
 "rationale": "Timolol lowers aqueous secretion without changing pupil size. It can be absorbed and cause bradycardia or bronchospasm.",
 "choiceRationales": {
-"A": "Pilocarpine increases outflow.",
+"A": "Pilocarpine lowers pressure by increasing trabecular outflow, not by blocking beta receptors.",
 "B": "Atropine is contraindicated in angle-closure glaucoma.",
 "C": "Latanoprost increases uveoscleral outflow.",
 "D": "Correct. Timolol reduces aqueous production."
@@ -3222,19 +3222,19 @@
 "questionType": "MCQ",
 "stem": "Why can succinylcholine cause hyperkalemia in burn or crush injury patients?",
 "choices": {
-"A": "It blocks potassium excretion in the kidney",
-"B": "It causes renal failure",
-"C": "Extra extrajunctional acetylcholine receptors release potassium when depolarized",
+"A": "It blocks renal potassium excretion",
+"B": "It causes acute renal failure",
+"C": "Extra junctional receptors leak K+",
 "D": "It inhibits the Na/K ATPase"
 },
 "correctAnswer": "C",
-"correctAnswerText": "Extra extrajunctional acetylcholine receptors release potassium when depolarized",
+"correctAnswerText": "Extra junctional receptors leak K+",
 "rationale": "After burns, denervation or trauma, receptors spread over the muscle membrane. Succinylcholine depolarizes them all, releasing enough potassium to cause arrhythmia.",
 "choiceRationales": {
-"A": "Its effect is in muscle, not the kidney.",
-"B": "Renal failure is not the mechanism.",
-"C": "Correct. Receptor upregulation drives the potassium release.",
-"D": "It does not inhibit the Na/K pump."
+"A": "Succinylcholine acts at the muscle membrane, not on renal potassium handling.",
+"B": "The hyperkalemia comes from muscle within minutes, not from kidney failure.",
+"C": "Correct. Denervation and burns spread acetylcholine receptors over the muscle membrane, so depolarization releases a large potassium load.",
+"D": "It does not inhibit the Na/K ATPase; that is digoxin."
 },
 "questionBankCategory": "GENERATED",
 "origin": "GENERATED",
@@ -3256,16 +3256,16 @@
 "A": "Blocking nicotinic receptors",
 "B": "Depleting stored acetylcholine",
 "C": "Inhibiting acetylcholinesterase",
-"D": "Cleaving SNARE proteins and blocking acetylcholine release"
+"D": "Blocking acetylcholine release"
 },
 "correctAnswer": "D",
-"correctAnswerText": "Cleaving SNARE proteins and blocking acetylcholine release",
+"correctAnswerText": "Blocking acetylcholine release",
 "rationale": "The toxin's light chain cleaves SNARE proteins such as SNAP-25 that vesicles need to fuse with the membrane, so ACh is not released.",
 "choiceRationales": {
-"A": "It acts before the receptor, on release.",
-"B": "It blocks release, it does not deplete stores like vesamicol.",
-"C": "Cholinesterase inhibitors cause excess ACh.",
-"D": "Correct. It blocks vesicle fusion."
+"A": "It acts before the receptor, on release; nicotinic blockade is how curare-type drugs work.",
+"B": "It prevents release rather than emptying vesicle stores, as vesamicol does.",
+"C": "Cholinesterase inhibitors increase acetylcholine and cause cholinergic excess, the opposite effect.",
+"D": "Correct. It cleaves SNARE proteins so vesicles cannot fuse and release acetylcholine."
 },
 "questionBankCategory": "GENERATED",
 "origin": "GENERATED",
@@ -3293,7 +3293,7 @@
 "choiceRationales": {
 "A": "It is used for overactive bladder, not retention.",
 "B": "It has no role in organophosphate poisoning.",
-"C": "It would worsen myasthenia.",
+"C": "Blocking acetylcholine release would worsen the weakness of myasthenia gravis.",
 "D": "Correct. It relaxes overactive muscles."
 },
 "questionBankCategory": "GENERATED",
@@ -3342,19 +3342,19 @@
 "questionType": "MCQ",
 "stem": "Phenoxybenzamine causes reflex tachycardia partly because it also blocks:",
 "choices": {
-"A": "Beta-1 receptors",
-"B": "Muscarinic receptors on the heart",
-"C": "Nicotinic receptors",
-"D": "Presynaptic alpha-2 receptors, increasing norepinephrine release"
+"A": "Cardiac beta-1 receptors",
+"B": "Cardiac M2 muscarinic receptors",
+"C": "Ganglionic nicotinic receptors",
+"D": "Presynaptic alpha-2 receptors"
 },
 "correctAnswer": "D",
-"correctAnswerText": "Presynaptic alpha-2 receptors, increasing norepinephrine release",
+"correctAnswerText": "Presynaptic alpha-2 receptors",
 "rationale": "Non-selective alpha blockers remove the alpha-2 brake on transmitter release. With baroreflex activation, more norepinephrine reaches cardiac beta-1 receptors.",
 "choiceRationales": {
-"A": "It does not block beta receptors.",
+"A": "Phenoxybenzamine does not block beta receptors; if it did, heart rate would fall.",
 "B": "It does not block cardiac muscarinic receptors.",
-"C": "It does not block nicotinic receptors.",
-"D": "Correct. Alpha-2 blockade raises norepinephrine release."
+"C": "It does not block ganglionic nicotinic receptors.",
+"D": "Correct. Blocking presynaptic alpha-2 removes feedback inhibition, so more norepinephrine reaches cardiac beta-1 receptors."
 },
 "questionBankCategory": "GENERATED",
 "origin": "GENERATED",
@@ -3383,7 +3383,7 @@
 "rationale": "Epinephrine reverses vasodilation (alpha-1), bronchospasm (beta-2) and supports the heart (beta-1). Antihistamines and steroids are adjuncts.",
 "choiceRationales": {
 "A": "Antihistamines do not reverse shock or bronchospasm fast enough.",
-"B": "Steroids act over hours.",
+"B": "Steroids act over hours and only help prevent a late recurrence.",
 "C": "Salbutamol does not treat hypotension.",
 "D": "Correct. Epinephrine is life-saving and given first."
 },
@@ -3443,9 +3443,9 @@
 "rationale": "Alpha-1 vasoconstriction raises pressure, the baroreceptor reflex increases vagal tone and the heart slows.",
 "choiceRationales": {
 "A": "Correct. The baroreflex slows the heart.",
-"B": "Tachycardia follows vasodilators.",
+"B": "Reflex tachycardia follows vasodilators that lower pressure, not a pressor like phenylephrine.",
 "C": "Phenylephrine has no beta-2 effect.",
-"D": "It does not cause hypoglycemia."
+"D": "Phenylephrine is a pure alpha-1 agonist and does not lower blood glucose."
 },
 "questionBankCategory": "GENERATED",
 "origin": "GENERATED",
@@ -3462,19 +3462,19 @@
 "questionType": "MCQ",
 "stem": "Using an oxymetazoline nasal spray for more than a few days can cause:",
 "choices": {
-"A": "Permanent anosmia",
-"B": "Mydriasis",
-"C": "Bradycardia",
-"D": "Rebound congestion (rhinitis medicamentosa)"
+"A": "Permanent loss of smell",
+"B": "Pupil dilation",
+"C": "Marked bradycardia",
+"D": "Rebound nasal congestion"
 },
 "correctAnswer": "D",
-"correctAnswerText": "Rebound congestion (rhinitis medicamentosa)",
+"correctAnswerText": "Rebound nasal congestion",
 "rationale": "When the vasoconstrictor wears off, the mucosa swells again, leading to more spray use.",
 "choiceRationales": {
-"A": "Anosmia is not a typical effect.",
-"B": "Mydriasis is not a nasal spray effect.",
-"C": "Systemic effects are uncommon with short use.",
-"D": "Correct. Rebound congestion follows prolonged use."
+"A": "Anosmia is not a recognized effect of decongestant sprays.",
+"B": "Mydriasis comes from eye drops, not from a nasal spray.",
+"C": "Systemic effects such as bradycardia are uncommon with ordinary nasal use.",
+"D": "Correct. Prolonged vasoconstriction causes rebound vasodilation and congestion, rhinitis medicamentosa."
 },
 "questionBankCategory": "GENERATED",
 "origin": "GENERATED",
@@ -3493,19 +3493,19 @@
 "questionType": "MCQ",
 "stem": "Why is the first dose of prazosin given at bedtime?",
 "choices": {
-"A": "To avoid first-dose orthostatic hypotension",
-"B": "To avoid hypoglycemia",
-"C": "To reduce nocturia",
-"D": "Because it is sedating"
+"A": "To avoid first-dose fainting",
+"B": "To avoid low blood sugar",
+"C": "To reduce night-time urination",
+"D": "Because it is very sedating"
 },
 "correctAnswer": "A",
-"correctAnswerText": "To avoid first-dose orthostatic hypotension",
+"correctAnswerText": "To avoid first-dose fainting",
 "rationale": "Alpha-1 blockade can drop the pressure sharply on standing with the first dose, so it is taken lying down at night.",
 "choiceRationales": {
-"A": "Correct. This avoids fainting from orthostatic hypotension.",
-"B": "Prazosin does not cause hypoglycemia.",
-"C": "Nocturia is not the reason.",
-"D": "Sedation is not the main concern."
+"A": "Correct. The first dose can cause marked orthostatic hypotension and syncope, so it is taken lying down at night.",
+"B": "Prazosin has no effect on blood glucose.",
+"C": "Prazosin can improve urine flow in BPH, but nocturia is not why the first dose is timed.",
+"D": "Prazosin is not significantly sedating."
 },
 "questionBankCategory": "GENERATED",
 "origin": "GENERATED",
@@ -3564,7 +3564,7 @@
 "choiceRationales": {
 "A": "Bradycardia is an effect while taking it.",
 "B": "Withdrawal raises, not lowers, the pressure.",
-"C": "It does not cause hypoglycemia.",
+"C": "Clonidine has no glucose-lowering action, so its withdrawal does not cause hypoglycemia.",
 "D": "Correct. Rebound hypertension follows abrupt withdrawal."
 },
 "questionBankCategory": "GENERATED",
@@ -3622,10 +3622,10 @@
 "correctAnswerText": "Metoprolol",
 "rationale": "Metoprolol, atenolol and bisoprolol are beta-1 selective at usual doses, which lowers, but does not remove, the bronchospasm risk.",
 "choiceRationales": {
-"A": "Timolol is non-selective.",
-"B": "Nadolol is non-selective.",
+"A": "Timolol is non-selective and also used topically for glaucoma.",
+"B": "Nadolol is a long-acting non-selective beta blocker.",
 "C": "Correct. Metoprolol is cardioselective.",
-"D": "Propranolol is non-selective."
+"D": "Propranolol blocks beta-1 and beta-2 equally, so it is non-selective."
 },
 "questionBankCategory": "GENERATED",
 "origin": "GENERATED",
@@ -3651,9 +3651,9 @@
 "correctAnswerText": "They mask the tachycardia and tremor of hypoglycemia",
 "rationale": "The adrenergic warning signs of hypoglycemia are blunted, and recovery from it can be slowed. Sweating is cholinergic and stays.",
 "choiceRationales": {
-"A": "Their glucose effects are modest.",
-"B": "They do not cause ketoacidosis.",
-"C": "They do not raise insulin secretion.",
+"A": "Beta blockers have only modest effects on glucose that are easily managed.",
+"B": "Beta blockers do not cause ketoacidosis, which comes from insulin deficiency.",
+"C": "Beta blockers tend to reduce, not raise, insulin secretion.",
 "D": "Correct. Warning signs are blunted."
 },
 "questionBankCategory": "GENERATED",
@@ -3681,9 +3681,9 @@
 "rationale": "Carvedilol and labetalol block alpha-1 as well as beta receptors, adding vasodilation.",
 "choiceRationales": {
 "A": "Esmolol is an ultra-short-acting beta-1 blocker.",
-"B": "Atenolol is beta-1 selective.",
+"B": "Atenolol is beta-1 selective and has no alpha-1 blocking action.",
 "C": "Correct. Carvedilol blocks alpha-1 too.",
-"D": "Metoprolol is beta-1 selective."
+"D": "Metoprolol is beta-1 selective with no alpha-1 blocking action."
 },
 "questionBankCategory": "GENERATED",
 "origin": "GENERATED",
@@ -3702,19 +3702,19 @@
 "questionType": "MCQ",
 "stem": "A patient using high-dose nebulized salbutamol develops tremor and low serum potassium. Why?",
 "choices": {
-"A": "Alpha-1 stimulation of the kidney",
-"B": "Beta-1 stimulation of the heart only",
-"C": "Muscarinic blockade",
-"D": "Beta-2 stimulation drives potassium into cells and acts on skeletal muscle"
+"A": "Alpha-1 effects on the kidney",
+"B": "Beta-1 effects on the heart alone",
+"C": "Muscarinic receptor blockade",
+"D": "Beta-2 effects on muscle and K+ uptake"
 },
 "correctAnswer": "D",
-"correctAnswerText": "Beta-2 stimulation drives potassium into cells and acts on skeletal muscle",
+"correctAnswerText": "Beta-2 effects on muscle and K+ uptake",
 "rationale": "Beta-2 receptors activate Na/K ATPase, shifting potassium into cells; beta-2 action on skeletal muscle causes tremor.",
 "choiceRationales": {
-"A": "Alpha-1 stimulation does not cause these.",
-"B": "Beta-1 effects cause tachycardia, not hypokalemia.",
-"C": "Salbutamol is not antimuscarinic.",
-"D": "Correct. Both are beta-2 effects."
+"A": "Alpha-1 stimulation does not shift potassium or cause tremor.",
+"B": "Beta-1 effects cause tachycardia, not hypokalemia or tremor.",
+"C": "Salbutamol is an adrenergic agonist with no antimuscarinic action.",
+"D": "Correct. Beta-2 stimulation activates Na/K ATPase, shifting potassium into cells, and causes skeletal muscle tremor."
 },
 "questionBankCategory": "GENERATED",
 "origin": "GENERATED",
@@ -3741,8 +3741,8 @@
 "rationale": "Salmeterol lasts about 12 hours. In asthma it is always combined with an inhaled corticosteroid because LABA alone raised the risk of severe attacks.",
 "choiceRationales": {
 "A": "Correct. Salmeterol is a LABA.",
-"B": "Ipratropium is an antimuscarinic.",
-"C": "Salbutamol is short-acting.",
+"B": "Ipratropium is an antimuscarinic bronchodilator, not a beta-2 agonist.",
+"C": "Salbutamol is a short-acting beta-2 agonist used for relief of attacks.",
 "D": "Montelukast is a leukotriene receptor antagonist."
 },
 "questionBankCategory": "GENERATED",
@@ -3762,19 +3762,19 @@
 "questionType": "MCQ",
 "stem": "At low doses (about 1–3 µg/kg/min), dopamine mainly stimulates:",
 "choices": {
-"A": "Beta-2 receptors",
-"B": "D1 receptors in renal and mesenteric vessels",
-"C": "Alpha-1 receptors",
-"D": "Beta-1 receptors"
+"A": "Bronchial beta-2 receptors",
+"B": "Renal and mesenteric D1 receptors",
+"C": "Vascular alpha-1 receptors",
+"D": "Cardiac beta-1 receptors"
 },
 "correctAnswer": "B",
-"correctAnswerText": "D1 receptors in renal and mesenteric vessels",
+"correctAnswerText": "Renal and mesenteric D1 receptors",
 "rationale": "Low doses act on D1 receptors, medium doses add beta-1 effects, and high doses add alpha-1 vasoconstriction.",
 "choiceRationales": {
-"A": "Dopamine has little beta-2 action.",
-"B": "Correct. Low doses act on D1.",
-"C": "Alpha-1 effects appear at high doses.",
-"D": "Beta-1 effects appear at medium doses."
+"A": "Dopamine has little beta-2 activity at any dose.",
+"B": "Correct. At low infusion rates dopamine acts mainly on D1 receptors, dilating renal and mesenteric vessels.",
+"C": "Alpha-1 vasoconstriction appears at high doses, above about 10 µg/kg/min.",
+"D": "Beta-1 effects on the heart appear at medium doses, about 3–10 µg/kg/min."
 },
 "questionBankCategory": "GENERATED",
 "origin": "GENERATED",
@@ -3861,7 +3861,7 @@
 "A": "Direct beta-1 effects are usually overridden by the reflex.",
 "B": "Norepinephrine has little beta-2 activity.",
 "C": "Correct. The baroreflex slows the heart.",
-"D": "It raises systolic pressure."
+"D": "Norepinephrine raises systolic and diastolic pressure through alpha-1 vasoconstriction."
 },
 "questionBankCategory": "GENERATED",
 "origin": "GENERATED",
@@ -3881,18 +3881,18 @@
 "stem": "Why is oral epinephrine ineffective?",
 "choices": {
 "A": "It is excreted unchanged in bile",
-"B": "It is a prodrug",
-"C": "It is rapidly broken down by COMT and MAO in the gut and liver",
+"B": "It is an inactive prodrug",
+"C": "Gut and liver COMT and MAO destroy it",
 "D": "It is too large to be absorbed"
 },
 "correctAnswer": "C",
-"correctAnswerText": "It is rapidly broken down by COMT and MAO in the gut and liver",
+"correctAnswerText": "Gut and liver COMT and MAO destroy it",
 "rationale": "Catecholamines with intact 3,4-hydroxyl groups are rapidly metabolized by COMT and MAO, so they are given by injection or inhalation.",
 "choiceRationales": {
-"A": "Biliary excretion is not the reason.",
-"B": "Epinephrine is active as given.",
-"C": "Correct. First-pass metabolism by COMT and MAO destroys it.",
-"D": "Size is not the problem."
+"A": "Biliary excretion plays no part; first-pass metabolism is the problem.",
+"B": "Epinephrine is active as given and needs no activation.",
+"C": "Correct. COMT and MAO in the gut wall and liver destroy nearly all of an oral dose before it reaches the circulation.",
+"D": "Epinephrine is a small molecule; size is not what limits its oral use."
 },
 "questionBankCategory": "GENERATED",
 "origin": "GENERATED",
@@ -3909,19 +3909,19 @@
 "questionType": "MCQ",
 "stem": "Removing the hydroxyl groups from the catechol ring (as in amphetamine) makes a drug:",
 "choices": {
-"A": "Orally active, longer-acting and more able to enter the brain",
-"B": "Rapidly destroyed by COMT",
-"C": "Unable to cross membranes",
+"A": "Oral, longer acting and central",
+"B": "Quickly destroyed by COMT",
+"C": "Unable to cross any membrane",
 "D": "A direct beta-2 agonist"
 },
 "correctAnswer": "A",
-"correctAnswerText": "Orally active, longer-acting and more able to enter the brain",
+"correctAnswerText": "Oral, longer acting and central",
 "rationale": "Without the catechol hydroxyls, COMT cannot inactivate the drug, lipid solubility rises and the drug enters the CNS.",
 "choiceRationales": {
-"A": "Correct. Non-catechols are oral, longer-acting and central.",
-"B": "COMT needs the catechol group.",
-"C": "Lipid solubility rises, not falls.",
-"D": "Amphetamine acts mainly by releasing catecholamines."
+"A": "Correct. Non-catechols resist COMT, so they work orally, last longer and enter the brain more easily.",
+"B": "COMT needs the catechol hydroxyl groups, so non-catechols escape it.",
+"C": "Removing the polar hydroxyls makes the drug more lipid soluble, so it crosses membranes better.",
+"D": "Amphetamine acts mainly by releasing stored catecholamines, not as a direct beta-2 agonist."
 },
 "questionBankCategory": "GENERATED",
 "origin": "GENERATED",
@@ -3949,9 +3949,9 @@
 "correctAnswerText": "Reuptake into the nerve terminal by NET",
 "rationale": "Uptake 1 (NET) is the main route. Cocaine and tricyclics block it and increase adrenergic effects.",
 "choiceRationales": {
-"A": "COMT has a smaller role.",
+"A": "COMT breaks down some norepinephrine, but reuptake removes far more from the synapse.",
 "B": "Acetylcholinesterase acts on acetylcholine.",
-"C": "Diffusion has a smaller role.",
+"C": "Some norepinephrine diffuses away, but reuptake by NET is the main way its action ends.",
 "D": "Correct. Reuptake is the main route."
 },
 "questionBankCategory": "GENERATED",
@@ -3978,7 +3978,7 @@
 "correctAnswerText": "M2",
 "rationale": "M2 receptors on the SA and AV nodes are Gi-coupled; they open potassium channels and lower cAMP.",
 "choiceRationales": {
-"A": "Nn receptors are in ganglia.",
+"A": "Nn receptors are on autonomic ganglion cells, not on the heart muscle.",
 "B": "Beta-1 receptors increase heart rate.",
 "C": "M3 receptors are on glands and smooth muscle.",
 "D": "Correct. Cardiac muscarinic receptors are M2."
@@ -4000,19 +4000,19 @@
 "questionType": "MCQ",
 "stem": "Why does domperidone cause fewer extrapyramidal effects than metoclopramide?",
 "choices": {
-"A": "It is a D2 agonist",
-"B": "It does not readily cross the blood–brain barrier",
+"A": "It is a D2 receptor agonist",
+"B": "It stays outside the brain",
 "C": "It is a 5-HT3 antagonist",
-"D": "It is given only IV"
+"D": "It is given only intravenously"
 },
 "correctAnswer": "B",
-"correctAnswerText": "It does not readily cross the blood–brain barrier",
+"correctAnswerText": "It stays outside the brain",
 "rationale": "Domperidone acts on peripheral D2 receptors and the chemoreceptor trigger zone, which lies outside the barrier, so it spares the striatum.",
 "choiceRationales": {
-"A": "It is a D2 antagonist.",
-"B": "Correct. It stays mostly outside the brain.",
+"A": "Domperidone is a D2 antagonist; an agonist would not work as an antiemetic this way.",
+"B": "Correct. Domperidone barely crosses the blood–brain barrier, so it spares the basal ganglia.",
 "C": "5-HT3 antagonism describes ondansetron.",
-"D": "It is given orally."
+"D": "Domperidone is taken orally; the route does not explain its milder neurologic effects."
 },
 "questionBankCategory": "GENERATED",
 "origin": "GENERATED",
@@ -4039,9 +4039,9 @@
 "rationale": "Prolonged striatal D2 blockade can cause tardive dyskinesia, which may be irreversible.",
 "choiceRationales": {
 "A": "Correct. Tardive dyskinesia is a key risk.",
-"B": "Bradycardia is not typical.",
-"C": "Hypoglycemia is not typical.",
-"D": "Hypokalemia is not typical."
+"B": "Bradycardia is not a typical effect; its main risks are neurologic.",
+"C": "Metoclopramide has no effect on blood glucose.",
+"D": "Metoclopramide does not cause potassium loss."
 },
 "questionBankCategory": "GENERATED",
 "origin": "GENERATED",
@@ -4069,10 +4069,10 @@
 "correctAnswerText": "Methylergonovine",
 "rationale": "Methylergonovine causes strong sustained uterine contraction. It is avoided in hypertension.",
 "choiceRationales": {
-"A": "Ergotamine is for migraine.",
+"A": "Ergotamine is used for migraine and is not the agent for uterine bleeding.",
 "B": "Bromocriptine is a dopamine agonist for hyperprolactinemia.",
 "C": "Correct. Methylergonovine treats postpartum hemorrhage.",
-"D": "Cabergoline is a dopamine agonist."
+"D": "Cabergoline is a dopamine agonist used to lower prolactin."
 },
 "questionBankCategory": "GENERATED",
 "origin": "GENERATED",
@@ -4099,9 +4099,9 @@
 "rationale": "Dopamine normally inhibits prolactin release. Bromocriptine and cabergoline mimic it.",
 "choiceRationales": {
 "A": "Methylergonovine acts on the uterus.",
-"B": "Metoclopramide raises prolactin.",
+"B": "Metoclopramide blocks D2 receptors and raises prolactin.",
 "C": "Correct. D2 agonists lower prolactin.",
-"D": "Haloperidol raises prolactin."
+"D": "Haloperidol blocks pituitary D2 receptors and raises prolactin."
 },
 "questionBankCategory": "GENERATED",
 "origin": "GENERATED",
