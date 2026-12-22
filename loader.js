@@ -43,7 +43,7 @@
 
   function render(html, hash, checkForUpdate) {
     html = supportNestedNoteBullets(html);
-    var inject = '<script src="bridge.js?v=access-1"><\/script>' +
+    var inject = '<script src="bridge.js?v=common-room-2"><\/script>' +
       '<script src="/music.js" defer><\/script>' +
       '<script src="/microbiology-reviewer-link.js?v=samplex" defer><\/script>' +
       '<script src="/samplex-hub.js?v=46" defer><\/script>' +
@@ -59,7 +59,7 @@
     if (checkForUpdate) {
       inject += '<script>addEventListener("load",function(){setTimeout(function(){' +
         'window.__bmsomCheckForUpdate&&window.__bmsomCheckForUpdate();},5000);});<\/script>' +
-        '<script src="loader.js?v=access-1" data-role="updater"><\/script>';
+        '<script src="loader.js?v=common-room-2" data-role="updater"><\/script>';
     }
     var out = /<head[^>]*>/i.test(html)
       ? html.replace(/<head[^>]*>/i, function (m) { return m + inject; })
