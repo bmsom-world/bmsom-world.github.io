@@ -50,14 +50,38 @@
       overlay.setAttribute('role', 'dialog');
       overlay.setAttribute('aria-modal', 'true');
       overlay.setAttribute('aria-labelledby', 'bmsom-access-title');
-      overlay.style.cssText = 'position:fixed!important;inset:0!important;z-index:2147483647!important;display:flex!important;align-items:center;justify-content:center;padding:20px;box-sizing:border-box;background:radial-gradient(ellipse at 50% 25%,#2d231b 0%,#101115 68%);font-family:system-ui,-apple-system,sans-serif;color:#f5ede0;';
-      overlay.innerHTML = '<form id="bmsom-site-unlock-form" style="width:min(100%,380px);box-sizing:border-box;padding:36px 28px;background:#17191d;border:1px solid #705c42;border-radius:18px;box-shadow:0 18px 70px #0009;text-align:left;color:#f5ede0">' +
-        '<h1 id="bmsom-access-title" style="font-size:38px;letter-spacing:.12em;color:#e6c38b;text-align:center;margin:0 0 8px;font-weight:750">BMSOM</h1>' +
-        '<p style="font-size:15px;text-align:center;color:#bbb4a9;margin:0 0 26px">Private study space</p>' +
-        '<label for="bmsom-access-password" style="display:block;font-size:14px;font-weight:650;margin-bottom:8px;color:#eae0d1">Site password</label>' +
-        '<input id="bmsom-access-password" type="password" name="password" autocomplete="current-password" required maxlength="128" style="display:block;box-sizing:border-box;width:100%;height:48px;border:1px solid #665c4a;border-radius:10px;padding:0 12px;background:#101115;color:#fff;font-size:18px;outline-offset:3px">' +
-        '<p id="bmsom-access-error" role="alert" style="min-height:20px;color:#ffaca5;font-size:13px;margin:9px 0"></p>' +
-        '<button type="submit" style="display:block;width:100%;height:46px;border:0;border-radius:10px;font-size:16px;font-weight:700;background:#e6c38b;color:#211a12;cursor:pointer">Unlock BMSOM</button></form>';
+      // Use the same MedievalSharp/Cinzel type, burgundy crest and gold portal as BMSOM's original Common Room.
+      var fontLink = document.getElementById('bmsom-access-fonts');
+      if (!fontLink) {
+        fontLink = document.createElement('link');
+        fontLink.id = 'bmsom-access-fonts';
+        fontLink.rel = 'stylesheet';
+        fontLink.href = 'https://fonts.googleapis.com/css2?family=Cinzel+Decorative:wght@400;700&family=MedievalSharp&display=swap';
+        (document.head || document.documentElement).appendChild(fontLink);
+      }
+      overlay.style.cssText = 'position:fixed!important;inset:0!important;z-index:2147483647!important;display:flex!important;align-items:flex-start;justify-content:center;padding:clamp(24px,7vh,80px) 18px 24px;box-sizing:border-box;overflow:auto;background:radial-gradient(ellipse at 50% 26%,#382626 0%,#1d2025 39%,#0b1018 82%);font-family:system-ui,-apple-system,sans-serif;color:#f2e2c6;';
+      overlay.innerHTML = '<style>' +
+        '#bmsom-site-password-gate *{box-sizing:border-box}#bmsom-site-password-gate .gate-aura{position:absolute;inset:0;pointer-events:none;overflow:hidden;background:repeating-linear-gradient(90deg,transparent 0 19.8%,#c59c6110 20%,transparent 20.3% 40%),radial-gradient(ellipse at 14% 52%,#99724e14,transparent 36%),radial-gradient(ellipse at 84% 52%,#98713e19,transparent 32%)}' +
+        '#bmsom-site-password-gate .gate-arches{position:absolute;inset:40px 8% auto;height:76vh;opacity:.17;border:1px solid #bd9858;border-radius:45% 45% 0 0;box-shadow:inset 0 0 0 16px #b48b4f18,0 0 0 10px #a3804b12}' +
+        '#bmsom-site-password-gate .gate-panel{position:relative;width:min(100%,570px);border:1px solid #cf9f50;border-top:3px solid #f2d68c;border-radius:17px;padding:0;overflow:hidden;background:radial-gradient(ellipse at 15% 10%,#44212775,transparent 62%),linear-gradient(128deg,#28201f,#171b23 72%);box-shadow:0 0 0 5px #755c2c30,0 28px 80px #000b;color:#f4e3c4;text-align:left}' +
+        '#bmsom-site-password-gate .gate-panel:after{content:"";position:absolute;inset:8px;border:1px solid #a17b3d65;border-radius:10px;pointer-events:none}' +
+        '#bmsom-site-password-gate .gate-banner{height:97px;position:relative;display:flex;align-items:flex-start;justify-content:center;overflow:hidden;border-bottom:1px solid #b38d5070;background:radial-gradient(ellipse at 50% 115%,#c498563a,transparent 55%),repeating-linear-gradient(88deg,transparent 0 25px,#d0975b0a 26px,#230b16aa 28px,transparent 31px),linear-gradient(90deg,#3f111e,#5e2530 30%,#2e101b 50%,#5b2630 70%,#3e1420)}' +
+        '#bmsom-site-password-gate .gate-banner:before{content:"";width:218px;height:180px;border:3px double #e3b65b80;border-radius:50% 50% 0 0;position:absolute;top:-41px;box-shadow:0 0 0 5px #e8b76114}' +
+        '#bmsom-site-password-gate .gate-shield{position:relative;z-index:1;margin-top:10px;width:67px;height:77px;clip-path:polygon(5% 0,95% 0,100% 72%,50% 100%,0 72%);background:linear-gradient(145deg,#8c3c43,#622331 70%,#471722);filter:drop-shadow(0 5px 6px #160b0d);color:#e6bc74;display:flex;align-items:center;justify-content:center;flex-direction:column;font-family:Georgia,serif;font-weight:700;font-size:27px;line-height:.9;text-shadow:0 1px 3px #5a2916}' +
+        '#bmsom-site-password-gate .gate-content{position:relative;z-index:2;padding:15px 44px 23px}#bmsom-site-password-gate .gate-kicker{font-family:"Cinzel Decorative",Georgia,serif;text-align:center;color:#d7b86e;letter-spacing:.046em;font-weight:700;font-size:11px;margin:0 0 8px}' +
+        '#bmsom-site-password-gate h1{font-family:MedievalSharp,Georgia,serif;font-weight:400;font-size:clamp(29px,5.4vw,42px);line-height:1.12;letter-spacing:.01em;color:#ffe0a4;text-shadow:0 2px 12px #b57e2e40;text-align:center;margin:0 0 12px}' +
+        '#bmsom-site-password-gate .gate-copy{text-align:center;color:#e6d4b9;font-size:14px;line-height:1.55;margin:0 0 20px}' +
+        '#bmsom-site-password-gate label{display:block;color:#e8d8b9;font-size:13px;font-weight:650;margin-bottom:7px}#bmsom-site-password-gate input{display:block;width:100%;height:49px;border:1px solid #bc955c80;border-radius:7px;padding:0 13px;background:#0d1219;color:#fae9c6;font-size:18px;outline:none}#bmsom-site-password-gate input:focus-visible{border-color:#efcf8b;box-shadow:0 0 0 3px #c796402a}' +
+        '#bmsom-site-password-gate [role=alert]{min-height:16px;color:#f6a49b;font-size:13px;margin:6px 0}#bmsom-site-password-gate [role=alert]:empty{min-height:0;margin:0}' +
+        '#bmsom-site-password-gate button{display:block;width:100%;height:49px;border:1px solid #f4d494;border-radius:8px;font-size:14px;font-weight:750;background:linear-gradient(105deg,#f3d899,#bf8b3b);color:#27160d;cursor:pointer;box-shadow:0 3px 10px #0004;margin-top:18px}#bmsom-site-password-gate button:focus-visible{outline:2px solid #f6dca8;outline-offset:3px}#bmsom-site-password-gate button:disabled{opacity:.72;cursor:wait}' +
+        '#bmsom-site-password-gate .gate-ornament{text-align:center;letter-spacing:16px;color:#d3a85a9c;font-size:12px;margin:23px 0 -13px}#bmsom-site-password-gate .gate-brand{position:absolute;bottom:8vh;left:50%;transform:translateX(-50%);font-family:MedievalSharp,Georgia,serif;font-size:clamp(50px,14vw,150px);line-height:1;color:#dfbc7620;letter-spacing:.08em;white-space:nowrap;pointer-events:none;text-shadow:0 0 20px #deaf5820}' +
+        '@media(max-width:500px){#bmsom-site-password-gate .gate-content{padding:16px 24px 25px}#bmsom-site-password-gate .gate-banner{height:83px}#bmsom-site-password-gate .gate-shield{height:65px;width:57px;font-size:23px}}' +
+        '</style><div class="gate-aura" aria-hidden="true"><div class="gate-arches"></div><div class="gate-brand">BMSOM</div></div>' +
+        '<form id="bmsom-site-unlock-form" class="gate-panel"><div class="gate-banner" aria-hidden="true"><div class="gate-shield"><span>♜</span><span>G</span></div></div>' +
+        '<div class="gate-content"><div class="gate-kicker">✦ BMSOM COMMON ROOM ✦</div><h1 id="bmsom-access-title">Enter the Common Room</h1>' +
+        '<p class="gate-copy">Enter the site password to access your private study space.</p>' +
+        '<label for="bmsom-access-password">Site password</label><input id="bmsom-access-password" type="password" name="password" autocomplete="current-password" required maxlength="128">' +
+        '<p id="bmsom-access-error" role="alert"></p><button type="submit">Enter</button><div class="gate-ornament" aria-hidden="true">◇ ✦ ◇</div></div></form>';
       (document.body || document.documentElement).appendChild(overlay);
       var form = overlay.querySelector('form');
       var input = overlay.querySelector('input');
@@ -81,7 +105,7 @@
         }).catch(function (err) {
           error.textContent = err && err.message ? err.message : 'Could not unlock. Try again.';
           input.disabled = button.disabled = false;
-          button.textContent = 'Unlock BMSOM';
+          button.textContent = 'Enter';
           input.focus();
         });
       });
