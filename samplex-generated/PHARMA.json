@@ -14869,6 +14869,2021 @@
 "bookChapter": "Ch. 14 Agents Used in Cardiac Arrhythmias"
 }
 ]
+},
+"Generalities of Antibiotic Therapy": {
+"Selective toxicity: why the drug hits bacteria, not us": [
+{
+"id": "GEN-PHARMA-GAB-001",
+"subject": "PHARMA",
+"topic": "Generalities of Antibiotic Therapy",
+"lectureLabel": "Generalities of Antibiotic Therapy",
+"questionType": "MCQ",
+"stem": "Penicillins are selectively toxic to bacteria because they target:",
+"choices": {
+"A": "Peptidoglycan cell wall synthesis, which human cells lack",
+"B": "Ribosomes identical to ours",
+"C": "Human DNA gyrase",
+"D": "Cholesterol in membranes"
+},
+"correctAnswer": "A",
+"correctAnswerText": "Peptidoglycan cell wall synthesis, which human cells lack",
+"rationale": "Human cells have no peptidoglycan, so beta-lactams spare them.",
+"choiceRationales": {
+"A": "Correct. The target is bacterial-only.",
+"B": "Bacterial ribosomes differ from ours.",
+"C": "Gyrase is bacterial.",
+"D": "Bacteria lack cholesterol; that is a fungal ergosterol target idea."
+},
+"questionBankCategory": "GENERATED",
+"origin": "GENERATED",
+"generationSource": "Written by Claude, patterned on this concept's samplex questions",
+"bookTitle": "Katzung's Basic & Clinical Pharmacology",
+"bookEdition": "16e",
+"bookChapter": "Ch. 51 Clinical Use of Antimicrobial Agents"
+}
+],
+"Mechanism of action by antibiotic class": [
+{
+"id": "GEN-PHARMA-GAB-002",
+"subject": "PHARMA",
+"topic": "Generalities of Antibiotic Therapy",
+"lectureLabel": "Generalities of Antibiotic Therapy",
+"questionType": "MCQ",
+"stem": "Which antibiotic inhibits the 50S ribosomal subunit?",
+"choices": {
+"A": "Azithromycin",
+"B": "Gentamicin",
+"C": "Doxycycline",
+"D": "Ciprofloxacin"
+},
+"correctAnswer": "A",
+"correctAnswerText": "Azithromycin",
+"rationale": "Macrolides, clindamycin, chloramphenicol and linezolid act on 50S.",
+"choiceRationales": {
+"A": "Correct. Macrolides bind 50S.",
+"B": "Aminoglycosides bind 30S.",
+"C": "Tetracyclines bind 30S.",
+"D": "Quinolones inhibit DNA gyrase."
+},
+"questionBankCategory": "GENERATED",
+"origin": "GENERATED",
+"generationSource": "Written by Claude, patterned on this concept's samplex questions",
+"bookTitle": "Katzung's Basic & Clinical Pharmacology",
+"bookEdition": "16e",
+"bookChapter": "Ch. 51 Clinical Use of Antimicrobial Agents"
+}
+],
+"Concentration- vs time-dependent killing and post-antibiotic effect": [
+{
+"id": "GEN-PHARMA-GAB-003",
+"subject": "PHARMA",
+"topic": "Generalities of Antibiotic Therapy",
+"lectureLabel": "Generalities of Antibiotic Therapy",
+"questionType": "MCQ",
+"stem": "Aminoglycosides are given once daily because they show:",
+"choices": {
+"A": "Concentration-dependent killing and a long post-antibiotic effect",
+"B": "Time-dependent killing",
+"C": "No post-antibiotic effect",
+"D": "Saturable kinetics"
+},
+"correctAnswer": "A",
+"correctAnswerText": "Concentration-dependent killing and a long post-antibiotic effect",
+"rationale": "High peaks kill best and the post-antibiotic effect lets levels fall between doses, which also lowers toxicity.",
+"choiceRationales": {
+"A": "Correct. Peaks matter and the PAE is long.",
+"B": "Beta-lactams are time-dependent.",
+"C": "They have a marked PAE.",
+"D": "They follow first-order kinetics."
+},
+"questionBankCategory": "GENERATED",
+"origin": "GENERATED",
+"generationSource": "Written by Claude, patterned on this concept's samplex questions",
+"bookTitle": "Katzung's Basic & Clinical Pharmacology",
+"bookEdition": "16e",
+"bookChapter": "Ch. 51 Clinical Use of Antimicrobial Agents"
+},
+{
+"id": "GEN-PHARMA-GAB-004",
+"subject": "PHARMA",
+"topic": "Generalities of Antibiotic Therapy",
+"lectureLabel": "Generalities of Antibiotic Therapy",
+"questionType": "MCQ",
+"stem": "For a beta-lactam, the best predictor of effect is:",
+"choices": {
+"A": "Time above the MIC",
+"B": "Peak/MIC ratio",
+"C": "AUC/MIC only",
+"D": "Total daily dose regardless of spacing"
+},
+"correctAnswer": "A",
+"correctAnswerText": "Time above the MIC",
+"rationale": "Beta-lactams kill in a time-dependent way, so frequent dosing or extended infusions help.",
+"choiceRationales": {
+"A": "Correct. Time above MIC matters.",
+"B": "Peak/MIC matters for aminoglycosides.",
+"C": "AUC/MIC matters for some drugs like vancomycin.",
+"D": "Spacing matters."
+},
+"questionBankCategory": "GENERATED",
+"origin": "GENERATED",
+"generationSource": "Written by Claude, patterned on this concept's samplex questions",
+"bookTitle": "Katzung's Basic & Clinical Pharmacology",
+"bookEdition": "16e",
+"bookChapter": "Ch. 51 Clinical Use of Antimicrobial Agents"
+}
+],
+"Mechanisms of antimicrobial resistance": [
+{
+"id": "GEN-PHARMA-GAB-005",
+"subject": "PHARMA",
+"topic": "Generalities of Antibiotic Therapy",
+"lectureLabel": "Generalities of Antibiotic Therapy",
+"questionType": "MCQ",
+"stem": "MRSA resists methicillin because it has:",
+"choices": {
+"A": "An altered penicillin-binding protein (PBP2a) from mecA",
+"B": "A new beta-lactamase",
+"C": "An efflux pump",
+"D": "Reduced porins"
+},
+"correctAnswer": "A",
+"correctAnswerText": "An altered penicillin-binding protein (PBP2a) from mecA",
+"rationale": "PBP2a binds beta-lactams poorly, so cell wall synthesis continues.",
+"choiceRationales": {
+"A": "Correct. PBP2a confers resistance.",
+"B": "Methicillin resists beta-lactamase.",
+"C": "Efflux is not the main mechanism.",
+"D": "Staphylococci lack an outer membrane."
+},
+"questionBankCategory": "GENERATED",
+"origin": "GENERATED",
+"generationSource": "Written by Claude, patterned on this concept's samplex questions",
+"bookTitle": "Katzung's Basic & Clinical Pharmacology",
+"bookEdition": "16e",
+"bookChapter": "Ch. 51 Clinical Use of Antimicrobial Agents"
+}
+],
+"Antibiotic combinations: synergism and antagonism": [
+{
+"id": "GEN-PHARMA-GAB-006",
+"subject": "PHARMA",
+"topic": "Generalities of Antibiotic Therapy",
+"lectureLabel": "Generalities of Antibiotic Therapy",
+"questionType": "MCQ",
+"stem": "Why can combining a bacteriostatic drug with penicillin reduce killing?",
+"choices": {
+"A": "Penicillin needs actively growing bacteria",
+"B": "They chemically inactivate each other",
+"C": "The static drug blocks absorption",
+"D": "The static drug induces beta-lactamase"
+},
+"correctAnswer": "A",
+"correctAnswerText": "Penicillin needs actively growing bacteria",
+"rationale": "Stopping growth limits cell wall synthesis, which penicillin needs to kill.",
+"choiceRationales": {
+"A": "Correct. Growth arrest blunts beta-lactam killing.",
+"B": "They do not react chemically.",
+"C": "Absorption is not the issue.",
+"D": "That is not the mechanism."
+},
+"questionBankCategory": "GENERATED",
+"origin": "GENERATED",
+"generationSource": "Written by Claude, patterned on this concept's samplex questions",
+"bookTitle": "Katzung's Basic & Clinical Pharmacology",
+"bookEdition": "16e",
+"bookChapter": "Ch. 51 Clinical Use of Antimicrobial Agents"
+}
+],
+"CSF penetration and meningitis therapy": [
+{
+"id": "GEN-PHARMA-GAB-007",
+"subject": "PHARMA",
+"topic": "Generalities of Antibiotic Therapy",
+"lectureLabel": "Generalities of Antibiotic Therapy",
+"questionType": "MCQ",
+"stem": "Which drug reaches good CSF levels in meningitis?",
+"choices": {
+"A": "Ceftriaxone",
+"B": "First-generation cephalosporins such as cefazolin",
+"C": "Clindamycin",
+"D": "Gentamicin alone"
+},
+"correctAnswer": "A",
+"correctAnswerText": "Ceftriaxone",
+"rationale": "Third-generation cephalosporins penetrate inflamed meninges well.",
+"choiceRationales": {
+"A": "Correct. Ceftriaxone is used for meningitis.",
+"B": "Cefazolin penetrates poorly.",
+"C": "Clindamycin penetrates poorly.",
+"D": "Aminoglycosides penetrate poorly."
+},
+"questionBankCategory": "GENERATED",
+"origin": "GENERATED",
+"generationSource": "Written by Claude, patterned on this concept's samplex questions",
+"bookTitle": "Katzung's Basic & Clinical Pharmacology",
+"bookEdition": "16e",
+"bookChapter": "Ch. 51 Clinical Use of Antimicrobial Agents"
+}
+],
+"Food effects and routes of elimination": [
+{
+"id": "GEN-PHARMA-GAB-008",
+"subject": "PHARMA",
+"topic": "Generalities of Antibiotic Therapy",
+"lectureLabel": "Generalities of Antibiotic Therapy",
+"questionType": "MCQ",
+"stem": "Which antibiotic is mainly eliminated in bile and needs no renal adjustment?",
+"choices": {
+"A": "Ceftriaxone",
+"B": "Gentamicin",
+"C": "Vancomycin",
+"D": "Cefazolin"
+},
+"correctAnswer": "A",
+"correctAnswerText": "Ceftriaxone",
+"rationale": "Ceftriaxone has dual biliary and renal elimination; it can cause biliary sludge.",
+"choiceRationales": {
+"A": "Correct. Ceftriaxone needs little renal adjustment.",
+"B": "Gentamicin needs renal dosing.",
+"C": "Vancomycin needs renal dosing.",
+"D": "Cefazolin needs renal dosing."
+},
+"questionBankCategory": "GENERATED",
+"origin": "GENERATED",
+"generationSource": "Written by Claude, patterned on this concept's samplex questions",
+"bookTitle": "Katzung's Basic & Clinical Pharmacology",
+"bookEdition": "16e",
+"bookChapter": "Ch. 51 Clinical Use of Antimicrobial Agents"
+}
+],
+"Choosing an antibiotic by indication and spectrum": [
+{
+"id": "GEN-PHARMA-GAB-009",
+"subject": "PHARMA",
+"topic": "Generalities of Antibiotic Therapy",
+"lectureLabel": "Generalities of Antibiotic Therapy",
+"questionType": "MCQ",
+"stem": "Which drug is first-line for uncomplicated streptococcal pharyngitis?",
+"choices": {
+"A": "Penicillin V or amoxicillin",
+"B": "Ciprofloxacin",
+"C": "Vancomycin",
+"D": "Metronidazole"
+},
+"correctAnswer": "A",
+"correctAnswerText": "Penicillin V or amoxicillin",
+"rationale": "Group A strep remains sensitive to penicillin, which also prevents rheumatic fever.",
+"choiceRationales": {
+"A": "Correct. Penicillin remains first-line.",
+"B": "Quinolones are not needed.",
+"C": "Vancomycin is not needed.",
+"D": "Metronidazole covers anaerobes only."
+},
+"questionBankCategory": "GENERATED",
+"origin": "GENERATED",
+"generationSource": "Written by Claude, patterned on this concept's samplex questions",
+"bookTitle": "Katzung's Basic & Clinical Pharmacology",
+"bookEdition": "16e",
+"bookChapter": "Ch. 51 Clinical Use of Antimicrobial Agents"
+}
+],
+"Surgical prophylaxis and chemoprophylaxis": [
+{
+"id": "GEN-PHARMA-GAB-010",
+"subject": "PHARMA",
+"topic": "Generalities of Antibiotic Therapy",
+"lectureLabel": "Generalities of Antibiotic Therapy",
+"questionType": "MCQ",
+"stem": "Surgical prophylaxis with cefazolin is best given:",
+"choices": {
+"A": "Within 60 minutes before the incision",
+"B": "The night before",
+"C": "After closing the wound",
+"D": "For 7 days after surgery"
+},
+"correctAnswer": "A",
+"correctAnswerText": "Within 60 minutes before the incision",
+"rationale": "Tissue levels should be high at incision; it is rarely continued beyond 24 hours.",
+"choiceRationales": {
+"A": "Correct. Timing near incision matters.",
+"B": "Too early to give tissue levels.",
+"C": "Too late to prevent contamination.",
+"D": "Prolonged use adds resistance."
+},
+"questionBankCategory": "GENERATED",
+"origin": "GENERATED",
+"generationSource": "Written by Claude, patterned on this concept's samplex questions",
+"bookTitle": "Katzung's Basic & Clinical Pharmacology",
+"bookEdition": "16e",
+"bookChapter": "Ch. 51 Clinical Use of Antimicrobial Agents"
+}
+],
+"Rational antibiotic use: misuse, step-down and host factors": [
+{
+"id": "GEN-PHARMA-GAB-011",
+"subject": "PHARMA",
+"topic": "Generalities of Antibiotic Therapy",
+"lectureLabel": "Generalities of Antibiotic Therapy",
+"questionType": "MCQ",
+"stem": "Switching from IV to oral antibiotics when a patient improves is called:",
+"choices": {
+"A": "Step-down therapy",
+"B": "Empiric therapy",
+"C": "Prophylaxis",
+"D": "Synergy"
+},
+"correctAnswer": "A",
+"correctAnswerText": "Step-down therapy",
+"rationale": "It shortens hospital stay and lowers line infections.",
+"choiceRationales": {
+"A": "Correct. This is step-down therapy.",
+"B": "Empiric therapy is started before cultures.",
+"C": "Prophylaxis prevents infection.",
+"D": "Synergy is a combination effect."
+},
+"questionBankCategory": "GENERATED",
+"origin": "GENERATED",
+"generationSource": "Written by Claude, patterned on this concept's samplex questions",
+"bookTitle": "Katzung's Basic & Clinical Pharmacology",
+"bookEdition": "16e",
+"bookChapter": "Ch. 51 Clinical Use of Antimicrobial Agents"
+}
+],
+"Adverse effects, drug interactions and use in children or pregnancy": [
+{
+"id": "GEN-PHARMA-GAB-012",
+"subject": "PHARMA",
+"topic": "Generalities of Antibiotic Therapy",
+"lectureLabel": "Generalities of Antibiotic Therapy",
+"questionType": "MCQ",
+"stem": "Which antibiotic class is avoided in children because it can damage growing cartilage?",
+"choices": {
+"A": "Fluoroquinolones",
+"B": "Penicillins",
+"C": "Macrolides",
+"D": "Cephalosporins"
+},
+"correctAnswer": "A",
+"correctAnswerText": "Fluoroquinolones",
+"rationale": "Quinolones caused arthropathy in young animals, so they are used in children only when needed.",
+"choiceRationales": {
+"A": "Correct. Quinolones affect cartilage.",
+"B": "Penicillins are safe.",
+"C": "Macrolides are safe.",
+"D": "Cephalosporins are safe."
+},
+"questionBankCategory": "GENERATED",
+"origin": "GENERATED",
+"generationSource": "Written by Claude, patterned on this concept's samplex questions",
+"bookTitle": "Katzung's Basic & Clinical Pharmacology",
+"bookEdition": "16e",
+"bookChapter": "Ch. 51 Clinical Use of Antimicrobial Agents"
+}
+]
+},
+"Specific Antimicrobials": {
+"Cephalosporin generations and their spectrum": [
+{
+"id": "GEN-PHARMA-SAB-001",
+"subject": "PHARMA",
+"topic": "Specific Antimicrobials",
+"lectureLabel": "Specific Antimicrobials",
+"questionType": "MCQ",
+"stem": "Which cephalosporin is active against MRSA?",
+"choices": {
+"A": "Ceftaroline",
+"B": "Ceftriaxone",
+"C": "Cefazolin",
+"D": "Cefepime"
+},
+"correctAnswer": "A",
+"correctAnswerText": "Ceftaroline",
+"rationale": "Ceftaroline binds PBP2a; it is called a fifth-generation agent.",
+"choiceRationales": {
+"A": "Correct. Ceftaroline covers MRSA.",
+"B": "Ceftriaxone does not.",
+"C": "Cefazolin does not.",
+"D": "Cefepime does not."
+},
+"questionBankCategory": "GENERATED",
+"origin": "GENERATED",
+"generationSource": "Written by Claude, patterned on this concept's samplex questions",
+"bookTitle": "Katzung's Basic & Clinical Pharmacology",
+"bookEdition": "16e",
+"bookChapter": "Ch. 43 Beta-Lactam & Other Cell Wall- & Membrane-Active Antibiotics"
+}
+],
+"Antipseudomonal agents": [
+{
+"id": "GEN-PHARMA-SAB-002",
+"subject": "PHARMA",
+"topic": "Specific Antimicrobials",
+"lectureLabel": "Specific Antimicrobials",
+"questionType": "MCQ",
+"stem": "Which beta-lactam covers Pseudomonas aeruginosa?",
+"choices": {
+"A": "Piperacillin–tazobactam",
+"B": "Ampicillin",
+"C": "Cefazolin",
+"D": "Ceftriaxone"
+},
+"correctAnswer": "A",
+"correctAnswerText": "Piperacillin–tazobactam",
+"rationale": "Antipseudomonal beta-lactams include piperacillin, ceftazidime, cefepime, aztreonam and carbapenems except ertapenem.",
+"choiceRationales": {
+"A": "Correct. Piperacillin covers Pseudomonas.",
+"B": "Ampicillin does not.",
+"C": "Cefazolin does not.",
+"D": "Ceftriaxone does not."
+},
+"questionBankCategory": "GENERATED",
+"origin": "GENERATED",
+"generationSource": "Written by Claude, patterned on this concept's samplex questions",
+"bookTitle": "Katzung's Basic & Clinical Pharmacology",
+"bookEdition": "16e",
+"bookChapter": "Ch. 43 Beta-Lactam & Other Cell Wall- & Membrane-Active Antibiotics"
+}
+],
+"ESBL organisms and carbapenems": [
+{
+"id": "GEN-PHARMA-SAB-003",
+"subject": "PHARMA",
+"topic": "Specific Antimicrobials",
+"lectureLabel": "Specific Antimicrobials",
+"questionType": "MCQ",
+"stem": "The drug of choice for serious ESBL-producing E. coli infection is:",
+"choices": {
+"A": "A carbapenem such as meropenem",
+"B": "Ceftriaxone",
+"C": "Ampicillin",
+"D": "Cefazolin"
+},
+"correctAnswer": "A",
+"correctAnswerText": "A carbapenem such as meropenem",
+"rationale": "ESBLs break down most penicillins and cephalosporins; carbapenems resist them.",
+"choiceRationales": {
+"A": "Correct. Carbapenems are preferred.",
+"B": "ESBLs hydrolyze ceftriaxone.",
+"C": "ESBLs hydrolyze ampicillin.",
+"D": "ESBLs hydrolyze cefazolin."
+},
+"questionBankCategory": "GENERATED",
+"origin": "GENERATED",
+"generationSource": "Written by Claude, patterned on this concept's samplex questions",
+"bookTitle": "Katzung's Basic & Clinical Pharmacology",
+"bookEdition": "16e",
+"bookChapter": "Ch. 43 Beta-Lactam & Other Cell Wall- & Membrane-Active Antibiotics"
+}
+],
+"Aztreonam and beta-lactam allergy": [
+{
+"id": "GEN-PHARMA-SAB-004",
+"subject": "PHARMA",
+"topic": "Specific Antimicrobials",
+"lectureLabel": "Specific Antimicrobials",
+"questionType": "MCQ",
+"stem": "Which beta-lactam can usually be given to a patient with severe penicillin allergy?",
+"choices": {
+"A": "Aztreonam",
+"B": "Ampicillin",
+"C": "Cefazolin",
+"D": "Piperacillin"
+},
+"correctAnswer": "A",
+"correctAnswerText": "Aztreonam",
+"rationale": "Aztreonam is a monobactam with little cross-reactivity (except with ceftazidime).",
+"choiceRationales": {
+"A": "Correct. Aztreonam rarely cross-reacts.",
+"B": "It is a penicillin.",
+"C": "Cross-reactivity is possible.",
+"D": "It is a penicillin."
+},
+"questionBankCategory": "GENERATED",
+"origin": "GENERATED",
+"generationSource": "Written by Claude, patterned on this concept's samplex questions",
+"bookTitle": "Katzung's Basic & Clinical Pharmacology",
+"bookEdition": "16e",
+"bookChapter": "Ch. 43 Beta-Lactam & Other Cell Wall- & Membrane-Active Antibiotics"
+}
+],
+"Penicillins: natural, antistaphylococcal, extended-spectrum and inhibitor combos": [
+{
+"id": "GEN-PHARMA-SAB-005",
+"subject": "PHARMA",
+"topic": "Specific Antimicrobials",
+"lectureLabel": "Specific Antimicrobials",
+"questionType": "MCQ",
+"stem": "Which penicillin resists staphylococcal beta-lactamase?",
+"choices": {
+"A": "Nafcillin (or oxacillin, cloxacillin)",
+"B": "Amoxicillin",
+"C": "Penicillin G",
+"D": "Ampicillin"
+},
+"correctAnswer": "A",
+"correctAnswerText": "Nafcillin (or oxacillin, cloxacillin)",
+"rationale": "Bulky side chains protect the beta-lactam ring from penicillinase.",
+"choiceRationales": {
+"A": "Correct. Antistaphylococcal penicillins resist penicillinase.",
+"B": "Amoxicillin is hydrolyzed.",
+"C": "Penicillin G is hydrolyzed.",
+"D": "Ampicillin is hydrolyzed."
+},
+"questionBankCategory": "GENERATED",
+"origin": "GENERATED",
+"generationSource": "Written by Claude, patterned on this concept's samplex questions",
+"bookTitle": "Katzung's Basic & Clinical Pharmacology",
+"bookEdition": "16e",
+"bookChapter": "Ch. 43 Beta-Lactam & Other Cell Wall- & Membrane-Active Antibiotics"
+}
+],
+"Mechanisms of resistance to specific drugs": [
+{
+"id": "GEN-PHARMA-SAB-006",
+"subject": "PHARMA",
+"topic": "Specific Antimicrobials",
+"lectureLabel": "Specific Antimicrobials",
+"questionType": "MCQ",
+"stem": "Vancomycin-resistant enterococci change the cell wall terminus from D-Ala-D-Ala to:",
+"choices": {
+"A": "D-Ala-D-Lac",
+"B": "L-Ala-L-Ala",
+"C": "D-Glu-D-Ala",
+"D": "Gly-Gly"
+},
+"correctAnswer": "A",
+"correctAnswerText": "D-Ala-D-Lac",
+"rationale": "Vancomycin binds D-Ala-D-Lac poorly.",
+"choiceRationales": {
+"A": "Correct. D-Ala-D-Lac reduces binding.",
+"B": "That is not the change.",
+"C": "That is not the change.",
+"D": "That is not the change."
+},
+"questionBankCategory": "GENERATED",
+"origin": "GENERATED",
+"generationSource": "Written by Claude, patterned on this concept's samplex questions",
+"bookTitle": "Katzung's Basic & Clinical Pharmacology",
+"bookEdition": "16e",
+"bookChapter": "Ch. 43 Beta-Lactam & Other Cell Wall- & Membrane-Active Antibiotics"
+}
+],
+"MRSA treatment: vancomycin alternatives": [
+{
+"id": "GEN-PHARMA-SAB-007",
+"subject": "PHARMA",
+"topic": "Specific Antimicrobials",
+"lectureLabel": "Specific Antimicrobials",
+"questionType": "MCQ",
+"stem": "Which drug for MRSA should not be used for pneumonia because surfactant inactivates it?",
+"choices": {
+"A": "Daptomycin",
+"B": "Linezolid",
+"C": "Vancomycin",
+"D": "Ceftaroline"
+},
+"correctAnswer": "A",
+"correctAnswerText": "Daptomycin",
+"rationale": "Daptomycin works for bacteremia and skin infections but not pneumonia.",
+"choiceRationales": {
+"A": "Correct. Surfactant inactivates daptomycin.",
+"B": "Linezolid treats MRSA pneumonia.",
+"C": "Vancomycin treats MRSA pneumonia.",
+"D": "Ceftaroline treats pneumonia."
+},
+"questionBankCategory": "GENERATED",
+"origin": "GENERATED",
+"generationSource": "Written by Claude, patterned on this concept's samplex questions",
+"bookTitle": "Katzung's Basic & Clinical Pharmacology",
+"bookEdition": "16e",
+"bookChapter": "Ch. 43 Beta-Lactam & Other Cell Wall- & Membrane-Active Antibiotics"
+}
+],
+"Vancomycin: mechanism, red man syndrome and monitoring": [
+{
+"id": "GEN-PHARMA-SAB-008",
+"subject": "PHARMA",
+"topic": "Specific Antimicrobials",
+"lectureLabel": "Specific Antimicrobials",
+"questionType": "MCQ",
+"stem": "Red man syndrome during vancomycin infusion is due to:",
+"choices": {
+"A": "Histamine release from a rapid infusion",
+"B": "IgE allergy",
+"C": "Kidney injury",
+"D": "Liver toxicity"
+},
+"correctAnswer": "A",
+"correctAnswerText": "Histamine release from a rapid infusion",
+"rationale": "Slowing the infusion and giving an antihistamine prevents it; it is not a true allergy.",
+"choiceRationales": {
+"A": "Correct. Rapid infusion releases histamine.",
+"B": "It is not IgE-mediated.",
+"C": "It is not kidney injury.",
+"D": "It is not liver toxicity."
+},
+"questionBankCategory": "GENERATED",
+"origin": "GENERATED",
+"generationSource": "Written by Claude, patterned on this concept's samplex questions",
+"bookTitle": "Katzung's Basic & Clinical Pharmacology",
+"bookEdition": "16e",
+"bookChapter": "Ch. 43 Beta-Lactam & Other Cell Wall- & Membrane-Active Antibiotics"
+}
+],
+"Linezolid": [
+{
+"id": "GEN-PHARMA-SAB-009",
+"subject": "PHARMA",
+"topic": "Specific Antimicrobials",
+"lectureLabel": "Specific Antimicrobials",
+"questionType": "MCQ",
+"stem": "Long-term linezolid can cause:",
+"choices": {
+"A": "Thrombocytopenia and serotonin syndrome with SSRIs",
+"B": "Ototoxicity",
+"C": "Tooth staining",
+"D": "Gray baby syndrome"
+},
+"correctAnswer": "A",
+"correctAnswerText": "Thrombocytopenia and serotonin syndrome with SSRIs",
+"rationale": "Linezolid suppresses the marrow and weakly inhibits MAO.",
+"choiceRationales": {
+"A": "Correct. These are known risks.",
+"B": "Ototoxicity is linked to aminoglycosides.",
+"C": "Tooth staining is linked to tetracyclines.",
+"D": "Gray baby is linked to chloramphenicol."
+},
+"questionBankCategory": "GENERATED",
+"origin": "GENERATED",
+"generationSource": "Written by Claude, patterned on this concept's samplex questions",
+"bookTitle": "Katzung's Basic & Clinical Pharmacology",
+"bookEdition": "16e",
+"bookChapter": "Ch. 44 Tetracyclines, Macrolides, Clindamycin, Chloramphenicol, Streptogramins, & Oxazolidinones"
+}
+],
+"Aminoglycosides: 30S binding, concentration-dependent killing, oto/nephrotoxicity": [
+{
+"id": "GEN-PHARMA-SAB-010",
+"subject": "PHARMA",
+"topic": "Specific Antimicrobials",
+"lectureLabel": "Specific Antimicrobials",
+"questionType": "MCQ",
+"stem": "Aminoglycosides do not work against anaerobes because:",
+"choices": {
+"A": "Their uptake needs oxygen-dependent transport",
+"B": "Anaerobes lack ribosomes",
+"C": "Anaerobes make beta-lactamase",
+"D": "They are too large"
+},
+"correctAnswer": "A",
+"correctAnswerText": "Their uptake needs oxygen-dependent transport",
+"rationale": "Aminoglycoside entry is driven by an oxygen-dependent process.",
+"choiceRationales": {
+"A": "Correct. Uptake needs oxygen.",
+"B": "All bacteria have ribosomes.",
+"C": "Beta-lactamase does not affect aminoglycosides.",
+"D": "Size is not the reason."
+},
+"questionBankCategory": "GENERATED",
+"origin": "GENERATED",
+"generationSource": "Written by Claude, patterned on this concept's samplex questions",
+"bookTitle": "Katzung's Basic & Clinical Pharmacology",
+"bookEdition": "16e",
+"bookChapter": "Ch. 45 Aminoglycosides & Spectinomycin"
+},
+{
+"id": "GEN-PHARMA-SAB-011",
+"subject": "PHARMA",
+"topic": "Specific Antimicrobials",
+"lectureLabel": "Specific Antimicrobials",
+"questionType": "MCQ",
+"stem": "Aminoglycoside toxicity is more likely with:",
+"choices": {
+"A": "Loop diuretics and vancomycin",
+"B": "Penicillins",
+"C": "Macrolides",
+"D": "Doxycycline"
+},
+"correctAnswer": "A",
+"correctAnswerText": "Loop diuretics and vancomycin",
+"rationale": "Loops add ototoxicity and vancomycin adds nephrotoxicity.",
+"choiceRationales": {
+"A": "Correct. These add toxicity.",
+"B": "Penicillins are synergistic, not toxic together.",
+"C": "Macrolides do not add much.",
+"D": "Doxycycline does not add much."
+},
+"questionBankCategory": "GENERATED",
+"origin": "GENERATED",
+"generationSource": "Written by Claude, patterned on this concept's samplex questions",
+"bookTitle": "Katzung's Basic & Clinical Pharmacology",
+"bookEdition": "16e",
+"bookChapter": "Ch. 45 Aminoglycosides & Spectinomycin"
+}
+],
+"Macrolides: spectrum, interactions and QT prolongation": [
+{
+"id": "GEN-PHARMA-SAB-012",
+"subject": "PHARMA",
+"topic": "Specific Antimicrobials",
+"lectureLabel": "Specific Antimicrobials",
+"questionType": "MCQ",
+"stem": "Which macrolide inhibits CYP3A4 least?",
+"choices": {
+"A": "Azithromycin",
+"B": "Erythromycin",
+"C": "Clarithromycin",
+"D": "Telithromycin"
+},
+"correctAnswer": "A",
+"correctAnswerText": "Azithromycin",
+"rationale": "Azithromycin has few CYP interactions, though it can still prolong QT.",
+"choiceRationales": {
+"A": "Correct. Azithromycin has few CYP effects.",
+"B": "Erythromycin inhibits CYP3A4.",
+"C": "Clarithromycin inhibits CYP3A4.",
+"D": "Telithromycin inhibits CYP3A4."
+},
+"questionBankCategory": "GENERATED",
+"origin": "GENERATED",
+"generationSource": "Written by Claude, patterned on this concept's samplex questions",
+"bookTitle": "Katzung's Basic & Clinical Pharmacology",
+"bookEdition": "16e",
+"bookChapter": "Ch. 44 Tetracyclines, Macrolides, Clindamycin, Chloramphenicol, Streptogramins, & Oxazolidinones"
+}
+],
+"Tetracyclines and doxycycline": [
+{
+"id": "GEN-PHARMA-SAB-013",
+"subject": "PHARMA",
+"topic": "Specific Antimicrobials",
+"lectureLabel": "Specific Antimicrobials",
+"questionType": "MCQ",
+"stem": "Doxycycline should be taken with water and not with milk or antacids because:",
+"choices": {
+"A": "Calcium and other cations chelate it and reduce absorption",
+"B": "Milk speeds its excretion",
+"C": "Antacids make it toxic",
+"D": "It is destroyed by stomach acid"
+},
+"correctAnswer": "A",
+"correctAnswerText": "Calcium and other cations chelate it and reduce absorption",
+"rationale": "Taking it upright with water also reduces esophageal ulcers.",
+"choiceRationales": {
+"A": "Correct. Chelation lowers absorption.",
+"B": "Excretion is not the issue.",
+"C": "Toxicity is not the issue.",
+"D": "Acid is not the issue."
+},
+"questionBankCategory": "GENERATED",
+"origin": "GENERATED",
+"generationSource": "Written by Claude, patterned on this concept's samplex questions",
+"bookTitle": "Katzung's Basic & Clinical Pharmacology",
+"bookEdition": "16e",
+"bookChapter": "Ch. 44 Tetracyclines, Macrolides, Clindamycin, Chloramphenicol, Streptogramins, & Oxazolidinones"
+}
+],
+"Fluoroquinolones: mechanism, spectrum and adverse effects": [
+{
+"id": "GEN-PHARMA-SAB-014",
+"subject": "PHARMA",
+"topic": "Specific Antimicrobials",
+"lectureLabel": "Specific Antimicrobials",
+"questionType": "MCQ",
+"stem": "Fluoroquinolones carry a warning for:",
+"choices": {
+"A": "Tendon rupture, especially with steroids and in the elderly",
+"B": "Gray baby syndrome",
+"C": "Red man syndrome",
+"D": "Tooth discoloration"
+},
+"correctAnswer": "A",
+"correctAnswerText": "Tendon rupture, especially with steroids and in the elderly",
+"rationale": "They also can cause QT prolongation, dysglycemia and neuropathy.",
+"choiceRationales": {
+"A": "Correct. Tendinopathy is a key warning.",
+"B": "That is chloramphenicol.",
+"C": "That is vancomycin.",
+"D": "That is tetracycline."
+},
+"questionBankCategory": "GENERATED",
+"origin": "GENERATED",
+"generationSource": "Written by Claude, patterned on this concept's samplex questions",
+"bookTitle": "Katzung's Basic & Clinical Pharmacology",
+"bookEdition": "16e",
+"bookChapter": "Ch. 46 Sulfonamides, Trimethoprim, & Quinolones"
+}
+],
+"Chloramphenicol: gray baby syndrome and aplastic anemia": [
+{
+"id": "GEN-PHARMA-SAB-015",
+"subject": "PHARMA",
+"topic": "Specific Antimicrobials",
+"lectureLabel": "Specific Antimicrobials",
+"questionType": "MCQ",
+"stem": "Gray baby syndrome occurs because newborns:",
+"choices": {
+"A": "Cannot glucuronidate chloramphenicol well",
+"B": "Excrete it too fast",
+"C": "Absorb too little",
+"D": "Have too much albumin"
+},
+"correctAnswer": "A",
+"correctAnswerText": "Cannot glucuronidate chloramphenicol well",
+"rationale": "The drug accumulates and causes cyanosis, vomiting and circulatory collapse.",
+"choiceRationales": {
+"A": "Correct. Immature glucuronidation.",
+"B": "They excrete it slowly.",
+"C": "Absorption is not the issue.",
+"D": "Newborns have less albumin."
+},
+"questionBankCategory": "GENERATED",
+"origin": "GENERATED",
+"generationSource": "Written by Claude, patterned on this concept's samplex questions",
+"bookTitle": "Katzung's Basic & Clinical Pharmacology",
+"bookEdition": "16e",
+"bookChapter": "Ch. 44 Tetracyclines, Macrolides, Clindamycin, Chloramphenicol, Streptogramins, & Oxazolidinones"
+}
+],
+"Anaerobes, clindamycin, metronidazole and C. difficile": [
+{
+"id": "GEN-PHARMA-SAB-016",
+"subject": "PHARMA",
+"topic": "Specific Antimicrobials",
+"lectureLabel": "Specific Antimicrobials",
+"questionType": "MCQ",
+"stem": "Which antibiotic is first-line for non-severe C. difficile infection in current guidelines?",
+"choices": {
+"A": "Oral vancomycin or fidaxomicin",
+"B": "IV vancomycin",
+"C": "Clindamycin",
+"D": "Ciprofloxacin"
+},
+"correctAnswer": "A",
+"correctAnswerText": "Oral vancomycin or fidaxomicin",
+"rationale": "Oral vancomycin stays in the gut; IV vancomycin does not reach the colon.",
+"choiceRationales": {
+"A": "Correct. Oral vancomycin or fidaxomicin.",
+"B": "IV vancomycin does not reach the gut.",
+"C": "Clindamycin causes C. difficile.",
+"D": "Quinolones increase risk."
+},
+"questionBankCategory": "GENERATED",
+"origin": "GENERATED",
+"generationSource": "Written by Claude, patterned on this concept's samplex questions",
+"bookTitle": "Katzung's Basic & Clinical Pharmacology",
+"bookEdition": "16e",
+"bookChapter": "Ch. 44 Tetracyclines, Macrolides, Clindamycin, Chloramphenicol, Streptogramins, & Oxazolidinones"
+}
+],
+"Sulfonamides and co-trimoxazole": [
+{
+"id": "GEN-PHARMA-SAB-017",
+"subject": "PHARMA",
+"topic": "Specific Antimicrobials",
+"lectureLabel": "Specific Antimicrobials",
+"questionType": "MCQ",
+"stem": "Co-trimoxazole blocks bacterial folate synthesis at:",
+"choices": {
+"A": "Dihydropteroate synthase and dihydrofolate reductase",
+"B": "DNA gyrase",
+"C": "The 30S ribosome",
+"D": "Cell wall synthesis"
+},
+"correctAnswer": "A",
+"correctAnswerText": "Dihydropteroate synthase and dihydrofolate reductase",
+"rationale": "Sulfamethoxazole and trimethoprim block two steps in sequence.",
+"choiceRationales": {
+"A": "Correct. Two sequential steps.",
+"B": "Quinolones inhibit gyrase.",
+"C": "Aminoglycosides bind 30S.",
+"D": "Beta-lactams block the cell wall."
+},
+"questionBankCategory": "GENERATED",
+"origin": "GENERATED",
+"generationSource": "Written by Claude, patterned on this concept's samplex questions",
+"bookTitle": "Katzung's Basic & Clinical Pharmacology",
+"bookEdition": "16e",
+"bookChapter": "Ch. 46 Sulfonamides, Trimethoprim, & Quinolones"
+}
+],
+"Synergy: beta-lactam + aminoglycoside and co-trimoxazole": [
+{
+"id": "GEN-PHARMA-SAB-018",
+"subject": "PHARMA",
+"topic": "Specific Antimicrobials",
+"lectureLabel": "Specific Antimicrobials",
+"questionType": "MCQ",
+"stem": "Ampicillin plus gentamicin is synergistic against enterococci because:",
+"choices": {
+"A": "The cell wall agent lets the aminoglycoside enter",
+"B": "Gentamicin blocks beta-lactamase",
+"C": "Both bind 30S",
+"D": "Ampicillin raises gentamicin absorption"
+},
+"correctAnswer": "A",
+"correctAnswerText": "The cell wall agent lets the aminoglycoside enter",
+"rationale": "Cell wall damage increases aminoglycoside uptake.",
+"choiceRationales": {
+"A": "Correct. Wall damage helps entry.",
+"B": "Gentamicin does not block beta-lactamase.",
+"C": "Ampicillin does not bind ribosomes.",
+"D": "Absorption is not the issue."
+},
+"questionBankCategory": "GENERATED",
+"origin": "GENERATED",
+"generationSource": "Written by Claude, patterned on this concept's samplex questions",
+"bookTitle": "Katzung's Basic & Clinical Pharmacology",
+"bookEdition": "16e",
+"bookChapter": "Ch. 45 Aminoglycosides & Spectinomycin"
+}
+],
+"Bactericidal vs bacteriostatic": [
+{
+"id": "GEN-PHARMA-SAB-019",
+"subject": "PHARMA",
+"topic": "Specific Antimicrobials",
+"lectureLabel": "Specific Antimicrobials",
+"questionType": "MCQ",
+"stem": "Which drug is usually bacteriostatic?",
+"choices": {
+"A": "Doxycycline",
+"B": "Gentamicin",
+"C": "Ceftriaxone",
+"D": "Ciprofloxacin"
+},
+"correctAnswer": "A",
+"correctAnswerText": "Doxycycline",
+"rationale": "Tetracyclines, macrolides, clindamycin and linezolid are mostly bacteriostatic.",
+"choiceRationales": {
+"A": "Correct. Doxycycline is bacteriostatic.",
+"B": "Aminoglycosides are bactericidal.",
+"C": "Beta-lactams are bactericidal.",
+"D": "Quinolones are bactericidal."
+},
+"questionBankCategory": "GENERATED",
+"origin": "GENERATED",
+"generationSource": "Written by Claude, patterned on this concept's samplex questions",
+"bookTitle": "Katzung's Basic & Clinical Pharmacology",
+"bookEdition": "16e",
+"bookChapter": "Ch. 44 Tetracyclines, Macrolides, Clindamycin, Chloramphenicol, Streptogramins, & Oxazolidinones"
+}
+],
+"Spectrum gaps: organisms a drug misses": [
+{
+"id": "GEN-PHARMA-SAB-020",
+"subject": "PHARMA",
+"topic": "Specific Antimicrobials",
+"lectureLabel": "Specific Antimicrobials",
+"questionType": "MCQ",
+"stem": "Which organism is NOT covered by cephalosporins?",
+"choices": {
+"A": "Enterococcus",
+"B": "Streptococcus pneumoniae",
+"C": "E. coli",
+"D": "Haemophilus influenzae"
+},
+"correctAnswer": "A",
+"correctAnswerText": "Enterococcus",
+"rationale": "Listeria, atypicals, MRSA (except ceftaroline) and enterococci are cephalosporin gaps.",
+"choiceRationales": {
+"A": "Correct. Enterococci are not covered.",
+"B": "Pneumococcus is covered.",
+"C": "E. coli is usually covered.",
+"D": "H. influenzae is covered."
+},
+"questionBankCategory": "GENERATED",
+"origin": "GENERATED",
+"generationSource": "Written by Claude, patterned on this concept's samplex questions",
+"bookTitle": "Katzung's Basic & Clinical Pharmacology",
+"bookEdition": "16e",
+"bookChapter": "Ch. 43 Beta-Lactam & Other Cell Wall- & Membrane-Active Antibiotics"
+}
+],
+"Pneumonia and other respiratory infections": [
+{
+"id": "GEN-PHARMA-SAB-021",
+"subject": "PHARMA",
+"topic": "Specific Antimicrobials",
+"lectureLabel": "Specific Antimicrobials",
+"questionType": "MCQ",
+"stem": "For community-acquired pneumonia in a healthy outpatient, a common choice is:",
+"choices": {
+"A": "Amoxicillin or doxycycline",
+"B": "IV meropenem",
+"C": "Vancomycin",
+"D": "Gentamicin"
+},
+"correctAnswer": "A",
+"correctAnswerText": "Amoxicillin or doxycycline",
+"rationale": "Narrow oral therapy covers pneumococcus; a macrolide is used where resistance is low.",
+"choiceRationales": {
+"A": "Correct. These are outpatient options.",
+"B": "Carbapenems are not needed.",
+"C": "MRSA cover is not routine.",
+"D": "Aminoglycosides are not used."
+},
+"questionBankCategory": "GENERATED",
+"origin": "GENERATED",
+"generationSource": "Written by Claude, patterned on this concept's samplex questions",
+"bookTitle": "Katzung's Basic & Clinical Pharmacology",
+"bookEdition": "16e",
+"bookChapter": "Ch. 51 Clinical Use of Antimicrobial Agents"
+}
+],
+"Bacterial meningitis: drug choice and CSF penetration": [
+{
+"id": "GEN-PHARMA-SAB-022",
+"subject": "PHARMA",
+"topic": "Specific Antimicrobials",
+"lectureLabel": "Specific Antimicrobials",
+"questionType": "MCQ",
+"stem": "Empiric therapy for bacterial meningitis in adults over 50 includes ampicillin to cover:",
+"choices": {
+"A": "Listeria monocytogenes",
+"B": "Pseudomonas",
+"C": "MRSA",
+"D": "Anaerobes"
+},
+"correctAnswer": "A",
+"correctAnswerText": "Listeria monocytogenes",
+"rationale": "Ceftriaxone and vancomycin plus ampicillin are used because cephalosporins miss Listeria.",
+"choiceRationales": {
+"A": "Correct. Ampicillin covers Listeria.",
+"B": "Pseudomonas is not the target.",
+"C": "Vancomycin covers resistant pneumococcus.",
+"D": "Anaerobes are not the target."
+},
+"questionBankCategory": "GENERATED",
+"origin": "GENERATED",
+"generationSource": "Written by Claude, patterned on this concept's samplex questions",
+"bookTitle": "Katzung's Basic & Clinical Pharmacology",
+"bookEdition": "16e",
+"bookChapter": "Ch. 51 Clinical Use of Antimicrobial Agents"
+}
+],
+"Typhoid, cholera, shigellosis and leptospirosis": [
+{
+"id": "GEN-PHARMA-SAB-023",
+"subject": "PHARMA",
+"topic": "Specific Antimicrobials",
+"lectureLabel": "Specific Antimicrobials",
+"questionType": "MCQ",
+"stem": "Which drug is commonly used for uncomplicated typhoid fever where quinolone resistance is high?",
+"choices": {
+"A": "Azithromycin",
+"B": "Penicillin G",
+"C": "Clindamycin",
+"D": "Metronidazole"
+},
+"correctAnswer": "A",
+"correctAnswerText": "Azithromycin",
+"rationale": "Azithromycin or ceftriaxone are used when quinolone resistance is common.",
+"choiceRationales": {
+"A": "Correct. Azithromycin is widely used.",
+"B": "Penicillin is not used.",
+"C": "Clindamycin is not used.",
+"D": "Metronidazole is not used."
+},
+"questionBankCategory": "GENERATED",
+"origin": "GENERATED",
+"generationSource": "Written by Claude, patterned on this concept's samplex questions",
+"bookTitle": "Katzung's Basic & Clinical Pharmacology",
+"bookEdition": "16e",
+"bookChapter": "Ch. 51 Clinical Use of Antimicrobial Agents"
+}
+],
+"STIs: gonorrhea, chlamydia, syphilis and PID": [
+{
+"id": "GEN-PHARMA-SAB-024",
+"subject": "PHARMA",
+"topic": "Specific Antimicrobials",
+"lectureLabel": "Specific Antimicrobials",
+"questionType": "MCQ",
+"stem": "Primary syphilis is treated with:",
+"choices": {
+"A": "Benzathine penicillin G IM",
+"B": "Ciprofloxacin",
+"C": "Metronidazole",
+"D": "Vancomycin"
+},
+"correctAnswer": "A",
+"correctAnswerText": "Benzathine penicillin G IM",
+"rationale": "One IM dose treats early syphilis; doxycycline is an alternative.",
+"choiceRationales": {
+"A": "Correct. Benzathine penicillin is standard.",
+"B": "Quinolones are not used.",
+"C": "Metronidazole does not treat syphilis.",
+"D": "Vancomycin is not used."
+},
+"questionBankCategory": "GENERATED",
+"origin": "GENERATED",
+"generationSource": "Written by Claude, patterned on this concept's samplex questions",
+"bookTitle": "Katzung's Basic & Clinical Pharmacology",
+"bookEdition": "16e",
+"bookChapter": "Ch. 51 Clinical Use of Antimicrobial Agents"
+}
+],
+"Skin infections: impetigo and cellulitis": [
+{
+"id": "GEN-PHARMA-SAB-025",
+"subject": "PHARMA",
+"topic": "Specific Antimicrobials",
+"lectureLabel": "Specific Antimicrobials",
+"questionType": "MCQ",
+"stem": "Limited impetigo is often treated with:",
+"choices": {
+"A": "Topical mupirocin",
+"B": "IV vancomycin",
+"C": "Oral ciprofloxacin",
+"D": "IV gentamicin"
+},
+"correctAnswer": "A",
+"correctAnswerText": "Topical mupirocin",
+"rationale": "Topical therapy suffices for small areas; oral antibiotics for extensive disease.",
+"choiceRationales": {
+"A": "Correct. Mupirocin is used.",
+"B": "IV vancomycin is not needed.",
+"C": "Quinolones are not first-line.",
+"D": "Aminoglycosides are not used."
+},
+"questionBankCategory": "GENERATED",
+"origin": "GENERATED",
+"generationSource": "Written by Claude, patterned on this concept's samplex questions",
+"bookTitle": "Katzung's Basic & Clinical Pharmacology",
+"bookEdition": "16e",
+"bookChapter": "Ch. 51 Clinical Use of Antimicrobial Agents"
+}
+],
+"Febrile neutropenia and sepsis": [
+{
+"id": "GEN-PHARMA-SAB-026",
+"subject": "PHARMA",
+"topic": "Specific Antimicrobials",
+"lectureLabel": "Specific Antimicrobials",
+"questionType": "MCQ",
+"stem": "Empiric therapy for febrile neutropenia must cover:",
+"choices": {
+"A": "Pseudomonas aeruginosa",
+"B": "Only gram-positive cocci",
+"C": "Only anaerobes",
+"D": "Only fungi"
+},
+"correctAnswer": "A",
+"correctAnswerText": "Pseudomonas aeruginosa",
+"rationale": "Cefepime, piperacillin–tazobactam or a carbapenem is started promptly.",
+"choiceRationales": {
+"A": "Correct. Pseudomonas must be covered.",
+"B": "Gram-negatives are the main concern.",
+"C": "Anaerobes are not the focus.",
+"D": "Fungi are added later if fever persists."
+},
+"questionBankCategory": "GENERATED",
+"origin": "GENERATED",
+"generationSource": "Written by Claude, patterned on this concept's samplex questions",
+"bookTitle": "Katzung's Basic & Clinical Pharmacology",
+"bookEdition": "16e",
+"bookChapter": "Ch. 51 Clinical Use of Antimicrobial Agents"
+}
+],
+"Prophylaxis: surgical, endocarditis, rheumatic fever and contacts": [
+{
+"id": "GEN-PHARMA-SAB-027",
+"subject": "PHARMA",
+"topic": "Specific Antimicrobials",
+"lectureLabel": "Specific Antimicrobials",
+"questionType": "MCQ",
+"stem": "Secondary prophylaxis of rheumatic fever uses:",
+"choices": {
+"A": "Benzathine penicillin G every 3–4 weeks",
+"B": "Daily ciprofloxacin",
+"C": "Metronidazole",
+"D": "Vancomycin"
+},
+"correctAnswer": "A",
+"correctAnswerText": "Benzathine penicillin G every 3–4 weeks",
+"rationale": "Long-acting penicillin prevents recurrent strep infection.",
+"choiceRationales": {
+"A": "Correct. This is standard.",
+"B": "Quinolones are not used.",
+"C": "Metronidazole does not cover strep.",
+"D": "Vancomycin is not used."
+},
+"questionBankCategory": "GENERATED",
+"origin": "GENERATED",
+"generationSource": "Written by Claude, patterned on this concept's samplex questions",
+"bookTitle": "Katzung's Basic & Clinical Pharmacology",
+"bookEdition": "16e",
+"bookChapter": "Ch. 51 Clinical Use of Antimicrobial Agents"
+}
+],
+"Antibiotics in pregnancy, neonates and children": [
+{
+"id": "GEN-PHARMA-SAB-028",
+"subject": "PHARMA",
+"topic": "Specific Antimicrobials",
+"lectureLabel": "Specific Antimicrobials",
+"questionType": "MCQ",
+"stem": "Which antibiotic is avoided in pregnancy because it stains fetal teeth and bones?",
+"choices": {
+"A": "Tetracycline",
+"B": "Amoxicillin",
+"C": "Azithromycin",
+"D": "Cephalexin"
+},
+"correctAnswer": "A",
+"correctAnswerText": "Tetracycline",
+"rationale": "Tetracyclines deposit in calcifying tissue.",
+"choiceRationales": {
+"A": "Correct. Tetracyclines are avoided.",
+"B": "Amoxicillin is safe.",
+"C": "Azithromycin is safe.",
+"D": "Cephalexin is safe."
+},
+"questionBankCategory": "GENERATED",
+"origin": "GENERATED",
+"generationSource": "Written by Claude, patterned on this concept's samplex questions",
+"bookTitle": "Katzung's Basic & Clinical Pharmacology",
+"bookEdition": "16e",
+"bookChapter": "Ch. 44 Tetracyclines, Macrolides, Clindamycin, Chloramphenicol, Streptogramins, & Oxazolidinones"
+}
+],
+"Food effects, elimination and renal or hepatic dosing": [
+{
+"id": "GEN-PHARMA-SAB-029",
+"subject": "PHARMA",
+"topic": "Specific Antimicrobials",
+"lectureLabel": "Specific Antimicrobials",
+"questionType": "MCQ",
+"stem": "Which antibiotic needs dose adjustment in kidney failure?",
+"choices": {
+"A": "Gentamicin",
+"B": "Ceftriaxone",
+"C": "Doxycycline",
+"D": "Clindamycin"
+},
+"correctAnswer": "A",
+"correctAnswerText": "Gentamicin",
+"rationale": "Aminoglycosides are renally cleared and toxic when they accumulate.",
+"choiceRationales": {
+"A": "Correct. Gentamicin needs renal dosing.",
+"B": "Ceftriaxone has biliary elimination.",
+"C": "Doxycycline is not renally cleared.",
+"D": "Clindamycin is hepatically cleared."
+},
+"questionBankCategory": "GENERATED",
+"origin": "GENERATED",
+"generationSource": "Written by Claude, patterned on this concept's samplex questions",
+"bookTitle": "Katzung's Basic & Clinical Pharmacology",
+"bookEdition": "16e",
+"bookChapter": "Ch. 51 Clinical Use of Antimicrobial Agents"
+}
+],
+"Mechanism of action across antibiotic classes": [
+{
+"id": "GEN-PHARMA-SAB-030",
+"subject": "PHARMA",
+"topic": "Specific Antimicrobials",
+"lectureLabel": "Specific Antimicrobials",
+"questionType": "MCQ",
+"stem": "Which drug inhibits DNA gyrase and topoisomerase IV?",
+"choices": {
+"A": "Ciprofloxacin",
+"B": "Rifampin",
+"C": "Metronidazole",
+"D": "Vancomycin"
+},
+"correctAnswer": "A",
+"correctAnswerText": "Ciprofloxacin",
+"rationale": "Quinolones trap these enzymes on DNA, causing breaks.",
+"choiceRationales": {
+"A": "Correct. Quinolones inhibit gyrase.",
+"B": "Rifampin inhibits RNA polymerase.",
+"C": "Metronidazole damages DNA through radicals.",
+"D": "Vancomycin inhibits cell wall synthesis."
+},
+"questionBankCategory": "GENERATED",
+"origin": "GENERATED",
+"generationSource": "Written by Claude, patterned on this concept's samplex questions",
+"bookTitle": "Katzung's Basic & Clinical Pharmacology",
+"bookEdition": "16e",
+"bookChapter": "Ch. 46 Sulfonamides, Trimethoprim, & Quinolones"
+}
+],
+"Matching a drug to its adverse effect": [
+{
+"id": "GEN-PHARMA-SAB-031",
+"subject": "PHARMA",
+"topic": "Specific Antimicrobials",
+"lectureLabel": "Specific Antimicrobials",
+"questionType": "MCQ",
+"stem": "Which pairing of antibiotic and adverse effect is correct?",
+"choices": {
+"A": "Clindamycin — C. difficile colitis",
+"B": "Vancomycin — tooth staining",
+"C": "Doxycycline — red man syndrome",
+"D": "Gentamicin — gray baby syndrome"
+},
+"correctAnswer": "A",
+"correctAnswerText": "Clindamycin — C. difficile colitis",
+"rationale": "Clindamycin is strongly linked to C. difficile.",
+"choiceRationales": {
+"A": "Correct. This pairing is right.",
+"B": "Tooth staining is a tetracycline effect.",
+"C": "Red man is a vancomycin effect.",
+"D": "Gray baby is a chloramphenicol effect."
+},
+"questionBankCategory": "GENERATED",
+"origin": "GENERATED",
+"generationSource": "Written by Claude, patterned on this concept's samplex questions",
+"bookTitle": "Katzung's Basic & Clinical Pharmacology",
+"bookEdition": "16e",
+"bookChapter": "Ch. 44 Tetracyclines, Macrolides, Clindamycin, Chloramphenicol, Streptogramins, & Oxazolidinones"
+}
+]
+},
+"Anti-Mycobacterials, Anti-Fungals": {
+"TB bacillary subpopulations and which drug hits each": [
+{
+"id": "GEN-PHARMA-MYC-001",
+"subject": "PHARMA",
+"topic": "Anti-Mycobacterials, Anti-Fungals",
+"lectureLabel": "Anti-Mycobacterials, Anti-Fungals",
+"questionType": "MCQ",
+"stem": "Which drug acts best on slow-growing bacilli in acidic environments inside macrophages?",
+"choices": {
+"A": "Pyrazinamide",
+"B": "Isoniazid",
+"C": "Streptomycin",
+"D": "Ethambutol"
+},
+"correctAnswer": "A",
+"correctAnswerText": "Pyrazinamide",
+"rationale": "Pyrazinamide works at acid pH, which is why it shortens therapy to 6 months.",
+"choiceRationales": {
+"A": "Correct. Pyrazinamide targets acidic sites.",
+"B": "Isoniazid targets rapidly dividing bacilli.",
+"C": "Streptomycin acts extracellularly.",
+"D": "Ethambutol is mainly bacteriostatic."
+},
+"questionBankCategory": "GENERATED",
+"origin": "GENERATED",
+"generationSource": "Written by Claude, patterned on this concept's samplex questions",
+"bookTitle": "Katzung's Basic & Clinical Pharmacology",
+"bookEdition": "16e",
+"bookChapter": "Ch. 47 Antimycobacterial Drugs"
+}
+],
+"Why TB needs combination therapy; DOTS and resistance": [
+{
+"id": "GEN-PHARMA-MYC-002",
+"subject": "PHARMA",
+"topic": "Anti-Mycobacterials, Anti-Fungals",
+"lectureLabel": "Anti-Mycobacterials, Anti-Fungals",
+"questionType": "MCQ",
+"stem": "TB is always treated with multiple drugs because:",
+"choices": {
+"A": "Resistant mutants exist in large bacillary populations",
+"B": "One drug causes too many side effects",
+"C": "They need to be absorbed together",
+"D": "It shortens therapy to one week"
+},
+"correctAnswer": "A",
+"correctAnswerText": "Resistant mutants exist in large bacillary populations",
+"rationale": "A second drug kills mutants resistant to the first.",
+"choiceRationales": {
+"A": "Correct. Combinations prevent resistance.",
+"B": "Toxicity is not the reason.",
+"C": "Absorption is not the reason.",
+"D": "Therapy is still months long."
+},
+"questionBankCategory": "GENERATED",
+"origin": "GENERATED",
+"generationSource": "Written by Claude, patterned on this concept's samplex questions",
+"bookTitle": "Katzung's Basic & Clinical Pharmacology",
+"bookEdition": "16e",
+"bookChapter": "Ch. 47 Antimycobacterial Drugs"
+}
+],
+"Mechanisms of anti-TB drugs": [
+{
+"id": "GEN-PHARMA-MYC-003",
+"subject": "PHARMA",
+"topic": "Anti-Mycobacterials, Anti-Fungals",
+"lectureLabel": "Anti-Mycobacterials, Anti-Fungals",
+"questionType": "MCQ",
+"stem": "Isoniazid works by:",
+"choices": {
+"A": "Inhibiting mycolic acid synthesis after activation by KatG",
+"B": "Inhibiting RNA polymerase",
+"C": "Inhibiting arabinosyl transferase",
+"D": "Binding the 30S ribosome"
+},
+"correctAnswer": "A",
+"correctAnswerText": "Inhibiting mycolic acid synthesis after activation by KatG",
+"rationale": "It is a prodrug activated by mycobacterial catalase-peroxidase.",
+"choiceRationales": {
+"A": "Correct. It blocks mycolic acid synthesis.",
+"B": "Rifampin inhibits RNA polymerase.",
+"C": "Ethambutol inhibits arabinosyl transferase.",
+"D": "Streptomycin binds 30S."
+},
+"questionBankCategory": "GENERATED",
+"origin": "GENERATED",
+"generationSource": "Written by Claude, patterned on this concept's samplex questions",
+"bookTitle": "Katzung's Basic & Clinical Pharmacology",
+"bookEdition": "16e",
+"bookChapter": "Ch. 47 Antimycobacterial Drugs"
+}
+],
+"TB resistance genes: katG, inhA, rpoB, embB, pncA": [
+{
+"id": "GEN-PHARMA-MYC-004",
+"subject": "PHARMA",
+"topic": "Anti-Mycobacterials, Anti-Fungals",
+"lectureLabel": "Anti-Mycobacterials, Anti-Fungals",
+"questionType": "MCQ",
+"stem": "Rifampicin resistance is usually due to mutations in:",
+"choices": {
+"A": "rpoB",
+"B": "katG",
+"C": "pncA",
+"D": "embB"
+},
+"correctAnswer": "A",
+"correctAnswerText": "rpoB",
+"rationale": "rpoB encodes the RNA polymerase beta subunit; it is detected by GeneXpert.",
+"choiceRationales": {
+"A": "Correct. rpoB mutations cause rifampicin resistance.",
+"B": "katG relates to isoniazid.",
+"C": "pncA relates to pyrazinamide.",
+"D": "embB relates to ethambutol."
+},
+"questionBankCategory": "GENERATED",
+"origin": "GENERATED",
+"generationSource": "Written by Claude, patterned on this concept's samplex questions",
+"bookTitle": "Katzung's Basic & Clinical Pharmacology",
+"bookEdition": "16e",
+"bookChapter": "Ch. 47 Antimycobacterial Drugs"
+}
+],
+"Isoniazid: hepatotoxicity, neuropathy and pyridoxine": [
+{
+"id": "GEN-PHARMA-MYC-005",
+"subject": "PHARMA",
+"topic": "Anti-Mycobacterials, Anti-Fungals",
+"lectureLabel": "Anti-Mycobacterials, Anti-Fungals",
+"questionType": "MCQ",
+"stem": "Pyridoxine is given with isoniazid to prevent:",
+"choices": {
+"A": "Peripheral neuropathy",
+"B": "Hepatotoxicity",
+"C": "Optic neuritis",
+"D": "Hyperuricemia"
+},
+"correctAnswer": "A",
+"correctAnswerText": "Peripheral neuropathy",
+"rationale": "Isoniazid increases vitamin B6 loss.",
+"choiceRationales": {
+"A": "Correct. B6 prevents neuropathy.",
+"B": "B6 does not prevent hepatitis.",
+"C": "Optic neuritis is from ethambutol.",
+"D": "Hyperuricemia is from pyrazinamide."
+},
+"questionBankCategory": "GENERATED",
+"origin": "GENERATED",
+"generationSource": "Written by Claude, patterned on this concept's samplex questions",
+"bookTitle": "Katzung's Basic & Clinical Pharmacology",
+"bookEdition": "16e",
+"bookChapter": "Ch. 47 Antimycobacterial Drugs"
+}
+],
+"Rifampicin: orange secretions, CYP induction, rifabutin in HIV": [
+{
+"id": "GEN-PHARMA-MYC-006",
+"subject": "PHARMA",
+"topic": "Anti-Mycobacterials, Anti-Fungals",
+"lectureLabel": "Anti-Mycobacterials, Anti-Fungals",
+"questionType": "MCQ",
+"stem": "Why is rifabutin preferred over rifampicin in HIV patients on protease inhibitors?",
+"choices": {
+"A": "It is a weaker CYP3A4 inducer",
+"B": "It is more potent against TB",
+"C": "It has no side effects",
+"D": "It is cheaper"
+},
+"correctAnswer": "A",
+"correctAnswerText": "It is a weaker CYP3A4 inducer",
+"rationale": "Rifampicin lowers protease inhibitor levels too much.",
+"choiceRationales": {
+"A": "Correct. Less induction.",
+"B": "Potency is similar.",
+"C": "It still has side effects.",
+"D": "Cost is not the reason."
+},
+"questionBankCategory": "GENERATED",
+"origin": "GENERATED",
+"generationSource": "Written by Claude, patterned on this concept's samplex questions",
+"bookTitle": "Katzung's Basic & Clinical Pharmacology",
+"bookEdition": "16e",
+"bookChapter": "Ch. 47 Antimycobacterial Drugs"
+}
+],
+"Ethambutol and pyrazinamide: vision, uric acid, 6-month therapy": [
+{
+"id": "GEN-PHARMA-MYC-007",
+"subject": "PHARMA",
+"topic": "Anti-Mycobacterials, Anti-Fungals",
+"lectureLabel": "Anti-Mycobacterials, Anti-Fungals",
+"questionType": "MCQ",
+"stem": "Before starting ethambutol, which test is done?",
+"choices": {
+"A": "Visual acuity and red-green color vision",
+"B": "Hearing test",
+"C": "Uric acid",
+"D": "Liver biopsy"
+},
+"correctAnswer": "A",
+"correctAnswerText": "Visual acuity and red-green color vision",
+"rationale": "Ethambutol can cause optic neuritis.",
+"choiceRationales": {
+"A": "Correct. Vision is checked.",
+"B": "Hearing is checked with streptomycin.",
+"C": "Uric acid relates to pyrazinamide.",
+"D": "Biopsy is not needed."
+},
+"questionBankCategory": "GENERATED",
+"origin": "GENERATED",
+"generationSource": "Written by Claude, patterned on this concept's samplex questions",
+"bookTitle": "Katzung's Basic & Clinical Pharmacology",
+"bookEdition": "16e",
+"bookChapter": "Ch. 47 Antimycobacterial Drugs"
+}
+],
+"Anti-TB drug-induced liver injury: what to stop and reintroduce": [
+{
+"id": "GEN-PHARMA-MYC-008",
+"subject": "PHARMA",
+"topic": "Anti-Mycobacterials, Anti-Fungals",
+"lectureLabel": "Anti-Mycobacterials, Anti-Fungals",
+"questionType": "MCQ",
+"stem": "Which first-line TB drugs are hepatotoxic?",
+"choices": {
+"A": "Isoniazid, rifampicin and pyrazinamide",
+"B": "Ethambutol only",
+"C": "Streptomycin only",
+"D": "None of them"
+},
+"correctAnswer": "A",
+"correctAnswerText": "Isoniazid, rifampicin and pyrazinamide",
+"rationale": "Ethambutol is not hepatotoxic and can be continued during an LFT flare.",
+"choiceRationales": {
+"A": "Correct. These three are hepatotoxic.",
+"B": "Ethambutol is not hepatotoxic.",
+"C": "Streptomycin is not hepatotoxic.",
+"D": "Three of them are."
+},
+"questionBankCategory": "GENERATED",
+"origin": "GENERATED",
+"generationSource": "Written by Claude, patterned on this concept's samplex questions",
+"bookTitle": "Katzung's Basic & Clinical Pharmacology",
+"bookEdition": "16e",
+"bookChapter": "Ch. 47 Antimycobacterial Drugs"
+}
+],
+"Streptomycin and second-line drugs for MDR-TB": [
+{
+"id": "GEN-PHARMA-MYC-009",
+"subject": "PHARMA",
+"topic": "Anti-Mycobacterials, Anti-Fungals",
+"lectureLabel": "Anti-Mycobacterials, Anti-Fungals",
+"questionType": "MCQ",
+"stem": "MDR-TB is resistance to at least:",
+"choices": {
+"A": "Isoniazid and rifampicin",
+"B": "Ethambutol only",
+"C": "Pyrazinamide only",
+"D": "Streptomycin only"
+},
+"correctAnswer": "A",
+"correctAnswerText": "Isoniazid and rifampicin",
+"rationale": "Bedaquiline, linezolid and fluoroquinolones are used in MDR regimens.",
+"choiceRationales": {
+"A": "Correct. INH and RIF resistance defines MDR-TB.",
+"B": "That is not MDR.",
+"C": "That is not MDR.",
+"D": "That is not MDR."
+},
+"questionBankCategory": "GENERATED",
+"origin": "GENERATED",
+"generationSource": "Written by Claude, patterned on this concept's samplex questions",
+"bookTitle": "Katzung's Basic & Clinical Pharmacology",
+"bookEdition": "16e",
+"bookChapter": "Ch. 47 Antimycobacterial Drugs"
+}
+],
+"TB regimens: categories, extrapulmonary, pregnancy, children, latent TB": [
+{
+"id": "GEN-PHARMA-MYC-010",
+"subject": "PHARMA",
+"topic": "Anti-Mycobacterials, Anti-Fungals",
+"lectureLabel": "Anti-Mycobacterials, Anti-Fungals",
+"questionType": "MCQ",
+"stem": "Standard treatment for drug-sensitive pulmonary TB is:",
+"choices": {
+"A": "2 months HRZE then 4 months HR",
+"B": "6 months of isoniazid alone",
+"C": "2 weeks of rifampicin",
+"D": "12 months of streptomycin"
+},
+"correctAnswer": "A",
+"correctAnswerText": "2 months HRZE then 4 months HR",
+"rationale": "The intensive phase kills most bacilli; the continuation phase sterilizes.",
+"choiceRationales": {
+"A": "Correct. 2HRZE/4HR is standard.",
+"B": "Monotherapy breeds resistance.",
+"C": "Far too short.",
+"D": "Not standard therapy."
+},
+"questionBankCategory": "GENERATED",
+"origin": "GENERATED",
+"generationSource": "Written by Claude, patterned on this concept's samplex questions",
+"bookTitle": "Katzung's Basic & Clinical Pharmacology",
+"bookEdition": "16e",
+"bookChapter": "Ch. 47 Antimycobacterial Drugs"
+}
+],
+"Food effects on anti-TB drug absorption": [
+{
+"id": "GEN-PHARMA-MYC-011",
+"subject": "PHARMA",
+"topic": "Anti-Mycobacterials, Anti-Fungals",
+"lectureLabel": "Anti-Mycobacterials, Anti-Fungals",
+"questionType": "MCQ",
+"stem": "Rifampicin and isoniazid are best taken:",
+"choices": {
+"A": "On an empty stomach",
+"B": "With a fatty meal",
+"C": "With antacids",
+"D": "With milk"
+},
+"correctAnswer": "A",
+"correctAnswerText": "On an empty stomach",
+"rationale": "Food lowers their absorption.",
+"choiceRationales": {
+"A": "Correct. Empty stomach is best.",
+"B": "Food reduces absorption.",
+"C": "Antacids reduce absorption.",
+"D": "Milk is not recommended."
+},
+"questionBankCategory": "GENERATED",
+"origin": "GENERATED",
+"generationSource": "Written by Claude, patterned on this concept's samplex questions",
+"bookTitle": "Katzung's Basic & Clinical Pharmacology",
+"bookEdition": "16e",
+"bookChapter": "Ch. 47 Antimycobacterial Drugs"
+}
+],
+"Leprosy: dapsone, clofazimine and multidrug therapy": [
+{
+"id": "GEN-PHARMA-MYC-012",
+"subject": "PHARMA",
+"topic": "Anti-Mycobacterials, Anti-Fungals",
+"lectureLabel": "Anti-Mycobacterials, Anti-Fungals",
+"questionType": "MCQ",
+"stem": "Which leprosy drug causes red-brown skin discoloration?",
+"choices": {
+"A": "Clofazimine",
+"B": "Dapsone",
+"C": "Rifampicin",
+"D": "Thalidomide"
+},
+"correctAnswer": "A",
+"correctAnswerText": "Clofazimine",
+"rationale": "Clofazimine is a dye that deposits in skin.",
+"choiceRationales": {
+"A": "Correct. Clofazimine discolors skin.",
+"B": "Dapsone causes hemolysis.",
+"C": "Rifampicin colors secretions orange.",
+"D": "Thalidomide treats ENL."
+},
+"questionBankCategory": "GENERATED",
+"origin": "GENERATED",
+"generationSource": "Written by Claude, patterned on this concept's samplex questions",
+"bookTitle": "Katzung's Basic & Clinical Pharmacology",
+"bookEdition": "16e",
+"bookChapter": "Ch. 47 Antimycobacterial Drugs"
+},
+{
+"id": "GEN-PHARMA-MYC-013",
+"subject": "PHARMA",
+"topic": "Anti-Mycobacterials, Anti-Fungals",
+"lectureLabel": "Anti-Mycobacterials, Anti-Fungals",
+"questionType": "MCQ",
+"stem": "Dapsone can cause hemolysis in patients with:",
+"choices": {
+"A": "G6PD deficiency",
+"B": "Slow acetylator status only",
+"C": "HLA-B*1502",
+"D": "Penicillin allergy"
+},
+"correctAnswer": "A",
+"correctAnswerText": "G6PD deficiency",
+"rationale": "Dapsone also causes methemoglobinemia.",
+"choiceRationales": {
+"A": "Correct. G6PD deficiency raises hemolysis risk.",
+"B": "That is not the main risk.",
+"C": "That relates to carbamazepine.",
+"D": "Not related."
+},
+"questionBankCategory": "GENERATED",
+"origin": "GENERATED",
+"generationSource": "Written by Claude, patterned on this concept's samplex questions",
+"bookTitle": "Katzung's Basic & Clinical Pharmacology",
+"bookEdition": "16e",
+"bookChapter": "Ch. 47 Antimycobacterial Drugs"
+}
+],
+"Antifungal mechanisms by class": [
+{
+"id": "GEN-PHARMA-MYC-014",
+"subject": "PHARMA",
+"topic": "Anti-Mycobacterials, Anti-Fungals",
+"lectureLabel": "Anti-Mycobacterials, Anti-Fungals",
+"questionType": "MCQ",
+"stem": "Echinocandins such as caspofungin act by:",
+"choices": {
+"A": "Inhibiting beta-1,3-glucan synthesis in the fungal cell wall",
+"B": "Binding ergosterol",
+"C": "Inhibiting ergosterol synthesis",
+"D": "Inhibiting fungal DNA synthesis"
+},
+"correctAnswer": "A",
+"correctAnswerText": "Inhibiting beta-1,3-glucan synthesis in the fungal cell wall",
+"rationale": "They are used for invasive candidiasis.",
+"choiceRationales": {
+"A": "Correct. They block glucan synthesis.",
+"B": "Amphotericin binds ergosterol.",
+"C": "Azoles inhibit ergosterol synthesis.",
+"D": "Flucytosine inhibits DNA and RNA synthesis."
+},
+"questionBankCategory": "GENERATED",
+"origin": "GENERATED",
+"generationSource": "Written by Claude, patterned on this concept's samplex questions",
+"bookTitle": "Katzung's Basic & Clinical Pharmacology",
+"bookEdition": "16e",
+"bookChapter": "Ch. 48 Antifungal Agents"
+}
+],
+"Amphotericin B: infusion reaction, nephrotoxicity, lipid forms": [
+{
+"id": "GEN-PHARMA-MYC-015",
+"subject": "PHARMA",
+"topic": "Anti-Mycobacterials, Anti-Fungals",
+"lectureLabel": "Anti-Mycobacterials, Anti-Fungals",
+"questionType": "MCQ",
+"stem": "Lipid formulations of amphotericin B are used mainly to:",
+"choices": {
+"A": "Reduce nephrotoxicity",
+"B": "Increase oral absorption",
+"C": "Cover bacteria",
+"D": "Shorten infusion reactions only"
+},
+"correctAnswer": "A",
+"correctAnswerText": "Reduce nephrotoxicity",
+"rationale": "They deliver drug to tissues with less kidney exposure.",
+"choiceRationales": {
+"A": "Correct. Less nephrotoxicity.",
+"B": "They are not oral.",
+"C": "They do not cover bacteria.",
+"D": "Their main benefit is renal."
+},
+"questionBankCategory": "GENERATED",
+"origin": "GENERATED",
+"generationSource": "Written by Claude, patterned on this concept's samplex questions",
+"bookTitle": "Katzung's Basic & Clinical Pharmacology",
+"bookEdition": "16e",
+"bookChapter": "Ch. 48 Antifungal Agents"
+}
+],
+"Azoles: CYP interactions, QT effects and endocrine effects": [
+{
+"id": "GEN-PHARMA-MYC-016",
+"subject": "PHARMA",
+"topic": "Anti-Mycobacterials, Anti-Fungals",
+"lectureLabel": "Anti-Mycobacterials, Anti-Fungals",
+"questionType": "MCQ",
+"stem": "Ketoconazole can cause gynecomastia because it:",
+"choices": {
+"A": "Inhibits human steroid synthesis",
+"B": "Blocks estrogen receptors",
+"C": "Stimulates prolactin",
+"D": "Inhibits aromatase only"
+},
+"correctAnswer": "A",
+"correctAnswerText": "Inhibits human steroid synthesis",
+"rationale": "It inhibits CYP enzymes in adrenal and gonadal steroidogenesis.",
+"choiceRationales": {
+"A": "Correct. It blocks steroid synthesis.",
+"B": "It does not block estrogen receptors.",
+"C": "It does not raise prolactin.",
+"D": "That is not the main effect."
+},
+"questionBankCategory": "GENERATED",
+"origin": "GENERATED",
+"generationSource": "Written by Claude, patterned on this concept's samplex questions",
+"bookTitle": "Katzung's Basic & Clinical Pharmacology",
+"bookEdition": "16e",
+"bookChapter": "Ch. 48 Antifungal Agents"
+}
+],
+"Cryptococcal meningitis: amphotericin, flucytosine, fluconazole": [
+{
+"id": "GEN-PHARMA-MYC-017",
+"subject": "PHARMA",
+"topic": "Anti-Mycobacterials, Anti-Fungals",
+"lectureLabel": "Anti-Mycobacterials, Anti-Fungals",
+"questionType": "MCQ",
+"stem": "Induction therapy for cryptococcal meningitis uses:",
+"choices": {
+"A": "Amphotericin B with flucytosine",
+"B": "Fluconazole alone",
+"C": "Caspofungin",
+"D": "Terbinafine"
+},
+"correctAnswer": "A",
+"correctAnswerText": "Amphotericin B with flucytosine",
+"rationale": "Fluconazole is used for consolidation and maintenance.",
+"choiceRationales": {
+"A": "Correct. This is the induction combination.",
+"B": "Fluconazole alone is less effective.",
+"C": "Echinocandins do not work on Cryptococcus.",
+"D": "Terbinafine is for dermatophytes."
+},
+"questionBankCategory": "GENERATED",
+"origin": "GENERATED",
+"generationSource": "Written by Claude, patterned on this concept's samplex questions",
+"bookTitle": "Katzung's Basic & Clinical Pharmacology",
+"bookEdition": "16e",
+"bookChapter": "Ch. 48 Antifungal Agents"
+}
+],
+"Flucytosine toxicity": [
+{
+"id": "GEN-PHARMA-MYC-018",
+"subject": "PHARMA",
+"topic": "Anti-Mycobacterials, Anti-Fungals",
+"lectureLabel": "Anti-Mycobacterials, Anti-Fungals",
+"questionType": "MCQ",
+"stem": "The main toxicity of flucytosine is:",
+"choices": {
+"A": "Bone marrow suppression",
+"B": "Ototoxicity",
+"C": "Red man syndrome",
+"D": "Optic neuritis"
+},
+"correctAnswer": "A",
+"correctAnswerText": "Bone marrow suppression",
+"rationale": "It is converted to 5-FU, especially when kidney function is poor.",
+"choiceRationales": {
+"A": "Correct. Marrow suppression is the main risk.",
+"B": "Not typical.",
+"C": "That is vancomycin.",
+"D": "That is ethambutol."
+},
+"questionBankCategory": "GENERATED",
+"origin": "GENERATED",
+"generationSource": "Written by Claude, patterned on this concept's samplex questions",
+"bookTitle": "Katzung's Basic & Clinical Pharmacology",
+"bookEdition": "16e",
+"bookChapter": "Ch. 48 Antifungal Agents"
+}
+],
+"Griseofulvin, terbinafine and dermatophytes": [
+{
+"id": "GEN-PHARMA-MYC-019",
+"subject": "PHARMA",
+"topic": "Anti-Mycobacterials, Anti-Fungals",
+"lectureLabel": "Anti-Mycobacterials, Anti-Fungals",
+"questionType": "MCQ",
+"stem": "Which drug is preferred for onychomycosis?",
+"choices": {
+"A": "Oral terbinafine",
+"B": "Griseofulvin",
+"C": "Nystatin",
+"D": "Amphotericin B"
+},
+"correctAnswer": "A",
+"correctAnswerText": "Oral terbinafine",
+"rationale": "Terbinafine inhibits squalene epoxidase and accumulates in nails.",
+"choiceRationales": {
+"A": "Correct. Terbinafine is preferred.",
+"B": "Griseofulvin is less effective.",
+"C": "Nystatin is topical for Candida.",
+"D": "Amphotericin is for systemic infection."
+},
+"questionBankCategory": "GENERATED",
+"origin": "GENERATED",
+"generationSource": "Written by Claude, patterned on this concept's samplex questions",
+"bookTitle": "Katzung's Basic & Clinical Pharmacology",
+"bookEdition": "16e",
+"bookChapter": "Ch. 48 Antifungal Agents"
+}
+],
+"Choosing an antifungal: aspergillosis, mucormycosis, candidiasis": [
+{
+"id": "GEN-PHARMA-MYC-020",
+"subject": "PHARMA",
+"topic": "Anti-Mycobacterials, Anti-Fungals",
+"lectureLabel": "Anti-Mycobacterials, Anti-Fungals",
+"questionType": "MCQ",
+"stem": "The drug of choice for invasive aspergillosis is:",
+"choices": {
+"A": "Voriconazole",
+"B": "Fluconazole",
+"C": "Caspofungin first-line",
+"D": "Nystatin"
+},
+"correctAnswer": "A",
+"correctAnswerText": "Voriconazole",
+"rationale": "Fluconazole does not cover Aspergillus.",
+"choiceRationales": {
+"A": "Correct. Voriconazole is first-line.",
+"B": "Fluconazole does not cover Aspergillus.",
+"C": "Echinocandins are salvage options.",
+"D": "Nystatin is topical."
+},
+"questionBankCategory": "GENERATED",
+"origin": "GENERATED",
+"generationSource": "Written by Claude, patterned on this concept's samplex questions",
+"bookTitle": "Katzung's Basic & Clinical Pharmacology",
+"bookEdition": "16e",
+"bookChapter": "Ch. 48 Antifungal Agents"
+}
+],
+"Matching an anti-TB drug to its adverse effect": [
+{
+"id": "GEN-PHARMA-MYC-021",
+"subject": "PHARMA",
+"topic": "Anti-Mycobacterials, Anti-Fungals",
+"lectureLabel": "Anti-Mycobacterials, Anti-Fungals",
+"questionType": "MCQ",
+"stem": "Which anti-TB drug is matched with its adverse effect correctly?",
+"choices": {
+"A": "Pyrazinamide — hyperuricemia",
+"B": "Ethambutol — orange urine",
+"C": "Rifampicin — optic neuritis",
+"D": "Isoniazid — ototoxicity"
+},
+"correctAnswer": "A",
+"correctAnswerText": "Pyrazinamide — hyperuricemia",
+"rationale": "Pyrazinamide reduces urate excretion and can cause gout.",
+"choiceRationales": {
+"A": "Correct. This pairing is right.",
+"B": "Orange urine is from rifampicin.",
+"C": "Optic neuritis is from ethambutol.",
+"D": "Ototoxicity is from streptomycin."
+},
+"questionBankCategory": "GENERATED",
+"origin": "GENERATED",
+"generationSource": "Written by Claude, patterned on this concept's samplex questions",
+"bookTitle": "Katzung's Basic & Clinical Pharmacology",
+"bookEdition": "16e",
+"bookChapter": "Ch. 47 Antimycobacterial Drugs"
+}
+],
+"MAC and atypical mycobacteria": [
+{
+"id": "GEN-PHARMA-MYC-022",
+"subject": "PHARMA",
+"topic": "Anti-Mycobacterials, Anti-Fungals",
+"lectureLabel": "Anti-Mycobacterials, Anti-Fungals",
+"questionType": "MCQ",
+"stem": "MAC infection is treated with a regimen based on:",
+"choices": {
+"A": "Clarithromycin or azithromycin with ethambutol",
+"B": "Isoniazid alone",
+"C": "Penicillin",
+"D": "Fluconazole"
+},
+"correctAnswer": "A",
+"correctAnswerText": "Clarithromycin or azithromycin with ethambutol",
+"rationale": "Macrolides are the core of MAC therapy; rifabutin is often added.",
+"choiceRationales": {
+"A": "Correct. A macrolide plus ethambutol.",
+"B": "Isoniazid is not effective.",
+"C": "Penicillin is not effective.",
+"D": "Fluconazole is an antifungal."
+},
+"questionBankCategory": "GENERATED",
+"origin": "GENERATED",
+"generationSource": "Written by Claude, patterned on this concept's samplex questions",
+"bookTitle": "Katzung's Basic & Clinical Pharmacology",
+"bookEdition": "16e",
+"bookChapter": "Ch. 47 Antimycobacterial Drugs"
+}
+]
 }
 }
 }
