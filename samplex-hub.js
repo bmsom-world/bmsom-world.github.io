@@ -158,6 +158,7 @@
     '#sxHub .sxRat{margin-top:8px;font-size:14px;color:var(--ink)}#sxHub .sxRat .s-h{font-weight:700;color:var(--mute);margin-right:6px}',
     '#sxHub .sxXp{margin-top:10px;font-size:14px;background:var(--p2);border:1px solid var(--line);border-radius:6px;padding:10px 12px;color:var(--ink)}',
     '#sxHub .sxXp summary{cursor:pointer;font-weight:700;color:var(--blue)}',
+    '#sxHub .sxcList{margin:8px 0 4px;border:1px solid var(--line);border-radius:6px;background:var(--p);overflow:hidden}#sxHub .sxcHd{font:700 11px Arial,Helvetica,sans-serif;letter-spacing:.05em;text-transform:uppercase;color:var(--mute);padding:7px 10px;border-bottom:1px solid var(--line)}#sxHub .sxcList ol{list-style:none;margin:0;padding:0}#sxHub .sxcList li+li{border-top:1px solid var(--line)}#sxHub .sxcItem{display:flex;gap:8px;align-items:baseline;width:100%;text-align:left;background:none;border:0;border-left:3px solid transparent;padding:7px 10px;font:inherit;font-size:13px;color:var(--mute);cursor:pointer}#sxHub .sxcItem.s-cur{border-left-color:var(--blue);color:var(--ink);font-weight:700;background:var(--p2)}#sxHub .sxcN{flex:none;min-width:2.2em}#sxHub .sxcT{flex:1;min-width:0}#sxHub .sxcM{flex:none;font-weight:700}#sxHub .sxcItem.s-ok .sxcM{color:var(--okln)}#sxHub .sxcItem.s-bad .sxcM{color:var(--badln)}',
     /* grouped matching sets */
     '#sxHub .sxGScore{margin-left:auto;font-size:12px;font-weight:700;color:var(--mute)}',
     '#sxHub .sxGroup{display:block}#sxHub .sxGPrompt{margin-bottom:10px}',
@@ -3054,6 +3055,148 @@
     return sxmBox('Case',box.vignette,false)+sxmBox('Instructions',box.instructions,false)+
       '<p class="sxNote" aria-label="Case question '+box.position+' of 2">Case question '+box.position+' of 2</p>';
   }
+
+  /* ---------- shared case: one case, its questions beneath it ----------
+     Questions from the same source printed under one case or one lead-in
+     ("A 50-year-old ... ", "TRUE OR FALSE: The following ...:") carry that
+     text at the start of every stem. The shared part (cut at a sentence end)
+     shows once in a box; each question shows only its own words, and the
+     other questions on the case are listed so you can move between them.
+     Display only; every question still saves as its own record. */
+  var SXC_MIN = 50, SXC_MAX = 12, sxcIx = null;
+  function sxcNorm(s) { return String(s == null ? '' : s).replace(/\r\n?/g, '\n').replace(/<br\s*\/?>/gi, '\n').replace(/\u00a0/g, ' ').replace(/[ \t]+/g, ' ').replace(/ ?\n[\n ]*/g, '\n').trim(); }
+  function sxcCut(s, n) {
+    var best = 0, re = /[.?!:](?=\s)|\n/g, m;
+    while ((m = re.exec(s)) && m.index < n) {
+      var end = m.index + 1;
+      if (m[0] !== '\n') { var tok = s.slice(0, m.index).split(/\s/).pop(); if (m[0] !== ':' && (tok.length < 2 || /^\(?[0-9A-Za-z]\)?$/.test(tok) || /^\d+$/.test(tok))) continue; }
+      if (end <= n) best = end;
+    }
+    return best;
+  }
+  function sxcPre(a, b) { var n = 0, l = Math.min(a.length, b.length); while (n < l && a.charCodeAt(n) === b.charCodeAt(n)) n++; return n; }
+  function sxcShared(st) { var n = st[0].length; for (var i = 1; i < st.length; i++) n = Math.min(n, sxcPre(st[0], st[i])); return sxcCut(st[0], n); }
+  function sxcOk(st, k) {
+    return k >= SXC_MIN && sxBare(st[0].slice(0, k)).split(' ').length >= 7 &&
+      st.every(function (s) { return /[A-Za-z]{2}/.test(sxBare(s.slice(k))); });
+  }
+  /* Markup (** emphasis, <u>) never decides what is shared: compare bare
+     text, then cut the original at the same place. */
+  function sxcBare(s) {
+    var b = '', at = [], i = 0, m;
+    while (i < s.length) {
+      if ((s[i] === '*' && s[i + 1] === '*') || (s[i] === '_' && s[i + 1] === '_')) { i += 2; continue; }
+      if (s[i] === '<' && (m = /^<\/?(?:u|b|i|em|strong|mark|sup|sub)>/i.exec(s.slice(i, i + 9)))) { i += m[0].length; continue; }
+      b += s[i]; at.push(i); i++;
+    }
+    return { b: b, at: at, s: s };
+  }
+  function sxcAt(x, k) { return k <= 0 ? 0 : k >= x.b.length ? x.s.length : x.at[k - 1] + 1; }
+  function sxcBuild() {
+    sxcIx = { d: D, n: D.length, m: new Map() };
+    var by = {}, order = [], pos = new Map();
+    D.forEach(function (q, i) {
+      pos.set(q, i);
+      var src = q && q.raw && !q.gen && String(q.raw.sourceId || '').trim();
+      if (!src || /^GEN-/.test(q.id)) return;
+      if (!by[src]) { by[src] = []; order.push(src); }
+      by[src].push(q);
+    });
+    order.forEach(function (src) {
+      var rs = by[src], bx = rs.map(function (q) { return sxcBare(sxcNorm(q.raw.stem)); }), runs = [], i = 0;
+      var bs = function (a, b) { return bx.slice(a, b).map(function (x) { return x.b; }); };
+      while (i < rs.length) {
+        var j = i + 1;
+        while (j < rs.length && j - i < SXC_MAX && sxcOk(bs(i, j + 1), sxcShared(bs(i, j + 1)))) j++;
+        if (j - i >= 2) runs.push({ rows: rs.slice(i, j), bx: bx.slice(i, j), k: sxcShared(bs(i, j)) });
+        i = j;
+      }
+      /* One case printed twice in the sheet (split by other rows) is one case. */
+      var byText = {};
+      runs.forEach(function (g, n) {
+        var key = g.bx[0].b.slice(0, g.k).replace(/\s+/g, ' ').trim().toLowerCase();
+        var h = byText[key];
+        if (h && h.k === g.k) { h.rows = h.rows.concat(g.rows); h.bx = h.bx.concat(g.bx); }
+        else byText[h ? key + '\u0001' + n : key] = g;
+      });
+      Object.keys(byText).forEach(function (key) {
+        var g = byText[key];
+        if (g.rows.some(function (q) { return sxQC(q) || sxmKnown(q, false) || sxModifiedErgotamine(q); })) return;
+        if (g.rows.every(function (q) { return sxgBank(q) && sxgBank(q) === sxgBank(g.rows[0]); })) return;
+        var ord = g.rows.map(function (q, n) { return n; }).sort(function (a, b) { return pos.get(g.rows[a]) - pos.get(g.rows[b]); });
+        var rows = ord.map(function (n) { return g.rows[n]; }), bxs = ord.map(function (n) { return g.bx[n]; });
+        var own = bxs.map(function (x) { return sxcBare(x.s.slice(sxcAt(x, g.k)).trim()); });
+        var prompts = own.map(function (o, j) {
+          /* Stems that repeat the earlier questions of the case keep only their own. */
+          var cut = 0;
+          for (var e = 0; e < j; e++) {
+            var p = sxcPre(own[e].b, o.b), nl = o.b.lastIndexOf('\n', p);
+            if (p >= own[e].b.length && /\s/.test(o.b.charAt(p) || ' ')) nl = p;
+            if (nl > cut && /[A-Za-z]{2}/.test(o.b.slice(nl))) cut = nl;
+          }
+          var t = sxcPrompt(o.s.slice(sxcAt(o, cut)).trim());
+          return t || o.s;
+        });
+        var distinct = new Set(prompts.map(function (p) { return sxBare(p).toLowerCase(); }));
+        if (distinct.size < 2) return;
+        var box = sxcText(bxs[0].s.slice(0, sxcAt(bxs[0], g.k)));
+        if (!box) return;
+        var grp = { rows: rows, text: box.text, label: box.label, prompts: prompts };
+        rows.forEach(function (q, n) { sxcIx.m.set(q, { g: grp, n: n }); });
+      });
+    });
+  }
+  function sxcPrompt(p) {
+    var was;
+    do { was = p; p = p.replace(/^\s*(?:\/\s*)+/, '').replace(/^\s*(?:Q|No\.?\s*|#)?\d{1,3}\s*[.:)]\s+/i, '').trim(); } while (p !== was);
+    return p.charAt(0).toUpperCase() + p.slice(1);
+  }
+  function sxcText(s) {
+    var t = s.trim(), was;
+    do {
+      was = t;
+      t = t.replace(/^\[\s*(?:shared\s+)?(?:case|cpc)\b[^\]]{0,40}\]\s*/i, '')
+        .replace(/^\s*\[shared source context restored for standalone review\]\s*/i, '')
+        .replace(/^(?:please\s+)?refer\s+to\s+the\s+following\s+case\s*[:.]?\s*/i, '')
+        .replace(/^(?:shared\s+)?(?:case\s+)?(?:for\s+(?:(?:questions?|numbers?|nos?\.?|items?|q|#)\s*)?|(?:questions?|numbers?|nos?\.?|items?|q|#)\s*)#?\s*\d{1,3}\s*(?:-|–|—|to|and)\s*Q?\d{1,3}\s*(?:case)?\s*[:.,)\]]?\s*/i, '')
+        .replace(/^#\s*\d{1,3}\s*(?:-|–|—|to)\s*\d{1,3}\s*[.:,]?\s*/i, '')
+        .replace(/^case\s*\d{0,2}\s*[:.]\s*/i, '')
+        .replace(/^Q\d{1,3}\s*[:.]\s*/i, '')
+        .replace(/^(?:true\s*(?:or|\/)\s*false|t\s*\/\s*f)\b\s*(?:\((?:[^()]|\([^()]*\))*\))?\s*(?:[:.—–-]+\s*)?(?:write\s+a\s+if\b[^.:]*[.:]\s*)?/i, '')
+        .replace(/^matching\s*(?:type)?\b\s*(?:\([^)]*\))?\s*[:.—–-]*\s*/i, '')
+        .replace(/\s*\(\s*A\s*=\s*True\s*[;,]\s*B\s*=\s*False\s*\)\s*/i, ' ')
+        .replace(/\s*(?:Q\d{1,3}\s*[:.]|statement\s*:)\s*$/i, '')
+        .trim();
+    } while (t !== was && t);
+    /* Only directions in common ("TRUE OR FALSE: write A if ...") is no shared case. */
+    if (sxBare(t).split(' ').filter(function (w) { return /[A-Za-z]{2}/.test(w); }).length < 4) return null;
+    if (/^(?:shade|write|mark|encircle|choose)\b[^.]*\bA\b[^.]*\bB\b[^.]*\.?$/i.test(sxBare(t))) return null;
+    var vignette = !/^match/i.test(t) && /\b(?:case|cpc|year[- ]old|y\/?o|patient|presents?|presented|brought|complains?|admitted|autopsy|consult|biopsy|history)\b/i.test(t);
+    return { text: t.charAt(0).toUpperCase() + t.slice(1), label: vignette ? 'Case' : 'Shared stem' };
+  }
+  function sxcFor(q) {
+    if (!q || !q.raw) return null;
+    if (!sxcIx || sxcIx.d !== D || sxcIx.n !== D.length) sxcBuild();
+    var hit = sxcIx.m.get(q);
+    if (!hit) return null;
+    var g = hit.g, inView = [];
+    g.rows.forEach(function (v, n) { var at = view.indexOf(v); if (at >= 0) inView.push({ q: v, n: n, at: at }); });
+    inView.sort(function (a, b) { return a.at - b.at; });
+    return { label: g.label, text: g.text, prompt: g.prompts[hit.n], items: inView, total: g.rows.length, prompts: g.prompts };
+  }
+  function sxcHead(c, q) {
+    var html = sxmBox(c.label, c.text, false);
+    if (c.items.length < 2) return html;
+    var me = 0;
+    c.items.forEach(function (it, i) { if (it.q === q) me = i; });
+    html += '<nav class="sxcList" aria-label="Questions on this ' + (c.label === 'Case' ? 'case' : 'stem') + '"><div class="sxcHd">' + (c.label === 'Case' ? 'Questions on this case' : 'Items under this stem') + ' · ' + (me + 1) + ' of ' + c.items.length + '</div><ol>' +
+      c.items.map(function (it, i) {
+        var x = S.ans[it.q.id], cur = it.q === q, mark = x ? (x.ok ? '✔' : '✘') : '•';
+        var t = sxBare(c.prompts[it.n]); if (t.length > 90) t = t.slice(0, 88).replace(/\s+\S*$/, '') + '…';
+        return '<li><button type="button" class="sxcItem' + (cur ? ' s-cur' : '') + (x ? (x.ok ? ' s-ok' : ' s-bad') : '') + '" data-sxc-go="' + it.at + '"' + (cur ? ' aria-current="true"' : '') + '><span class="sxcN">' + (it.at + 1) + '.</span><span class="sxcT">' + esc(t) + '</span><span class="sxcM" aria-label="' + (x ? (x.ok ? 'correct' : 'wrong') : 'not answered') + '">' + mark + '</span></button></li>';
+      }).join('') + '</ol></nav>';
+    return html;
+  }
 var sxIdentificationReveals = new WeakMap();
 function sxIdentification(q) {
   if (!q || !q.raw || !q.open) return false;
@@ -3341,6 +3484,7 @@ function comparisonBoxes(parts, neutralFace) {
     var gg=sxgActive();if(gg){sxgRender(el,gg);return;}
     var qcs=sxQC(q), caseBox=qcs?null:sxCaseContext(q), comparison=caseBox||qcs?null:sxComparisonActive(q);
     var priorBox=caseBox||comparison||qcs||sxmKnown(q,true)?null:sxPriorParts(q,SUBJ);
+    var cx=caseBox||comparison||qcs||priorBox||sxmKnown(q,true)?null:sxcFor(q);
     var idOpen=sxIdentification(q), idKey=idOpen?sxIdentificationKey(q):'', idRevealed=idOpen&&!x&&idKey&&sxIDRevealed(q);
     var tf = isGenuineTF(q), simpleTF = sxSimpleNativeTF(q), mainRatio = r.rationale, worked = sxWorkedFor(q, x);
     if (tf && x) {
@@ -3359,7 +3503,7 @@ function comparisonBoxes(parts, neutralFace) {
       (q.sf && q.sf !== 'Source not recorded' && q.sf.toLowerCase() !== String(q.ex || '').toLowerCase() ? '<span class="sxTag s-sf" title="Source file: ' + esc(String(q.raw.sourceTitle || q.sf)) + '">\uD83D\uDCC4 ' + esc(q.sf.length > 38 ? q.sf.slice(0, 36) + '…' : q.sf) + '</span>' : '') +
       (q.hy ? '<span class="sxTag s-hy">★ High-yield</span>' : '') +
       '<button class="sxStar ' + (S.star[q.id] ? 's-on' : '') + '" id="sxStarBtn" aria-pressed="' + !!S.star[q.id] + '">' + (S.star[q.id] ? '★ Starred' : '☆ Star') + '</button></div>' +
-      (qcs ? qcHead(q, qcs, x) : comparison ? comparisonBoxes(comparison,questionFace)+'<div class="sxQ"><span class="sxN">'+(idx+1)+'.</span>'+(comparison.prompt?questionFace(comparison.prompt,x):'<span class="sxSrOnly">Compare the displayed items.</span>')+'</div>' : caseBox ? sxCaseHeader(caseBox)+'<div class="sxQ"><span class="sxN">' + (idx + 1) + '.</span>' + questionFace(caseBox.prompt,x) + '</div>' : priorBox ? sxPriorHeader(priorBox,!!x)+'<div class="sxQ"><span class="sxN">'+(idx+1)+'.</span>'+questionFace(priorBox.followup,x)+'</div>' : (function(){var m=sxmKnown(q,true), text=m?sxmCase(r.stem,m.directions,m.caseFoldDirections):r.stem, show=m&&text!==String(r.stem||"");return (show?sxmBox("Instructions",m.directions,x)+sxmBox("Shared case",m.sharedCaseText,x):"")+'<div class="sxQ"><span class="sxN">' + (idx + 1) + '.</span>' + questionFace(show?text:untangleOptions(sxSimpleTFStem(printedMatchingStem(r.stem),simpleTF),r.choices,q.letters), x) + '</div>';})()) +
+      (qcs ? qcHead(q, qcs, x) : comparison ? comparisonBoxes(comparison,questionFace)+'<div class="sxQ"><span class="sxN">'+(idx+1)+'.</span>'+(comparison.prompt?questionFace(comparison.prompt,x):'<span class="sxSrOnly">Compare the displayed items.</span>')+'</div>' : caseBox ? sxCaseHeader(caseBox)+'<div class="sxQ"><span class="sxN">' + (idx + 1) + '.</span>' + questionFace(caseBox.prompt,x) + '</div>' : priorBox ? sxPriorHeader(priorBox,!!x)+'<div class="sxQ"><span class="sxN">'+(idx+1)+'.</span>'+questionFace(priorBox.followup,x)+'</div>' : cx ? sxcHead(cx,q)+'<div class="sxQ"><span class="sxN">'+(idx+1)+'.</span>'+questionFace(untangleOptions(sxSimpleTFStem(printedMatchingStem(cx.prompt),simpleTF),r.choices,q.letters),x)+'</div>' : (function(){var m=sxmKnown(q,true), text=m?sxmCase(r.stem,m.directions,m.caseFoldDirections):r.stem, show=m&&text!==String(r.stem||"");return (show?sxmBox("Instructions",m.directions,x)+sxmBox("Shared case",m.sharedCaseText,x):"")+'<div class="sxQ"><span class="sxN">' + (idx + 1) + '.</span>' + questionFace(show?text:untangleOptions(sxSimpleTFStem(printedMatchingStem(r.stem),simpleTF),r.choices,q.letters), x) + '</div>';})()) +
       (q.fig.length ? '<div class="sxFig">' + q.fig.map(function (f) { return img(f, 'Question figure'); }).join('') + '</div>' : '');
     if (q.open) {
       if (!x && idOpen) {
@@ -3799,6 +3943,7 @@ function comparisonBoxes(parts, neutralFace) {
     if(t.dataset.sxmSolo){var mix=sxmActive();if(mix&&mix.rows&&mix.done&&mix.done<mix.rows.length){sxmSolo.set(S.ans,mix.m.start);var first=mix.rows.findIndex(function(v){return !S.ans[v.id];});if(first>=0){idx=mix.p[first];shownAt=Date.now();} renderCard();var target=$('#sxCard .sxOpt');if(target)target.focus();}return;}
     if(t.dataset.sxmGrouped){sxmSolo.delete(S.ans);renderCard();var groupTitle=$('#sxmTitle');if(groupTitle)groupTitle.focus();return;}
     if(t.dataset.sxmStar!=null){var g=sxmActive(),q=g&&g.rows&&g.rows[+t.dataset.sxmStar];if(q){toggleStar(q);var sel='[data-sxm-star="'+(+t.dataset.sxmStar)+'"]';soft();var b=$(sel);if(b)b.focus();}return;}
+    if(t.dataset.sxcGo!=null){var ci=+t.dataset.sxcGo;if(ci>=0&&ci<view.length&&ci!==idx){idx=ci;asking=false;shownAt=Date.now();soft();touch();var cb=$('.sxcItem.s-cur');if(cb)cb.focus({preventScroll:true});}return;}
     if(t.dataset.sxgPick!=null){sxgAnswer(+t.dataset.sxgPick,t.dataset.l);return;}
     if(t.dataset.sxgStar!=null){var gs=sxgActive(),gq=gs&&gs.rows[+t.dataset.sxgStar];if(gq){toggleStar(gq);soft();var sb=$('[data-sxg-star="'+(+t.dataset.sxgStar)+'"]');if(sb)sb.focus();}return;}
     if (t.classList.contains('sxOpt')) { answer(t.dataset.l); return; }
