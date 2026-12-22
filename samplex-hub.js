@@ -652,7 +652,7 @@
       id: String(q.id), raw: q, o: i, ty: ty, open: open, letters: letters, key: key,
       yr: yearOf(q), sh: shiftOf(q, subj), tp: lessonName(q, subj),
       src: SRC[String(q.questionBankCategory || '').toUpperCase()] || 'Other',
-      sf: sourceFile(q.sourceTitle || q.sourceFile || q.sourceId),
+      sf: /SCSS|SUPERFLEX/i.test(String(q.id) + ' ' + String(q.sourceId || '')) ? 'SCSS' : sourceFile(q.sourceTitle || q.sourceFile || q.sourceId),
       exRaw: String(q.assessmentLabel || q.examPeriod || q.examType || '').trim(),
       ex: examLabel(q.assessmentLabel || q.examPeriod || q.examType),
       as: '',
