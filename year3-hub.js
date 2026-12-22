@@ -13,7 +13,13 @@ const subjects = [
 const bySlug=new Map(subjects.map(x=>[x.slug,x]));
 const byCode=new Map(subjects.map(x=>[x.code,x]));
 window.bmsomYear3Subjects=subjects.map(({slug,code,name})=>({slug,code,name}));
-let active='', opening=false, patched=false, explicitExit=false, lastCode=subjects[0].code;
+// The Year 3 Samplex Hub button reopens the last Year 3 subject used here.
+// First visit: start on a subject whose bank already has questions (largest first),
+// not Ophthalmology, which has none yet.
+const LAST_KEY='bmsom-year3-samplex-last';
+const STARTERS=['MED_NUTRITION','PEDIA_2','SURG_2','REHAB_MED','DERMA','MED_2','PREV_MED_3','OB_2'];
+function savedCode(){try{const c=localStorage.getItem(LAST_KEY);return c&&byCode.has(c)?c:'';}catch(e){return '';}}
+let active='', opening=false, patched=false, explicitExit=false, lastCode=savedCode()||STARTERS.find(c=>byCode.has(c))||subjects[0].code;
 function route(){
   const m=/^#year3\/(subject|samplex)(?:\/([a-z0-9-]+))?$/.exec(location.hash);
   if(!m)return null;
@@ -77,7 +83,7 @@ function show(item,kind,focus){
   if(!nativeReady())return;
   patchNative();
   if(active===item.code && window.currentTopicSubject===item.code && document.getElementById('topicListStep').offsetParent)return;
-  opening=true;active=item.code;lastCode=item.code;
+  opening=true;active=item.code;lastCode=item.code;try{localStorage.setItem(LAST_KEY,item.code);}catch(e){}
   try{
     window.openHomeSubject(item.code);
     setPageLink(item);
