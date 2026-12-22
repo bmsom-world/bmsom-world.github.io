@@ -190,6 +190,7 @@
     '#sxHub .sxSq.s-ok{background:#2f855a;border-color:#2f855a;color:#fff}#sxHub .sxSq.s-bad{background:#c2414b;border-color:#c2414b;color:#fff}',
     '#sxHub .sxSq.s-st{box-shadow:inset 0 -3px 0 #e0a92a}',
     '#sxHub .sxSq.s-cur{outline:2px solid var(--blue);outline-offset:1px;color:var(--blue)}',
+    '#sxHub .sxSq.s-gen{border-color:#9b6bd6;background:rgba(155,107,214,.18);color:#7c4dbd;border-style:dashed}body.darkMode #sxHub .sxSq.s-gen{color:#c9a6ff}#sxHub .sxSq.s-gen.s-ok{background:#2f855a;border-color:#b48cf0;color:#fff;border-style:solid}#sxHub .sxSq.s-gen.s-bad{background:#c2414b;border-color:#b48cf0;color:#fff;border-style:solid}#sxHub .sxGenTxt{color:#9b6bd6;font-weight:700}body.darkMode #sxHub .sxGenTxt{color:#c9a6ff}#sxHub .sxGenRow{display:flex;flex-wrap:wrap;align-items:center;gap:6px 10px;margin:0 0 9px;font-size:12px;color:var(--mute)}#sxHub .sxGenBtn.s-on{border-color:#9b6bd6;color:#9b6bd6}body.darkMode #sxHub .sxGenBtn.s-on{color:#c9a6ff}',
     '#sxHub .sxLegend{margin:12px 0 4px;background:var(--p);border:1px solid var(--line);border-radius:6px;padding:11px 13px;font-size:12.5px;color:var(--mute);display:grid;gap:5px}',
     '#sxHub .sxLegend kbd{font:700 11.5px Arial,sans-serif;border:1px solid var(--line);border-bottom-width:2px;border-radius:3px;padding:1px 6px;color:var(--ink);background:var(--p2)}',
     '#sxHub strong{font-weight:700;color:var(--ink)}#sxHub u{text-underline-offset:3px}',
@@ -791,7 +792,23 @@
   /* SBR concepts are assigned question by question (read by hand, lesson by
      lesson) and published as samplex-concepts/<SUBJECT>.json. Lessons not
      done yet simply don't appear in SBR mode. */
-  var SB_FILE_VER = '13', SBF = {};
+  var SB_FILE_VER = '14', SBF = {};
+  /* Generated practice questions, written to match each concept's samplex
+     questions, live in samplex-generated/<SUBJECT>.json, apart from the
+     question banks. They appear only in SBR mode, only when the student turns
+     them on, and after that concept's samplex questions. */
+  var GEN_FILE_VER = '1', GENF = {};
+  function genLoad(subj, done) {
+    var f = GENF[subj];
+    if (f && f.data !== undefined) return done(f.data);
+    if (f) { f.wait.push(done); return; }
+    f = GENF[subj] = { wait: [done] };
+    var fin = function (d) { f.data = d; f.wait.splice(0).forEach(function (cb) { cb(d); }); };
+    try {
+      fetch('samplex-generated/' + encodeURIComponent(subj) + '.json?v=' + GEN_FILE_VER, { cache: 'no-cache' })
+        .then(function (r) { return r.ok ? r.json() : null; }).then(fin, function () { fin(null); });
+    } catch (e) { fin(null); }
+  }
   function sbLoad(subj, done) {
     var f = SBF[subj];
     if (f && f.data !== undefined) return done(f.data);
@@ -806,7 +823,7 @@
   function sbStart(subj, list, key) {
     if (SBC[key]) { SBC[key].job = ++SB.job; SB = SBC[key]; return; }
     var job = ++SB.job;
-    SB = { subj: subj, key: key, ready: false, clusters: [], job: job, none: false };
+    SB = { subj: subj, key: key, ready: false, clusters: [], job: job, none: false, gen: [] };
     sbLoad(subj, function (data) {
       if (SB.job !== job) return;
       var byId = {};
@@ -832,6 +849,28 @@
       clusters.forEach(function (c, k) { c.id = 'cl' + k; c.k = k; });
       SB.clusters = clusters; SB.ready = true; SB.none = !clusters.length; SBC[key] = SB;
       if (mounted && mounted.subj === subj && SUBJ === subj && S.tab === 'sbr') all();
+      var mySB = SB;
+      genLoad(subj, function (g) {
+        if (!g || !g.lessons) return;
+        var byName = {}; clusters.forEach(function (c) { byName[c.lesson + '\u0001' + c.label] = c; });
+        var gen = [], n = 0;
+        Object.keys(g.lessons).forEach(function (lesson) {
+          var cs = g.lessons[lesson] || {};
+          Object.keys(cs).forEach(function (name) {
+            var c = byName[lesson + '\u0001' + name]; if (!c) return;
+            (cs[name] || []).forEach(function (raw) {
+              if (!raw || !raw.id || !raw.stem) return;
+              raw.topic = raw.topic || lesson;
+              var q = prep(raw, 1e6 + n++, subj);
+              q.gen = true; q.cl = c; q.dg = q.id; q.ry = -1; q.rs = null; q.rc = '';
+              q.yr = '✨ Generated'; q.ex = 'Patterned on samplex'; q.exRaw = ''; q.sf = 'Generated'; q.src = 'Generated';
+              gen.push(q);
+            });
+          });
+        });
+        mySB.gen = gen;
+        if (mounted && mounted.subj === subj && SUBJ === subj && S.tab === 'sbr') all();
+      });
     });
   }
   /* The bar above a card in SBR mode: which concept, its questions as
@@ -859,15 +898,19 @@
     var dots = '';
     for (var j = from; j <= to; j++) {
       var r = visibleRecorded(view[j]);
-      dots += '<button class="sxSq' + (r ? (r.ok ? ' s-ok' : ' s-bad') : '') + (j === idx ? ' s-cur' : '') + '" data-i="' + j + '" aria-label="Question ' + (j - from + 1) + ' of this concept">' + (j - from + 1) + '</button>';
+      dots += '<button class="sxSq' + (view[j].gen ? ' s-gen' : '') + (r ? (r.ok ? ' s-ok' : ' s-bad') : '') + (j === idx ? ' s-cur' : '') + '" data-i="' + j + '" aria-label="Question ' + (j - from + 1) + ' of this concept' + (view[j].gen ? ', generated' : '') + '">' + (j - from + 1) + '</button>';
     }
+    var nGen = 0; for (var g2 = from; g2 <= to; g2++) if (view[g2].gen) nGen++;
+    var genAll = (SB.gen || []).length, genHere = 0;
+    (SB.gen || []).forEach(function (x) { if (x.cl === c) genHere++; });
     var pct = L.total ? Math.round(100 * L.done / L.total) : 0;
     return '<div class="sxCl" role="group" aria-label="Concept">' +
       '<div class="sxClTop"><span class="sxClLes">🧠 ' + esc(L.short) + '</span><span class="sxClMeta">Lesson ' + (li + 1) + ' of ' + lessons.length + ' · concept ' + (ci + 1) + ' of ' + L.list.length + '</span></div>' +
       '<div class="sxClName">' + esc(c.label) + '</div>' +
       '<div class="sxClProg" title="' + L.done + ' of ' + L.total + ' answered in ' + esc(L.short) + '"><i style="width:' + pct + '%"></i></div>' +
-      '<div class="sxClSub">Question ' + (idx - from + 1) + ' of ' + (to - from + 1) + ' in this concept · ' + L.done + ' of ' + L.total + ' answered in this lesson</div>' +
+      '<div class="sxClSub">Question ' + (idx - from + 1) + ' of ' + (to - from + 1) + ' in this concept' + (nGen ? ' (' + (to - from + 1 - nGen) + ' samplex, <span class="sxGenTxt">' + nGen + ' generated</span>)' : '') + ' · ' + L.done + ' of ' + L.total + ' answered in this lesson</div>' +
       '<div class="sxClDots">' + dots + '</div>' +
+      (genAll ? '<div class="sxGenRow"><button type="button" class="sxBtn sxGenBtn' + (S.gen ? ' s-on' : '') + '" data-gen="1" aria-pressed="' + (S.gen ? 'true' : 'false') + '">' + (S.gen ? '✓ Generated questions included' : '➕ Include generated questions') + '</button><span>' + (genHere ? genHere + ' for this concept · ' : 'None for this concept yet · ') + genAll + ' in all, added after the samplex ones</span></div>' : '') +
       '<div class="sxClNav">' +
       '<label class="sxClSel"><span>Lesson</span><select id="sxLesPick">' + lessons.map(function (x, k) {
         return '<option value="' + x.at + '"' + (x === L ? ' selected' : '') + '>' + (k + 1) + '. ' + esc(x.short) + ' · ' + x.done + '/' + x.total + '</option>';
@@ -1649,7 +1692,7 @@
   function reopenQuestion(id,at){S.reopened[id]=at||Date.now();delete S.ans[id];delete S.hint[id];sxIDForget(id);}
 
   function queueAttempt(q, picked, ok, startedAt) {
-    if (!SUBJ) return;
+    if (!SUBJ || (q && q.gen)) { if (q && q.gen) persistActive(); return; }
     var list = outbox(SUBJ,stateOwner);
     list.push({
       /* Stable per-attempt id. The commit id of a batch is derived from its
@@ -2074,9 +2117,19 @@
       view = view.filter(function (q) { return pick[q.dg] === q; });
       view.forEach(function (q) { per[q.cl.id] = (per[q.cl.id] || 0) + 1; });
       view = view.filter(function (q) { return per[q.cl.id] >= 2; });
+      if (S.gen && SB.gen && SB.gen.length && SB.subj === SUBJ) {
+        var more = S.f.more || [];
+        SB.gen.forEach(function (q) {
+          if (!per[q.cl.id] || per[q.cl.id] < 2) return;
+          var x = visibleRecorded(q);
+          if (more.indexOf('Unanswered') >= 0 && x && !stay[q.id]) return;
+          if (more.indexOf('Wrong') >= 0 && !(x && !x.ok)) return;
+          view.push(q);
+        });
+      }
     }
     if (S.shuffle && S.tab === 'sbr') {
-      view.sort(function (a, b) { return seeded(S.shuffle + a.cl.k * 7.13) - seeded(S.shuffle + b.cl.k * 7.13) || a.cl.k - b.cl.k || b.ry - a.ry || a.o - b.o; });
+      view.sort(function (a, b) { return seeded(S.shuffle + a.cl.k * 7.13) - seeded(S.shuffle + b.cl.k * 7.13) || a.cl.k - b.cl.k || (a.gen ? 1 : 0) - (b.gen ? 1 : 0) || b.ry - a.ry || a.o - b.o; });
     } else if (S.shuffle) {
       view.forEach(function (q) { q.r = seeded(S.shuffle + q.o * 7.13); });
       view.sort(function (a, b) { return a.r - b.r; });
@@ -2085,7 +2138,7 @@
     } else if (S.tab === 'exam') {
       view.sort(function (a, b) { return EXO.indexOf(a.as) - EXO.indexOf(b.as) || a.o - b.o; });
     } else if (S.tab === 'sbr') {
-      view.sort(function (a, b) { return a.cl.k - b.cl.k || b.ry - a.ry || a.o - b.o; });
+      view.sort(function (a, b) { return a.cl.k - b.cl.k || (a.gen ? 1 : 0) - (b.gen ? 1 : 0) || b.ry - a.ry || a.o - b.o; });
     } else if (S.tab === 'rep') {
       view.sort(function (a, b) { return b.rs.n - a.rs.n || b.rs.members.length - a.rs.members.length || b.ry - a.ry || a.o - b.o; });
     } else view.sort(function (a, b) { return a.o - b.o; });
@@ -2458,7 +2511,7 @@
     var from = gridPage * GRID_PAGE, to = Math.min(view.length, from + GRID_PAGE);
     g.innerHTML = view.slice(from, to).map(function (q, k) {
       var i = from + k, x = visibleRecorded(q);
-      return '<button class="sxSq ' + (x ? (x.ok ? 's-ok' : 's-bad') : '') + (S.star[q.id] ? ' s-st' : '') + (i === idx ? ' s-cur' : '') + '" data-i="' + i + '" title="' + esc(q.yr + ' · ' + q.tp + (q.rs ? ' · repeated in ' + q.rs.yrs.join(', ') : '')) + '">' + (i + 1) + '</button>';
+      return '<button class="sxSq ' + (q.gen ? 's-gen ' : '') + (x ? (x.ok ? 's-ok' : 's-bad') : '') + (S.star[q.id] ? ' s-st' : '') + (i === idx ? ' s-cur' : '') + '" data-i="' + i + '" title="' + esc(q.yr + ' · ' + q.tp + (q.rs ? ' · repeated in ' + q.rs.yrs.join(', ') : '')) + '">' + (i + 1) + '</button>';
     }).join('');
     var gp = $('#sxGpage');
     if (gp) gp.innerHTML = pages > 1
@@ -3613,6 +3666,7 @@ function comparisonBoxes(parts, neutralFace) {
     if (!t) return;
     if (t.dataset.ask) { askPick(t.dataset.ask); return; }
     if (t.id === 'sxSaveNote') { retryMs = 0; flush(); return; }
+    if (t.dataset.gen) { S.gen = !S.gen; var keep = view[idx]; touch(); all(); if (keep && view.indexOf(keep) >= 0) { idx = view.indexOf(keep); soft(); } return; }
     if (t.dataset.clgo) { idx = +t.dataset.clgo; asking = false; shownAt = Date.now(); soft(); touch(); $('#sxCard').scrollIntoView({ block: 'nearest' }); return; }
     if (t.classList.contains('sxTab')) { S.tab = t.dataset.tab; touch(); all(); return; }
     if (t.dataset.more) { chipOpen[t.dataset.more] = !chipOpen[t.dataset.more]; renderFilters(); return; }

@@ -1,0 +1,1475 @@
+{
+"v": 1,
+"subject": "PHARMA",
+"note": "Generated practice questions patterned on the samplex questions of each SBR concept. Not part of the question banks.",
+"lessons": {
+"Pharmacokinetics": {
+"pH, pKa and where a drug is absorbed": [
+{
+"id": "GEN-PHARMA-PK-001",
+"subject": "PHARMA",
+"topic": "Pharmacokinetics",
+"lectureLabel": "Pharmacokinetics",
+"questionType": "MCQ",
+"stem": "A weak acid with a pKa of 4.4 is taken orally. In which site is the largest fraction of the drug non-ionized?",
+"choices": {
+"A": "Stomach (pH 1.5–2)",
+"B": "Duodenum (pH 6)",
+"C": "Ileum (pH 7.5)",
+"D": "Plasma (pH 7.4)"
+},
+"correctAnswer": "A",
+"correctAnswerText": "Stomach (pH 1.5–2)",
+"rationale": "A weak acid is mostly non-ionized when the pH is below its pKa. At pH 2 a pKa 4.4 acid is about 99.6% non-ionized, so the stomach favours its passive diffusion across membranes.",
+"choiceRationales": {
+"A": "Correct. pH 2 is about 2.4 units below the pKa, so almost all of the drug is in the lipid-soluble non-ionized form.",
+"B": "At pH 6 the acid is above its pKa and is mostly ionized.",
+"C": "At pH 7.5 the acid is about 3 units above its pKa, so over 99.9% is ionized.",
+"D": "Plasma at 7.4 is far above the pKa; the acid is mostly ionized and trapped there."
+},
+"questionBankCategory": "GENERATED",
+"origin": "GENERATED",
+"generationSource": "Written by Claude, patterned on this concept's samplex questions",
+"bookTitle": "Katzung's Basic & Clinical Pharmacology",
+"bookEdition": "16e",
+"bookChapter": "Ch. 1 Introduction: The Nature of Drugs"
+},
+{
+"id": "GEN-PHARMA-PK-002",
+"subject": "PHARMA",
+"topic": "Pharmacokinetics",
+"lectureLabel": "Pharmacokinetics",
+"questionType": "MCQ",
+"stem": "Using the Henderson–Hasselbalch equation, what is the ratio of protonated to unprotonated forms of a weak base with pKa 9.4 in plasma (pH 7.4)?",
+"choices": {
+"A": "1 : 100",
+"B": "1 : 1",
+"C": "10 : 1",
+"D": "100 : 1"
+},
+"correctAnswer": "D",
+"correctAnswerText": "100 : 1",
+"rationale": "log(protonated/unprotonated) = pKa − pH = 9.4 − 7.4 = 2, so the ratio is 10² = 100 : 1. For a weak base the protonated form is the charged form.",
+"choiceRationales": {
+"A": "This would be the ratio if pH were 2 units above the pKa.",
+"B": "A 1 : 1 ratio occurs only when pH equals pKa.",
+"C": "A ratio of 10 : 1 corresponds to a 1-unit difference.",
+"D": "Correct. A 2-unit difference gives 100 : 1, so the base is mostly charged in plasma."
+},
+"questionBankCategory": "GENERATED",
+"origin": "GENERATED",
+"generationSource": "Written by Claude, patterned on this concept's samplex questions",
+"bookTitle": "Katzung's Basic & Clinical Pharmacology",
+"bookEdition": "16e",
+"bookChapter": "Ch. 1 Introduction: The Nature of Drugs"
+},
+{
+"id": "GEN-PHARMA-PK-003",
+"subject": "PHARMA",
+"topic": "Pharmacokinetics",
+"lectureLabel": "Pharmacokinetics",
+"questionType": "MCQ",
+"stem": "QUANTITATIVE COMPARISON: Fraction of the drug in non-ionized form in the stomach (pH 2): (1) a weak acid with pKa 3.5 (2) a weak base with pKa 9.0",
+"choices": {
+"A": "1 > 2",
+"B": "1 < 2",
+"C": "1 = 2"
+},
+"correctAnswer": "A",
+"correctAnswerText": "1 > 2",
+"rationale": "In acid, a weak acid stays protonated (non-ionized) while a weak base becomes protonated (ionized). The acid therefore has far more non-ionized drug in the stomach.",
+"choiceRationales": {
+"A": "Correct. The acid is about 97% non-ionized at pH 2, while the base is essentially fully ionized.",
+"B": "A weak base is protonated and charged in acid, so it has the smaller non-ionized fraction.",
+"C": "The two differ by orders of magnitude, so they are not equal."
+},
+"questionBankCategory": "GENERATED",
+"origin": "GENERATED",
+"generationSource": "Written by Claude, patterned on this concept's samplex questions",
+"bookTitle": "Katzung's Basic & Clinical Pharmacology",
+"bookEdition": "16e",
+"bookChapter": "Ch. 1 Introduction: The Nature of Drugs"
+}
+],
+"Urine pH, ionization and faster renal excretion": [
+{
+"id": "GEN-PHARMA-PK-004",
+"subject": "PHARMA",
+"topic": "Pharmacokinetics",
+"lectureLabel": "Pharmacokinetics",
+"questionType": "MCQ",
+"stem": "Which measure best speeds the renal excretion of a weak-acid drug such as aspirin in overdose?",
+"choices": {
+"A": "Alkalinize the urine with sodium bicarbonate",
+"B": "Acidify the urine with ammonium chloride",
+"C": "Give a loop diuretic with acidic urine",
+"D": "Restrict fluids to concentrate the urine"
+},
+"correctAnswer": "A",
+"correctAnswerText": "Alkalinize the urine with sodium bicarbonate",
+"rationale": "Raising urine pH ionizes a weak acid in the tubular fluid. The charged form cannot diffuse back across the tubule (ion trapping), so more is excreted.",
+"choiceRationales": {
+"A": "Correct. Alkaline urine traps the ionized weak acid in the tubule.",
+"B": "Acid urine keeps a weak acid non-ionized, so it is reabsorbed and retained.",
+"C": "Acid urine still favours reabsorption of a weak acid, whatever the urine flow.",
+"D": "Less urine flow reduces excretion of most filtered drugs."
+},
+"questionBankCategory": "GENERATED",
+"origin": "GENERATED",
+"generationSource": "Written by Claude, patterned on this concept's samplex questions",
+"bookTitle": "Katzung's Basic & Clinical Pharmacology",
+"bookEdition": "16e",
+"bookChapter": "Ch. 1 Introduction: The Nature of Drugs"
+},
+{
+"id": "GEN-PHARMA-PK-005",
+"subject": "PHARMA",
+"topic": "Pharmacokinetics",
+"lectureLabel": "Pharmacokinetics",
+"questionType": "MCQ",
+"stem": "VARIATION RELATIONSHIP: (1) urine pH (2) renal excretion rate of a weak base such as amphetamine",
+"choices": {
+"A": "An increase in 1 will increase 2",
+"B": "An increase in 1 will decrease 2",
+"C": "An increase in 1 will have no change in 2"
+},
+"correctAnswer": "B",
+"correctAnswerText": "An increase in 1 will decrease 2",
+"rationale": "A weak base is ionized in acidic urine. Raising urine pH makes more of it non-ionized, so more is reabsorbed and excretion falls.",
+"choiceRationales": {
+"A": "Alkaline urine increases excretion of weak acids, not weak bases.",
+"B": "Correct. Higher urine pH lowers ionization of the base, so it is reabsorbed and excreted more slowly.",
+"C": "Urine pH changes the ionization of a weak base, so excretion does change."
+},
+"questionBankCategory": "GENERATED",
+"origin": "GENERATED",
+"generationSource": "Written by Claude, patterned on this concept's samplex questions",
+"bookTitle": "Katzung's Basic & Clinical Pharmacology",
+"bookEdition": "16e",
+"bookChapter": "Ch. 1 Introduction: The Nature of Drugs"
+},
+{
+"id": "GEN-PHARMA-PK-006",
+"subject": "PHARMA",
+"topic": "Pharmacokinetics",
+"lectureLabel": "Pharmacokinetics",
+"questionType": "TRUE_FALSE",
+"stem": "TRUE OR FALSE: Weak bases are excreted faster when the urine is acidified.",
+"choices": {
+"A": "True",
+"B": "False"
+},
+"correctAnswer": "A",
+"correctAnswerText": "True",
+"rationale": "Acid urine protonates a weak base. The charged form is trapped in the tubular fluid and is excreted.",
+"choiceRationales": {
+"A": "Correct. Ion trapping in acidic urine speeds the excretion of weak bases.",
+"B": "Acidification is the measure that traps weak bases; alkalinization is used for weak acids."
+},
+"questionBankCategory": "GENERATED",
+"origin": "GENERATED",
+"generationSource": "Written by Claude, patterned on this concept's samplex questions",
+"bookTitle": "Katzung's Basic & Clinical Pharmacology",
+"bookEdition": "16e",
+"bookChapter": "Ch. 1 Introduction: The Nature of Drugs"
+}
+],
+"Volume of distribution and what changes it": [
+{
+"id": "GEN-PHARMA-PK-007",
+"subject": "PHARMA",
+"topic": "Pharmacokinetics",
+"lectureLabel": "Pharmacokinetics",
+"questionType": "MCQ",
+"stem": "A drug has a Vd of 500 L in a 70-kg adult. What does this most likely mean?",
+"choices": {
+"A": "It is extensively bound or sequestered in tissues",
+"B": "It is confined to the plasma",
+"C": "It is distributed only in extracellular fluid",
+"D": "It is highly bound to plasma albumin"
+},
+"correctAnswer": "A",
+"correctAnswerText": "It is extensively bound or sequestered in tissues",
+"rationale": "Vd relates the amount in the body to the plasma concentration. A Vd far larger than total body water (about 42 L) means most of the drug sits outside the plasma, in tissues.",
+"choiceRationales": {
+"A": "Correct. A Vd many times body water reflects tissue binding or partitioning.",
+"B": "A drug confined to plasma has a Vd near 3 L.",
+"C": "Extracellular fluid is about 14 L.",
+"D": "High plasma protein binding keeps drug in plasma and gives a small Vd."
+},
+"questionBankCategory": "GENERATED",
+"origin": "GENERATED",
+"generationSource": "Written by Claude, patterned on this concept's samplex questions",
+"bookTitle": "Katzung's Basic & Clinical Pharmacology",
+"bookEdition": "16e",
+"bookChapter": "Ch. 3 Pharmacokinetics & Pharmacodynamics: Rational Dosing & the Time Course of Drug Action"
+},
+{
+"id": "GEN-PHARMA-PK-008",
+"subject": "PHARMA",
+"topic": "Pharmacokinetics",
+"lectureLabel": "Pharmacokinetics",
+"questionType": "MCQ",
+"stem": "VARIATION RELATIONSHIP: (1) tissue binding of a drug (2) apparent volume of distribution",
+"choices": {
+"A": "An increase in 1 will increase 2",
+"B": "An increase in 1 will decrease 2",
+"C": "An increase in 1 will have no change in 2"
+},
+"correctAnswer": "A",
+"correctAnswerText": "An increase in 1 will increase 2",
+"rationale": "More tissue binding pulls drug out of plasma, lowering the plasma concentration for the same amount in the body, so Vd (amount ÷ plasma concentration) rises.",
+"choiceRationales": {
+"A": "Correct. Tissue binding raises Vd.",
+"B": "Plasma protein binding, not tissue binding, lowers Vd.",
+"C": "Vd depends directly on where the drug is held, so it changes."
+},
+"questionBankCategory": "GENERATED",
+"origin": "GENERATED",
+"generationSource": "Written by Claude, patterned on this concept's samplex questions",
+"bookTitle": "Katzung's Basic & Clinical Pharmacology",
+"bookEdition": "16e",
+"bookChapter": "Ch. 3 Pharmacokinetics & Pharmacodynamics: Rational Dosing & the Time Course of Drug Action"
+},
+{
+"id": "GEN-PHARMA-PK-009",
+"subject": "PHARMA",
+"topic": "Pharmacokinetics",
+"lectureLabel": "Pharmacokinetics",
+"questionType": "MCQ",
+"stem": "QUANTITATIVE COMPARISON: Apparent volume of distribution: (1) warfarin, highly bound to plasma albumin (2) chloroquine, highly bound in tissues",
+"choices": {
+"A": "1 > 2",
+"B": "1 < 2",
+"C": "1 = 2"
+},
+"correctAnswer": "B",
+"correctAnswerText": "1 < 2",
+"rationale": "Warfarin's albumin binding keeps it in plasma (Vd about 8–10 L). Chloroquine is sequestered in tissues and has a Vd of thousands of litres.",
+"choiceRationales": {
+"A": "Plasma-bound warfarin has the smaller Vd.",
+"B": "Correct. Tissue-bound chloroquine has the much larger Vd.",
+"C": "Their Vd values differ by over a hundredfold."
+},
+"questionBankCategory": "GENERATED",
+"origin": "GENERATED",
+"generationSource": "Written by Claude, patterned on this concept's samplex questions",
+"bookTitle": "Katzung's Basic & Clinical Pharmacology",
+"bookEdition": "16e",
+"bookChapter": "Ch. 3 Pharmacokinetics & Pharmacodynamics: Rational Dosing & the Time Course of Drug Action"
+}
+],
+"Plasma protein binding and displacement": [
+{
+"id": "GEN-PHARMA-PK-010",
+"subject": "PHARMA",
+"topic": "Pharmacokinetics",
+"lectureLabel": "Pharmacokinetics",
+"questionType": "MCQ",
+"stem": "Displacement from albumin is most likely to matter clinically for a drug that is:",
+"choices": {
+"A": "Highly bound (over 90%), with a small Vd and a narrow therapeutic index",
+"B": "Bound about 20%, with a large Vd",
+"C": "Not bound, and renally excreted unchanged",
+"D": "Bound about 50%, with a wide therapeutic index"
+},
+"correctAnswer": "A",
+"correctAnswerText": "Highly bound (over 90%), with a small Vd and a narrow therapeutic index",
+"rationale": "When most of a drug is bound, a small loss of binding produces a large relative rise in free drug. A small Vd and narrow therapeutic index make that rise more likely to show up as toxicity, though clearance usually brings free levels back down.",
+"choiceRationales": {
+"A": "Correct. This is the profile where displacement interactions can matter, such as warfarin.",
+"B": "Little bound drug means displacement barely changes free levels.",
+"C": "Unbound drugs cannot be displaced.",
+"D": "Moderate binding and a wide margin make displacement trivial."
+},
+"questionBankCategory": "GENERATED",
+"origin": "GENERATED",
+"generationSource": "Written by Claude, patterned on this concept's samplex questions",
+"bookTitle": "Katzung's Basic & Clinical Pharmacology",
+"bookEdition": "16e",
+"bookChapter": "Ch. 3 Pharmacokinetics & Pharmacodynamics: Rational Dosing & the Time Course of Drug Action"
+},
+{
+"id": "GEN-PHARMA-PK-011",
+"subject": "PHARMA",
+"topic": "Pharmacokinetics",
+"lectureLabel": "Pharmacokinetics",
+"questionType": "MCQ",
+"stem": "Which form of a drug in plasma can cross membranes, act at the receptor and be filtered at the glomerulus?",
+"choices": {
+"A": "Free (unbound) drug",
+"B": "Albumin-bound drug",
+"C": "Drug bound to alpha-1 acid glycoprotein",
+"D": "All forms equally"
+},
+"correctAnswer": "A",
+"correctAnswerText": "Free (unbound) drug",
+"rationale": "Only unbound drug diffuses to sites of action and is filtered. Bound drug acts as a circulating reservoir.",
+"choiceRationales": {
+"A": "Correct. The free fraction is the active, filterable form.",
+"B": "Albumin-bound drug is too large to be filtered or to cross most membranes.",
+"C": "Bound to any protein, the drug is held in plasma.",
+"D": "Binding clearly limits what the bound drug can do."
+},
+"questionBankCategory": "GENERATED",
+"origin": "GENERATED",
+"generationSource": "Written by Claude, patterned on this concept's samplex questions",
+"bookTitle": "Katzung's Basic & Clinical Pharmacology",
+"bookEdition": "16e",
+"bookChapter": "Ch. 3 Pharmacokinetics & Pharmacodynamics: Rational Dosing & the Time Course of Drug Action"
+}
+],
+"Enzyme induction and inhibition interactions": [
+{
+"id": "GEN-PHARMA-PK-012",
+"subject": "PHARMA",
+"topic": "Pharmacokinetics",
+"lectureLabel": "Pharmacokinetics",
+"questionType": "MCQ",
+"stem": "A patient stable on warfarin is started on rifampin. What is expected?",
+"choices": {
+"A": "Lower warfarin levels and a lower INR",
+"B": "Higher warfarin levels and bleeding",
+"C": "No change, since rifampin is renally cleared",
+"D": "Higher INR from protein displacement"
+},
+"correctAnswer": "A",
+"correctAnswerText": "Lower warfarin levels and a lower INR",
+"rationale": "Rifampin is a strong inducer of CYP enzymes, including CYP2C9 and CYP3A4. Warfarin is metabolized faster, so its effect drops and the INR falls.",
+"choiceRationales": {
+"A": "Correct. Induction speeds warfarin metabolism.",
+"B": "Rising levels follow enzyme inhibition, such as with fluconazole.",
+"C": "Rifampin is a potent hepatic enzyme inducer.",
+"D": "Rifampin's main interaction is induction, not displacement."
+},
+"questionBankCategory": "GENERATED",
+"origin": "GENERATED",
+"generationSource": "Written by Claude, patterned on this concept's samplex questions",
+"bookTitle": "Katzung's Basic & Clinical Pharmacology",
+"bookEdition": "16e",
+"bookChapter": "Ch. 4 Drug Biotransformation"
+},
+{
+"id": "GEN-PHARMA-PK-013",
+"subject": "PHARMA",
+"topic": "Pharmacokinetics",
+"lectureLabel": "Pharmacokinetics",
+"questionType": "MCQ",
+"stem": "Which drug is a well-known INHIBITOR of CYP3A4 that can raise levels of simvastatin?",
+"choices": {
+"A": "Clarithromycin",
+"B": "Rifampin",
+"C": "Carbamazepine",
+"D": "Phenytoin"
+},
+"correctAnswer": "A",
+"correctAnswerText": "Clarithromycin",
+"rationale": "Macrolides such as clarithromycin and erythromycin inhibit CYP3A4. Simvastatin levels rise, increasing the risk of myopathy.",
+"choiceRationales": {
+"A": "Correct. Clarithromycin inhibits CYP3A4.",
+"B": "Rifampin induces CYP3A4.",
+"C": "Carbamazepine induces CYP3A4.",
+"D": "Phenytoin induces several CYP enzymes."
+},
+"questionBankCategory": "GENERATED",
+"origin": "GENERATED",
+"generationSource": "Written by Claude, patterned on this concept's samplex questions",
+"bookTitle": "Katzung's Basic & Clinical Pharmacology",
+"bookEdition": "16e",
+"bookChapter": "Ch. 4 Drug Biotransformation"
+},
+{
+"id": "GEN-PHARMA-PK-014",
+"subject": "PHARMA",
+"topic": "Pharmacokinetics",
+"lectureLabel": "Pharmacokinetics",
+"questionType": "MCQ",
+"stem": "Compared with enzyme inhibition, the effect of enzyme INDUCTION on another drug's levels usually:",
+"choices": {
+"A": "Takes days to weeks to appear and to wear off",
+"B": "Appears within hours of the first dose",
+"C": "Is irreversible",
+"D": "Affects only phase II enzymes"
+},
+"correctAnswer": "A",
+"correctAnswerText": "Takes days to weeks to appear and to wear off",
+"rationale": "Induction needs new enzyme to be made, so it builds over days to weeks and fades as the extra enzyme is broken down. Inhibition is usually seen as soon as the inhibitor reaches the liver.",
+"choiceRationales": {
+"A": "Correct. Induction is slow in onset and offset.",
+"B": "A fast onset is typical of inhibition.",
+"C": "Induction wears off once the inducer is stopped.",
+"D": "Inducers raise both phase I and phase II enzymes."
+},
+"questionBankCategory": "GENERATED",
+"origin": "GENERATED",
+"generationSource": "Written by Claude, patterned on this concept's samplex questions",
+"bookTitle": "Katzung's Basic & Clinical Pharmacology",
+"bookEdition": "16e",
+"bookChapter": "Ch. 4 Drug Biotransformation"
+}
+],
+"Drug metabolism: phase I and II, acetylators": [
+{
+"id": "GEN-PHARMA-PK-015",
+"subject": "PHARMA",
+"topic": "Pharmacokinetics",
+"lectureLabel": "Pharmacokinetics",
+"questionType": "MCQ",
+"stem": "Which reaction is a phase II (conjugation) reaction?",
+"choices": {
+"A": "Glucuronidation",
+"B": "Hydroxylation",
+"C": "N-dealkylation",
+"D": "Reduction"
+},
+"correctAnswer": "A",
+"correctAnswerText": "Glucuronidation",
+"rationale": "Phase II reactions attach an endogenous group (glucuronic acid, sulfate, acetyl, glutathione) and usually give a polar product that is excreted easily.",
+"choiceRationales": {
+"A": "Correct. Glucuronidation is the most common phase II reaction.",
+"B": "Hydroxylation is a phase I oxidation by CYP enzymes.",
+"C": "Dealkylation is a phase I oxidation.",
+"D": "Reduction is a phase I reaction."
+},
+"questionBankCategory": "GENERATED",
+"origin": "GENERATED",
+"generationSource": "Written by Claude, patterned on this concept's samplex questions",
+"bookTitle": "Katzung's Basic & Clinical Pharmacology",
+"bookEdition": "16e",
+"bookChapter": "Ch. 4 Drug Biotransformation"
+},
+{
+"id": "GEN-PHARMA-PK-016",
+"subject": "PHARMA",
+"topic": "Pharmacokinetics",
+"lectureLabel": "Pharmacokinetics",
+"questionType": "MCQ",
+"stem": "A slow acetylator given isoniazid is at higher risk of:",
+"choices": {
+"A": "Peripheral neuropathy",
+"B": "Treatment failure from low levels",
+"C": "Hepatotoxicity only on alcohol",
+"D": "Faster clearance of the drug"
+},
+"correctAnswer": "A",
+"correctAnswerText": "Peripheral neuropathy",
+"rationale": "Slow acetylators (reduced NAT2) keep higher isoniazid levels, which raises the risk of peripheral neuropathy. Pyridoxine helps prevent it.",
+"choiceRationales": {
+"A": "Correct. Higher isoniazid levels cause neuropathy in slow acetylators.",
+"B": "Low levels are a concern in fast acetylators.",
+"C": "Isoniazid hepatotoxicity is not limited to alcohol users.",
+"D": "Slow acetylators clear the drug more slowly."
+},
+"questionBankCategory": "GENERATED",
+"origin": "GENERATED",
+"generationSource": "Written by Claude, patterned on this concept's samplex questions",
+"bookTitle": "Katzung's Basic & Clinical Pharmacology",
+"bookEdition": "16e",
+"bookChapter": "Ch. 4 Drug Biotransformation"
+}
+],
+"Clearance, Css and dosing rate": [
+{
+"id": "GEN-PHARMA-PK-017",
+"subject": "PHARMA",
+"topic": "Pharmacokinetics",
+"lectureLabel": "Pharmacokinetics",
+"questionType": "MCQ",
+"stem": "A drug is infused at 20 mg/h and reaches a steady-state concentration of 4 mg/L. What is its clearance?",
+"choices": {
+"A": "5 L/h",
+"B": "80 L/h",
+"C": "0.2 L/h",
+"D": "24 L/h"
+},
+"correctAnswer": "A",
+"correctAnswerText": "5 L/h",
+"rationale": "At steady state, rate in = rate out, so CL = dosing rate ÷ Css = 20 mg/h ÷ 4 mg/L = 5 L/h.",
+"choiceRationales": {
+"A": "Correct. 20 ÷ 4 = 5 L/h.",
+"B": "This multiplies the two values instead of dividing.",
+"C": "This divides Css by the rate, which is inverted.",
+"D": "This has no basis in the clearance equation."
+},
+"questionBankCategory": "GENERATED",
+"origin": "GENERATED",
+"generationSource": "Written by Claude, patterned on this concept's samplex questions",
+"bookTitle": "Katzung's Basic & Clinical Pharmacology",
+"bookEdition": "16e",
+"bookChapter": "Ch. 3 Pharmacokinetics & Pharmacodynamics: Rational Dosing & the Time Course of Drug Action"
+},
+{
+"id": "GEN-PHARMA-PK-018",
+"subject": "PHARMA",
+"topic": "Pharmacokinetics",
+"lectureLabel": "Pharmacokinetics",
+"questionType": "MCQ",
+"stem": "VARIATION RELATIONSHIP: With dosing rate fixed, (1) clearance (2) steady-state plasma concentration",
+"choices": {
+"A": "An increase in 1 will increase 2",
+"B": "An increase in 1 will decrease 2",
+"C": "An increase in 1 will have no change in 2"
+},
+"correctAnswer": "B",
+"correctAnswerText": "An increase in 1 will decrease 2",
+"rationale": "Css = dosing rate ÷ clearance, so a higher clearance gives a lower steady-state concentration.",
+"choiceRationales": {
+"A": "A higher clearance removes more drug, which lowers Css.",
+"B": "Correct. Css falls as clearance rises.",
+"C": "Css depends directly on clearance."
+},
+"questionBankCategory": "GENERATED",
+"origin": "GENERATED",
+"generationSource": "Written by Claude, patterned on this concept's samplex questions",
+"bookTitle": "Katzung's Basic & Clinical Pharmacology",
+"bookEdition": "16e",
+"bookChapter": "Ch. 3 Pharmacokinetics & Pharmacodynamics: Rational Dosing & the Time Course of Drug Action"
+},
+{
+"id": "GEN-PHARMA-PK-019",
+"subject": "PHARMA",
+"topic": "Pharmacokinetics",
+"lectureLabel": "Pharmacokinetics",
+"questionType": "MCQ",
+"stem": "For a drug with first-order elimination, what does doubling the dosing rate do to the steady-state concentration?",
+"choices": {
+"A": "Doubles it",
+"B": "Leaves it unchanged",
+"C": "Halves it",
+"D": "Quadruples it"
+},
+"correctAnswer": "A",
+"correctAnswerText": "Doubles it",
+"rationale": "With linear kinetics Css is proportional to dosing rate (Css = rate ÷ CL), so doubling the rate doubles Css.",
+"choiceRationales": {
+"A": "Correct. Css rises in proportion to dosing rate.",
+"B": "Css changes with dosing rate.",
+"C": "Halving follows from halving the rate.",
+"D": "A fourfold rise happens only with saturable (zero-order) kinetics, not linear kinetics."
+},
+"questionBankCategory": "GENERATED",
+"origin": "GENERATED",
+"generationSource": "Written by Claude, patterned on this concept's samplex questions",
+"bookTitle": "Katzung's Basic & Clinical Pharmacology",
+"bookEdition": "16e",
+"bookChapter": "Ch. 3 Pharmacokinetics & Pharmacodynamics: Rational Dosing & the Time Course of Drug Action"
+}
+],
+"Half-life: definition and calculation": [
+{
+"id": "GEN-PHARMA-PK-020",
+"subject": "PHARMA",
+"topic": "Pharmacokinetics",
+"lectureLabel": "Pharmacokinetics",
+"questionType": "MCQ",
+"stem": "A drug has a Vd of 100 L and a clearance of 10 L/h. What is its half-life?",
+"choices": {
+"A": "About 7 hours",
+"B": "About 10 hours",
+"C": "About 1 hour",
+"D": "About 70 hours"
+},
+"correctAnswer": "A",
+"correctAnswerText": "About 7 hours",
+"rationale": "t½ = 0.693 × Vd ÷ CL = 0.693 × 100 ÷ 10 = 6.9 hours.",
+"choiceRationales": {
+"A": "Correct. 0.693 × 100 ÷ 10 ≈ 7 hours.",
+"B": "This leaves out the 0.693 factor.",
+"C": "This divides clearance by Vd.",
+"D": "This puts the decimal in the wrong place."
+},
+"questionBankCategory": "GENERATED",
+"origin": "GENERATED",
+"generationSource": "Written by Claude, patterned on this concept's samplex questions",
+"bookTitle": "Katzung's Basic & Clinical Pharmacology",
+"bookEdition": "16e",
+"bookChapter": "Ch. 3 Pharmacokinetics & Pharmacodynamics: Rational Dosing & the Time Course of Drug Action"
+},
+{
+"id": "GEN-PHARMA-PK-021",
+"subject": "PHARMA",
+"topic": "Pharmacokinetics",
+"lectureLabel": "Pharmacokinetics",
+"questionType": "MCQ",
+"stem": "The plasma level of a drug falls from 80 mg/L to 10 mg/L in 12 hours. What is its half-life?",
+"choices": {
+"A": "4 hours",
+"B": "3 hours",
+"C": "6 hours",
+"D": "12 hours"
+},
+"correctAnswer": "A",
+"correctAnswerText": "4 hours",
+"rationale": "80 → 40 → 20 → 10 is three half-lives. 12 hours ÷ 3 = 4 hours.",
+"choiceRationales": {
+"A": "Correct. Three halvings in 12 hours gives 4 hours.",
+"B": "That would take four halvings in 12 hours.",
+"C": "That would be two halvings.",
+"D": "That would be one halving."
+},
+"questionBankCategory": "GENERATED",
+"origin": "GENERATED",
+"generationSource": "Written by Claude, patterned on this concept's samplex questions",
+"bookTitle": "Katzung's Basic & Clinical Pharmacology",
+"bookEdition": "16e",
+"bookChapter": "Ch. 3 Pharmacokinetics & Pharmacodynamics: Rational Dosing & the Time Course of Drug Action"
+}
+],
+"How Vd and clearance changes shift half-life and Css": [
+{
+"id": "GEN-PHARMA-PK-022",
+"subject": "PHARMA",
+"topic": "Pharmacokinetics",
+"lectureLabel": "Pharmacokinetics",
+"questionType": "MCQ",
+"stem": "In heart failure, a drug's Vd and clearance both fall by half. What happens to its half-life?",
+"choices": {
+"A": "It is unchanged",
+"B": "It doubles",
+"C": "It halves",
+"D": "It quadruples"
+},
+"correctAnswer": "A",
+"correctAnswerText": "It is unchanged",
+"rationale": "t½ = 0.693 × Vd ÷ CL. Halving both leaves the ratio, and so the half-life, the same. Css would still rise because clearance fell.",
+"choiceRationales": {
+"A": "Correct. The two changes cancel out in the half-life.",
+"B": "Half-life doubles only if clearance alone halves.",
+"C": "Half-life halves only if Vd alone halves.",
+"D": "Nothing here changes the ratio fourfold."
+},
+"questionBankCategory": "GENERATED",
+"origin": "GENERATED",
+"generationSource": "Written by Claude, patterned on this concept's samplex questions",
+"bookTitle": "Katzung's Basic & Clinical Pharmacology",
+"bookEdition": "16e",
+"bookChapter": "Ch. 3 Pharmacokinetics & Pharmacodynamics: Rational Dosing & the Time Course of Drug Action"
+},
+{
+"id": "GEN-PHARMA-PK-023",
+"subject": "PHARMA",
+"topic": "Pharmacokinetics",
+"lectureLabel": "Pharmacokinetics",
+"questionType": "MCQ",
+"stem": "VARIATION RELATIONSHIP: With Vd constant, (1) clearance (2) elimination half-life",
+"choices": {
+"A": "An increase in 1 will increase 2",
+"B": "An increase in 1 will decrease 2",
+"C": "An increase in 1 will have no change in 2"
+},
+"correctAnswer": "B",
+"correctAnswerText": "An increase in 1 will decrease 2",
+"rationale": "Half-life is inversely related to clearance (t½ = 0.693 × Vd ÷ CL).",
+"choiceRationales": {
+"A": "A higher clearance shortens half-life.",
+"B": "Correct. Raising clearance lowers half-life.",
+"C": "Half-life depends directly on clearance."
+},
+"questionBankCategory": "GENERATED",
+"origin": "GENERATED",
+"generationSource": "Written by Claude, patterned on this concept's samplex questions",
+"bookTitle": "Katzung's Basic & Clinical Pharmacology",
+"bookEdition": "16e",
+"bookChapter": "Ch. 3 Pharmacokinetics & Pharmacodynamics: Rational Dosing & the Time Course of Drug Action"
+},
+{
+"id": "GEN-PHARMA-PK-024",
+"subject": "PHARMA",
+"topic": "Pharmacokinetics",
+"lectureLabel": "Pharmacokinetics",
+"questionType": "MCQ",
+"stem": "VARIATION RELATIONSHIP: During a constant infusion with clearance fixed, (1) Vd (2) steady-state concentration",
+"choices": {
+"A": "An increase in 1 will increase 2",
+"B": "An increase in 1 will decrease 2",
+"C": "An increase in 1 will have no change in 2"
+},
+"correctAnswer": "C",
+"correctAnswerText": "An increase in 1 will have no change in 2",
+"rationale": "Css = dosing rate ÷ clearance, which has no Vd term. A larger Vd lengthens the half-life, so steady state takes longer to reach, but the final level is the same.",
+"choiceRationales": {
+"A": "Vd affects how long steady state takes, not the level.",
+"B": "Vd does not lower Css when clearance is fixed.",
+"C": "Correct. Css depends on dosing rate and clearance only."
+},
+"questionBankCategory": "GENERATED",
+"origin": "GENERATED",
+"generationSource": "Written by Claude, patterned on this concept's samplex questions",
+"bookTitle": "Katzung's Basic & Clinical Pharmacology",
+"bookEdition": "16e",
+"bookChapter": "Ch. 3 Pharmacokinetics & Pharmacodynamics: Rational Dosing & the Time Course of Drug Action"
+}
+],
+"Time to steady state": [
+{
+"id": "GEN-PHARMA-PK-025",
+"subject": "PHARMA",
+"topic": "Pharmacokinetics",
+"lectureLabel": "Pharmacokinetics",
+"questionType": "MCQ",
+"stem": "A drug with a half-life of 8 hours is started as a constant infusion. When is it about 94% of the way to steady state?",
+"choices": {
+"A": "32 hours",
+"B": "8 hours",
+"C": "16 hours",
+"D": "64 hours"
+},
+"correctAnswer": "A",
+"correctAnswerText": "32 hours",
+"rationale": "Each half-life closes half the remaining gap: 50%, 75%, 87.5%, 93.75%. Four half-lives (32 hours) gives about 94%.",
+"choiceRationales": {
+"A": "Correct. Four half-lives give 93.75%.",
+"B": "One half-life gives 50%.",
+"C": "Two half-lives give 75%.",
+"D": "Eight half-lives gives over 99%."
+},
+"questionBankCategory": "GENERATED",
+"origin": "GENERATED",
+"generationSource": "Written by Claude, patterned on this concept's samplex questions",
+"bookTitle": "Katzung's Basic & Clinical Pharmacology",
+"bookEdition": "16e",
+"bookChapter": "Ch. 3 Pharmacokinetics & Pharmacodynamics: Rational Dosing & the Time Course of Drug Action"
+},
+{
+"id": "GEN-PHARMA-PK-026",
+"subject": "PHARMA",
+"topic": "Pharmacokinetics",
+"lectureLabel": "Pharmacokinetics",
+"questionType": "MCQ",
+"stem": "VARIATION RELATIONSHIP: (1) dosing rate (2) time to reach steady state",
+"choices": {
+"A": "An increase in 1 will increase 2",
+"B": "An increase in 1 will decrease 2",
+"C": "An increase in 1 will have no change in 2"
+},
+"correctAnswer": "C",
+"correctAnswerText": "An increase in 1 will have no change in 2",
+"rationale": "Time to steady state depends only on half-life. A bigger dosing rate gives a higher steady-state level, reached in the same time.",
+"choiceRationales": {
+"A": "A higher dose does not get you there faster; it raises the level.",
+"B": "Time to steady state is not shortened by a bigger dose.",
+"C": "Correct. Only half-life sets the time to steady state."
+},
+"questionBankCategory": "GENERATED",
+"origin": "GENERATED",
+"generationSource": "Written by Claude, patterned on this concept's samplex questions",
+"bookTitle": "Katzung's Basic & Clinical Pharmacology",
+"bookEdition": "16e",
+"bookChapter": "Ch. 3 Pharmacokinetics & Pharmacodynamics: Rational Dosing & the Time Course of Drug Action"
+},
+{
+"id": "GEN-PHARMA-PK-027",
+"subject": "PHARMA",
+"topic": "Pharmacokinetics",
+"lectureLabel": "Pharmacokinetics",
+"questionType": "MCQ",
+"stem": "Why is a loading dose often given for amiodarone?",
+"choices": {
+"A": "Its very long half-life would delay steady state by weeks to months",
+"B": "It has a very short half-life",
+"C": "It is cleared only by dialysis",
+"D": "It has a small Vd"
+},
+"correctAnswer": "A",
+"correctAnswerText": "Its very long half-life would delay steady state by weeks to months",
+"rationale": "Amiodarone's half-life is weeks long, so maintenance dosing alone would take months to reach a therapeutic level. A loading dose fills its very large Vd quickly.",
+"choiceRationales": {
+"A": "Correct. A long half-life is why loading doses are used.",
+"B": "A short half-life reaches steady state quickly without loading.",
+"C": "Dialysis has nothing to do with loading.",
+"D": "Amiodarone has a very large Vd, not a small one."
+},
+"questionBankCategory": "GENERATED",
+"origin": "GENERATED",
+"generationSource": "Written by Claude, patterned on this concept's samplex questions",
+"bookTitle": "Katzung's Basic & Clinical Pharmacology",
+"bookEdition": "16e",
+"bookChapter": "Ch. 3 Pharmacokinetics & Pharmacodynamics: Rational Dosing & the Time Course of Drug Action"
+}
+],
+"Loading dose": [
+{
+"id": "GEN-PHARMA-PK-028",
+"subject": "PHARMA",
+"topic": "Pharmacokinetics",
+"lectureLabel": "Pharmacokinetics",
+"questionType": "MCQ",
+"stem": "A drug has a Vd of 40 L and a target plasma concentration of 5 mg/L. What IV loading dose is needed?",
+"choices": {
+"A": "200 mg",
+"B": "8 mg",
+"C": "45 mg",
+"D": "0.125 mg"
+},
+"correctAnswer": "A",
+"correctAnswerText": "200 mg",
+"rationale": "Loading dose = target concentration × Vd ÷ F = 5 mg/L × 40 L = 200 mg (F = 1 for IV).",
+"choiceRationales": {
+"A": "Correct. 5 × 40 = 200 mg.",
+"B": "This divides Vd by the target.",
+"C": "This adds instead of multiplying.",
+"D": "This divides the target by Vd."
+},
+"questionBankCategory": "GENERATED",
+"origin": "GENERATED",
+"generationSource": "Written by Claude, patterned on this concept's samplex questions",
+"bookTitle": "Katzung's Basic & Clinical Pharmacology",
+"bookEdition": "16e",
+"bookChapter": "Ch. 3 Pharmacokinetics & Pharmacodynamics: Rational Dosing & the Time Course of Drug Action"
+},
+{
+"id": "GEN-PHARMA-PK-029",
+"subject": "PHARMA",
+"topic": "Pharmacokinetics",
+"lectureLabel": "Pharmacokinetics",
+"questionType": "MCQ",
+"stem": "VARIATION RELATIONSHIP: (1) volume of distribution (2) loading dose needed for a target concentration",
+"choices": {
+"A": "An increase in 1 will increase 2",
+"B": "An increase in 1 will decrease 2",
+"C": "An increase in 1 will have no change in 2"
+},
+"correctAnswer": "A",
+"correctAnswerText": "An increase in 1 will increase 2",
+"rationale": "Loading dose = target concentration × Vd ÷ F, so a larger Vd needs a larger loading dose.",
+"choiceRationales": {
+"A": "Correct. More volume to fill means a bigger loading dose.",
+"B": "A larger Vd needs more drug, not less.",
+"C": "Vd is the main term in the loading dose equation."
+},
+"questionBankCategory": "GENERATED",
+"origin": "GENERATED",
+"generationSource": "Written by Claude, patterned on this concept's samplex questions",
+"bookTitle": "Katzung's Basic & Clinical Pharmacology",
+"bookEdition": "16e",
+"bookChapter": "Ch. 3 Pharmacokinetics & Pharmacodynamics: Rational Dosing & the Time Course of Drug Action"
+}
+],
+"Maintenance dose, bioavailability and dosing interval": [
+{
+"id": "GEN-PHARMA-PK-030",
+"subject": "PHARMA",
+"topic": "Pharmacokinetics",
+"lectureLabel": "Pharmacokinetics",
+"questionType": "MCQ",
+"stem": "A drug has a clearance of 6 L/h and a target Css of 2 mg/L. What oral dose every 12 hours is needed if F = 0.5?",
+"choices": {
+"A": "288 mg",
+"B": "144 mg",
+"C": "24 mg",
+"D": "72 mg"
+},
+"correctAnswer": "A",
+"correctAnswerText": "288 mg",
+"rationale": "Maintenance rate = CL × Css = 12 mg/h. Over 12 hours that is 144 mg, and dividing by F (0.5) gives 288 mg per dose.",
+"choiceRationales": {
+"A": "Correct. 6 × 2 × 12 ÷ 0.5 = 288 mg.",
+"B": "This leaves out the correction for bioavailability.",
+"C": "This is the hourly rate divided by F, not the dose for 12 hours.",
+"D": "This uses a 6-hour interval and leaves out F."
+},
+"questionBankCategory": "GENERATED",
+"origin": "GENERATED",
+"generationSource": "Written by Claude, patterned on this concept's samplex questions",
+"bookTitle": "Katzung's Basic & Clinical Pharmacology",
+"bookEdition": "16e",
+"bookChapter": "Ch. 3 Pharmacokinetics & Pharmacodynamics: Rational Dosing & the Time Course of Drug Action"
+},
+{
+"id": "GEN-PHARMA-PK-031",
+"subject": "PHARMA",
+"topic": "Pharmacokinetics",
+"lectureLabel": "Pharmacokinetics",
+"questionType": "MCQ",
+"stem": "VARIATION RELATIONSHIP: (1) clearance (2) maintenance dose needed for the same target Css",
+"choices": {
+"A": "An increase in 1 will increase 2",
+"B": "An increase in 1 will decrease 2",
+"C": "An increase in 1 will have no change in 2"
+},
+"correctAnswer": "A",
+"correctAnswerText": "An increase in 1 will increase 2",
+"rationale": "Maintenance dosing rate = CL × target Css ÷ F, so a higher clearance needs a higher maintenance dose.",
+"choiceRationales": {
+"A": "Correct. Faster removal needs more drug to replace it.",
+"B": "A higher clearance needs more drug, not less.",
+"C": "Clearance is the main term in the maintenance dose equation."
+},
+"questionBankCategory": "GENERATED",
+"origin": "GENERATED",
+"generationSource": "Written by Claude, patterned on this concept's samplex questions",
+"bookTitle": "Katzung's Basic & Clinical Pharmacology",
+"bookEdition": "16e",
+"bookChapter": "Ch. 3 Pharmacokinetics & Pharmacodynamics: Rational Dosing & the Time Course of Drug Action"
+}
+],
+"Bioavailability, first-pass effect and bypass routes": [
+{
+"id": "GEN-PHARMA-PK-032",
+"subject": "PHARMA",
+"topic": "Pharmacokinetics",
+"lectureLabel": "Pharmacokinetics",
+"questionType": "MCQ",
+"stem": "Which route avoids hepatic first-pass metabolism?",
+"choices": {
+"A": "Sublingual",
+"B": "Oral tablet swallowed",
+"C": "Oral solution",
+"D": "Enteric-coated tablet"
+},
+"correctAnswer": "A",
+"correctAnswerText": "Sublingual",
+"rationale": "Drug absorbed under the tongue drains into the systemic veins, not the portal vein, so it skips the liver on the first pass. Nitroglycerin is the classic example.",
+"choiceRationales": {
+"A": "Correct. Sublingual absorption bypasses the portal circulation.",
+"B": "Swallowed drug is absorbed into the portal system.",
+"C": "Oral solutions are still absorbed through the gut into the portal vein.",
+"D": "Enteric coating changes where the tablet dissolves, not first-pass metabolism."
+},
+"questionBankCategory": "GENERATED",
+"origin": "GENERATED",
+"generationSource": "Written by Claude, patterned on this concept's samplex questions",
+"bookTitle": "Katzung's Basic & Clinical Pharmacology",
+"bookEdition": "16e",
+"bookChapter": "Ch. 3 Pharmacokinetics & Pharmacodynamics: Rational Dosing & the Time Course of Drug Action"
+},
+{
+"id": "GEN-PHARMA-PK-033",
+"subject": "PHARMA",
+"topic": "Pharmacokinetics",
+"lectureLabel": "Pharmacokinetics",
+"questionType": "MCQ",
+"stem": "A drug has a hepatic extraction ratio of 0.8 and is completely absorbed from the gut. What is its maximum oral bioavailability?",
+"choices": {
+"A": "20%",
+"B": "80%",
+"C": "100%",
+"D": "8%"
+},
+"correctAnswer": "A",
+"correctAnswerText": "20%",
+"rationale": "F = fraction absorbed × (1 − extraction ratio) = 1 × (1 − 0.8) = 0.2.",
+"choiceRationales": {
+"A": "Correct. Only 20% escapes the liver on the first pass.",
+"B": "80% is the fraction removed by the liver.",
+"C": "Bioavailability would be 100% only with no first-pass loss.",
+"D": "This misplaces the decimal."
+},
+"questionBankCategory": "GENERATED",
+"origin": "GENERATED",
+"generationSource": "Written by Claude, patterned on this concept's samplex questions",
+"bookTitle": "Katzung's Basic & Clinical Pharmacology",
+"bookEdition": "16e",
+"bookChapter": "Ch. 3 Pharmacokinetics & Pharmacodynamics: Rational Dosing & the Time Course of Drug Action"
+},
+{
+"id": "GEN-PHARMA-PK-034",
+"subject": "PHARMA",
+"topic": "Pharmacokinetics",
+"lectureLabel": "Pharmacokinetics",
+"questionType": "MCQ",
+"stem": "VARIATION RELATIONSHIP: (1) hepatic extraction ratio (2) oral bioavailability",
+"choices": {
+"A": "An increase in 1 will increase 2",
+"B": "An increase in 1 will decrease 2",
+"C": "An increase in 1 will have no change in 2"
+},
+"correctAnswer": "B",
+"correctAnswerText": "An increase in 1 will decrease 2",
+"rationale": "The more the liver removes on the first pass, the less drug reaches the systemic circulation.",
+"choiceRationales": {
+"A": "A higher extraction ratio means more first-pass loss.",
+"B": "Correct. Bioavailability falls as extraction rises.",
+"C": "Extraction directly limits oral bioavailability."
+},
+"questionBankCategory": "GENERATED",
+"origin": "GENERATED",
+"generationSource": "Written by Claude, patterned on this concept's samplex questions",
+"bookTitle": "Katzung's Basic & Clinical Pharmacology",
+"bookEdition": "16e",
+"bookChapter": "Ch. 3 Pharmacokinetics & Pharmacodynamics: Rational Dosing & the Time Course of Drug Action"
+}
+],
+"AUC, Cmax, Tmax and bioequivalence": [
+{
+"id": "GEN-PHARMA-PK-035",
+"subject": "PHARMA",
+"topic": "Pharmacokinetics",
+"lectureLabel": "Pharmacokinetics",
+"questionType": "MCQ",
+"stem": "Two products of the same drug are bioequivalent when they have similar:",
+"choices": {
+"A": "Rate and extent of absorption (Cmax, Tmax and AUC)",
+"B": "Price and packaging",
+"C": "Half-life only",
+"D": "Inactive ingredients"
+},
+"correctAnswer": "A",
+"correctAnswerText": "Rate and extent of absorption (Cmax, Tmax and AUC)",
+"rationale": "Bioequivalence means similar rate and extent of availability, judged from Cmax, Tmax and AUC within accepted limits.",
+"choiceRationales": {
+"A": "Correct. These are the measures used for bioequivalence.",
+"B": "Cost has nothing to do with bioequivalence.",
+"C": "Half-life is a property of the drug, not of the product.",
+"D": "Excipients may differ between bioequivalent products."
+},
+"questionBankCategory": "GENERATED",
+"origin": "GENERATED",
+"generationSource": "Written by Claude, patterned on this concept's samplex questions",
+"bookTitle": "Katzung's Basic & Clinical Pharmacology",
+"bookEdition": "16e",
+"bookChapter": "Ch. 3 Pharmacokinetics & Pharmacodynamics: Rational Dosing & the Time Course of Drug Action"
+},
+{
+"id": "GEN-PHARMA-PK-036",
+"subject": "PHARMA",
+"topic": "Pharmacokinetics",
+"lectureLabel": "Pharmacokinetics",
+"questionType": "MCQ",
+"stem": "Oral bioavailability is calculated by comparing the oral and intravenous values of which measure, after equal doses?",
+"choices": {
+"A": "Area under the concentration–time curve (AUC)",
+"B": "Time to peak concentration (Tmax)",
+"C": "Half-life",
+"D": "Volume of distribution"
+},
+"correctAnswer": "A",
+"correctAnswerText": "Area under the concentration–time curve (AUC)",
+"rationale": "F = AUC(oral) ÷ AUC(IV) for the same dose, because AUC reflects the total amount that reached the circulation.",
+"choiceRationales": {
+"A": "Correct. The AUC ratio gives the extent of absorption.",
+"B": "Tmax describes the rate of absorption, not the extent.",
+"C": "Half-life is the same whatever the route.",
+"D": "Vd does not measure how much drug was absorbed."
+},
+"questionBankCategory": "GENERATED",
+"origin": "GENERATED",
+"generationSource": "Written by Claude, patterned on this concept's samplex questions",
+"bookTitle": "Katzung's Basic & Clinical Pharmacology",
+"bookEdition": "16e",
+"bookChapter": "Ch. 3 Pharmacokinetics & Pharmacodynamics: Rational Dosing & the Time Course of Drug Action"
+}
+],
+"First-order vs zero-order kinetics": [
+{
+"id": "GEN-PHARMA-PK-037",
+"subject": "PHARMA",
+"topic": "Pharmacokinetics",
+"lectureLabel": "Pharmacokinetics",
+"questionType": "MCQ",
+"stem": "Which drug shows zero-order elimination at usual or high therapeutic doses?",
+"choices": {
+"A": "Phenytoin",
+"B": "Gentamicin",
+"C": "Lithium",
+"D": "Metformin"
+},
+"correctAnswer": "A",
+"correctAnswerText": "Phenytoin",
+"rationale": "Phenytoin's metabolism saturates within the therapeutic range, so a fixed amount is removed per hour and small dose increases can raise levels a lot. Ethanol and high-dose aspirin behave the same way.",
+"choiceRationales": {
+"A": "Correct. Phenytoin has capacity-limited metabolism.",
+"B": "Gentamicin is renally cleared with first-order kinetics.",
+"C": "Lithium is renally cleared with first-order kinetics.",
+"D": "Metformin is renally cleared with first-order kinetics."
+},
+"questionBankCategory": "GENERATED",
+"origin": "GENERATED",
+"generationSource": "Written by Claude, patterned on this concept's samplex questions",
+"bookTitle": "Katzung's Basic & Clinical Pharmacology",
+"bookEdition": "16e",
+"bookChapter": "Ch. 3 Pharmacokinetics & Pharmacodynamics: Rational Dosing & the Time Course of Drug Action"
+},
+{
+"id": "GEN-PHARMA-PK-038",
+"subject": "PHARMA",
+"topic": "Pharmacokinetics",
+"lectureLabel": "Pharmacokinetics",
+"questionType": "MCQ",
+"stem": "In first-order elimination, the amount of drug removed per hour:",
+"choices": {
+"A": "Is a constant fraction of the drug present",
+"B": "Is a constant amount whatever the concentration",
+"C": "Rises as the drug level falls",
+"D": "Is independent of clearance"
+},
+"correctAnswer": "A",
+"correctAnswerText": "Is a constant fraction of the drug present",
+"rationale": "In first-order kinetics the elimination rate is proportional to concentration, so a constant fraction is removed per unit time and the half-life is constant.",
+"choiceRationales": {
+"A": "Correct. A constant fraction leaves per unit time.",
+"B": "A constant amount per hour describes zero-order kinetics.",
+"C": "The amount removed falls as concentration falls.",
+"D": "Clearance determines the rate in first-order kinetics."
+},
+"questionBankCategory": "GENERATED",
+"origin": "GENERATED",
+"generationSource": "Written by Claude, patterned on this concept's samplex questions",
+"bookTitle": "Katzung's Basic & Clinical Pharmacology",
+"bookEdition": "16e",
+"bookChapter": "Ch. 3 Pharmacokinetics & Pharmacodynamics: Rational Dosing & the Time Course of Drug Action"
+}
+],
+"Plasma concentration during and after an infusion": [
+{
+"id": "GEN-PHARMA-PK-039",
+"subject": "PHARMA",
+"topic": "Pharmacokinetics",
+"lectureLabel": "Pharmacokinetics",
+"questionType": "MCQ",
+"stem": "After an IV bolus, a drug with a 4-hour half-life starts at 64 mg/L. What is the level after 12 hours?",
+"choices": {
+"A": "8 mg/L",
+"B": "16 mg/L",
+"C": "32 mg/L",
+"D": "4 mg/L"
+},
+"correctAnswer": "A",
+"correctAnswerText": "8 mg/L",
+"rationale": "12 hours is three half-lives: 64 → 32 → 16 → 8 mg/L.",
+"choiceRationales": {
+"A": "Correct. Three halvings give 8 mg/L.",
+"B": "This is two half-lives.",
+"C": "This is one half-life.",
+"D": "This is four half-lives."
+},
+"questionBankCategory": "GENERATED",
+"origin": "GENERATED",
+"generationSource": "Written by Claude, patterned on this concept's samplex questions",
+"bookTitle": "Katzung's Basic & Clinical Pharmacology",
+"bookEdition": "16e",
+"bookChapter": "Ch. 3 Pharmacokinetics & Pharmacodynamics: Rational Dosing & the Time Course of Drug Action"
+},
+{
+"id": "GEN-PHARMA-PK-040",
+"subject": "PHARMA",
+"topic": "Pharmacokinetics",
+"lectureLabel": "Pharmacokinetics",
+"questionType": "MCQ",
+"stem": "An infusion is stopped once steady state is reached. How long until the plasma level falls by 75%?",
+"choices": {
+"A": "Two half-lives",
+"B": "One half-life",
+"C": "Three half-lives",
+"D": "Four half-lives"
+},
+"correctAnswer": "A",
+"correctAnswerText": "Two half-lives",
+"rationale": "After one half-life 50% remains and after two 25% remains, which is a 75% fall.",
+"choiceRationales": {
+"A": "Correct. Two half-lives leave 25%.",
+"B": "One half-life leaves 50%.",
+"C": "Three half-lives leave 12.5%.",
+"D": "Four half-lives leave 6.25%."
+},
+"questionBankCategory": "GENERATED",
+"origin": "GENERATED",
+"generationSource": "Written by Claude, patterned on this concept's samplex questions",
+"bookTitle": "Katzung's Basic & Clinical Pharmacology",
+"bookEdition": "16e",
+"bookChapter": "Ch. 3 Pharmacokinetics & Pharmacodynamics: Rational Dosing & the Time Course of Drug Action"
+}
+],
+"Initial plasma concentration from dose, F and Vd": [
+{
+"id": "GEN-PHARMA-PK-041",
+"subject": "PHARMA",
+"topic": "Pharmacokinetics",
+"lectureLabel": "Pharmacokinetics",
+"questionType": "MCQ",
+"stem": "A 500 mg IV bolus is given to a patient. The drug's Vd is 25 L. What is the initial plasma concentration?",
+"choices": {
+"A": "20 mg/L",
+"B": "12,500 mg/L",
+"C": "0.05 mg/L",
+"D": "525 mg/L"
+},
+"correctAnswer": "A",
+"correctAnswerText": "20 mg/L",
+"rationale": "C0 = dose ÷ Vd = 500 mg ÷ 25 L = 20 mg/L.",
+"choiceRationales": {
+"A": "Correct. 500 ÷ 25 = 20 mg/L.",
+"B": "This multiplies instead of dividing.",
+"C": "This divides Vd by the dose.",
+"D": "This adds the two values."
+},
+"questionBankCategory": "GENERATED",
+"origin": "GENERATED",
+"generationSource": "Written by Claude, patterned on this concept's samplex questions",
+"bookTitle": "Katzung's Basic & Clinical Pharmacology",
+"bookEdition": "16e",
+"bookChapter": "Ch. 3 Pharmacokinetics & Pharmacodynamics: Rational Dosing & the Time Course of Drug Action"
+},
+{
+"id": "GEN-PHARMA-PK-042",
+"subject": "PHARMA",
+"topic": "Pharmacokinetics",
+"lectureLabel": "Pharmacokinetics",
+"questionType": "MCQ",
+"stem": "For the same oral dose, which change raises the peak plasma concentration?",
+"choices": {
+"A": "Higher bioavailability",
+"B": "Larger volume of distribution",
+"C": "Slower absorption",
+"D": "More first-pass metabolism"
+},
+"correctAnswer": "A",
+"correctAnswerText": "Higher bioavailability",
+"rationale": "More of the dose reaching the circulation raises the level. A larger Vd, slower absorption or more first-pass loss all lower it.",
+"choiceRationales": {
+"A": "Correct. Higher F gives more drug in plasma.",
+"B": "A larger Vd spreads the drug out and lowers the level.",
+"C": "Slower absorption flattens the peak.",
+"D": "More first-pass loss means less drug reaches plasma."
+},
+"questionBankCategory": "GENERATED",
+"origin": "GENERATED",
+"generationSource": "Written by Claude, patterned on this concept's samplex questions",
+"bookTitle": "Katzung's Basic & Clinical Pharmacology",
+"bookEdition": "16e",
+"bookChapter": "Ch. 3 Pharmacokinetics & Pharmacodynamics: Rational Dosing & the Time Course of Drug Action"
+}
+],
+"Absorption: routes, onset and GI factors": [
+{
+"id": "GEN-PHARMA-PK-043",
+"subject": "PHARMA",
+"topic": "Pharmacokinetics",
+"lectureLabel": "Pharmacokinetics",
+"questionType": "MCQ",
+"stem": "Most orally given drugs are absorbed mainly in the small intestine because it:",
+"choices": {
+"A": "Has a very large surface area and good blood flow",
+"B": "Has the lowest pH in the gut",
+"C": "Lacks drug-metabolizing enzymes",
+"D": "Is where drugs are most ionized"
+},
+"correctAnswer": "A",
+"correctAnswerText": "Has a very large surface area and good blood flow",
+"rationale": "The villi and microvilli give the small intestine a huge absorptive surface with rich blood flow, so even weak acids are mostly absorbed there.",
+"choiceRationales": {
+"A": "Correct. Surface area and blood flow dominate absorption.",
+"B": "The stomach has the lowest pH.",
+"C": "The gut wall does have metabolizing enzymes such as CYP3A4.",
+"D": "Ionization reduces absorption; it is not why the small intestine absorbs well."
+},
+"questionBankCategory": "GENERATED",
+"origin": "GENERATED",
+"generationSource": "Written by Claude, patterned on this concept's samplex questions",
+"bookTitle": "Katzung's Basic & Clinical Pharmacology",
+"bookEdition": "16e",
+"bookChapter": "Ch. 1 Introduction: The Nature of Drugs"
+},
+{
+"id": "GEN-PHARMA-PK-044",
+"subject": "PHARMA",
+"topic": "Pharmacokinetics",
+"lectureLabel": "Pharmacokinetics",
+"questionType": "MCQ",
+"stem": "Which route gives the fastest onset of action?",
+"choices": {
+"A": "Intravenous",
+"B": "Intramuscular",
+"C": "Subcutaneous",
+"D": "Oral"
+},
+"correctAnswer": "A",
+"correctAnswerText": "Intravenous",
+"rationale": "IV drug enters the circulation directly, with no absorption step, so it acts fastest and F is 100%.",
+"choiceRationales": {
+"A": "Correct. IV has no absorption phase.",
+"B": "IM must first be absorbed from muscle.",
+"C": "SC absorption is slower than IM.",
+"D": "Oral drugs must dissolve, be absorbed and pass the liver."
+},
+"questionBankCategory": "GENERATED",
+"origin": "GENERATED",
+"generationSource": "Written by Claude, patterned on this concept's samplex questions",
+"bookTitle": "Katzung's Basic & Clinical Pharmacology",
+"bookEdition": "16e",
+"bookChapter": "Ch. 1 Introduction: The Nature of Drugs"
+}
+],
+"PK changes in pregnancy, newborns and disease": [
+{
+"id": "GEN-PHARMA-PK-045",
+"subject": "PHARMA",
+"topic": "Pharmacokinetics",
+"lectureLabel": "Pharmacokinetics",
+"questionType": "MCQ",
+"stem": "Why do newborns often need lower doses of drugs cleared by glucuronidation, such as chloramphenicol?",
+"choices": {
+"A": "Their glucuronidation capacity is immature",
+"B": "Their renal blood flow is higher than adults'",
+"C": "They have more plasma albumin",
+"D": "Their gastric pH is lower than adults'"
+},
+"correctAnswer": "A",
+"correctAnswerText": "Their glucuronidation capacity is immature",
+"rationale": "Glucuronyl transferase is low at birth. Chloramphenicol builds up and can cause gray baby syndrome.",
+"choiceRationales": {
+"A": "Correct. Immature conjugation reduces clearance.",
+"B": "Newborn renal function is lower, not higher.",
+"C": "Newborns have less albumin and less binding.",
+"D": "Newborn gastric pH is relatively high."
+},
+"questionBankCategory": "GENERATED",
+"origin": "GENERATED",
+"generationSource": "Written by Claude, patterned on this concept's samplex questions",
+"bookTitle": "Katzung's Basic & Clinical Pharmacology",
+"bookEdition": "16e",
+"bookChapter": "Ch. 3 Pharmacokinetics & Pharmacodynamics: Rational Dosing & the Time Course of Drug Action"
+},
+{
+"id": "GEN-PHARMA-PK-046",
+"subject": "PHARMA",
+"topic": "Pharmacokinetics",
+"lectureLabel": "Pharmacokinetics",
+"questionType": "MCQ",
+"stem": "In late pregnancy, the clearance of renally excreted drugs such as lithium usually:",
+"choices": {
+"A": "Increases, because GFR rises",
+"B": "Decreases, because GFR falls",
+"C": "Is unchanged",
+"D": "Falls only after delivery"
+},
+"correctAnswer": "A",
+"correctAnswerText": "Increases, because GFR rises",
+"rationale": "Renal plasma flow and GFR rise markedly in pregnancy, so renally cleared drugs are removed faster and may need dose increases.",
+"choiceRationales": {
+"A": "Correct. Higher GFR increases renal clearance.",
+"B": "GFR rises, not falls, in pregnancy.",
+"C": "Pregnancy clearly changes renal clearance.",
+"D": "Clearance falls back after delivery, which can then cause toxicity."
+},
+"questionBankCategory": "GENERATED",
+"origin": "GENERATED",
+"generationSource": "Written by Claude, patterned on this concept's samplex questions",
+"bookTitle": "Katzung's Basic & Clinical Pharmacology",
+"bookEdition": "16e",
+"bookChapter": "Ch. 3 Pharmacokinetics & Pharmacodynamics: Rational Dosing & the Time Course of Drug Action"
+}
+],
+"Excretion, tissue accumulation and enterohepatic recycling": [
+{
+"id": "GEN-PHARMA-PK-047",
+"subject": "PHARMA",
+"topic": "Pharmacokinetics",
+"lectureLabel": "Pharmacokinetics",
+"questionType": "MCQ",
+"stem": "Which drug accumulates in bones and teeth?",
+"choices": {
+"A": "Tetracycline",
+"B": "Chloroquine",
+"C": "Thiopental",
+"D": "Digoxin"
+},
+"correctAnswer": "A",
+"correctAnswerText": "Tetracycline",
+"rationale": "Tetracyclines chelate calcium and are deposited in growing bones and teeth, which is why they stain teeth in children.",
+"choiceRationales": {
+"A": "Correct. Tetracycline binds calcium in bone and teeth.",
+"B": "Chloroquine accumulates in the liver and retina.",
+"C": "Thiopental accumulates in fat.",
+"D": "Digoxin binds skeletal and heart muscle."
+},
+"questionBankCategory": "GENERATED",
+"origin": "GENERATED",
+"generationSource": "Written by Claude, patterned on this concept's samplex questions",
+"bookTitle": "Katzung's Basic & Clinical Pharmacology",
+"bookEdition": "16e",
+"bookChapter": "Ch. 3 Pharmacokinetics & Pharmacodynamics: Rational Dosing & the Time Course of Drug Action"
+},
+{
+"id": "GEN-PHARMA-PK-048",
+"subject": "PHARMA",
+"topic": "Pharmacokinetics",
+"lectureLabel": "Pharmacokinetics",
+"questionType": "MCQ",
+"stem": "Enterohepatic recycling of a drug tends to:",
+"choices": {
+"A": "Prolong its duration of action",
+"B": "Shorten its half-life",
+"C": "Increase first-pass metabolism",
+"D": "Speed its renal excretion"
+},
+"correctAnswer": "A",
+"correctAnswerText": "Prolong its duration of action",
+"rationale": "A drug excreted in bile, deconjugated by gut bacteria and reabsorbed keeps returning to the circulation, so it lasts longer.",
+"choiceRationales": {
+"A": "Correct. Recycling keeps the drug in the body longer.",
+"B": "Recycling lengthens, not shortens, the half-life.",
+"C": "Recycling happens after absorption, not as extra first-pass loss.",
+"D": "Reabsorbed drug is not excreted faster in urine."
+},
+"questionBankCategory": "GENERATED",
+"origin": "GENERATED",
+"generationSource": "Written by Claude, patterned on this concept's samplex questions",
+"bookTitle": "Katzung's Basic & Clinical Pharmacology",
+"bookEdition": "16e",
+"bookChapter": "Ch. 3 Pharmacokinetics & Pharmacodynamics: Rational Dosing & the Time Course of Drug Action"
+}
+],
+"Therapeutic index and safety": [
+{
+"id": "GEN-PHARMA-PK-049",
+"subject": "PHARMA",
+"topic": "Pharmacokinetics",
+"lectureLabel": "Pharmacokinetics",
+"questionType": "MCQ",
+"stem": "Which drug has a narrow therapeutic index and needs level monitoring?",
+"choices": {
+"A": "Digoxin",
+"B": "Amoxicillin",
+"C": "Paracetamol at usual doses",
+"D": "Loratadine"
+},
+"correctAnswer": "A",
+"correctAnswerText": "Digoxin",
+"rationale": "Digoxin's toxic level is close to its effective level, so small changes in dose, kidney function or interacting drugs can cause toxicity.",
+"choiceRationales": {
+"A": "Correct. Digoxin needs careful monitoring.",
+"B": "Amoxicillin has a wide margin of safety.",
+"C": "Paracetamol is safe at usual doses; toxicity follows overdose.",
+"D": "Loratadine has a wide margin of safety."
+},
+"questionBankCategory": "GENERATED",
+"origin": "GENERATED",
+"generationSource": "Written by Claude, patterned on this concept's samplex questions",
+"bookTitle": "Katzung's Basic & Clinical Pharmacology",
+"bookEdition": "16e",
+"bookChapter": "Ch. 3 Pharmacokinetics & Pharmacodynamics: Rational Dosing & the Time Course of Drug Action"
+},
+{
+"id": "GEN-PHARMA-PK-050",
+"subject": "PHARMA",
+"topic": "Pharmacokinetics",
+"lectureLabel": "Pharmacokinetics",
+"questionType": "MCQ",
+"stem": "A drug's TD50 is 400 mg and its ED50 is 20 mg. What is its therapeutic index?",
+"choices": {
+"A": "20",
+"B": "0.05",
+"C": "380",
+"D": "8,000"
+},
+"correctAnswer": "A",
+"correctAnswerText": "20",
+"rationale": "TI = TD50 ÷ ED50 = 400 ÷ 20 = 20. A larger TI means a wider margin of safety.",
+"choiceRationales": {
+"A": "Correct. 400 ÷ 20 = 20.",
+"B": "This divides ED50 by TD50.",
+"C": "This subtracts instead of dividing.",
+"D": "This multiplies instead of dividing."
+},
+"questionBankCategory": "GENERATED",
+"origin": "GENERATED",
+"generationSource": "Written by Claude, patterned on this concept's samplex questions",
+"bookTitle": "Katzung's Basic & Clinical Pharmacology",
+"bookEdition": "16e",
+"bookChapter": "Ch. 3 Pharmacokinetics & Pharmacodynamics: Rational Dosing & the Time Course of Drug Action"
+}
+]
+}
+}
+}
