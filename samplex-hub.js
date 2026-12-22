@@ -120,6 +120,22 @@
     '#sxHub .sxRat{margin-top:8px;font-size:14px;color:var(--ink)}#sxHub .sxRat .s-h{font-weight:700;color:var(--mute);margin-right:6px}',
     '#sxHub .sxXp{margin-top:10px;font-size:14px;background:var(--p2);border:1px solid var(--line);border-radius:6px;padding:10px 12px;color:var(--ink)}',
     '#sxHub .sxXp summary{cursor:pointer;font-weight:700;color:var(--blue)}',
+    /* grouped matching sets */
+    '#sxHub .sxGScore{margin-left:auto;font-size:12px;font-weight:700;color:var(--mute)}',
+    '#sxHub .sxGroup{display:block}#sxHub .sxGPrompt{margin-bottom:10px}',
+    '#sxHub .sxGBank{list-style:none;margin:0 0 12px;padding:10px 12px;display:grid;grid-template-columns:repeat(auto-fit,minmax(min(100%,15rem),1fr));gap:8px 14px;background:var(--p2);border:1px solid var(--line);border-radius:6px}',
+    '#sxHub .sxGBank li{display:flex;gap:10px;align-items:center;font:700 15px/1.35 Arial,Helvetica,sans-serif;color:var(--ink)}',
+    '#sxHub .sxGBank .s-L{flex:none;width:30px;height:30px;border-radius:3px;display:grid;place-items:center;font:900 14px Arial,Helvetica,sans-serif;background:var(--lbg);border:1px solid var(--lbd);color:var(--lfg)}',
+    '#sxHub .sxGRows{list-style:none;margin:0;padding:0;display:grid;gap:8px}',
+    '#sxHub .sxGRow{border:1px solid var(--line2);border-radius:4px;padding:10px 12px;background:var(--p)}#sxHub .sxGRow.s-cur{box-shadow:inset 3px 0 0 var(--blue)}#sxHub .sxGRow.s-ok{border-color:var(--okb)}#sxHub .sxGRow.s-bad{border-color:var(--badb)}',
+    '#sxHub .sxGHead{display:flex;gap:8px;align-items:flex-start;font:500 16px/1.5 Arial,Helvetica,sans-serif;color:var(--ink)}#sxHub .sxGHead .sxN{font-weight:900;color:var(--blue)}#sxHub .sxGItem{flex:1;text-align:justify;-webkit-hyphens:auto;hyphens:auto;overflow-wrap:anywhere}',
+    '#sxHub .sxGStar{border:1px solid var(--line);background:var(--p2);border-radius:4px;padding:2px 8px;font-size:13px;color:var(--mute)}#sxHub .sxGStar.s-on{background:#fff8e4;border-color:#e2c37a;color:#b07c00}body.darkMode #sxHub .sxGStar.s-on{background:#3a2f12;border-color:#6d5a24;color:#f0cd6a}',
+    '#sxHub .sxGPicks{display:flex;flex-wrap:wrap;gap:6px;margin:8px 0 0 26px}',
+    '#sxHub .sxGPick{min-width:44px;min-height:38px;border-radius:3px;font:900 15px Arial,Helvetica,sans-serif;background:var(--lbg);border:1px solid var(--lbd);color:var(--lfg)}#sxHub .sxGPick:hover:not(:disabled){border-color:var(--blue);background:var(--soft)}#sxHub .sxGPick:disabled{cursor:default}',
+    '#sxHub .sxGPick.s-ok{background:var(--okl);border-color:var(--okb);color:var(--okt)}#sxHub .sxGPick.s-bad{background:var(--badl);border-color:var(--badb);color:var(--badt)}#sxHub .sxGPick.s-dim{opacity:.5}',
+    '#sxHub .sxGVerdict{margin:8px 0 0 26px;font-weight:700;font-size:14px;color:var(--ink)}',
+    '#sxHub .sxGWhy{margin:6px 0 0 26px}#sxHub .sxGWhy summary{cursor:pointer;font-weight:700;font-size:13.5px;color:var(--blue)}#sxHub .sxGWhy .sxWhy{margin:6px 0 0}#sxHub .sxGRow.s-ok .sxWhy{border-left-color:var(--okln);background:var(--okrb);color:var(--okrt)}#sxHub .sxGWhy .sxWhy.s-pickWhy{border-left-color:var(--badln);background:var(--badrb);color:var(--badrt)}',
+    '@media(max-width:640px){#sxHub .sxGPicks,#sxHub .sxGVerdict,#sxHub .sxGWhy{margin-left:0}}',
     /* justified stems, per-choice rationales and the full rationale */
     '#sxHub .sxQ,#sxHub .sxWhy,#sxHub .sxXp,#sxHub .sxRat{text-align:justify;text-justify:inter-word;-webkit-hyphens:auto;hyphens:auto}',
     '#sxHub .sxNav{display:flex;align-items:center;justify-content:space-between;gap:10px;margin-top:14px}',
@@ -2040,6 +2056,102 @@
     delete g.drafts[g.m.start];soft();var h=$('#sxmTitle');if(h)h.focus();
   }
 
+  /* ---------- grouped matching: one card per matching set ----------
+     Consecutive Matching questions in the view that come from the same source
+     and carry the exact same choice bank are one printed matching set. They
+     show together: the shared choices once, then each item as its own row
+     with its own letter buttons, verdict and explanation. Display only; each
+     row still saves as its own question. */
+  var SXG_MAX = 15;
+  function sxgBank(q) {
+    if (!q || !q.raw || q.open || q.ty !== 'Matching' || !q.letters || q.letters.length < 2 || q.letters.indexOf(q.key) < 0) return '';
+    if (sxModifiedErgotamine(q) || sxmKnown(q, false)) return '';
+    var r = q.raw, src = String(r.sourceId || r.sourceTitle || r.sourceFile || '').trim();
+    if (!src) return '';
+    return src + '\u0001' + q.letters.map(function (l) { return l + '=' + sxmNorm(r.choices[l]).toLowerCase(); }).join('\u0001');
+  }
+  function sxgActive() {
+    if (asking || ['stats', 'trend'].indexOf(S.tab) >= 0 || !view.length) return null;
+    var key = sxgBank(view[idx]);
+    if (!key) return null;
+    var a = idx, b = idx;
+    while (a > 0 && b - a + 1 < SXG_MAX && sxgBank(view[a - 1]) === key) a--;
+    while (b < view.length - 1 && b - a + 1 < SXG_MAX && sxgBank(view[b + 1]) === key) b++;
+    if (b === a) return null;
+    var rows = view.slice(a, b + 1);
+    return { a: a, b: b, rows: rows, ls: rows[0].letters, parts: sxgParts(rows) };
+  }
+  /* Split the shared instruction from each item's own words. A side counts as
+     shared only when it ends (or starts) at a colon or dash, so a drug name
+     that two items happen to share never moves into the instruction. */
+  function sxgParts(rows) {
+    var toks = rows.map(function (v) { return reflow(v.raw.stem).replace(/\s+/g, ' ').trim().split(' '); });
+    var bare = toks.map(function (t) { return t.map(function (w) { return sxBare(w).toLowerCase(); }); });
+    var min = Math.min.apply(null, toks.map(function (t) { return t.length; }));
+    var pre = 0, suf = 0;
+    while (pre < min && bare.every(function (t) { return t[pre] === bare[0][pre]; })) pre++;
+    while (suf < min - pre && bare.every(function (t) { return t[t.length - 1 - suf] === bare[0][bare[0].length - 1 - suf]; })) suf++;
+    var sep = /^[—–-]+$|[:—–]$/;
+    while (pre > 0 && !sep.test(bare[0][pre - 1])) pre--;
+    var t0 = bare[0];
+    while (suf > 0 && !/^[—–-]+$|^:/.test(t0[t0.length - suf])) suf--;
+    var prompt = toks[0].slice(0, pre).concat(toks[0].slice(toks[0].length - suf)).join(' ')
+      .replace(/^\s*matching\s*(?:type)?\s*[:—–-]*\s*/i, '').replace(/^[\s:—–-]+|[\s:—–-]+$/g, '');
+    if (sxBare(prompt).split(' ').filter(Boolean).length < 3) { prompt = ''; pre = 0; suf = 0; }
+    else prompt = prompt.charAt(0).toUpperCase() + prompt.slice(1);
+    return {
+      prompt: prompt,
+      items: toks.map(function (t) {
+        var s = t.slice(pre, t.length - suf).join(' ').replace(/^[\s:—–-]+|[\s:—–-]+$/g, '');
+        return s || t.join(' ');
+      })
+    };
+  }
+  function sxgRender(el, g) {
+    var done = g.rows.filter(function (v) { return !!S.ans[v.id]; }).length, right = g.rows.filter(function (v) { return S.ans[v.id] && S.ans[v.id].ok; }).length;
+    var q0 = g.rows[0], r0 = q0.raw;
+    var html = '<div class="sxTags"><span class="sxTag s-yr">' + esc(q0.yr) + '</span><span class="sxTag s-ty">Matching set · ' + g.rows.length + ' items</span><span class="sxTag">' + esc(q0.tp) + '</span>' +
+      (q0.ex && q0.as !== q0.tp ? '<span class="sxTag" title="' + esc(q0.exRaw || q0.ex) + '">' + esc(q0.as || q0.ex) + '</span>' : '') +
+      (q0.sf && q0.sf !== 'Source not recorded' ? '<span class="sxTag s-sf" title="Source file: ' + esc(String(r0.sourceTitle || q0.sf)) + '">\uD83D\uDCC4 ' + esc(q0.sf.length > 38 ? q0.sf.slice(0, 36) + '…' : q0.sf) + '</span>' : '') +
+      '<span class="sxGScore">' + done + ' of ' + g.rows.length + ' answered' + (done ? ' · ' + right + ' correct' : '') + '</span></div>';
+    html += '<section class="sxGroup" aria-label="Matching set">';
+    if (g.parts.prompt) html += '<div class="sxQ sxGPrompt">' + questionFace(g.parts.prompt, done === g.rows.length) + '</div>';
+    html += '<ol class="sxGBank" aria-label="Shared choices">' + g.ls.map(function (l) {
+      return '<li><span class="s-L">' + l + '</span><span>' + questionFace(r0.choices[l], false) + '</span></li>';
+    }).join('') + '</ol>';
+    html += '<ol class="sxGRows">' + g.rows.map(function (v, i) {
+      var n = g.a + i + 1, x = S.ans[v.id], r = v.raw, star = !!S.star[v.id], cur = g.a + i === idx;
+      var row = '<li class="sxGRow' + (x ? (x.ok ? ' s-ok' : ' s-bad') : '') + (cur ? ' s-cur' : '') + '" id="sxgRow' + i + '" tabindex="-1">' +
+        '<div class="sxGHead"><span class="sxN">' + n + '.</span><span class="sxGItem">' + questionFace(g.parts.items[i], !!x) + '</span>' +
+        '<button type="button" class="sxGStar' + (star ? ' s-on' : '') + '" data-sxg-star="' + i + '" aria-pressed="' + star + '" aria-label="Star item ' + n + '">' + (star ? '★' : '☆') + '</button></div>' +
+        '<div class="sxGPicks" role="group" aria-label="Answer item ' + n + '">' + g.ls.map(function (l) {
+          var cl = x ? (l === v.key ? ' s-ok' : (l === x.p ? ' s-bad' : ' s-dim')) : '';
+          return '<button type="button" class="sxGPick' + cl + '" data-sxg-pick="' + i + '" data-l="' + l + '"' + (x ? ' disabled' : '') + ' title="' + esc(plain(r.choices[l])) + '">' + l + '</button>';
+        }).join('') + '</div>';
+      if (x) {
+        row += '<p class="sxGVerdict">' + (x.ok ? '✔ Correct' : '✘ You picked ' + esc(x.p) + '. Answer: ' + esc(v.key) + '. ' + esc(plain(r.choices[v.key]))) + '</p>';
+        var plan = sxChoiceRatioPlan(r, v.letters), main = plan ? plan.main : r.rationale;
+        var keyWhy = plan ? plan.texts[v.key] : r.choiceRationales && r.choiceRationales[v.key];
+        var pickWhy = !x.ok && (plan ? plan.texts[x.p] : r.choiceRationales && r.choiceRationales[x.p]);
+        var body = (plain(keyWhy) ? '<div class="sxWhy rBlocks"><strong>' + esc(v.key) + '.</strong> ' + rationaleRich(keyWhy) + '</div>' : '') +
+          (plain(pickWhy) && plain(pickWhy) !== plain(keyWhy) ? '<div class="sxWhy rBlocks s-pickWhy"><strong>' + esc(x.p) + '.</strong> ' + rationaleRich(pickWhy) + '</div>' : '') +
+          (plain(main) && plain(main) !== plain(keyWhy) ? '<div class="sxXp rBlocks">' + rationaleRich(main) + '</div>' : '');
+        if (body) row += '<details class="sxGWhy"' + (x.ok ? '' : ' open') + '><summary>Explanation</summary>' + body + '</details>';
+      }
+      return row + '</li>';
+    }).join('') + '</ol></section>';
+    html += '<div class="sxNav"><button class="sxNb" id="sxPrev"' + (g.a === 0 ? ' disabled' : '') + '>← Prev</button><span class="sxCtr">' + (g.a + 1) + '–' + (g.b + 1) + ' of ' + view.length + '</span><button class="sxNb" id="sxNext">' + (g.b === view.length - 1 ? 'Finish ✓' : 'Next →') + '</button></div>';
+    el.innerHTML = html;
+  }
+  function sxgAnswer(i, l) {
+    var g = sxgActive(), q = g && g.rows[i];
+    if (!q || S.ans[q.id] || q.letters.indexOf(l) < 0) return;
+    var ok = l === q.key;
+    S.ans[q.id] = { p: l, ok: ok }; record(q, ok); queueAttempt(q, l, ok, shownAt);
+    idx = g.a + i; soft();
+    var row = $('#sxgRow' + i); if (row) row.focus({ preventScroll: true });
+  }
+
 
   // Inactive until the exact two already-authorized cards have been verified in the target pack.
   var sxCasePairApprovals = new Set(['15f10e77907bc365b31b6d5e07c69b6f187cc2cc16af258a3e43565d30ec57f3']);
@@ -2338,6 +2450,7 @@ function comparisonBoxes(parts, neutralFace) {
     S.pos[posKey()] = q.id;
     if(sxModifiedErgotamine(q)){sxRenderModifiedErgotamine(el);return;}
     var mg=sxmActive();if(mg&&mg.rows){sxmRender(el,mg);return;}
+    var gg=sxgActive();if(gg){sxgRender(el,gg);return;}
     var caseBox=sxCaseContext(q), comparison=caseBox?null:sxComparisonActive(q);
     var priorBox=caseBox||comparison||sxmKnown(q,true)?null:sxPriorParts(q,SUBJ);
     var idOpen=sxIdentification(q), idKey=idOpen?sxIdentificationKey(q):'', idRevealed=idOpen&&!x&&idKey&&sxIDRevealed(q);
@@ -2490,7 +2603,7 @@ function comparisonBoxes(parts, neutralFace) {
     var ok = !show && checkTyped(q, v);
     S.ans[q.id] = { p: v, ok: ok }; record(q, ok); queueAttempt(q, v, ok, shownAt); soft();
   }
-  function go(d) { if (asking) return; var g=sxmActive(), n=g&&g.rows ? (d<0?g.p[0]-1:g.p[3]+1) : idx+d; if (n >= view.length && view.length) { closeRound(); S.pos[posKey()] = view[idx].id; askAgain(); return; } if (n < 0 || n >= view.length) return; idx = n; shownAt = Date.now(); soft(); touch(); $('#sxCard').scrollIntoView({ block: 'nearest' }); }
+  function go(d) { if (asking) return; var g=sxmActive(), gs=g&&g.rows?null:sxgActive(), n=g&&g.rows ? (d<0?g.p[0]-1:g.p[3]+1) : gs ? (d<0?gs.a-1:gs.b+1) : idx+d; if (n >= view.length && view.length) { closeRound(); S.pos[posKey()] = view[idx].id; askAgain(); return; } if (n < 0 || n >= view.length) return; idx = n; shownAt = Date.now(); soft(); touch(); $('#sxCard').scrollIntoView({ block: 'nearest' }); }
   function hint() { var q = view[idx]; if (asking || !q || S.ans[q.id] || sxIdentification(q)) return; S.hint[q.id] = Math.min(2, (S.hint[q.id] || 0) + 1); soft(); }
 
   /* ---------- page shell ---------- */
@@ -2789,8 +2902,10 @@ function comparisonBoxes(parts, neutralFace) {
     if(t.dataset.sxmSolo){var mix=sxmActive();if(mix&&mix.rows&&mix.done&&mix.done<mix.rows.length){sxmSolo.set(S.ans,mix.m.start);var first=mix.rows.findIndex(function(v){return !S.ans[v.id];});if(first>=0){idx=mix.p[first];shownAt=Date.now();} renderCard();var target=$('#sxCard .sxOpt');if(target)target.focus();}return;}
     if(t.dataset.sxmGrouped){sxmSolo.delete(S.ans);renderCard();var groupTitle=$('#sxmTitle');if(groupTitle)groupTitle.focus();return;}
     if(t.dataset.sxmStar!=null){var g=sxmActive(),q=g&&g.rows&&g.rows[+t.dataset.sxmStar];if(q){toggleStar(q);var sel='[data-sxm-star="'+(+t.dataset.sxmStar)+'"]';soft();var b=$(sel);if(b)b.focus();}return;}
+    if(t.dataset.sxgPick!=null){sxgAnswer(+t.dataset.sxgPick,t.dataset.l);return;}
+    if(t.dataset.sxgStar!=null){var gs=sxgActive(),gq=gs&&gs.rows[+t.dataset.sxgStar];if(gq){toggleStar(gq);soft();var sb=$('[data-sxg-star="'+(+t.dataset.sxgStar)+'"]');if(sb)sb.focus();}return;}
     if (t.classList.contains('sxOpt')) { answer(t.dataset.l); return; }
-    if (t.classList.contains('sxSq')) { idx = +t.dataset.i; asking=false; shownAt=Date.now();soft();touch();var g=sxmActive(),a=g&&g.rows&&$('#sxmItem'+(g.m.start+g.p.indexOf(idx)));if(a){a.focus({preventScroll:true});a.scrollIntoView({block:'nearest'});}else $('#sxCard').scrollIntoView({block:'nearest',behavior:'smooth'});return; }
+    if (t.classList.contains('sxSq')) { idx = +t.dataset.i; asking=false; shownAt=Date.now();soft();touch();var g=sxmActive(),gs=g&&g.rows?null:sxgActive(),a=g&&g.rows?$('#sxmItem'+(g.m.start+g.p.indexOf(idx))):gs&&$('#sxgRow'+(idx-gs.a));if(a){a.focus({preventScroll:true});a.scrollIntoView({block:'nearest'});}else $('#sxCard').scrollIntoView({block:'nearest',behavior:'smooth'});return; }
     switch (t.id) {
       case 'sxSync': refreshHistory(true); break;
       case 'sxPrev': go(-1); break;
@@ -2861,6 +2976,7 @@ function comparisonBoxes(parts, neutralFace) {
        on questions with fewer than eight choices. */
     var cq = view[idx], mg=sxmActive();
     if(mg&&mg.rows&&(/^[A-J]$/.test(k)||k==='H'))return;
+    if(!(mg&&mg.rows)&&sxgActive()&&(/^[A-J]$/.test(k)||k==='H'||k==='S'))return;
     if (/^[A-J]$/.test(k) && cq && cq.letters.indexOf(k) >= 0) { answer(k); e.preventDefault(); }
     else if (e.key === 'ArrowLeft') { go(-1); e.preventDefault(); }
     else if (e.key === 'ArrowRight') { go(1); e.preventDefault(); }
