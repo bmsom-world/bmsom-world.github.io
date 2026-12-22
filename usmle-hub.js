@@ -43,7 +43,7 @@
     '#usHub .usPill{background:var(--lbg);border:1px solid var(--lbd);color:var(--lfg);border-radius:4px;padding:7px 13px;font-weight:700;font-size:13.5px}',
     '#usHub .usPill small{font-weight:500;opacity:.8;margin-left:6px;color:var(--mute)}',
     '#usHub .usWorkspaceNav{display:flex;flex-wrap:wrap;gap:6px;margin:8px 0 10px}#usHub .usWorkspaceNav a.usBtn{box-sizing:border-box;display:inline-flex;align-items:center;text-decoration:none}',
-    '#usHub #usBankSwitch{display:flex;flex-wrap:wrap;gap:8px;margin:0 0 12px}#usHub #usBankSwitch button[aria-pressed=true]{border-color:var(--acc,#8ab4ff);font-weight:700}#usHub #usUworldPanel[hidden],#usHub #usMockPanel[hidden],#usHub #usRecallPanel[hidden]{display:none!important}',
+    '#usHub #usBankSwitch{display:flex;flex-wrap:wrap;gap:8px;margin:0 0 12px}#usHub #usBankSwitch button[aria-pressed=true]{border-color:var(--acc,#8ab4ff);font-weight:700}#usHub #usUworldPanel[hidden],#usHub #usMockPanel[hidden]{display:none!important}',
     '#usHub #usStudy,#usHub #usResourcePanel{scroll-margin-top:14px;margin-top:14px}#usHub #usResourceSummary{cursor:pointer;padding:10px 0;font-weight:700}',
     '#usHub #usResources a{color:var(--ink);text-decoration:underline;text-underline-offset:2px}#usHub #usResourceSummary:focus-visible{outline:2px solid var(--blue);outline-offset:2px}',
     '#usHub .usStudyCard{border:1px solid var(--line);border-radius:6px;padding:12px;margin:8px 0;overflow-wrap:anywhere}',
@@ -1633,8 +1633,14 @@
     return (hit && hit.name) || SUBJ;
   }
   // NBMSOM swaps the input bank in the SAME native UWorld shell and engine.
+  // Mock Recalls is a second bank of the same kind, with its own saved progress.
   var nbEpoch=0;
-  function nbActive(){return !!(mounted&&mounted.activeBank==='Mock');}
+  var NB={
+    Mock:{name:'NBMSOM',code:'NBMSOM_PUBLIC',file:'nbmsom-mock-v1.json',bank:'mock-practice',edition:'NBMSOM',re:/^nbm-\d{3,6}$/,pre:'NBMSOM-',label:'NBMSOM mock practice',sub:' questions · 1 mock assessment · Unofficial NBME-style practice'},
+    Recall:{name:'Mock Recalls',code:'MOCK_RECALLS_PUBLIC',file:'mock-recalls-v1.json',bank:'mock-recalls',edition:'MOCK-RECALLS',re:/^mrc-\d{3,6}$/,pre:'MOCKREC-',label:'Mock recalls',sub:' questions · Original recall-style practice, not real exam items'}
+  };
+  function nbBank(){return mounted&&NB[mounted.activeBank]||null;}
+  function nbActive(){return !!nbBank();}
   function nbClear(){
     ++nbEpoch;clearTimeout(qxT);clearTimeout(saveT);
     D=[];view=[];S=blankState();idx=0;gridPage=-1;loading=false;restoreUsmleView=false;
@@ -1651,57 +1657,56 @@
     var p=document.createElement('p');p.className='usEmpty';p.textContent=t;host.append(p);
     if(retry){var b=document.createElement('button');b.id='usRetry';b.className='usBtn';b.type='button';b.textContent='Try again';host.append(b);}
   }
-  function nbMap(doc){
+  function nbMap(doc,nb){
     var seen=new Set(),letters=['A','B','C','D'];
     var str=function(v,n){return typeof v==='string'&&!!v.trim()&&v.length<=n&&!/[\u0000-\u0008\u000B\u000C\u000E-\u001F]/.test(v);};
-    if(!doc||doc.version!==1||doc.bank!=='mock-practice'||!Array.isArray(doc.items)||!doc.items.length||doc.items.length>5000)throw Error('Malformed practice');
+    if(!doc||doc.version!==1||doc.bank!==nb.bank||!Array.isArray(doc.items)||!doc.items.length||doc.items.length>5000)throw Error('Malformed practice');
     return doc.items.map(function(x){
-      if(!x||!str(x.id,100)||!/^nbm-\d{3,6}$/.test(x.id)||seen.has(x.id)||x.edition!=='NBMSOM'||
+      if(!x||!str(x.id,100)||!nb.re.test(x.id)||seen.has(x.id)||x.edition!==nb.edition||
         (x.block!==undefined&&(!Number.isSafeInteger(x.block)||x.block<1))||!Number.isSafeInteger(x.item)||x.item<1||
         !str(x.stem,15000)||!x.choices||Object.keys(x.choices).length!==4||!letters.every(function(k){return str(x.choices[k],5000);})||
         letters.indexOf(x.key)<0||!str(x.rationale,20000)||(x.reference!==undefined))throw Error('Malformed item');
       seen.add(x.id);var opts={},why={};letters.forEach(function(k){opts[k]=x.choices[k];if(x.perChoice&&str(x.perChoice[k],10000))why[k]=x.perChoice[k];});
-      return {id:'NBMSOM-'+x.id,stem:x.stem,choices:opts,correctAnswer:x.key,rationale:x.rationale,choiceRationales:why,
+      return {id:nb.pre+x.id,stem:x.stem,choices:opts,correctAnswer:x.key,rationale:x.rationale,choiceRationales:why,
         discipline:str(x.discipline,120)?x.discipline:'Unclassified',lessonLabel:str(x.topic,160)?x.topic:'Unclassified',
-        assessmentLabel:'NBMSOM mock practice',sourceTitle:'',questionBankCategory:'NBMSOM_PUBLIC'};
+        assessmentLabel:nb.label,sourceTitle:'',questionBankCategory:nb.code};
     }).map(prep);
   }
   function fillNbmsom(){
-    var m=mounted;if(!nbActive())return;
+    var m=mounted,nb=nbBank();if(!nb)return;
     nbClear();loadState();restoreUsmleView=true;var ticket=nbEpoch;
-    loading=true;nbStatus('Loading NBMSOM…',false);
-    function current(){return mounted===m&&m.sec.isConnected&&nbActive()&&ticket===nbEpoch;}
-    fetch('/usmle/data/nbmsom-mock-v1.json',{credentials:'omit',cache:'no-store',redirect:'error',referrerPolicy:'no-referrer'}).then(function(r){
+    loading=true;nbStatus('Loading '+nb.name+'…',false);
+    function current(){return mounted===m&&m.sec.isConnected&&nbBank()===nb&&ticket===nbEpoch;}
+    fetch('/usmle/data/'+nb.file,{credentials:'omit',cache:'no-store',redirect:'error',referrerPolicy:'no-referrer'}).then(function(r){
       if(!r.ok)throw Error('Samplex unavailable');return r.json();
     }).then(function(doc){
       if(!current())return;loading=false;
-      show(SUBJ,nbMap(doc),false);
-      $('#usSub').textContent=doc.items.length.toLocaleString()+' questions · 1 mock assessment · Unofficial NBME-style practice';
-    }).catch(function(){if(current()){loading=false;nbStatus('NBMSOM could not be loaded. Try again.',true);}});
+      show(SUBJ,nbMap(doc,nb),false);
+      $('#usSub').textContent=doc.items.length.toLocaleString()+nb.sub;
+    }).catch(function(){if(current()){loading=false;nbStatus(nb.name+' could not be loaded. Try again.',true);}});
   }
   function selectUsBank(bank) {
     if(!mounted)return;
     var from=mounted.activeBank||'Uworld';
     if(from===bank)return;
-    var oldNb=from==='Mock';
+    var oldNb=!!NB[from],nb=NB[bank]||null;
     if(oldNb){if(S)try{localStorage.setItem(STORE_KEY+SUBJ,JSON.stringify(S));}catch(_){}nbClear();}
-    if(bank==='Mock'&&from!=='Mock'){
+    if(nb&&!oldNb){
       clearTimeout(qxT);clearTimeout(saveT);
-      if(S&&SUBJ&&SUBJ!=='NBMSOM_PUBLIC')try{localStorage.setItem(STORE_KEY+SUBJ,JSON.stringify(S));}catch(_){}
+      if(S&&SUBJ)try{localStorage.setItem(STORE_KEY+SUBJ,JSON.stringify(S));}catch(_){}
     }
     mounted.activeBank=bank;
     ['Uworld','Mock','Recall'].forEach(function(name){
-      var panel=$('#us'+name+'Panel'),button=$('#usSelect'+name);
-      if(panel)panel.hidden=name==='Mock'||(name==='Uworld'?bank==='Recall':bank!==name);
+      var button=$('#usSelect'+name);
       if(button)button.setAttribute('aria-pressed',String(bank===name));
     });
     var title=$('.usTitle',mounted.sec), band=$('.usBand',mounted.sec);
-    if(title)title.textContent=bank==='Mock'?'NBMSOM · Samplex Hub':'USMLE Question Bank';
-    if(band)band.textContent=bank==='Mock'?'NBMSOM':'USMLE';
-    var legend=$('#usSavedLegend',mounted.sec);if(legend)legend.textContent=bank==='Mock'?'NBMSOM progress is saved separately in this browser.':'Your answers and stars are saved in this browser, so reloading keeps your progress.';
-    var select=$('#usSubj',mounted.sec);if(select&&select.parentElement)select.parentElement.hidden=bank==='Mock';
-    if(bank==='Mock'){
-      mounted.previousSubject=SUBJ;SUBJ='NBMSOM_PUBLIC';mounted.subj=SUBJ;fillNbmsom();return;
+    if(title)title.textContent=nb?nb.name+' · Samplex Hub':'USMLE Question Bank';
+    if(band)band.textContent=nb?nb.name:'USMLE';
+    var legend=$('#usSavedLegend',mounted.sec);if(legend)legend.textContent=nb?nb.name+' progress is saved separately in this browser.':'Your answers and stars are saved in this browser, so reloading keeps your progress.';
+    var select=$('#usSubj',mounted.sec);if(select&&select.parentElement)select.parentElement.hidden=!!nb;
+    if(nb){
+      if(!oldNb)mounted.previousSubject=SUBJ;SUBJ=nb.code;mounted.subj=SUBJ;fillNbmsom();return;
     }
     if(oldNb){
       SUBJ=mounted.previousSubject||'USMLE';mounted.subj=SUBJ;loadState();restoreUsmleView=true;
@@ -1712,9 +1717,8 @@
     var sec = document.createElement('section');
     sec.id = 'usHub';
     sec.innerHTML =
-      '<nav id="usBankSwitch" aria-label="USMLE banks"><button type="button" class="usBtn" id="usSelectUworld" aria-controls="usUworldPanel" aria-pressed="true">USMLE Question Bank</button><button type="button" class="usBtn" id="usSelectMock" aria-controls="usUworldPanel" aria-pressed="false">NBMSOM</button><button type="button" class="usBtn" id="usSelectRecall" aria-controls="usRecallPanel" aria-pressed="false">Active Recall</button></nav>' +
+      '<nav id="usBankSwitch" aria-label="USMLE banks"><button type="button" class="usBtn" id="usSelectUworld" aria-controls="usUworldPanel" aria-pressed="true">USMLE Question Bank</button><button type="button" class="usBtn" id="usSelectMock" aria-controls="usUworldPanel" aria-pressed="false">NBMSOM</button><button type="button" class="usBtn" id="usSelectRecall" aria-controls="usUworldPanel" aria-pressed="false">Mock Recalls</button></nav>' +
       '<section id="usMockPanel" hidden aria-hidden="true"></section>' +
-      '<section id="usRecallPanel" aria-labelledby="usRecallTitle" hidden><h3 id="usRecallTitle">USMLE Active Recall</h3><p>Try these original prompts before revealing the answer. This section is separate from the main question bank and official assessments.</p></section>' +
       '<div id="usUworldPanel"><div class="usHead"><div class="usHL"><div class="usTitle" role="heading" aria-level="2">USMLE Question Bank</div><p id="usSub">Loading…</p>' + subjectSwitcher() + '</div><div class="usBand">' + esc(SUBJ) + '</div></div>' +
       "<nav class=\"usBtns usWorkspaceNav\" aria-label=\"USMLE study workspace\"><a class=\"usBtn\" href=\"#usCard\">Question bank</a><button type=\"button\" class=\"usBtn\" id=\"usShowAll\" hidden>Show all questions</button><a class=\"usBtn\" href=\"#usStudy\">Study next</a><button type=\"button\" class=\"usBtn\" id=\"usOpenResources\" aria-controls=\"usResourcePanel\">Resources</button></nav>" +
       '<div class="usBar"><div class="usPill" id="usScore">0 / 0 correct</div><div class="usBtns">' +
@@ -1731,8 +1735,6 @@
       "<section id=\"usStudy\" aria-labelledby=\"usStudyLabel\"><h3 id=\"usStudyLabel\">Study next</h3><p>Start with questions you have not seen, then review misses saved on this browser. This does not reset answers.</p><div class=\"usBtns\"><button type=\"button\" class=\"usBtn\" id=\"usStudyNext\">Find questions</button><button type=\"button\" class=\"usBtn\" id=\"usStudyAll\" hidden>Exit Study Next</button></div><p id=\"usStudyStatus\" role=\"status\" aria-live=\"polite\"></p></section><details id=\"usResourcePanel\"><summary id=\"usResourceSummary\">Resources</summary><section id=\"usResources\" aria-labelledby=\"usResourcesLabel\"><h3 id=\"usResourcesLabel\">Resources and private study tools</h3><p><strong>Official Step 1 format:</strong> 14 blocks of 30 minutes in one testing day, with up to 20 questions per block. When you want a timed practice run, use one block from the public sample booklet.</p><ul><li><a href=\"https://www.usmle.org/step-exams/step-1/step-1-exam-content\">Official exam format and content outline</a></li><li><a href=\"https://www.usmle.org/sites/default/files/2021-10/Step_1_Sample_Items.pdf\">Official sample-question booklet (April 2026 PDF)</a></li><li><a href=\"https://www.usmle.org/exam-resources/step-1-materials/step-1-sample-test-questions\">Official interactive practice and audio examples</a></li></ul><p><strong>Private references and flashcards:</strong> Not connected here. Review personal Anki decks in Anki on your device; this page does not read or upload decks.</p><p><strong>Readiness:</strong> Log official practice/self-assessment results separately in a private record. This bank’s score reflects practice here, not readiness or a predicted result.</p><section id=\"usOriginalStudyCards\" aria-labelledby=\"usOriginalStudyCardsLabel\"><h4 id=\"usOriginalStudyCardsLabel\">Original study cards</h4><p>Recall the answer before you reveal it. These practice examples are separate from the question bank and do not change your score.</p><article class=\"usStudyCard\" aria-labelledby=\"usStudyCard1\"><h5 id=\"usStudyCard1\">Heart sounds: dynamic outflow obstruction</h5><p>When someone stands up from a squat, what happens to the murmur of obstructive hypertrophic cardiomyopathy, and why?</p><details><summary>Reveal answer<span class=\"usStudySr\">: Heart sounds: dynamic outflow obstruction</span></summary><p>It usually gets louder. Standing reduces venous return, leaving a smaller left ventricular cavity and worsening dynamic obstruction. Squatting again generally softens that murmur. Handgrip increases afterload and tends to make mitral regurgitation louder instead.</p><ul><li><a href=\"https://www.nejm.org/doi/10.1056/NEJM198806163182404\">Bedside maneuver study</a></li></ul></details></article><article class=\"usStudyCard\" aria-labelledby=\"usStudyCard2\"><h5 id=\"usStudyCard2\">Acid–base: potassium and the anion gap</h5><p>Sodium is 140, chloride 113, bicarbonate 17 and potassium 5.7 mmol/L. Which renal tubular acidosis pattern best fits?</p><details><summary>Reveal answer<span class=\"usStudySr\">: Acid–base: potassium and the anion gap</span></summary><p>Type 4 RTA is the pattern to recognize: hyperkalemia with normal-anion-gap metabolic acidosis. The anion gap is 140 − (113 + 17) = 10 mmol/L. Chloride rises as bicarbonate falls, so the gap stays normal. Aldosterone production or effect is impaired. Types 1 and 2 usually have low potassium. These example labs alone do not establish a diagnosis.</p><ul><li><a href=\"https://www.niddk.nih.gov/health-information/kidney-disease/renal-tubular-acidosis\">NIH/NIDDK: Renal tubular acidosis</a></li></ul></details></article><article class=\"usStudyCard\" aria-labelledby=\"usStudyCard3\"><h5 id=\"usStudyCard3\">Endocrine feedback: PTH and calcitriol</h5><p>Calcitriol can be low in chronic kidney disease and in postsurgical hypoparathyroidism. How does PTH usually differ, and what is the upstream problem in each?</p><details><summary>Reveal answer<span class=\"usStudySr\">: Endocrine feedback: PTH and calcitriol</span></summary><p>In CKD, the kidney makes less calcitriol and may retain phosphate; PTH often rises in compensation. In postsurgical hypoparathyroidism, loss of parathyroid function comes first: PTH is low or inappropriately normal for the low calcium, and less PTH stimulation can lower calcitriol production.</p><ul><li><a href=\"https://www.niddk.nih.gov/health-information/kidney-disease/mineral-bone-disorder\">NIH/NIDDK: Mineral and bone disorder in CKD</a></li><li><a href=\"https://pubmed.ncbi.nlm.nih.gov/18991283/\">Prospective study of PTH after thyroid surgery</a></li><li><a href=\"https://asbmr.onlinelibrary.wiley.com/doi/10.1002/jbmr.4691\">International Workshop guideline</a></li></ul></details></article><p><strong>Official Step 1 blueprint context:</strong> cardiovascular 7–11%; respiratory plus renal/urinary 11–15%; reproductive plus endocrine 12–16%. These are broad system ranges, not predictions for individual topics or exam forms. <a href=\"https://www.usmle.org/exam-resources/step-1-materials/step-1-content-outline-and-specifications\">View the full USMLE blueprint</a>.</p></section></section></details>" +
       '<section class="usLegend"><div class="usKeys"><b style="color:var(--ink)">Shortcuts:</b> <kbd>A</kbd>–<kbd>E</kbd> answer · <kbd>←</kbd> <kbd>→</kbd> previous / next · <kbd>H</kbd> hint · <kbd>S</kbd> star · True/False: <kbd>A</kbd> = True, <kbd>B</kbd> = False</div>' +
       '<div id="usSavedLegend">Your answers and stars are saved in this browser, so reloading keeps your progress.</div></section></div>';
-    var studyCards = sec.querySelector('#usOriginalStudyCards'), activeRecall = sec.querySelector('#usRecallPanel');
-    if (studyCards && activeRecall) activeRecall.appendChild(studyCards);
     return sec;
   }
   /* The hub lives permanently at the top of the subject page, above the lessons. */
@@ -1935,7 +1937,7 @@
     if (/^usSelect(?:Uworld|Mock|Recall)$/.test(t.id)) {
       selectUsBank(t.id.slice('usSelect'.length)); return;
     }
-    if (t.closest('#usMockPanel, #usRecallPanel')) return;
+    if (t.closest('#usMockPanel')) return;
     if(nbActive()&&loading)return;
     restoreUsmleView = false;
     var viewNotice = $('#usViewNotice'); if (viewNotice) viewNotice.hidden = true;
@@ -2075,7 +2077,7 @@
     head.after(sec);
     mounted = { subj: SUBJ, sec: sec, home: true };
     homeMounted = mounted;
-    if(new URLSearchParams(window.location.search).get('bank')==='nbmsom')selectUsBank('Mock');else fillHub(SUBJ);
+    if(new URLSearchParams(window.location.search).get('bank')==='nbmsom')selectUsBank('Mock');else if(new URLSearchParams(window.location.search).get('bank')==='mock-recalls')selectUsBank('Recall');else fillHub(SUBJ);
   }
   function start() {
     mountUsmle();

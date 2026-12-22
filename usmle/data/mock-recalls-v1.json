@@ -1,0 +1,446 @@
+{
+ "version": 1,
+ "bank": "mock-recalls",
+ "items": [
+  {
+   "id": "mrc-001",
+   "edition": "MOCK-RECALLS",
+   "item": 1,
+   "discipline": "Physiology",
+   "topic": "Cardiovascular",
+   "stem": "A healthy volunteer stands up quickly after lying down for an hour. In the first few seconds, which change at the carotid sinus starts the reflex that restores his blood pressure?",
+   "choices": {
+    "A": "Decreased baroreceptor firing",
+    "B": "Increased baroreceptor firing",
+    "C": "Increased chemoreceptor firing from high PaO2",
+    "D": "Decreased firing of atrial stretch receptors from volume overload"
+   },
+   "key": "A",
+   "rationale": "Standing pools blood in the legs, so venous return and arterial pressure fall. Less stretch at the carotid sinus means **<u>less glossopharyngeal firing</u>**, which lifts sympathetic outflow and withdraws vagal tone.",
+   "perChoice": {
+    "A": "Lower wall stretch sends **<u>fewer impulses</u>** to the medulla, so heart rate and vascular tone rise.",
+    "B": "More firing follows a **<u>rise</u>** in pressure and would slow the heart.",
+    "C": "Peripheral chemoreceptors respond to **<u>low PaO2</u>**, not high.",
+    "D": "Standing **<u>lowers</u>** central volume, so there is no overload."
+   }
+  },
+  {
+   "id": "mrc-002",
+   "edition": "MOCK-RECALLS",
+   "item": 2,
+   "discipline": "Physiology",
+   "topic": "Renal",
+   "stem": "A drug constricts only the efferent arteriole. What is the expected early effect on glomerular filtration rate (GFR), renal plasma flow (RPF) and filtration fraction (FF)?",
+   "choices": {
+    "A": "GFR down, RPF down, FF unchanged",
+    "B": "GFR up, RPF down, FF up",
+    "C": "GFR up, RPF up, FF unchanged",
+    "D": "GFR down, RPF up, FF down"
+   },
+   "key": "B",
+   "rationale": "Moderate efferent constriction raises **<u>glomerular capillary pressure</u>** while slowing flow through the kidney. FF is GFR divided by RPF, so it rises.",
+   "perChoice": {
+    "A": "This pattern fits **<u>afferent constriction</u>**.",
+    "B": "Blood backs up behind the efferent arteriole, so **<u>filtration rises while flow falls</u>**.",
+    "C": "This pattern fits **<u>afferent dilation</u>**.",
+    "D": "This pattern fits **<u>efferent dilation</u>**, as with an ACE inhibitor."
+   }
+  },
+  {
+   "id": "mrc-003",
+   "edition": "MOCK-RECALLS",
+   "item": 3,
+   "discipline": "Pharmacology",
+   "topic": "Cardiovascular",
+   "stem": "A man with stable angina takes sildenafil for erectile dysfunction. Which drug must he avoid because the combination can cause severe hypotension?",
+   "choices": {
+    "A": "Metoprolol",
+    "B": "Aspirin",
+    "C": "Isosorbide mononitrate",
+    "D": "Atorvastatin"
+   },
+   "key": "C",
+   "rationale": "Nitrates increase cGMP production and sildenafil blocks its breakdown by **<u>PDE-5</u>**. Together, smooth muscle cGMP climbs and **<u>vasodilation</u>** becomes excessive.",
+   "perChoice": {
+    "A": "A beta-blocker lowers heart rate and is **<u>not contraindicated</u>** with sildenafil.",
+    "B": "Aspirin inhibits platelet **<u>COX-1</u>** and has no cGMP effect.",
+    "C": "A **<u>nitrate</u>** adds cGMP while sildenafil stops its breakdown.",
+    "D": "Statins inhibit **<u>HMG-CoA reductase</u>** and do not dilate vessels acutely."
+   }
+  },
+  {
+   "id": "mrc-004",
+   "edition": "MOCK-RECALLS",
+   "item": 4,
+   "discipline": "Pharmacology",
+   "topic": "Toxicology",
+   "stem": "A farmer arrives with sweating, drooling, wheezing, pinpoint pupils and muscle fasciculations after spraying crops. Atropine improves his secretions but not his weakness. Which drug targets the cause of the weakness?",
+   "choices": {
+    "A": "Physostigmine",
+    "B": "Flumazenil",
+    "C": "Neostigmine",
+    "D": "Pralidoxime"
+   },
+   "key": "D",
+   "rationale": "Organophosphates inactivate acetylcholinesterase. Atropine blocks only muscarinic receptors, so **<u>nicotinic weakness</u>** persists until the enzyme is **<u>regenerated</u>**.",
+   "perChoice": {
+    "A": "Physostigmine **<u>inhibits cholinesterase</u>** and would worsen the toxicity.",
+    "B": "Flumazenil reverses **<u>benzodiazepines</u>**.",
+    "C": "Neostigmine also **<u>raises acetylcholine</u>**, which is the wrong direction.",
+    "D": "Pralidoxime **<u>reactivates acetylcholinesterase</u>** if given before the bond ages."
+   }
+  },
+  {
+   "id": "mrc-005",
+   "edition": "MOCK-RECALLS",
+   "item": 5,
+   "discipline": "Biochemistry",
+   "topic": "Genetic disorders",
+   "stem": "A 6-month-old becomes lethargic and vomits after fruit juice is added to his diet. Labs show hypoglycemia and low phosphate. Milk feeds were always tolerated. Which enzyme is deficient?",
+   "choices": {
+    "A": "Aldolase B",
+    "B": "Galactose-1-phosphate uridyltransferase",
+    "C": "Glucose-6-phosphatase",
+    "D": "Fructokinase"
+   },
+   "key": "A",
+   "rationale": "Illness that starts with fructose or sucrose points to **<u>hereditary fructose intolerance</u>**. Trapped fructose-1-phosphate uses up phosphate and blocks glycogenolysis and gluconeogenesis.",
+   "perChoice": {
+    "A": "Without it, **<u>fructose-1-phosphate</u>** builds up and causes hypoglycemia.",
+    "B": "This deficiency causes illness with **<u>milk feeds</u>** in the newborn period.",
+    "C": "Von Gierke disease causes **<u>fasting</u>** hypoglycemia, not a reaction to juice.",
+    "D": "Lack of it causes **<u>benign</u>** essential fructosuria."
+   }
+  },
+  {
+   "id": "mrc-006",
+   "edition": "MOCK-RECALLS",
+   "item": 6,
+   "discipline": "Biochemistry",
+   "topic": "Vitamins",
+   "stem": "A man with chronic alcohol use develops confusion, ataxia and eye movement abnormalities. Which enzyme has reduced activity because of his deficiency?",
+   "choices": {
+    "A": "Pyruvate carboxylase",
+    "B": "Pyruvate dehydrogenase",
+    "C": "Homocysteine methyltransferase",
+    "D": "Prolyl hydroxylase"
+   },
+   "key": "B",
+   "rationale": "This is Wernicke encephalopathy from **<u>thiamine (B1)</u>** deficiency. Thiamine is needed by pyruvate dehydrogenase, alpha-ketoglutarate dehydrogenase, branched-chain ketoacid dehydrogenase and transketolase.",
+   "perChoice": {
+    "A": "It needs **<u>biotin (B7)</u>**.",
+    "B": "It needs **<u>thiamine</u>**, so ATP production falls in the brain.",
+    "C": "It needs **<u>vitamin B12 and folate</u>**.",
+    "D": "It needs **<u>vitamin C</u>**."
+   }
+  },
+  {
+   "id": "mrc-007",
+   "edition": "MOCK-RECALLS",
+   "item": 7,
+   "discipline": "Microbiology",
+   "topic": "Bacteria",
+   "stem": "A woman who works with parrots has fever, dry cough and severe headache. Gram stain of sputum shows few organisms. Which feature explains why the cause does not grow on ordinary agar?",
+   "choices": {
+    "A": "It has no ribosomes",
+    "B": "It is killed by oxygen",
+    "C": "It is an obligate intracellular organism",
+    "D": "It needs both X and V factors"
+   },
+   "key": "C",
+   "rationale": "Bird exposure with atypical pneumonia suggests **<u>Chlamydia psittaci</u>**. Chlamydiae replicate only **<u>inside host cells</u>** as reticulate bodies.",
+   "perChoice": {
+    "A": "Chlamydiae **<u>have ribosomes</u>**, which is why doxycycline works.",
+    "B": "Oxygen sensitivity describes **<u>obligate anaerobes</u>** such as Clostridium.",
+    "C": "It depends on the **<u>host cell</u>** to replicate, so cell culture or PCR is needed.",
+    "D": "X and V factors are needed by **<u>Haemophilus influenzae</u>**."
+   }
+  },
+  {
+   "id": "mrc-008",
+   "edition": "MOCK-RECALLS",
+   "item": 8,
+   "discipline": "Microbiology",
+   "topic": "Parasites",
+   "stem": "A man returns from a trip with fever spikes every 48 hours. He is treated and recovers, but the fever comes back 5 months later without new travel. Which drug was needed to prevent this?",
+   "choices": {
+    "A": "Chloroquine",
+    "B": "Mefloquine",
+    "C": "Ivermectin",
+    "D": "Primaquine"
+   },
+   "key": "D",
+   "rationale": "Relapse months later points to **<u>P. vivax or P. ovale</u>**, which leave dormant **<u>hypnozoites</u>** in the liver. G6PD status is checked before treating them.",
+   "perChoice": {
+    "A": "It clears **<u>blood</u>** forms but leaves hypnozoites.",
+    "B": "It also acts on **<u>blood schizonts</u>** only.",
+    "C": "It treats **<u>nematodes and scabies</u>**, not malaria relapse.",
+    "D": "It kills **<u>liver hypnozoites</u>**."
+   }
+  },
+  {
+   "id": "mrc-009",
+   "edition": "MOCK-RECALLS",
+   "item": 9,
+   "discipline": "Immunology",
+   "topic": "Hypersensitivity",
+   "stem": "Ten days after receiving antivenom made from horse serum, a woman develops fever, hives, joint pain and swollen nodes. C3 is low. Which mechanism is responsible?",
+   "choices": {
+    "A": "Circulating immune complexes",
+    "B": "IgE cross-linking on mast cells",
+    "C": "Antibodies against a cell-surface receptor",
+    "D": "Sensitized T cells alone"
+   },
+   "key": "A",
+   "rationale": "Serum sickness is a **<u>type III</u>** reaction. Antibodies to the foreign protein form complexes that deposit in tissue and **<u>consume complement</u>**.",
+   "perChoice": {
+    "A": "Deposited **<u>antigen-antibody complexes</u>** activate complement about 1 to 2 weeks later.",
+    "B": "Type I reactions start within **<u>minutes</u>** and do not lower C3 this way.",
+    "C": "This is **<u>type II</u>**, as in Graves disease or myasthenia gravis.",
+    "D": "This is **<u>type IV</u>**, as in contact dermatitis."
+   }
+  },
+  {
+   "id": "mrc-010",
+   "edition": "MOCK-RECALLS",
+   "item": 10,
+   "discipline": "Immunology",
+   "topic": "Immunodeficiency",
+   "stem": "A 9-month-old boy has had repeated ear and lung infections with encapsulated bacteria. His tonsils are very small, and B cells are absent on flow cytometry. Which protein is defective?",
+   "choices": {
+    "A": "CD40 ligand",
+    "B": "Bruton tyrosine kinase",
+    "C": "NADPH oxidase",
+    "D": "LFA-1 integrin"
+   },
+   "key": "B",
+   "rationale": "X-linked agammaglobulinemia appears after **<u>maternal IgG</u>** fades at about 6 months. B cells cannot mature, so tonsils are tiny and all immunoglobulins are low.",
+   "perChoice": {
+    "A": "Hyper-IgM syndrome has **<u>normal B cell numbers</u>**.",
+    "B": "Without it, **<u>pre-B cells do not mature</u>**.",
+    "C": "Chronic granulomatous disease causes **<u>catalase-positive</u>** infections.",
+    "D": "Leukocyte adhesion deficiency causes **<u>delayed cord separation</u>** and no pus."
+   }
+  },
+  {
+   "id": "mrc-011",
+   "edition": "MOCK-RECALLS",
+   "item": 11,
+   "discipline": "Pathology",
+   "topic": "Neoplasia",
+   "stem": "A smoker with a central lung mass has a serum sodium of 118 mEq/L and concentrated urine. He is euvolemic. Which tumor is most likely?",
+   "choices": {
+    "A": "Squamous cell carcinoma",
+    "B": "Adenocarcinoma",
+    "C": "Small cell carcinoma",
+    "D": "Bronchial hamartoma"
+   },
+   "key": "C",
+   "rationale": "Euvolemic hyponatremia with concentrated urine is **<u>SIADH</u>**, a classic paraneoplastic effect of small cell carcinoma.",
+   "perChoice": {
+    "A": "It is linked to **<u>PTHrP</u>** and high calcium.",
+    "B": "It is usually **<u>peripheral</u>** and not classically linked to ADH.",
+    "C": "These neuroendocrine cells can secrete **<u>ADH or ACTH</u>**.",
+    "D": "It is a **<u>benign</u>** coin lesion with cartilage."
+   }
+  },
+  {
+   "id": "mrc-012",
+   "edition": "MOCK-RECALLS",
+   "item": 12,
+   "discipline": "Pathology",
+   "topic": "Gastrointestinal",
+   "stem": "A woman has fatigue and itching. Alkaline phosphatase is high and antimitochondrial antibodies are positive. What does a liver biopsy most likely show?",
+   "choices": {
+    "A": "Onion-skin fibrosis around large ducts",
+    "B": "Macrovesicular fat with Mallory bodies",
+    "C": "PAS-positive globules in hepatocytes",
+    "D": "Granulomatous destruction of small bile ducts"
+   },
+   "key": "D",
+   "rationale": "Middle-aged women with pruritus and **<u>antimitochondrial antibody</u>** have primary biliary cholangitis, which attacks the **<u>small intrahepatic ducts</u>**.",
+   "perChoice": {
+    "A": "This fits **<u>primary sclerosing cholangitis</u>**, linked to ulcerative colitis.",
+    "B": "This fits **<u>alcoholic liver disease</u>**.",
+    "C": "This fits **<u>alpha-1 antitrypsin deficiency</u>**.",
+    "D": "Lymphocytes and granulomas destroy the **<u>interlobular ducts</u>**."
+   }
+  },
+  {
+   "id": "mrc-013",
+   "edition": "MOCK-RECALLS",
+   "item": 13,
+   "discipline": "Pathology",
+   "topic": "Endocrine",
+   "stem": "A woman has weight loss, tremor and a diffusely enlarged thyroid. Radioiodine uptake is low, and the gland is very tender after a recent viral illness. Which diagnosis fits best?",
+   "choices": {
+    "A": "Subacute granulomatous thyroiditis",
+    "B": "Graves disease",
+    "C": "Toxic multinodular goiter",
+    "D": "Hashimoto thyroiditis"
+   },
+   "key": "A",
+   "rationale": "Pain after a viral illness with **<u>low iodine uptake</u>** means stored hormone is leaking from inflamed follicles, not being newly made.",
+   "perChoice": {
+    "A": "De Quervain thyroiditis is **<u>painful</u>** and usually self-limited.",
+    "B": "Graves gives **<u>high diffuse uptake</u>** and a painless gland.",
+    "C": "Uptake is **<u>patchy and increased</u>**.",
+    "D": "Hashimoto is typically **<u>painless</u>** and leads to hypothyroidism."
+   }
+  },
+  {
+   "id": "mrc-014",
+   "edition": "MOCK-RECALLS",
+   "item": 14,
+   "discipline": "Anatomy",
+   "topic": "Upper limb",
+   "stem": "After a midshaft fracture of the humerus, a man cannot extend his wrist. Where is sensory loss most likely?",
+   "choices": {
+    "A": "Tip of the little finger",
+    "B": "Dorsal web space between thumb and index finger",
+    "C": "Palmar tip of the index finger",
+    "D": "Lateral upper arm over the deltoid"
+   },
+   "key": "B",
+   "rationale": "The **<u>radial nerve</u>** runs in the spiral groove of the humerus. Injury causes wrist drop and numbness over the dorsal first web space.",
+   "perChoice": {
+    "A": "This is **<u>ulnar nerve</u>** territory.",
+    "B": "This area is supplied by the **<u>superficial radial nerve</u>**.",
+    "C": "This is **<u>median nerve</u>** territory.",
+    "D": "This is **<u>axillary nerve</u>** territory, at risk in surgical neck fractures."
+   }
+  },
+  {
+   "id": "mrc-015",
+   "edition": "MOCK-RECALLS",
+   "item": 15,
+   "discipline": "Anatomy",
+   "topic": "Neuroanatomy",
+   "stem": "A man has weakness of the right arm and leg and his tongue deviates to the left when he sticks it out. Which artery is most likely blocked?",
+   "choices": {
+    "A": "Right posterior inferior cerebellar artery",
+    "B": "Left middle cerebral artery",
+    "C": "Left anterior spinal artery branch to the medulla",
+    "D": "Right superior cerebellar artery"
+   },
+   "key": "C",
+   "rationale": "Contralateral weakness with **<u>ipsilateral tongue deviation</u>** is medial medullary syndrome. The lesion is on the side the tongue points to.",
+   "perChoice": {
+    "A": "It causes **<u>lateral</u>** medullary syndrome with hoarseness and no limb weakness.",
+    "B": "A cortical lesion would make the tongue deviate to the **<u>right</u>**.",
+    "C": "It supplies the left **<u>pyramid and hypoglossal nerve</u>**.",
+    "D": "It mainly causes **<u>ipsilateral ataxia</u>**."
+   }
+  },
+  {
+   "id": "mrc-016",
+   "edition": "MOCK-RECALLS",
+   "item": 16,
+   "discipline": "Behavioral science",
+   "topic": "Biostatistics",
+   "stem": "A new test for a disease has a sensitivity of 90% and a specificity of 80%. It is used in 1,000 people, 100 of whom have the disease. What is the positive predictive value, to the nearest percent?",
+   "choices": {
+    "A": "80%",
+    "B": "90%",
+    "C": "10%",
+    "D": "33%"
+   },
+   "key": "D",
+   "rationale": "True positives are 0.90 × 100 = **<u>90</u>**. False positives are 0.20 × 900 = **<u>180</u>**. PPV is 90 / 270, or about **<u>33%</u>**.",
+   "perChoice": {
+    "A": "80% is the **<u>specificity</u>**.",
+    "B": "90% is the **<u>sensitivity</u>**.",
+    "C": "10% is the **<u>prevalence</u>**.",
+    "D": "**<u>90 of 270</u>** positive tests are true positives."
+   }
+  },
+  {
+   "id": "mrc-017",
+   "edition": "MOCK-RECALLS",
+   "item": 17,
+   "discipline": "Behavioral science",
+   "topic": "Study design",
+   "stem": "Researchers pick 200 people with bladder cancer and 200 without it, then ask about past dye exposure. Which measure can this study calculate directly?",
+   "choices": {
+    "A": "Odds ratio",
+    "B": "Relative risk",
+    "C": "Incidence",
+    "D": "Attributable risk"
+   },
+   "key": "A",
+   "rationale": "Starting from **<u>disease status</u>** and looking back at exposure is a case-control study. The researchers set the number of cases, so incidence cannot be measured.",
+   "perChoice": {
+    "A": "It compares the **<u>odds of exposure</u>** in cases and controls.",
+    "B": "It needs **<u>incidence</u>**, usually from a cohort study.",
+    "C": "New cases over time need **<u>follow-up</u>** of people at risk.",
+    "D": "It is a difference between **<u>incidence rates</u>**."
+   }
+  },
+  {
+   "id": "mrc-018",
+   "edition": "MOCK-RECALLS",
+   "item": 18,
+   "discipline": "Physiology",
+   "topic": "Respiratory",
+   "stem": "A climber spends his first day at high altitude. Which arterial blood gas pattern is expected?",
+   "choices": {
+    "A": "High pH, high PaCO2, low PaO2",
+    "B": "High pH, low PaCO2, low PaO2",
+    "C": "Low pH, high PaCO2, low PaO2",
+    "D": "Low pH, low PaCO2, normal PaO2"
+   },
+   "key": "B",
+   "rationale": "Low inspired oxygen stimulates **<u>peripheral chemoreceptors</u>**, and hyperventilation blows off CO2. The kidney needs days to compensate by excreting bicarbonate.",
+   "perChoice": {
+    "A": "High PaCO2 with high pH suggests **<u>metabolic alkalosis</u>**.",
+    "B": "**<u>Hypoxemia</u>** drives hyperventilation and an acute respiratory alkalosis.",
+    "C": "This is **<u>hypoventilation</u>**, as with opioids.",
+    "D": "This suggests **<u>metabolic acidosis</u>** with respiratory compensation."
+   }
+  },
+  {
+   "id": "mrc-019",
+   "edition": "MOCK-RECALLS",
+   "item": 19,
+   "discipline": "Hematology",
+   "topic": "Coagulation",
+   "stem": "A woman with heavy periods and nosebleeds since childhood has a normal platelet count, a prolonged bleeding time and a mildly prolonged aPTT. Her mother has the same problem. Which treatment releases the missing factor from her own endothelium?",
+   "choices": {
+    "A": "Vitamin K",
+    "B": "Protamine",
+    "C": "Desmopressin",
+    "D": "Heparin"
+   },
+   "key": "C",
+   "rationale": "Mucosal bleeding with an autosomal dominant pattern suggests **<u>von Willebrand disease</u>**. vWF also stabilizes factor VIII, so the aPTT can be prolonged.",
+   "perChoice": {
+    "A": "It supports factors **<u>II, VII, IX and X</u>**.",
+    "B": "It reverses **<u>heparin</u>**.",
+    "C": "It releases **<u>vWF from Weibel-Palade bodies</u>**.",
+    "D": "It is an **<u>anticoagulant</u>** and would worsen bleeding."
+   }
+  },
+  {
+   "id": "mrc-020",
+   "edition": "MOCK-RECALLS",
+   "item": 20,
+   "discipline": "Reproductive",
+   "topic": "Endocrine",
+   "stem": "A 24-year-old has irregular periods, acne and excess facial hair. Ultrasound shows many small peripheral ovarian follicles. Which long-term risk comes from her unopposed estrogen?",
+   "choices": {
+    "A": "Osteoporosis",
+    "B": "Cervical carcinoma",
+    "C": "Ovarian torsion",
+    "D": "Endometrial hyperplasia and carcinoma"
+   },
+   "key": "D",
+   "rationale": "In polycystic ovary syndrome, **<u>anovulation</u>** means no corpus luteum and little progesterone, so the endometrium keeps proliferating.",
+   "perChoice": {
+    "A": "Estrogen **<u>protects</u>** bone.",
+    "B": "Its main driver is persistent **<u>high-risk HPV</u>**.",
+    "C": "Torsion is a mechanical risk of a **<u>large ovarian mass</u>**, not an estrogen effect.",
+    "D": "Without **<u>progesterone</u>**, the lining is never opposed or shed regularly."
+   }
+  }
+ ]
+}

@@ -46,10 +46,10 @@
     var inject = '<script src="bridge.js?v=site-lock-49"><\/script>' +
       '<script src="/music.js" defer><\/script>' +
       '<script src="/microbiology-reviewer-link.js?v=samplex" defer><\/script>' +
-      '<script src="/samplex-hub.js?v=59" defer><\/script>' +
-      '<script src="/year3-hub.js?v=11" defer><\/script>' +
+      '<script src="/samplex-hub.js?v=60" defer><\/script>' +
+      '<script src="/year3-hub.js?v=12" defer><\/script>' +
       '<script src="/bmsom-study-tips.js?v=2" defer><\/script>' +
-      '<script src="/usmle-hub.js?v=35" defer><\/script>' +
+      '<script src="/usmle-hub.js?v=36" defer><\/script>' +
       '<script src="/practice-bank.js?v=2" defer><\/script>' +
       '<script src="/notes-reader.js?v=5" defer><\/script>' +
       '<script src="/speed.js?v=1" defer><\/script>' +
@@ -60,7 +60,7 @@
     if (checkForUpdate) {
       inject += '<script>addEventListener("load",function(){setTimeout(function(){' +
         'window.__bmsomCheckForUpdate&&window.__bmsomCheckForUpdate();},5000);});<\/script>' +
-        '<script src="loader.js?v=case-context-47" data-role="updater"><\/script>';
+        '<script src="loader.js?v=round-sync-60" data-role="updater"><\/script>';
     }
     var out = /<head[^>]*>/i.test(html)
       ? html.replace(/<head[^>]*>/i, function (m) { return m + inject; })

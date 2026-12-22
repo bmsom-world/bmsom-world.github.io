@@ -131,8 +131,7 @@ function mount(){
     const section=document.createElement('section');section.id='year3';section.setAttribute('aria-labelledby','year3-heading');
     const h=add(section,'h3','YEAR 3');h.id='year3-heading';
     const top=add(section,'div',null,'year3Tools');
-    const hub=add(top,'button','Year 3 Samplex Hub','year3Button');hub.type='button';
-    hub.addEventListener('click',()=>go(lastCode,'samplex'));
+    // samplex-hub.js places the Year 3 Samplex Hub right after these links.
     const tips=add(top,'a','Year 3 study tips','year3Guide');tips.href='/study-tips.html#year-3';
     const clerkship=add(top,'a','Clerkship & Revalida','year3Guide');clerkship.href='/study-tips.html#clerkship';
     const group=add(section,'div',null,'studySubjectGrid year3Grid');
@@ -145,7 +144,7 @@ function mount(){
       const meta=add(card,'span',null,'subjectMeta');add(meta,'span',item.name,'studySubjectCode');add(card,'span','↗','studySubjectArrow').setAttribute('aria-hidden','true');
       card.addEventListener('click',e=>{if(e.button||e.metaKey||e.ctrlKey||e.altKey||e.shiftKey)return;e.preventDefault();e.stopPropagation();go(item.code,'subject');});
     }
-    add(section,'style').textContent=`#year3{margin:0 0 1.4rem;scroll-margin-top:1rem}#year3 .year3Tools{display:flex;align-items:center;flex-wrap:wrap;gap:.6rem;margin:0 0 .7rem}#year3 .year3Button{width:auto;border:1px solid #454367;background:#15143c;color:#edefff;border-radius:4px;padding:8px 13px;font:700 13px Arial,Helvetica,sans-serif;min-height:38px;cursor:pointer}#year3 .year3Card{width:100%;font:inherit;text-transform:none;letter-spacing:normal;text-align:left;cursor:pointer;text-decoration:none;color:inherit}#year3 .year3Card .studySubjectCode{overflow-wrap:normal;word-break:normal}#year3 .year3AtlasArt{position:absolute;inset:0;display:block;z-index:3;border-radius:inherit;background-image:url(/assets/year3-card-atlas.webp);background-size:400% 500%;background-repeat:no-repeat;pointer-events:none}.year3Guide,.bmsomYear2Guide>a{color:inherit;text-underline-offset:.22em;text-decoration:underline;padding:.4rem .2rem}#year3SubjectGuide[hidden]{display:none!important}#year3 a:focus-visible,#year3 button:focus-visible{outline:2px solid #91bfff;outline-offset:2px}`;
+    add(section,'style').textContent=`#year3{margin:0 0 1.4rem;scroll-margin-top:1rem}#year3 .year3Tools{display:flex;align-items:center;flex-wrap:wrap;gap:.6rem;margin:0 0 .7rem}#year3 .year3Card{width:100%;font:inherit;text-transform:none;letter-spacing:normal;text-align:left;cursor:pointer;text-decoration:none;color:inherit}#year3 .year3Card .studySubjectCode{overflow-wrap:normal;word-break:normal}#year3 .year3AtlasArt{position:absolute;inset:0;display:block;z-index:3;border-radius:inherit;background-image:url(/assets/year3-card-atlas.webp);background-size:400% 500%;background-repeat:no-repeat;pointer-events:none}.year3Guide,.bmsomYear2Guide>a{color:inherit;text-underline-offset:.22em;text-decoration:underline;padding:.4rem .2rem}#year3SubjectGuide[hidden]{display:none!important}#year3 a:focus-visible,#year3 button:focus-visible{outline:2px solid #91bfff;outline-offset:2px}`;
     heading.before(section);
     if(!grid.parentElement.querySelector('.bmsomYear2Guide')){
       const guide=document.createElement('p');guide.className='bmsomYear2Guide';add(guide,'a','Year 2 study tips').href='/study-tips.html#year-2';heading.after(guide);

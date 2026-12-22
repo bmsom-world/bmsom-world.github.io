@@ -23,11 +23,18 @@
     '#sxHub{--p:#ffffff;--p2:#f6f8fb;--ink:#111827;--mute:#44566c;--line:#d8e0e9;--line2:#9fb3d2;--blue:#2a6db0;--blue2:#34539b;--navy:#0f2f57;--soft:#eef4ff;--lbg:#e8efff;--lbd:#b9cdf0;--lfg:#2a4f8f;--okb:#8dd6ae;--okg:#f1fff7;--okl:#dcfce7;--okt:#166534;--okln:#45c97a;--okrb:#eafaf0;--okrt:#1d6b40;--badb:#ef9eae;--badg:#fff3f5;--badl:#fee2e2;--badt:#991b1b;--badln:#e05566;--badrb:#fdeef1;--badrt:#9c3346;--nrb:#f4f6f9;--nrt:#52606d;--nrl:#c7cfd9;--chipb:#eaf6ef;--chipt:#2f6b4c;--chipl:#bcdfca;color:var(--ink);font:15px/1.5 Arial,Helvetica,sans-serif;display:block;margin:0 0 16px}',
     'body.darkMode #sxHub{--p:#15143c;--p2:#191b20;--ink:#edefff;--mute:#b8bdc8;--line:#454367;--line2:#454367;--blue:#73a8ff;--blue2:#73a8ff;--navy:#0a092d;--soft:#1d1c4d;--lbg:rgba(77,141,255,.16);--lbd:rgba(77,141,255,.28);--lfg:#73a8ff;--okb:#68b7a2;--okg:#173b37;--okl:#dcfce7;--okt:#166534;--okln:#45c97a;--okrb:#133224;--okrt:#baf0cf;--badb:#cc8396;--badg:#422437;--badl:#fee2e2;--badt:#991b1b;--badln:#ff6675;--badrb:#3a1d24;--badrt:#ffc7cd;--nrb:#191b20;--nrt:#b8bdc8;--nrl:#444851;--chipb:#15392a;--chipt:#aee8c5;--chipl:#376f54}',
     '#sxHub *{box-sizing:border-box;min-width:0}',
+    '.sxYearBar{display:flex;align-items:center;justify-content:space-between;gap:12px;width:100%;box-sizing:border-box;margin:0 0 14px;padding:14px 16px;border:1px solid #454367;border-radius:8px;background:#15143c;color:#edefff;font:700 16px/1.35 Arial,Helvetica,sans-serif;text-align:left;text-transform:none;letter-spacing:normal;cursor:pointer}.sxYearBar small{display:block;font-weight:400;font-size:13px;color:#b8bdc8}.sxYearBar i{font-style:normal;font-size:13px;color:#73a8ff;white-space:nowrap}.sxYearBar:hover{border-color:#73a8ff}.sxYearBar:focus-visible{outline:2px solid #91bfff;outline-offset:2px}',
     '#sxHub button{font:inherit;color:inherit;cursor:pointer;width:auto;display:inline-block;margin:0;text-transform:none;letter-spacing:normal}',
     '#sxHub [hidden]{display:none!important}',
     '#sxHub .sxFiltBar{display:flex;align-items:center;gap:8px;margin:0 0 6px}',
     '#sxHub .sxFiltT b{margin-left:6px;font-weight:700;color:var(--lfg)}',
     '#sxHub .sxEmpty .sxBtn{margin-top:12px}',
+    '#sxHub .sxAsk h3{margin:0 0 4px;font-size:20px;line-height:1.3;color:var(--ink)}#sxHub .sxAsk p{margin:0;color:var(--mute);font-size:14px}',
+    '#sxHub .sxAskGo{display:grid;grid-template-columns:1fr 1fr;gap:10px;margin:16px 0 12px}',
+    '#sxHub .sxAskB{display:block;width:100%;text-align:left;border:1px solid var(--line);background:var(--p2);color:var(--ink);border-radius:8px;padding:13px 15px;min-height:64px}#sxHub .sxAskB b{display:block;font-size:15.5px}#sxHub .sxAskB span{display:block;font-size:13px;color:var(--mute);margin-top:2px}',
+    '#sxHub .sxAskB:hover:not(:disabled){border-color:var(--blue)}#sxHub .sxAskB:disabled{opacity:.5;cursor:default}',
+    '#sxHub .sxAskB.s-main{grid-column:1/-1;background:var(--blue2);border-color:var(--blue2);color:#fff}#sxHub .sxAskB.s-main span{color:inherit;opacity:.9}body.darkMode #sxHub .sxAskB.s-main{color:#0a092d}',
+    '@media(max-width:520px){#sxHub .sxAskGo{grid-template-columns:1fr}}',
     '#sxHub .sxGpage{display:flex;align-items:center;justify-content:center;gap:10px;margin-top:8px;font-size:12.5px;font-weight:700;color:var(--mute)}#sxHub .sxGpage:empty{display:none}#sxHub .sxGpage .sxBtn{min-height:32px;padding:4px 12px}#sxHub .sxGpage .sxBtn:disabled{opacity:.35;cursor:default}',
     '@media (hover:none) and (pointer:coarse){#sxHub .sxLegend .sxKeys{display:none}}',
     '#sxHub button:focus-visible,#sxHub input:focus-visible,#sxHub select:focus-visible{outline:2px solid var(--blue);outline-offset:2px}',
@@ -821,7 +828,7 @@
   var SUBJ = '', D = [], view = [], idx = 0, S = null, mounted = null, loading = false, stateOwner = '';
   var TPO = [], YRO = [], EXO = [], SFO = [], SHO = ['1st shifting', '2nd shifting', 'Other'], TYN = 0;
   function blankState() {
-    return { tab: 'year', f: { as: [], yr: [], sh: [], tp: [], ty: [], src: [], sf: [], more: [] }, qx: '', ans: {}, hint: {}, star: {}, pos: {}, shuffle: 0, h: {}, rounds: [], mode: '', modeIds: null, reopened: {} };
+    return { tab: 'year', f: { as: [], yr: [], sh: [], tp: [], ty: [], src: [], sf: [], more: [] }, qx: '', ans: {}, hint: {}, star: {}, starT: {}, touch: 0, rDirty: 0, pos: {}, shuffle: 0, h: {}, rounds: [], mode: '', modeIds: null, reopened: {} };
   }
   function owner() { try { return authToken && currentUser && currentUser.userId ? String(currentUser.userId) : ''; } catch(e){return '';} }
   function stateKey(code,who){return STORE_KEY+(who?who+'|':'guest|')+code;}
@@ -881,7 +888,8 @@
     });return out;
   }
   function normalizeState(st) {
-    st.f=Object.assign(blankState().f,st.f||{});st.h=normalHistory(st.h);st.ans=st.ans||{};st.reopened=st.reopened||{};st.hint=st.hint||{};st.star=st.star||{};st.pos=st.pos||{};
+    st.f=Object.assign(blankState().f,st.f||{});st.h=normalHistory(st.h);st.ans=st.ans||{};st.reopened=st.reopened||{};st.hint=st.hint||{};st.star=st.star||{};st.starT=st.starT||{};st.pos=st.pos||{};
+    if(!st.ord){st.ord=1;st.shuffle=0;} /* rounds used to be left shuffled; the default is newest batch first */
     // Legacy versions persisted an undated reopen flag forever, hiding verified
     // history on later visits. Keep only deliberate, timestamped retest flags.
     Object.keys(st.reopened).forEach(function(id){if(Number(st.reopened[id])<=1)delete st.reopened[id];});
@@ -903,7 +911,7 @@
     var code=stateKey(SUBJ,stateOwner);clearTimeout(saveT[code]);delete saveT[code];persistState(code,S);
   }
   function loadState() {
-    S=blankState();stateOwner=owner();
+    S=blankState();stateOwner=owner();asking=true;viewKey=null;
     var who=stateOwner,subject=SUBJ,code=stateKey(subject,who),hadLocal=false;
     try {
       var local=JSON.parse(localStorage.getItem(code)||'null');
@@ -923,6 +931,7 @@
       if(mounted&&mounted.subj===subject&&D.length){hydrateHistory();all();syncLabel();}
     });
     if(who)restorePending(who);
+    roundPull(true);
   }
   function save() {
     var code=stateKey(SUBJ,stateOwner),state=S;
@@ -940,7 +949,7 @@
      localStorage stays as the outbox, not as the record: unsent attempts
      survive a reload or a lost connection and are flushed on the next chance. */
   var OUT_KEY = 'bmsom-samplex-hub-outbox-';
-  var sending = false, histLoaded = {}, histFlight = {}, histStatus = {};
+  var sending = false, histLoaded = {}, histFlight = {}, histStatus = {}, histOnce = {};
 
   function bridge() {
     try {
@@ -1036,6 +1045,7 @@
       replayPendingHistory(serverState,subj,who);
       state.h=mergeHistory(serverState.h,state.h);hydrateHistory();
       persistState(stateKey(subj,who),state);
+      if(!histOnce[key]){histOnce[key]=1;behind=null;}
       histStatus[key]='ready';if(D.length)all();syncLabel();
     }).withFailureHandler(failed).getSamplexHubHistory({subject:subj,authToken:token()});
   }
@@ -1050,9 +1060,9 @@
   function refreshHistory(force){
     if(!mounted||!S)return;
     if(stateOwner!==owner()){persistActive();loadState();if(D.length){hydrateHistory();all();}showPending();}
-    seedHistory(SUBJ,force);
+    seedHistory(SUBJ,force);roundPull(force);
   }
-  function reopenQuestion(id){S.reopened[id]=Date.now();delete S.ans[id];delete S.hint[id];sxIDForget(id);}
+  function reopenQuestion(id,at){S.reopened[id]=at||Date.now();delete S.ans[id];delete S.hint[id];sxIDForget(id);}
 
   function queueAttempt(q, picked, ok, startedAt) {
     if (!SUBJ) return;
@@ -1182,13 +1192,212 @@
     return 'https://script.google.com/macros/s/AKfycbz-Rp0KBD6_Pzlzb15eC4aLGBt0NrO6WNQOUd4HfNXKcuV8qBKFBe_oFEVMFnv5mvXV/exec';
   }
   try {
-    window.addEventListener('visibilitychange', function () { if (document.hidden) { persistActive(); flush(); } else { retryMs = 0; flushSoon(500); refreshHistory(true); } });
-    window.addEventListener('pagehide', function(){persistActive();beaconAll();});
+    window.addEventListener('visibilitychange', function () { if (document.hidden) { persistActive(); flush(); roundBeacon(); } else { retryMs = 0; flushSoon(500); refreshHistory(true); } });
+    window.addEventListener('pagehide', function(){persistActive();beaconAll();roundBeacon();});
     window.addEventListener('online', function () { retryMs = 0; flushSoon(500); refreshHistory(true); });
     window.addEventListener('focus',function(){refreshHistory(false);});
     /* Answers left over from an earlier visit go out as soon as the page is up. */
     setTimeout(function () { flushSoon(0); }, 2000);
   } catch (e) {}
+
+
+  /* ---------- round sync ----------
+     The review log above carries answers only. Where the student stopped, which
+     round is running, filters and stars live in one small file per subject in
+     the student's account (the same store the 2nd Shifting hub uses), so
+     another device can continue the same round. Answers are mirrored there too.
+     Question ids are stored as short hashes to keep the file small. */
+  var asking = true;                  /* the start screen is showing */
+  var RS = {}, hashOf = Object.create(null);
+  function qh(id) {
+    if (hashOf[id]) return hashOf[id];
+    var a = 0x811c9dc5, b = 0x9e3779b1;
+    for (var i = 0; i < id.length; i++) { var c = id.charCodeAt(i); a = Math.imul(a ^ c, 16777619); b = Math.imul(b ^ c, 2246822519); b ^= b >>> 13; }
+    a = (a ^ (a >>> 15)) >>> 0; b = (b ^ (b >>> 16)) >>> 0;
+    var A = 'ABCDEFGHIJKLMNOPQRSTUVWXYZabcdefghijklmnopqrstuvwxyz0123456789-_', out = '';
+    for (var k = 0; k < 3; k++) out += A[(a >>> (k * 6)) & 63] + A[(b >>> (k * 6)) & 63];
+    return (hashOf[id] = out);
+  }
+  function hashes(str) { return String(str || '').match(/.{6}/g) || []; }
+  function roundSlot(subj, who) { var k = who + '|' + subj; return RS[k] || (RS[k] = { subj: subj, who: who, doc: null, at: 0, status: '', t: 0, busy: false, again: false, state: null }); }
+  function touchOf(st) {
+    if (st.touch) return st.touch;
+    var m = 0; Object.keys(st.ans || {}).forEach(function (id) { var a = st.ans[id]; if (a && !a.synced && a.at > m) m = a.at; });
+    return m;
+  }
+  function roundEncode(st) {
+    var doc = { v: 1, touch: touchOf(st), a: {}, r: {}, s: {}, rounds: st.rounds || [], sess: null };
+    Object.keys(st.h || {}).forEach(function (id) { var h = st.h[id]; if (h && h.n) doc.a[qh(id)] = [h.n, h.w, h.f, h.l, h.at || 0, h.p == null ? null : String(h.p).slice(0, 80)]; });
+    Object.keys(st.reopened || {}).forEach(function (id) { if (st.h[id]) doc.r[qh(id)] = Number(st.reopened[id]) || 0; });
+    Object.keys(st.star || {}).forEach(function (id) { doc.s[qh(id)] = 1; });
+    Object.keys(st.starT || {}).forEach(function (id) { doc.s[qh(id)] = st.star[id] ? st.starT[id] : -st.starT[id]; });
+    var key = st.tab + JSON.stringify(st.f) + '|' + st.qx + '|' + st.shuffle + '|' + (st.mode || '');
+    doc.sess = { tab: st.tab, f: st.f, qx: st.qx || '', sh: st.shuffle || 0, mode: st.mode || '',
+      mi: st.mode && st.modeIds ? Object.keys(st.modeIds).map(qh).join('') : '', pos: st.pos[key] ? qh(st.pos[key]) : '' };
+    return doc;
+  }
+  function roundMerge(x, y) {
+    if (!x) return y; if (!y) return x;
+    var newer = (y.touch || 0) > (x.touch || 0) ? y : x, out = { v: 1, touch: newer.touch || 0, a: {}, r: {}, s: {}, sess: newer.sess || null, rounds: [] };
+    [x, y].forEach(function (d) {
+      Object.keys(d.a).forEach(function (k) {
+        var o = out.a[k], n = d.a[k]; if (!o) { out.a[k] = n; return; }
+        var last = n[4] > o[4] ? n : o;
+        out.a[k] = [Math.max(o[0], n[0]), Math.max(o[1], n[1]), o[2], last[3], last[4], last[5]];
+      });
+      Object.keys(d.r).forEach(function (k) { out.r[k] = Math.max(out.r[k] || 0, d.r[k]); });
+      Object.keys(d.s).forEach(function (k) { if (!out.s[k] || Math.abs(d.s[k]) > Math.abs(out.s[k])) out.s[k] = d.s[k]; });
+      (d.rounds || []).forEach(function (r) { if (r && r.t && !out.rounds.some(function (z) { return z.t === r.t; })) out.rounds.push(r); });
+    });
+    out.rounds = out.rounds.sort(function (a, b) { return a.t - b.t; }).slice(-24);
+    return out;
+  }
+  /* Wire form: reopened questions grouped by the moment they were reopened. */
+  function roundPack(doc) {
+    var g = {}, keep = Object.keys(doc.a).sort(function (p, q) { return doc.a[q][4] - doc.a[p][4]; });
+    Object.keys(doc.r).forEach(function (k) { var a = doc.a[k]; if (a && a[4] > doc.r[k]) return; var t = doc.r[k]; g[t] = (g[t] || '') + k; });
+    var out = { v: 1, touch: doc.touch, sess: doc.sess, rounds: doc.rounds, s: doc.s, r: g, a: {} };
+    var room = 280000 - JSON.stringify(out).length;
+    for (var i = 0; i < keep.length; i++) { var row = doc.a[keep[i]]; room -= JSON.stringify(row).length + 10; if (room < 0) break; out.a[keep[i]] = row; }
+    return out;
+  }
+  function roundUnpack(raw) {
+    if (!raw || raw.v !== 1) return null;
+    var obj = function (o) { return o && typeof o === 'object' ? o : {}; };
+    var doc = { v: 1, touch: Number(raw.touch) || 0, sess: raw.sess || null, rounds: Array.isArray(raw.rounds) ? raw.rounds : [], a: {}, r: {}, s: obj(raw.s) }, a = obj(raw.a), r = obj(raw.r);
+    Object.keys(a).forEach(function (k) { if (Array.isArray(a[k]) && a[k][0] > 0) doc.a[k] = a[k]; });
+    Object.keys(r).forEach(function (t) { hashes(r[t]).forEach(function (k) { doc.r[k] = Number(t) || 0; }); });
+    return doc;
+  }
+  /* Fold the account copy into the open hub. Safe to repeat: it runs again as
+     more of the question bank arrives. */
+  function roundApply(slot) {
+    var doc = slot.doc, st = S;
+    if (!doc || !D.length || !mounted || mounted.subj !== slot.subj || stateOwner !== slot.who) return;
+    var id = {}, rec = {}, adopted = false;
+    D.forEach(function (q) {
+      var k = qh(q.id), a = doc.a[k], r = doc.r[k] || 0, s = doc.s[k]; id[k] = q.id;
+      if (a) rec[q.id] = { n: a[0], w: a[1], f: a[2], l: a[3], at: a[4], p: a[5] == null ? undefined : a[5] };
+      if (r && r > Number(st.reopened[q.id] || 0) && r >= Number(st.h[q.id] && st.h[q.id].at || 0)) st.reopened[q.id] = r;
+      if (r && st.ans[q.id] && Number(st.ans[q.id].at || 0) <= r) delete st.ans[q.id];
+      if (s) { var mine = (st.starT || {})[q.id] || (st.star[q.id] ? 1 : 0);
+        if (Math.abs(s) > mine) { if (s > 0) st.star[q.id] = 1; else delete st.star[q.id]; st.starT[q.id] = Math.abs(s); } }
+    });
+    st.h = mergeHistory(st.h, rec); hydrateHistory();
+    st.rounds = roundMerge({ a: {}, r: {}, s: {}, rounds: st.rounds || [] }, { a: {}, r: {}, s: {}, rounds: doc.rounds }).rounds;
+    var x = doc.sess;
+    if (x && doc.touch > touchOf(st) && ['year', 'type', 'exam', 'case', 'trend', 'stats'].indexOf(x.tab) >= 0) {
+      var mi = null;
+      if (x.mode && MODE_NAME[x.mode]) { mi = {}; hashes(x.mi).forEach(function (k) { if (id[k]) mi[id[k]] = 1; }); if (!Object.keys(mi).length) mi = null; }
+      if (!x.pos || id[x.pos] || !loading) {   /* wait for the part of the bank that holds the saved question */
+        st.tab = x.tab; st.f = Object.assign(blankState().f, x.f || {}); st.qx = String(x.qx || ''); st.shuffle = Number(x.sh) || 0;
+        st.mode = mi ? x.mode : ''; st.modeIds = mi;
+        if (id[x.pos]) st.pos[posKey()] = id[x.pos];
+        if (!loading) st.touch = doc.touch;
+        adopted = true;
+      }
+    }
+    if (adopted) asking = true;
+    save();
+  }
+  function roundStatus(slot, status) { slot.status = status; if (asking && mounted && mounted.subj === slot.subj && D.length) renderCard(); }
+  function roundPull(force) {
+    var run = bridge(), who = owner(), subj = SUBJ, state = S;
+    if (!run || !who || !subj || !state || stateOwner !== who) return;
+    var slot = roundSlot(subj, who); slot.state = state;
+    if (slot.busy || Date.now() - slot.at < (force ? 15000 : 120000)) return;
+    slot.busy = true; slot.at = Date.now(); roundStatus(slot, slot.doc ? slot.status : 'loading');
+    run.withSuccessHandler(function (res) {
+      slot.busy = false; slot.pulled = true;
+      slot.doc = roundMerge(slot.doc, roundUnpack(res && res.data)); slot.status = 'ready';
+      if (S === state) { roundApply(slot); if (slot.grouped !== state) { slot.grouped = state; behind = null; } if (mounted && D.length) all(); }
+      if (state.rDirty || slot.again || (!slot.doc && touchOf(state))) { slot.again = false; roundPush(slot, 500); }
+    }).withFailureHandler(function (err) {
+      slot.busy = false; slot.at = Date.now() - 100000;
+      console.warn('[samplex hub] round not loaded:', err && err.message || err); roundStatus(slot, 'error');
+      if (slot.again) { slot.again = false; roundPush(slot, 30000); }
+    }).getMyStudyProgress(token(), 'sxhub.' + subj);
+  }
+  /* Read, merge, then write, so two open devices do not erase each other. */
+  function roundPush(slot, ms) {
+    clearTimeout(slot.t);
+    slot.t = setTimeout(function () {
+      var run = bridge(), state = slot.state;
+      if (!run || owner() !== slot.who || !state) return;
+      if (slot.busy) { slot.again = true; return; }
+      slot.busy = true; slot.first = 0;
+      var fail = function (err) { slot.busy = false; console.warn('[samplex hub] round not saved yet:', err && err.message || err); roundStatus(slot, 'error'); roundPush(slot, 30000); };
+      run.withSuccessHandler(function (res) {
+        slot.pulled = true;
+        slot.doc = roundMerge(slot.doc, roundUnpack(res && res.data));
+        var merged = roundMerge(slot.doc, roundEncode(state)), sentAt = state.rDirty, wire = roundPack(merged);
+        bridge() ? bridge().withSuccessHandler(function () {
+          slot.busy = false; slot.doc = merged; if (state.rDirty === sentAt) state.rDirty = 0;
+          persistState(stateKey(slot.subj, slot.who), state); roundStatus(slot, 'ready');
+          if (state.rDirty || slot.again) { slot.again = false; roundPush(slot, 5000); }
+        }).withFailureHandler(fail).saveMyStudyProgress({ authToken: token(), key: 'sxhub.' + slot.subj, data: wire, clientUpdatedAt: new Date().toISOString() }) : fail('signed out');
+      }).withFailureHandler(fail).getMyStudyProgress(token(), 'sxhub.' + slot.subj);
+    }, ms);
+  }
+  /* The student did something: this device now holds the newest round. */
+  function touch() {
+    if (!S) return; S.touch = S.rDirty = Date.now();
+    var who = owner(); if (!who || stateOwner !== who) return;
+    var slot = roundSlot(SUBJ, who); slot.state = S; slot.first = slot.first || Date.now();
+    roundPush(slot, Math.max(500, Math.min(5000, 20000 - (Date.now() - slot.first))));
+  }
+  function roundBeacon() {
+    if (!navigator.sendBeacon || !token()) return;
+    var access = ''; try { access = sessionStorage.getItem('bmsom-site-access-token-v1') || ''; } catch (_) {}
+    Object.keys(RS).forEach(function (k) {
+      var slot = RS[k]; if (!slot.pulled || !slot.state || !slot.state.rDirty || slot.who !== owner()) return;
+      try {
+        var body = JSON.stringify({ fn: 'saveMyStudyProgress', args: [{ authToken: token(), key: 'sxhub.' + slot.subj, data: roundPack(roundMerge(slot.doc, roundEncode(slot.state))), clientUpdatedAt: new Date().toISOString() }], gateToken: access });
+        if (body.length < 60000) navigator.sendBeacon(BEACON_URL(), new Blob([body], { type: 'text/plain;charset=utf-8' }));
+      } catch (e) {}
+    });
+  }
+  function toggleStar(q) {
+    if (S.star[q.id]) delete S.star[q.id]; else S.star[q.id] = 1;
+    S.starT[q.id] = Date.now(); stay[q.id] = 1; touch();
+  }
+
+  /* ---------- start screen: ask before starting ---------- */
+  function idsCount(m) { var x = modeIds(m); return x ? Object.keys(x).length : 0; }
+  function nextOpen() {
+    for (var i = 0; i < view.length; i++) { var at = (idx + i) % view.length; if (!visibleRecorded(view[at])) return at; }
+    return -1;
+  }
+  function askBtn(go, title, sub, main, off) {
+    return '<button type="button" class="sxAskB' + (main ? ' s-main' : '') + '" data-ask="' + go + '"' + (off ? ' disabled' : '') + '><b>' + title + '</b><span>' + esc(sub) + '</span></button>';
+  }
+  function renderAsk(el) {
+    var done = 0, ok = 0, who = owner(), slot = who && RS[who + '|' + SUBJ], st = slot && slot.status;
+    view.forEach(function (q) { var x = visibleRecorded(q); if (x) { done++; if (x.ok) ok++; } });
+    var at = nextOpen(), n = view.length, qs = function (k) { return k.toLocaleString() + ' question' + (k === 1 ? '' : 's'); };
+    var miss = idsCount('mistakes'), left = idsCount('unfinished'), due = idsCount('dues'), where = S.mode ? MODE_NAME[S.mode] + ' · ' : '';
+    var picked = [].concat(S.f.tp, S.f.as, S.f.yr, S.f.sh, S.f.ty, S.f.src, S.f.sf, S.f.more);
+    var h = '<div class="sxAsk"><h3>' + (at < 0 ? 'Round finished: ' + ok + ' of ' + n + ' correct' : done ? 'Continue or start a new round?' : 'Ready to start?') + '</h3>' +
+      '<p>' + esc(where + (picked.length ? picked.slice(0, 2).join(', ') + (picked.length > 2 ? ' +' + (picked.length - 2) + ' more' : '') : 'All lessons') + ' · ' + done.toLocaleString() + ' of ' + qs(n) + ' answered' + (done ? ' · ' + Math.round(100 * ok / done) + '% correct' : '')) + '</p><div class="sxAskGo">';
+    if (at >= 0) h += askBtn('go', done ? '▶ Continue' : '▶ Start', done ? 'Question ' + (at + 1).toLocaleString() + ' of ' + n.toLocaleString() : qs(n), true);
+    h += askBtn('order', '🆕 New round', 'Start over, newest batch first', at < 0) + askBtn('new', '🔀 New round, shuffled', 'Start over in random order') +
+      askBtn('mistakes', '❌ Mistakes only', miss ? qs(miss) : 'No mistakes here', false, !miss);
+    if (done || S.mode) h += askBtn('unfinished', '⏳ Unfinished only', left ? qs(left) : 'All answered', false, !left);
+    if (due) h += askBtn('dues', '📆 Due for review', qs(due));
+    if (at < 0) h += askBtn('review', '👀 Review answers', 'Look back at this round');
+    if (S.mode) h += askBtn('all', '📚 All questions', 'Leave ' + MODE_NAME[S.mode].toLowerCase());
+    h += '</div><p role="status">' + (!who ? 'Saved on this device only. Sign in to continue on your other devices.' : st === 'error' ? 'Could not reach your account. Your progress is safe on this device and will sync later.' : st === 'ready' ? 'Saved to your account. A new round keeps your past scores.' : 'Checking your other devices…') + '</p></div>';
+    el.innerHTML = h;
+  }
+  function askPick(go) {
+    if (go === 'new' || go === 'order') { asking = false; newRound(go === 'new'); return; }
+    if (MODE_NAME[go]) { startMode(go); return; }
+    if (go === 'all') { asking = false; exitMode(); return; }
+    if (go === 'review') idx = 0; else { var at = nextOpen(); if (at >= 0) idx = at; }
+    asking = false; shownAt = Date.now(); soft();
+    $('#sxCard').scrollIntoView({ block: 'start' });
+  }
+  function askAgain() { asking = true; if (S.tab === 'stats' || S.tab === 'trend') S.tab = 'year'; all(); $('#sxCard').scrollIntoView({ block: 'nearest' }); }
 
   function pass(q, skip) {
     var f = S.f;
@@ -1201,7 +1410,7 @@
     if (skip !== 'ty' && f.ty.length && f.ty.indexOf(q.ty) < 0) return false;
     if (skip !== 'src' && f.src.length && f.src.indexOf(q.src) < 0) return false;
     if (skip !== 'sf' && f.sf.length && f.sf.indexOf(q.sf) < 0) return false;
-    if (skip !== 'more' && f.more.length) {
+    if (skip !== 'more' && f.more.length && !stay[q.id]) {
       var a = S.ans[q.id];
       for (var i = 0; i < f.more.length; i++) {
         var m = f.more[i];
@@ -1221,18 +1430,28 @@
   function seeded(n) { var x = Math.sin(n) * 10000; return x - Math.floor(x); }
   // Keep the selected topics in view, but resume in the topic just opened.
   // This moves the cursor without changing answers, history, or filters.
-  function nextUnansweredInTopic(items, start, answers, history, topic) {
+  function nextUnansweredInTopic(items, start, topic) {
     var firstInTopic = -1;
     for (var step = 0; step < items.length; step++) {
       var at = (start + step) % items.length, item = items[at];
       if (item.tp !== topic) continue;
       if (firstInTopic < 0) firstInTopic = at;
-      var id = item.id, prior = history[id];
-      if (!answers[id] && !(prior && prior.n)) return at;
+      if (!visibleRecorded(item)) return at;
     }
     return firstInTopic < 0 ? start : firstInTopic;
   }
+  /* Questions handled while a filter is on stay in view even when they stop
+     matching it (an "Unanswered" question that was just answered), so the
+     student can always step back. Changing a filter starts afresh: what is
+     already answered moves behind, most recent last, and the student lands on
+     the next unanswered question. The order then holds still until the next
+     change, so nothing moves mid-round. */
+  var stay = {}, viewKey = null, behind = null, freshView = false;
+  function reviewing() { return S.f.more.some(function (m) { return m === 'Wrong' || m === 'Missed 2+' || m === 'Starred'; }); }
   function computeView() {
+    var key = posKey(), here = view[idx];
+    freshView = key !== viewKey;
+    if (freshView) { viewKey = key; stay = {}; behind = null; }
     view = D.filter(function (q) { return pass(q); });
     if (S.shuffle) {
       view.forEach(function (q) { q.r = seeded(S.shuffle + q.o * 7.13); });
@@ -1242,9 +1461,24 @@
     } else if (S.tab === 'exam') {
       view.sort(function (a, b) { return EXO.indexOf(a.as) - EXO.indexOf(b.as) || a.o - b.o; });
     } else view.sort(function (a, b) { return a.o - b.o; });
-    var p = S.pos[posKey()];
-    var at = -1;
+    if (!behind) {
+      behind = {};
+      if (!reviewing()) view.forEach(function (q) { var x = visibleRecorded(q); if (x) behind[q.id] = Number(x.at) || 1; });
+    }
+    var back = view.filter(function (q) { return behind[q.id]; });
+    if (back.length) {
+      back.sort(function (a, b) { return behind[a.id] - behind[b.id]; });
+      view = back.concat(view.filter(function (q) { return !behind[q.id]; }));
+    }
+    var p = S.pos[key], at = -1, next = -1;
     for (var i = 0; i < view.length; i++) if (view[i].id === p) { at = i; break; }
+    if (freshView && !reviewing()) {
+      if (here && !visibleRecorded(here) && view.indexOf(here) >= 0) at = view.indexOf(here);
+      else if (at < 0 || visibleRecorded(view[at])) {
+        for (var j = 0; j < view.length; j++) if (!visibleRecorded(view[j])) { next = j; break; }
+        if (next >= 0) at = next;
+      }
+    }
     idx = Math.min(Math.max(0, at), Math.max(0, view.length - 1));
   }
   function posKey() { return S.tab + JSON.stringify(S.f) + '|' + S.qx + '|' + S.shuffle + '|' + (S.mode || ''); }
@@ -1532,23 +1766,24 @@
   /* Mistakes and Dues reopen their questions so they can be answered again;
      Unfinished keeps the answers already given in this round. */
   function startMode(m) {
-    if (S.mode === m) { exitMode(); return; }
     if(m==='unfinished'&&owner()&&histStatus[syncKey(SUBJ)]!=='ready'){seedHistory(SUBJ,true);flashSub('Waiting for complete saved history before identifying unfinished questions.');return;}
     var ids = modeIds(m);
     if(!ids&&owner()&&histStatus[syncKey(SUBJ)]!=='ready'){seedHistory(SUBJ,true);flashSub('Saved history not synced yet. Retry after sync.');return;}
-    if (!ids) { flashSub(m === 'mistakes' ? 'No mistakes in this view yet.' : m === 'unfinished' ? 'Everything in this view is answered. Press New round to go again.' : 'Nothing is due for review right now.'); return; }
+    if (!ids) { flashSub(m === 'mistakes' ? 'No mistakes in this view yet.' : m === 'unfinished' ? 'Everything in this view is answered. Start a new round to go again.' : 'Nothing is due for review right now.'); return; }
     closeRound();
-    if (m !== 'unfinished') Object.keys(ids).forEach(function (id) { reopenQuestion(id); });
-    S.mode = m; S.modeIds = ids; idx = 0; all();
+    var now = Date.now();
+    if (m !== 'unfinished') Object.keys(ids).forEach(function (id) { reopenQuestion(id, now); });
+    S.mode = m; S.modeIds = ids; delete S.pos[posKey()]; view = []; viewKey = null; asking = false; touch(); shownAt = Date.now(); all();
     $('#sxCard').scrollIntoView({ block: 'start' });
   }
-  function exitMode() { S.mode = ''; S.modeIds = null; all(); }
-  function newRound() {
+  function exitMode() { S.mode = ''; S.modeIds = null; touch(); all(); }
+  function newRound(shuffled) {
     closeRound();
     S.mode = ''; S.modeIds = null; computeView();
     sxmDiscardInView();
-    view.forEach(function (q) { reopenQuestion(q.id); });
-    S.shuffle = (Date.now() % 100000) + 1; idx = 0; all();
+    var now = Date.now();
+    view.forEach(function (q) { reopenQuestion(q.id, now); });
+    S.shuffle = shuffled ? (now % 100000) + 1 : 0; delete S.pos[posKey()]; view = []; viewKey = null; touch(); shownAt = now; all();
     $('#sxCard').scrollIntoView({ block: 'start' });
   }
   function flashSub(msg) {
@@ -1784,7 +2019,7 @@
       html+='<p role="status">'+(pending.open.length-Object.keys(pending.accepted).length)+' cases remaining to select</p><button type="button" class="sxNb" data-sxm-check="1"'+(pending.complete?'':' disabled')+'>Check answers</button>';
       if(g.done) html+=' <button type="button" class="sxBtn" data-sxm-solo="1">Answer individually</button><p>Saved answers stay locked. Use each option at most once across the remaining picks only.</p>';
     }
-    html+='<div class="sxNav"><button class="sxNb" id="sxPrev"'+(g.p[0]===0?' disabled':'')+'>← Prev</button><span class="sxCtr">'+(g.p[0]+1)+'–'+(g.p[3]+1)+' of '+view.length+'</span><button class="sxNb" id="sxNext"'+(g.p[3]===view.length-1?' disabled':'')+'>Next →</button></div></section>';
+    html+='<div class="sxNav"><button class="sxNb" id="sxPrev"'+(g.p[0]===0?' disabled':'')+'>← Prev</button><span class="sxCtr">'+(g.p[0]+1)+'–'+(g.p[3]+1)+' of '+view.length+'</span><button class="sxNb" id="sxNext"'+'>'+(g.p[3]===view.length-1?'Finish ✓':'Next →')+'</button></div></section>';
     el.innerHTML=html;
   }
   function sxmDiscardInView() {
@@ -2098,6 +2333,7 @@ function comparisonBoxes(parts, neutralFace) {
     if (S.tab === 'trend') { $('#sxCard').innerHTML = renderTrends(); return; }
     var el = $('#sxCard');
     if (!view.length) { el.innerHTML = '<div class="sxEmpty">No questions match these filters. Tap “All” in a row to widen them.</div>'; return; }
+    if (asking) { renderAsk(el); return; }
     var q = view[idx], r = q.raw, x = S.ans[q.id], h = S.hint[q.id] || 0;
     S.pos[posKey()] = q.id;
     if(sxModifiedErgotamine(q)){sxRenderModifiedErgotamine(el);return;}
@@ -2205,7 +2441,7 @@ function comparisonBoxes(parts, neutralFace) {
         html += '<section class="sxXp rBlocks" aria-label="' + ratioLabel + '">' + (worked || tf ? '<div class="s-h"><strong>' + ratioLabel + '</strong></div>' : '') + sxOptInEquationLines(ratioDisplay, q, x, function(value){return sxWorkedRationale(value, worked);}) + (showRImgs ? '<div class="sxFig">' + rImgs.map(function (f) { return img(f, 'Rationale figure'); }).join('') + '</div>' : '') + diag + '</section>';
       }
     }
-    html += '<div class="sxNav"><button class="sxNb" id="sxPrev" ' + (idx ? '' : 'disabled') + '>← Prev</button><span class="sxCtr">' + (idx + 1) + ' of ' + view.length + '</span><button class="sxNb" id="sxNext" ' + (idx < view.length - 1 ? '' : 'disabled') + '>Next →</button></div>';
+    html += '<div class="sxNav"><button class="sxNb" id="sxPrev" ' + (idx ? '' : 'disabled') + '>← Prev</button><span class="sxCtr">' + (idx + 1) + ' of ' + view.length + '</span><button class="sxNb" id="sxNext" >' + (idx < view.length - 1 ? 'Next →' : 'Finish ✓') + '</button></div>';
     if(mg&&mg.solo) html='<p class="sxNote"><button type="button" class="sxBtn" data-sxm-grouped="1">Return to grouped matching</button></p>'+html;
     if(mg&&mg.reason) html='<p class="sxNote">'+esc(mg.reason)+'</p>'+html;
     el.innerHTML = html;
@@ -2220,9 +2456,12 @@ function comparisonBoxes(parts, neutralFace) {
     computeView();
     if (typeof resumeTopic === 'string' && resumeTopic && !S.mode && S.tab !== 'stats' && S.tab !== 'trend' &&
         S.f.more.indexOf('Wrong') < 0 && S.f.more.indexOf('Missed 2+') < 0) {
-      idx = nextUnansweredInTopic(view, idx, S.ans, S.h, resumeTopic);
+      idx = nextUnansweredInTopic(view, idx, resumeTopic);
       if (view[idx] && view[idx].id !== previousId) shownAt = Date.now();
+      if (asking && view[idx]) S.pos[posKey()] = view[idx].id;
     }
+    /* A filter whose questions are all answered asks what to do next. */
+    if (freshView && view.length && S.tab !== 'stats' && S.tab !== 'trend' && !reviewing() && nextOpen() < 0) asking = true;
     renderFilters(); renderCard(); renderGrid(); scoreView(); save();
   }
   function soft() { gridPage = -1; renderCard(); renderGrid(); scoreView(); save(); }
@@ -2235,11 +2474,12 @@ function comparisonBoxes(parts, neutralFace) {
     if (!h.n) h.f = ok ? 1 : 0;
     h.n++; if (!ok) h.w++; h.l = ok ? 1 : 0;
     h.at = Date.now();
-    delete S.reopened[q.id];
+    delete S.reopened[q.id]; stay[q.id] = 1;
     if(S.ans[q.id]){S.ans[q.id].at=h.at;h.p=String(S.ans[q.id].p==null?'':S.ans[q.id].p);}
+    touch();
   }
   function answer(l) {
-    var q = view[idx]; if (!q || sxModifiedErgotamine(q) || S.ans[q.id] || q.open || q.letters.indexOf(l) < 0) return;
+    var q = view[idx]; if (asking || !q || sxModifiedErgotamine(q) || S.ans[q.id] || q.open || q.letters.indexOf(l) < 0) return;
     var ok = l === q.key;
     S.ans[q.id] = { p: l, ok: ok }; record(q, ok); queueAttempt(q, l, ok, shownAt); soft();
   }
@@ -2250,8 +2490,8 @@ function comparisonBoxes(parts, neutralFace) {
     var ok = !show && checkTyped(q, v);
     S.ans[q.id] = { p: v, ok: ok }; record(q, ok); queueAttempt(q, v, ok, shownAt); soft();
   }
-  function go(d) { var g=sxmActive(), n=g&&g.rows ? (d<0?g.p[0]-1:g.p[3]+1) : idx+d; if (n < 0 || n >= view.length) return; idx = n; shownAt = Date.now(); soft(); $('#sxCard').scrollIntoView({ block: 'nearest' }); }
-  function hint() { var q = view[idx]; if (!q || S.ans[q.id] || sxIdentification(q)) return; S.hint[q.id] = Math.min(2, (S.hint[q.id] || 0) + 1); soft(); }
+  function go(d) { if (asking) return; var g=sxmActive(), n=g&&g.rows ? (d<0?g.p[0]-1:g.p[3]+1) : idx+d; if (n >= view.length && view.length) { closeRound(); S.pos[posKey()] = view[idx].id; askAgain(); return; } if (n < 0 || n >= view.length) return; idx = n; shownAt = Date.now(); soft(); touch(); $('#sxCard').scrollIntoView({ block: 'nearest' }); }
+  function hint() { var q = view[idx]; if (asking || !q || S.ans[q.id] || sxIdentification(q)) return; S.hint[q.id] = Math.min(2, (S.hint[q.id] || 0) + 1); soft(); }
 
   /* ---------- page shell ---------- */
   var PREPPED = {};
@@ -2302,18 +2542,15 @@ function comparisonBoxes(parts, neutralFace) {
     sec.innerHTML =
       '<div class="sxHead"><div class="sxHL"><div class="sxTitle" role="heading" aria-level="2">Samplex Hub · ' + esc(subjectName()) + '</div><p id="sxSub">Loading…</p><button class="sxBtn" id="sxSync" aria-live="polite">Waiting for response sync…</button>' + subjectSwitcher() + '</div><div class="sxBand">' + esc(SUBJ) + '</div></div>' +
       '<div class="sxBar"><div class="sxPill" id="sxScore">0 / 0 correct</div><div class="sxBtns">' +
-      '<button class="sxBtn" id="sxNewRound" title="Clear the answers in this view and start a fresh shuffled round">🆕 New round</button>' +
-      '<button class="sxBtn" id="sxMistakes" title="Only questions whose latest attempt was wrong, here or in a lesson samplex">❌ Mistakes only</button>' +
-      '<button class="sxBtn" id="sxUnfinished" title="Only questions in this view you have not answered in this round">⏳ Unfinished only</button>' +
-      '<button class="sxBtn" id="sxDues" title="Questions due for spaced review">📆 Dues</button>' +
-      '<button class="sxBtn" id="sxShuffle">🔀 Shuffle</button><button class="sxBtn" id="sxReset">Reset answers in view</button><button class="sxBtn" id="sxToLessons">Lessons ↓</button></div></div>' +
+      '<button class="sxBtn" id="sxRounds" title="Continue, new round, mistakes only and more">🔁 Change round</button>' +
+      '<button class="sxBtn" id="sxShuffle">🔀 Shuffle</button><button class="sxBtn" id="sxToLessons">Lessons ↓</button></div></div>' +
       '<div class="sxTabs" role="tablist"><button class="sxTab" role="tab" data-tab="year">📅 By batch</button><button class="sxTab" role="tab" data-tab="type">🧩 By question type</button><button class="sxTab" role="tab" data-tab="exam">📝 By assessment</button><button class="sxTab" role="tab" data-tab="case">🩺 Case analysis</button><button class="sxTab" role="tab" data-tab="trend">📈 Exam trends</button><button class="sxTab" role="tab" data-tab="stats">📊 Progress</button></div>' +
       '<div class="sxFiltBar"><button class="sxBtn sxFiltT" id="sxFiltToggle" aria-controls="sxFilters" aria-expanded="true">Filters<b id="sxFiltN"></b></button></div>' +
       '<div class="sxFilters" id="sxFilters"><div class="sxLoad" id="sxLoad" style="margin:0">Loading questions…</div></div>' +
       '<section class="sxCard" id="sxCard" aria-live="polite"></section>' +
       '<section class="sxGridBox"><div class="sxGh"><span>Jump to a question</span><span id="sxGstat"></span></div><div class="sxGrid" id="sxGrid"></div><div class="sxGpage" id="sxGpage"></div></section>' +
       '<section class="sxLegend"><div class="sxKeys"><b style="color:var(--ink)">Shortcuts:</b> <kbd>A</kbd>–<kbd>E</kbd> answer · <kbd>←</kbd> <kbd>→</kbd> previous / next · <kbd>H</kbd> hint · <kbd>S</kbd> star · True/False: <kbd>A</kbd> = True, <kbd>B</kbd> = False</div>' +
-      '<div>Signed-in responses sync with your account. Stars and round controls stay on this browser.</div></section>';
+      '<div>When you are signed in, answers, stars and your current round sync across your devices.</div></section>';
     return sec;
   }
   /* The hub lives permanently at the top of the subject page, above the lessons. */
@@ -2383,7 +2620,8 @@ function comparisonBoxes(parts, neutralFace) {
       });
       /* Pull this subject's answers out of the shared log, so what the student
          did from the lesson samplex buttons is already here. */
-      hydrateHistory(); seedHistory(subj);
+      behind = null; hydrateHistory(); seedHistory(subj);
+      if (owner()) { roundApply(roundSlot(subj, owner())); roundPull(false); }
       var yrs = YRO.filter(function (y) { return yearRank(y) > 0; });
       $('#sxSub').textContent = D.length ? (D.length.toLocaleString() + ' questions · ' + TPO.length + ' lessons · ' + EXO.length + ' assessments' + (yrs.length ? ' · Batches ' + yearRank(yrs[yrs.length - 1]) + '–' + yearRank(yrs[0]) : '') + (partial ? ' · still downloading, more questions will appear' : '')) : 'No questions loaded yet.';
       if (!D.length) {
@@ -2400,11 +2638,12 @@ function comparisonBoxes(parts, neutralFace) {
   function switchSubject(code) {
     code = String(code || '').trim();
     if (!code || !mounted || code === SUBJ) return;
-    if (year3Subject(SUBJ)) { if (year3Subject(code) && window.bmsomOpenYear3Subject) window.bmsomOpenYear3Subject(code); return; }
-    if (year3Subject(code)) return;
+    if (mounted.home) { if (!!year3Subject(SUBJ) !== !!year3Subject(code)) return; }
+    else if (year3Subject(SUBJ)) { if (year3Subject(code) && window.bmsomOpenYear3Subject) window.bmsomOpenYear3Subject(code); return; }
+    else if (year3Subject(code)) return;
     pinned = code;
     pinnedPage = String(window.currentTopicSubject || '').trim();
-    if (mounted && mounted.home) { try { localStorage.setItem('bmsom-samplex-hub-home', code); } catch (e) {} }
+    if (mounted && mounted.home) { try { localStorage.setItem(homeKey(!!year3Subject(code)), code); } catch (e) {} }
     persistActive();
     SUBJ = code;
     mounted.subj = code;
@@ -2469,6 +2708,26 @@ function comparisonBoxes(parts, neutralFace) {
   /* Home page: the full hub, above the Year 2 subjects, with a subject
      switcher so every Year 2 subject is reachable without leaving home. */
   var homeMounted = null;
+  /* Year 2 and Year 3 each have their own hub on the home page. One is open at
+     a time; the other shows as a bar in its own section. */
+  function homeKey(y3) { return y3 ? 'bmsom-year3-samplex-last' : 'bmsom-samplex-hub-home'; }
+  function homeIsY3() { try { return localStorage.getItem('bmsom-samplex-hub-year') === '3'; } catch (e) { return homeIsY3.mem === '3'; } }
+  function setHomeYear(y) {
+    homeIsY3.mem = y; try { localStorage.setItem('bmsom-samplex-hub-year', y); } catch (e) {}
+    if (mounted && mounted.home) closeHub(true);
+    syncHome();
+    if (mounted && mounted.home) mounted.sec.scrollIntoView({ block: 'start' });
+  }
+  window.bmsomOpenHomeSamplex = setHomeYear;
+  function syncYearBars(grid, y3) {
+    var tools = document.querySelector('#year3 .year3Tools'), bar = document.querySelector('.sxYearBar'), want = y3 ? '2' : '3';
+    if (bar && (bar.dataset.year !== want || !bar.isConnected)) { bar.remove(); bar = null; }
+    if (bar || !tools) return;
+    bar = document.createElement('button'); bar.type = 'button'; bar.className = 'sxYearBar'; bar.dataset.year = want;
+    bar.innerHTML = '<span>Year ' + want + ' Samplex Hub<small>Past exam questions for every Year ' + want + ' subject</small></span><i>Open ↓</i>';
+    bar.onclick = function () { setHomeYear(want); };
+    if (y3) grid.parentElement.insertBefore(bar, grid); else tools.after(bar);
+  }
   function syncHome() {
     var grid = document.getElementById('homeSubjectGrid');
     if (!grid || !grid.offsetParent) {
@@ -2477,20 +2736,23 @@ function comparisonBoxes(parts, neutralFace) {
     }
     var legacy = grid.parentElement.querySelector('.sxHome');
     if (legacy) legacy.remove();
+    var y3 = homeIsY3(), slot = document.querySelector('#year3 .year3Tools');
+    syncYearBars(grid, y3);
     if (homeMounted && homeMounted.sec.isConnected) return;
+    if (y3 && !slot) return;           /* the Year 3 section is still being built */
     if (mounted) return;               /* a subject page owns the hub instead */
-    var list = subjectList(false);
+    var list = subjectList(y3);
     if (!list.length) return;
     var want = '';
-    try { want = localStorage.getItem('bmsom-samplex-hub-home') || ''; } catch (e) {}
+    try { want = localStorage.getItem(homeKey(y3)) || ''; } catch (e) {}
     if (!list.filter(function (x) { return x.code === want; }).length) {
-      want = (list.filter(function (x) { return x.code === 'PHARMA'; })[0] || list[0]).code;
+      want = (list.filter(function (x) { return x.code === (y3 ? 'MED_NUTRITION' : 'PHARMA'); })[0] || list[0]).code;
     }
     SUBJ = want;
     loadState();
     var sec = shell();
     sec.classList.add('sxHubHome');
-    grid.parentElement.insertBefore(sec, grid);
+    if (y3) slot.after(sec); else grid.parentElement.insertBefore(sec, grid);
     mounted = { subj: SUBJ, sec: sec, home: true };
     homeMounted = mounted;
     fillHub(SUBJ);
@@ -2500,11 +2762,12 @@ function comparisonBoxes(parts, neutralFace) {
     if (!mounted) return;
     var t = e.target.closest && e.target.closest('#sxHub button');
     if (!t) return;
-    if (t.classList.contains('sxTab')) { S.tab = t.dataset.tab; all(); return; }
+    if (t.dataset.ask) { askPick(t.dataset.ask); return; }
+    if (t.classList.contains('sxTab')) { S.tab = t.dataset.tab; touch(); all(); return; }
     if (t.dataset.more) { chipOpen[t.dataset.more] = !chipOpen[t.dataset.more]; renderFilters(); return; }
     if (t.dataset.gp) { gridPage = Math.max(0, (gridPage < 0 ? Math.floor(idx / GRID_PAGE) : gridPage) + (+t.dataset.gp)); renderGrid(); return; }
     if (t.dataset.rep) {
-      var want = t.dataset.rep;
+      var want = t.dataset.rep; asking = false;
       S.tab = 'year'; computeView();
       var at = -1;
       for (var ri = 0; ri < view.length; ri++) { if (view[ri].id === want) { at = ri; break; } }
@@ -2519,14 +2782,15 @@ function comparisonBoxes(parts, neutralFace) {
       var k = t.dataset.k, v = t.dataset.v;
       var enterTopic = k === 'tp' && !!v && S.f.tp.indexOf(v) < 0;
       if (!v) S.f[k] = []; else { var a = S.f[k], i = a.indexOf(v); if (i < 0) a.push(v); else a.splice(i, 1); }
+      touch();
       all(enterTopic ? v : null); return;
     }
     if(t.dataset.sxmCheck){sxmCheck();return;}
     if(t.dataset.sxmSolo){var mix=sxmActive();if(mix&&mix.rows&&mix.done&&mix.done<mix.rows.length){sxmSolo.set(S.ans,mix.m.start);var first=mix.rows.findIndex(function(v){return !S.ans[v.id];});if(first>=0){idx=mix.p[first];shownAt=Date.now();} renderCard();var target=$('#sxCard .sxOpt');if(target)target.focus();}return;}
     if(t.dataset.sxmGrouped){sxmSolo.delete(S.ans);renderCard();var groupTitle=$('#sxmTitle');if(groupTitle)groupTitle.focus();return;}
-    if(t.dataset.sxmStar!=null){var g=sxmActive(),q=g&&g.rows&&g.rows[+t.dataset.sxmStar];if(q){if(S.star[q.id])delete S.star[q.id];else S.star[q.id]=1;var sel='[data-sxm-star="'+(+t.dataset.sxmStar)+'"]';soft();var b=$(sel);if(b)b.focus();}return;}
+    if(t.dataset.sxmStar!=null){var g=sxmActive(),q=g&&g.rows&&g.rows[+t.dataset.sxmStar];if(q){toggleStar(q);var sel='[data-sxm-star="'+(+t.dataset.sxmStar)+'"]';soft();var b=$(sel);if(b)b.focus();}return;}
     if (t.classList.contains('sxOpt')) { answer(t.dataset.l); return; }
-    if (t.classList.contains('sxSq')) { idx = +t.dataset.i; shownAt=Date.now();soft();var g=sxmActive(),a=g&&g.rows&&$('#sxmItem'+(g.m.start+g.p.indexOf(idx)));if(a){a.focus({preventScroll:true});a.scrollIntoView({block:'nearest'});}else $('#sxCard').scrollIntoView({block:'nearest',behavior:'smooth'});return; }
+    if (t.classList.contains('sxSq')) { idx = +t.dataset.i; asking=false; shownAt=Date.now();soft();touch();var g=sxmActive(),a=g&&g.rows&&$('#sxmItem'+(g.m.start+g.p.indexOf(idx)));if(a){a.focus({preventScroll:true});a.scrollIntoView({block:'nearest'});}else $('#sxCard').scrollIntoView({block:'nearest',behavior:'smooth'});return; }
     switch (t.id) {
       case 'sxSync': refreshHistory(true); break;
       case 'sxPrev': go(-1); break;
@@ -2538,25 +2802,21 @@ function comparisonBoxes(parts, neutralFace) {
       case 'sxIdGradeCorrect': sxIDGrade(true); break;
       case 'sxIdGradeWrong': sxIDGrade(false); break;
       case 'sxCountOk': var q = view[idx]; if (q && S.ans[q.id]) { S.ans[q.id].ok = true; soft(); } break;
-      case 'sxStarBtn': var qs = view[idx]; if (qs) { if (S.star[qs.id]) delete S.star[qs.id]; else S.star[qs.id] = 1; soft(); } break;
-      case 'sxShuffle': S.shuffle = S.shuffle ? 0 : (Date.now() % 100000) + 1; all(); break;
-      case 'sxNewRound': newRound(); break;
-      case 'sxMistakes': startMode('mistakes'); break;
-      case 'sxUnfinished': startMode('unfinished'); break;
-      case 'sxDues': startMode('dues'); break;
+      case 'sxStarBtn': var qs = view[idx]; if (qs) { toggleStar(qs); soft(); } break;
+      case 'sxShuffle': S.shuffle = S.shuffle ? 0 : (Date.now() % 100000) + 1; touch(); all(); break;
+      case 'sxRounds': askAgain(); break;
       case 'sxExitMode': exitMode(); break;
       case '__none__': break;
       case 'sxDrill':
-        closeRound();
+        closeRound(); asking = false;
         S.tab = 'year';
         S.f = { as: [], yr: [], sh: [], tp: S.f.tp.slice(), ty: [], src: [], sf: [], more: ['Missed 2+'] };
         S.qx = '';
         view.forEach(function (q) { reopenQuestion(q.id); });
         D.forEach(function (q) { if (S.h[q.id] && S.h[q.id].w >= 2) { reopenQuestion(q.id); } });
-        idx = 0; all();
+        idx = 0; view = []; viewKey = null; touch(); all();
         $('#sxCard').scrollIntoView({ block: 'start' });
         break;
-      case 'sxReset': closeRound(); sxmDiscardInView(); view.forEach(function (q) { reopenQuestion(q.id); }); all(); break;
       case 'sxFiltToggle':
         try { localStorage.setItem(FILT_KEY, filtersOpen() ? '0' : '1'); } catch (e) {}
         applyFilterToggle();
@@ -2575,14 +2835,14 @@ function comparisonBoxes(parts, neutralFace) {
   var qxT = 0;
   document.addEventListener('input', function (e) {
     if (!mounted || !e.target) return;
-    if (e.target.id === 'sxQx') { clearTimeout(qxT); var v = e.target.value; qxT = setTimeout(function () { S.qx = v.trim(); all(); }, 250); }
+    if (e.target.id === 'sxQx') { clearTimeout(qxT); var v = e.target.value; qxT = setTimeout(function () { S.qx = v.trim(); touch(); all(); }, 250); }
   });
   document.addEventListener('change', function (e) {
     if (!mounted || !e.target) return;
     if(e.target.dataset&&e.target.dataset.sxmPick!=null&&e.target.closest('#sxHub')){var g=sxmActive(),i=+e.target.dataset.sxmPick,v=e.target.value,q=g&&g.rows&&g.rows[i];if(!q||S.ans[q.id])return;var picks=sxmPending(g);if(!v)delete g.draft[q.id];else if(g.ls.indexOf(v)>=0&&(!picks.used.has(v)||picks.accepted[q.id]===v))g.draft[q.id]=v;renderCard();var s=$('#sxmPick'+i);if(s)s.focus({preventScroll:true});return;}
-    if (e.target.id === 'sxEx') { S.f.as = e.target.value ? [e.target.value] : []; all(); }
+    if (e.target.id === 'sxEx') { S.f.as = e.target.value ? [e.target.value] : []; touch(); all(); }
     if (e.target.id === 'sxSubj') { switchSubject(e.target.value); }
-    if (e.target.id === 'sxSf') { S.f.sf = e.target.value ? [e.target.value] : []; all(); }
+    if (e.target.id === 'sxSf') { S.f.sf = e.target.value ? [e.target.value] : []; touch(); all(); }
   });
   document.addEventListener('pointerdown', function (e) {
     if (e.target && e.target.closest && e.target.closest('#sxHub')) window.__bmsomActiveHub = 'sxHub';
@@ -2605,7 +2865,7 @@ function comparisonBoxes(parts, neutralFace) {
     else if (e.key === 'ArrowLeft') { go(-1); e.preventDefault(); }
     else if (e.key === 'ArrowRight') { go(1); e.preventDefault(); }
     else if (k === 'H') hint();
-    else if (k === 'S') { var q = view[idx]; if (q) { if (S.star[q.id]) delete S.star[q.id]; else S.star[q.id] = 1; soft(); } }
+    else if (k === 'S') { var q = view[idx]; if (q && !asking) { toggleStar(q); soft(); } }
   });
 
   function start() {
