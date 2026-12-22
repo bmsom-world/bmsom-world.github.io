@@ -43,23 +43,24 @@
 
   function render(html, hash, checkForUpdate) {
     html = supportNestedNoteBullets(html);
-    var inject = '<script src="bridge.js?v=response-sync-48"><\/script>' +
+    var inject = '<script src="bridge.js?v=site-lock-49"><\/script>' +
       '<script src="/music.js" defer><\/script>' +
       '<script src="/microbiology-reviewer-link.js?v=samplex" defer><\/script>' +
-      '<script src="/samplex-hub.js?v=55" defer><\/script>' +
+      '<script src="/samplex-hub.js?v=56" defer><\/script>' +
       '<script src="/year3-hub.js?v=9" defer><\/script>' +
       '<script src="/bmsom-study-tips.js?v=1" defer><\/script>' +
-      '<script src="/usmle-hub.js?v=32" defer><\/script>' +
+      '<script src="/usmle-hub.js?v=33" defer><\/script>' +
       '<script src="/practice-bank.js?v=2" defer><\/script>' +
       '<script src="/notes-reader.js?v=3" defer><\/script>' +
       '<script src="/speed.js?v=1" defer><\/script>' +
       '<script src="/ui-fixes.js?v=5" defer><\/script>' +
+      '<script src="/owner-lock.js?v=1" defer><\/script>' +
       '<style>#home .samplexTrends .samplexTrendHelp{display:none}</style>' +
       '<script>window.__BMSOM_PAGE_HASH=' + JSON.stringify(hash) + ';<\/script>';
     if (checkForUpdate) {
       inject += '<script>addEventListener("load",function(){setTimeout(function(){' +
         'window.__bmsomCheckForUpdate&&window.__bmsomCheckForUpdate();},5000);});<\/script>' +
-        '<script src="loader.js?v=samplex-context-37" data-role="updater"><\/script>';
+        '<script src="loader.js?v=site-lock-38" data-role="updater"><\/script>';
     }
     var out = /<head[^>]*>/i.test(html)
       ? html.replace(/<head[^>]*>/i, function (m) { return m + inject; })

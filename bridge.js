@@ -118,14 +118,16 @@
     });
     return gate.pending;
   }
+  // The owner can turn the site password on or off, so ask the server first and
+  // show the password screen only when the server says it is needed.
   function callServer(fn, args) {
-    return unlockPrompt().then(function (token) {
-      return rawRequest(fn, args, token).catch(function (err) {
-        if (!err || err.message !== 'BMSOM_ACCESS_REQUIRED') throw err;
-        // Session expired or was revoked. Re-authenticate without dropping an open quiz.
-        if (currentToken() === token) setToken('');
-        return unlockPrompt().then(function (freshToken) { return rawRequest(fn, args, freshToken); });
-      });
+    if (gate.pending) return gate.pending.then(function (token) { return rawRequest(fn, args, token); });
+    var token = currentToken();
+    return rawRequest(fn, args, token).catch(function (err) {
+      if (!err || err.message !== 'BMSOM_ACCESS_REQUIRED') throw err;
+      // No session, or it expired or was revoked. Re-authenticate without dropping an open quiz.
+      if (currentToken() === token) setToken('');
+      return unlockPrompt().then(function (freshToken) { return rawRequest(fn, args, freshToken); });
     });
   }
   window.__bmsomRequireAccess = unlockPrompt;

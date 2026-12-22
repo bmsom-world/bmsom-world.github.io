@@ -1130,7 +1130,6 @@
   function beaconAll() {
     if (!navigator.sendBeacon || !token()) return;
     var access='';try{access=sessionStorage.getItem('bmsom-site-access-token-v1')||'';}catch(_){}
-    if(!access)return;
     pendingSubjects().forEach(function (subj) {
       var batch = outbox(subj).slice(0, BATCH);
       if (!batch.length) return;
