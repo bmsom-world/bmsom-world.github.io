@@ -753,7 +753,7 @@
   /* SBR concepts are assigned question by question (read by hand, lesson by
      lesson) and published as samplex-concepts/<SUBJECT>.json. Lessons not
      done yet simply don't appear in SBR mode. */
-  var SB_FILE_VER = '7', SBF = {};
+  var SB_FILE_VER = '8', SBF = {};
   function sbLoad(subj, done) {
     var f = SBF[subj];
     if (f && f.data !== undefined) return done(f.data);
