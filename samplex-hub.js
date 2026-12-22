@@ -2021,11 +2021,11 @@
       var card='<div id="sxmItem'+n+'" tabindex="-1" class="sxBlock"><button type="button" class="sxBtn" data-sxm-star="'+i+'" aria-pressed="'+star+'" aria-label="Star question '+n+'">'+(star?'★':'☆')+'</button> ';
       if(x&&!graded) return card+'<p>'+n+'. '+stem+'</p><p class="sxMatchOutcome">Saved answer: '+esc(x.p)+' (locked)</p></div>';
       if(x){
-        var fullImgs=(r.rationaleImages||[]).filter(Boolean), ratioPlan=sxChoiceRatioPlan(r,g.ls);
+        var fullImgs=(r.rationaleImages||[]).filter(Boolean), ratioPlan=sxChoiceRatioPlan(r,g.ls,v.cut,v.key);
         var why=plain(ratioPlan.main)||fullImgs.length?'<div class="sxXp rBlocks">'+rationaleRich(ratioPlan.main||'')+fullImgs.map(function(f){return img(f,'Rationale figure');}).join('')+'</div>':'';
         g.ls.forEach(function(l){
-          var rt=ratioPlan.texts[l], tied=ratioPlan.labels[l], cut=v.cut&&v.cut[l];
-          if(plain(rt)||cut)why+='<div class="sxWhy rBlocks"><strong>'+(tied?'Choices '+esc(tied.join(', ')):l+'.')+'</strong> '+rationaleRich(rt||'')+(cut?'<div class="sxCut">'+img(cut,'Reference for choice '+l)+'</div>':'')+'</div>';
+          var rt=ratioPlan.texts[l], tied=ratioPlan.labels[l], cl=ratioPlan.cuts[l]||[];
+          if(plain(rt)||cl.length)why+='<div class="sxWhy rBlocks"><strong>'+(tied?'Choices '+esc(tied.join(', ')):l+'.')+'</strong> '+rationaleRich(rt||'')+cl.map(function(c){return '<div class="sxCut">'+img(c,'Reference for choice '+l)+'</div>';}).join('')+'</div>';
         });
         return card+'<p>'+n+'. '+stem+'</p><p class="sxMatchOutcome"><strong>'+(x.ok?'Correct':'Incorrect')+'</strong> · Your answer: '+esc(x.p)+'; correct answer: '+esc(v.key+'. '+g.m.bank[g.ls.indexOf(v.key)])+'</p>'+why+'</div>';
       }
@@ -2367,7 +2367,7 @@ function comparisonBoxes(parts, neutralFace) {
     }
     return retained.join('');
   }
-  function sxChoiceRatioPlan(r, letters) {
+  function sxChoiceRatioPlan(r, letters, cut, key) {
     var texts = Object.create(null), labels = Object.create(null), comparable = Object.create(null), groups = new Map();
     letters.forEach(function(l) {
       var original = r.choiceRationales && r.choiceRationales[l];
@@ -2386,7 +2386,53 @@ function comparisonBoxes(parts, neutralFace) {
       labels[ls[0]] = ls;
       ls.slice(1).forEach(function(l) { texts[l] = ''; });
     });
-    return {texts:texts, labels:labels, main:sxWithoutRepeatedMainChoiceBodies(r.rationale,comparable,letters)};
+    var cuts = Object.create(null);
+    letters.forEach(function(l) { cuts[l] = cut && cut[l] ? [cut[l]] : []; });
+    if (key) sxMergeSharedWrong(r, letters, cut, key, texts, labels, cuts);
+    return {texts:texts, labels:labels, cuts:cuts, main:sxWithoutRepeatedMainChoiceBodies(r.rationale,comparable,letters)};
+  }
+  /* Wrong choices whose explanations say the same thing (the same trans
+     snippet, or the same sentence about a different drug) are shown once,
+     USMLE style, under "Choices A, B", with one copy of the trans snippet.
+     The answer key is never merged. */
+  function sxRatioWords(t, choice) {
+    var drop = Object.create(null);
+    plain(choice || '').toLowerCase().split(/[^a-z0-9]+/).forEach(function(w) { if (w) drop[w] = 1; });
+    return String(t || '').replace(/<[^>]+>|[*_`]/g, ' ').toLowerCase().split(/[^a-z0-9]+/).filter(function(w) { return w && !drop[w]; });
+  }
+  function sxRatioAlike(a, b) {
+    if (a.length < 4 || b.length < 4) return false;
+    var A = Object.create(null), B = Object.create(null), both = 0, all = 0, w;
+    a.forEach(function(x) { A[x] = 1; }); b.forEach(function(x) { B[x] = 1; });
+    for (w in A) { all++; if (B[w]) both++; }
+    for (w in B) if (!A[w]) all++;
+    return all > 0 && both / all >= 0.7;
+  }
+  function sxMergeSharedWrong(r, letters, cut, key, texts, labels, cuts) {
+    var heads = letters.filter(function(l) { return l !== key && (plain(texts[l]) || cuts[l].length) && !(labels[l] && labels[l].indexOf(key) >= 0); });
+    var member = Object.create(null);
+    letters.forEach(function(l) { if (labels[l]) labels[l].forEach(function(m) { member[m] = l; }); });
+    heads = heads.filter(function(l) { return !member[l] || member[l] === l; });
+    var ids = function(h) { return (labels[h] || [h]).map(function(m) { return cut && cut[m]; }).filter(Boolean); };
+    for (var i = 0; i < heads.length; i++) {
+      var h = heads[i]; if (!h) continue;
+      var textOnly = Object.create(null), group = (labels[h] || [h]).slice(), words = sxRatioWords(texts[h], r.choices[h]), joined = [texts[h]];
+      for (var j = i + 1; j < heads.length; j++) {
+        var o = heads[j]; if (!o) continue;
+        var sameCut = ids(h).some(function(x) { return ids(o).indexOf(x) >= 0; });
+        if (!sameCut && !sxRatioAlike(words, sxRatioWords(texts[o], r.choices[o]))) continue;
+        (labels[o] || [o]).forEach(function(m) { group.push(m); if (!sameCut) textOnly[m] = 1; });
+        if (plain(texts[o])) joined.push(texts[o]);
+        texts[o] = ''; delete labels[o]; heads[j] = null;
+      }
+      if (group.length < 2) continue;
+      group.sort(function(a, b) { return letters.indexOf(a) - letters.indexOf(b); });
+      labels[h] = group;
+      texts[h] = joined.filter(function(t) { return plain(t); }).map(function(t) { return String(t).trim(); }).join(' ');
+      var seen = Object.create(null), keep = [];
+      group.forEach(function(m) { (cut && cut[m] && !(textOnly[m] && keep.length) ? [cut[m]] : []).forEach(function(x) { if (!seen[x]) { seen[x] = 1; keep.push(x); } }); cuts[m] = []; });
+      cuts[h] = keep;
+    }
   }
   var sxModifiedErgotaminePick = '';
   function sxModifiedErgotamine(q) { return !!q && String(q.id)==='YL2DOC-PHARMA-B2029-C-E8AEE2B04B'; }
@@ -2462,7 +2508,7 @@ function comparisonBoxes(parts, neutralFace) {
         if (!tfRationalePlaceholder(sourceFalse)) mainRatio = sourceFalse;
       }
     }
-    var ratioPlan = x && !q.open && !worked && !tf ? sxChoiceRatioPlan(r,q.letters) : null;
+    var ratioPlan = x && !q.open && !worked && !tf ? sxChoiceRatioPlan(r,q.letters,q.cut,q.key) : null;
     var out = q.open ? '' : eliminated(q);
     var html = '<div class="sxTags"><span class="sxTag s-yr">' + esc(q.yr) + '</span>' + (TYN > 1 ? '<span class="sxTag s-ty">' + esc(q.ty) + '</span>' : '') + '<span class="sxTag">' + esc(q.tp) + '</span>' +
       (r.subtopic && r.subtopic !== q.tp ? '<span class="sxTag">' + esc(r.subtopic) + '</span>' : '') +
@@ -2492,9 +2538,10 @@ function comparisonBoxes(parts, neutralFace) {
             var clean = withoutRepeatedChoiceHeading(rt, l, r.choices[l]);
             rt = clean !== rt ? clean : withoutComparisonChoiceHeading(rt, l, r.choices[l], r);
           }
-          if (plain(rt) || q.cut[l]) {
+          var cutList = ratioPlan ? ratioPlan.cuts[l] || [] : (q.cut[l] ? [q.cut[l]] : []);
+          if (plain(rt) || cutList.length) {
             why = '<div class="sxWhy rBlocks">' + (tied ? '<div class="s-h"><strong>Choices '+esc(tied.join(', '))+'</strong></div>' : '') + (tf && plain(rt) ? '<div class="s-h"><strong>Additional explanation' + (simpleTF ? '' : ': ' + rich(r.choices[l])) + '</strong></div>' : '') + rationaleRich(rt || '') +
-              (q.cut[l] ? '<div class="sxCut">' + img(q.cut[l], 'Reference for choice ' + l) + '</div>' : '') + '</div>';
+              cutList.map(function (c) { return '<div class="sxCut">' + img(c, 'Reference for choice' + (tied ? 's ' + tied.join(', ') : ' ' + l)) + '</div>'; }).join('') + '</div>';
           }
         }
         return '<div class="sxBlock ' + bl + '">' +
