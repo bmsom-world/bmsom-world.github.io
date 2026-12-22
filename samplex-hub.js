@@ -197,6 +197,9 @@
     '#sxHub .sxRepD{margin:-2px 0 10px;font-size:12.5px;color:var(--mute)}#sxHub .sxRepD summary{cursor:pointer;font-weight:700;color:var(--gold,#c9a84a)}#sxHub .sxRepD ul{margin:6px 0 0;padding-left:18px}#sxHub .sxRepD li{margin:2px 0}#sxHub .sxRepD li.s-me{font-weight:700;color:var(--ink)}',
     '#sxHub .sxCl{border:1px solid var(--line);background:var(--p2);border-radius:6px;padding:10px 12px;margin:0 0 12px}#sxHub .sxClHead{display:flex;flex-wrap:wrap;gap:6px 12px;align-items:baseline;justify-content:space-between}#sxHub .sxClHead b{color:var(--gold,#c9a84a)}#sxHub .sxClHead .sxClT{font-weight:700;color:var(--ink);font-size:14px}#sxHub .sxClHead span{font-size:12px;color:var(--mute)}',
     '#sxHub .sxClDots{display:flex;flex-wrap:wrap;gap:5px;margin:8px 0}#sxHub .sxClDots .sxSq{width:34px;flex:0 0 34px}#sxHub .sxClNav{display:flex;flex-wrap:wrap;gap:6px;align-items:center}#sxHub .sxClNav select{flex:1 1 12rem;min-width:0;max-width:100%;padding:6px;border:1px solid var(--line);border-radius:5px;background:var(--p);color:var(--ink);font:inherit;font-size:12.5px}',
+    '#sxHub .sxQcHead{display:flex;flex-wrap:wrap;gap:8px;align-items:baseline;margin:6px 0 8px}#sxHub .sxQcK{font-size:11px;font-weight:800;letter-spacing:.06em;border:1px solid var(--line);border-radius:4px;padding:2px 6px;color:var(--mute)}#sxHub .sxQcP{font-size:16px;font-weight:700;color:var(--ink)}#sxHub .sxQcCond{margin:0 0 8px;color:var(--mute);font-size:13.5px}',
+    '#sxHub .sxQcBoxes{display:grid;grid-template-columns:1fr 1fr;gap:10px;margin:0 0 12px}#sxHub .sxQcBox{border:1px solid var(--line);border-radius:8px;padding:12px 14px;background:var(--p2);font-size:15px;color:var(--ink);display:flex;gap:10px;align-items:baseline;min-width:0;overflow-wrap:anywhere}#sxHub .sxQcN{flex:0 0 auto;display:inline-grid;place-items:center;width:24px;height:24px;border-radius:50%;background:var(--blue);color:#fff;font-weight:800;font-size:12px}',
+    '#sxHub .sxQcOpts{display:grid;grid-template-columns:repeat(auto-fit,minmax(9rem,1fr));gap:8px;margin:0 0 10px}@media(max-width:520px){#sxHub .sxQcBoxes{grid-template-columns:1fr}}',
     '#sxHub .sxReps{list-style:none;margin:8px 0 0;padding:0;display:grid;gap:6px}',
     '#sxHub .sxRep{width:100%;display:grid;grid-template-columns:38px 1fr 110px 150px;align-items:center;gap:10px;text-align:left;padding:8px 10px;border:1px solid var(--line);border-radius:5px;background:var(--p2);color:var(--ink);font:inherit;font-size:12.5px;cursor:pointer}',
     '#sxHub .sxRep:hover{border-color:var(--gold,#c9a84a)}',
@@ -861,6 +864,147 @@
         return '<option value="' + e[1] + '"' + (k === at ? ' selected' : '') + '>' + (k + 1) + '. ' + esc(e[0].label) + ' (' + e[0].tp + ')</option>';
       }).join('') + '</select>' +
       '<button type="button" class="sxBtn" data-clgo="' + (at < list.length - 1 ? list[at + 1][1] : '') + '"' + (at < list.length - 1 ? '' : ' disabled') + '>Next concept ▶</button></div></div>';
+  }
+
+  /* ---------- QC and VR items: their own simple layout ----------
+     Quantitative comparison (QC) and variation relationship (VR) items arrive
+     in a dozen wordings ("Shade A: 1>2…", "If an increase in item #1 is
+     followed by…"). Each choice is read into one relation, the stem into a
+     short prompt and two items, and the card shows the two items in their own
+     boxes with fixed buttons. On a new round the item changes: QC swaps (1)
+     and (2), VR asks about a decrease instead of an increase, so the right
+     button moves and the answer has to come from understanding. The stored
+     answer is always the original letter, so the key never changes. */
+  function qcPlain(s) { return String(s == null ? '' : s).replace(/<[^>]+>/g, ' ').replace(/\*\*|__/g, '').replace(/&gt;/g, '>').replace(/&lt;/g, '<').replace(/&amp;/g, '&').replace(/[＞]/g, '>').replace(/[＜]/g, '<').replace(/[＝]/g, '=').replace(/\s+/g, ' ').trim(); }
+  function qcRelation(choice) {
+    var t = qcPlain(choice).toLowerCase().replace(/^[a-e]\s*[:.)]\s+/, '').replace(/\bitems?\b|\bquantit(?:y|ies)\b|#|\bthe\b/g, ' ').replace(/^\s*if\s+/, '').replace(/\s+/g, ' ').trim();
+    if (/cannot be determined|can'?t be determined|undetermined|not be determined/.test(t)) return '?';
+    var one = '(?:1|i|first)', two = '(?:2|ii|second)';
+    var gt = '(?:>|is greater than|greater than|is more than|more than|is higher than|higher than|is larger than|larger than)';
+    var lt = '(?:<|is less than|less than|is lower than|lower than|is smaller than|smaller than)';
+    if (new RegExp('^' + one + '\\s*' + gt + '\\s*' + two + '$').test(t) || new RegExp('^' + two + '\\s*' + lt + '\\s*' + one + '$').test(t)) return '>';
+    if (new RegExp('^' + one + '\\s*' + lt + '\\s*' + two + '$').test(t) || new RegExp('^' + two + '\\s*' + gt + '\\s*' + one + '$').test(t)) return '<';
+    if (new RegExp('^' + one + '\\s*(?:=|is equal to|equal to|equals)\\s*' + two + '$').test(t) || new RegExp('^' + one + ' and ' + two + ' are (?:equal|the same)$').test(t) || /^(?:both )?equal$/.test(t)) return '=';
+    if (/^(?:increase\s*\/\s*)?direct(?: relationship)?$/.test(t)) return 'up';
+    if (/^(?:decrease\s*\/\s*)?(?:inverse|indirect)(?:\s*\/\s*indirect)?(?: relationship)?$/.test(t)) return 'down';
+    if (/^no (?:consistent )?(?:relationship|effect|change)(?:\s*\/\s*no (?:relationship|effect|change))?$/.test(t)) return 'none';
+    var vr = /^(?:increase in 1|1 increases?)\b(.*)$/.exec(t) || /^(no change in 2)$/.exec(t);
+    if (vr) {
+      var rest = vr[1];
+      if (/no (?:change|effect)|not change|unchanged|does not|no relationship/.test(rest)) return 'none';
+      if (/\b2\b|$/.test(rest) && /decreas|lower|reduc/.test(rest)) return 'down';
+      if (/increas|rais|higher/.test(rest)) return 'up';
+    }
+    if (/^direct(?: relationship)?$/.test(t) || /increase in 1 (?:is followed by an?|will|increases?) ?(?:increase|increases?)(?: in)? ?2?$/.test(t) || /^1 (?:increases|↑),? 2 (?:increases|↑)$/.test(t)) return 'up';
+    if (/^(?:inverse|indirect|inverse\/indirect)(?: relationship)?$/.test(t) || /increase in 1 (?:is followed by an?|will|increases?) ?(?:decrease|decreases?)(?: in)? ?2?$/.test(t) || /^1 (?:increases|↑),? 2 (?:decreases|↓)$/.test(t)) return 'down';
+    if (/^no (?:consistent )?(?:relationship|effect|change)$/.test(t) || /1 (?:has|will have) no (?:effect|change|relationship)/.test(t) || /increase in 1 (?:will have no change in|does not change|has no effect on) 2$/.test(t) || /^1 has no effect ?\/? ?relationship (?:to|on|with) 2$/.test(t)) return 'none';
+    return '';
+  }
+  var QC_LEAD = /^\s*(?:\d{1,3}\s*[.)]\s*)?(?:quantitative\s+(?:comparisons?|relationships?|analysis)|variation\s+relationships?|relationship|qc|vr)\b\s*(?:q\s*\d+\s*[.:]?)?\s*(?:[:—–-]\s*)?/i;
+  function qcStem(stem, kind) {
+    var s = qcPlain(stem);
+    s = s.replace(/^\s*\d{1,3}\s*(?:[-–]\s*\d{1,3})?\s*[.)]\s*/, '').replace(QC_LEAD, '');
+    /* answer-key legends: "(A = 1>2, B = 2>1, C = equal)", "Shade A: 1>2, …", "WRITE A if 1>2 …" */
+    s = s.replace(/\((?:[^()]*\b[a-d]\s*(?:=|:|if)\s*[^()]*){2,}\)\s*:?\s*/ig, ' ');
+    s = s.replace(/^(?:shade|write|choose|mark)\b[^]*?(?:cannot be determined|1\s*=\s*2|equal|no (?:effect|relationship|change))\s*[.,;:]?\s*/i, '');
+    s = s.replace(/\s*\ba\.\s*1\s*>\s*2\b.*$/i, '');
+    s = s.replace(/^\s*(?:in|for)\s+/i, function (m) { return m; }).replace(/^\s*\d{1,3}\s*[.)]\s+/, '').trim();
+    var m, item1, item2, prompt;
+    if (kind === 'vr' && (m = /^(.*?)\bif\s+(.+?)\s*\(\s*1\s*\)\s*(?:increases?|rises)?\b(.*)(?:what happens to|how does(?: the)?|happens to|\bon|\bin)\s+(.+?)\s*\(\s*2\s*\)/i.exec(s))) {
+      /* keep any condition between the two items ("…solely from increased Vd while clearance stays constant") */
+      var mid = m[3].replace(/^[\s,;]+|[\s,;]+$/g, '').replace(/\b(?:what|how)\s*$/i, '').replace(/[\s,;]+$/g, '');
+      prompt = [m[1].replace(/[\s,;]+$/, ''), mid].filter(Boolean).join('; '); item1 = m[2]; item2 = m[4];
+    }
+    else if (/\(\s*1\s*\)\s*(?:vs\.?|versus|and|or)\b/i.test(s) && (m = /^(.*?)\s*\(\s*1\s*\)\s*(?:vs\.?|versus|and|or)\s+(.+?)\s*\(\s*2\s*\)\s*(.*)$/i.exec(s))) {
+      var head = m[1], cut = -1, sepLen = 0;
+      [':', ' — ', ' – ', ' for ', ' to ', ' between ', ' at '].forEach(function (sep) { var at2 = head.toLowerCase().lastIndexOf(sep); if (at2 > cut) { cut = at2; sepLen = sep.length; } });
+      prompt = cut >= 0 ? head.slice(0, cut) : ''; item1 = cut >= 0 ? head.slice(cut + sepLen) : head; item2 = m[2].replace(/^with\s+/i, function (w) { return /\bwith\b/i.test(item1) ? '' : w; });
+    }
+    else if ((m = /^(.*?)\(\s*(?:1|i)\s*\)\s*(.+?)\s*(?:;|,)?\s*(?:vs\.?|versus|and)?\s*\(\s*(?:2|ii)\s*\)\s*(.+)$/i.exec(s))) { prompt = m[1]; item1 = m[2]; item2 = m[3]; }
+    else if ((m = /^(.*?)(?:^|[\s:])1\s*[.)]\s+(.+?)\s+2\s*[.)]\s+(.+)$/i.exec(s))) { prompt = m[1]; item1 = m[2]; item2 = m[3]; }
+    else if ((m = /^(.*?)\b([^:;]+?)\s*\(\s*1\s*\)\s*(?:vs\.?|versus|and|compared with)\s*([^:;]+?)\s*\(\s*2\s*\)\s*(.*)$/i.exec(s))) { prompt = m[1] + ' ' + m[4]; item1 = m[2]; item2 = m[3]; }
+    else return null;
+    if (kind === 'vr' && /^(?:increases?|decreases?)\b/i.test(String(item1).trim())) return null;
+    prompt = String(prompt || '')
+      .replace(/\b(?:write|shade|choose|mark)\b.*?(?:(?:item\s*)?1\s*=\s*(?:item\s*)?2|equal|cannot be determined)\s*[.,;:]?/ig, ' ')
+      .replace(/\b[a-d]\s*[:=.]\s*(?:if\s+)?(?:item\s*)?[12]\s*[<>=]\s*(?:item\s*)?[12]\b\s*[,;]?/ig, ' ')
+      .replace(/\b(?:[a-d]\s*[:=.]\s*)?(?:relationship\s+)?cannot be determined\b\s*[,;.]?/ig, ' ')
+      .replace(/\bselect the best matching answer\s*:?/ig, ' ')
+      .replace(/^\s*sec(?:tion)?\s+\w+\s+quiz\b\s*[:.]?/i, '')
+      .replace(/^\s*\d{1,3}\s*[.)]\s*/, '').replace(/\s+\d{1,3}\s*[.)]\s+/g, ' ')
+      .replace(/^\s*(?:quantitatively\s+)?compare\s+/i, '').replace(/\s*[:,]\s*compare\b.*$/i, '')
+      .replace(/\s+(?:for|of|in|between)\s*$/i, '').replace(/\s+/g, ' ');
+    item1 = String(item1).replace(/\s+(?:versus|vs\.?)\s+\w+\s*$/i, '');
+    var tidy = function (v) { return String(v || '').replace(/\s*[;.,:?]+\s*$/, '').replace(/^\s*[;.,:]+\s*/, '').trim(); };
+    item1 = tidy(item1); item2 = tidy(item2); prompt = tidy(prompt).replace(/\s*(?:compare|quantitatively compare)\s*$/i, '');
+    if (kind === 'vr') {
+      /* "(1) Plasma protein binding increases; effect on (2) Vd" → the two quantities */
+      item1 = item1.replace(/\s+(?:increases?|is increased|rises|goes up)\b.*$/i, '').replace(/;?\s*effect on$/i, '');
+      item2 = item2.replace(/^(?:effect on|on)\s+/i, '');
+      prompt = prompt.replace(/how does an? (?:increase|decrease|rise) in\s*$/i, '').replace(/^if\b.*$/i, '');
+    }
+    if (!item1 || !item2 || item1.length > 140 || item2.length > 140 || item1 === item2 || /\(\s*[12]\s*\)/.test(item1 + item2)) return null;
+    prompt = prompt.charAt(0).toUpperCase() + prompt.slice(1);
+    return { prompt: prompt, item1: item1, item2: item2 };
+  }
+  var QC_CACHE = typeof WeakMap === 'function' ? new WeakMap() : null;
+  function sxQC(q) {
+    if (!q || q.open || !q.raw || !q.letters || q.letters.length < 3 || q.letters.length > 4) return null;
+    if (QC_CACHE && QC_CACHE.has(q)) return QC_CACHE.get(q);
+    var r = q.raw, rel = {}, by = {}, ok = true;
+    q.letters.forEach(function (l) { var v = qcRelation(r.choices[l]); if (!v || by[v]) ok = false; rel[l] = v; by[v] = l; });
+    var kind = ok && by['>'] && by['<'] && by['='] && q.letters.length === (by['?'] ? 4 : 3) ? 'qc'
+      : ok && by.up && by.down && by.none && q.letters.length === 3 ? 'vr' : '';
+    var out = null;
+    if (kind && rel[q.key]) {
+      var st = qcStem(r.stem, kind);
+      if (st) out = { kind: kind, rel: rel, by: by, prompt: st.prompt, item1: st.item1, item2: st.item2 };
+    }
+    if (QC_CACHE) QC_CACHE.set(q, out);
+    return out;
+  }
+  /* Which way the item is asked this time: the first attempt as printed, then
+     every other round swapped (QC) or as a decrease (VR). */
+  function qcFlipped(q, x) { var h = S.h[q.id], n = (h && h.n || 0) - (x ? 1 : 0); return n > 0 && n % 2 === 1; }
+  var QC_SHOW = { '>': '(1) > (2)', '<': '(1) < (2)', '=': '(1) = (2)', '?': 'Can’t tell', up: '↑ Increases', down: '↓ Decreases', none: '→ No change' };
+  var QC_ORDER = { qc: ['>', '<', '=', '?'], vr: ['up', 'down', 'none'] };
+  function qcSwap(kind, rel, flip) { return !flip ? rel : kind === 'qc' ? ({ '>': '<', '<': '>' }[rel] || rel) : ({ up: 'down', down: 'up' }[rel] || rel); }
+  function qcButtonsList(q, spec, x) {
+    var flip = qcFlipped(q, x);
+    return QC_ORDER[spec.kind].filter(function (rel) { return spec.by[qcSwap(spec.kind, rel, flip)]; })
+      .map(function (rel) { return { shown: rel, letter: spec.by[qcSwap(spec.kind, rel, flip)] }; });
+  }
+  function qcItems(q, spec, x) { var f = spec.kind === 'qc' && qcFlipped(q, x); return f ? [spec.item2, spec.item1] : [spec.item1, spec.item2]; }
+  function qcHead(q, spec, x) {
+    var flip = qcFlipped(q, x), it = qcItems(q, spec, x);
+    var h = '<div class="sxQcHead"><span class="sxN">' + (idx + 1) + '.</span><span class="sxQcK">' + (spec.kind === 'qc' ? 'QC' : 'VR') + '</span>' +
+      '<span class="sxQcP">' + (spec.kind === 'qc' ? (spec.prompt ? rich(spec.prompt) : 'Compare') : 'If (1) ' + (flip ? 'decreases' : 'increases') + ', (2)…') + '</span></div>';
+    if (spec.kind === 'vr' && spec.prompt) h += '<p class="sxQcCond">' + rich(spec.prompt) + '</p>';
+    h += '<div class="sxQcBoxes"><div class="sxQcBox"><span class="sxQcN">1</span><span>' + rich(it[0]) + '</span></div>' +
+      '<div class="sxQcBox"><span class="sxQcN">2</span><span>' + rich(it[1]) + '</span></div></div>';
+    if (flip) h += '<p class="sxNote">' + (spec.kind === 'qc' ? '(1) and (2) are swapped this round.' : 'Asked as a decrease this round.') + '</p>';
+    return h;
+  }
+  function qcAnswerText(q, spec, x) {
+    var flip = qcFlipped(q, x), it = qcItems(q, spec, x), rel = qcSwap(spec.kind, spec.rel[q.key], flip);
+    if (spec.kind === 'qc') return rel === '?' ? 'The relationship can’t be determined' : rich(it[0]) + ' <b>' + rel + '</b> ' + rich(it[1]);
+    return 'If ' + rich(it[0]) + ' ' + (flip ? 'decreases' : 'increases') + ', ' + rich(it[1]) + ' <b>' + ({ up: 'increases', down: 'decreases', none: 'does not change' }[rel]) + '</b>';
+  }
+  function qcBody(q, spec, x) {
+    var r = q.raw, list = qcButtonsList(q, spec, x);
+    var h = '<div class="sxQcOpts">' + list.map(function (b, k) {
+      var cl = x ? (b.letter === q.key ? 's-ok' : b.letter === x.p ? 's-bad' : 's-dim') : '';
+      return '<button class="sxOpt ' + cl + '" data-l="' + b.letter + '"' + (x ? ' disabled' : '') + '><span class="s-L">' + String.fromCharCode(65 + k) + '</span><span>' + esc(QC_SHOW[b.shown]) + '</span></button>';
+    }).join('') + '</div>';
+    if (!x) return h;
+    h += '<div class="sxFb ' + (x.ok ? 's-ok' : 's-bad') + '"><div class="sxVd">' + (x.ok ? '✔ Correct' : '✘ Not quite.') + '</div><div class="sxAns">' + qcAnswerText(q, spec, x) + '</div></div>';
+    var why = function (l, label) {
+      var t = r.choiceRationales && r.choiceRationales[l];
+      return plain(t) ? '<div class="sxWhy rBlocks"><div class="s-h"><strong>' + label + '</strong></div>' + rationaleRich(t) + '</div>' : '';
+    };
+    h += why(q.key, 'Why');
+    if (!x.ok && x.p && x.p !== q.key) h += why(x.p, 'Your pick');
+    return h;
   }
 
   /* The file a question was transcribed from. Titles arrive as raw filenames,
@@ -2883,8 +3027,8 @@ function comparisonBoxes(parts, neutralFace) {
     if(sxModifiedErgotamine(q)){sxRenderModifiedErgotamine(el);return;}
     var mg=sxmActive();if(mg&&mg.rows){sxmRender(el,mg);return;}
     var gg=sxgActive();if(gg){sxgRender(el,gg);return;}
-    var caseBox=sxCaseContext(q), comparison=caseBox?null:sxComparisonActive(q);
-    var priorBox=caseBox||comparison||sxmKnown(q,true)?null:sxPriorParts(q,SUBJ);
+    var qcs=sxQC(q), caseBox=qcs?null:sxCaseContext(q), comparison=caseBox||qcs?null:sxComparisonActive(q);
+    var priorBox=caseBox||comparison||qcs||sxmKnown(q,true)?null:sxPriorParts(q,SUBJ);
     var idOpen=sxIdentification(q), idKey=idOpen?sxIdentificationKey(q):'', idRevealed=idOpen&&!x&&idKey&&sxIDRevealed(q);
     var tf = isGenuineTF(q), simpleTF = sxSimpleNativeTF(q), mainRatio = r.rationale, worked = sxWorkedFor(q, x);
     if (tf && x) {
@@ -2903,7 +3047,7 @@ function comparisonBoxes(parts, neutralFace) {
       (q.sf && q.sf !== 'Source not recorded' && q.sf.toLowerCase() !== String(q.ex || '').toLowerCase() ? '<span class="sxTag s-sf" title="Source file: ' + esc(String(q.raw.sourceTitle || q.sf)) + '">\uD83D\uDCC4 ' + esc(q.sf.length > 38 ? q.sf.slice(0, 36) + '…' : q.sf) + '</span>' : '') +
       (q.hy ? '<span class="sxTag s-hy">★ High-yield</span>' : '') +
       '<button class="sxStar ' + (S.star[q.id] ? 's-on' : '') + '" id="sxStarBtn" aria-pressed="' + !!S.star[q.id] + '">' + (S.star[q.id] ? '★ Starred' : '☆ Star') + '</button></div>' +
-      (comparison ? comparisonBoxes(comparison,questionFace)+'<div class="sxQ"><span class="sxN">'+(idx+1)+'.</span>'+(comparison.prompt?questionFace(comparison.prompt,x):'<span class="sxSrOnly">Compare the displayed items.</span>')+'</div>' : caseBox ? sxCaseHeader(caseBox)+'<div class="sxQ"><span class="sxN">' + (idx + 1) + '.</span>' + questionFace(caseBox.prompt,x) + '</div>' : priorBox ? sxPriorHeader(priorBox,!!x)+'<div class="sxQ"><span class="sxN">'+(idx+1)+'.</span>'+questionFace(priorBox.followup,x)+'</div>' : (function(){var m=sxmKnown(q,true), text=m?sxmCase(r.stem,m.directions,m.caseFoldDirections):r.stem, show=m&&text!==String(r.stem||"");return (show?sxmBox("Instructions",m.directions,x)+sxmBox("Shared case",m.sharedCaseText,x):"")+'<div class="sxQ"><span class="sxN">' + (idx + 1) + '.</span>' + questionFace(show?text:untangleOptions(sxSimpleTFStem(printedMatchingStem(r.stem),simpleTF),r.choices,q.letters), x) + '</div>';})()) +
+      (qcs ? qcHead(q, qcs, x) : comparison ? comparisonBoxes(comparison,questionFace)+'<div class="sxQ"><span class="sxN">'+(idx+1)+'.</span>'+(comparison.prompt?questionFace(comparison.prompt,x):'<span class="sxSrOnly">Compare the displayed items.</span>')+'</div>' : caseBox ? sxCaseHeader(caseBox)+'<div class="sxQ"><span class="sxN">' + (idx + 1) + '.</span>' + questionFace(caseBox.prompt,x) + '</div>' : priorBox ? sxPriorHeader(priorBox,!!x)+'<div class="sxQ"><span class="sxN">'+(idx+1)+'.</span>'+questionFace(priorBox.followup,x)+'</div>' : (function(){var m=sxmKnown(q,true), text=m?sxmCase(r.stem,m.directions,m.caseFoldDirections):r.stem, show=m&&text!==String(r.stem||"");return (show?sxmBox("Instructions",m.directions,x)+sxmBox("Shared case",m.sharedCaseText,x):"")+'<div class="sxQ"><span class="sxN">' + (idx + 1) + '.</span>' + questionFace(show?text:untangleOptions(sxSimpleTFStem(printedMatchingStem(r.stem),simpleTF),r.choices,q.letters), x) + '</div>';})()) +
       (q.fig.length ? '<div class="sxFig">' + q.fig.map(function (f) { return img(f, 'Question figure'); }).join('') + '</div>' : '');
     if (q.open) {
       if (!x && idOpen) {
@@ -2911,6 +3055,8 @@ function comparisonBoxes(parts, neutralFace) {
         else if (!idRevealed) html += '<button type="button" class="sxNb" id="sxIdReveal">Show answer</button>';
         else html += '<div class="sxIdRow"><div class="sxAns" aria-live="polite">Answer: '+esc(idKey)+'</div><button type="button" class="sxNb" id="sxIdGradeCorrect">Correct</button><button type="button" class="sxBtn" id="sxIdGradeWrong">Wrong</button></div>';
       } else if (!x) html += '<div class="sxIdRow"><input class="sxIdIn" id="sxIdIn" placeholder="Type your answer" autocomplete="off"><button class="sxNb" id="sxIdGo">Check</button><button class="sxBtn" id="sxIdShow">Show answer</button></div>';
+    } else if (qcs) {
+      html += qcBody(q, qcs, x);
     } else {
       /* Each choice carries its own rationale directly underneath once answered. */
       html += '<div class="sxOpts">' + q.letters.map(function (l) {
@@ -2947,18 +3093,18 @@ function comparisonBoxes(parts, neutralFace) {
         var a0 = accepted(q)[0] || '';
         html += '<div class="sxHint"><b>Hint 2 · Clue:</b> starts with “' + esc(a0.slice(0, Math.max(1, Math.ceil(a0.length / 4)))) + '…” (' + a0.split(/\s+/).length + ' word' + (a0.split(/\s+/).length > 1 ? 's' : '') + ')</div>';
       } else if (out) {
-        html += '<div class="sxHint"><b>Hint 2 · Eliminate ' + out + ':</b> ' + rich(plain(r.choiceRationales && r.choiceRationales[out]) ? r.choiceRationales[out] : 'this choice does not fit the stem.') + '</div>';
+        html += '<div class="sxHint"><b>Hint 2 · Eliminate ' + (qcs ? esc((qcButtonsList(q, qcs, x).filter(function (b) { return b.letter === out; })[0] || {}).shown ? QC_SHOW[qcButtonsList(q, qcs, x).filter(function (b) { return b.letter === out; })[0].shown] : out) : out) + ':</b> ' + rich(plain(r.choiceRationales && r.choiceRationales[out]) ? r.choiceRationales[out] : 'this choice does not fit the stem.') + '</div>';
       } else html += '<div class="sxHint"><b>Hint 2 · Clue:</b> check what the question is asking you to decide.</div>';
     }
     html += '</div>';
     if (x) {
       var selfGraded = idOpen && x.selfGrade === true;
-      var showFeedbackBox = !selfGraded && (x.ok || q.open);
+      var showFeedbackBox = !selfGraded && !qcs && (x.ok || q.open);
       if (selfGraded) {
         html += '<span class="sxSrOnly">Self-graded ' + (x.ok ? 'correct' : 'wrong') + '.</span>';
       } else if (showFeedbackBox) {
         html += '<div class="sxFb ' + (x.ok ? 's-ok' : 's-bad') + '"><div class="sxVd">' + (x.ok ? '✔ Correct' : '✘ Not quite.') + '</div>';
-      } else {
+      } else if (!qcs) {
         html += '<span class="sxSrOnly">Incorrect. You picked ' + esc(x.p) + '. Correct answer: ' + esc(q.key) + '. ' +
           esc(plain(r.choices[q.key] || r.correctAnswerText || '')) + '</span>';
       }
@@ -3417,7 +3563,9 @@ function comparisonBoxes(parts, neutralFace) {
     var cq = view[idx], mg=sxmActive();
     if(mg&&mg.rows&&(/^[A-J]$/.test(k)||k==='H'))return;
     if(!(mg&&mg.rows)&&sxgActive()&&(/^[A-J]$/.test(k)||k==='H'||k==='S'))return;
-    if (/^[A-J]$/.test(k) && cq && cq.letters.indexOf(k) >= 0) { answer(k); e.preventDefault(); }
+    var cqc = cq && !asking ? sxQC(cq) : null;
+    if (cqc && /^[A-J]$/.test(k)) { var cb = qcButtonsList(cq, cqc, S.ans[cq.id])[k.charCodeAt(0) - 65]; if (cb) { answer(cb.letter); e.preventDefault(); } }
+    else if (/^[A-J]$/.test(k) && cq && cq.letters.indexOf(k) >= 0) { answer(k); e.preventDefault(); }
     else if (e.key === 'ArrowLeft') { go(-1); e.preventDefault(); }
     else if (e.key === 'ArrowRight') { go(1); e.preventDefault(); }
     else if (k === 'H') hint();
