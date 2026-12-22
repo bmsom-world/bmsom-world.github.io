@@ -7008,6 +7008,1448 @@
 "bookChapter": "Ch. 27 Skeletal Muscle Relaxants"
 }
 ]
+},
+"Anticonvulsants": {
+"Choosing an antiseizure drug by seizure type": [
+{
+"id": "GEN-PHARMA-ACV-001",
+"subject": "PHARMA",
+"topic": "Anticonvulsants",
+"lectureLabel": "Anticonvulsants",
+"questionType": "MCQ",
+"stem": "Which drug is first-line for childhood absence seizures without tonic-clonic seizures?",
+"choices": {
+"A": "Ethosuximide",
+"B": "Carbamazepine",
+"C": "Phenytoin",
+"D": "Gabapentin"
+},
+"correctAnswer": "A",
+"correctAnswerText": "Ethosuximide",
+"rationale": "Ethosuximide blocks thalamic T-type calcium currents that drive the 3-Hz spike-wave pattern.",
+"choiceRationales": {
+"A": "Correct. Ethosuximide is first-line for pure absence.",
+"B": "Carbamazepine can worsen absence seizures.",
+"C": "Phenytoin is not effective for absence.",
+"D": "Gabapentin is not effective for absence."
+},
+"questionBankCategory": "GENERATED",
+"origin": "GENERATED",
+"generationSource": "Written by Claude, patterned on this concept's samplex questions",
+"bookTitle": "Katzung's Basic & Clinical Pharmacology",
+"bookEdition": "16e",
+"bookChapter": "Ch. 24 Antiseizure Drugs"
+},
+{
+"id": "GEN-PHARMA-ACV-002",
+"subject": "PHARMA",
+"topic": "Anticonvulsants",
+"lectureLabel": "Anticonvulsants",
+"questionType": "MCQ",
+"stem": "Which drug can worsen absence and myoclonic seizures and should be avoided in them?",
+"choices": {
+"A": "Carbamazepine",
+"B": "Valproate",
+"C": "Lamotrigine",
+"D": "Levetiracetam"
+},
+"correctAnswer": "A",
+"correctAnswerText": "Carbamazepine",
+"rationale": "Sodium channel blockers like carbamazepine and phenytoin can aggravate generalized absence and myoclonic seizures.",
+"choiceRationales": {
+"A": "Correct. Carbamazepine can worsen them.",
+"B": "Valproate treats both.",
+"C": "Lamotrigine treats absence (it may worsen myoclonus in some).",
+"D": "Levetiracetam treats myoclonic seizures."
+},
+"questionBankCategory": "GENERATED",
+"origin": "GENERATED",
+"generationSource": "Written by Claude, patterned on this concept's samplex questions",
+"bookTitle": "Katzung's Basic & Clinical Pharmacology",
+"bookEdition": "16e",
+"bookChapter": "Ch. 24 Antiseizure Drugs"
+}
+],
+"Status epilepticus: benzodiazepines first, then phenytoin, levetiracetam, phenobarbital": [
+{
+"id": "GEN-PHARMA-ACV-003",
+"subject": "PHARMA",
+"topic": "Anticonvulsants",
+"lectureLabel": "Anticonvulsants",
+"questionType": "MCQ",
+"stem": "What is the first drug for a generalized seizure lasting more than 5 minutes?",
+"choices": {
+"A": "IV lorazepam (or IM midazolam, rectal diazepam)",
+"B": "IV phenytoin",
+"C": "Oral carbamazepine",
+"D": "IV propofol"
+},
+"correctAnswer": "A",
+"correctAnswerText": "IV lorazepam (or IM midazolam, rectal diazepam)",
+"rationale": "Benzodiazepines stop most seizures quickly. A longer-acting drug such as fosphenytoin, levetiracetam or valproate follows.",
+"choiceRationales": {
+"A": "Correct. A benzodiazepine comes first.",
+"B": "Phenytoin is second-line.",
+"C": "Oral drugs are too slow.",
+"D": "Anesthetic agents are for refractory status."
+},
+"questionBankCategory": "GENERATED",
+"origin": "GENERATED",
+"generationSource": "Written by Claude, patterned on this concept's samplex questions",
+"bookTitle": "Katzung's Basic & Clinical Pharmacology",
+"bookEdition": "16e",
+"bookChapter": "Ch. 24 Antiseizure Drugs"
+},
+{
+"id": "GEN-PHARMA-ACV-004",
+"subject": "PHARMA",
+"topic": "Anticonvulsants",
+"lectureLabel": "Anticonvulsants",
+"questionType": "MCQ",
+"stem": "Why is fosphenytoin preferred over IV phenytoin?",
+"choices": {
+"A": "It causes less infusion-site injury and can be given faster",
+"B": "It has no cardiac effects",
+"C": "It is not converted to phenytoin",
+"D": "It is safe in pregnancy"
+},
+"correctAnswer": "A",
+"correctAnswerText": "It causes less infusion-site injury and can be given faster",
+"rationale": "Phenytoin's alkaline vehicle causes vein damage (purple glove syndrome). Fosphenytoin is water-soluble; cardiac monitoring is still needed.",
+"choiceRationales": {
+"A": "Correct. It is gentler on veins.",
+"B": "Arrhythmias and hypotension can still occur.",
+"C": "It is a prodrug of phenytoin.",
+"D": "It is still teratogenic."
+},
+"questionBankCategory": "GENERATED",
+"origin": "GENERATED",
+"generationSource": "Written by Claude, patterned on this concept's samplex questions",
+"bookTitle": "Katzung's Basic & Clinical Pharmacology",
+"bookEdition": "16e",
+"bookChapter": "Ch. 24 Antiseizure Drugs"
+}
+],
+"Antiseizure mechanisms: sodium channels, GABA, SV2A, calcium channels": [
+{
+"id": "GEN-PHARMA-ACV-005",
+"subject": "PHARMA",
+"topic": "Anticonvulsants",
+"lectureLabel": "Anticonvulsants",
+"questionType": "MCQ",
+"stem": "Levetiracetam works by binding:",
+"choices": {
+"A": "Synaptic vesicle protein SV2A",
+"B": "Voltage-gated sodium channels",
+"C": "T-type calcium channels",
+"D": "GABA transaminase"
+},
+"correctAnswer": "A",
+"correctAnswerText": "Synaptic vesicle protein SV2A",
+"rationale": "Binding SV2A reduces transmitter release. Levetiracetam has few drug interactions.",
+"choiceRationales": {
+"A": "Correct. SV2A is its target.",
+"B": "Phenytoin and carbamazepine block sodium channels.",
+"C": "Ethosuximide blocks T-type channels.",
+"D": "Vigabatrin inhibits GABA transaminase."
+},
+"questionBankCategory": "GENERATED",
+"origin": "GENERATED",
+"generationSource": "Written by Claude, patterned on this concept's samplex questions",
+"bookTitle": "Katzung's Basic & Clinical Pharmacology",
+"bookEdition": "16e",
+"bookChapter": "Ch. 24 Antiseizure Drugs"
+},
+{
+"id": "GEN-PHARMA-ACV-006",
+"subject": "PHARMA",
+"topic": "Anticonvulsants",
+"lectureLabel": "Anticonvulsants",
+"questionType": "MCQ",
+"stem": "Gabapentin and pregabalin act on:",
+"choices": {
+"A": "The alpha-2-delta subunit of voltage-gated calcium channels",
+"B": "GABA-A receptors",
+"C": "GABA transaminase",
+"D": "Sodium channels"
+},
+"correctAnswer": "A",
+"correctAnswerText": "The alpha-2-delta subunit of voltage-gated calcium channels",
+"rationale": "Despite their names, they do not act on GABA receptors. They reduce calcium entry and transmitter release.",
+"choiceRationales": {
+"A": "Correct. They bind alpha-2-delta.",
+"B": "They are not GABA-A agonists.",
+"C": "They do not inhibit GABA transaminase.",
+"D": "They do not block sodium channels."
+},
+"questionBankCategory": "GENERATED",
+"origin": "GENERATED",
+"generationSource": "Written by Claude, patterned on this concept's samplex questions",
+"bookTitle": "Katzung's Basic & Clinical Pharmacology",
+"bookEdition": "16e",
+"bookChapter": "Ch. 24 Antiseizure Drugs"
+},
+{
+"id": "GEN-PHARMA-ACV-007",
+"subject": "PHARMA",
+"topic": "Anticonvulsants",
+"lectureLabel": "Anticonvulsants",
+"questionType": "MCQ",
+"stem": "Which drug irreversibly inhibits GABA transaminase and can cause visual field loss?",
+"choices": {
+"A": "Vigabatrin",
+"B": "Tiagabine",
+"C": "Topiramate",
+"D": "Valproate"
+},
+"correctAnswer": "A",
+"correctAnswerText": "Vigabatrin",
+"rationale": "Vigabatrin raises brain GABA by blocking its breakdown. Permanent visual field defects limit its use.",
+"choiceRationales": {
+"A": "Correct. Vigabatrin causes visual field loss.",
+"B": "Tiagabine blocks GABA reuptake.",
+"C": "Topiramate has several mechanisms.",
+"D": "Valproate has several mechanisms."
+},
+"questionBankCategory": "GENERATED",
+"origin": "GENERATED",
+"generationSource": "Written by Claude, patterned on this concept's samplex questions",
+"bookTitle": "Katzung's Basic & Clinical Pharmacology",
+"bookEdition": "16e",
+"bookChapter": "Ch. 24 Antiseizure Drugs"
+}
+],
+"Enzyme induction, inhibition and antiseizure drug interactions": [
+{
+"id": "GEN-PHARMA-ACV-008",
+"subject": "PHARMA",
+"topic": "Anticonvulsants",
+"lectureLabel": "Anticonvulsants",
+"questionType": "MCQ",
+"stem": "Valproate raises lamotrigine levels because it:",
+"choices": {
+"A": "Inhibits lamotrigine glucuronidation",
+"B": "Induces CYP3A4",
+"C": "Displaces lamotrigine from albumin",
+"D": "Speeds lamotrigine excretion"
+},
+"correctAnswer": "A",
+"correctAnswerText": "Inhibits lamotrigine glucuronidation",
+"rationale": "Lamotrigine doses must be lowered with valproate to reduce the risk of serious rash.",
+"choiceRationales": {
+"A": "Correct. Valproate inhibits its metabolism.",
+"B": "Valproate inhibits, not induces.",
+"C": "Displacement is not the main issue.",
+"D": "Excretion is slowed, not sped."
+},
+"questionBankCategory": "GENERATED",
+"origin": "GENERATED",
+"generationSource": "Written by Claude, patterned on this concept's samplex questions",
+"bookTitle": "Katzung's Basic & Clinical Pharmacology",
+"bookEdition": "16e",
+"bookChapter": "Ch. 24 Antiseizure Drugs"
+},
+{
+"id": "GEN-PHARMA-ACV-009",
+"subject": "PHARMA",
+"topic": "Anticonvulsants",
+"lectureLabel": "Anticonvulsants",
+"questionType": "MCQ",
+"stem": "A woman on phenytoin is starting oral contraceptives. What is the concern?",
+"choices": {
+"A": "Phenytoin induces enzymes and may make the pill fail",
+"B": "The pill raises phenytoin to toxic levels",
+"C": "Phenytoin blocks estrogen receptors",
+"D": "No interaction exists"
+},
+"correctAnswer": "A",
+"correctAnswerText": "Phenytoin induces enzymes and may make the pill fail",
+"rationale": "Enzyme-inducing antiseizure drugs lower hormone levels, so another method or a higher dose is advised.",
+"choiceRationales": {
+"A": "Correct. Contraceptive failure is the risk.",
+"B": "This is not the main interaction.",
+"C": "Phenytoin does not block estrogen receptors.",
+"D": "The interaction is well known."
+},
+"questionBankCategory": "GENERATED",
+"origin": "GENERATED",
+"generationSource": "Written by Claude, patterned on this concept's samplex questions",
+"bookTitle": "Katzung's Basic & Clinical Pharmacology",
+"bookEdition": "16e",
+"bookChapter": "Ch. 24 Antiseizure Drugs"
+}
+],
+"Phenytoin: zero-order kinetics, toxicity and gum hyperplasia": [
+{
+"id": "GEN-PHARMA-ACV-010",
+"subject": "PHARMA",
+"topic": "Anticonvulsants",
+"lectureLabel": "Anticonvulsants",
+"questionType": "MCQ",
+"stem": "A small increase in phenytoin dose causes a large rise in its level because:",
+"choices": {
+"A": "Its metabolism saturates within the therapeutic range",
+"B": "It is renally excreted",
+"C": "It has a large Vd",
+"D": "It has an active metabolite"
+},
+"correctAnswer": "A",
+"correctAnswerText": "Its metabolism saturates within the therapeutic range",
+"rationale": "At usual doses hepatic metabolism approaches saturation, so elimination becomes zero-order.",
+"choiceRationales": {
+"A": "Correct. Saturation causes non-linear kinetics.",
+"B": "It is mainly metabolized by the liver.",
+"C": "Vd does not explain the non-linear rise.",
+"D": "Its metabolites are inactive."
+},
+"questionBankCategory": "GENERATED",
+"origin": "GENERATED",
+"generationSource": "Written by Claude, patterned on this concept's samplex questions",
+"bookTitle": "Katzung's Basic & Clinical Pharmacology",
+"bookEdition": "16e",
+"bookChapter": "Ch. 24 Antiseizure Drugs"
+},
+{
+"id": "GEN-PHARMA-ACV-011",
+"subject": "PHARMA",
+"topic": "Anticonvulsants",
+"lectureLabel": "Anticonvulsants",
+"questionType": "MCQ",
+"stem": "Which is a typical long-term side effect of phenytoin?",
+"choices": {
+"A": "Gingival hyperplasia and hirsutism",
+"B": "Weight loss",
+"C": "Kidney stones",
+"D": "Hyponatremia"
+},
+"correctAnswer": "A",
+"correctAnswerText": "Gingival hyperplasia and hirsutism",
+"rationale": "Phenytoin causes gum overgrowth, coarse facial features and hirsutism; nystagmus and ataxia signal toxicity.",
+"choiceRationales": {
+"A": "Correct. These are classic phenytoin effects.",
+"B": "Topiramate causes weight loss.",
+"C": "Topiramate and zonisamide cause kidney stones.",
+"D": "Carbamazepine and oxcarbazepine cause hyponatremia."
+},
+"questionBankCategory": "GENERATED",
+"origin": "GENERATED",
+"generationSource": "Written by Claude, patterned on this concept's samplex questions",
+"bookTitle": "Katzung's Basic & Clinical Pharmacology",
+"bookEdition": "16e",
+"bookChapter": "Ch. 24 Antiseizure Drugs"
+}
+],
+"Adverse effects of antiseizure drugs": [
+{
+"id": "GEN-PHARMA-ACV-012",
+"subject": "PHARMA",
+"topic": "Anticonvulsants",
+"lectureLabel": "Anticonvulsants",
+"questionType": "MCQ",
+"stem": "Before starting carbamazepine in a patient of Southeast Asian descent, which test is advised?",
+"choices": {
+"A": "HLA-B*1502",
+"B": "HLA-B*5701",
+"C": "G6PD level",
+"D": "TPMT activity"
+},
+"correctAnswer": "A",
+"correctAnswerText": "HLA-B*1502",
+"rationale": "HLA-B*1502 is linked to carbamazepine-induced Stevens–Johnson syndrome and toxic epidermal necrolysis.",
+"choiceRationales": {
+"A": "Correct. HLA-B*1502 predicts SJS/TEN risk.",
+"B": "HLA-B*5701 is screened before abacavir.",
+"C": "G6PD is screened before primaquine.",
+"D": "TPMT is tested before azathioprine."
+},
+"questionBankCategory": "GENERATED",
+"origin": "GENERATED",
+"generationSource": "Written by Claude, patterned on this concept's samplex questions",
+"bookTitle": "Katzung's Basic & Clinical Pharmacology",
+"bookEdition": "16e",
+"bookChapter": "Ch. 24 Antiseizure Drugs"
+},
+{
+"id": "GEN-PHARMA-ACV-013",
+"subject": "PHARMA",
+"topic": "Anticonvulsants",
+"lectureLabel": "Anticonvulsants",
+"questionType": "MCQ",
+"stem": "Which antiseizure drug can cause kidney stones and weight loss?",
+"choices": {
+"A": "Topiramate",
+"B": "Valproate",
+"C": "Gabapentin",
+"D": "Phenytoin"
+},
+"correctAnswer": "A",
+"correctAnswerText": "Topiramate",
+"rationale": "Topiramate inhibits carbonic anhydrase, which can cause stones and metabolic acidosis, and reduces appetite.",
+"choiceRationales": {
+"A": "Correct. Topiramate causes stones and weight loss.",
+"B": "Valproate causes weight gain.",
+"C": "Gabapentin causes weight gain and sedation.",
+"D": "Phenytoin is not linked to stones."
+},
+"questionBankCategory": "GENERATED",
+"origin": "GENERATED",
+"generationSource": "Written by Claude, patterned on this concept's samplex questions",
+"bookTitle": "Katzung's Basic & Clinical Pharmacology",
+"bookEdition": "16e",
+"bookChapter": "Ch. 24 Antiseizure Drugs"
+}
+],
+"Antiseizure drugs in pregnancy and teratogenicity": [
+{
+"id": "GEN-PHARMA-ACV-014",
+"subject": "PHARMA",
+"topic": "Anticonvulsants",
+"lectureLabel": "Anticonvulsants",
+"questionType": "MCQ",
+"stem": "Which antiseizure drug carries the highest risk of neural tube defects?",
+"choices": {
+"A": "Valproate",
+"B": "Lamotrigine",
+"C": "Levetiracetam",
+"D": "Ethosuximide"
+},
+"correctAnswer": "A",
+"correctAnswerText": "Valproate",
+"rationale": "Valproate carries a 1–2% risk of spina bifida and lowers IQ in exposed children. Folic acid is advised for all women on antiseizure drugs.",
+"choiceRationales": {
+"A": "Correct. Valproate has the highest risk.",
+"B": "Lamotrigine is among the safer options.",
+"C": "Levetiracetam is among the safer options.",
+"D": "Ethosuximide is not the classic neural tube risk."
+},
+"questionBankCategory": "GENERATED",
+"origin": "GENERATED",
+"generationSource": "Written by Claude, patterned on this concept's samplex questions",
+"bookTitle": "Katzung's Basic & Clinical Pharmacology",
+"bookEdition": "16e",
+"bookChapter": "Ch. 24 Antiseizure Drugs"
+},
+{
+"id": "GEN-PHARMA-ACV-015",
+"subject": "PHARMA",
+"topic": "Anticonvulsants",
+"lectureLabel": "Anticonvulsants",
+"questionType": "MCQ",
+"stem": "Which antiseizure drugs are generally preferred in women who may become pregnant?",
+"choices": {
+"A": "Lamotrigine or levetiracetam",
+"B": "Valproate or phenobarbital",
+"C": "Phenytoin or carbamazepine",
+"D": "Topiramate or valproate"
+},
+"correctAnswer": "A",
+"correctAnswerText": "Lamotrigine or levetiracetam",
+"rationale": "Lamotrigine and levetiracetam have the lowest malformation rates among commonly used agents.",
+"choiceRationales": {
+"A": "Correct. They have the lowest risk.",
+"B": "Valproate and phenobarbital carry higher risk.",
+"C": "Both carry known malformation risks.",
+"D": "Both carry known malformation risks."
+},
+"questionBankCategory": "GENERATED",
+"origin": "GENERATED",
+"generationSource": "Written by Claude, patterned on this concept's samplex questions",
+"bookTitle": "Katzung's Basic & Clinical Pharmacology",
+"bookEdition": "16e",
+"bookChapter": "Ch. 24 Antiseizure Drugs"
+}
+],
+"Valproate: broad spectrum and other uses (bipolar, migraine)": [
+{
+"id": "GEN-PHARMA-ACV-016",
+"subject": "PHARMA",
+"topic": "Anticonvulsants",
+"lectureLabel": "Anticonvulsants",
+"questionType": "MCQ",
+"stem": "Valproate is useful in many seizure types because it:",
+"choices": {
+"A": "Acts on sodium channels, T-type calcium channels and GABA",
+"B": "Only blocks sodium channels",
+"C": "Only binds SV2A",
+"D": "Only blocks NMDA receptors"
+},
+"correctAnswer": "A",
+"correctAnswerText": "Acts on sodium channels, T-type calcium channels and GABA",
+"rationale": "Its several mechanisms give it a broad spectrum, including absence, myoclonic and tonic-clonic seizures.",
+"choiceRationales": {
+"A": "Correct. Multiple mechanisms give broad coverage.",
+"B": "It has more than one mechanism.",
+"C": "SV2A is levetiracetam's target.",
+"D": "It does not mainly block NMDA."
+},
+"questionBankCategory": "GENERATED",
+"origin": "GENERATED",
+"generationSource": "Written by Claude, patterned on this concept's samplex questions",
+"bookTitle": "Katzung's Basic & Clinical Pharmacology",
+"bookEdition": "16e",
+"bookChapter": "Ch. 24 Antiseizure Drugs"
+},
+{
+"id": "GEN-PHARMA-ACV-017",
+"subject": "PHARMA",
+"topic": "Anticonvulsants",
+"lectureLabel": "Anticonvulsants",
+"questionType": "MCQ",
+"stem": "Which serious adverse effect of valproate is most likely in children under 2 on several antiseizure drugs?",
+"choices": {
+"A": "Fatal hepatotoxicity",
+"B": "Gingival hyperplasia",
+"C": "Kidney stones",
+"D": "Aplastic anemia"
+},
+"correctAnswer": "A",
+"correctAnswerText": "Fatal hepatotoxicity",
+"rationale": "Young children on multiple drugs have the highest risk of valproate liver failure; pancreatitis is another serious risk.",
+"choiceRationales": {
+"A": "Correct. Hepatotoxicity is the main risk.",
+"B": "Gingival hyperplasia is a phenytoin effect.",
+"C": "Kidney stones are a topiramate effect.",
+"D": "Aplastic anemia is linked to felbamate."
+},
+"questionBankCategory": "GENERATED",
+"origin": "GENERATED",
+"generationSource": "Written by Claude, patterned on this concept's samplex questions",
+"bookTitle": "Katzung's Basic & Clinical Pharmacology",
+"bookEdition": "16e",
+"bookChapter": "Ch. 24 Antiseizure Drugs"
+}
+],
+"Loading dose and steady state in epilepsy treatment": [
+{
+"id": "GEN-PHARMA-ACV-018",
+"subject": "PHARMA",
+"topic": "Anticonvulsants",
+"lectureLabel": "Anticonvulsants",
+"questionType": "MCQ",
+"stem": "Why does phenobarbital take weeks to reach steady state without a loading dose?",
+"choices": {
+"A": "Its half-life is about 4–5 days",
+"B": "It is rapidly excreted",
+"C": "It has zero-order kinetics",
+"D": "It has a small Vd"
+},
+"correctAnswer": "A",
+"correctAnswerText": "Its half-life is about 4–5 days",
+"rationale": "Steady state takes about 4–5 half-lives, so roughly 3 weeks for phenobarbital.",
+"choiceRationales": {
+"A": "Correct. A long half-life delays steady state.",
+"B": "It is cleared slowly.",
+"C": "It follows first-order kinetics.",
+"D": "Vd does not set time to steady state."
+},
+"questionBankCategory": "GENERATED",
+"origin": "GENERATED",
+"generationSource": "Written by Claude, patterned on this concept's samplex questions",
+"bookTitle": "Katzung's Basic & Clinical Pharmacology",
+"bookEdition": "16e",
+"bookChapter": "Ch. 24 Antiseizure Drugs"
+},
+{
+"id": "GEN-PHARMA-ACV-019",
+"subject": "PHARMA",
+"topic": "Anticonvulsants",
+"lectureLabel": "Anticonvulsants",
+"questionType": "MCQ",
+"stem": "A loading dose of an antiseizure drug is mainly used to:",
+"choices": {
+"A": "Reach a therapeutic level quickly",
+"B": "Reduce the final steady-state level",
+"C": "Shorten the half-life",
+"D": "Avoid enzyme induction"
+},
+"correctAnswer": "A",
+"correctAnswerText": "Reach a therapeutic level quickly",
+"rationale": "A loading dose fills the volume of distribution at once. The maintenance dose then keeps the level steady.",
+"choiceRationales": {
+"A": "Correct. It reaches the target fast.",
+"B": "The maintenance rate sets the steady-state level.",
+"C": "It does not change half-life.",
+"D": "It does not affect induction."
+},
+"questionBankCategory": "GENERATED",
+"origin": "GENERATED",
+"generationSource": "Written by Claude, patterned on this concept's samplex questions",
+"bookTitle": "Katzung's Basic & Clinical Pharmacology",
+"bookEdition": "16e",
+"bookChapter": "Ch. 24 Antiseizure Drugs"
+}
+],
+"Levodopa with carbidopa": [
+{
+"id": "GEN-PHARMA-ACV-020",
+"subject": "PHARMA",
+"topic": "Anticonvulsants",
+"lectureLabel": "Anticonvulsants",
+"questionType": "MCQ",
+"stem": "Carbidopa is combined with levodopa to:",
+"choices": {
+"A": "Block peripheral dopa decarboxylase so more levodopa reaches the brain",
+"B": "Cross the blood–brain barrier and make dopamine",
+"C": "Block dopamine receptors",
+"D": "Inhibit MAO-B"
+},
+"correctAnswer": "A",
+"correctAnswerText": "Block peripheral dopa decarboxylase so more levodopa reaches the brain",
+"rationale": "Carbidopa does not enter the brain. It lowers the levodopa dose needed and reduces nausea and arrhythmias.",
+"choiceRationales": {
+"A": "Correct. It blocks peripheral conversion.",
+"B": "Carbidopa does not cross into the brain.",
+"C": "It does not block dopamine receptors.",
+"D": "Selegiline inhibits MAO-B."
+},
+"questionBankCategory": "GENERATED",
+"origin": "GENERATED",
+"generationSource": "Written by Claude, patterned on this concept's samplex questions",
+"bookTitle": "Katzung's Basic & Clinical Pharmacology",
+"bookEdition": "16e",
+"bookChapter": "Ch. 28 Pharmacologic Management of Parkinsonism & Other Movement Disorders"
+},
+{
+"id": "GEN-PHARMA-ACV-021",
+"subject": "PHARMA",
+"topic": "Anticonvulsants",
+"lectureLabel": "Anticonvulsants",
+"questionType": "MCQ",
+"stem": "After years of levodopa, a patient has sudden swings between good mobility and freezing. This is called:",
+"choices": {
+"A": "The on-off phenomenon",
+"B": "Tardive dyskinesia",
+"C": "Neuroleptic malignant syndrome",
+"D": "Serotonin syndrome"
+},
+"correctAnswer": "A",
+"correctAnswerText": "The on-off phenomenon",
+"rationale": "Fluctuations reflect loss of dopaminergic neurons that buffer levodopa levels. Dose adjustments, COMT or MAO-B inhibitors help.",
+"choiceRationales": {
+"A": "Correct. These are on-off fluctuations.",
+"B": "Tardive dyskinesia follows long-term D2 blockade.",
+"C": "NMS follows antipsychotics or levodopa withdrawal.",
+"D": "Serotonin syndrome is a separate toxidrome."
+},
+"questionBankCategory": "GENERATED",
+"origin": "GENERATED",
+"generationSource": "Written by Claude, patterned on this concept's samplex questions",
+"bookTitle": "Katzung's Basic & Clinical Pharmacology",
+"bookEdition": "16e",
+"bookChapter": "Ch. 28 Pharmacologic Management of Parkinsonism & Other Movement Disorders"
+}
+],
+"Other Parkinson drugs: dopamine agonists, MAO-B and COMT inhibitors, anticholinergics, amantadine": [
+{
+"id": "GEN-PHARMA-ACV-022",
+"subject": "PHARMA",
+"topic": "Anticonvulsants",
+"lectureLabel": "Anticonvulsants",
+"questionType": "MCQ",
+"stem": "Which drug is a COMT inhibitor that prolongs each levodopa dose?",
+"choices": {
+"A": "Entacapone",
+"B": "Selegiline",
+"C": "Pramipexole",
+"D": "Amantadine"
+},
+"correctAnswer": "A",
+"correctAnswerText": "Entacapone",
+"rationale": "Blocking COMT reduces peripheral levodopa breakdown, extending 'on' time.",
+"choiceRationales": {
+"A": "Correct. Entacapone inhibits COMT.",
+"B": "Selegiline inhibits MAO-B.",
+"C": "Pramipexole is a dopamine agonist.",
+"D": "Amantadine has NMDA and dopamine-releasing actions."
+},
+"questionBankCategory": "GENERATED",
+"origin": "GENERATED",
+"generationSource": "Written by Claude, patterned on this concept's samplex questions",
+"bookTitle": "Katzung's Basic & Clinical Pharmacology",
+"bookEdition": "16e",
+"bookChapter": "Ch. 28 Pharmacologic Management of Parkinsonism & Other Movement Disorders"
+},
+{
+"id": "GEN-PHARMA-ACV-023",
+"subject": "PHARMA",
+"topic": "Anticonvulsants",
+"lectureLabel": "Anticonvulsants",
+"questionType": "MCQ",
+"stem": "Which adverse effect is especially linked to dopamine agonists like pramipexole?",
+"choices": {
+"A": "Impulse-control disorders such as gambling",
+"B": "Gingival hyperplasia",
+"C": "Agranulocytosis",
+"D": "Hyperkalemia"
+},
+"correctAnswer": "A",
+"correctAnswerText": "Impulse-control disorders such as gambling",
+"rationale": "Dopamine agonists can cause compulsive gambling, shopping or eating, and sudden sleep attacks.",
+"choiceRationales": {
+"A": "Correct. Impulse-control problems are a known risk.",
+"B": "Gingival hyperplasia is a phenytoin effect.",
+"C": "Agranulocytosis is linked to clozapine.",
+"D": "Hyperkalemia is not typical."
+},
+"questionBankCategory": "GENERATED",
+"origin": "GENERATED",
+"generationSource": "Written by Claude, patterned on this concept's samplex questions",
+"bookTitle": "Katzung's Basic & Clinical Pharmacology",
+"bookEdition": "16e",
+"bookChapter": "Ch. 28 Pharmacologic Management of Parkinsonism & Other Movement Disorders"
+}
+],
+"Alzheimer drugs: cholinesterase inhibitors and memantine": [
+{
+"id": "GEN-PHARMA-ACV-024",
+"subject": "PHARMA",
+"topic": "Anticonvulsants",
+"lectureLabel": "Anticonvulsants",
+"questionType": "MCQ",
+"stem": "Memantine helps moderate to severe Alzheimer disease by:",
+"choices": {
+"A": "Blocking NMDA receptors",
+"B": "Inhibiting acetylcholinesterase",
+"C": "Stimulating dopamine receptors",
+"D": "Blocking GABA-A receptors"
+},
+"correctAnswer": "A",
+"correctAnswerText": "Blocking NMDA receptors",
+"rationale": "Memantine is an uncompetitive NMDA antagonist that may limit glutamate excitotoxicity.",
+"choiceRationales": {
+"A": "Correct. It blocks NMDA receptors.",
+"B": "Donepezil, rivastigmine and galantamine inhibit AChE.",
+"C": "It is not a dopamine agonist.",
+"D": "It does not block GABA-A."
+},
+"questionBankCategory": "GENERATED",
+"origin": "GENERATED",
+"generationSource": "Written by Claude, patterned on this concept's samplex questions",
+"bookTitle": "Katzung's Basic & Clinical Pharmacology",
+"bookEdition": "16e",
+"bookChapter": "Ch. 60 Special Aspects of Geriatric Pharmacology"
+},
+{
+"id": "GEN-PHARMA-ACV-025",
+"subject": "PHARMA",
+"topic": "Anticonvulsants",
+"lectureLabel": "Anticonvulsants",
+"questionType": "MCQ",
+"stem": "Which side effects are typical of donepezil?",
+"choices": {
+"A": "Nausea, diarrhea and bradycardia",
+"B": "Dry mouth and urinary retention",
+"C": "Hypertension and tachycardia",
+"D": "Hypokalemia"
+},
+"correctAnswer": "A",
+"correctAnswerText": "Nausea, diarrhea and bradycardia",
+"rationale": "Raising acetylcholine causes cholinergic effects in the gut and heart.",
+"choiceRationales": {
+"A": "Correct. These are cholinergic effects.",
+"B": "These are antimuscarinic effects, the opposite.",
+"C": "Cholinergic drugs slow the heart.",
+"D": "Hypokalemia is not typical."
+},
+"questionBankCategory": "GENERATED",
+"origin": "GENERATED",
+"generationSource": "Written by Claude, patterned on this concept's samplex questions",
+"bookTitle": "Katzung's Basic & Clinical Pharmacology",
+"bookEdition": "16e",
+"bookChapter": "Ch. 60 Special Aspects of Geriatric Pharmacology"
+}
+]
+},
+"Psychopharmacology Drugs": {
+"Dopamine pathways and antipsychotic side effects (EPS, prolactin, negative symptoms)": [
+{
+"id": "GEN-PHARMA-PSY-001",
+"subject": "PHARMA",
+"topic": "Psychopharmacology Drugs",
+"lectureLabel": "Psychopharmacology Drugs",
+"questionType": "MCQ",
+"stem": "Galactorrhea and amenorrhea on risperidone result from D2 blockade in the:",
+"choices": {
+"A": "Tuberoinfundibular pathway",
+"B": "Nigrostriatal pathway",
+"C": "Mesolimbic pathway",
+"D": "Mesocortical pathway"
+},
+"correctAnswer": "A",
+"correctAnswerText": "Tuberoinfundibular pathway",
+"rationale": "Dopamine from the hypothalamus inhibits prolactin. Blocking pituitary D2 receptors raises prolactin.",
+"choiceRationales": {
+"A": "Correct. This pathway controls prolactin.",
+"B": "Nigrostriatal blockade causes EPS.",
+"C": "Mesolimbic blockade gives the antipsychotic effect.",
+"D": "Mesocortical blockade may worsen negative symptoms."
+},
+"questionBankCategory": "GENERATED",
+"origin": "GENERATED",
+"generationSource": "Written by Claude, patterned on this concept's samplex questions",
+"bookTitle": "Katzung's Basic & Clinical Pharmacology",
+"bookEdition": "16e",
+"bookChapter": "Ch. 29 Antipsychotic Agents & Lithium"
+},
+{
+"id": "GEN-PHARMA-PSY-002",
+"subject": "PHARMA",
+"topic": "Psychopharmacology Drugs",
+"lectureLabel": "Psychopharmacology Drugs",
+"questionType": "MCQ",
+"stem": "A patient on haloperidol develops restlessness and an urge to keep moving. This is:",
+"choices": {
+"A": "Akathisia",
+"B": "Tardive dyskinesia",
+"C": "Acute dystonia",
+"D": "Neuroleptic malignant syndrome"
+},
+"correctAnswer": "A",
+"correctAnswerText": "Akathisia",
+"rationale": "Akathisia is a common EPS. Lowering the dose, propranolol or a benzodiazepine can help.",
+"choiceRationales": {
+"A": "Correct. This is akathisia.",
+"B": "TD is late-onset involuntary movement.",
+"C": "Dystonia is a sustained muscle spasm.",
+"D": "NMS involves fever, rigidity and autonomic instability."
+},
+"questionBankCategory": "GENERATED",
+"origin": "GENERATED",
+"generationSource": "Written by Claude, patterned on this concept's samplex questions",
+"bookTitle": "Katzung's Basic & Clinical Pharmacology",
+"bookEdition": "16e",
+"bookChapter": "Ch. 29 Antipsychotic Agents & Lithium"
+}
+],
+"Typical antipsychotics: high vs low potency (haloperidol vs chlorpromazine)": [
+{
+"id": "GEN-PHARMA-PSY-003",
+"subject": "PHARMA",
+"topic": "Psychopharmacology Drugs",
+"lectureLabel": "Psychopharmacology Drugs",
+"questionType": "MCQ",
+"stem": "Compared with chlorpromazine, haloperidol causes:",
+"choices": {
+"A": "More EPS and less sedation and hypotension",
+"B": "Less EPS and more sedation",
+"C": "More anticholinergic effects",
+"D": "More weight gain"
+},
+"correctAnswer": "A",
+"correctAnswerText": "More EPS and less sedation and hypotension",
+"rationale": "High-potency agents bind D2 strongly with little action at muscarinic, H1 and alpha-1 receptors.",
+"choiceRationales": {
+"A": "Correct. High potency means more EPS, fewer other effects.",
+"B": "That describes chlorpromazine.",
+"C": "Chlorpromazine is more anticholinergic.",
+"D": "Low-potency agents cause more weight gain."
+},
+"questionBankCategory": "GENERATED",
+"origin": "GENERATED",
+"generationSource": "Written by Claude, patterned on this concept's samplex questions",
+"bookTitle": "Katzung's Basic & Clinical Pharmacology",
+"bookEdition": "16e",
+"bookChapter": "Ch. 29 Antipsychotic Agents & Lithium"
+},
+{
+"id": "GEN-PHARMA-PSY-004",
+"subject": "PHARMA",
+"topic": "Psychopharmacology Drugs",
+"lectureLabel": "Psychopharmacology Drugs",
+"questionType": "MCQ",
+"stem": "Orthostatic hypotension with chlorpromazine is due to blockade of:",
+"choices": {
+"A": "Alpha-1 receptors",
+"B": "D2 receptors",
+"C": "Muscarinic receptors",
+"D": "5-HT2A receptors"
+},
+"correctAnswer": "A",
+"correctAnswerText": "Alpha-1 receptors",
+"rationale": "Alpha-1 blockade causes vasodilation and postural drops in pressure.",
+"choiceRationales": {
+"A": "Correct. Alpha-1 blockade lowers pressure.",
+"B": "D2 blockade gives antipsychotic effects and EPS.",
+"C": "Muscarinic blockade gives dry mouth and constipation.",
+"D": "5-HT2A blockade is a feature of atypicals."
+},
+"questionBankCategory": "GENERATED",
+"origin": "GENERATED",
+"generationSource": "Written by Claude, patterned on this concept's samplex questions",
+"bookTitle": "Katzung's Basic & Clinical Pharmacology",
+"bookEdition": "16e",
+"bookChapter": "Ch. 29 Antipsychotic Agents & Lithium"
+}
+],
+"Atypical antipsychotics: 5-HT2A/D2 profile, clozapine, aripiprazole, quetiapine": [
+{
+"id": "GEN-PHARMA-PSY-005",
+"subject": "PHARMA",
+"topic": "Psychopharmacology Drugs",
+"lectureLabel": "Psychopharmacology Drugs",
+"questionType": "MCQ",
+"stem": "Clozapine requires regular blood counts because of the risk of:",
+"choices": {
+"A": "Agranulocytosis",
+"B": "Hyperkalemia",
+"C": "Thrombocytosis",
+"D": "Polycythemia"
+},
+"correctAnswer": "A",
+"correctAnswerText": "Agranulocytosis",
+"rationale": "Clozapine can cause severe neutropenia, so absolute neutrophil counts are monitored.",
+"choiceRationales": {
+"A": "Correct. Agranulocytosis is the key risk.",
+"B": "Hyperkalemia is not typical.",
+"C": "Thrombocytosis is not typical.",
+"D": "Polycythemia is not typical."
+},
+"questionBankCategory": "GENERATED",
+"origin": "GENERATED",
+"generationSource": "Written by Claude, patterned on this concept's samplex questions",
+"bookTitle": "Katzung's Basic & Clinical Pharmacology",
+"bookEdition": "16e",
+"bookChapter": "Ch. 29 Antipsychotic Agents & Lithium"
+},
+{
+"id": "GEN-PHARMA-PSY-006",
+"subject": "PHARMA",
+"topic": "Psychopharmacology Drugs",
+"lectureLabel": "Psychopharmacology Drugs",
+"questionType": "MCQ",
+"stem": "Which antipsychotic is a D2 partial agonist with low risk of weight gain and prolactin rise?",
+"choices": {
+"A": "Aripiprazole",
+"B": "Olanzapine",
+"C": "Clozapine",
+"D": "Chlorpromazine"
+},
+"correctAnswer": "A",
+"correctAnswerText": "Aripiprazole",
+"rationale": "As a partial agonist, aripiprazole lowers dopamine signalling where it is high and supports it where it is low.",
+"choiceRationales": {
+"A": "Correct. Aripiprazole is a D2 partial agonist.",
+"B": "Olanzapine causes marked weight gain.",
+"C": "Clozapine causes marked weight gain.",
+"D": "Chlorpromazine raises prolactin and weight."
+},
+"questionBankCategory": "GENERATED",
+"origin": "GENERATED",
+"generationSource": "Written by Claude, patterned on this concept's samplex questions",
+"bookTitle": "Katzung's Basic & Clinical Pharmacology",
+"bookEdition": "16e",
+"bookChapter": "Ch. 29 Antipsychotic Agents & Lithium"
+},
+{
+"id": "GEN-PHARMA-PSY-007",
+"subject": "PHARMA",
+"topic": "Psychopharmacology Drugs",
+"lectureLabel": "Psychopharmacology Drugs",
+"questionType": "MCQ",
+"stem": "Which antipsychotic is most associated with weight gain and diabetes?",
+"choices": {
+"A": "Olanzapine",
+"B": "Aripiprazole",
+"C": "Ziprasidone",
+"D": "Haloperidol"
+},
+"correctAnswer": "A",
+"correctAnswerText": "Olanzapine",
+"rationale": "Olanzapine and clozapine cause the most metabolic effects, linked to H1 and 5-HT2C blockade.",
+"choiceRationales": {
+"A": "Correct. Olanzapine has high metabolic risk.",
+"B": "Aripiprazole has low metabolic risk.",
+"C": "Ziprasidone has low metabolic risk.",
+"D": "Haloperidol has lower metabolic risk."
+},
+"questionBankCategory": "GENERATED",
+"origin": "GENERATED",
+"generationSource": "Written by Claude, patterned on this concept's samplex questions",
+"bookTitle": "Katzung's Basic & Clinical Pharmacology",
+"bookEdition": "16e",
+"bookChapter": "Ch. 29 Antipsychotic Agents & Lithium"
+}
+],
+"Neuroleptic malignant syndrome and antipsychotic emergencies": [
+{
+"id": "GEN-PHARMA-PSY-008",
+"subject": "PHARMA",
+"topic": "Psychopharmacology Drugs",
+"lectureLabel": "Psychopharmacology Drugs",
+"questionType": "MCQ",
+"stem": "A patient on haloperidol has high fever, lead-pipe rigidity, confusion and raised CK. Which drugs are used besides stopping haloperidol?",
+"choices": {
+"A": "Dantrolene and bromocriptine",
+"B": "Physostigmine and atropine",
+"C": "Naloxone and flumazenil",
+"D": "Propranolol and diazepam only"
+},
+"correctAnswer": "A",
+"correctAnswerText": "Dantrolene and bromocriptine",
+"rationale": "Dantrolene relaxes muscle and bromocriptine restores dopamine signalling, with cooling and supportive care.",
+"choiceRationales": {
+"A": "Correct. Both are used in NMS.",
+"B": "These are not NMS treatments.",
+"C": "These reverse opioids and benzodiazepines.",
+"D": "Propranolol is used for akathisia."
+},
+"questionBankCategory": "GENERATED",
+"origin": "GENERATED",
+"generationSource": "Written by Claude, patterned on this concept's samplex questions",
+"bookTitle": "Katzung's Basic & Clinical Pharmacology",
+"bookEdition": "16e",
+"bookChapter": "Ch. 29 Antipsychotic Agents & Lithium"
+},
+{
+"id": "GEN-PHARMA-PSY-009",
+"subject": "PHARMA",
+"topic": "Psychopharmacology Drugs",
+"lectureLabel": "Psychopharmacology Drugs",
+"questionType": "MCQ",
+"stem": "How does neuroleptic malignant syndrome differ from serotonin syndrome?",
+"choices": {
+"A": "NMS has slow onset and rigidity; serotonin syndrome is rapid with clonus and hyperreflexia",
+"B": "NMS has clonus; serotonin syndrome has rigidity",
+"C": "Both start within minutes",
+"D": "NMS is caused by SSRIs"
+},
+"correctAnswer": "A",
+"correctAnswerText": "NMS has slow onset and rigidity; serotonin syndrome is rapid with clonus and hyperreflexia",
+"rationale": "NMS develops over days with lead-pipe rigidity and low reflexes. Serotonin syndrome develops within hours with clonus and hyperreflexia.",
+"choiceRationales": {
+"A": "Correct. Onset and neuromuscular signs differ.",
+"B": "The features are reversed.",
+"C": "NMS develops over days.",
+"D": "NMS follows dopamine blockade."
+},
+"questionBankCategory": "GENERATED",
+"origin": "GENERATED",
+"generationSource": "Written by Claude, patterned on this concept's samplex questions",
+"bookTitle": "Katzung's Basic & Clinical Pharmacology",
+"bookEdition": "16e",
+"bookChapter": "Ch. 29 Antipsychotic Agents & Lithium"
+}
+],
+"Antidepressant classes and mechanisms (SSRI, SNRI, TCA, MAOI)": [
+{
+"id": "GEN-PHARMA-PSY-010",
+"subject": "PHARMA",
+"topic": "Psychopharmacology Drugs",
+"lectureLabel": "Psychopharmacology Drugs",
+"questionType": "MCQ",
+"stem": "Venlafaxine relieves depression by:",
+"choices": {
+"A": "Inhibiting serotonin and norepinephrine reuptake",
+"B": "Inhibiting MAO-A",
+"C": "Blocking 5-HT2 receptors only",
+"D": "Blocking alpha-2 receptors"
+},
+"correctAnswer": "A",
+"correctAnswerText": "Inhibiting serotonin and norepinephrine reuptake",
+"rationale": "Venlafaxine is an SNRI; at higher doses its noradrenergic effect can raise blood pressure.",
+"choiceRationales": {
+"A": "Correct. It is an SNRI.",
+"B": "MAOIs inhibit MAO.",
+"C": "Trazodone blocks 5-HT2 receptors.",
+"D": "Mirtazapine blocks alpha-2 receptors."
+},
+"questionBankCategory": "GENERATED",
+"origin": "GENERATED",
+"generationSource": "Written by Claude, patterned on this concept's samplex questions",
+"bookTitle": "Katzung's Basic & Clinical Pharmacology",
+"bookEdition": "16e",
+"bookChapter": "Ch. 30 Antidepressant Agents"
+},
+{
+"id": "GEN-PHARMA-PSY-011",
+"subject": "PHARMA",
+"topic": "Psychopharmacology Drugs",
+"lectureLabel": "Psychopharmacology Drugs",
+"questionType": "MCQ",
+"stem": "Mirtazapine raises serotonin and norepinephrine release by blocking:",
+"choices": {
+"A": "Presynaptic alpha-2 receptors",
+"B": "The serotonin transporter",
+"C": "MAO-B",
+"D": "D2 receptors"
+},
+"correctAnswer": "A",
+"correctAnswerText": "Presynaptic alpha-2 receptors",
+"rationale": "Blocking alpha-2 autoreceptors removes the brake on release. Its H1 blockade causes sedation and weight gain.",
+"choiceRationales": {
+"A": "Correct. It is an alpha-2 antagonist.",
+"B": "SSRIs block the serotonin transporter.",
+"C": "Selegiline inhibits MAO-B.",
+"D": "It does not block D2."
+},
+"questionBankCategory": "GENERATED",
+"origin": "GENERATED",
+"generationSource": "Written by Claude, patterned on this concept's samplex questions",
+"bookTitle": "Katzung's Basic & Clinical Pharmacology",
+"bookEdition": "16e",
+"bookChapter": "Ch. 30 Antidepressant Agents"
+}
+],
+"Choosing antidepressants and their other uses": [
+{
+"id": "GEN-PHARMA-PSY-012",
+"subject": "PHARMA",
+"topic": "Psychopharmacology Drugs",
+"lectureLabel": "Psychopharmacology Drugs",
+"questionType": "MCQ",
+"stem": "Which antidepressant is also used to help people stop smoking?",
+"choices": {
+"A": "Bupropion",
+"B": "Sertraline",
+"C": "Amitriptyline",
+"D": "Phenelzine"
+},
+"correctAnswer": "A",
+"correctAnswerText": "Bupropion",
+"rationale": "Bupropion inhibits dopamine and norepinephrine reuptake. It lowers the seizure threshold.",
+"choiceRationales": {
+"A": "Correct. Bupropion aids smoking cessation.",
+"B": "Sertraline is not used for smoking cessation.",
+"C": "Amitriptyline is used for neuropathic pain.",
+"D": "Phenelzine is an MAOI."
+},
+"questionBankCategory": "GENERATED",
+"origin": "GENERATED",
+"generationSource": "Written by Claude, patterned on this concept's samplex questions",
+"bookTitle": "Katzung's Basic & Clinical Pharmacology",
+"bookEdition": "16e",
+"bookChapter": "Ch. 30 Antidepressant Agents"
+},
+{
+"id": "GEN-PHARMA-PSY-013",
+"subject": "PHARMA",
+"topic": "Psychopharmacology Drugs",
+"lectureLabel": "Psychopharmacology Drugs",
+"questionType": "MCQ",
+"stem": "Which antidepressant class is often used at low dose for neuropathic pain and migraine prevention?",
+"choices": {
+"A": "Tricyclic antidepressants such as amitriptyline",
+"B": "MAO inhibitors",
+"C": "SSRIs such as fluoxetine",
+"D": "Bupropion"
+},
+"correctAnswer": "A",
+"correctAnswerText": "Tricyclic antidepressants such as amitriptyline",
+"rationale": "Low-dose amitriptyline or nortriptyline helps neuropathic pain and migraine. Duloxetine is another option.",
+"choiceRationales": {
+"A": "Correct. TCAs are used for pain.",
+"B": "MAOIs are not used for pain.",
+"C": "SSRIs are less effective for pain.",
+"D": "Bupropion is not a pain drug."
+},
+"questionBankCategory": "GENERATED",
+"origin": "GENERATED",
+"generationSource": "Written by Claude, patterned on this concept's samplex questions",
+"bookTitle": "Katzung's Basic & Clinical Pharmacology",
+"bookEdition": "16e",
+"bookChapter": "Ch. 30 Antidepressant Agents"
+}
+],
+"Antidepressant adverse effects: serotonin syndrome, tyramine crisis, QT, anticholinergic": [
+{
+"id": "GEN-PHARMA-PSY-014",
+"subject": "PHARMA",
+"topic": "Psychopharmacology Drugs",
+"lectureLabel": "Psychopharmacology Drugs",
+"questionType": "MCQ",
+"stem": "A patient on phenelzine eats aged cheese and develops a severe headache and very high blood pressure. Why?",
+"choices": {
+"A": "MAO inhibition lets dietary tyramine release large amounts of norepinephrine",
+"B": "Phenelzine blocks alpha-1 receptors",
+"C": "Cheese blocks phenelzine metabolism",
+"D": "Tyramine blocks serotonin reuptake"
+},
+"correctAnswer": "A",
+"correctAnswerText": "MAO inhibition lets dietary tyramine release large amounts of norepinephrine",
+"rationale": "Gut and liver MAO normally destroys tyramine. With it inhibited, tyramine reaches nerve endings and releases norepinephrine.",
+"choiceRationales": {
+"A": "Correct. This is the tyramine reaction.",
+"B": "Phenelzine does not block alpha-1.",
+"C": "The cheese effect is through tyramine.",
+"D": "Tyramine acts as a norepinephrine releaser."
+},
+"questionBankCategory": "GENERATED",
+"origin": "GENERATED",
+"generationSource": "Written by Claude, patterned on this concept's samplex questions",
+"bookTitle": "Katzung's Basic & Clinical Pharmacology",
+"bookEdition": "16e",
+"bookChapter": "Ch. 30 Antidepressant Agents"
+},
+{
+"id": "GEN-PHARMA-PSY-015",
+"subject": "PHARMA",
+"topic": "Psychopharmacology Drugs",
+"lectureLabel": "Psychopharmacology Drugs",
+"questionType": "MCQ",
+"stem": "Tricyclic antidepressant overdose is dangerous mainly because of:",
+"choices": {
+"A": "Sodium channel blockade with wide QRS and arrhythmias",
+"B": "Hypoglycemia",
+"C": "Respiratory alkalosis",
+"D": "Bleeding"
+},
+"correctAnswer": "A",
+"correctAnswerText": "Sodium channel blockade with wide QRS and arrhythmias",
+"rationale": "TCAs block cardiac sodium channels. Sodium bicarbonate is given for a QRS over 100 ms.",
+"choiceRationales": {
+"A": "Correct. Cardiac sodium channel block is the main danger.",
+"B": "Hypoglycemia is not the main danger.",
+"C": "Acidosis, not alkalosis, worsens toxicity.",
+"D": "Bleeding is not typical."
+},
+"questionBankCategory": "GENERATED",
+"origin": "GENERATED",
+"generationSource": "Written by Claude, patterned on this concept's samplex questions",
+"bookTitle": "Katzung's Basic & Clinical Pharmacology",
+"bookEdition": "16e",
+"bookChapter": "Ch. 30 Antidepressant Agents"
+}
+],
+"Lithium and mood stabilizers for bipolar disorder": [
+{
+"id": "GEN-PHARMA-PSY-016",
+"subject": "PHARMA",
+"topic": "Psychopharmacology Drugs",
+"lectureLabel": "Psychopharmacology Drugs",
+"questionType": "MCQ",
+"stem": "Which drug raises lithium levels and can cause toxicity?",
+"choices": {
+"A": "Hydrochlorothiazide",
+"B": "Theophylline",
+"C": "Acetazolamide",
+"D": "Caffeine"
+},
+"correctAnswer": "A",
+"correctAnswerText": "Hydrochlorothiazide",
+"rationale": "Thiazides cause sodium loss, and the proximal tubule then reabsorbs more sodium and lithium. NSAIDs and ACE inhibitors do the same.",
+"choiceRationales": {
+"A": "Correct. Thiazides raise lithium levels.",
+"B": "Theophylline lowers lithium levels.",
+"C": "Acetazolamide increases lithium excretion.",
+"D": "Caffeine increases lithium excretion."
+},
+"questionBankCategory": "GENERATED",
+"origin": "GENERATED",
+"generationSource": "Written by Claude, patterned on this concept's samplex questions",
+"bookTitle": "Katzung's Basic & Clinical Pharmacology",
+"bookEdition": "16e",
+"bookChapter": "Ch. 29 Antipsychotic Agents & Lithium"
+},
+{
+"id": "GEN-PHARMA-PSY-017",
+"subject": "PHARMA",
+"topic": "Psychopharmacology Drugs",
+"lectureLabel": "Psychopharmacology Drugs",
+"questionType": "MCQ",
+"stem": "A patient on long-term lithium has polyuria and thirst. This is due to:",
+"choices": {
+"A": "Nephrogenic diabetes insipidus",
+"B": "Central diabetes insipidus",
+"C": "Hyperglycemia",
+"D": "Hypercalcemia only"
+},
+"correctAnswer": "A",
+"correctAnswerText": "Nephrogenic diabetes insipidus",
+"rationale": "Lithium reduces the kidney's response to ADH. Amiloride can help.",
+"choiceRationales": {
+"A": "Correct. Lithium causes nephrogenic DI.",
+"B": "ADH secretion is normal.",
+"C": "Lithium does not cause diabetes mellitus.",
+"D": "Lithium can raise calcium but polyuria is mainly DI."
+},
+"questionBankCategory": "GENERATED",
+"origin": "GENERATED",
+"generationSource": "Written by Claude, patterned on this concept's samplex questions",
+"bookTitle": "Katzung's Basic & Clinical Pharmacology",
+"bookEdition": "16e",
+"bookChapter": "Ch. 29 Antipsychotic Agents & Lithium"
+}
+],
+"Benzodiazepines: choice, duration and anxiety use": [
+{
+"id": "GEN-PHARMA-PSY-018",
+"subject": "PHARMA",
+"topic": "Psychopharmacology Drugs",
+"lectureLabel": "Psychopharmacology Drugs",
+"questionType": "MCQ",
+"stem": "Which benzodiazepine is preferred in an elderly patient or in liver disease?",
+"choices": {
+"A": "Lorazepam",
+"B": "Diazepam",
+"C": "Chlordiazepoxide",
+"D": "Flurazepam"
+},
+"correctAnswer": "A",
+"correctAnswerText": "Lorazepam",
+"rationale": "Lorazepam, oxazepam and temazepam are glucuronidated without active metabolites, so they build up less.",
+"choiceRationales": {
+"A": "Correct. Lorazepam has no active metabolites.",
+"B": "Diazepam has long-acting active metabolites.",
+"C": "Chlordiazepoxide has long-acting active metabolites.",
+"D": "Flurazepam has long-acting active metabolites."
+},
+"questionBankCategory": "GENERATED",
+"origin": "GENERATED",
+"generationSource": "Written by Claude, patterned on this concept's samplex questions",
+"bookTitle": "Katzung's Basic & Clinical Pharmacology",
+"bookEdition": "16e",
+"bookChapter": "Ch. 22 Sedative-Hypnotic Drugs"
+},
+{
+"id": "GEN-PHARMA-PSY-019",
+"subject": "PHARMA",
+"topic": "Psychopharmacology Drugs",
+"lectureLabel": "Psychopharmacology Drugs",
+"questionType": "MCQ",
+"stem": "Which benzodiazepine has the most rapid onset and short action, but a higher risk of rebound anxiety?",
+"choices": {
+"A": "Alprazolam",
+"B": "Clonazepam",
+"C": "Chlordiazepoxide",
+"D": "Diazepam"
+},
+"correctAnswer": "A",
+"correctAnswerText": "Alprazolam",
+"rationale": "Alprazolam acts fast for panic but its short action makes withdrawal and rebound more likely.",
+"choiceRationales": {
+"A": "Correct. Alprazolam is fast and short-acting.",
+"B": "Clonazepam is long-acting.",
+"C": "Chlordiazepoxide is long-acting.",
+"D": "Diazepam is long-acting through metabolites."
+},
+"questionBankCategory": "GENERATED",
+"origin": "GENERATED",
+"generationSource": "Written by Claude, patterned on this concept's samplex questions",
+"bookTitle": "Katzung's Basic & Clinical Pharmacology",
+"bookEdition": "16e",
+"bookChapter": "Ch. 22 Sedative-Hypnotic Drugs"
+}
+],
+"Benzodiazepine mechanism, flumazenil and barbiturate comparison": [
+{
+"id": "GEN-PHARMA-PSY-020",
+"subject": "PHARMA",
+"topic": "Psychopharmacology Drugs",
+"lectureLabel": "Psychopharmacology Drugs",
+"questionType": "MCQ",
+"stem": "How do benzodiazepines differ from barbiturates at the GABA-A receptor?",
+"choices": {
+"A": "Benzodiazepines increase how often the channel opens; barbiturates increase how long it stays open",
+"B": "Both directly open the channel at any dose",
+"C": "Benzodiazepines block the channel",
+"D": "Barbiturates increase opening frequency"
+},
+"correctAnswer": "A",
+"correctAnswerText": "Benzodiazepines increase how often the channel opens; barbiturates increase how long it stays open",
+"rationale": "Barbiturates can also open the channel directly at high doses, which is why they are more dangerous in overdose.",
+"choiceRationales": {
+"A": "Correct. Frequency versus duration.",
+"B": "Only barbiturates act directly at high doses.",
+"C": "Benzodiazepines enhance, not block.",
+"D": "Barbiturates increase duration."
+},
+"questionBankCategory": "GENERATED",
+"origin": "GENERATED",
+"generationSource": "Written by Claude, patterned on this concept's samplex questions",
+"bookTitle": "Katzung's Basic & Clinical Pharmacology",
+"bookEdition": "16e",
+"bookChapter": "Ch. 22 Sedative-Hypnotic Drugs"
+},
+{
+"id": "GEN-PHARMA-PSY-021",
+"subject": "PHARMA",
+"topic": "Psychopharmacology Drugs",
+"lectureLabel": "Psychopharmacology Drugs",
+"questionType": "MCQ",
+"stem": "Flumazenil should be used with caution because it can:",
+"choices": {
+"A": "Trigger seizures in patients dependent on benzodiazepines",
+"B": "Cause respiratory depression",
+"C": "Worsen opioid overdose",
+"D": "Cause hypertension crisis with tyramine"
+},
+"correctAnswer": "A",
+"correctAnswerText": "Trigger seizures in patients dependent on benzodiazepines",
+"rationale": "Abrupt reversal can cause withdrawal seizures, especially if a TCA was also taken.",
+"choiceRationales": {
+"A": "Correct. Seizures are the main risk.",
+"B": "It does not depress breathing.",
+"C": "It has no effect on opioids.",
+"D": "Tyramine crises occur with MAOIs."
+},
+"questionBankCategory": "GENERATED",
+"origin": "GENERATED",
+"generationSource": "Written by Claude, patterned on this concept's samplex questions",
+"bookTitle": "Katzung's Basic & Clinical Pharmacology",
+"bookEdition": "16e",
+"bookChapter": "Ch. 22 Sedative-Hypnotic Drugs"
+}
+],
+"Anxiety biology and non-benzodiazepine anxiolytics (buspirone, SSRIs)": [
+{
+"id": "GEN-PHARMA-PSY-022",
+"subject": "PHARMA",
+"topic": "Psychopharmacology Drugs",
+"lectureLabel": "Psychopharmacology Drugs",
+"questionType": "MCQ",
+"stem": "For long-term treatment of generalized anxiety disorder, first-line drugs are:",
+"choices": {
+"A": "SSRIs or SNRIs",
+"B": "Barbiturates",
+"C": "Long-term high-dose benzodiazepines alone",
+"D": "Antipsychotics"
+},
+"correctAnswer": "A",
+"correctAnswerText": "SSRIs or SNRIs",
+"rationale": "SSRIs and SNRIs treat anxiety without dependence. Benzodiazepines are for short-term relief.",
+"choiceRationales": {
+"A": "Correct. SSRIs and SNRIs are first-line.",
+"B": "Barbiturates are unsafe for anxiety.",
+"C": "Long-term benzodiazepines risk dependence.",
+"D": "Antipsychotics are not first-line."
+},
+"questionBankCategory": "GENERATED",
+"origin": "GENERATED",
+"generationSource": "Written by Claude, patterned on this concept's samplex questions",
+"bookTitle": "Katzung's Basic & Clinical Pharmacology",
+"bookEdition": "16e",
+"bookChapter": "Ch. 30 Antidepressant Agents"
+},
+{
+"id": "GEN-PHARMA-PSY-023",
+"subject": "PHARMA",
+"topic": "Psychopharmacology Drugs",
+"lectureLabel": "Psychopharmacology Drugs",
+"questionType": "MCQ",
+"stem": "Why must patients be told that buspirone does not work right away?",
+"choices": {
+"A": "Its anxiolytic effect takes 1–2 weeks",
+"B": "It works only during panic attacks",
+"C": "It acts within minutes but wears off",
+"D": "It is a benzodiazepine"
+},
+"correctAnswer": "A",
+"correctAnswerText": "Its anxiolytic effect takes 1–2 weeks",
+"rationale": "Buspirone is a 5-HT1A partial agonist and has a delayed onset, so it is not used for acute anxiety.",
+"choiceRationales": {
+"A": "Correct. It takes weeks to work.",
+"B": "It is taken regularly, not as needed.",
+"C": "It does not act within minutes.",
+"D": "It is not a benzodiazepine."
+},
+"questionBankCategory": "GENERATED",
+"origin": "GENERATED",
+"generationSource": "Written by Claude, patterned on this concept's samplex questions",
+"bookTitle": "Katzung's Basic & Clinical Pharmacology",
+"bookEdition": "16e",
+"bookChapter": "Ch. 22 Sedative-Hypnotic Drugs"
+}
+]
 }
 }
 }
