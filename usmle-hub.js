@@ -912,11 +912,13 @@
      attempts stay in the outbox until a normal send confirms them. */
   function beaconAll() {
     if (!navigator.sendBeacon || !token()) return;
+    var access='';try{access=sessionStorage.getItem('bmsom-site-access-token-v1')||'';}catch(_){}
+    if(!access)return;
     pendingSubjects().forEach(function (subj) {
       var batch = outbox(subj).slice(0, BATCH);
       if (!batch.length) return;
       try {
-        navigator.sendBeacon(BEACON_URL(), new Blob([JSON.stringify({ fn: 'commitSamplexHubRound', args: [payload(subj, batch)] })], { type: 'text/plain;charset=utf-8' }));
+        navigator.sendBeacon(BEACON_URL(), new Blob([JSON.stringify({ fn: 'commitSamplexHubRound', args: [payload(subj, batch)], gateToken: access })], { type: 'text/plain;charset=utf-8' }));
       } catch (e) {}
     });
   }
