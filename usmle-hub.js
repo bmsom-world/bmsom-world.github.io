@@ -119,6 +119,8 @@
     '#usHub .usAns{font-weight:700;margin-top:6px;color:var(--ink)}',
     '#usHub .usRat{margin-top:8px;font-size:14px;color:var(--ink)}#usHub .usRat .s-h{font-weight:700;color:var(--mute);margin-right:6px}',
     '#usHub .usXp{margin-top:10px;font-size:14px;background:var(--p2);border:1px solid var(--line);border-radius:6px;padding:10px 12px;color:var(--ink)}',
+    /* justified stems, per-choice rationales and the full rationale */
+    '#usHub .usQ,#usHub .usWhy,#usHub .usXp,#usHub .usRat{text-align:justify;text-justify:inter-word;-webkit-hyphens:auto;hyphens:auto}',
     '#usHub .usXp summary{cursor:pointer;font-weight:700;color:var(--blue)}',
     '#usHub .usNav{display:flex;align-items:center;justify-content:space-between;gap:10px;margin-top:14px}',
     '#usHub .usNb{border:1px solid var(--blue2);background:var(--blue2);color:#fff;border-radius:4px;padding:9px 18px;font-weight:700;min-height:42px}',
@@ -190,6 +192,7 @@
   style.id = 'usHubStyle';
   style.textContent = css;
   document.head.appendChild(style);
+  if (!document.documentElement.lang) document.documentElement.lang = 'en'; /* lets justified text hyphenate long words */
 
   /* ---------- text rendering: keep the bank's bold/underline, add the site colour code ---------- */
   var COLOR_RULES = [

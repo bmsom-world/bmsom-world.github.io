@@ -113,6 +113,8 @@
     '#sxHub .sxRat{margin-top:8px;font-size:14px;color:var(--ink)}#sxHub .sxRat .s-h{font-weight:700;color:var(--mute);margin-right:6px}',
     '#sxHub .sxXp{margin-top:10px;font-size:14px;background:var(--p2);border:1px solid var(--line);border-radius:6px;padding:10px 12px;color:var(--ink)}',
     '#sxHub .sxXp summary{cursor:pointer;font-weight:700;color:var(--blue)}',
+    /* justified stems, per-choice rationales and the full rationale */
+    '#sxHub .sxQ,#sxHub .sxWhy,#sxHub .sxXp,#sxHub .sxRat{text-align:justify;text-justify:inter-word;-webkit-hyphens:auto;hyphens:auto}',
     '#sxHub .sxNav{display:flex;align-items:center;justify-content:space-between;gap:10px;margin-top:14px}',
     '#sxHub .sxNb{border:1px solid var(--blue2);background:var(--blue2);color:#fff;border-radius:4px;padding:9px 18px;font-weight:700;min-height:42px}',
     '#sxHub .sxNb:hover:not(:disabled){filter:brightness(1.1)}',
@@ -183,6 +185,7 @@
   style.id = 'sxHubStyle';
   style.textContent = css;
   document.head.appendChild(style);
+  if (!document.documentElement.lang) document.documentElement.lang = 'en'; /* lets justified text hyphenate long words */
 
   /* ---------- text rendering: keep the bank's bold/underline, add the site colour code ---------- */
   var COLOR_RULES = [
