@@ -13,18 +13,18 @@
 "questionType": "MCQ",
 "stem": "The uterus enlarges during pregnancy mainly through:",
 "choices": {
-"A": "Hyperplasia alone",
-"B": "Hypertrophy alone",
-"C": "Metaplasia of smooth muscle",
-"D": "Both hypertrophy and hyperplasia of smooth muscle"
+"A": "Hyperplasia of smooth muscle alone",
+"B": "Metaplasia of smooth muscle",
+"C": "Hypertrophy of smooth muscle alone",
+"D": "Hypertrophy and hyperplasia together"
 },
 "correctAnswer": "D",
-"correctAnswerText": "Both hypertrophy and hyperplasia of smooth muscle",
+"correctAnswerText": "Hypertrophy and hyperplasia together",
 "rationale": "Estrogen drives smooth muscle cells to both enlarge and divide.",
 "choiceRationales": {
 "A": "Cells also enlarge.",
-"B": "Cells also divide.",
-"C": "No change of cell type occurs.",
+"B": "No change of cell type occurs.",
+"C": "Cells also divide.",
 "D": "Correct."
 },
 "questionBankCategory": "GENERATED",
@@ -133,10 +133,10 @@
 "questionType": "MCQ",
 "stem": "In a chronic smoker, the bronchial epithelium changes from ciliated columnar to stratified squamous. This is:",
 "choices": {
-"A": "Dysplasia",
-"B": "Hyperplasia",
+"A": "Squamous dysplasia",
+"B": "Basal cell hyperplasia",
 "C": "Squamous metaplasia",
-"D": "Atrophy"
+"D": "Epithelial atrophy"
 },
 "correctAnswer": "C",
 "correctAnswerText": "Squamous metaplasia",
@@ -193,13 +193,13 @@
 "questionType": "MCQ",
 "stem": "Which finding shows that cell injury is still reversible?",
 "choices": {
-"A": "Karyolysis",
-"B": "Large amorphous densities in mitochondria",
+"A": "Karyolysis of the nucleus",
+"B": "Amorphous mitochondrial densities",
 "C": "Rupture of lysosomes",
-"D": "Cellular swelling with small cytoplasmic blebs"
+"D": "Cell swelling with small blebs"
 },
 "correctAnswer": "D",
-"correctAnswerText": "Cellular swelling with small cytoplasmic blebs",
+"correctAnswerText": "Cell swelling with small blebs",
 "rationale": "Swelling and fatty change are reversible; nuclear loss and lysosome rupture are not.",
 "choiceRationales": {
 "A": "Nuclear dissolution means death.",
@@ -222,13 +222,13 @@
 "questionType": "MCQ",
 "stem": "The two events that best mark irreversible injury are:",
 "choices": {
-"A": "Glycogen loss and fatty change",
-"B": "Ribosome detachment and blebbing",
-"C": "Mitochondrial dysfunction that cannot be restored and profound membrane damage",
-"D": "Cell swelling and ER dilation"
+"A": "Glycogen loss and fatty change in the cytoplasm",
+"B": "Ribosome detachment and blebbing of the cell surface",
+"C": "Lasting mitochondrial failure and severe membrane damage",
+"D": "Cell swelling and dilation of the endoplasmic reticulum"
 },
 "correctAnswer": "C",
-"correctAnswerText": "Mitochondrial dysfunction that cannot be restored and profound membrane damage",
+"correctAnswerText": "Lasting mitochondrial failure and severe membrane damage",
 "rationale": "Once mitochondria fail and membranes break, the cell cannot recover.",
 "choiceRationales": {
 "A": "These are reversible changes.",
@@ -253,13 +253,13 @@
 "questionType": "MCQ",
 "stem": "The first biochemical effect of hypoxia in a cell is:",
 "choices": {
-"A": "DNA fragmentation",
-"B": "Reduced oxidative phosphorylation and ATP production",
-"C": "Calcium efflux from the cell",
-"D": "Lysosomal enzyme release"
+"A": "Fragmentation of nuclear DNA",
+"B": "Less ATP from oxidative phosphorylation",
+"C": "Calcium efflux out of the cell",
+"D": "Release of lysosomal enzymes into the cytosol"
 },
 "correctAnswer": "B",
-"correctAnswerText": "Reduced oxidative phosphorylation and ATP production",
+"correctAnswerText": "Less ATP from oxidative phosphorylation",
 "rationale": "Falling ATP slows the sodium pump, so the cell swells.",
 "choiceRationales": {
 "A": "This comes later.",
@@ -282,9 +282,9 @@
 "questionType": "MCQ",
 "stem": "Failure of the Na+/K+ ATPase in hypoxic injury leads first to:",
 "choices": {
-"A": "Apoptosis",
-"B": "Calcification",
-"C": "Nuclear pyknosis",
+"A": "Activation of apoptosis",
+"B": "Dystrophic calcification",
+"C": "Nuclear pyknosis and karyorrhexis",
 "D": "Cell swelling from water entry"
 },
 "correctAnswer": "D",
@@ -313,9 +313,9 @@
 "questionType": "MCQ",
 "stem": "Coagulative necrosis is the typical pattern in infarcts of the:",
 "choices": {
-"A": "Lung abscess",
-"B": "Pancreas",
-"C": "Brain",
+"A": "Lung with abscess formation",
+"B": "Pancreas and peripancreatic fat",
+"C": "Brain and spinal cord",
 "D": "Kidney, heart and spleen"
 },
 "correctAnswer": "D",
@@ -343,12 +343,12 @@
 "stem": "Cell outlines are preserved for days in coagulative necrosis because:",
 "choices": {
 "A": "The cells are still alive",
-"B": "Proteins and enzymes are denatured, so the cells are not digested",
-"C": "Calcium is deposited",
-"D": "Neutrophils are absent"
+"B": "Proteins and enzymes are denatured",
+"C": "Calcium is deposited in the cells",
+"D": "Neutrophils never reach the area"
 },
 "correctAnswer": "B",
-"correctAnswerText": "Proteins and enzymes are denatured, so the cells are not digested",
+"correctAnswerText": "Proteins and enzymes are denatured",
 "rationale": "Denatured enzymes cannot break down the dead cells.",
 "choiceRationales": {
 "A": "The cells are dead.",
@@ -373,13 +373,13 @@
 "questionType": "MCQ",
 "stem": "A brain infarct becomes liquefactive because:",
 "choices": {
-"A": "Microglia lay down collagen",
-"B": "Brain tissue has much lipid and little stroma and is digested by enzymes",
-"C": "Brain proteins cannot denature",
+"A": "Microglia lay down collagen in the infarct",
+"B": "Lipid-rich tissue with little stroma is digested",
+"C": "Brain proteins cannot be denatured",
 "D": "Neutrophils never enter the brain"
 },
 "correctAnswer": "B",
-"correctAnswerText": "Brain tissue has much lipid and little stroma and is digested by enzymes",
+"correctAnswerText": "Lipid-rich tissue with little stroma is digested",
 "rationale": "The dead tissue becomes a fluid-filled cavity.",
 "choiceRationales": {
 "A": "Gliosis, not collagen, follows.",
@@ -402,10 +402,10 @@
 "questionType": "MCQ",
 "stem": "A bacterial abscess shows liquefactive necrosis mainly because:",
 "choices": {
-"A": "Proteins are denatured",
+"A": "Tissue proteins are denatured in place",
 "B": "Neutrophil enzymes digest the dead tissue",
-"C": "Fat is saponified",
-"D": "Caseous material forms"
+"C": "Fat is saponified by released lipase",
+"D": "Caseous material forms in a granuloma"
 },
 "correctAnswer": "B",
 "correctAnswerText": "Neutrophil enzymes digest the dead tissue",
@@ -434,12 +434,12 @@
 "stem": "Caseous necrosis looks under the microscope like:",
 "choices": {
 "A": "Fat cells with chalky deposits",
-"B": "Ghost outlines of cells",
-"C": "Amorphous granular pink debris surrounded by a granuloma",
-"D": "A cavity of neutrophils"
+"B": "Ghost outlines of dead cells",
+"C": "Granular pink debris inside a granuloma",
+"D": "A cavity filled with neutrophils"
 },
 "correctAnswer": "C",
-"correctAnswerText": "Amorphous granular pink debris surrounded by a granuloma",
+"correctAnswerText": "Granular pink debris inside a granuloma",
 "rationale": "Tissue architecture is lost; the cheesy material sits within epithelioid cells and giant cells.",
 "choiceRationales": {
 "A": "That is fat necrosis.",
@@ -493,13 +493,13 @@
 "questionType": "MCQ",
 "stem": "In acute pancreatitis, chalky white spots in the fat are due to:",
 "choices": {
-"A": "Coagulation of proteins",
-"B": "Iron deposition",
-"C": "Lipase release and saponification of fatty acids with calcium",
-"D": "Caseation"
+"A": "Coagulation of tissue proteins",
+"B": "Iron deposition from old bleeding",
+"C": "Lipase release and calcium soap formation",
+"D": "Caseation within granulomas"
 },
 "correctAnswer": "C",
-"correctAnswerText": "Lipase release and saponification of fatty acids with calcium",
+"correctAnswerText": "Lipase release and calcium soap formation",
 "rationale": "This enzymatic fat necrosis is visible at surgery.",
 "choiceRationales": {
 "A": "Not the mechanism.",
@@ -553,13 +553,13 @@
 "questionType": "MCQ",
 "stem": "Wet gangrene differs from dry gangrene in that wet gangrene has:",
 "choices": {
-"A": "Caseous necrosis",
+"A": "Caseous necrosis in the limb",
 "B": "Only coagulative necrosis",
 "C": "No loss of blood supply",
-"D": "Superimposed bacterial infection with liquefactive necrosis"
+"D": "Bacterial infection with liquefaction"
 },
 "correctAnswer": "D",
-"correctAnswerText": "Superimposed bacterial infection with liquefactive necrosis",
+"correctAnswerText": "Bacterial infection with liquefaction",
 "rationale": "Dry gangrene is mainly coagulative necrosis from ischemia.",
 "choiceRationales": {
 "A": "Not typical.",
@@ -582,10 +582,10 @@
 "questionType": "MCQ",
 "stem": "Gangrene of a diabetic foot begins with:",
 "choices": {
-"A": "Autoimmune attack",
+"A": "Autoimmune attack on the toes",
 "B": "Ischemia from vascular disease",
-"C": "Viral infection",
-"D": "Fat necrosis"
+"C": "Viral infection of the skin",
+"D": "Fat necrosis of the sole"
 },
 "correctAnswer": "B",
 "correctAnswerText": "Ischemia from vascular disease",
@@ -642,13 +642,13 @@
 "questionType": "MCQ",
 "stem": "BCL-2 protects cells from apoptosis by:",
 "choices": {
-"A": "Preventing mitochondrial release of cytochrome c",
-"B": "Activating caspases",
-"C": "Binding Fas ligand",
-"D": "Cleaving DNA"
+"A": "Blocking cytochrome c release",
+"B": "Activating executioner caspases",
+"C": "Binding the Fas ligand",
+"D": "Cleaving nuclear DNA"
 },
 "correctAnswer": "A",
-"correctAnswerText": "Preventing mitochondrial release of cytochrome c",
+"correctAnswerText": "Blocking cytochrome c release",
 "rationale": "BAX and BAK promote cytochrome c release; BCL-2 blocks them.",
 "choiceRationales": {
 "A": "Correct.",
@@ -671,13 +671,13 @@
 "questionType": "MCQ",
 "stem": "Necroptosis differs from apoptosis because it:",
 "choices": {
-"A": "Never occurs in disease",
-"B": "Produces apoptotic bodies",
-"C": "Depends on caspase-8 activity",
-"D": "Is programmed but ends with membrane rupture and inflammation"
+"A": "Never occurs in human disease",
+"B": "Produces apoptotic bodies like apoptosis",
+"C": "Depends on active caspase-8 to proceed",
+"D": "Ends with membrane rupture and inflammation"
 },
 "correctAnswer": "D",
-"correctAnswerText": "Is programmed but ends with membrane rupture and inflammation",
+"correctAnswerText": "Ends with membrane rupture and inflammation",
 "rationale": "It uses RIPK1 and RIPK3 and is caspase-independent.",
 "choiceRationales": {
 "A": "It occurs in several diseases.",
@@ -733,11 +733,11 @@
 "choices": {
 "A": "Iron from broken-down hemoglobin",
 "B": "An exogenous pigment from smoke",
-"C": "Bile pigment",
-"D": "A wear-and-tear pigment from lipid peroxidation, seen in aging heart and liver"
+"C": "Bile pigment from heme breakdown",
+"D": "A wear-and-tear pigment of aging cells"
 },
 "correctAnswer": "D",
-"correctAnswerText": "A wear-and-tear pigment from lipid peroxidation, seen in aging heart and liver",
+"correctAnswerText": "A wear-and-tear pigment of aging cells",
 "rationale": "It is golden-brown and harmless, but marks free-radical injury.",
 "choiceRationales": {
 "A": "That is hemosiderin.",
@@ -791,13 +791,13 @@
 "questionType": "MCQ",
 "stem": "Dystrophic calcification occurs:",
 "choices": {
-"A": "In dead or dying tissue with normal serum calcium",
-"B": "Only in the kidney",
-"C": "Only in healthy tissue",
+"A": "In dead tissue with normal serum calcium",
+"B": "Only in the kidney and lungs",
+"C": "Only in healthy, uninjured tissue",
 "D": "Only when serum calcium is high"
 },
 "correctAnswer": "A",
-"correctAnswerText": "In dead or dying tissue with normal serum calcium",
+"correctAnswerText": "In dead tissue with normal serum calcium",
 "rationale": "Examples include atheromas, damaged valves and caseous foci.",
 "choiceRationales": {
 "A": "Correct.",
@@ -852,12 +852,12 @@
 "stem": "Long-term phenobarbital use enlarges hepatocytes because of:",
 "choices": {
 "A": "Mitochondrial swelling",
-"B": "Hypertrophy of smooth endoplasmic reticulum",
+"B": "Smooth ER hypertrophy",
 "C": "Lysosomal rupture",
 "D": "Fatty change"
 },
 "correctAnswer": "B",
-"correctAnswerText": "Hypertrophy of smooth endoplasmic reticulum",
+"correctAnswerText": "Smooth ER hypertrophy",
 "rationale": "More SER means more cytochrome P450 for drug metabolism.",
 "choiceRationales": {
 "A": "Not the change.",
@@ -881,12 +881,12 @@
 "stem": "Autophagy in starving cells helps them survive by:",
 "choices": {
 "A": "Activating inflammation",
-"B": "Digesting their own organelles to recycle nutrients",
+"B": "Recycling their own organelles",
 "C": "Releasing cytochrome c",
 "D": "Increasing cell division"
 },
 "correctAnswer": "B",
-"correctAnswerText": "Digesting their own organelles to recycle nutrients",
+"correctAnswerText": "Recycling their own organelles",
 "rationale": "It is a key process in atrophy.",
 "choiceRationales": {
 "A": "Not its role.",
@@ -942,13 +942,13 @@
 "questionType": "MCQ",
 "stem": "Chronic inflammation differs from acute inflammation mainly by:",
 "choices": {
-"A": "Neutrophils and edema",
-"B": "No fibrosis",
+"A": "Neutrophils with edema and fibrin",
+"B": "Absence of any fibrosis",
 "C": "Sudden onset and short duration",
-"D": "Lymphocytes and macrophages with simultaneous tissue destruction and repair"
+"D": "Lymphocytes, macrophages and repair"
 },
 "correctAnswer": "D",
-"correctAnswerText": "Lymphocytes and macrophages with simultaneous tissue destruction and repair",
+"correctAnswerText": "Lymphocytes, macrophages and repair",
 "rationale": "Fibrosis and new vessels are common in chronic inflammation.",
 "choiceRationales": {
 "A": "That is acute.",
@@ -974,12 +974,12 @@
 "stem": "A blister from a mild burn contains fluid that is:",
 "choices": {
 "A": "Pure blood",
-"B": "A transudate-like serous fluid, low in cells",
+"B": "Serous fluid, low in cells",
 "C": "A fibrinous exudate",
 "D": "A purulent exudate"
 },
 "correctAnswer": "B",
-"correctAnswerText": "A transudate-like serous fluid, low in cells",
+"correctAnswerText": "Serous fluid, low in cells",
 "rationale": "Mild injury causes serous inflammation with few cells.",
 "choiceRationales": {
 "A": "Not hemorrhage.",
@@ -1002,13 +1002,13 @@
 "questionType": "MCQ",
 "stem": "The most common mechanism of increased vascular permeability in acute inflammation is:",
 "choices": {
-"A": "Endothelial cell contraction in postcapillary venules",
+"A": "Endothelial contraction in venules",
 "B": "New vessel formation",
 "C": "Direct endothelial injury",
 "D": "Leukocyte-mediated injury"
 },
 "correctAnswer": "A",
-"correctAnswerText": "Endothelial cell contraction in postcapillary venules",
+"correctAnswerText": "Endothelial contraction in venules",
 "rationale": "Histamine and similar mediators cause a rapid, short-lived leak.",
 "choiceRationales": {
 "A": "Correct.",
@@ -1123,13 +1123,13 @@
 "stem": "The most efficient bactericidal system in neutrophils is:",
 "choices": {
 "A": "Major basic protein",
-"B": "Lysozyme alone",
-"C": "The H2O2-myeloperoxidase-halide system producing hypochlorite",
-"D": "Nitric oxide alone"
+"B": "Lysozyme acting alone",
+"C": "The myeloperoxidase-H2O2 system",
+"D": "Nitric oxide acting alone"
 },
 "correctAnswer": "C",
-"correctAnswerText": "The H2O2-myeloperoxidase-halide system producing hypochlorite",
-"rationale": "Myeloperoxidase converts H2O2 and chloride to HOCl.",
+"correctAnswerText": "The myeloperoxidase-H2O2 system",
+"rationale": "Myeloperoxidase converts H2O2 and chloride to HOCl. It produces hypochlorite.",
 "choiceRationales": {
 "A": "Eosinophil protein for parasites.",
 "B": "Weaker.",
@@ -1182,13 +1182,13 @@
 "questionType": "MCQ",
 "stem": "Toll-like receptors on dendritic cells and macrophages recognize:",
 "choices": {
-"A": "Only self proteins",
-"B": "Pathogen-associated molecular patterns such as LPS",
-"C": "MHC molecules",
+"A": "Only normal self proteins",
+"B": "Microbial patterns such as LPS",
+"C": "MHC molecules on other cells",
 "D": "Antibody-antigen complexes only"
 },
 "correctAnswer": "B",
-"correctAnswerText": "Pathogen-associated molecular patterns such as LPS",
+"correctAnswerText": "Microbial patterns such as LPS",
 "rationale": "TLR4 with CD14 recognizes LPS.",
 "choiceRationales": {
 "A": "They detect microbes and damage signals.",
@@ -1211,13 +1211,13 @@
 "questionType": "MCQ",
 "stem": "The inflammasome responds to uric acid crystals by activating:",
 "choices": {
-"A": "Histamine release",
-"B": "Caspase-1, which produces active IL-1",
-"C": "Interferon-gamma",
-"D": "Complement C3"
+"A": "Histamine release from mast cells",
+"B": "Caspase-1, making active IL-1",
+"C": "Interferon-gamma from T cells",
+"D": "Complement C3 in plasma"
 },
 "correctAnswer": "B",
-"correctAnswerText": "Caspase-1, which produces active IL-1",
+"correctAnswerText": "Caspase-1, making active IL-1",
 "rationale": "This explains acute inflammation in gout.",
 "choiceRationales": {
 "A": "Not the inflammasome.",
@@ -1242,13 +1242,13 @@
 "questionType": "MCQ",
 "stem": "Histamine causes which early change in acute inflammation?",
 "choices": {
-"A": "Fever",
-"B": "Fibrosis",
+"A": "Fever through the hypothalamus",
+"B": "Fibrosis of injured tissue",
 "C": "Chemotaxis of neutrophils",
-"D": "Arteriolar dilation and increased venular permeability"
+"D": "Arteriolar dilation and leaky venules"
 },
 "correctAnswer": "D",
-"correctAnswerText": "Arteriolar dilation and increased venular permeability",
+"correctAnswerText": "Arteriolar dilation and leaky venules",
 "rationale": "It is released from mast cells within seconds.",
 "choiceRationales": {
 "A": "IL-1 and TNF cause fever.",
@@ -1273,11 +1273,11 @@
 "choices": {
 "A": "Neutrophil chemotaxis",
 "B": "Vasodilation and fever",
-"C": "Bronchospasm and increased vascular permeability",
+"C": "Bronchospasm and leaky vessels",
 "D": "Platelet aggregation"
 },
 "correctAnswer": "C",
-"correctAnswerText": "Bronchospasm and increased vascular permeability",
+"correctAnswerText": "Bronchospasm and leaky vessels",
 "rationale": "LTB4 is the chemotactic leukotriene.",
 "choiceRationales": {
 "A": "That is LTB4.",
@@ -1302,12 +1302,12 @@
 "choices": {
 "A": "Histamine release",
 "B": "Lipoxygenase",
-"C": "Cyclooxygenase, lowering prostaglandin production",
+"C": "Cyclooxygenase",
 "D": "Phospholipase A2"
 },
 "correctAnswer": "C",
-"correctAnswerText": "Cyclooxygenase, lowering prostaglandin production",
-"rationale": "Less prostaglandin means less vasodilation, pain and fever.",
+"correctAnswerText": "Cyclooxygenase",
+"rationale": "Less prostaglandin means less vasodilation, pain and fever. Less COX activity means fewer prostaglandins.",
 "choiceRationales": {
 "A": "Not its action.",
 "B": "Not affected by aspirin.",
@@ -1391,13 +1391,13 @@
 "questionType": "MCQ",
 "stem": "Fever in acute inflammation is caused mainly by:",
 "choices": {
-"A": "Complement C3b",
-"B": "Bradykinin",
-"C": "Histamine",
-"D": "IL-1 and TNF raising hypothalamic prostaglandin E2"
+"A": "Complement C3b on microbes",
+"B": "Bradykinin from kininogen",
+"C": "Histamine from mast cells",
+"D": "IL-1 and TNF raising brain PGE2"
 },
 "correctAnswer": "D",
-"correctAnswerText": "IL-1 and TNF raising hypothalamic prostaglandin E2",
+"correctAnswerText": "IL-1 and TNF raising brain PGE2",
 "rationale": "NSAIDs lower fever by blocking prostaglandin synthesis.",
 "choiceRationales": {
 "A": "An opsonin.",
@@ -1421,12 +1421,12 @@
 "stem": "Anemia of chronic inflammation is caused by:",
 "choices": {
 "A": "Vitamin B12 deficiency",
-"B": "Hemolysis",
-"C": "Hepcidin, which traps iron in stores",
+"B": "Hemolysis of red cells",
+"C": "Hepcidin trapping iron in stores",
 "D": "Bone marrow fibrosis"
 },
 "correctAnswer": "C",
-"correctAnswerText": "Hepcidin, which traps iron in stores",
+"correctAnswerText": "Hepcidin trapping iron in stores",
 "rationale": "IL-6 stimulates hepcidin production in the liver.",
 "choiceRationales": {
 "A": "Not the mechanism.",
@@ -1480,13 +1480,13 @@
 "questionType": "MCQ",
 "stem": "An ulcer is defined as:",
 "choices": {
-"A": "Fluid within a body cavity",
-"B": "A local loss of the surface epithelium with inflamed, necrotic tissue beneath",
+"A": "Fluid collecting within a body cavity",
+"B": "Loss of surface epithelium with inflamed base",
 "C": "A collection of pus within tissue",
-"D": "A fibrous scar"
+"D": "A fibrous scar after healing"
 },
 "correctAnswer": "B",
-"correctAnswerText": "A local loss of the surface epithelium with inflamed, necrotic tissue beneath",
+"correctAnswerText": "Loss of surface epithelium with inflamed base",
 "rationale": "Peptic ulcers are a classic example.",
 "choiceRationales": {
 "A": "That is an effusion.",
@@ -1540,13 +1540,13 @@
 "questionType": "MCQ",
 "stem": "Eosinophils are especially prominent in:",
 "choices": {
-"A": "Viral hepatitis",
-"B": "Tuberculosis",
-"C": "Parasitic infections and allergic reactions",
+"A": "Acute viral hepatitis",
+"B": "Pulmonary tuberculosis",
+"C": "Parasites and allergies",
 "D": "Acute bacterial meningitis"
 },
 "correctAnswer": "C",
-"correctAnswerText": "Parasitic infections and allergic reactions",
+"correctAnswerText": "Parasites and allergies",
 "rationale": "Major basic protein kills helminths.",
 "choiceRationales": {
 "A": "Lymphocytes.",
@@ -1572,9 +1572,9 @@
 "stem": "In a tuberculous granuloma, epithelioid cells are activated by:",
 "choices": {
 "A": "Interferon-gamma from Th1 cells",
-"B": "IgE",
-"C": "IL-4",
-"D": "IL-10"
+"B": "IgE from plasma cells",
+"C": "IL-4 from Th2 cells",
+"D": "IL-10 from regulatory T cells"
 },
 "correctAnswer": "A",
 "correctAnswerText": "Interferon-gamma from Th1 cells",
@@ -1600,14 +1600,14 @@
 "questionType": "MCQ",
 "stem": "A foreign body granuloma forms around:",
 "choices": {
-"A": "Allergens",
-"B": "Mycobacteria only",
-"C": "Immune complexes",
-"D": "Inert material such as suture that cannot be digested"
+"A": "Inhaled allergens",
+"B": "Mycobacteria and fungi only",
+"C": "Circulating immune complexes",
+"D": "Inert material such as suture"
 },
 "correctAnswer": "D",
-"correctAnswerText": "Inert material such as suture that cannot be digested",
-"rationale": "Immune granulomas form against persistent antigens like TB.",
+"correctAnswerText": "Inert material such as suture",
+"rationale": "Immune granulomas form against persistent antigens like TB. The material cannot be digested.",
 "choiceRationales": {
 "A": "Not granulomatous.",
 "B": "That is an immune granuloma.",
@@ -1631,14 +1631,14 @@
 "questionType": "MCQ",
 "stem": "Granulation tissue is made of:",
 "choices": {
-"A": "New capillaries, fibroblasts and loose connective tissue with inflammatory cells",
+"A": "New capillaries and fibroblasts",
 "B": "Epithelioid cells and giant cells",
 "C": "Mature collagen only",
 "D": "Neutrophils and fibrin only"
 },
 "correctAnswer": "A",
-"correctAnswerText": "New capillaries, fibroblasts and loose connective tissue with inflammatory cells",
-"rationale": "It is pink, soft and granular on the surface of healing wounds.",
+"correctAnswerText": "New capillaries and fibroblasts",
+"rationale": "It is pink, soft and granular on the surface of healing wounds. It also has loose connective tissue and inflammatory cells.",
 "choiceRationales": {
 "A": "Correct.",
 "B": "That is a granuloma.",
@@ -1660,13 +1660,13 @@
 "questionType": "MCQ",
 "stem": "Healing by second intention differs from first intention by:",
 "choices": {
-"A": "More granulation tissue and wound contraction",
-"B": "No scar",
-"C": "Faster closure",
-"D": "Less inflammation"
+"A": "More granulation tissue and contraction",
+"B": "Healing with no scar at all",
+"C": "Faster closure of the wound",
+"D": "Less inflammation at the wound"
 },
 "correctAnswer": "A",
-"correctAnswerText": "More granulation tissue and wound contraction",
+"correctAnswerText": "More granulation tissue and contraction",
 "rationale": "Large wounds need myofibroblasts to pull the edges together.",
 "choiceRationales": {
 "A": "Correct.",
@@ -1751,13 +1751,13 @@
 "questionType": "MCQ",
 "stem": "A keloid differs from a hypertrophic scar in that a keloid:",
 "choices": {
-"A": "Has no collagen",
-"B": "Usually regresses",
-"C": "Stays within the wound",
-"D": "Extends beyond the original wound edges"
+"A": "Contains no collagen at all",
+"B": "Usually regresses with time",
+"C": "Stays within the wound edges",
+"D": "Extends beyond the wound edges"
 },
 "correctAnswer": "D",
-"correctAnswerText": "Extends beyond the original wound edges",
+"correctAnswerText": "Extends beyond the wound edges",
 "rationale": "Keloids are more common in people of African descent.",
 "choiceRationales": {
 "A": "Collagen is abundant.",
@@ -1780,13 +1780,13 @@
 "questionType": "MCQ",
 "stem": "Long-term glucocorticoid therapy delays wound healing mainly because it:",
 "choices": {
-"A": "Inhibits TGF-beta production and fibrosis",
+"A": "Inhibits TGF-beta and fibrosis",
 "B": "Raises neutrophil counts",
-"C": "Increases collagen",
-"D": "Speeds angiogenesis"
+"C": "Increases collagen deposition",
+"D": "Speeds up angiogenesis"
 },
 "correctAnswer": "A",
-"correctAnswerText": "Inhibits TGF-beta production and fibrosis",
+"correctAnswerText": "Inhibits TGF-beta and fibrosis",
 "rationale": "Steroids also impair inflammation.",
 "choiceRationales": {
 "A": "Correct.",
@@ -1813,13 +1813,13 @@
 "questionType": "MCQ",
 "stem": "Edema in nephrotic syndrome is caused mainly by:",
 "choices": {
-"A": "Increased hydrostatic pressure",
-"B": "Reduced plasma oncotic pressure from protein loss",
+"A": "High capillary hydrostatic pressure",
+"B": "Low oncotic pressure from protein loss",
 "C": "Increased vascular permeability",
-"D": "Lymphatic obstruction"
+"D": "Obstruction of lymphatic drainage"
 },
 "correctAnswer": "B",
-"correctAnswerText": "Reduced plasma oncotic pressure from protein loss",
+"correctAnswerText": "Low oncotic pressure from protein loss",
 "rationale": "Albumin is lost in the urine.",
 "choiceRationales": {
 "A": "Seen in heart failure.",
@@ -1843,13 +1843,13 @@
 "stem": "Compared with a transudate, an exudate has:",
 "choices": {
 "A": "Specific gravity below 1.012",
-"B": "High protein and specific gravity above 1.020",
-"C": "No inflammatory cells",
+"B": "High protein and specific gravity",
+"C": "No inflammatory cells at all",
 "D": "Low protein and few cells"
 },
 "correctAnswer": "B",
-"correctAnswerText": "High protein and specific gravity above 1.020",
-"rationale": "Exudates form when vessels become leaky in inflammation.",
+"correctAnswerText": "High protein and specific gravity",
+"rationale": "Exudates form when vessels become leaky in inflammation. Its specific gravity is above 1.020.",
 "choiceRationales": {
 "A": "That is a transudate.",
 "B": "Correct.",
@@ -1873,13 +1873,13 @@
 "questionType": "MCQ",
 "stem": "Nutmeg liver in chronic right heart failure shows:",
 "choices": {
-"A": "Congested, dark centrilobular areas with paler periportal zones",
-"B": "Diffuse fatty change",
-"C": "Portal fibrosis only",
-"D": "Periportal necrosis"
+"A": "Dark centrilobular areas, pale periportal zones",
+"B": "Diffuse fatty change of all hepatocytes",
+"C": "Portal fibrosis without congestion",
+"D": "Periportal necrosis with central sparing"
 },
 "correctAnswer": "A",
-"correctAnswerText": "Congested, dark centrilobular areas with paler periportal zones",
+"correctAnswerText": "Dark centrilobular areas, pale periportal zones",
 "rationale": "Centrilobular cells are farthest from the blood supply.",
 "choiceRationales": {
 "A": "Correct.",
@@ -1902,13 +1902,13 @@
 "questionType": "MCQ",
 "stem": "Active hyperemia differs from congestion in that active hyperemia is:",
 "choices": {
-"A": "Caused by impaired venous outflow",
-"B": "Caused by arteriolar dilation, making tissue red and warm",
-"C": "Bluish in color",
-"D": "Always chronic"
+"A": "From impaired outflow of venous blood",
+"B": "From arteriolar dilation, red and warm",
+"C": "Bluish in color from deoxygenated blood",
+"D": "Always a chronic, long-lasting process"
 },
 "correctAnswer": "B",
-"correctAnswerText": "Caused by arteriolar dilation, making tissue red and warm",
+"correctAnswerText": "From arteriolar dilation, red and warm",
 "rationale": "Exercise and inflammation cause active hyperemia.",
 "choiceRationales": {
 "A": "That is congestion.",
@@ -1994,12 +1994,12 @@
 "stem": "Platelet adhesion to subendothelial collagen depends mainly on:",
 "choices": {
 "A": "Fibrinogen binding GpIIb-IIIa",
-"B": "von Willebrand factor binding GpIb",
+"B": "vWF binding GpIb",
 "C": "Factor VIII",
 "D": "Thromboxane A2"
 },
 "correctAnswer": "B",
-"correctAnswerText": "von Willebrand factor binding GpIb",
+"correctAnswerText": "vWF binding GpIb",
 "rationale": "Bernard-Soulier syndrome lacks GpIb.",
 "choiceRationales": {
 "A": "That is aggregation.",
@@ -2053,14 +2053,14 @@
 "questionType": "MCQ",
 "stem": "Prothrombin time mainly tests the:",
 "choices": {
-"A": "Fibrinolysis",
-"B": "Intrinsic pathway only",
-"C": "Extrinsic and common pathways (factors VII, X, V, II, fibrinogen)",
-"D": "Platelet function"
+"A": "Fibrinolysis of clots",
+"B": "The intrinsic pathway only",
+"C": "Extrinsic and common pathways",
+"D": "Platelet plug function"
 },
 "correctAnswer": "C",
-"correctAnswerText": "Extrinsic and common pathways (factors VII, X, V, II, fibrinogen)",
-"rationale": "PTT tests the intrinsic and common pathways.",
+"correctAnswerText": "Extrinsic and common pathways",
+"rationale": "PTT tests the intrinsic and common pathways. It covers factors VII, X, V, II and fibrinogen.",
 "choiceRationales": {
 "A": "Not measured.",
 "B": "That is PTT.",
@@ -2114,12 +2114,12 @@
 "stem": "Virchow's triad consists of:",
 "choices": {
 "A": "Hypertension, diabetes and smoking",
-"B": "Fever, anemia and bleeding",
-"C": "Hypoxia, acidosis and shock",
-"D": "Endothelial injury, abnormal blood flow and hypercoagulability"
+"B": "Fever, anemia and abnormal bleeding",
+"C": "Hypoxia, acidosis and circulatory shock",
+"D": "Endothelial injury, stasis, hypercoagulability"
 },
 "correctAnswer": "D",
-"correctAnswerText": "Endothelial injury, abnormal blood flow and hypercoagulability",
+"correctAnswerText": "Endothelial injury, stasis, hypercoagulability",
 "rationale": "Endothelial injury dominates in arteries and the heart.",
 "choiceRationales": {
 "A": "Risk factors for atherosclerosis.",
@@ -2142,13 +2142,13 @@
 "questionType": "MCQ",
 "stem": "Factor V Leiden causes thrombosis because the mutant factor V:",
 "choices": {
-"A": "Resists inactivation by activated protein C",
+"A": "Resists activated protein C",
 "B": "Inhibits antithrombin",
 "C": "Binds platelets more strongly",
-"D": "Is not produced"
+"D": "Is not produced at all"
 },
 "correctAnswer": "A",
-"correctAnswerText": "Resists inactivation by activated protein C",
+"correctAnswerText": "Resists activated protein C",
 "rationale": "It is the most common inherited hypercoagulable state in people of European ancestry.",
 "choiceRationales": {
 "A": "Correct.",
@@ -2174,8 +2174,8 @@
 "stem": "Lines of Zahn indicate that a thrombus:",
 "choices": {
 "A": "Formed in flowing blood before death",
-"B": "Formed after death",
-"C": "Is infected",
+"B": "Formed in still blood after death",
+"C": "Is infected by bacteria",
 "D": "Is made only of red cells"
 },
 "correctAnswer": "A",
@@ -2233,13 +2233,13 @@
 "questionType": "MCQ",
 "stem": "Most pulmonary emboli arise from:",
 "choices": {
-"A": "Superficial leg veins",
-"B": "Carotid plaques",
-"C": "Deep veins of the legs above the knee",
-"D": "The left atrium"
+"A": "Superficial veins of the leg",
+"B": "Ulcerated carotid artery plaques",
+"C": "Deep leg veins above the knee",
+"D": "The left atrium in atrial fibrillation"
 },
 "correctAnswer": "C",
-"correctAnswerText": "Deep veins of the legs above the knee",
+"correctAnswerText": "Deep leg veins above the knee",
 "rationale": "Iliac, femoral and popliteal veins are the main sources.",
 "choiceRationales": {
 "A": "Rarely embolize.",
@@ -2293,13 +2293,13 @@
 "questionType": "MCQ",
 "stem": "Most systemic arterial emboli come from:",
 "choices": {
-"A": "Intracardiac mural thrombi",
-"B": "Pulmonary veins",
-"C": "Deep leg veins",
+"A": "Mural thrombi in the heart",
+"B": "Veins of the lung",
+"C": "Deep veins of the leg",
 "D": "The liver"
 },
 "correctAnswer": "A",
-"correctAnswerText": "Intracardiac mural thrombi",
+"correctAnswerText": "Mural thrombi in the heart",
 "rationale": "Left ventricular infarcts and atrial fibrillation are common causes.",
 "choiceRationales": {
 "A": "Correct.",
@@ -2323,13 +2323,13 @@
 "stem": "A venous embolus reaches the brain as a paradoxical embolus through:",
 "choices": {
 "A": "The thoracic duct",
-"B": "A right-to-left shunt such as a patent foramen ovale",
+"B": "A right-to-left shunt",
 "C": "The portal vein",
 "D": "The pulmonary capillaries"
 },
 "correctAnswer": "B",
-"correctAnswerText": "A right-to-left shunt such as a patent foramen ovale",
-"rationale": "Right heart pressure rises and pushes the embolus across.",
+"correctAnswerText": "A right-to-left shunt",
+"rationale": "Right heart pressure rises and pushes the embolus across. A patent foramen ovale is the usual route.",
 "choiceRationales": {
 "A": "Not a route.",
 "B": "Correct.",
@@ -2353,14 +2353,14 @@
 "questionType": "MCQ",
 "stem": "Fat embolism syndrome typically appears:",
 "choices": {
-"A": "Immediately after minor bruising",
-"B": "1 to 3 days after long bone fractures, with breathing trouble, confusion and petechiae",
-"C": "After air travel",
-"D": "Only in childbirth"
+"A": "Right after minor bruising",
+"B": "1 to 3 days after long bone fracture",
+"C": "After long air travel",
+"D": "Only during childbirth"
 },
 "correctAnswer": "B",
-"correctAnswerText": "1 to 3 days after long bone fractures, with breathing trouble, confusion and petechiae",
-"rationale": "Microemboli of fat and marrow block small vessels.",
+"correctAnswerText": "1 to 3 days after long bone fracture",
+"rationale": "Microemboli of fat and marrow block small vessels. It brings breathing trouble, confusion and petechiae.",
 "choiceRationales": {
 "A": "Not the timing.",
 "B": "Correct.",
@@ -2384,11 +2384,11 @@
 "choices": {
 "A": "Air entering veins during descent",
 "B": "Carbon dioxide retention",
-"C": "Nitrogen bubbles forming during rapid ascent",
-"D": "Oxygen toxicity"
+"C": "Nitrogen bubbles during fast ascent",
+"D": "Oxygen toxicity at depth"
 },
 "correctAnswer": "C",
-"correctAnswerText": "Nitrogen bubbles forming during rapid ascent",
+"correctAnswerText": "Nitrogen bubbles during fast ascent",
 "rationale": "Gas dissolved at high pressure comes out of solution.",
 "choiceRationales": {
 "A": "Ascent, not descent.",
@@ -2414,13 +2414,13 @@
 "stem": "A red infarct is expected in:",
 "choices": {
 "A": "The kidney",
-"B": "The lung, with its dual blood supply",
+"B": "The lung",
 "C": "The heart",
 "D": "The spleen"
 },
 "correctAnswer": "B",
-"correctAnswerText": "The lung, with its dual blood supply",
-"rationale": "Red infarcts form with venous occlusion, dual circulation or loose tissue.",
+"correctAnswerText": "The lung",
+"rationale": "Red infarcts form with venous occlusion, dual circulation or loose tissue. The lung has a dual blood supply.",
 "choiceRationales": {
 "A": "Pale.",
 "B": "Correct.",
@@ -2442,13 +2442,13 @@
 "questionType": "MCQ",
 "stem": "Pale infarcts occur in solid organs with:",
 "choices": {
-"A": "End-arterial circulation, such as the kidney",
-"B": "Dual blood supply",
-"C": "Loose tissue",
-"D": "Venous occlusion"
+"A": "End arteries, as in kidney",
+"B": "A dual blood supply",
+"C": "Loose, spongy tissue",
+"D": "Occlusion of the vein"
 },
 "correctAnswer": "A",
-"correctAnswerText": "End-arterial circulation, such as the kidney",
+"correctAnswerText": "End arteries, as in kidney",
 "rationale": "Little blood flows back into the dead area.",
 "choiceRationales": {
 "A": "Correct.",
@@ -2473,14 +2473,14 @@
 "questionType": "MCQ",
 "stem": "DIC is best described as:",
 "choices": {
-"A": "Inherited factor deficiency",
-"B": "Widespread microthrombi that consume platelets and factors, leading to bleeding",
+"A": "An inherited factor deficiency",
+"B": "Microthrombi that use up factors",
 "C": "A local thrombus in one vessel",
-"D": "Isolated platelet loss"
+"D": "Isolated loss of platelets only"
 },
 "correctAnswer": "B",
-"correctAnswerText": "Widespread microthrombi that consume platelets and factors, leading to bleeding",
-"rationale": "Sepsis, obstetric complications and cancer are common causes.",
+"correctAnswerText": "Microthrombi that use up factors",
+"rationale": "Sepsis, obstetric complications and cancer are common causes. Consumption of platelets and factors leads to bleeding.",
 "choiceRationales": {
 "A": "It is acquired.",
 "B": "Correct.",
@@ -2503,13 +2503,13 @@
 "stem": "Laboratory findings in DIC include:",
 "choices": {
 "A": "High fibrinogen and normal PT",
-"B": "Low platelets, prolonged PT and PTT, high D-dimer",
+"B": "Low platelets, long PT, high D-dimer",
 "C": "High platelets and short PT",
-"D": "Normal D-dimer"
+"D": "Normal D-dimer level"
 },
 "correctAnswer": "B",
-"correctAnswerText": "Low platelets, prolonged PT and PTT, high D-dimer",
-"rationale": "Fibrinolysis raises D-dimer.",
+"correctAnswerText": "Low platelets, long PT, high D-dimer",
+"rationale": "Fibrinolysis raises D-dimer. The PTT is also prolonged.",
 "choiceRationales": {
 "A": "Fibrinogen falls.",
 "B": "Correct.",
@@ -2533,13 +2533,13 @@
 "questionType": "MCQ",
 "stem": "Septic shock causes warm, flushed skin early because of:",
 "choices": {
-"A": "Peripheral vasodilation from inflammatory mediators",
-"B": "Obstruction of the pulmonary artery",
+"A": "Vasodilation from mediators",
+"B": "Pulmonary artery blockage",
 "C": "Heart pump failure",
 "D": "Massive blood loss"
 },
 "correctAnswer": "A",
-"correctAnswerText": "Peripheral vasodilation from inflammatory mediators",
+"correctAnswerText": "Vasodilation from mediators",
 "rationale": "Low vascular resistance pools blood in the periphery.",
 "choiceRationales": {
 "A": "Correct.",
@@ -2562,13 +2562,13 @@
 "questionType": "MCQ",
 "stem": "In the progressive stage of shock:",
 "choices": {
-"A": "Organ damage is permanent",
-"B": "Compensatory reflexes keep perfusion normal",
-"C": "Tissue hypoxia leads to anaerobic glycolysis and lactic acidosis",
-"D": "Heart rate falls"
+"A": "Organ damage that is already permanent",
+"B": "Reflexes keep perfusion normal",
+"C": "Anaerobic glycolysis and lactic acidosis",
+"D": "Heart rate that falls"
 },
 "correctAnswer": "C",
-"correctAnswerText": "Tissue hypoxia leads to anaerobic glycolysis and lactic acidosis",
+"correctAnswerText": "Anaerobic glycolysis and lactic acidosis",
 "rationale": "Acidosis weakens vasomotor tone and worsens pooling.",
 "choiceRationales": {
 "A": "That is the irreversible stage.",
@@ -2596,12 +2596,12 @@
 "stem": "MHC class I molecules present:",
 "choices": {
 "A": "Extracellular antigens to CD4+ T cells",
-"B": "Lipids to NK cells",
-"C": "Peptides from intracellular proteins to CD8+ T cells",
-"D": "Antigens to B cells only"
+"B": "Lipid antigens to NK cells",
+"C": "Intracellular peptides to CD8+ T cells",
+"D": "Whole antigens to B cells only"
 },
 "correctAnswer": "C",
-"correctAnswerText": "Peptides from intracellular proteins to CD8+ T cells",
+"correctAnswerText": "Intracellular peptides to CD8+ T cells",
 "rationale": "Viral and tumor peptides are shown this way.",
 "choiceRationales": {
 "A": "That is class II.",
@@ -2627,10 +2627,10 @@
 "A": "Depends on T helper cells",
 "B": "Improves with each exposure",
 "C": "Uses rearranged antigen receptors",
-"D": "Has no memory and responds the same way each time"
+"D": "Has no memory between exposures"
 },
 "correctAnswer": "D",
-"correctAnswerText": "Has no memory and responds the same way each time",
+"correctAnswerText": "Has no memory between exposures",
 "rationale": "Memory belongs to adaptive immunity.",
 "choiceRationales": {
 "A": "Adaptive feature.",
@@ -2684,13 +2684,13 @@
 "questionType": "MCQ",
 "stem": "The late-phase reaction of type I hypersensitivity is driven mainly by:",
 "choices": {
-"A": "Recruited eosinophils and other leukocytes",
+"A": "Recruited eosinophils and leukocytes",
 "B": "Antibodies against cell surfaces",
-"C": "Complement",
-"D": "Pre-formed histamine"
+"C": "Complement activation in plasma",
+"D": "Pre-formed histamine from mast cells"
 },
 "correctAnswer": "A",
-"correctAnswerText": "Recruited eosinophils and other leukocytes",
+"correctAnswerText": "Recruited eosinophils and leukocytes",
 "rationale": "It appears 2 to 8 hours later and lasts for days.",
 "choiceRationales": {
 "A": "Correct.",
@@ -2744,14 +2744,14 @@
 "questionType": "MCQ",
 "stem": "Hemolytic disease of the newborn from Rh incompatibility is a type II reaction because:",
 "choices": {
-"A": "Maternal IgG binds fetal red cells and leads to their destruction",
-"B": "T cells kill red cells",
+"A": "Maternal IgG coats fetal red cells",
+"B": "Maternal T cells kill fetal red cells",
 "C": "Immune complexes deposit in vessels",
-"D": "IgE triggers mast cells"
+"D": "IgE triggers maternal mast cells"
 },
 "correctAnswer": "A",
-"correctAnswerText": "Maternal IgG binds fetal red cells and leads to their destruction",
-"rationale": "Opsonization and complement destroy fetal red cells.",
+"correctAnswerText": "Maternal IgG coats fetal red cells",
+"rationale": "Opsonization and complement destroy fetal red cells. The coated cells are then destroyed.",
 "choiceRationales": {
 "A": "Correct.",
 "B": "Type IV.",
@@ -2775,14 +2775,14 @@
 "questionType": "MCQ",
 "stem": "Post-streptococcal glomerulonephritis is a type III reaction because injury comes from:",
 "choices": {
-"A": "IgE on mast cells",
-"B": "Cytotoxic T cells",
+"A": "IgE bound to mast cells in the kidney",
+"B": "Cytotoxic T cells attacking tubules",
 "C": "Antibodies against the basement membrane",
-"D": "Immune complexes deposited in glomeruli that activate complement"
+"D": "Immune complexes deposited in glomeruli"
 },
 "correctAnswer": "D",
-"correctAnswerText": "Immune complexes deposited in glomeruli that activate complement",
-"rationale": "Serum C3 is low during the acute phase.",
+"correctAnswerText": "Immune complexes deposited in glomeruli",
+"rationale": "Serum C3 is low during the acute phase. The deposits activate complement.",
 "choiceRationales": {
 "A": "Type I.",
 "B": "Type IV.",
@@ -2807,11 +2807,11 @@
 "A": "Transfusion reaction",
 "B": "Systemic anaphylaxis",
 "C": "Delayed T-cell reaction",
-"D": "Local immune complex vasculitis at an injection site"
+"D": "Local immune complex vasculitis"
 },
 "correctAnswer": "D",
-"correctAnswerText": "Local immune complex vasculitis at an injection site",
-"rationale": "It peaks several hours after injection.",
+"correctAnswerText": "Local immune complex vasculitis",
+"rationale": "It peaks several hours after injection. It occurs at an injection site.",
 "choiceRationales": {
 "A": "Type II.",
 "B": "Type I.",
@@ -2836,12 +2836,12 @@
 "stem": "The basic difference between type II and type III hypersensitivity is:",
 "choices": {
 "A": "The antibody class involved",
-"B": "Where the antigen-antibody complex forms",
+"B": "Where the complex forms",
 "C": "Whether complement is used",
-"D": "Whether T cells are involved"
+"D": "Whether T cells take part"
 },
 "correctAnswer": "B",
-"correctAnswerText": "Where the antigen-antibody complex forms",
+"correctAnswerText": "Where the complex forms",
 "rationale": "Type II: on the cell or tissue; type III: in the circulation, then deposits.",
 "choiceRationales": {
 "A": "Both use IgG or IgM.",
@@ -2866,11 +2866,11 @@
 "choices": {
 "A": "Develop within minutes",
 "B": "Are mediated by antibodies",
-"C": "Need a sensitization phase before the effector phase",
+"C": "Need prior sensitization",
 "D": "Use immune complexes"
 },
 "correctAnswer": "C",
-"correctAnswerText": "Need a sensitization phase before the effector phase",
+"correctAnswerText": "Need prior sensitization",
 "rationale": "Type IV is T-cell mediated and delayed.",
 "choiceRationales": {
 "A": "Type IV is delayed.",
@@ -2895,13 +2895,13 @@
 "questionType": "MCQ",
 "stem": "A tuberculin test read at 48 hours shows induration. The reaction is mediated by:",
 "choices": {
-"A": "Memory CD4+ T cells and activated macrophages",
-"B": "IgE and mast cells",
+"A": "Memory CD4+ T cells and macrophages",
+"B": "IgE antibodies and mast cells",
 "C": "Neutrophils and complement",
-"D": "NK cells alone"
+"D": "NK cells acting alone"
 },
 "correctAnswer": "A",
-"correctAnswerText": "Memory CD4+ T cells and activated macrophages",
+"correctAnswerText": "Memory CD4+ T cells and macrophages",
 "rationale": "It is a delayed-type hypersensitivity.",
 "choiceRationales": {
 "A": "Correct.",
@@ -2955,13 +2955,13 @@
 "questionType": "MCQ",
 "stem": "Insulitis in type 1 diabetes is caused mainly by:",
 "choices": {
-"A": "Amyloid deposits",
-"B": "Immune complexes",
+"A": "Amyloid deposits in islets",
+"B": "Immune complex deposits",
 "C": "IgE-mediated injury",
-"D": "T cells destroying beta cells"
+"D": "T cells killing beta cells"
 },
 "correctAnswer": "D",
-"correctAnswerText": "T cells destroying beta cells",
+"correctAnswerText": "T cells killing beta cells",
 "rationale": "Autoantibodies to islet antigens are markers, not the main cause.",
 "choiceRationales": {
 "A": "Seen in type 2.",
@@ -2988,12 +2988,12 @@
 "choices": {
 "A": "Failure of thymic deletion",
 "B": "Release of sequestered antigens",
-"C": "Molecular mimicry between streptococcal antigens and heart proteins",
+"C": "Molecular mimicry",
 "D": "Polyclonal B-cell activation"
 },
 "correctAnswer": "C",
-"correctAnswerText": "Molecular mimicry between streptococcal antigens and heart proteins",
-"rationale": "Antibodies and T cells cross-react with cardiac tissue.",
+"correctAnswerText": "Molecular mimicry",
+"rationale": "Antibodies and T cells cross-react with cardiac tissue. Streptococcal antigens resemble heart proteins.",
 "choiceRationales": {
 "A": "Not the trigger.",
 "B": "Seen after eye injury.",
@@ -3015,13 +3015,13 @@
 "questionType": "MCQ",
 "stem": "Anergy refers to:",
 "choices": {
-"A": "Death of self-reactive B cells in marrow",
+"A": "Death of self-reactive B cells",
 "B": "Rearrangement of receptor genes",
 "C": "Suppression by regulatory T cells",
-"D": "Long-lasting unresponsiveness of lymphocytes to an antigen"
+"D": "Lasting lymphocyte unresponsiveness"
 },
 "correctAnswer": "D",
-"correctAnswerText": "Long-lasting unresponsiveness of lymphocytes to an antigen",
+"correctAnswerText": "Lasting lymphocyte unresponsiveness",
 "rationale": "T cells that see antigen without costimulation become anergic.",
 "choiceRationales": {
 "A": "That is deletion.",
@@ -3075,13 +3075,13 @@
 "questionType": "MCQ",
 "stem": "Libman-Sacks endocarditis in lupus consists of:",
 "choices": {
-"A": "Small sterile vegetations on either or both sides of the valve leaflets",
-"B": "Small beady vegetations along closure lines only",
-"C": "Large friable infected vegetations",
-"D": "Calcified nodules"
+"A": "Small sterile vegetations on both valve sides",
+"B": "Small beady vegetations on closure lines only",
+"C": "Large friable vegetations that are infected",
+"D": "Calcified nodules on the aortic cusps"
 },
 "correctAnswer": "A",
-"correctAnswerText": "Small sterile vegetations on either or both sides of the valve leaflets",
+"correctAnswerText": "Small sterile vegetations on both valve sides",
 "rationale": "They are nonbacterial.",
 "choiceRationales": {
 "A": "Correct.",
@@ -3106,14 +3106,14 @@
 "questionType": "MCQ",
 "stem": "Sjögren syndrome is marked by:",
 "choices": {
-"A": "Lymphocytic infiltration of salivary and lacrimal glands with anti-SS-A and SS-B",
-"B": "Granulomas in the lungs",
-"C": "Vasculitis of large arteries",
-"D": "Skin fibrosis"
+"A": "Lymphocytes in salivary and lacrimal glands",
+"B": "Noncaseating granulomas in the lungs",
+"C": "Granulomatous vasculitis of large arteries",
+"D": "Fibrosis of the skin and internal organs"
 },
 "correctAnswer": "A",
-"correctAnswerText": "Lymphocytic infiltration of salivary and lacrimal glands with anti-SS-A and SS-B",
-"rationale": "Patients have dry eyes and dry mouth and a higher risk of lymphoma.",
+"correctAnswerText": "Lymphocytes in salivary and lacrimal glands",
+"rationale": "Patients have dry eyes and dry mouth and a higher risk of lymphoma. Anti-SS-A and anti-SS-B antibodies are typical.",
 "choiceRationales": {
 "A": "Correct.",
 "B": "Sarcoidosis.",
@@ -3136,13 +3136,13 @@
 "stem": "Patients with long-standing Sjögren syndrome have a higher risk of:",
 "choices": {
 "A": "Hepatocellular carcinoma",
-"B": "Glioma",
-"C": "Melanoma",
-"D": "Marginal zone (MALT) B-cell lymphoma"
+"B": "Glioblastoma",
+"C": "Cutaneous melanoma",
+"D": "MALT lymphoma"
 },
 "correctAnswer": "D",
-"correctAnswerText": "Marginal zone (MALT) B-cell lymphoma",
-"rationale": "Chronic B-cell stimulation in the glands drives it.",
+"correctAnswerText": "MALT lymphoma",
+"rationale": "Chronic B-cell stimulation in the glands drives it. This is a marginal zone B-cell lymphoma.",
 "choiceRationales": {
 "A": "Not linked.",
 "B": "Not linked.",
@@ -3166,13 +3166,13 @@
 "questionType": "MCQ",
 "stem": "Limited systemic sclerosis (CREST) is associated with:",
 "choices": {
-"A": "Anti-centromere antibodies",
+"A": "Anti-centromere",
 "B": "Anti-Jo-1",
 "C": "Anti-Scl-70",
 "D": "Anti-dsDNA"
 },
 "correctAnswer": "A",
-"correctAnswerText": "Anti-centromere antibodies",
+"correctAnswerText": "Anti-centromere",
 "rationale": "Calcinosis, Raynaud, esophageal dysmotility, sclerodactyly, telangiectasia.",
 "choiceRationales": {
 "A": "Correct.",
@@ -3257,8 +3257,8 @@
 "choices": {
 "A": "Factor H",
 "B": "C1 inhibitor",
-"C": "C3",
-"D": "C9"
+"C": "Complement C3",
+"D": "Complement C9"
 },
 "correctAnswer": "B",
 "correctAnswerText": "C1 inhibitor",
@@ -3289,11 +3289,11 @@
 "A": "The common gamma chain",
 "B": "Adenosine deaminase",
 "C": "NADPH oxidase",
-"D": "Bruton tyrosine kinase, blocking B-cell maturation"
+"D": "Bruton tyrosine kinase"
 },
 "correctAnswer": "D",
-"correctAnswerText": "Bruton tyrosine kinase, blocking B-cell maturation",
-"rationale": "Infections begin after maternal antibodies wane, around 6 months.",
+"correctAnswerText": "Bruton tyrosine kinase",
+"rationale": "Infections begin after maternal antibodies wane, around 6 months. Without it, B cells cannot mature.",
 "choiceRationales": {
 "A": "X-linked SCID.",
 "B": "Autosomal SCID.",
@@ -3315,14 +3315,14 @@
 "questionType": "MCQ",
 "stem": "DiGeorge syndrome causes infections and tetany because of:",
 "choices": {
-"A": "Thymic and parathyroid hypoplasia from a 22q11 deletion",
-"B": "Absent B cells",
-"C": "NADPH oxidase defect",
-"D": "Complement deficiency"
+"A": "Thymic and parathyroid hypoplasia",
+"B": "Absent B cells from a BTK defect",
+"C": "A defect in NADPH oxidase",
+"D": "Deficiency of complement proteins"
 },
 "correctAnswer": "A",
-"correctAnswerText": "Thymic and parathyroid hypoplasia from a 22q11 deletion",
-"rationale": "T cells are low; calcium is low.",
+"correctAnswerText": "Thymic and parathyroid hypoplasia",
+"rationale": "T cells are low; calcium is low. It is caused by a 22q11 deletion.",
 "choiceRationales": {
 "A": "Correct.",
 "B": "Bruton.",
@@ -3498,13 +3498,13 @@
 "stem": "A mature cystic teratoma of the ovary contains:",
 "choices": {
 "A": "Only glandular epithelium",
-"B": "Only smooth muscle",
+"B": "Only smooth muscle cells",
 "C": "Normal pancreas in an abnormal site",
-"D": "Tissues from more than one germ layer, such as skin, hair and teeth"
+"D": "Tissues from several germ layers"
 },
 "correctAnswer": "D",
-"correctAnswerText": "Tissues from more than one germ layer, such as skin, hair and teeth",
-"rationale": "It arises from totipotent germ cells.",
+"correctAnswerText": "Tissues from several germ layers",
+"rationale": "It arises from totipotent germ cells. Skin, hair and teeth are typical.",
 "choiceRationales": {
 "A": "Not a teratoma.",
 "B": "Not a teratoma.",
@@ -3526,13 +3526,13 @@
 "questionType": "MCQ",
 "stem": "A hamartoma is:",
 "choices": {
-"A": "Normal tissue in an abnormal site",
+"A": "Normal tissue in a wrong site",
 "B": "A malignant mixed tumor",
 "C": "A tumor of germ cells",
-"D": "A disorganized mass of tissue native to that site"
+"D": "Disorganized native tissue"
 },
 "correctAnswer": "D",
-"correctAnswerText": "A disorganized mass of tissue native to that site",
+"correctAnswerText": "Disorganized native tissue",
 "rationale": "Pulmonary hamartoma is a common example.",
 "choiceRationales": {
 "A": "That is a choristoma.",
@@ -3678,12 +3678,12 @@
 "stem": "Tumor grade is based on:",
 "choices": {
 "A": "Size of the primary tumor",
-"B": "Degree of differentiation and number of mitoses",
-"C": "Lymph node spread",
+"B": "Differentiation and mitoses",
+"C": "Spread to lymph nodes",
 "D": "Distant metastasis"
 },
 "correctAnswer": "B",
-"correctAnswerText": "Degree of differentiation and number of mitoses",
+"correctAnswerText": "Differentiation and mitoses",
 "rationale": "Stage, not grade, uses size and spread.",
 "choiceRationales": {
 "A": "Stage.",
@@ -3797,13 +3797,13 @@
 "questionType": "MCQ",
 "stem": "Fine needle aspiration cannot show:",
 "choices": {
-"A": "Invasion of the stroma",
-"B": "Mitoses",
+"A": "Stromal invasion",
+"B": "Mitotic figures",
 "C": "Cell atypia",
 "D": "Cell type"
 },
 "correctAnswer": "A",
-"correctAnswerText": "Invasion of the stroma",
+"correctAnswerText": "Stromal invasion",
 "rationale": "FNA gives cells, not tissue architecture.",
 "choiceRationales": {
 "A": "Correct.",
@@ -3859,12 +3859,12 @@
 "choices": {
 "A": "Loses its kinase activity",
 "B": "Blocks apoptosis directly",
-"C": "Stays bound to GTP and keeps signaling",
+"C": "Stays bound to GTP",
 "D": "Repairs DNA poorly"
 },
 "correctAnswer": "C",
-"correctAnswerText": "Stays bound to GTP and keeps signaling",
-"rationale": "RAS is the most commonly mutated oncogene.",
+"correctAnswerText": "Stays bound to GTP",
+"rationale": "RAS is the most commonly mutated oncogene. It keeps signaling.",
 "choiceRationales": {
 "A": "RAS is a GTPase.",
 "B": "Not its role.",
@@ -3919,12 +3919,12 @@
 "choices": {
 "A": "Binding p53",
 "B": "Activating telomerase",
-"C": "Binding E2F when hypophosphorylated",
+"C": "Binding E2F",
 "D": "Phosphorylating cyclins"
 },
 "correctAnswer": "C",
-"correctAnswerText": "Binding E2F when hypophosphorylated",
-"rationale": "Cyclin D-CDK4 phosphorylates RB, releasing E2F.",
+"correctAnswerText": "Binding E2F",
+"rationale": "Cyclin D-CDK4 phosphorylates RB, releasing E2F. Only hypophosphorylated RB binds E2F.",
 "choiceRationales": {
 "A": "Not its role.",
 "B": "Not its role.",
@@ -3947,12 +3947,12 @@
 "stem": "Knudson's two-hit hypothesis explains why inherited retinoblastoma:",
 "choices": {
 "A": "Is caused by an oncogene",
-"B": "Is often bilateral and occurs earlier",
+"B": "Is often bilateral and earlier",
 "C": "Is always unilateral",
-"D": "Needs no mutation"
+"D": "Needs no mutation at all"
 },
 "correctAnswer": "B",
-"correctAnswerText": "Is often bilateral and occurs earlier",
+"correctAnswerText": "Is often bilateral and earlier",
 "rationale": "One hit is inherited; only one more is needed in any retinal cell.",
 "choiceRationales": {
 "A": "RB is a tumor suppressor.",
@@ -3977,14 +3977,14 @@
 "questionType": "MCQ",
 "stem": "Tumors grow beyond 1 to 2 mm only after they induce:",
 "choices": {
-"A": "Angiogenesis, mainly through VEGF",
+"A": "Angiogenesis",
 "B": "Senescence",
 "C": "Metaplasia",
 "D": "Apoptosis"
 },
 "correctAnswer": "A",
-"correctAnswerText": "Angiogenesis, mainly through VEGF",
-"rationale": "Oxygen cannot diffuse farther without new vessels.",
+"correctAnswerText": "Angiogenesis",
+"rationale": "Oxygen cannot diffuse farther without new vessels. VEGF is the main signal.",
 "choiceRationales": {
 "A": "Correct.",
 "B": "Blocks growth.",
@@ -4039,11 +4039,11 @@
 "choices": {
 "A": "Divide faster",
 "B": "Avoid apoptosis",
-"C": "Recruit blood vessels",
-"D": "Detach from each other and invade"
+"C": "Recruit vessels",
+"D": "Detach and invade"
 },
 "correctAnswer": "D",
-"correctAnswerText": "Detach from each other and invade",
+"correctAnswerText": "Detach and invade",
 "rationale": "It is the first step of invasion.",
 "choiceRationales": {
 "A": "Not its role.",
@@ -4068,13 +4068,13 @@
 "questionType": "MCQ",
 "stem": "Microsatellite instability is the hallmark of tumors with defects in:",
 "choices": {
-"A": "BRCA1",
-"B": "p53",
-"C": "RB",
-"D": "DNA mismatch repair genes such as MLH1"
+"A": "BRCA1 and homologous recombination",
+"B": "The p53 checkpoint gene",
+"C": "The RB cell cycle gene",
+"D": "Mismatch repair genes like MLH1"
 },
 "correctAnswer": "D",
-"correctAnswerText": "DNA mismatch repair genes such as MLH1",
+"correctAnswerText": "Mismatch repair genes like MLH1",
 "rationale": "Seen in Lynch syndrome colon cancers.",
 "choiceRationales": {
 "A": "Homologous recombination.",
@@ -4097,14 +4097,14 @@
 "questionType": "MCQ",
 "stem": "BRCA1 and BRCA2 are needed for:",
 "choices": {
-"A": "Telomere maintenance",
+"A": "Maintenance of telomeres",
 "B": "Nucleotide excision repair",
-"C": "Mismatch repair",
-"D": "Homologous recombination repair of double-strand breaks"
+"C": "Repair of base mismatches",
+"D": "Repair of double-strand breaks"
 },
 "correctAnswer": "D",
-"correctAnswerText": "Homologous recombination repair of double-strand breaks",
-"rationale": "Carriers have high risks of breast and ovarian cancer.",
+"correctAnswerText": "Repair of double-strand breaks",
+"rationale": "Carriers have high risks of breast and ovarian cancer. They act by homologous recombination.",
 "choiceRationales": {
 "A": "Telomerase.",
 "B": "Xeroderma pigmentosum.",
@@ -4158,13 +4158,13 @@
 "stem": "Epstein-Barr virus is associated with:",
 "choices": {
 "A": "Kaposi sarcoma",
-"B": "Burkitt lymphoma and nasopharyngeal carcinoma",
+"B": "Burkitt lymphoma",
 "C": "Hepatocellular carcinoma",
 "D": "Cervical carcinoma"
 },
 "correctAnswer": "B",
-"correctAnswerText": "Burkitt lymphoma and nasopharyngeal carcinoma",
-"rationale": "It infects B cells and some epithelial cells.",
+"correctAnswerText": "Burkitt lymphoma",
+"rationale": "It infects B cells and some epithelial cells. It is also linked to nasopharyngeal carcinoma.",
 "choiceRationales": {
 "A": "HHV-8.",
 "B": "Correct.",
@@ -4188,14 +4188,14 @@
 "questionType": "MCQ",
 "stem": "Tumor cells escape immune attack by expressing:",
 "choices": {
-"A": "PD-L1, which inhibits T cells through PD-1",
+"A": "PD-L1",
 "B": "IL-2",
 "C": "More tumor antigens",
 "D": "More MHC class I"
 },
 "correctAnswer": "A",
-"correctAnswerText": "PD-L1, which inhibits T cells through PD-1",
-"rationale": "Checkpoint inhibitors block PD-1 or PD-L1.",
+"correctAnswerText": "PD-L1",
+"rationale": "Checkpoint inhibitors block PD-1 or PD-L1. PD-L1 inhibits T cells through PD-1.",
 "choiceRationales": {
 "A": "Correct.",
 "B": "Would stimulate T cells.",
@@ -4311,12 +4311,12 @@
 "stem": "A deletion of two nucleotides in an exon usually causes:",
 "choices": {
 "A": "Loss of one amino acid only",
-"B": "A frameshift that changes all downstream codons",
+"B": "A frameshift of all later codons",
 "C": "A single amino acid change",
 "D": "No change in the protein"
 },
 "correctAnswer": "B",
-"correctAnswerText": "A frameshift that changes all downstream codons",
+"correctAnswerText": "A frameshift of all later codons",
 "rationale": "Deletions in multiples of three keep the reading frame.",
 "choiceRationales": {
 "A": "That is a 3-base deletion.",
@@ -4370,13 +4370,13 @@
 "questionType": "MCQ",
 "stem": "Autosomal dominant disorders often show variable expressivity, meaning:",
 "choices": {
-"A": "Carriers of the same mutation show different severity",
-"B": "Some carriers show no disease at all",
+"A": "Same mutation, different severity",
+"B": "Some carriers show no disease",
 "C": "Only males are affected",
 "D": "Both alleles must be mutated"
 },
 "correctAnswer": "A",
-"correctAnswerText": "Carriers of the same mutation show different severity",
+"correctAnswerText": "Same mutation, different severity",
 "rationale": "Incomplete penetrance is when some carriers have no disease.",
 "choiceRationales": {
 "A": "Correct.",
@@ -4404,11 +4404,11 @@
 "A": "Type I collagen",
 "B": "Type V collagen",
 "C": "Elastin",
-"D": "Fibrillin-1, which increases TGF-beta activity"
+"D": "Fibrillin-1"
 },
 "correctAnswer": "D",
-"correctAnswerText": "Fibrillin-1, which increases TGF-beta activity",
-"rationale": "Aortic root dilation and lens dislocation are typical.",
+"correctAnswerText": "Fibrillin-1",
+"rationale": "Fibrillin-1 loss raises TGF-beta activity. Aortic root dilation and lens dislocation are typical.",
 "choiceRationales": {
 "A": "Osteogenesis imperfecta.",
 "B": "Classic Ehlers-Danlos.",
@@ -4432,11 +4432,11 @@
 "choices": {
 "A": "Lens dislocation",
 "B": "Joint dislocation",
-"C": "Aortic dissection or rupture",
+"C": "Aortic dissection",
 "D": "Pneumothorax"
 },
 "correctAnswer": "C",
-"correctAnswerText": "Aortic dissection or rupture",
+"correctAnswerText": "Aortic dissection",
 "rationale": "Cystic medial degeneration weakens the aorta.",
 "choiceRationales": {
 "A": "Not fatal.",
@@ -4582,12 +4582,12 @@
 "stem": "Fat malabsorption in cystic fibrosis is due to:",
 "choices": {
 "A": "Liver failure",
-"B": "Pancreatic duct obstruction and loss of exocrine enzymes",
+"B": "Blocked pancreatic ducts",
 "C": "Small bowel atrophy",
 "D": "Gastric achlorhydria"
 },
 "correctAnswer": "B",
-"correctAnswerText": "Pancreatic duct obstruction and loss of exocrine enzymes",
+"correctAnswerText": "Blocked pancreatic ducts",
 "rationale": "Steatorrhea and fat-soluble vitamin deficiency follow.",
 "choiceRationales": {
 "A": "Usually not.",
@@ -4612,13 +4612,13 @@
 "questionType": "MCQ",
 "stem": "Sickle hemoglobin results from:",
 "choices": {
-"A": "A frameshift in beta-globin",
-"B": "Deletion of alpha genes",
-"C": "Valine replacing glutamic acid at position 6 of beta-globin",
-"D": "Lysine replacing glutamic acid"
+"A": "A frameshift mutation in beta-globin",
+"B": "Deletion of the alpha-globin genes",
+"C": "Valine replacing glutamate in beta-globin",
+"D": "Lysine replacing glutamate in beta-globin"
 },
 "correctAnswer": "C",
-"correctAnswerText": "Valine replacing glutamic acid at position 6 of beta-globin",
+"correctAnswerText": "Valine replacing glutamate in beta-globin",
 "rationale": "HbS polymerizes when deoxygenated.",
 "choiceRationales": {
 "A": "Not the mutation.",
@@ -4641,13 +4641,13 @@
 "questionType": "MCQ",
 "stem": "Deletion of all four alpha-globin genes causes:",
 "choices": {
-"A": "Silent carrier state",
-"B": "HbH disease",
+"A": "A silent carrier state",
+"B": "Hemoglobin H disease",
 "C": "Sickle cell disease",
-"D": "Hydrops fetalis with hemoglobin Barts"
+"D": "Hydrops fetalis (Hb Barts)"
 },
 "correctAnswer": "D",
-"correctAnswerText": "Hydrops fetalis with hemoglobin Barts",
+"correctAnswerText": "Hydrops fetalis (Hb Barts)",
 "rationale": "Hb Barts is made of four gamma chains and cannot release oxygen.",
 "choiceRationales": {
 "A": "One gene deletion.",
@@ -4673,12 +4673,12 @@
 "stem": "In chronic myeloid leukemia, the Philadelphia chromosome results from:",
 "choices": {
 "A": "Inversion of chromosome 9",
-"B": "Trisomy 8",
-"C": "A balanced translocation between chromosomes 9 and 22",
+"B": "Trisomy of chromosome 8",
+"C": "A 9;22 translocation",
 "D": "Deletion of chromosome 22"
 },
 "correctAnswer": "C",
-"correctAnswerText": "A balanced translocation between chromosomes 9 and 22",
+"correctAnswerText": "A 9;22 translocation",
 "rationale": "It creates the BCR-ABL fusion gene.",
 "choiceRationales": {
 "A": "Not an inversion.",
@@ -4701,13 +4701,13 @@
 "questionType": "MCQ",
 "stem": "A ring chromosome forms after:",
 "choices": {
-"A": "Duplication of one arm",
-"B": "A single break and inversion",
+"A": "Duplication of one chromosome arm",
+"B": "A single break and an inversion",
 "C": "Exchange between two chromosomes",
-"D": "Deletions at both ends of a chromosome that then join"
+"D": "Loss of both ends, which then join"
 },
 "correctAnswer": "D",
-"correctAnswerText": "Deletions at both ends of a chromosome that then join",
+"correctAnswerText": "Loss of both ends, which then join",
 "rationale": "Ring chromosomes may be lost in cell division.",
 "choiceRationales": {
 "A": "Isochromosome is different.",
@@ -4733,13 +4733,13 @@
 "stem": "The most common cause of Down syndrome is:",
 "choices": {
 "A": "Paternal deletion",
-"B": "Meiotic nondisjunction, often linked to older maternal age",
+"B": "Meiotic nondisjunction",
 "C": "Robertsonian translocation",
 "D": "Mosaicism"
 },
 "correctAnswer": "B",
-"correctAnswerText": "Meiotic nondisjunction, often linked to older maternal age",
-"rationale": "About 95% have trisomy 21 from nondisjunction.",
+"correctAnswerText": "Meiotic nondisjunction",
+"rationale": "About 95% have trisomy 21 from nondisjunction, linked to older maternal age.",
 "choiceRationales": {
 "A": "Not the cause.",
 "B": "Correct.",
@@ -4764,11 +4764,11 @@
 "A": "Down syndrome",
 "B": "Turner syndrome",
 "C": "Patau syndrome",
-"D": "Edwards syndrome (trisomy 18)"
+"D": "Edwards syndrome"
 },
 "correctAnswer": "D",
-"correctAnswerText": "Edwards syndrome (trisomy 18)",
-"rationale": "Most infants die within the first year.",
+"correctAnswerText": "Edwards syndrome",
+"rationale": "Edwards syndrome is trisomy 18. Most infants die within the first year.",
 "choiceRationales": {
 "A": "Has flat face and simian crease.",
 "B": "Has short stature and webbed neck.",
@@ -4792,13 +4792,13 @@
 "questionType": "MCQ",
 "stem": "Klinefelter syndrome (47,XXY) typically causes:",
 "choices": {
-"A": "Early puberty",
-"B": "Short stature and webbed neck",
+"A": "Early onset of puberty",
+"B": "Short stature and a webbed neck",
 "C": "Intellectual disability in all cases",
-"D": "Tall stature, small testes and infertility"
+"D": "Tall stature, small testes, infertility"
 },
 "correctAnswer": "D",
-"correctAnswerText": "Tall stature, small testes and infertility",
+"correctAnswerText": "Tall stature, small testes, infertility",
 "rationale": "Testosterone is low and gonadotropins are high.",
 "choiceRationales": {
 "A": "Puberty is incomplete.",
@@ -4822,12 +4822,12 @@
 "stem": "Short stature in Turner syndrome is due to:",
 "choices": {
 "A": "Hypothyroidism",
-"B": "Extra X chromosome",
+"B": "An extra X chromosome",
 "C": "Growth hormone deficiency",
-"D": "Loss of one copy of the SHOX gene"
+"D": "Loss of one SHOX copy"
 },
 "correctAnswer": "D",
-"correctAnswerText": "Loss of one copy of the SHOX gene",
+"correctAnswerText": "Loss of one SHOX copy",
 "rationale": "SHOX lies in the pseudoautosomal region.",
 "choiceRationales": {
 "A": "Not the cause.",
@@ -4853,13 +4853,13 @@
 "stem": "22q11.2 deletion syndrome typically includes:",
 "choices": {
 "A": "Intellectual disability and macroorchidism",
-"B": "Thymic hypoplasia, hypocalcemia, conotruncal heart defects and facial anomalies",
+"B": "Thymic hypoplasia and hypocalcemia",
 "C": "Hepatosplenomegaly and corneal clouding",
 "D": "Lens dislocation and tall stature"
 },
 "correctAnswer": "B",
-"correctAnswerText": "Thymic hypoplasia, hypocalcemia, conotruncal heart defects and facial anomalies",
-"rationale": "It includes DiGeorge and velocardiofacial syndromes.",
+"correctAnswerText": "Thymic hypoplasia and hypocalcemia",
+"rationale": "It includes DiGeorge and velocardiofacial syndromes, with conotruncal heart defects and facial anomalies.",
 "choiceRationales": {
 "A": "Fragile X.",
 "B": "Correct.",
@@ -4912,14 +4912,14 @@
 "questionType": "MCQ",
 "stem": "Anticipation in Huntington disease means:",
 "choices": {
-"A": "Only females transmit it",
-"B": "Earlier onset in later generations, especially through the father",
+"A": "Transmission only through females",
+"B": "Earlier onset in later generations",
 "C": "Later onset in each generation",
-"D": "Skipped generations"
+"D": "Generations that are skipped"
 },
 "correctAnswer": "B",
-"correctAnswerText": "Earlier onset in later generations, especially through the father",
-"rationale": "CAG repeats expand during spermatogenesis.",
+"correctAnswerText": "Earlier onset in later generations",
+"rationale": "CAG repeats expand during spermatogenesis, so it is worse through the father.",
 "choiceRationales": {
 "A": "Not true.",
 "B": "Correct.",
@@ -4973,13 +4973,13 @@
 "stem": "Leber hereditary optic neuropathy is passed on:",
 "choices": {
 "A": "Only through the father",
-"B": "Only through the mother, because it is mitochondrial",
+"B": "Only through the mother",
 "C": "As autosomal dominant",
 "D": "As X-linked recessive"
 },
 "correctAnswer": "B",
-"correctAnswerText": "Only through the mother, because it is mitochondrial",
-"rationale": "Severity varies with heteroplasmy.",
+"correctAnswerText": "Only through the mother",
+"rationale": "It is mitochondrial, and sperm do not pass mitochondria. Severity varies with heteroplasmy.",
 "choiceRationales": {
 "A": "Sperm do not pass mitochondria.",
 "B": "Correct.",
@@ -5003,13 +5003,13 @@
 "questionType": "MCQ",
 "stem": "Neurofibromatosis type 1 typically shows:",
 "choices": {
-"A": "Retinoblastoma",
+"A": "Retinoblastoma in childhood",
 "B": "Bilateral acoustic schwannomas",
 "C": "Medullary thyroid cancer",
-"D": "Café-au-lait spots, neurofibromas and Lisch nodules"
+"D": "Café-au-lait spots and neurofibromas"
 },
 "correctAnswer": "D",
-"correctAnswerText": "Café-au-lait spots, neurofibromas and Lisch nodules",
+"correctAnswerText": "Café-au-lait spots and neurofibromas",
 "rationale": "It is caused by NF1 mutations on chromosome 17.",
 "choiceRationales": {
 "A": "RB.",
@@ -5063,13 +5063,13 @@
 "questionType": "MCQ",
 "stem": "FISH (fluorescence in situ hybridization) is especially useful for detecting:",
 "choices": {
-"A": "Antibody levels",
+"A": "Antibody levels in serum",
 "B": "Single base mutations in every gene",
-"C": "Specific deletions, translocations and copy number changes",
-"D": "Protein expression"
+"C": "Deletions and translocations",
+"D": "Protein expression in tissue"
 },
 "correctAnswer": "C",
-"correctAnswerText": "Specific deletions, translocations and copy number changes",
+"correctAnswerText": "Deletions and translocations",
 "rationale": "It uses fluorescent DNA probes on cells.",
 "choiceRationales": {
 "A": "Serology.",
@@ -5095,12 +5095,12 @@
 "stem": "A sequence anomaly is one in which:",
 "choices": {
 "A": "Unrelated defects occur together",
-"B": "Tissue is torn apart after formation",
-"C": "A defect arises from external force",
-"D": "A single primary defect leads to a cascade of secondary effects"
+"B": "Formed tissue is later torn apart",
+"C": "External force shapes the defect",
+"D": "One defect causes a cascade"
 },
 "correctAnswer": "D",
-"correctAnswerText": "A single primary defect leads to a cascade of secondary effects",
+"correctAnswerText": "One defect causes a cascade",
 "rationale": "Potter sequence follows oligohydramnios.",
 "choiceRationales": {
 "A": "Association.",
@@ -5159,11 +5159,11 @@
 "A": "Formaldehyde",
 "B": "Nicotine",
 "C": "Carbon monoxide",
-"D": "Aromatic amines such as 2-naphthylamine"
+"D": "Aromatic amines"
 },
 "correctAnswer": "D",
-"correctAnswerText": "Aromatic amines such as 2-naphthylamine",
-"rationale": "They are excreted in urine and act on the urothelium.",
+"correctAnswerText": "Aromatic amines",
+"rationale": "They are excreted in urine and act on the urothelium. 2-naphthylamine is one example.",
 "choiceRationales": {
 "A": "An irritant.",
 "B": "Addictive, not a main carcinogen.",
@@ -5185,14 +5185,14 @@
 "questionType": "MCQ",
 "stem": "Smoking causes emphysema mainly by:",
 "choices": {
-"A": "Causing alveolar fibrosis",
-"B": "Directly dissolving collagen",
-"C": "Recruiting neutrophils and macrophages that release elastase while oxidants block antiprotease",
-"D": "Blocking surfactant"
+"A": "Fibrosis of the alveolar walls",
+"B": "Direct dissolution of collagen",
+"C": "Elastase from recruited leukocytes",
+"D": "Blocking of surfactant production"
 },
 "correctAnswer": "C",
-"correctAnswerText": "Recruiting neutrophils and macrophages that release elastase while oxidants block antiprotease",
-"rationale": "Protease-antiprotease imbalance destroys alveolar walls.",
+"correctAnswerText": "Elastase from recruited leukocytes",
+"rationale": "Protease-antiprotease imbalance destroys alveolar walls. Oxidants in smoke also block antiprotease.",
 "choiceRationales": {
 "A": "That is restrictive disease.",
 "B": "Not the mechanism.",
@@ -5217,12 +5217,12 @@
 "stem": "Most ethanol is metabolized by:",
 "choices": {
 "A": "Aldehyde dehydrogenase in the stomach",
-"B": "Alcohol dehydrogenase in the cytosol of hepatocytes",
-"C": "Catalase in peroxisomes",
-"D": "CYP2E1 alone"
+"B": "Alcohol dehydrogenase in hepatocytes",
+"C": "Catalase in liver peroxisomes",
+"D": "CYP2E1 acting alone"
 },
 "correctAnswer": "B",
-"correctAnswerText": "Alcohol dehydrogenase in the cytosol of hepatocytes",
+"correctAnswerText": "Alcohol dehydrogenase in hepatocytes",
 "rationale": "CYP2E1 becomes important with heavy drinking.",
 "choiceRationales": {
 "A": "Not the main step.",
@@ -5245,13 +5245,13 @@
 "questionType": "MCQ",
 "stem": "Wernicke encephalopathy in chronic alcoholics is caused by deficiency of:",
 "choices": {
-"A": "Niacin",
-"B": "Folate",
-"C": "Thiamine (vitamin B1)",
-"D": "Vitamin B12"
+"A": "Niacin (B3)",
+"B": "Folate (B9)",
+"C": "Thiamine (B1)",
+"D": "Cobalamin (B12)"
 },
 "correctAnswer": "C",
-"correctAnswerText": "Thiamine (vitamin B1)",
+"correctAnswerText": "Thiamine (B1)",
 "rationale": "Confusion, ophthalmoplegia and ataxia are typical.",
 "choiceRationales": {
 "A": "Pellagra.",
@@ -5276,13 +5276,13 @@
 "questionType": "MCQ",
 "stem": "Particulate matter is especially harmful because fine particles:",
 "choices": {
-"A": "Stay in the nose",
-"B": "Are always inert",
-"C": "Reach the alveoli and cause inflammation",
-"D": "Only affect the skin"
+"A": "Stay trapped in the nose",
+"B": "Are always biologically inert",
+"C": "Reach the alveoli and inflame them",
+"D": "Affect only the skin surface"
 },
 "correctAnswer": "C",
-"correctAnswerText": "Reach the alveoli and cause inflammation",
+"correctAnswerText": "Reach the alveoli and inflame them",
 "rationale": "Particles under 2.5 microns are the most dangerous.",
 "choiceRationales": {
 "A": "Small ones go deep.",
@@ -5305,13 +5305,13 @@
 "questionType": "MCQ",
 "stem": "Ground-level ozone is formed from:",
 "choices": {
-"A": "Burning of coal only",
-"B": "Nitrogen oxides and volatile organic compounds reacting in sunlight",
-"C": "Bacterial fermentation",
-"D": "Radon decay"
+"A": "Burning of coal and nothing else",
+"B": "Nitrogen oxides and VOCs in sunlight",
+"C": "Bacterial fermentation of waste",
+"D": "Decay of radon in the soil"
 },
 "correctAnswer": "B",
-"correctAnswerText": "Nitrogen oxides and volatile organic compounds reacting in sunlight",
+"correctAnswerText": "Nitrogen oxides and VOCs in sunlight",
 "rationale": "Automobile exhaust is the main source.",
 "choiceRationales": {
 "A": "Not the main source.",
@@ -5336,14 +5336,14 @@
 "questionType": "MCQ",
 "stem": "Carbon monoxide causes hypoxia because it:",
 "choices": {
-"A": "Causes bronchospasm",
-"B": "Blocks cytochrome oxidase only",
-"C": "Binds hemoglobin about 200 times more tightly than oxygen",
-"D": "Destroys red cells"
+"A": "Causes severe bronchospasm",
+"B": "Blocks only cytochrome oxidase",
+"C": "Binds hemoglobin far more tightly",
+"D": "Destroys circulating red cells"
 },
 "correctAnswer": "C",
-"correctAnswerText": "Binds hemoglobin about 200 times more tightly than oxygen",
-"rationale": "Victims may look cherry red.",
+"correctAnswerText": "Binds hemoglobin far more tightly",
+"rationale": "Victims may look cherry red. Its affinity is about 200 times that of oxygen.",
 "choiceRationales": {
 "A": "Not the mechanism.",
 "B": "That is cyanide.",
@@ -5367,12 +5367,12 @@
 "choices": {
 "A": "Bladder cancer",
 "B": "Leukemia",
-"C": "Lung cancer, especially in smokers",
+"C": "Lung cancer",
 "D": "Liver angiosarcoma"
 },
 "correctAnswer": "C",
-"correctAnswerText": "Lung cancer, especially in smokers",
-"rationale": "It seeps from the soil into homes.",
+"correctAnswerText": "Lung cancer",
+"rationale": "It seeps from the soil into homes. The risk is highest in smokers.",
 "choiceRationales": {
 "A": "Aromatic amines.",
 "B": "Benzene.",
@@ -5457,12 +5457,12 @@
 "stem": "Vinyl chloride exposure is linked to:",
 "choices": {
 "A": "Bladder cancer",
-"B": "Angiosarcoma of the liver",
-"C": "Leukemia",
-"D": "Mesothelioma"
+"B": "Liver angiosarcoma",
+"C": "Acute leukemia",
+"D": "Pleural mesothelioma"
 },
 "correctAnswer": "B",
-"correctAnswerText": "Angiosarcoma of the liver",
+"correctAnswerText": "Liver angiosarcoma",
 "rationale": "It is used to make PVC plastics.",
 "choiceRationales": {
 "A": "Aromatic amines.",
@@ -5485,13 +5485,13 @@
 "questionType": "MCQ",
 "stem": "Benzene exposure most often causes:",
 "choices": {
-"A": "Lung fibrosis",
+"A": "Fibrosis of the lungs",
 "B": "Peripheral neuropathy only",
-"C": "Kidney stones",
-"D": "Aplastic anemia and acute myeloid leukemia"
+"C": "Stones in the kidneys",
+"D": "Aplastic anemia and AML"
 },
 "correctAnswer": "D",
-"correctAnswerText": "Aplastic anemia and acute myeloid leukemia",
+"correctAnswerText": "Aplastic anemia and AML",
 "rationale": "It damages bone marrow stem cells.",
 "choiceRationales": {
 "A": "Not typical.",
@@ -5545,13 +5545,13 @@
 "questionType": "MCQ",
 "stem": "Paracetamol overdose damages the liver by:",
 "choices": {
-"A": "Immune hepatitis",
-"B": "Fatty change only",
-"C": "Direct cholestasis",
-"D": "Formation of NAPQI after glutathione is used up"
+"A": "Immune-mediated hepatitis",
+"B": "Fatty change of hepatocytes only",
+"C": "Direct cholestasis in bile ducts",
+"D": "NAPQI after glutathione runs out"
 },
 "correctAnswer": "D",
-"correctAnswerText": "Formation of NAPQI after glutathione is used up",
+"correctAnswerText": "NAPQI after glutathione runs out",
 "rationale": "N-acetylcysteine restores glutathione.",
 "choiceRationales": {
 "A": "Not the mechanism.",
@@ -5576,14 +5576,14 @@
 "questionType": "MCQ",
 "stem": "Cocaine causes myocardial ischemia mainly by:",
 "choices": {
-"A": "Acting as an opioid",
-"B": "Blocking reuptake of norepinephrine, causing coronary spasm and arrhythmias",
-"C": "Lowering blood pressure",
-"D": "Causing anemia"
+"A": "Acting as an opioid on receptors",
+"B": "Coronary spasm from norepinephrine",
+"C": "Lowering systemic blood pressure",
+"D": "Causing severe anemia"
 },
 "correctAnswer": "B",
-"correctAnswerText": "Blocking reuptake of norepinephrine, causing coronary spasm and arrhythmias",
-"rationale": "Young users can have heart attacks.",
+"correctAnswerText": "Coronary spasm from norepinephrine",
+"rationale": "Young users can have heart attacks. It blocks norepinephrine reuptake, which also causes arrhythmias.",
 "choiceRationales": {
 "A": "Not an opioid.",
 "B": "Correct.",
@@ -5667,13 +5667,13 @@
 "questionType": "MCQ",
 "stem": "The tissues most sensitive to ionizing radiation are:",
 "choices": {
-"A": "Hematopoietic and lymphoid tissues and the gonads",
-"B": "Skeletal muscle",
-"C": "Bone",
-"D": "Neurons"
+"A": "Marrow, lymphoid tissue, gonads",
+"B": "Skeletal muscle fibers",
+"C": "Mature cortical bone",
+"D": "Neurons of the brain"
 },
 "correctAnswer": "A",
-"correctAnswerText": "Hematopoietic and lymphoid tissues and the gonads",
+"correctAnswerText": "Marrow, lymphoid tissue, gonads",
 "rationale": "Rapidly dividing cells are hit hardest.",
 "choiceRationales": {
 "A": "Correct.",
@@ -5727,14 +5727,14 @@
 "questionType": "MCQ",
 "stem": "Kwashiorkor differs from marasmus by:",
 "choices": {
-"A": "Normal albumin",
-"B": "Only seen in adults",
+"A": "Normal serum albumin",
+"B": "Occurrence only in adults",
 "C": "Severe loss of fat and muscle",
-"D": "Edema and fatty liver from protein deficiency with adequate calories"
+"D": "Edema and fatty liver"
 },
 "correctAnswer": "D",
-"correctAnswerText": "Edema and fatty liver from protein deficiency with adequate calories",
-"rationale": "Low albumin causes edema.",
+"correctAnswerText": "Edema and fatty liver",
+"rationale": "Low albumin causes edema. It is protein deficiency with adequate calories.",
 "choiceRationales": {
 "A": "Albumin is low.",
 "B": "Mostly in children.",
@@ -5759,11 +5759,11 @@
 "A": "Rickets",
 "B": "Scurvy",
 "C": "Pellagra",
-"D": "Night blindness, xerophthalmia and squamous metaplasia"
+"D": "Night blindness"
 },
 "correctAnswer": "D",
-"correctAnswerText": "Night blindness, xerophthalmia and squamous metaplasia",
-"rationale": "Vitamin A maintains specialized epithelia.",
+"correctAnswerText": "Night blindness",
+"rationale": "Vitamin A maintains specialized epithelia. Xerophthalmia and squamous metaplasia also occur.",
 "choiceRationales": {
 "A": "Vitamin D.",
 "B": "Vitamin C.",
@@ -5787,13 +5787,13 @@
 "questionType": "MCQ",
 "stem": "Climate change is expected to affect health most by increasing:",
 "choices": {
-"A": "Bone fractures",
-"B": "Inherited diseases",
+"A": "More bone fractures",
+"B": "More inherited genetic diseases",
 "C": "Autoimmune disease only",
-"D": "Cardiovascular and respiratory disease, and vector-borne infections"
+"D": "Heart, lung and vector-borne disease"
 },
 "correctAnswer": "D",
-"correctAnswerText": "Cardiovascular and respiratory disease, and vector-borne infections",
+"correctAnswerText": "Heart, lung and vector-borne disease",
 "rationale": "Heat, pollution and wider ranges for mosquitoes are key.",
 "choiceRationales": {
 "A": "Not the main effect.",
@@ -5847,14 +5847,14 @@
 "questionType": "MCQ",
 "stem": "Ebola virus disease is characterized by:",
 "choices": {
-"A": "Severe hemorrhagic fever with high mortality, first recognized in Africa",
-"B": "Mild cold symptoms",
-"C": "Paralysis only",
-"D": "Chronic liver disease"
+"A": "Hemorrhagic fever with high mortality",
+"B": "Mild symptoms like a common cold",
+"C": "Flaccid paralysis without fever",
+"D": "Chronic liver disease over years"
 },
 "correctAnswer": "A",
-"correctAnswerText": "Severe hemorrhagic fever with high mortality, first recognized in Africa",
-"rationale": "It spreads through body fluids.",
+"correctAnswerText": "Hemorrhagic fever with high mortality",
+"rationale": "It spreads through body fluids. It was first recognized in Africa.",
 "choiceRationales": {
 "A": "Correct.",
 "B": "Not typical.",
@@ -5878,13 +5878,13 @@
 "questionType": "MCQ",
 "stem": "Xenobiotic metabolism usually aims to:",
 "choices": {
-"A": "Prevent excretion",
+"A": "Prevent excretion of compounds",
 "B": "Make compounds more lipid-soluble",
-"C": "Store all toxins in fat",
-"D": "Make lipid-soluble compounds more water-soluble for excretion"
+"C": "Store all toxins in body fat",
+"D": "Make compounds more water-soluble"
 },
 "correctAnswer": "D",
-"correctAnswerText": "Make lipid-soluble compounds more water-soluble for excretion",
+"correctAnswerText": "Make compounds more water-soluble",
 "rationale": "Phase I can sometimes create toxic metabolites.",
 "choiceRationales": {
 "A": "Not the aim.",
@@ -5909,14 +5909,14 @@
 "questionType": "MCQ",
 "stem": "Sudden infant death syndrome is defined as:",
 "choices": {
-"A": "Death from trauma",
+"A": "Death from trauma or injury",
 "B": "Death from a congenital heart defect",
 "C": "Death from a known infection",
-"D": "Sudden death of an infant under 1 year that remains unexplained after full investigation"
+"D": "Unexplained death under 1 year"
 },
 "correctAnswer": "D",
-"correctAnswerText": "Sudden death of an infant under 1 year that remains unexplained after full investigation",
-"rationale": "Prone sleeping is a major risk factor.",
+"correctAnswerText": "Unexplained death under 1 year",
+"rationale": "Prone sleeping is a major risk factor. It stays unexplained after full investigation.",
 "choiceRationales": {
 "A": "Not SIDS.",
 "B": "Not SIDS.",
@@ -5943,12 +5943,12 @@
 "stem": "The Ghon complex of primary tuberculosis consists of:",
 "choices": {
 "A": "Miliary nodules throughout the lungs",
-"B": "A subpleural lung lesion plus caseous hilar lymph nodes",
-"C": "A pleural effusion only",
-"D": "An apical cavity"
+"B": "A subpleural lesion plus hilar nodes",
+"C": "A pleural effusion without lesions",
+"D": "An apical cavity in the upper lobe"
 },
 "correctAnswer": "B",
-"correctAnswerText": "A subpleural lung lesion plus caseous hilar lymph nodes",
+"correctAnswerText": "A subpleural lesion plus hilar nodes",
 "rationale": "The lesion usually lies near the fissure between upper and lower lobes.",
 "choiceRationales": {
 "A": "Miliary spread.",
@@ -5971,13 +5971,13 @@
 "questionType": "MCQ",
 "stem": "Secondary tuberculosis in adults usually begins in:",
 "choices": {
-"A": "The pleura",
-"B": "The apex of one or both upper lobes",
-"C": "The lung bases",
+"A": "The pleural lining",
+"B": "The apex of the upper lobes",
+"C": "The bases of the lungs",
 "D": "The hilar nodes only"
 },
 "correctAnswer": "B",
-"correctAnswerText": "The apex of one or both upper lobes",
+"correctAnswerText": "The apex of the upper lobes",
 "rationale": "High oxygen tension favors the bacilli.",
 "choiceRationales": {
 "A": "Not typical.",
@@ -6002,13 +6002,13 @@
 "questionType": "MCQ",
 "stem": "Macrophages contain M. tuberculosis mainly after activation by:",
 "choices": {
-"A": "Interferon-gamma from Th1 cells",
-"B": "IL-4",
+"A": "Interferon-gamma (Th1)",
+"B": "IL-4 from Th2 cells",
 "C": "Complement C5a",
-"D": "IgE"
+"D": "IgE from plasma cells"
 },
 "correctAnswer": "A",
-"correctAnswerText": "Interferon-gamma from Th1 cells",
+"correctAnswerText": "Interferon-gamma (Th1)",
 "rationale": "TNF also helps form granulomas; anti-TNF drugs can reactivate TB.",
 "choiceRationales": {
 "A": "Correct.",
@@ -6031,13 +6031,13 @@
 "questionType": "MCQ",
 "stem": "M. tuberculosis survives inside macrophages by:",
 "choices": {
-"A": "Blocking fusion of the phagosome with the lysosome",
-"B": "Living outside cells",
-"C": "Producing exotoxins",
+"A": "Blocking phagolysosome fusion",
+"B": "Living outside of cells",
+"C": "Producing strong exotoxins",
 "D": "Making a polysaccharide capsule"
 },
 "correctAnswer": "A",
-"correctAnswerText": "Blocking fusion of the phagosome with the lysosome",
+"correctAnswerText": "Blocking phagolysosome fusion",
 "rationale": "It grows in the phagosome until T-cell immunity develops.",
 "choiceRationales": {
 "A": "Correct.",
@@ -6062,14 +6062,14 @@
 "questionType": "MCQ",
 "stem": "A positive tuberculin skin test shows:",
 "choices": {
-"A": "Prior sensitization to mycobacterial antigens, not necessarily active disease",
+"A": "Prior sensitization only",
 "B": "HIV infection",
 "C": "Active tuberculosis",
-"D": "Immunity that prevents disease"
+"D": "Protective immunity"
 },
 "correctAnswer": "A",
-"correctAnswerText": "Prior sensitization to mycobacterial antigens, not necessarily active disease",
-"rationale": "BCG and other mycobacteria can also cause positive tests.",
+"correctAnswerText": "Prior sensitization only",
+"rationale": "BCG and other mycobacteria can also cause positive tests. It does not prove active disease.",
 "choiceRationales": {
 "A": "Correct.",
 "B": "Not related.",
@@ -6122,14 +6122,14 @@
 "questionType": "MCQ",
 "stem": "Tuberculoid leprosy differs from lepromatous leprosy by:",
 "choices": {
-"A": "Leonine facies",
+"A": "Leonine facies and nodules",
 "B": "Foamy macrophages full of bacilli",
 "C": "A negative lepromin test",
-"D": "Well-formed granulomas with few bacilli and a positive lepromin test"
+"D": "Granulomas with few bacilli"
 },
 "correctAnswer": "D",
-"correctAnswerText": "Well-formed granulomas with few bacilli and a positive lepromin test",
-"rationale": "It reflects a strong Th1 response.",
+"correctAnswerText": "Granulomas with few bacilli",
+"rationale": "It reflects a strong Th1 response. The lepromin test is positive.",
 "choiceRationales": {
 "A": "Lepromatous.",
 "B": "Lepromatous.",
@@ -6151,13 +6151,13 @@
 "questionType": "MCQ",
 "stem": "The most important cause of disability in leprosy is:",
 "choices": {
-"A": "Kidney failure",
-"B": "Damage to peripheral nerves",
-"C": "Lung cavities",
-"D": "Liver failure"
+"A": "Failure of the kidneys",
+"B": "Peripheral nerve damage",
+"C": "Cavities in the lungs",
+"D": "Failure of the liver"
 },
 "correctAnswer": "B",
-"correctAnswerText": "Damage to peripheral nerves",
+"correctAnswerText": "Peripheral nerve damage",
 "rationale": "Loss of sensation leads to injury and deformity.",
 "choiceRationales": {
 "A": "Amyloidosis can occur but is not main.",
@@ -6182,14 +6182,14 @@
 "questionType": "MCQ",
 "stem": "Mycobacterium avium-intracellulare in advanced HIV infection shows:",
 "choices": {
-"A": "No organisms",
-"B": "Sheets of foamy macrophages packed with acid-fast bacilli, with few granulomas",
+"A": "No visible organisms",
+"B": "Foamy macrophages full of bacilli",
 "C": "Neutrophilic abscesses",
 "D": "Well-formed caseating granulomas"
 },
 "correctAnswer": "B",
-"correctAnswerText": "Sheets of foamy macrophages packed with acid-fast bacilli, with few granulomas",
-"rationale": "Weak T-cell immunity cannot form granulomas.",
+"correctAnswerText": "Foamy macrophages full of bacilli",
+"rationale": "Weak T-cell immunity cannot form granulomas. Granulomas are few.",
 "choiceRationales": {
 "A": "Organisms are plentiful.",
 "B": "Correct.",
@@ -6213,14 +6213,14 @@
 "questionType": "MCQ",
 "stem": "The characteristic histology in all stages of syphilis is:",
 "choices": {
-"A": "Obliterative endarteritis with plasma cells",
+"A": "Endarteritis with plasma cells",
 "B": "Caseating granulomas",
 "C": "Eosinophilic infiltrates",
 "D": "Neutrophilic abscesses"
 },
 "correctAnswer": "A",
-"correctAnswerText": "Obliterative endarteritis with plasma cells",
-"rationale": "Gummas appear in tertiary syphilis.",
+"correctAnswerText": "Endarteritis with plasma cells",
+"rationale": "Gummas appear in tertiary syphilis. The endarteritis is obliterative.",
 "choiceRationales": {
 "A": "Correct.",
 "B": "Tuberculosis.",
@@ -6273,13 +6273,13 @@
 "questionType": "MCQ",
 "stem": "Multinucleated giant cells with intranuclear inclusions on a Tzanck smear suggest:",
 "choices": {
-"A": "Measles only",
+"A": "Measles virus only",
 "B": "Molluscum contagiosum",
-"C": "Herpes simplex or varicella-zoster infection",
-"D": "Candida"
+"C": "Herpes simplex or zoster",
+"D": "Candida yeasts"
 },
 "correctAnswer": "C",
-"correctAnswerText": "Herpes simplex or varicella-zoster infection",
+"correctAnswerText": "Herpes simplex or zoster",
 "rationale": "Nuclei are molded and have a ground-glass look.",
 "choiceRationales": {
 "A": "Warthin-Finkeldey cells.",
@@ -6362,13 +6362,13 @@
 "questionType": "MCQ",
 "stem": "AIDS is diagnosed in an HIV-positive person when:",
 "choices": {
-"A": "The CD4 count falls below 200 or an AIDS-defining illness appears",
-"B": "The CD4 count is 500",
-"C": "Antibodies first appear",
-"D": "The viral load is detected"
+"A": "CD4 below 200 or a defining illness",
+"B": "The CD4 count is around 500",
+"C": "Antibodies first appear in blood",
+"D": "The viral load is detectable"
 },
 "correctAnswer": "A",
-"correctAnswerText": "The CD4 count falls below 200 or an AIDS-defining illness appears",
+"correctAnswerText": "CD4 below 200 or a defining illness",
 "rationale": "Pneumocystis pneumonia is a common AIDS-defining illness.",
 "choiceRationales": {
 "A": "Correct.",
@@ -6391,14 +6391,14 @@
 "questionType": "MCQ",
 "stem": "Pneumocystis jirovecii pneumonia in AIDS shows:",
 "choices": {
-"A": "Foamy intra-alveolar exudate with cup-shaped cysts on silver stain",
-"B": "Caseating granulomas",
-"C": "Lobar consolidation",
-"D": "Ferruginous bodies"
+"A": "Foamy exudate with silver-stained cysts",
+"B": "Caseating granulomas in the lung",
+"C": "Lobar consolidation with neutrophils",
+"D": "Ferruginous bodies in the alveoli"
 },
 "correctAnswer": "A",
-"correctAnswerText": "Foamy intra-alveolar exudate with cup-shaped cysts on silver stain",
-"rationale": "Risk rises when CD4 falls below 200.",
+"correctAnswerText": "Foamy exudate with silver-stained cysts",
+"rationale": "Risk rises when CD4 falls below 200. The cysts are cup-shaped.",
 "choiceRationales": {
 "A": "Correct.",
 "B": "TB.",
@@ -6422,9 +6422,9 @@
 "questionType": "MCQ",
 "stem": "Mucormycosis is a classic risk in patients with:",
 "choices": {
-"A": "Hypertension",
-"B": "Asthma",
-"C": "Iron deficiency",
+"A": "Essential hypertension",
+"B": "Allergic asthma",
+"C": "Iron deficiency anemia",
 "D": "Diabetic ketoacidosis"
 },
 "correctAnswer": "D",
@@ -6451,14 +6451,14 @@
 "questionType": "MCQ",
 "stem": "Cryptococcus neoformans is best seen with:",
 "choices": {
-"A": "India ink or mucicarmine stain of its thick capsule",
+"A": "India ink or mucicarmine",
 "B": "Giemsa for spores",
 "C": "Ziehl-Neelsen stain",
 "D": "Gram stain only"
 },
 "correctAnswer": "A",
-"correctAnswerText": "India ink or mucicarmine stain of its thick capsule",
-"rationale": "It causes meningitis in immunocompromised people.",
+"correctAnswerText": "India ink or mucicarmine",
+"rationale": "It causes meningitis in immunocompromised people. Both show its thick capsule.",
 "choiceRationales": {
 "A": "Correct.",
 "B": "Not ideal.",
@@ -6483,13 +6483,13 @@
 "stem": "Schistosoma eggs in tissue provoke:",
 "choices": {
 "A": "Caseous necrosis",
-"B": "Abscesses",
-"C": "Granulomas rich in eosinophils with fibrosis",
-"D": "No reaction"
+"B": "Neutrophilic abscesses",
+"C": "Eosinophil-rich granulomas",
+"D": "No reaction at all"
 },
 "correctAnswer": "C",
-"correctAnswerText": "Granulomas rich in eosinophils with fibrosis",
-"rationale": "Pipestem fibrosis of the liver follows.",
+"correctAnswerText": "Eosinophil-rich granulomas",
+"rationale": "Pipestem fibrosis of the liver follows. Fibrosis follows.",
 "choiceRationales": {
 "A": "Not typical.",
 "B": "Not typical.",
@@ -6513,11 +6513,11 @@
 "choices": {
 "A": "Plasmodium vivax",
 "B": "Schistosoma mansoni",
-"C": "Wuchereria bancrofti or Brugia malayi",
+"C": "Wuchereria or Brugia",
 "D": "Ascaris lumbricoides"
 },
 "correctAnswer": "C",
-"correctAnswerText": "Wuchereria bancrofti or Brugia malayi",
+"correctAnswerText": "Wuchereria or Brugia",
 "rationale": "Adult worms block lymphatics.",
 "choiceRationales": {
 "A": "Causes malaria.",
@@ -6600,14 +6600,14 @@
 "questionType": "MCQ",
 "stem": "Typhoid fever produces ulcers that:",
 "choices": {
-"A": "Run along the length of the ileum over Peyer patches",
+"A": "Run lengthwise over Peyer patches",
 "B": "Affect the stomach",
-"C": "Run across the bowel",
+"C": "Run across the bowel circumference",
 "D": "Form flask shapes"
 },
 "correctAnswer": "A",
-"correctAnswerText": "Run along the length of the ileum over Peyer patches",
-"rationale": "Salmonella Typhi causes Peyer patch hyperplasia.",
+"correctAnswerText": "Run lengthwise over Peyer patches",
+"rationale": "Salmonella Typhi causes Peyer patch hyperplasia. They are in the ileum.",
 "choiceRationales": {
 "A": "Correct.",
 "B": "Not typical.",
@@ -6632,12 +6632,12 @@
 "stem": "The gold standard serologic test for leptospirosis is:",
 "choices": {
 "A": "Weil-Felix test",
-"B": "Monospot test",
-"C": "Widal test",
-"D": "The microscopic agglutination test"
+"B": "Monospot heterophile test",
+"C": "Widal agglutination test",
+"D": "Microscopic agglutination"
 },
 "correctAnswer": "D",
-"correctAnswerText": "The microscopic agglutination test",
+"correctAnswerText": "Microscopic agglutination",
 "rationale": "Weil disease is the severe icteric form.",
 "choiceRationales": {
 "A": "Rickettsia.",
@@ -6660,13 +6660,13 @@
 "questionType": "MCQ",
 "stem": "Antigenic drift in influenza refers to:",
 "choices": {
-"A": "Reassortment of gene segments between strains",
-"B": "Change of host species",
-"C": "Small point mutations in hemagglutinin and neuraminidase",
+"A": "Reassortment of gene segments",
+"B": "Change of the host species",
+"C": "Point mutations in HA and NA",
 "D": "Loss of the viral envelope"
 },
 "correctAnswer": "C",
-"correctAnswerText": "Small point mutations in hemagglutinin and neuraminidase",
+"correctAnswerText": "Point mutations in HA and NA",
 "rationale": "Drift causes yearly epidemics; shift causes pandemics.",
 "choiceRationales": {
 "A": "That is shift.",
@@ -6782,9 +6782,9 @@
 "questionType": "MCQ",
 "stem": "Atherosclerotic aneurysms most often involve the:",
 "choices": {
-"A": "Coronary arteries",
-"B": "Cerebral arteries",
-"C": "Ascending aorta",
+"A": "Proximal coronary arteries",
+"B": "Cerebral arteries at the circle of Willis",
+"C": "Ascending aorta above the valve",
 "D": "Abdominal aorta below the renal arteries"
 },
 "correctAnswer": "D",
@@ -6813,13 +6813,13 @@
 "questionType": "MCQ",
 "stem": "Unstable angina is usually caused by:",
 "choices": {
-"A": "Valve disease",
-"B": "Coronary spasm without plaque",
-"C": "Disruption of an atherosclerotic plaque with partial thrombosis",
-"D": "Fixed 70% stenosis"
+"A": "Valve disease limiting outflow",
+"B": "Coronary spasm without any plaque",
+"C": "Plaque disruption with partial thrombus",
+"D": "Fixed 70% stenosis of a coronary"
 },
 "correctAnswer": "C",
-"correctAnswerText": "Disruption of an atherosclerotic plaque with partial thrombosis",
+"correctAnswerText": "Plaque disruption with partial thrombus",
 "rationale": "It can progress to infarction.",
 "choiceRationales": {
 "A": "Not the cause.",
@@ -6902,13 +6902,13 @@
 "questionType": "MCQ",
 "stem": "A subendocardial infarct typically follows:",
 "choices": {
-"A": "Coronary spasm only",
-"B": "Shock or hypotension on top of fixed coronary narrowing",
-"C": "Total occlusion of one artery by thrombus",
-"D": "Valve rupture"
+"A": "Coronary spasm alone without plaque",
+"B": "Shock on top of fixed coronary narrowing",
+"C": "Total thrombotic occlusion of one artery",
+"D": "Rupture of a heart valve leaflet"
 },
 "correctAnswer": "B",
-"correctAnswerText": "Shock or hypotension on top of fixed coronary narrowing",
+"correctAnswerText": "Shock on top of fixed coronary narrowing",
 "rationale": "The inner layer has the poorest blood supply.",
 "choiceRationales": {
 "A": "Not typical.",
@@ -6934,12 +6934,12 @@
 "stem": "The earliest light-microscopic change of myocardial infarction (within hours) is:",
 "choices": {
 "A": "Granulation tissue",
-"B": "Dense scar",
+"B": "Dense collagen scar",
 "C": "Neutrophil infiltration",
-"D": "Wavy fibers at the edge of the infarct"
+"D": "Wavy fibers at the infarct edge"
 },
 "correctAnswer": "D",
-"correctAnswerText": "Wavy fibers at the edge of the infarct",
+"correctAnswerText": "Wavy fibers at the infarct edge",
 "rationale": "Coagulative necrosis follows at 4 to 12 hours.",
 "choiceRationales": {
 "A": "1 to 2 weeks.",
@@ -6962,14 +6962,14 @@
 "questionType": "MCQ",
 "stem": "A myocardial infarct at 3 to 7 days shows:",
 "choices": {
-"A": "Wavy fibers only",
+"A": "Wavy myocardial fibers only",
 "B": "Granulation tissue filling the area",
-"C": "Dying neutrophils and macrophages removing dead myocytes",
-"D": "Mature collagen scar"
+"C": "Macrophages removing dead myocytes",
+"D": "A mature collagen scar"
 },
 "correctAnswer": "C",
-"correctAnswerText": "Dying neutrophils and macrophages removing dead myocytes",
-"rationale": "The infarct is softest now and can rupture.",
+"correctAnswerText": "Macrophages removing dead myocytes",
+"rationale": "The infarct is softest now and can rupture. Dying neutrophils are also present.",
 "choiceRationales": {
 "A": "Early change.",
 "B": "1 to 2 weeks.",
@@ -6994,12 +6994,12 @@
 "stem": "Which marker remains raised for 7 to 10 days after an infarct?",
 "choices": {
 "A": "CK-MB",
-"B": "Cardiac troponin",
+"B": "Troponin",
 "C": "Myoglobin",
 "D": "Lactate"
 },
 "correctAnswer": "B",
-"correctAnswerText": "Cardiac troponin",
+"correctAnswerText": "Troponin",
 "rationale": "Troponin is the most specific marker.",
 "choiceRationales": {
 "A": "Falls in 2 to 3 days.",
@@ -7054,13 +7054,13 @@
 "stem": "Rupture of the free wall after an infarct leads to:",
 "choices": {
 "A": "Mitral stenosis",
-"B": "Hemopericardium and cardiac tamponade",
+"B": "Cardiac tamponade",
 "C": "Aortic dissection",
 "D": "Pulmonary embolism"
 },
 "correctAnswer": "B",
-"correctAnswerText": "Hemopericardium and cardiac tamponade",
-"rationale": "It peaks 3 to 7 days after the infarct.",
+"correctAnswerText": "Cardiac tamponade",
+"rationale": "It peaks 3 to 7 days after the infarct. Blood fills the pericardial sac.",
 "choiceRationales": {
 "A": "Not related.",
 "B": "Correct.",
@@ -7084,13 +7084,13 @@
 "questionType": "MCQ",
 "stem": "The most common cause of sudden cardiac death is:",
 "choices": {
-"A": "Myocarditis",
-"B": "Pulmonary embolism",
-"C": "A lethal arrhythmia from ischemic heart disease",
-"D": "Aortic dissection"
+"A": "Acute viral myocarditis",
+"B": "Massive pulmonary embolism",
+"C": "Arrhythmia from ischemic disease",
+"D": "Dissection of the aorta"
 },
 "correctAnswer": "C",
-"correctAnswerText": "A lethal arrhythmia from ischemic heart disease",
+"correctAnswerText": "Arrhythmia from ischemic disease",
 "rationale": "Hereditary channelopathies are nonatherosclerotic causes.",
 "choiceRationales": {
 "A": "Less common.",
@@ -7144,13 +7144,13 @@
 "questionType": "MCQ",
 "stem": "Pressure overload, as in long-standing hypertension, causes:",
 "choices": {
-"A": "Thinning of the wall",
-"B": "Eccentric dilation",
-"C": "Concentric left ventricular hypertrophy",
+"A": "Thinning of the LV wall",
+"B": "Eccentric chamber dilation",
+"C": "Concentric LV hypertrophy",
 "D": "Right ventricular atrophy"
 },
 "correctAnswer": "C",
-"correctAnswerText": "Concentric left ventricular hypertrophy",
+"correctAnswerText": "Concentric LV hypertrophy",
 "rationale": "Sarcomeres are added in parallel.",
 "choiceRationales": {
 "A": "Not the response.",
@@ -7175,14 +7175,14 @@
 "questionType": "MCQ",
 "stem": "Cor pulmonale is:",
 "choices": {
-"A": "Pericardial disease",
-"B": "Right ventricular enlargement caused by lung disease or pulmonary hypertension",
-"C": "Left ventricular failure from hypertension",
-"D": "A congenital shunt"
+"A": "Disease of the pericardium",
+"B": "Right heart enlargement from lung disease",
+"C": "Left heart failure from systemic hypertension",
+"D": "A congenital left-to-right shunt"
 },
 "correctAnswer": "B",
-"correctAnswerText": "Right ventricular enlargement caused by lung disease or pulmonary hypertension",
-"rationale": "Acute cor pulmonale follows massive pulmonary embolism.",
+"correctAnswerText": "Right heart enlargement from lung disease",
+"rationale": "Acute cor pulmonale follows massive pulmonary embolism. Pulmonary hypertension of any lung cause can lead to it.",
 "choiceRationales": {
 "A": "Not right.",
 "B": "Correct.",
@@ -7207,11 +7207,11 @@
 "A": "Hyaline arteriolosclerosis only",
 "B": "Calcific medial sclerosis",
 "C": "Cystic medial degeneration",
-"D": "Hyperplastic arteriolosclerosis (onion-skin change) and fibrinoid necrosis"
+"D": "Onion-skin arteriolosclerosis"
 },
 "correctAnswer": "D",
-"correctAnswerText": "Hyperplastic arteriolosclerosis (onion-skin change) and fibrinoid necrosis",
-"rationale": "Blood pressure is usually above 200/120.",
+"correctAnswerText": "Onion-skin arteriolosclerosis",
+"rationale": "Blood pressure is usually above 200/120. Fibrinoid necrosis also occurs.",
 "choiceRationales": {
 "A": "Benign hypertension.",
 "B": "Mönckeberg.",
@@ -7264,13 +7264,13 @@
 "questionType": "MCQ",
 "stem": "Eisenmenger syndrome is the result of:",
 "choices": {
-"A": "Aortic coarctation",
-"B": "Valve stenosis",
-"C": "Right-to-left shunt from birth",
-"D": "Pulmonary hypertension reversing a left-to-right shunt"
+"A": "Coarctation of the aorta",
+"B": "Stenosis of a heart valve",
+"C": "A right-to-left shunt present from birth",
+"D": "Pulmonary hypertension reversing a shunt"
 },
 "correctAnswer": "D",
-"correctAnswerText": "Pulmonary hypertension reversing a left-to-right shunt",
+"correctAnswerText": "Pulmonary hypertension reversing a shunt",
 "rationale": "Late cyanosis appears.",
 "choiceRationales": {
 "A": "Not related.",
@@ -7353,14 +7353,14 @@
 "questionType": "MCQ",
 "stem": "Chronic rheumatic heart disease most often affects the:",
 "choices": {
-"A": "Mitral valve, alone or with the aortic valve",
+"A": "Mitral valve",
 "B": "Pulmonary valve",
 "C": "Tricuspid valve alone",
 "D": "Aortic valve alone"
 },
 "correctAnswer": "A",
-"correctAnswerText": "Mitral valve, alone or with the aortic valve",
-"rationale": "Fish-mouth stenosis results from fused commissures.",
+"correctAnswerText": "Mitral valve",
+"rationale": "Fish-mouth stenosis results from fused commissures. It may also involve the aortic valve.",
 "choiceRationales": {
 "A": "Correct.",
 "B": "Rare.",
@@ -7385,13 +7385,13 @@
 "stem": "Myxomatous degeneration of the mitral valve causes:",
 "choices": {
 "A": "Mitral stenosis",
-"B": "Mitral valve prolapse with a midsystolic click",
+"B": "Mitral prolapse",
 "C": "Tricuspid atresia",
 "D": "Aortic stenosis"
 },
 "correctAnswer": "B",
-"correctAnswerText": "Mitral valve prolapse with a midsystolic click",
-"rationale": "The spongiosa layer thickens with mucoid material.",
+"correctAnswerText": "Mitral prolapse",
+"rationale": "The spongiosa layer thickens with mucoid material. A midsystolic click is typical.",
 "choiceRationales": {
 "A": "Rheumatic.",
 "B": "Correct.",
@@ -7413,13 +7413,13 @@
 "questionType": "MCQ",
 "stem": "Calcific aortic stenosis in the elderly is mainly due to:",
 "choices": {
-"A": "Rheumatic fever",
-"B": "Age-related wear and tear of the valve",
-"C": "Syphilis",
+"A": "Rheumatic fever in youth",
+"B": "Age-related wear of the valve",
+"C": "Tertiary syphilis",
 "D": "Infective endocarditis"
 },
 "correctAnswer": "B",
-"correctAnswerText": "Age-related wear and tear of the valve",
+"correctAnswerText": "Age-related wear of the valve",
 "rationale": "Bicuspid valves calcify earlier.",
 "choiceRationales": {
 "A": "Causes fused commissures.",
@@ -7504,14 +7504,14 @@
 "questionType": "MCQ",
 "stem": "Hypertrophic cardiomyopathy is characterized by:",
 "choices": {
-"A": "Four-chamber dilation",
-"B": "Asymmetric septal thickening with myofiber disarray",
+"A": "Dilation of all four chambers",
+"B": "Asymmetric septal thickening",
 "C": "Stiff walls from amyloid",
-"D": "Thin, fatty right ventricle"
+"D": "A thin, fatty right ventricle"
 },
 "correctAnswer": "B",
-"correctAnswerText": "Asymmetric septal thickening with myofiber disarray",
-"rationale": "Most cases are due to sarcomere gene mutations.",
+"correctAnswerText": "Asymmetric septal thickening",
+"rationale": "Most cases are due to sarcomere gene mutations. Myofiber disarray is typical.",
 "choiceRationales": {
 "A": "Dilated.",
 "B": "Correct.",
@@ -7595,13 +7595,13 @@
 "questionType": "MCQ",
 "stem": "The most common primary tumor of the heart in adults is:",
 "choices": {
-"A": "Lipoma",
-"B": "Myxoma, usually in the left atrium",
+"A": "Cardiac lipoma",
+"B": "Left atrial myxoma",
 "C": "Angiosarcoma",
 "D": "Rhabdomyoma"
 },
 "correctAnswer": "B",
-"correctAnswerText": "Myxoma, usually in the left atrium",
+"correctAnswerText": "Left atrial myxoma",
 "rationale": "It can block the mitral valve like a ball valve.",
 "choiceRationales": {
 "A": "Uncommon.",
@@ -7626,14 +7626,14 @@
 "questionType": "MCQ",
 "stem": "Takayasu arteritis affects:",
 "choices": {
-"A": "The aorta and its branches in patients usually under 50",
+"A": "The aorta and its branches",
 "B": "Coronary arteries in children",
 "C": "Small vessels of the skin",
 "D": "Temporal arteries in the elderly"
 },
 "correctAnswer": "A",
-"correctAnswerText": "The aorta and its branches in patients usually under 50",
-"rationale": "Weak upper limb pulses are typical.",
+"correctAnswerText": "The aorta and its branches",
+"rationale": "Weak upper limb pulses are typical. Patients are usually under 50.",
 "choiceRationales": {
 "A": "Correct.",
 "B": "Kawasaki.",
@@ -7688,14 +7688,14 @@
 "questionType": "MCQ",
 "stem": "Resorption atelectasis is caused by:",
 "choices": {
-"A": "Complete obstruction of an airway, so trapped air is absorbed",
+"A": "Complete airway obstruction",
 "B": "Scarring that pulls the lung in",
 "C": "Fluid compressing the lung",
-"D": "Loss of surfactant"
+"D": "Loss of alveolar surfactant"
 },
 "correctAnswer": "A",
-"correctAnswerText": "Complete obstruction of an airway, so trapped air is absorbed",
-"rationale": "The mediastinum shifts toward the collapsed lung.",
+"correctAnswerText": "Complete airway obstruction",
+"rationale": "The mediastinum shifts toward the collapsed lung. The trapped air is absorbed.",
 "choiceRationales": {
 "A": "Correct.",
 "B": "Contraction atelectasis.",
@@ -7750,11 +7750,11 @@
 "choices": {
 "A": "Honeycomb fibrosis",
 "B": "Granulomas",
-"C": "Alveolar neutrophils filling all spaces",
-"D": "Hyaline membranes lining alveolar walls"
+"C": "Alveolar neutrophils",
+"D": "Hyaline membranes"
 },
 "correctAnswer": "D",
-"correctAnswerText": "Hyaline membranes lining alveolar walls",
+"correctAnswerText": "Hyaline membranes",
 "rationale": "Membranes are made of fibrin and dead cell debris.",
 "choiceRationales": {
 "A": "Late or chronic.",
@@ -7777,13 +7777,13 @@
 "questionType": "MCQ",
 "stem": "In the organizing phase of ARDS:",
 "choices": {
-"A": "Hyaline membranes first form",
-"B": "Edema is the only change",
-"C": "Type II pneumocytes proliferate and fibroblasts lay down collagen",
-"D": "Neutrophils appear first"
+"A": "Hyaline membranes form for the first time",
+"B": "Edema is the only change present",
+"C": "Type II cells proliferate and collagen forms",
+"D": "Neutrophils first appear in the alveoli"
 },
 "correctAnswer": "C",
-"correctAnswerText": "Type II pneumocytes proliferate and fibroblasts lay down collagen",
+"correctAnswerText": "Type II cells proliferate and collagen forms",
 "rationale": "Some patients go on to fibrosis.",
 "choiceRationales": {
 "A": "Acute phase.",
@@ -7809,13 +7809,13 @@
 "stem": "Respiratory distress syndrome in premature infants is caused by:",
 "choices": {
 "A": "Pneumothorax",
-"B": "Infection",
-"C": "Lack of surfactant from immature type II pneumocytes",
-"D": "Aspiration of meconium"
+"B": "Infection at birth",
+"C": "Lack of surfactant",
+"D": "Meconium aspiration"
 },
 "correctAnswer": "C",
-"correctAnswerText": "Lack of surfactant from immature type II pneumocytes",
-"rationale": "Maternal diabetes and cesarean delivery raise the risk.",
+"correctAnswerText": "Lack of surfactant",
+"rationale": "Maternal diabetes and cesarean delivery raise the risk. Type II pneumocytes are still immature.",
 "choiceRationales": {
 "A": "Complication, not cause.",
 "B": "Not the main cause.",
@@ -7840,12 +7840,12 @@
 "stem": "Pulmonary hypertension can follow:",
 "choices": {
 "A": "Systemic hypertension alone",
-"B": "Recurrent small pulmonary emboli",
+"B": "Recurrent small emboli",
 "C": "Hypothyroidism",
 "D": "Iron deficiency"
 },
 "correctAnswer": "B",
-"correctAnswerText": "Recurrent small pulmonary emboli",
+"correctAnswerText": "Recurrent small emboli",
 "rationale": "Chronic hypoxia and left heart disease are other causes.",
 "choiceRationales": {
 "A": "Not a direct cause.",
@@ -7871,13 +7871,13 @@
 "stem": "Centriacinar emphysema is most typical of:",
 "choices": {
 "A": "Alpha-1 antitrypsin deficiency",
-"B": "Cigarette smoking, mostly in the upper lobes",
-"C": "Old age only",
-"D": "Scarring"
+"B": "Cigarette smoking",
+"C": "Old age alone",
+"D": "Scarring of the lung"
 },
 "correctAnswer": "B",
-"correctAnswerText": "Cigarette smoking, mostly in the upper lobes",
-"rationale": "Respiratory bronchioles are destroyed first.",
+"correctAnswerText": "Cigarette smoking",
+"rationale": "Respiratory bronchioles are destroyed first. It mostly affects the upper lobes.",
 "choiceRationales": {
 "A": "Panacinar, lower lobes.",
 "B": "Correct.",
@@ -7899,10 +7899,10 @@
 "questionType": "MCQ",
 "stem": "Panacinar emphysema of the lower lobes suggests:",
 "choices": {
-"A": "Asthma",
+"A": "Long-standing asthma",
 "B": "Alpha-1 antitrypsin deficiency",
-"C": "Smoking alone",
-"D": "Asbestos exposure"
+"C": "Cigarette smoking alone",
+"D": "Asbestos exposure at work"
 },
 "correctAnswer": "B",
 "correctAnswerText": "Alpha-1 antitrypsin deficiency",
@@ -7931,12 +7931,12 @@
 "stem": "Chronic bronchitis is defined clinically as:",
 "choices": {
 "A": "Dyspnea with clear lungs",
-"B": "Cough for 1 week",
-"C": "Productive cough for at least 3 months in each of 2 years in a row",
+"B": "Cough lasting only 1 week",
+"C": "Productive cough 3 months a year, 2 years",
 "D": "Wheezing triggered by allergens"
 },
 "correctAnswer": "C",
-"correctAnswerText": "Productive cough for at least 3 months in each of 2 years in a row",
+"correctAnswerText": "Productive cough 3 months a year, 2 years",
 "rationale": "The Reid index rises from mucous gland hypertrophy.",
 "choiceRationales": {
 "A": "Not the definition.",
@@ -7959,13 +7959,13 @@
 "questionType": "MCQ",
 "stem": "The Reid index measures:",
 "choices": {
-"A": "Alveolar size",
+"A": "Size of the alveolar spaces",
 "B": "Airway smooth muscle mass only",
-"C": "Thickness of the mucous gland layer relative to the bronchial wall",
-"D": "Number of goblet cells in alveoli"
+"C": "Gland layer to bronchial wall ratio",
+"D": "Goblet cells in the alveoli"
 },
 "correctAnswer": "C",
-"correctAnswerText": "Thickness of the mucous gland layer relative to the bronchial wall",
+"correctAnswerText": "Gland layer to bronchial wall ratio",
 "rationale": "It is raised in chronic bronchitis.",
 "choiceRationales": {
 "A": "Not measured.",
@@ -7990,14 +7990,14 @@
 "questionType": "MCQ",
 "stem": "Atopic asthma differs from non-atopic asthma by:",
 "choices": {
-"A": "No eosinophils",
+"A": "No eosinophils in the airway",
 "B": "Onset only in old age",
-"C": "Raised IgE and a Th2 response to environmental allergens",
+"C": "Raised IgE and a Th2 response",
 "D": "A viral trigger only"
 },
 "correctAnswer": "C",
-"correctAnswerText": "Raised IgE and a Th2 response to environmental allergens",
-"rationale": "Non-atopic asthma is often triggered by viral infections.",
+"correctAnswerText": "Raised IgE and a Th2 response",
+"rationale": "Non-atopic asthma is often triggered by viral infections. The response is to environmental allergens.",
 "choiceRationales": {
 "A": "Eosinophils are typical.",
 "B": "Usually childhood.",
@@ -8019,14 +8019,14 @@
 "questionType": "MCQ",
 "stem": "Airway remodeling in long-standing asthma includes:",
 "choices": {
-"A": "Honeycomb cysts",
-"B": "Granulomas",
-"C": "Thickened basement membrane, smooth muscle hypertrophy and goblet cell hyperplasia",
-"D": "Alveolar wall destruction"
+"A": "Honeycomb cysts in the bases",
+"B": "Non-caseating granulomas",
+"C": "Thick basement membrane, more muscle",
+"D": "Destruction of alveolar walls"
 },
 "correctAnswer": "C",
-"correctAnswerText": "Thickened basement membrane, smooth muscle hypertrophy and goblet cell hyperplasia",
-"rationale": "Curschmann spirals and Charcot-Leyden crystals appear in sputum.",
+"correctAnswerText": "Thick basement membrane, more muscle",
+"rationale": "Curschmann spirals and Charcot-Leyden crystals appear in sputum. Goblet cell hyperplasia also occurs.",
 "choiceRationales": {
 "A": "IPF.",
 "B": "Sarcoidosis.",
@@ -8051,13 +8051,13 @@
 "stem": "Bronchiectasis is permanent dilation of bronchi caused by:",
 "choices": {
 "A": "Left heart failure",
-"B": "Chronic infection and obstruction that destroy the wall",
+"B": "Infection and obstruction",
 "C": "Pulmonary embolism",
-"D": "Allergy alone"
+"D": "Allergy acting alone"
 },
 "correctAnswer": "B",
-"correctAnswerText": "Chronic infection and obstruction that destroy the wall",
-"rationale": "Cystic fibrosis and Kartagener syndrome are causes.",
+"correctAnswerText": "Infection and obstruction",
+"rationale": "Cystic fibrosis and Kartagener syndrome are causes. Chronic infection and obstruction destroy the bronchial wall.",
 "choiceRationales": {
 "A": "Not related.",
 "B": "Correct.",
@@ -8110,14 +8110,14 @@
 "questionType": "MCQ",
 "stem": "Idiopathic pulmonary fibrosis shows a pattern called:",
 "choices": {
-"A": "Usual interstitial pneumonia with patchy fibrosis and fibroblastic foci",
+"A": "Usual interstitial pneumonia",
 "B": "Hyaline membranes",
 "C": "Non-caseating granulomas",
 "D": "Eosinophilic infiltrates"
 },
 "correctAnswer": "A",
-"correctAnswerText": "Usual interstitial pneumonia with patchy fibrosis and fibroblastic foci",
-"rationale": "Honeycombing develops at the lung bases.",
+"correctAnswerText": "Usual interstitial pneumonia",
+"rationale": "Honeycombing develops at the lung bases. It shows patchy fibrosis and fibroblastic foci.",
 "choiceRationales": {
 "A": "Correct.",
 "B": "ARDS.",
@@ -8139,14 +8139,14 @@
 "questionType": "MCQ",
 "stem": "Sarcoidosis is characterized by:",
 "choices": {
-"A": "Vasculitis with necrosis",
+"A": "Necrotizing vasculitis",
 "B": "Asbestos bodies",
 "C": "Caseating granulomas",
-"D": "Non-caseating granulomas, often in hilar nodes, with hypercalcemia"
+"D": "Non-caseating granulomas"
 },
 "correctAnswer": "D",
-"correctAnswerText": "Non-caseating granulomas, often in hilar nodes, with hypercalcemia",
-"rationale": "Activated macrophages make vitamin D.",
+"correctAnswerText": "Non-caseating granulomas",
+"rationale": "Activated macrophages make vitamin D. Hilar nodes and hypercalcemia are common.",
 "choiceRationales": {
 "A": "Granulomatosis with polyangiitis.",
 "B": "Asbestosis.",
@@ -8288,14 +8288,14 @@
 "questionType": "MCQ",
 "stem": "Klebsiella pneumonia is classically seen in:",
 "choices": {
-"A": "Alcoholics, with thick, currant-jelly sputum",
+"A": "Alcoholics",
 "B": "Patients with cystic fibrosis",
-"C": "Children",
+"C": "Young children",
 "D": "Healthy young adults"
 },
 "correctAnswer": "A",
-"correctAnswerText": "Alcoholics, with thick, currant-jelly sputum",
-"rationale": "It causes necrotizing pneumonia.",
+"correctAnswerText": "Alcoholics",
+"rationale": "It causes necrotizing pneumonia. Sputum is thick and currant-jelly.",
 "choiceRationales": {
 "A": "Correct.",
 "B": "Pseudomonas.",
@@ -8319,13 +8319,13 @@
 "questionType": "MCQ",
 "stem": "Viral (atypical) pneumonia mainly causes:",
 "choices": {
-"A": "Interstitial inflammation with lymphocytes in widened septa",
+"A": "Lymphocytes in widened septa",
 "B": "Granulomas",
 "C": "Alveolar neutrophil exudate",
-"D": "Abscesses"
+"D": "Lung abscesses"
 },
 "correctAnswer": "A",
-"correctAnswerText": "Interstitial inflammation with lymphocytes in widened septa",
+"correctAnswerText": "Lymphocytes in widened septa",
 "rationale": "Hyaline membranes may form in severe cases.",
 "choiceRationales": {
 "A": "Correct.",
@@ -8379,13 +8379,13 @@
 "questionType": "MCQ",
 "stem": "Ventilator-associated pneumonia is often caused by:",
 "choices": {
-"A": "Influenza",
-"B": "Pneumocystis",
-"C": "Mycoplasma",
-"D": "Pseudomonas aeruginosa and other gram-negative rods"
+"A": "Influenza virus",
+"B": "Pneumocystis jirovecii",
+"C": "Mycoplasma pneumoniae",
+"D": "Pseudomonas and gram-negatives"
 },
 "correctAnswer": "D",
-"correctAnswerText": "Pseudomonas aeruginosa and other gram-negative rods",
+"correctAnswerText": "Pseudomonas and gram-negatives",
 "rationale": "Hospital organisms are often drug resistant.",
 "choiceRationales": {
 "A": "Community.",
@@ -8413,10 +8413,10 @@
 "A": "Cavitation alone",
 "B": "Primary Ghon focus only",
 "C": "Aspiration of bacilli",
-"D": "Spread of bacilli through the bloodstream"
+"D": "Bloodstream spread"
 },
 "correctAnswer": "D",
-"correctAnswerText": "Spread of bacilli through the bloodstream",
+"correctAnswerText": "Bloodstream spread",
 "rationale": "Many tiny yellow-white nodules form in many organs.",
 "choiceRationales": {
 "A": "Local.",
@@ -8532,11 +8532,11 @@
 "choices": {
 "A": "Has neuroendocrine granules",
 "B": "Arises peripherally with lepidic growth",
-"C": "Arises centrally from hilar bronchi and can cavitate",
+"C": "Arises centrally and can cavitate",
 "D": "Is linked to EGFR mutation"
 },
 "correctAnswer": "C",
-"correctAnswerText": "Arises centrally from hilar bronchi and can cavitate",
+"correctAnswerText": "Arises centrally and can cavitate",
 "rationale": "It can cause hypercalcemia via PTHrP.",
 "choiceRationales": {
 "A": "Small cell.",
@@ -8562,13 +8562,13 @@
 "stem": "Superior vena cava syndrome from lung cancer causes:",
 "choices": {
 "A": "Hypercalcemia",
-"B": "Facial and arm swelling with dilated veins",
+"B": "Face and arm swelling",
 "C": "Ptosis and miosis",
 "D": "Clubbing only"
 },
 "correctAnswer": "B",
-"correctAnswerText": "Facial and arm swelling with dilated veins",
-"rationale": "Central tumors compress the SVC.",
+"correctAnswerText": "Face and arm swelling",
+"rationale": "Central tumors compress the SVC. Neck and chest veins are dilated.",
 "choiceRationales": {
 "A": "Paraneoplastic.",
 "B": "Correct.",
@@ -8592,14 +8592,14 @@
 "questionType": "MCQ",
 "stem": "A pulmonary hamartoma is typically:",
 "choices": {
-"A": "A benign coin lesion made of cartilage and fat",
+"A": "A benign coin lesion",
 "B": "A caseating granuloma",
-"C": "A malignant tumor",
-"D": "A metastasis"
+"C": "A malignant lung tumor",
+"D": "A metastatic deposit"
 },
 "correctAnswer": "A",
-"correctAnswerText": "A benign coin lesion made of cartilage and fat",
-"rationale": "It may show popcorn calcification.",
+"correctAnswerText": "A benign coin lesion",
+"rationale": "It may show popcorn calcification. It contains cartilage and fat.",
 "choiceRationales": {
 "A": "Correct.",
 "B": "Infection.",
@@ -8623,13 +8623,13 @@
 "questionType": "MCQ",
 "stem": "Malignant mesothelioma is most strongly linked to:",
 "choices": {
-"A": "Coal",
+"A": "Coal dust",
 "B": "Smoking alone",
 "C": "Silica",
-"D": "Asbestos exposure"
+"D": "Asbestos"
 },
 "correctAnswer": "D",
-"correctAnswerText": "Asbestos exposure",
+"correctAnswerText": "Asbestos",
 "rationale": "It encases the lung in a thick rind.",
 "choiceRationales": {
 "A": "Not linked.",
@@ -8652,14 +8652,14 @@
 "questionType": "MCQ",
 "stem": "A pleural effusion is an exudate when it has:",
 "choices": {
-"A": "High protein and LDH relative to serum",
+"A": "High protein and LDH",
 "B": "No cells",
 "C": "Low specific gravity",
 "D": "Low protein"
 },
 "correctAnswer": "A",
-"correctAnswerText": "High protein and LDH relative to serum",
-"rationale": "Infection and cancer cause exudates.",
+"correctAnswerText": "High protein and LDH",
+"rationale": "Infection and cancer cause exudates. Both are high relative to serum.",
 "choiceRationales": {
 "A": "Correct.",
 "B": "Transudate.",
@@ -8688,11 +8688,11 @@
 "A": "Hairy leukoplakia",
 "B": "Lichen planus",
 "C": "Leukoplakia",
-"D": "Oral candidiasis (thrush)"
+"D": "Oral candidiasis"
 },
 "correctAnswer": "D",
-"correctAnswerText": "Oral candidiasis (thrush)",
-"rationale": "It is common in infants, diabetics and immunocompromised people.",
+"correctAnswerText": "Oral candidiasis",
+"rationale": "It is common in infants, diabetics and immunocompromised people. Thrush is caused by Candida.",
 "choiceRationales": {
 "A": "Does not scrape off.",
 "B": "Does not scrape off.",
@@ -8747,12 +8747,12 @@
 "choices": {
 "A": "Is always benign",
 "B": "Is caused by Candida",
-"C": "Is much more likely to show dysplasia or carcinoma",
+"C": "Is more often dysplastic",
 "D": "Scrapes off easily"
 },
 "correctAnswer": "C",
-"correctAnswerText": "Is much more likely to show dysplasia or carcinoma",
-"rationale": "Red lesions are more worrying than white ones.",
+"correctAnswerText": "Is more often dysplastic",
+"rationale": "Red lesions are more worrying than white ones. It is much more likely to show dysplasia or carcinoma.",
 "choiceRationales": {
 "A": "Not benign.",
 "B": "Not the cause.",
@@ -8774,14 +8774,14 @@
 "questionType": "MCQ",
 "stem": "Hairy leukoplakia on the side of the tongue is caused by:",
 "choices": {
-"A": "HPV",
-"B": "Epstein-Barr virus in immunocompromised people",
-"C": "Candida",
-"D": "Tobacco"
+"A": "Human papillomavirus",
+"B": "Epstein-Barr virus",
+"C": "Candida albicans",
+"D": "Tobacco use"
 },
 "correctAnswer": "B",
-"correctAnswerText": "Epstein-Barr virus in immunocompromised people",
-"rationale": "It is not premalignant.",
+"correctAnswerText": "Epstein-Barr virus",
+"rationale": "It is not premalignant. It occurs in immunocompromised people.",
 "choiceRationales": {
 "A": "Not the cause.",
 "B": "Correct.",
@@ -8896,14 +8896,14 @@
 "questionType": "MCQ",
 "stem": "A dentigerous cyst forms around:",
 "choices": {
-"A": "The crown of an unerupted tooth, often a wisdom tooth",
+"A": "The crown of an unerupted tooth",
 "B": "The root of an erupted tooth only",
-"C": "The salivary duct",
+"C": "The opening of a salivary duct",
 "D": "The apex of a dead tooth"
 },
 "correctAnswer": "A",
-"correctAnswerText": "The crown of an unerupted tooth, often a wisdom tooth",
-"rationale": "It is lined by thin squamous epithelium.",
+"correctAnswerText": "The crown of an unerupted tooth",
+"rationale": "It is lined by thin squamous epithelium. It is often a wisdom tooth.",
 "choiceRationales": {
 "A": "Correct.",
 "B": "Not typical.",
@@ -8925,13 +8925,13 @@
 "questionType": "MCQ",
 "stem": "Ameloblastoma is characterized histologically by:",
 "choices": {
-"A": "Psammoma bodies",
-"B": "Mucin-filled cells",
-"C": "Keratin pearls",
-"D": "Peripheral palisading columnar cells around stellate reticulum"
+"A": "Psammoma bodies in papillary fronds",
+"B": "Mucin-filled cells mixed with squamous cells",
+"C": "Keratin pearls in nests of squamous cells",
+"D": "Palisading cells around stellate reticulum"
 },
 "correctAnswer": "D",
-"correctAnswerText": "Peripheral palisading columnar cells around stellate reticulum",
+"correctAnswerText": "Palisading cells around stellate reticulum",
 "rationale": "It is locally aggressive and often recurs.",
 "choiceRationales": {
 "A": "Papillary tumors.",
@@ -8954,14 +8954,14 @@
 "questionType": "MCQ",
 "stem": "The odontogenic keratocyst is important because it:",
 "choices": {
-"A": "Is aggressive and recurs, and multiple cysts suggest Gorlin syndrome",
-"B": "Never recurs",
+"A": "Is aggressive and recurs",
+"B": "Never recurs after removal",
 "C": "Is an inflammatory cyst",
 "D": "Is always malignant"
 },
 "correctAnswer": "A",
-"correctAnswerText": "Is aggressive and recurs, and multiple cysts suggest Gorlin syndrome",
-"rationale": "It shows a palisaded basal layer and parakeratin.",
+"correctAnswerText": "Is aggressive and recurs",
+"rationale": "It shows a palisaded basal layer and parakeratin. Multiple cysts suggest Gorlin syndrome.",
 "choiceRationales": {
 "A": "Correct.",
 "B": "It recurs often.",
@@ -8985,14 +8985,14 @@
 "questionType": "MCQ",
 "stem": "HPV-associated oropharyngeal squamous carcinoma is usually:",
 "choices": {
-"A": "Non-keratinizing with strong p16 staining and a better prognosis",
-"B": "Negative for p16",
+"A": "Non-keratinizing and p16 positive",
+"B": "Negative for p16 staining",
 "C": "Found mainly in the anterior tongue",
 "D": "Keratinizing and linked to heavy smoking"
 },
 "correctAnswer": "A",
-"correctAnswerText": "Non-keratinizing with strong p16 staining and a better prognosis",
-"rationale": "It often presents with a small primary and large neck nodes.",
+"correctAnswerText": "Non-keratinizing and p16 positive",
+"rationale": "It often presents with a small primary and large neck nodes. It has a better prognosis.",
 "choiceRationales": {
 "A": "Correct.",
 "B": "p16 is positive.",
@@ -9016,13 +9016,13 @@
 "questionType": "MCQ",
 "stem": "Undifferentiated nasopharyngeal carcinoma is:",
 "choices": {
-"A": "Linked to EBV and very sensitive to radiation",
-"B": "Linked to HPV",
+"A": "Linked to EBV and radiosensitive",
+"B": "Linked to HPV infection",
 "C": "Common only in the elderly",
 "D": "Resistant to radiation"
 },
 "correctAnswer": "A",
-"correctAnswerText": "Linked to EBV and very sensitive to radiation",
+"correctAnswerText": "Linked to EBV and radiosensitive",
 "rationale": "It is common in southern China and Southeast Asia.",
 "choiceRationales": {
 "A": "Correct.",
@@ -9076,14 +9076,14 @@
 "questionType": "MCQ",
 "stem": "Inverted sinonasal papilloma grows:",
 "choices": {
-"A": "Inward into the underlying stroma and can recur or become malignant",
+"A": "Inward into the stroma",
 "B": "Only in children",
 "C": "Outward like a wart only",
-"D": "Without epithelium"
+"D": "Without any epithelium"
 },
 "correctAnswer": "A",
-"correctAnswerText": "Inward into the underlying stroma and can recur or become malignant",
-"rationale": "Some carry EGFR mutations.",
+"correctAnswerText": "Inward into the stroma",
+"rationale": "Some carry EGFR mutations. It can recur or become malignant.",
 "choiceRationales": {
 "A": "Correct.",
 "B": "Adults.",
@@ -9139,10 +9139,10 @@
 "A": "A papilloma from HPV",
 "B": "A squamous carcinoma",
 "C": "A granuloma from TB",
-"D": "A reactive lesion from voice strain"
+"D": "Reactive, from voice strain"
 },
 "correctAnswer": "D",
-"correctAnswerText": "A reactive lesion from voice strain",
+"correctAnswerText": "Reactive, from voice strain",
 "rationale": "Nodules are usually bilateral.",
 "choiceRationales": {
 "A": "Different lesion.",
@@ -9165,8 +9165,8 @@
 "questionType": "MCQ",
 "stem": "Diphtheria produces in the pharynx:",
 "choices": {
-"A": "Deep ulcers",
-"B": "Vesicles",
+"A": "Deep punched-out ulcers",
+"B": "Small vesicles on the palate",
 "C": "A gray, tough pseudomembrane",
 "D": "A white curd-like coating"
 },
@@ -9196,14 +9196,14 @@
 "questionType": "MCQ",
 "stem": "Cholesteatoma is:",
 "choices": {
-"A": "A benign neoplasm",
+"A": "A benign neoplasm of the middle ear",
 "B": "A tumor of the inner ear",
-"C": "A cyst of keratinizing squamous epithelium in the middle ear",
+"C": "A keratin-filled cyst of the middle ear",
 "D": "A deposit of cholesterol crystals only"
 },
 "correctAnswer": "C",
-"correctAnswerText": "A cyst of keratinizing squamous epithelium in the middle ear",
-"rationale": "It is linked to chronic otitis media and can erode bone.",
+"correctAnswerText": "A keratin-filled cyst of the middle ear",
+"rationale": "It is linked to chronic otitis media and can erode bone. It is lined by keratinizing squamous epithelium.",
 "choiceRationales": {
 "A": "Not a neoplasm.",
 "B": "Middle ear.",
@@ -9256,13 +9256,13 @@
 "questionType": "MCQ",
 "stem": "A thyroglossal duct cyst typically presents as:",
 "choices": {
-"A": "A mass in the parotid",
-"B": "A midline anterior neck mass that may move with swallowing",
-"C": "A mass along the carotid",
-"D": "A lateral neck mass"
+"A": "A mass within the parotid gland",
+"B": "A midline mass that moves on swallowing",
+"C": "A mass along the carotid artery",
+"D": "A mass in the lateral neck"
 },
 "correctAnswer": "B",
-"correctAnswerText": "A midline anterior neck mass that may move with swallowing",
+"correctAnswerText": "A midline mass that moves on swallowing",
 "rationale": "Its wall may contain thyroid tissue.",
 "choiceRationales": {
 "A": "Salivary.",
@@ -9317,13 +9317,13 @@
 "stem": "A mucocele most often forms on the:",
 "choices": {
 "A": "Parotid gland",
-"B": "Lower lip after damage to a minor salivary gland duct",
-"C": "Tongue tip",
+"B": "Lower lip",
+"C": "Tip of the tongue",
 "D": "Hard palate"
 },
 "correctAnswer": "B",
-"correctAnswerText": "Lower lip after damage to a minor salivary gland duct",
-"rationale": "Mucin spills into the tissue without an epithelial lining.",
+"correctAnswerText": "Lower lip",
+"rationale": "Mucin spills into the tissue without an epithelial lining. It follows damage to a minor salivary gland duct.",
 "choiceRationales": {
 "A": "Not typical.",
 "B": "Correct.",
@@ -9346,9 +9346,9 @@
 "stem": "The most common cause of viral sialadenitis is:",
 "choices": {
 "A": "HIV",
-"B": "HPV",
+"B": "Human papillomavirus",
 "C": "Mumps virus",
-"D": "EBV"
+"D": "Epstein-Barr virus"
 },
 "correctAnswer": "C",
 "correctAnswerText": "Mumps virus",
@@ -9379,11 +9379,11 @@
 "A": "Oncocytes over lymphoid tissue",
 "B": "Basaloid cells around nerves",
 "C": "Squamous and mucous cells",
-"D": "Epithelial and myoepithelial cells in a myxoid, cartilage-like stroma"
+"D": "Epithelial cells in a myxoid stroma"
 },
 "correctAnswer": "D",
-"correctAnswerText": "Epithelial and myoepithelial cells in a myxoid, cartilage-like stroma",
-"rationale": "It is the most common salivary tumor and recurs if not fully removed.",
+"correctAnswerText": "Epithelial cells in a myxoid stroma",
+"rationale": "It is the most common salivary tumor and recurs if not fully removed. It also has myoepithelial cells and cartilage-like areas.",
 "choiceRationales": {
 "A": "Warthin.",
 "B": "Adenoid cystic.",
@@ -9405,10 +9405,10 @@
 "questionType": "MCQ",
 "stem": "A pleomorphic adenoma present for 15 years that suddenly grows fast suggests:",
 "choices": {
-"A": "Mucocele",
-"B": "Warthin tumor",
+"A": "Mucocele of the parotid",
+"B": "Warthin tumor arising nearby",
 "C": "Carcinoma ex pleomorphic adenoma",
-"D": "Sialadenitis"
+"D": "Sialadenitis from duct stones"
 },
 "correctAnswer": "C",
 "correctAnswerText": "Carcinoma ex pleomorphic adenoma",
@@ -9437,13 +9437,13 @@
 "stem": "Warthin tumor is composed of:",
 "choices": {
 "A": "Zymogen-filled acinar cells",
-"B": "Double-layered oncocytic epithelium over lymphoid stroma",
-"C": "Mucous and squamous cells",
-"D": "Myxoid stroma with cartilage"
+"B": "Oncocytic epithelium over lymphoid stroma",
+"C": "Mixed mucous and squamous cells",
+"D": "Myxoid stroma with islands of cartilage"
 },
 "correctAnswer": "B",
-"correctAnswerText": "Double-layered oncocytic epithelium over lymphoid stroma",
-"rationale": "It occurs almost only in the parotid, often in smokers.",
+"correctAnswerText": "Oncocytic epithelium over lymphoid stroma",
+"rationale": "It occurs almost only in the parotid, often in smokers. The epithelium is double-layered.",
 "choiceRationales": {
 "A": "Acinic cell.",
 "B": "Correct.",
@@ -9530,9 +9530,9 @@
 "stem": "Acinic cell carcinoma cells contain PAS-positive:",
 "choices": {
 "A": "Zymogen granules",
-"B": "Mucin",
-"C": "Keratin",
-"D": "Lipid"
+"B": "Mucin droplets",
+"C": "Keratin pearls",
+"D": "Lipid vacuoles"
 },
 "correctAnswer": "A",
 "correctAnswerText": "Zymogen granules",
@@ -9591,14 +9591,14 @@
 "questionType": "MCQ",
 "stem": "Red neurons appear about 12 to 24 hours after injury and show:",
 "choices": {
-"A": "Swollen cell body with central chromatolysis",
-"B": "Neurofibrillary tangles",
-"C": "Shrunken cell body, pyknotic nucleus and loss of Nissl substance",
-"D": "Lewy bodies"
+"A": "Swollen cells with central chromatolysis",
+"B": "Neurofibrillary tangles of tau",
+"C": "Shrunken cells with pyknotic nuclei",
+"D": "Lewy bodies of alpha-synuclein"
 },
 "correctAnswer": "C",
-"correctAnswerText": "Shrunken cell body, pyknotic nucleus and loss of Nissl substance",
-"rationale": "They mark acute neuronal injury.",
+"correctAnswerText": "Shrunken cells with pyknotic nuclei",
+"rationale": "They mark acute neuronal injury. Nissl substance is lost.",
 "choiceRationales": {
 "A": "Axonal reaction.",
 "B": "Alzheimer.",
@@ -9680,13 +9680,13 @@
 "questionType": "MCQ",
 "stem": "Uncal herniation can cause:",
 "choices": {
-"A": "Only headache",
-"B": "Third nerve palsy and Duret hemorrhages in the brainstem",
+"A": "Only a headache",
+"B": "Third nerve palsy and Duret bleeds",
 "C": "Cerebellar tonsil compression",
 "D": "Cingulate gyrus shift only"
 },
 "correctAnswer": "B",
-"correctAnswerText": "Third nerve palsy and Duret hemorrhages in the brainstem",
+"correctAnswerText": "Third nerve palsy and Duret bleeds",
 "rationale": "The medial temporal lobe presses on the midbrain.",
 "choiceRationales": {
 "A": "Too mild.",
@@ -9740,14 +9740,14 @@
 "questionType": "MCQ",
 "stem": "Chiari type II malformation includes:",
 "choices": {
-"A": "A small posterior fossa with the cerebellar vermis pushed into the foramen magnum, often with myelomeningocele",
-"B": "Absent corpus callosum only",
+"A": "Small posterior fossa, vermis in foramen",
+"B": "Absence of the corpus callosum only",
 "C": "A large posterior fossa with a midline cyst",
-"D": "Holoprosencephaly"
+"D": "Holoprosencephaly with a single ventricle"
 },
 "correctAnswer": "A",
-"correctAnswerText": "A small posterior fossa with the cerebellar vermis pushed into the foramen magnum, often with myelomeningocele",
-"rationale": "Hydrocephalus is common.",
+"correctAnswerText": "Small posterior fossa, vermis in foramen",
+"rationale": "Hydrocephalus is common. It often comes with a myelomeningocele.",
 "choiceRationales": {
 "A": "Correct.",
 "B": "Not typical.",
@@ -9772,13 +9772,13 @@
 "stem": "An epidural hematoma typically comes from:",
 "choices": {
 "A": "Torn bridging veins",
-"B": "Hypertensive vessels",
-"C": "A tear of the middle meningeal artery after a skull fracture",
+"B": "Hypertensive small vessels",
+"C": "Middle meningeal artery tear",
 "D": "Rupture of a berry aneurysm"
 },
 "correctAnswer": "C",
-"correctAnswerText": "A tear of the middle meningeal artery after a skull fracture",
-"rationale": "A lucid interval may precede rapid decline.",
+"correctAnswerText": "Middle meningeal artery tear",
+"rationale": "A lucid interval may precede rapid decline. It usually follows a skull fracture.",
 "choiceRationales": {
 "A": "Subdural.",
 "B": "Intracerebral.",
@@ -9802,11 +9802,11 @@
 "choices": {
 "A": "Middle meningeal artery rupture",
 "B": "AV malformation",
-"C": "Berry aneurysm",
-"D": "Tearing of bridging veins between brain and dura"
+"C": "Ruptured berry aneurysm",
+"D": "Torn bridging veins"
 },
 "correctAnswer": "D",
-"correctAnswerText": "Tearing of bridging veins between brain and dura",
+"correctAnswerText": "Torn bridging veins",
 "rationale": "Elderly people with brain atrophy are at risk.",
 "choiceRationales": {
 "A": "Epidural.",
@@ -9861,12 +9861,12 @@
 "stem": "Watershed infarcts after a period of hypotension occur:",
 "choices": {
 "A": "In the brainstem",
-"B": "Between the territories of the anterior and middle cerebral arteries",
+"B": "Between ACA and MCA territories",
 "C": "In the cerebellum only",
 "D": "Deep in the basal ganglia"
 },
 "correctAnswer": "B",
-"correctAnswerText": "Between the territories of the anterior and middle cerebral arteries",
+"correctAnswerText": "Between ACA and MCA territories",
 "rationale": "Border zones have the poorest perfusion.",
 "choiceRationales": {
 "A": "Not typical.",
@@ -9894,10 +9894,10 @@
 "A": "Middle cerebral artery trunk",
 "B": "Basilar tip only",
 "C": "Posterior communicating artery always",
-"D": "Junction of the anterior communicating and anterior cerebral arteries"
+"D": "Anterior communicating artery junction"
 },
 "correctAnswer": "D",
-"correctAnswerText": "Junction of the anterior communicating and anterior cerebral arteries",
+"correctAnswerText": "Anterior communicating artery junction",
 "rationale": "Rupture causes subarachnoid hemorrhage.",
 "choiceRationales": {
 "A": "Less common.",
@@ -9951,13 +9951,13 @@
 "questionType": "MCQ",
 "stem": "The most common cause of bacterial meningitis in neonates is:",
 "choices": {
-"A": "Escherichia coli or group B Streptococcus",
+"A": "E. coli or group B strep",
 "B": "Neisseria meningitidis",
 "C": "Haemophilus influenzae",
 "D": "Streptococcus pneumoniae"
 },
 "correctAnswer": "A",
-"correctAnswerText": "Escherichia coli or group B Streptococcus",
+"correctAnswerText": "E. coli or group B strep",
 "rationale": "Listeria is another cause.",
 "choiceRationales": {
 "A": "Correct.",
@@ -9980,14 +9980,14 @@
 "questionType": "MCQ",
 "stem": "CSF in acute bacterial meningitis shows:",
 "choices": {
-"A": "Eosinophils",
-"B": "Normal cells",
-"C": "Neutrophils, high protein and low glucose",
-"D": "Lymphocytes with normal glucose"
+"A": "Many eosinophils",
+"B": "Normal cell count",
+"C": "Neutrophils and low glucose",
+"D": "Lymphocytes and normal glucose"
 },
 "correctAnswer": "C",
-"correctAnswerText": "Neutrophils, high protein and low glucose",
-"rationale": "The exudate is purulent.",
+"correctAnswerText": "Neutrophils and low glucose",
+"rationale": "The exudate is purulent. Protein is high.",
 "choiceRationales": {
 "A": "Parasitic.",
 "B": "Not typical.",
@@ -10011,14 +10011,14 @@
 "questionType": "MCQ",
 "stem": "Tuberculous meningitis typically involves:",
 "choices": {
-"A": "The base of the brain with a gelatinous exudate, lymphocytes and low glucose",
-"B": "No inflammation",
+"A": "The base of the brain",
+"B": "No inflammation at all",
 "C": "The convexity with pus",
 "D": "Only the spinal cord"
 },
 "correctAnswer": "A",
-"correctAnswerText": "The base of the brain with a gelatinous exudate, lymphocytes and low glucose",
-"rationale": "Arteritis and hydrocephalus are complications.",
+"correctAnswerText": "The base of the brain",
+"rationale": "Arteritis and hydrocephalus are complications. The exudate is gelatinous, with lymphocytes and low glucose.",
 "choiceRationales": {
 "A": "Correct.",
 "B": "Not true.",
@@ -10133,14 +10133,14 @@
 "questionType": "MCQ",
 "stem": "Creutzfeldt-Jakob disease is caused by:",
 "choices": {
-"A": "A misfolded prion protein that converts normal protein",
-"B": "Bacteria",
-"C": "A slow virus",
-"D": "Autoantibodies"
+"A": "A misfolded prion protein",
+"B": "A bacterial infection",
+"C": "A slow-acting virus",
+"D": "Antibodies against neurons"
 },
 "correctAnswer": "A",
-"correctAnswerText": "A misfolded prion protein that converts normal protein",
-"rationale": "It causes rapidly progressive dementia with myoclonus.",
+"correctAnswerText": "A misfolded prion protein",
+"rationale": "It causes rapidly progressive dementia with myoclonus. It converts normal protein into the abnormal form.",
 "choiceRationales": {
 "A": "Correct.",
 "B": "Not bacterial.",
@@ -10164,12 +10164,12 @@
 "choices": {
 "A": "Lewy bodies",
 "B": "Granulomas",
-"C": "Spongiform change with vacuoles in neurons and neuropil",
+"C": "Spongiform change",
 "D": "Neuritic plaques"
 },
 "correctAnswer": "C",
-"correctAnswerText": "Spongiform change with vacuoles in neurons and neuropil",
-"rationale": "There is little inflammation.",
+"correctAnswerText": "Spongiform change",
+"rationale": "There is little inflammation. Vacuoles form in neurons and neuropil.",
 "choiceRationales": {
 "A": "Parkinson.",
 "B": "Not typical.",
@@ -10253,13 +10253,13 @@
 "questionType": "MCQ",
 "stem": "Alzheimer disease is characterized by:",
 "choices": {
-"A": "Neuritic plaques of amyloid beta and neurofibrillary tangles of tau",
-"B": "Spongiform change",
-"C": "Demyelinating plaques",
+"A": "Amyloid plaques and tau tangles",
+"B": "Spongiform change of gray matter",
+"C": "Demyelinating plaques in white matter",
 "D": "Lewy bodies in the substantia nigra"
 },
 "correctAnswer": "A",
-"correctAnswerText": "Neuritic plaques of amyloid beta and neurofibrillary tangles of tau",
+"correctAnswerText": "Amyloid plaques and tau tangles",
 "rationale": "It is the most common cause of dementia.",
 "choiceRationales": {
 "A": "Correct.",
@@ -10282,13 +10282,13 @@
 "questionType": "MCQ",
 "stem": "Parkinson disease results from loss of:",
 "choices": {
-"A": "Cholinergic neurons in the basal nucleus",
-"B": "Dopaminergic neurons in the substantia nigra",
+"A": "Cholinergic basal nucleus neurons",
+"B": "Dopaminergic nigral neurons",
 "C": "Motor neurons in the cord",
-"D": "Purkinje cells"
+"D": "Cerebellar Purkinje cells"
 },
 "correctAnswer": "B",
-"correctAnswerText": "Dopaminergic neurons in the substantia nigra",
+"correctAnswerText": "Dopaminergic nigral neurons",
 "rationale": "The substantia nigra looks pale.",
 "choiceRationales": {
 "A": "Alzheimer.",
@@ -10314,13 +10314,13 @@
 "stem": "Glioblastoma is graded WHO grade 4 because of:",
 "choices": {
 "A": "Fried-egg cells",
-"B": "Necrosis with pseudopalisading and microvascular proliferation",
+"B": "Pseudopalisading necrosis",
 "C": "Psammoma bodies",
 "D": "Rosenthal fibers"
 },
 "correctAnswer": "B",
-"correctAnswerText": "Necrosis with pseudopalisading and microvascular proliferation",
-"rationale": "It is the most common malignant primary brain tumor in adults.",
+"correctAnswerText": "Pseudopalisading necrosis",
+"rationale": "It is the most common malignant primary brain tumor in adults. Microvascular proliferation is also seen.",
 "choiceRationales": {
 "A": "Oligodendroglioma.",
 "B": "Correct.",
@@ -10342,14 +10342,14 @@
 "questionType": "MCQ",
 "stem": "Medulloblastoma is:",
 "choices": {
-"A": "A malignant small blue cell tumor of the cerebellum in children",
-"B": "A benign tumor of meninges",
-"C": "An adult cerebral glioma",
-"D": "A tumor of Rathke pouch"
+"A": "A malignant cerebellar tumor of children",
+"B": "A benign tumor of the meninges",
+"C": "A cerebral glioma of older adults",
+"D": "A tumor arising from Rathke pouch"
 },
 "correctAnswer": "A",
-"correctAnswerText": "A malignant small blue cell tumor of the cerebellum in children",
-"rationale": "It may seed the CSF.",
+"correctAnswerText": "A malignant cerebellar tumor of children",
+"rationale": "It may seed the CSF. It is a small blue cell tumor.",
 "choiceRationales": {
 "A": "Correct.",
 "B": "Meningioma.",
@@ -10371,14 +10371,14 @@
 "questionType": "MCQ",
 "stem": "Meningiomas often express:",
 "choices": {
-"A": "Chromogranin",
-"B": "GFAP",
-"C": "Progesterone receptors and may grow in pregnancy",
-"D": "PSA"
+"A": "Chromogranin A",
+"B": "Glial fibrillary acidic protein",
+"C": "Progesterone receptors",
+"D": "Prostate-specific antigen"
 },
 "correctAnswer": "C",
-"correctAnswerText": "Progesterone receptors and may grow in pregnancy",
-"rationale": "Most are WHO grade 1.",
+"correctAnswerText": "Progesterone receptors",
+"rationale": "Most are WHO grade 1. They may grow in pregnancy.",
 "choiceRationales": {
 "A": "Neuroendocrine.",
 "B": "Glial.",
@@ -10402,14 +10402,14 @@
 "questionType": "MCQ",
 "stem": "Guillain-Barré syndrome typically presents as:",
 "choices": {
-"A": "Descending weakness",
-"B": "Sensory loss only",
-"C": "Fluctuating weakness worse with use",
-"D": "Ascending weakness with areflexia after an infection"
+"A": "Descending weakness from the face",
+"B": "Loss of sensation only",
+"C": "Weakness that worsens with use",
+"D": "Ascending weakness with areflexia"
 },
 "correctAnswer": "D",
-"correctAnswerText": "Ascending weakness with areflexia after an infection",
-"rationale": "It is an immune demyelination of peripheral nerves.",
+"correctAnswerText": "Ascending weakness with areflexia",
+"rationale": "It is an immune demyelination of peripheral nerves. It usually follows an infection.",
 "choiceRationales": {
 "A": "Botulism.",
 "B": "Not typical.",
@@ -10431,14 +10431,14 @@
 "questionType": "MCQ",
 "stem": "A schwannoma shows:",
 "choices": {
-"A": "Nerve running through the tumor",
+"A": "Axons running through it",
 "B": "Fried-egg cells",
-"C": "Rosettes",
-"D": "Antoni A and Antoni B areas with Verocay bodies"
+"C": "Rosettes of small cells",
+"D": "Antoni A and B areas"
 },
 "correctAnswer": "D",
-"correctAnswerText": "Antoni A and Antoni B areas with Verocay bodies",
-"rationale": "The nerve of origin is pushed aside.",
+"correctAnswerText": "Antoni A and B areas",
+"rationale": "The nerve of origin is pushed aside. Verocay bodies are typical.",
 "choiceRationales": {
 "A": "Neurofibroma.",
 "B": "Oligodendroglioma.",
@@ -10462,13 +10462,13 @@
 "questionType": "MCQ",
 "stem": "Myasthenia gravis is caused by:",
 "choices": {
-"A": "Antibodies against the acetylcholine receptor",
-"B": "Antibodies against calcium channels",
+"A": "Acetylcholine receptor antibodies",
+"B": "Calcium channel antibodies",
 "C": "Viral infection of motor neurons",
-"D": "Dystrophin loss"
+"D": "Loss of dystrophin"
 },
 "correctAnswer": "A",
-"correctAnswerText": "Antibodies against the acetylcholine receptor",
+"correctAnswerText": "Acetylcholine receptor antibodies",
 "rationale": "About 10% have a thymoma.",
 "choiceRationales": {
 "A": "Correct.",
@@ -10494,11 +10494,11 @@
 "A": "Trinucleotide repeat",
 "B": "Mitochondrial mutation",
 "C": "Antibodies to muscle",
-"D": "Absence of dystrophin from an X-linked mutation"
+"D": "Absent dystrophin"
 },
 "correctAnswer": "D",
-"correctAnswerText": "Absence of dystrophin from an X-linked mutation",
-"rationale": "Calf pseudohypertrophy and Gowers sign are typical.",
+"correctAnswerText": "Absent dystrophin",
+"rationale": "Calf pseudohypertrophy and Gowers sign are typical. The mutation is X-linked.",
 "choiceRationales": {
 "A": "Myotonic dystrophy.",
 "B": "Not typical.",
@@ -10613,14 +10613,14 @@
 "questionType": "MCQ",
 "stem": "Cholera causes watery diarrhea because its toxin:",
 "choices": {
-"A": "Destroys villi",
+"A": "Destroys the villi",
 "B": "Invades the mucosa",
-"C": "Raises cAMP in enterocytes, causing chloride secretion",
-"D": "Causes ulcers"
+"C": "Raises enterocyte cAMP",
+"D": "Causes deep ulcers"
 },
 "correctAnswer": "C",
-"correctAnswerText": "Raises cAMP in enterocytes, causing chloride secretion",
-"rationale": "The bowel looks almost normal.",
+"correctAnswerText": "Raises enterocyte cAMP",
+"rationale": "The bowel looks almost normal. Chloride secretion follows.",
 "choiceRationales": {
 "A": "Rotavirus.",
 "B": "Shigella.",
@@ -10673,14 +10673,14 @@
 "questionType": "MCQ",
 "stem": "Autoimmune gastritis differs from H. pylori gastritis by:",
 "choices": {
-"A": "Lymphoid follicles",
-"B": "Antibodies to parietal cells with pernicious anemia",
-"C": "Urease activity",
+"A": "Lymphoid follicles in mucosa",
+"B": "Anti-parietal cell antibodies",
+"C": "Urease activity in biopsies",
 "D": "Neutrophils in the antrum"
 },
 "correctAnswer": "B",
-"correctAnswerText": "Antibodies to parietal cells with pernicious anemia",
-"rationale": "It can lead to neuroendocrine hyperplasia.",
+"correctAnswerText": "Anti-parietal cell antibodies",
+"rationale": "It can lead to neuroendocrine hyperplasia. Pernicious anemia can follow.",
 "choiceRationales": {
 "A": "H. pylori.",
 "B": "Correct.",
@@ -10704,14 +10704,14 @@
 "questionType": "MCQ",
 "stem": "Chronic Schistosoma mansoni infection of the liver causes:",
 "choices": {
-"A": "Pipestem periportal fibrosis and portal hypertension",
-"B": "Fatty liver",
+"A": "Pipestem periportal fibrosis",
+"B": "Diffuse fatty liver",
 "C": "Hepatocellular adenoma",
-"D": "Cirrhosis with nodules"
+"D": "Cirrhosis with regenerating nodules"
 },
 "correctAnswer": "A",
-"correctAnswerText": "Pipestem periportal fibrosis and portal hypertension",
-"rationale": "Eggs lodge in portal vein branches.",
+"correctAnswerText": "Pipestem periportal fibrosis",
+"rationale": "Eggs lodge in portal vein branches. Portal hypertension follows.",
 "choiceRationales": {
 "A": "Correct.",
 "B": "Not typical.",
@@ -10767,13 +10767,13 @@
 "stem": "The nephritic syndrome is defined by:",
 "choices": {
 "A": "Painless hematuria only",
-"B": "Pyuria",
-"C": "Hematuria with red cell casts, mild proteinuria, hypertension and azotemia",
-"D": "Proteinuria over 3.5 g/day with edema"
+"B": "Pyuria with white cell casts",
+"C": "Hematuria with red cell casts",
+"D": "Proteinuria over 3.5 g/day"
 },
 "correctAnswer": "C",
-"correctAnswerText": "Hematuria with red cell casts, mild proteinuria, hypertension and azotemia",
-"rationale": "Nephrotic syndrome has heavy proteinuria.",
+"correctAnswerText": "Hematuria with red cell casts",
+"rationale": "Nephrotic syndrome has heavy proteinuria. Mild proteinuria, hypertension and azotemia also occur.",
 "choiceRationales": {
 "A": "Not typical.",
 "B": "Infection.",
@@ -10829,12 +10829,12 @@
 "stem": "Typical hemolytic uremic syndrome in children follows:",
 "choices": {
 "A": "Streptococcal pharyngitis",
-"B": "Shiga toxin-producing E. coli diarrhea",
-"C": "Viral hepatitis",
-"D": "Malaria"
+"B": "Shiga toxin E. coli diarrhea",
+"C": "Acute viral hepatitis",
+"D": "Falciparum malaria"
 },
 "correctAnswer": "B",
-"correctAnswerText": "Shiga toxin-producing E. coli diarrhea",
+"correctAnswerText": "Shiga toxin E. coli diarrhea",
 "rationale": "Toxin damages endothelium, causing microthrombi.",
 "choiceRationales": {
 "A": "PSGN.",
@@ -10859,13 +10859,13 @@
 "questionType": "MCQ",
 "stem": "Epididymitis in a young sexually active man is most often due to:",
 "choices": {
-"A": "Chlamydia trachomatis or Neisseria gonorrhoeae",
-"B": "Tuberculosis",
-"C": "Mumps",
-"D": "E. coli"
+"A": "Chlamydia or gonorrhea",
+"B": "Mycobacterium tuberculosis",
+"C": "Mumps virus",
+"D": "Escherichia coli"
 },
 "correctAnswer": "A",
-"correctAnswerText": "Chlamydia trachomatis or Neisseria gonorrhoeae",
+"correctAnswerText": "Chlamydia or gonorrhea",
 "rationale": "In older men, E. coli is more common.",
 "choiceRationales": {
 "A": "Correct.",
@@ -10919,14 +10919,14 @@
 "questionType": "MCQ",
 "stem": "Bowen disease of the penis is:",
 "choices": {
-"A": "Squamous carcinoma in situ, linked to high-risk HPV",
+"A": "Squamous carcinoma in situ",
 "B": "An invasive carcinoma",
-"C": "A benign wart",
+"C": "A benign genital wart",
 "D": "A fungal infection"
 },
 "correctAnswer": "A",
-"correctAnswerText": "Squamous carcinoma in situ, linked to high-risk HPV",
-"rationale": "It can progress to invasive carcinoma.",
+"correctAnswerText": "Squamous carcinoma in situ",
+"rationale": "It can progress to invasive carcinoma. It is linked to high-risk HPV.",
 "choiceRationales": {
 "A": "Correct.",
 "B": "In situ.",
@@ -10952,13 +10952,13 @@
 "questionType": "MCQ",
 "stem": "The single most important factor in cervical carcinoma is:",
 "choices": {
-"A": "Smoking alone",
+"A": "Cigarette smoking alone",
 "B": "Oral contraceptive use alone",
-"C": "Herpes infection",
-"D": "Persistent high-risk HPV infection"
+"C": "Herpes simplex infection",
+"D": "Persistent high-risk HPV"
 },
 "correctAnswer": "D",
-"correctAnswerText": "Persistent high-risk HPV infection",
+"correctAnswerText": "Persistent high-risk HPV",
 "rationale": "HPV 16 and 18 cause most cases.",
 "choiceRationales": {
 "A": "Cofactor.",
@@ -10981,14 +10981,14 @@
 "questionType": "MCQ",
 "stem": "Koilocytes on a Pap smear indicate:",
 "choices": {
-"A": "Herpes",
-"B": "HPV infection, usually LSIL",
-"C": "Candida",
+"A": "Herpes infection",
+"B": "HPV infection",
+"C": "Candida infection",
 "D": "Invasive carcinoma"
 },
 "correctAnswer": "B",
-"correctAnswerText": "HPV infection, usually LSIL",
-"rationale": "They have wrinkled nuclei and perinuclear halos.",
+"correctAnswerText": "HPV infection",
+"rationale": "They have wrinkled nuclei and perinuclear halos. They usually mean LSIL.",
 "choiceRationales": {
 "A": "Different change.",
 "B": "Correct.",
@@ -11013,13 +11013,13 @@
 "stem": "Acute mastitis and abscess most often occur:",
 "choices": {
 "A": "After menopause",
-"B": "In children",
-"C": "During breastfeeding, usually from Staphylococcus aureus",
+"B": "In young children",
+"C": "During breastfeeding",
 "D": "Only with tuberculosis"
 },
 "correctAnswer": "C",
-"correctAnswerText": "During breastfeeding, usually from Staphylococcus aureus",
-"rationale": "Cracked nipples let bacteria in.",
+"correctAnswerText": "During breastfeeding",
+"rationale": "Cracked nipples let bacteria in. Staphylococcus aureus is the usual cause.",
 "choiceRationales": {
 "A": "Not typical.",
 "B": "Not typical.",
@@ -11041,13 +11041,13 @@
 "questionType": "MCQ",
 "stem": "Chronic endometritis is diagnosed by finding:",
 "choices": {
-"A": "Eosinophils",
+"A": "Many eosinophils",
 "B": "Granulomas only",
-"C": "Neutrophils on the surface",
-"D": "Plasma cells in the endometrial stroma"
+"C": "Surface neutrophils",
+"D": "Stromal plasma cells"
 },
 "correctAnswer": "D",
-"correctAnswerText": "Plasma cells in the endometrial stroma",
+"correctAnswerText": "Stromal plasma cells",
 "rationale": "It can follow retained products of conception.",
 "choiceRationales": {
 "A": "Not typical.",
@@ -11075,8 +11075,8 @@
 "stem": "Gastric MALT lymphoma may regress after:",
 "choices": {
 "A": "Eradication of H. pylori",
-"B": "Splenectomy",
-"C": "Chemotherapy only",
+"B": "Removal of the spleen",
+"C": "Chemotherapy alone",
 "D": "Vaccination"
 },
 "correctAnswer": "A",
@@ -11227,12 +11227,12 @@
 "choices": {
 "A": "Cardiogenic shock",
 "B": "Septic shock only",
-"C": "Acute adrenal crisis from suppressed adrenal glands",
+"C": "Acute adrenal crisis",
 "D": "Anaphylaxis"
 },
 "correctAnswer": "C",
-"correctAnswerText": "Acute adrenal crisis from suppressed adrenal glands",
-"rationale": "Stress doses of steroids are needed around surgery.",
+"correctAnswerText": "Acute adrenal crisis",
+"rationale": "Stress doses of steroids are needed around surgery. Long-term steroids suppress the adrenal glands.",
 "choiceRationales": {
 "A": "Not typical.",
 "B": "Possible but not the key.",
