@@ -79,20 +79,26 @@ function patchNative(){
     return oldOpen.apply(this,arguments);
   };
 }
+function focusPage(kind){
+  requestAnimationFrame(()=>{
+    const target=kind==='samplex'?document.getElementById('sxHub'):document.getElementById('topicListTitle');
+    if(target&&target.offsetParent)target.scrollIntoView({block:'start'});
+    else window.scrollTo(0,0);
+  });
+}
 function show(item,kind,focus){
   if(!nativeReady())return;
   patchNative();
-  if(active===item.code && window.currentTopicSubject===item.code && document.getElementById('topicListStep').offsetParent)return;
+  if(active===item.code && window.currentTopicSubject===item.code && document.getElementById('topicListStep').offsetParent){
+    if(focus)focusPage(kind);
+    return;
+  }
   opening=true;active=item.code;lastCode=item.code;try{localStorage.setItem(LAST_KEY,item.code);}catch(e){}
   try{
     window.openHomeSubject(item.code);
     setPageLink(item);
     // The native Samplex Hub is mounted above the lessons; both use this same code.
-    if(focus)requestAnimationFrame(()=>{
-      const target=kind==='samplex'?document.getElementById('sxHub'):document.getElementById('topicListTitle');
-      if(target&&target.offsetParent)target.scrollIntoView({block:'start'});
-      else window.scrollTo(0,0);
-    });
+    if(focus)focusPage(kind);
   }finally{opening=false;}
 }
 function go(code,kind){
