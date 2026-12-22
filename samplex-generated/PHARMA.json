@@ -8450,6 +8450,1286 @@
 "bookChapter": "Ch. 22 Sedative-Hypnotic Drugs"
 }
 ]
+},
+"Respiratory Drugs": {
+"Anaphylaxis: epinephrine and the adrenergic receptors it acts on": [
+{
+"id": "GEN-PHARMA-RSP-001",
+"subject": "PHARMA",
+"topic": "Respiratory Drugs",
+"lectureLabel": "Respiratory Drugs",
+"questionType": "MCQ",
+"stem": "In anaphylaxis, which receptor action of epinephrine reverses laryngeal edema and hypotension?",
+"choices": {
+"A": "Alpha-1 vasoconstriction",
+"B": "Beta-2 bronchodilation",
+"C": "Beta-1 inotropy",
+"D": "Alpha-2 inhibition of release"
+},
+"correctAnswer": "A",
+"correctAnswerText": "Alpha-1 vasoconstriction",
+"rationale": "Alpha-1 vasoconstriction reduces mucosal swelling and raises blood pressure; beta-2 relaxes the airways.",
+"choiceRationales": {
+"A": "Correct. Alpha-1 reverses edema and vasodilation.",
+"B": "Beta-2 relieves bronchospasm, not edema.",
+"C": "Beta-1 supports the heart but not the vessels.",
+"D": "Alpha-2 effects are not the aim."
+},
+"questionBankCategory": "GENERATED",
+"origin": "GENERATED",
+"generationSource": "Written by Claude, patterned on this concept's samplex questions",
+"bookTitle": "Katzung's Basic & Clinical Pharmacology",
+"bookEdition": "16e",
+"bookChapter": "Ch. 9 Adrenoceptor Agonists & Sympathomimetic Drugs"
+},
+{
+"id": "GEN-PHARMA-RSP-002",
+"subject": "PHARMA",
+"topic": "Respiratory Drugs",
+"lectureLabel": "Respiratory Drugs",
+"questionType": "MCQ",
+"stem": "The preferred first route for epinephrine in anaphylaxis outside the ICU is:",
+"choices": {
+"A": "Intramuscular into the outer thigh",
+"B": "Subcutaneous into the arm",
+"C": "Oral",
+"D": "Inhaled"
+},
+"correctAnswer": "A",
+"correctAnswerText": "Intramuscular into the outer thigh",
+"rationale": "IM thigh injection gives faster, more reliable absorption than subcutaneous injection.",
+"choiceRationales": {
+"A": "Correct. IM thigh is preferred.",
+"B": "Subcutaneous absorption is slower.",
+"C": "Oral epinephrine is destroyed by COMT and MAO.",
+"D": "Inhalation does not treat shock."
+},
+"questionBankCategory": "GENERATED",
+"origin": "GENERATED",
+"generationSource": "Written by Claude, patterned on this concept's samplex questions",
+"bookTitle": "Katzung's Basic & Clinical Pharmacology",
+"bookEdition": "16e",
+"bookChapter": "Ch. 9 Adrenoceptor Agonists & Sympathomimetic Drugs"
+}
+],
+"Beta-blockers in an asthmatic patient": [
+{
+"id": "GEN-PHARMA-RSP-003",
+"subject": "PHARMA",
+"topic": "Respiratory Drugs",
+"lectureLabel": "Respiratory Drugs",
+"questionType": "MCQ",
+"stem": "Why is propranolol dangerous in asthma?",
+"choices": {
+"A": "Blocking beta-2 receptors can cause severe bronchospasm",
+"B": "It causes hypokalemia",
+"C": "It stimulates mast cells",
+"D": "It increases mucus"
+},
+"correctAnswer": "A",
+"correctAnswerText": "Blocking beta-2 receptors can cause severe bronchospasm",
+"rationale": "Non-selective beta blockers remove beta-2 bronchodilator tone. Even eye drops (timolol) can trigger attacks.",
+"choiceRationales": {
+"A": "Correct. Beta-2 blockade constricts airways.",
+"B": "Beta blockers tend to raise potassium.",
+"C": "They do not stimulate mast cells.",
+"D": "Mucus is not the main issue."
+},
+"questionBankCategory": "GENERATED",
+"origin": "GENERATED",
+"generationSource": "Written by Claude, patterned on this concept's samplex questions",
+"bookTitle": "Katzung's Basic & Clinical Pharmacology",
+"bookEdition": "16e",
+"bookChapter": "Ch. 20 Drugs Used in Asthma"
+},
+{
+"id": "GEN-PHARMA-RSP-004",
+"subject": "PHARMA",
+"topic": "Respiratory Drugs",
+"lectureLabel": "Respiratory Drugs",
+"questionType": "MCQ",
+"stem": "If a beta blocker is truly needed in a patient with mild asthma, the safer choice is:",
+"choices": {
+"A": "A beta-1 selective blocker such as bisoprolol, with caution",
+"B": "Propranolol",
+"C": "Timolol",
+"D": "Nadolol"
+},
+"correctAnswer": "A",
+"correctAnswerText": "A beta-1 selective blocker such as bisoprolol, with caution",
+"rationale": "Beta-1 selective agents have less effect on airway beta-2 receptors, though selectivity is not absolute.",
+"choiceRationales": {
+"A": "Correct. Cardioselective agents are safer.",
+"B": "Propranolol is non-selective.",
+"C": "Timolol is non-selective.",
+"D": "Nadolol is non-selective."
+},
+"questionBankCategory": "GENERATED",
+"origin": "GENERATED",
+"generationSource": "Written by Claude, patterned on this concept's samplex questions",
+"bookTitle": "Katzung's Basic & Clinical Pharmacology",
+"bookEdition": "16e",
+"bookChapter": "Ch. 20 Drugs Used in Asthma"
+}
+],
+"Theophylline mechanism: PDE inhibition, adenosine block, HDAC": [
+{
+"id": "GEN-PHARMA-RSP-005",
+"subject": "PHARMA",
+"topic": "Respiratory Drugs",
+"lectureLabel": "Respiratory Drugs",
+"questionType": "MCQ",
+"stem": "Theophylline relaxes bronchial smooth muscle mainly by:",
+"choices": {
+"A": "Inhibiting phosphodiesterase and blocking adenosine receptors",
+"B": "Stimulating beta-2 receptors",
+"C": "Blocking muscarinic receptors",
+"D": "Blocking leukotriene receptors"
+},
+"correctAnswer": "A",
+"correctAnswerText": "Inhibiting phosphodiesterase and blocking adenosine receptors",
+"rationale": "PDE inhibition raises cAMP; adenosine receptor blockade removes a bronchoconstrictor signal. Low doses may also activate HDAC.",
+"choiceRationales": {
+"A": "Correct. These are its main mechanisms.",
+"B": "It does not act on beta-2 receptors.",
+"C": "Ipratropium blocks muscarinic receptors.",
+"D": "Montelukast blocks leukotriene receptors."
+},
+"questionBankCategory": "GENERATED",
+"origin": "GENERATED",
+"generationSource": "Written by Claude, patterned on this concept's samplex questions",
+"bookTitle": "Katzung's Basic & Clinical Pharmacology",
+"bookEdition": "16e",
+"bookChapter": "Ch. 20 Drugs Used in Asthma"
+}
+],
+"Theophylline clearance and drug interactions": [
+{
+"id": "GEN-PHARMA-RSP-006",
+"subject": "PHARMA",
+"topic": "Respiratory Drugs",
+"lectureLabel": "Respiratory Drugs",
+"questionType": "MCQ",
+"stem": "Which drug raises theophylline levels by inhibiting its metabolism?",
+"choices": {
+"A": "Ciprofloxacin",
+"B": "Rifampin",
+"C": "Phenytoin",
+"D": "Cigarette smoking"
+},
+"correctAnswer": "A",
+"correctAnswerText": "Ciprofloxacin",
+"rationale": "Ciprofloxacin and erythromycin inhibit CYP1A2. Rifampin, phenytoin and smoking speed theophylline clearance.",
+"choiceRationales": {
+"A": "Correct. Ciprofloxacin inhibits CYP1A2.",
+"B": "Rifampin induces metabolism.",
+"C": "Phenytoin induces metabolism.",
+"D": "Smoking induces CYP1A2."
+},
+"questionBankCategory": "GENERATED",
+"origin": "GENERATED",
+"generationSource": "Written by Claude, patterned on this concept's samplex questions",
+"bookTitle": "Katzung's Basic & Clinical Pharmacology",
+"bookEdition": "16e",
+"bookChapter": "Ch. 20 Drugs Used in Asthma"
+},
+{
+"id": "GEN-PHARMA-RSP-007",
+"subject": "PHARMA",
+"topic": "Respiratory Drugs",
+"lectureLabel": "Respiratory Drugs",
+"questionType": "MCQ",
+"stem": "A smoker on theophylline stops smoking. What happens to his theophylline level?",
+"choices": {
+"A": "It rises, because CYP1A2 induction fades",
+"B": "It falls",
+"C": "It is unchanged",
+"D": "It becomes zero-order immediately"
+},
+"correctAnswer": "A",
+"correctAnswerText": "It rises, because CYP1A2 induction fades",
+"rationale": "Smoking induces CYP1A2. Stopping lowers clearance, so the dose may need to come down.",
+"choiceRationales": {
+"A": "Correct. Levels rise after stopping smoking.",
+"B": "Clearance falls, so levels rise.",
+"C": "Smoking status clearly changes clearance.",
+"D": "Kinetics do not suddenly change order."
+},
+"questionBankCategory": "GENERATED",
+"origin": "GENERATED",
+"generationSource": "Written by Claude, patterned on this concept's samplex questions",
+"bookTitle": "Katzung's Basic & Clinical Pharmacology",
+"bookEdition": "16e",
+"bookChapter": "Ch. 20 Drugs Used in Asthma"
+}
+],
+"Theophylline toxicity, narrow therapeutic index and dosing": [
+{
+"id": "GEN-PHARMA-RSP-008",
+"subject": "PHARMA",
+"topic": "Respiratory Drugs",
+"lectureLabel": "Respiratory Drugs",
+"questionType": "MCQ",
+"stem": "Which sign of theophylline toxicity is most dangerous?",
+"choices": {
+"A": "Seizures and arrhythmias",
+"B": "Mild nausea",
+"C": "Headache",
+"D": "Mild tremor"
+},
+"correctAnswer": "A",
+"correctAnswerText": "Seizures and arrhythmias",
+"rationale": "Theophylline has a narrow therapeutic index; high levels cause seizures and tachyarrhythmias.",
+"choiceRationales": {
+"A": "Correct. Seizures and arrhythmias are life-threatening.",
+"B": "Nausea is an early sign.",
+"C": "Headache is a mild sign.",
+"D": "Tremor is a mild sign."
+},
+"questionBankCategory": "GENERATED",
+"origin": "GENERATED",
+"generationSource": "Written by Claude, patterned on this concept's samplex questions",
+"bookTitle": "Katzung's Basic & Clinical Pharmacology",
+"bookEdition": "16e",
+"bookChapter": "Ch. 20 Drugs Used in Asthma"
+},
+{
+"id": "GEN-PHARMA-RSP-009",
+"subject": "PHARMA",
+"topic": "Respiratory Drugs",
+"lectureLabel": "Respiratory Drugs",
+"questionType": "MCQ",
+"stem": "Why are theophylline blood levels monitored?",
+"choices": {
+"A": "Its effective and toxic levels are close",
+"B": "It is cleared unchanged by the kidney",
+"C": "It has no side effects",
+"D": "It has a very large Vd"
+},
+"correctAnswer": "A",
+"correctAnswerText": "Its effective and toxic levels are close",
+"rationale": "The usual target is about 5–15 mg/L, and toxicity is common above 20 mg/L.",
+"choiceRationales": {
+"A": "Correct. Its therapeutic index is narrow.",
+"B": "It is mainly metabolized by the liver.",
+"C": "It has many side effects.",
+"D": "Vd is not the reason for monitoring."
+},
+"questionBankCategory": "GENERATED",
+"origin": "GENERATED",
+"generationSource": "Written by Claude, patterned on this concept's samplex questions",
+"bookTitle": "Katzung's Basic & Clinical Pharmacology",
+"bookEdition": "16e",
+"bookChapter": "Ch. 20 Drugs Used in Asthma"
+}
+],
+"Beta-2 agonist mechanism and therapeutic effects": [
+{
+"id": "GEN-PHARMA-RSP-010",
+"subject": "PHARMA",
+"topic": "Respiratory Drugs",
+"lectureLabel": "Respiratory Drugs",
+"questionType": "MCQ",
+"stem": "Beta-2 agonists relax bronchial smooth muscle by:",
+"choices": {
+"A": "Activating adenylyl cyclase and raising cAMP",
+"B": "Blocking calcium channels",
+"C": "Inhibiting phosphodiesterase",
+"D": "Blocking muscarinic receptors"
+},
+"correctAnswer": "A",
+"correctAnswerText": "Activating adenylyl cyclase and raising cAMP",
+"rationale": "Gs-coupled beta-2 receptors raise cAMP, which activates protein kinase A and relaxes smooth muscle.",
+"choiceRationales": {
+"A": "Correct. They raise cAMP through Gs.",
+"B": "They do not block calcium channels directly.",
+"C": "Theophylline inhibits PDE.",
+"D": "Ipratropium blocks muscarinic receptors."
+},
+"questionBankCategory": "GENERATED",
+"origin": "GENERATED",
+"generationSource": "Written by Claude, patterned on this concept's samplex questions",
+"bookTitle": "Katzung's Basic & Clinical Pharmacology",
+"bookEdition": "16e",
+"bookChapter": "Ch. 20 Drugs Used in Asthma"
+}
+],
+"SABA vs LABA: onset, duration and lipophilicity": [
+{
+"id": "GEN-PHARMA-RSP-011",
+"subject": "PHARMA",
+"topic": "Respiratory Drugs",
+"lectureLabel": "Respiratory Drugs",
+"questionType": "MCQ",
+"stem": "QUANTITATIVE COMPARISON: Duration of bronchodilation: (1) salbutamol (2) salmeterol",
+"choices": {
+"A": "1 > 2",
+"B": "1 < 2",
+"C": "1 = 2"
+},
+"correctAnswer": "B",
+"correctAnswerText": "1 < 2",
+"rationale": "Salmeterol is lipophilic and anchors in the membrane, lasting about 12 hours. Salbutamol lasts 4–6 hours.",
+"choiceRationales": {
+"A": "Salbutamol is short-acting.",
+"B": "Correct. Salmeterol lasts longer.",
+"C": "Their durations differ."
+},
+"questionBankCategory": "GENERATED",
+"origin": "GENERATED",
+"generationSource": "Written by Claude, patterned on this concept's samplex questions",
+"bookTitle": "Katzung's Basic & Clinical Pharmacology",
+"bookEdition": "16e",
+"bookChapter": "Ch. 20 Drugs Used in Asthma"
+},
+{
+"id": "GEN-PHARMA-RSP-012",
+"subject": "PHARMA",
+"topic": "Respiratory Drugs",
+"lectureLabel": "Respiratory Drugs",
+"questionType": "MCQ",
+"stem": "Why can formoterol, unlike salmeterol, be used as a reliever?",
+"choices": {
+"A": "It has a rapid onset as well as long duration",
+"B": "It is a beta-2 antagonist",
+"C": "It is shorter-acting than salbutamol",
+"D": "It is an antimuscarinic"
+},
+"correctAnswer": "A",
+"correctAnswerText": "It has a rapid onset as well as long duration",
+"rationale": "Formoterol acts within minutes. Salmeterol has a slow onset and is not used for relief.",
+"choiceRationales": {
+"A": "Correct. Its fast onset allows reliever use.",
+"B": "It is a beta-2 agonist.",
+"C": "It is long-acting.",
+"D": "It is not antimuscarinic."
+},
+"questionBankCategory": "GENERATED",
+"origin": "GENERATED",
+"generationSource": "Written by Claude, patterned on this concept's samplex questions",
+"bookTitle": "Katzung's Basic & Clinical Pharmacology",
+"bookEdition": "16e",
+"bookChapter": "Ch. 20 Drugs Used in Asthma"
+}
+],
+"ICS-formoterol and fixed-dose combinations: reliever vs controller": [
+{
+"id": "GEN-PHARMA-RSP-013",
+"subject": "PHARMA",
+"topic": "Respiratory Drugs",
+"lectureLabel": "Respiratory Drugs",
+"questionType": "MCQ",
+"stem": "In current asthma guidelines, budesonide–formoterol can be used as:",
+"choices": {
+"A": "Both maintenance and reliever therapy",
+"B": "Only a rescue inhaler for COPD",
+"C": "An oral tablet for acute attacks",
+"D": "A replacement for epinephrine in anaphylaxis"
+},
+"correctAnswer": "A",
+"correctAnswerText": "Both maintenance and reliever therapy",
+"rationale": "The combination gives fast relief from formoterol plus anti-inflammatory steroid with each use.",
+"choiceRationales": {
+"A": "Correct. It can be used as maintenance and reliever.",
+"B": "It is used mainly in asthma.",
+"C": "It is inhaled, not oral.",
+"D": "Epinephrine is required in anaphylaxis."
+},
+"questionBankCategory": "GENERATED",
+"origin": "GENERATED",
+"generationSource": "Written by Claude, patterned on this concept's samplex questions",
+"bookTitle": "Katzung's Basic & Clinical Pharmacology",
+"bookEdition": "16e",
+"bookChapter": "Ch. 20 Drugs Used in Asthma"
+}
+],
+"Beta-2 agonist adverse effects: hypokalemia, tremor, hyperglycemia, hypoxemia": [
+{
+"id": "GEN-PHARMA-RSP-014",
+"subject": "PHARMA",
+"topic": "Respiratory Drugs",
+"lectureLabel": "Respiratory Drugs",
+"questionType": "MCQ",
+"stem": "High-dose salbutamol can briefly worsen hypoxemia in acute asthma because it:",
+"choices": {
+"A": "Dilates pulmonary vessels in poorly ventilated areas, worsening V/Q mismatch",
+"B": "Causes bronchoconstriction",
+"C": "Depresses breathing",
+"D": "Raises hemoglobin oxygen affinity"
+},
+"correctAnswer": "A",
+"correctAnswerText": "Dilates pulmonary vessels in poorly ventilated areas, worsening V/Q mismatch",
+"rationale": "Increased blood flow to poorly ventilated lung lowers oxygenation, so oxygen is given with nebulizers.",
+"choiceRationales": {
+"A": "Correct. V/Q mismatch worsens.",
+"B": "It dilates airways.",
+"C": "It does not depress breathing.",
+"D": "It does not change oxygen affinity."
+},
+"questionBankCategory": "GENERATED",
+"origin": "GENERATED",
+"generationSource": "Written by Claude, patterned on this concept's samplex questions",
+"bookTitle": "Katzung's Basic & Clinical Pharmacology",
+"bookEdition": "16e",
+"bookChapter": "Ch. 20 Drugs Used in Asthma"
+},
+{
+"id": "GEN-PHARMA-RSP-015",
+"subject": "PHARMA",
+"topic": "Respiratory Drugs",
+"lectureLabel": "Respiratory Drugs",
+"questionType": "MCQ",
+"stem": "Which lab change is expected after repeated high-dose nebulized salbutamol?",
+"choices": {
+"A": "Low serum potassium and high glucose",
+"B": "High serum potassium",
+"C": "Low glucose",
+"D": "High sodium"
+},
+"correctAnswer": "A",
+"correctAnswerText": "Low serum potassium and high glucose",
+"rationale": "Beta-2 stimulation shifts potassium into cells and raises glucose through glycogenolysis.",
+"choiceRationales": {
+"A": "Correct. Hypokalemia and hyperglycemia.",
+"B": "Potassium falls, not rises.",
+"C": "Glucose rises.",
+"D": "Sodium is not typically changed."
+},
+"questionBankCategory": "GENERATED",
+"origin": "GENERATED",
+"generationSource": "Written by Claude, patterned on this concept's samplex questions",
+"bookTitle": "Katzung's Basic & Clinical Pharmacology",
+"bookEdition": "16e",
+"bookChapter": "Ch. 20 Drugs Used in Asthma"
+}
+],
+"Adverse effects of anti-asthma drug combinations": [
+{
+"id": "GEN-PHARMA-RSP-016",
+"subject": "PHARMA",
+"topic": "Respiratory Drugs",
+"lectureLabel": "Respiratory Drugs",
+"questionType": "MCQ",
+"stem": "Combining a beta-2 agonist with theophylline raises the risk of:",
+"choices": {
+"A": "Tachyarrhythmias and hypokalemia",
+"B": "Bradycardia",
+"C": "Hyperkalemia",
+"D": "Hypoglycemia"
+},
+"correctAnswer": "A",
+"correctAnswerText": "Tachyarrhythmias and hypokalemia",
+"rationale": "Both raise cAMP and cause tachycardia; both can lower potassium.",
+"choiceRationales": {
+"A": "Correct. Their cardiac effects add.",
+"B": "They speed the heart.",
+"C": "Both tend to lower potassium.",
+"D": "Both tend to raise glucose."
+},
+"questionBankCategory": "GENERATED",
+"origin": "GENERATED",
+"generationSource": "Written by Claude, patterned on this concept's samplex questions",
+"bookTitle": "Katzung's Basic & Clinical Pharmacology",
+"bookEdition": "16e",
+"bookChapter": "Ch. 20 Drugs Used in Asthma"
+}
+],
+"Tachyphylaxis and SABA overuse; steroids restore response": [
+{
+"id": "GEN-PHARMA-RSP-017",
+"subject": "PHARMA",
+"topic": "Respiratory Drugs",
+"lectureLabel": "Respiratory Drugs",
+"questionType": "MCQ",
+"stem": "How do corticosteroids help a patient with reduced response to frequent SABA use?",
+"choices": {
+"A": "They increase beta-2 receptor expression and reduce their down-regulation",
+"B": "They block beta-2 receptors",
+"C": "They speed salbutamol metabolism",
+"D": "They act as direct bronchodilators"
+},
+"correctAnswer": "A",
+"correctAnswerText": "They increase beta-2 receptor expression and reduce their down-regulation",
+"rationale": "Steroids increase transcription of beta-2 receptors and reduce desensitization, while treating inflammation.",
+"choiceRationales": {
+"A": "Correct. They restore receptor response.",
+"B": "They do not block beta receptors.",
+"C": "They do not change salbutamol metabolism.",
+"D": "They are not direct bronchodilators."
+},
+"questionBankCategory": "GENERATED",
+"origin": "GENERATED",
+"generationSource": "Written by Claude, patterned on this concept's samplex questions",
+"bookTitle": "Katzung's Basic & Clinical Pharmacology",
+"bookEdition": "16e",
+"bookChapter": "Ch. 20 Drugs Used in Asthma"
+}
+],
+"ICS local adverse effects and why ICS is safe": [
+{
+"id": "GEN-PHARMA-RSP-018",
+"subject": "PHARMA",
+"topic": "Respiratory Drugs",
+"lectureLabel": "Respiratory Drugs",
+"questionType": "MCQ",
+"stem": "Which advice reduces oral thrush from an inhaled corticosteroid?",
+"choices": {
+"A": "Rinse the mouth and use a spacer",
+"B": "Take it after meals only",
+"C": "Use a higher dose less often",
+"D": "Swallow the dose"
+},
+"correctAnswer": "A",
+"correctAnswerText": "Rinse the mouth and use a spacer",
+"rationale": "Rinsing and a spacer reduce drug deposited in the mouth and throat.",
+"choiceRationales": {
+"A": "Correct. This lowers local deposition.",
+"B": "Meal timing does not help.",
+"C": "Higher doses raise side effects.",
+"D": "Swallowing does not reduce thrush."
+},
+"questionBankCategory": "GENERATED",
+"origin": "GENERATED",
+"generationSource": "Written by Claude, patterned on this concept's samplex questions",
+"bookTitle": "Katzung's Basic & Clinical Pharmacology",
+"bookEdition": "16e",
+"bookChapter": "Ch. 20 Drugs Used in Asthma"
+},
+{
+"id": "GEN-PHARMA-RSP-019",
+"subject": "PHARMA",
+"topic": "Respiratory Drugs",
+"lectureLabel": "Respiratory Drugs",
+"questionType": "MCQ",
+"stem": "Why do inhaled corticosteroids cause fewer systemic effects than oral steroids?",
+"choices": {
+"A": "Low doses reach the lungs directly and swallowed drug undergoes high first-pass metabolism",
+"B": "They are not absorbed at all",
+"C": "They do not bind glucocorticoid receptors",
+"D": "They are mineralocorticoids"
+},
+"correctAnswer": "A",
+"correctAnswerText": "Low doses reach the lungs directly and swallowed drug undergoes high first-pass metabolism",
+"rationale": "Drugs like fluticasone and budesonide are largely inactivated by the liver after swallowing.",
+"choiceRationales": {
+"A": "Correct. Local delivery and first-pass inactivation.",
+"B": "Some absorption occurs.",
+"C": "They act on glucocorticoid receptors.",
+"D": "They are glucocorticoids."
+},
+"questionBankCategory": "GENERATED",
+"origin": "GENERATED",
+"generationSource": "Written by Claude, patterned on this concept's samplex questions",
+"bookTitle": "Katzung's Basic & Clinical Pharmacology",
+"bookEdition": "16e",
+"bookChapter": "Ch. 20 Drugs Used in Asthma"
+}
+],
+"Corticosteroid mechanism and role as controller": [
+{
+"id": "GEN-PHARMA-RSP-020",
+"subject": "PHARMA",
+"topic": "Respiratory Drugs",
+"lectureLabel": "Respiratory Drugs",
+"questionType": "MCQ",
+"stem": "Inhaled corticosteroids control asthma by:",
+"choices": {
+"A": "Reducing inflammatory gene expression and cytokines",
+"B": "Relaxing smooth muscle within minutes",
+"C": "Blocking histamine receptors",
+"D": "Blocking adenosine receptors"
+},
+"correctAnswer": "A",
+"correctAnswerText": "Reducing inflammatory gene expression and cytokines",
+"rationale": "Steroids recruit HDAC2 to switch off inflammatory genes, reducing airway inflammation and hyperresponsiveness over weeks.",
+"choiceRationales": {
+"A": "Correct. They suppress inflammation.",
+"B": "They do not relax smooth muscle quickly.",
+"C": "They do not block H1.",
+"D": "Theophylline blocks adenosine receptors."
+},
+"questionBankCategory": "GENERATED",
+"origin": "GENERATED",
+"generationSource": "Written by Claude, patterned on this concept's samplex questions",
+"bookTitle": "Katzung's Basic & Clinical Pharmacology",
+"bookEdition": "16e",
+"bookChapter": "Ch. 20 Drugs Used in Asthma"
+}
+],
+"Systemic corticosteroids in acute exacerbation": [
+{
+"id": "GEN-PHARMA-RSP-021",
+"subject": "PHARMA",
+"topic": "Respiratory Drugs",
+"lectureLabel": "Respiratory Drugs",
+"questionType": "MCQ",
+"stem": "In a moderate to severe asthma attack, oral prednisone is given mainly to:",
+"choices": {
+"A": "Speed recovery and lower the risk of relapse",
+"B": "Give immediate bronchodilation",
+"C": "Replace salbutamol",
+"D": "Treat infection"
+},
+"correctAnswer": "A",
+"correctAnswerText": "Speed recovery and lower the risk of relapse",
+"rationale": "Systemic steroids take hours to act but reduce inflammation and prevent early relapse.",
+"choiceRationales": {
+"A": "Correct. They hasten recovery.",
+"B": "They are not immediate bronchodilators.",
+"C": "Salbutamol is still needed.",
+"D": "They do not treat infection."
+},
+"questionBankCategory": "GENERATED",
+"origin": "GENERATED",
+"generationSource": "Written by Claude, patterned on this concept's samplex questions",
+"bookTitle": "Katzung's Basic & Clinical Pharmacology",
+"bookEdition": "16e",
+"bookChapter": "Ch. 20 Drugs Used in Asthma"
+}
+],
+"Anti-IgE therapy: omalizumab": [
+{
+"id": "GEN-PHARMA-RSP-022",
+"subject": "PHARMA",
+"topic": "Respiratory Drugs",
+"lectureLabel": "Respiratory Drugs",
+"questionType": "MCQ",
+"stem": "Omalizumab works by:",
+"choices": {
+"A": "Binding free IgE so it cannot bind mast cell receptors",
+"B": "Blocking IL-5",
+"C": "Blocking leukotriene receptors",
+"D": "Stimulating beta-2 receptors"
+},
+"correctAnswer": "A",
+"correctAnswerText": "Binding free IgE so it cannot bind mast cell receptors",
+"rationale": "Omalizumab lowers free IgE and FcεRI expression, reducing allergic triggering of mast cells.",
+"choiceRationales": {
+"A": "Correct. It is an anti-IgE antibody.",
+"B": "Mepolizumab targets IL-5.",
+"C": "Montelukast blocks leukotriene receptors.",
+"D": "It is not a beta agonist."
+},
+"questionBankCategory": "GENERATED",
+"origin": "GENERATED",
+"generationSource": "Written by Claude, patterned on this concept's samplex questions",
+"bookTitle": "Katzung's Basic & Clinical Pharmacology",
+"bookEdition": "16e",
+"bookChapter": "Ch. 20 Drugs Used in Asthma"
+}
+],
+"Anti-IL-5, anti-IL-4R, anti-TSLP and asthma biomarkers": [
+{
+"id": "GEN-PHARMA-RSP-023",
+"subject": "PHARMA",
+"topic": "Respiratory Drugs",
+"lectureLabel": "Respiratory Drugs",
+"questionType": "MCQ",
+"stem": "Which biologic blocks the IL-4 receptor alpha subunit, inhibiting both IL-4 and IL-13?",
+"choices": {
+"A": "Dupilumab",
+"B": "Mepolizumab",
+"C": "Benralizumab",
+"D": "Omalizumab"
+},
+"correctAnswer": "A",
+"correctAnswerText": "Dupilumab",
+"rationale": "Dupilumab treats eosinophilic asthma and atopic dermatitis.",
+"choiceRationales": {
+"A": "Correct. Dupilumab targets IL-4Rα.",
+"B": "Mepolizumab binds IL-5.",
+"C": "Benralizumab binds the IL-5 receptor.",
+"D": "Omalizumab binds IgE."
+},
+"questionBankCategory": "GENERATED",
+"origin": "GENERATED",
+"generationSource": "Written by Claude, patterned on this concept's samplex questions",
+"bookTitle": "Katzung's Basic & Clinical Pharmacology",
+"bookEdition": "16e",
+"bookChapter": "Ch. 20 Drugs Used in Asthma"
+},
+{
+"id": "GEN-PHARMA-RSP-024",
+"subject": "PHARMA",
+"topic": "Respiratory Drugs",
+"lectureLabel": "Respiratory Drugs",
+"questionType": "MCQ",
+"stem": "Which finding best predicts benefit from anti-IL-5 therapy?",
+"choices": {
+"A": "A high blood eosinophil count",
+"B": "A high neutrophil count",
+"C": "A low IgE level",
+"D": "A normal sputum"
+},
+"correctAnswer": "A",
+"correctAnswerText": "A high blood eosinophil count",
+"rationale": "Anti-IL-5 agents lower eosinophils, so they work best in eosinophilic asthma.",
+"choiceRationales": {
+"A": "Correct. Eosinophils are the biomarker.",
+"B": "Neutrophilic asthma responds poorly.",
+"C": "IgE guides anti-IgE therapy.",
+"D": "Normal sputum gives no guide."
+},
+"questionBankCategory": "GENERATED",
+"origin": "GENERATED",
+"generationSource": "Written by Claude, patterned on this concept's samplex questions",
+"bookTitle": "Katzung's Basic & Clinical Pharmacology",
+"bookEdition": "16e",
+"bookChapter": "Ch. 20 Drugs Used in Asthma"
+}
+],
+"Leukotriene modifiers and aspirin-exacerbated asthma": [
+{
+"id": "GEN-PHARMA-RSP-025",
+"subject": "PHARMA",
+"topic": "Respiratory Drugs",
+"lectureLabel": "Respiratory Drugs",
+"questionType": "MCQ",
+"stem": "Which drug inhibits 5-lipoxygenase and requires liver function monitoring?",
+"choices": {
+"A": "Zileuton",
+"B": "Montelukast",
+"C": "Zafirlukast",
+"D": "Cromolyn"
+},
+"correctAnswer": "A",
+"correctAnswerText": "Zileuton",
+"rationale": "Zileuton blocks leukotriene synthesis and can cause liver enzyme elevation.",
+"choiceRationales": {
+"A": "Correct. Zileuton inhibits 5-LOX.",
+"B": "Montelukast blocks the CysLT1 receptor.",
+"C": "Zafirlukast blocks the CysLT1 receptor.",
+"D": "Cromolyn stabilizes mast cells."
+},
+"questionBankCategory": "GENERATED",
+"origin": "GENERATED",
+"generationSource": "Written by Claude, patterned on this concept's samplex questions",
+"bookTitle": "Katzung's Basic & Clinical Pharmacology",
+"bookEdition": "16e",
+"bookChapter": "Ch. 20 Drugs Used in Asthma"
+},
+{
+"id": "GEN-PHARMA-RSP-026",
+"subject": "PHARMA",
+"topic": "Respiratory Drugs",
+"lectureLabel": "Respiratory Drugs",
+"questionType": "MCQ",
+"stem": "Which adverse effect warning applies to montelukast?",
+"choices": {
+"A": "Neuropsychiatric effects such as sleep disturbance and mood changes",
+"B": "Severe hypokalemia",
+"C": "Tachyarrhythmias",
+"D": "Oral thrush"
+},
+"correctAnswer": "A",
+"correctAnswerText": "Neuropsychiatric effects such as sleep disturbance and mood changes",
+"rationale": "Montelukast carries a warning for agitation, nightmares, depression and suicidal thoughts.",
+"choiceRationales": {
+"A": "Correct. Neuropsychiatric effects are the main warning.",
+"B": "Hypokalemia is a beta-2 agonist effect.",
+"C": "Arrhythmias are linked to theophylline.",
+"D": "Thrush is linked to inhaled steroids."
+},
+"questionBankCategory": "GENERATED",
+"origin": "GENERATED",
+"generationSource": "Written by Claude, patterned on this concept's samplex questions",
+"bookTitle": "Katzung's Basic & Clinical Pharmacology",
+"bookEdition": "16e",
+"bookChapter": "Ch. 20 Drugs Used in Asthma"
+}
+],
+"Mast-cell stabilizer: cromolyn": [
+{
+"id": "GEN-PHARMA-RSP-027",
+"subject": "PHARMA",
+"topic": "Respiratory Drugs",
+"lectureLabel": "Respiratory Drugs",
+"questionType": "MCQ",
+"stem": "Cromolyn is useful in asthma only when it is:",
+"choices": {
+"A": "Taken before exposure to the trigger",
+"B": "Taken during an acute attack",
+"C": "Swallowed",
+"D": "Given IV"
+},
+"correctAnswer": "A",
+"correctAnswerText": "Taken before exposure to the trigger",
+"rationale": "It prevents mediator release but does not reverse bronchospasm once it has started.",
+"choiceRationales": {
+"A": "Correct. It is preventive.",
+"B": "It does not relieve acute attacks.",
+"C": "It is poorly absorbed orally.",
+"D": "It is inhaled."
+},
+"questionBankCategory": "GENERATED",
+"origin": "GENERATED",
+"generationSource": "Written by Claude, patterned on this concept's samplex questions",
+"bookTitle": "Katzung's Basic & Clinical Pharmacology",
+"bookEdition": "16e",
+"bookChapter": "Ch. 20 Drugs Used in Asthma"
+}
+],
+"Antimuscarinics: ipratropium and tiotropium": [
+{
+"id": "GEN-PHARMA-RSP-028",
+"subject": "PHARMA",
+"topic": "Respiratory Drugs",
+"lectureLabel": "Respiratory Drugs",
+"questionType": "MCQ",
+"stem": "Tiotropium can be given once daily because it:",
+"choices": {
+"A": "Dissociates slowly from M3 receptors",
+"B": "Is a beta-2 agonist",
+"C": "Is absorbed into the brain",
+"D": "Inhibits PDE"
+},
+"correctAnswer": "A",
+"correctAnswerText": "Dissociates slowly from M3 receptors",
+"rationale": "Slow dissociation from M3 receptors gives about 24-hour bronchodilation.",
+"choiceRationales": {
+"A": "Correct. Slow M3 dissociation gives long action.",
+"B": "It is an antimuscarinic.",
+"C": "It is quaternary and stays out of the brain.",
+"D": "It does not inhibit PDE."
+},
+"questionBankCategory": "GENERATED",
+"origin": "GENERATED",
+"generationSource": "Written by Claude, patterned on this concept's samplex questions",
+"bookTitle": "Katzung's Basic & Clinical Pharmacology",
+"bookEdition": "16e",
+"bookChapter": "Ch. 20 Drugs Used in Asthma"
+},
+{
+"id": "GEN-PHARMA-RSP-029",
+"subject": "PHARMA",
+"topic": "Respiratory Drugs",
+"lectureLabel": "Respiratory Drugs",
+"questionType": "MCQ",
+"stem": "Inhaled antimuscarinics are particularly useful in COPD because:",
+"choices": {
+"A": "Vagal cholinergic tone is the main reversible part of airway narrowing",
+"B": "They reduce inflammation strongly",
+"C": "They raise potassium",
+"D": "They act on beta-2 receptors"
+},
+"correctAnswer": "A",
+"correctAnswerText": "Vagal cholinergic tone is the main reversible part of airway narrowing",
+"rationale": "In COPD, reversible bronchoconstriction is largely vagal, so antimuscarinics work well.",
+"choiceRationales": {
+"A": "Correct. Vagal tone is the main target.",
+"B": "They have little anti-inflammatory effect.",
+"C": "They do not change potassium.",
+"D": "They do not act on beta receptors."
+},
+"questionBankCategory": "GENERATED",
+"origin": "GENERATED",
+"generationSource": "Written by Claude, patterned on this concept's samplex questions",
+"bookTitle": "Katzung's Basic & Clinical Pharmacology",
+"bookEdition": "16e",
+"bookChapter": "Ch. 20 Drugs Used in Asthma"
+}
+],
+"SABA + ipratropium: additive bronchodilation": [
+{
+"id": "GEN-PHARMA-RSP-030",
+"subject": "PHARMA",
+"topic": "Respiratory Drugs",
+"lectureLabel": "Respiratory Drugs",
+"questionType": "MCQ",
+"stem": "Salbutamol plus ipratropium in acute asthma gives more bronchodilation than either alone because they:",
+"choices": {
+"A": "Act through different pathways (beta-2 and muscarinic)",
+"B": "Compete for the same receptor",
+"C": "Are chemically identical",
+"D": "Both block adenosine"
+},
+"correctAnswer": "A",
+"correctAnswerText": "Act through different pathways (beta-2 and muscarinic)",
+"rationale": "Raising cAMP and blocking vagal constriction add together, which is an additive interaction.",
+"choiceRationales": {
+"A": "Correct. Different mechanisms add.",
+"B": "They act on different receptors.",
+"C": "They are different drugs.",
+"D": "Neither blocks adenosine."
+},
+"questionBankCategory": "GENERATED",
+"origin": "GENERATED",
+"generationSource": "Written by Claude, patterned on this concept's samplex questions",
+"bookTitle": "Katzung's Basic & Clinical Pharmacology",
+"bookEdition": "16e",
+"bookChapter": "Ch. 20 Drugs Used in Asthma"
+}
+],
+"LABA + ICS and steroid + beta-agonist synergism": [
+{
+"id": "GEN-PHARMA-RSP-031",
+"subject": "PHARMA",
+"topic": "Respiratory Drugs",
+"lectureLabel": "Respiratory Drugs",
+"questionType": "MCQ",
+"stem": "Why are LABA and ICS combined in one inhaler for asthma?",
+"choices": {
+"A": "Steroids boost beta-2 receptor expression and LABAs help steroid receptor action",
+"B": "LABAs reduce steroid side effects only",
+"C": "They act on the same receptor",
+"D": "LABAs replace steroid anti-inflammatory action"
+},
+"correctAnswer": "A",
+"correctAnswerText": "Steroids boost beta-2 receptor expression and LABAs help steroid receptor action",
+"rationale": "Each makes the other work better, and combining them avoids LABA use without a steroid.",
+"choiceRationales": {
+"A": "Correct. They enhance each other.",
+"B": "That is not the main reason.",
+"C": "They act on different receptors.",
+"D": "LABAs do not treat inflammation."
+},
+"questionBankCategory": "GENERATED",
+"origin": "GENERATED",
+"generationSource": "Written by Claude, patterned on this concept's samplex questions",
+"bookTitle": "Katzung's Basic & Clinical Pharmacology",
+"bookEdition": "16e",
+"bookChapter": "Ch. 20 Drugs Used in Asthma"
+}
+],
+"Acute asthma exacerbation: reliever choice and magnesium sulfate": [
+{
+"id": "GEN-PHARMA-RSP-032",
+"subject": "PHARMA",
+"topic": "Respiratory Drugs",
+"lectureLabel": "Respiratory Drugs",
+"questionType": "MCQ",
+"stem": "In a severe asthma attack not responding to nebulized SABA and ipratropium, which IV drug can be added?",
+"choices": {
+"A": "Magnesium sulfate",
+"B": "Propranolol",
+"C": "Theophylline as first choice",
+"D": "Montelukast"
+},
+"correctAnswer": "A",
+"correctAnswerText": "Magnesium sulfate",
+"rationale": "IV magnesium relaxes bronchial smooth muscle by blocking calcium influx and reduces admissions in severe attacks.",
+"choiceRationales": {
+"A": "Correct. IV magnesium is used in severe attacks.",
+"B": "Beta blockers worsen asthma.",
+"C": "Theophylline is no longer first choice.",
+"D": "Montelukast is a controller."
+},
+"questionBankCategory": "GENERATED",
+"origin": "GENERATED",
+"generationSource": "Written by Claude, patterned on this concept's samplex questions",
+"bookTitle": "Katzung's Basic & Clinical Pharmacology",
+"bookEdition": "16e",
+"bookChapter": "Ch. 20 Drugs Used in Asthma"
+}
+],
+"Controller selection and stepping up asthma therapy": [
+{
+"id": "GEN-PHARMA-RSP-033",
+"subject": "PHARMA",
+"topic": "Respiratory Drugs",
+"lectureLabel": "Respiratory Drugs",
+"questionType": "MCQ",
+"stem": "A patient using a SABA several times a week with night symptoms should first be started on:",
+"choices": {
+"A": "A low-dose inhaled corticosteroid (or ICS-formoterol)",
+"B": "Oral theophylline",
+"C": "Oral prednisone daily",
+"D": "More frequent SABA"
+},
+"correctAnswer": "A",
+"correctAnswerText": "A low-dose inhaled corticosteroid (or ICS-formoterol)",
+"rationale": "Persistent symptoms show uncontrolled inflammation, and ICS is the main controller.",
+"choiceRationales": {
+"A": "Correct. ICS is the first controller.",
+"B": "Theophylline is not first-line.",
+"C": "Long-term oral steroids are last resort.",
+"D": "More SABA raises risk."
+},
+"questionBankCategory": "GENERATED",
+"origin": "GENERATED",
+"generationSource": "Written by Claude, patterned on this concept's samplex questions",
+"bookTitle": "Katzung's Basic & Clinical Pharmacology",
+"bookEdition": "16e",
+"bookChapter": "Ch. 20 Drugs Used in Asthma"
+}
+],
+"Exercise-induced bronchospasm": [
+{
+"id": "GEN-PHARMA-RSP-034",
+"subject": "PHARMA",
+"topic": "Respiratory Drugs",
+"lectureLabel": "Respiratory Drugs",
+"questionType": "MCQ",
+"stem": "For predictable exercise-induced bronchospasm, the usual first step is:",
+"choices": {
+"A": "Inhaled SABA 5–15 minutes before exercise",
+"B": "Daily oral prednisone",
+"C": "Propranolol before exercise",
+"D": "Antibiotics"
+},
+"correctAnswer": "A",
+"correctAnswerText": "Inhaled SABA 5–15 minutes before exercise",
+"rationale": "A short-acting beta-2 agonist taken just before exercise prevents most episodes; montelukast is an alternative.",
+"choiceRationales": {
+"A": "Correct. Pre-exercise SABA is first-line.",
+"B": "Oral steroids are not needed.",
+"C": "Propranolol worsens bronchospasm.",
+"D": "Infection is not the cause."
+},
+"questionBankCategory": "GENERATED",
+"origin": "GENERATED",
+"generationSource": "Written by Claude, patterned on this concept's samplex questions",
+"bookTitle": "Katzung's Basic & Clinical Pharmacology",
+"bookEdition": "16e",
+"bookChapter": "Ch. 20 Drugs Used in Asthma"
+}
+],
+"COPD maintenance and exacerbation therapy": [
+{
+"id": "GEN-PHARMA-RSP-035",
+"subject": "PHARMA",
+"topic": "Respiratory Drugs",
+"lectureLabel": "Respiratory Drugs",
+"questionType": "MCQ",
+"stem": "For a COPD patient with frequent exacerbations and blood eosinophils of 300/µL, which addition is most supported?",
+"choices": {
+"A": "Inhaled corticosteroid added to LABA + LAMA",
+"B": "Oral theophylline alone",
+"C": "Long-term oral prednisone",
+"D": "Montelukast"
+},
+"correctAnswer": "A",
+"correctAnswerText": "Inhaled corticosteroid added to LABA + LAMA",
+"rationale": "In COPD, ICS benefits those with frequent exacerbations and higher eosinophils.",
+"choiceRationales": {
+"A": "Correct. Eosinophils guide ICS use.",
+"B": "Theophylline alone is not preferred.",
+"C": "Long-term oral steroids are harmful.",
+"D": "Montelukast is not a COPD drug."
+},
+"questionBankCategory": "GENERATED",
+"origin": "GENERATED",
+"generationSource": "Written by Claude, patterned on this concept's samplex questions",
+"bookTitle": "Katzung's Basic & Clinical Pharmacology",
+"bookEdition": "16e",
+"bookChapter": "Ch. 20 Drugs Used in Asthma"
+}
+],
+"Inhaler devices, technique and particle size": [
+{
+"id": "GEN-PHARMA-RSP-036",
+"subject": "PHARMA",
+"topic": "Respiratory Drugs",
+"lectureLabel": "Respiratory Drugs",
+"questionType": "MCQ",
+"stem": "Which inhaler technique is needed for a dry powder inhaler?",
+"choices": {
+"A": "A fast, deep inhalation",
+"B": "A slow breath with a spacer",
+"C": "Shaking before use",
+"D": "Pressing the canister while breathing out"
+},
+"correctAnswer": "A",
+"correctAnswerText": "A fast, deep inhalation",
+"rationale": "DPIs rely on the patient's own inspiratory flow to break up the powder.",
+"choiceRationales": {
+"A": "Correct. Fast, deep inhalation is needed.",
+"B": "Slow breaths suit metered-dose inhalers with spacers.",
+"C": "DPIs are not shaken like MDIs.",
+"D": "Breathing out into a DPI wastes the dose."
+},
+"questionBankCategory": "GENERATED",
+"origin": "GENERATED",
+"generationSource": "Written by Claude, patterned on this concept's samplex questions",
+"bookTitle": "Katzung's Basic & Clinical Pharmacology",
+"bookEdition": "16e",
+"bookChapter": "Ch. 20 Drugs Used in Asthma"
+},
+{
+"id": "GEN-PHARMA-RSP-037",
+"subject": "PHARMA",
+"topic": "Respiratory Drugs",
+"lectureLabel": "Respiratory Drugs",
+"questionType": "MCQ",
+"stem": "Which particle size reaches the small airways best?",
+"choices": {
+"A": "About 1–5 µm",
+"B": "Over 20 µm",
+"C": "About 0.01 µm",
+"D": "Over 50 µm"
+},
+"correctAnswer": "A",
+"correctAnswerText": "About 1–5 µm",
+"rationale": "Larger particles deposit in the mouth and throat, very small ones are breathed back out.",
+"choiceRationales": {
+"A": "Correct. 1–5 µm reaches the airways.",
+"B": "Large particles stop in the mouth.",
+"C": "Very small particles are exhaled.",
+"D": "Large particles stop in the mouth."
+},
+"questionBankCategory": "GENERATED",
+"origin": "GENERATED",
+"generationSource": "Written by Claude, patterned on this concept's samplex questions",
+"bookTitle": "Katzung's Basic & Clinical Pharmacology",
+"bookEdition": "16e",
+"bookChapter": "Ch. 20 Drugs Used in Asthma"
+}
+],
+"Antitussives: codeine and dextromethorphan": [
+{
+"id": "GEN-PHARMA-RSP-038",
+"subject": "PHARMA",
+"topic": "Respiratory Drugs",
+"lectureLabel": "Respiratory Drugs",
+"questionType": "MCQ",
+"stem": "Dextromethorphan suppresses cough by acting in the:",
+"choices": {
+"A": "Medullary cough center, without opioid analgesia",
+"B": "Airway mucosa as a local anesthetic",
+"C": "Bronchial smooth muscle",
+"D": "Mu receptors to give analgesia"
+},
+"correctAnswer": "A",
+"correctAnswerText": "Medullary cough center, without opioid analgesia",
+"rationale": "Dextromethorphan is a non-analgesic opioid derivative that acts centrally; it can cause serotonin syndrome with MAOIs.",
+"choiceRationales": {
+"A": "Correct. It acts centrally without analgesia.",
+"B": "Benzonatate acts peripherally.",
+"C": "It does not act on smooth muscle.",
+"D": "It has little mu activity."
+},
+"questionBankCategory": "GENERATED",
+"origin": "GENERATED",
+"generationSource": "Written by Claude, patterned on this concept's samplex questions",
+"bookTitle": "Katzung's Basic & Clinical Pharmacology",
+"bookEdition": "16e",
+"bookChapter": "Ch. 31 Opioid Agonists & Antagonists"
+}
+],
+"Side effects of cough preparations": [
+{
+"id": "GEN-PHARMA-RSP-039",
+"subject": "PHARMA",
+"topic": "Respiratory Drugs",
+"lectureLabel": "Respiratory Drugs",
+"questionType": "MCQ",
+"stem": "Which antitussive should be avoided in a patient taking an MAO inhibitor?",
+"choices": {
+"A": "Dextromethorphan",
+"B": "Guaifenesin",
+"C": "Benzonatate",
+"D": "Honey"
+},
+"correctAnswer": "A",
+"correctAnswerText": "Dextromethorphan",
+"rationale": "Dextromethorphan with MAOIs or SSRIs can cause serotonin syndrome.",
+"choiceRationales": {
+"A": "Correct. This interaction is dangerous.",
+"B": "Guaifenesin is an expectorant.",
+"C": "Benzonatate does not interact this way.",
+"D": "Honey has no such interaction."
+},
+"questionBankCategory": "GENERATED",
+"origin": "GENERATED",
+"generationSource": "Written by Claude, patterned on this concept's samplex questions",
+"bookTitle": "Katzung's Basic & Clinical Pharmacology",
+"bookEdition": "16e",
+"bookChapter": "Ch. 31 Opioid Agonists & Antagonists"
+}
+],
+"Mucolytics, expectorants and N-acetylcysteine": [
+{
+"id": "GEN-PHARMA-RSP-040",
+"subject": "PHARMA",
+"topic": "Respiratory Drugs",
+"lectureLabel": "Respiratory Drugs",
+"questionType": "MCQ",
+"stem": "N-acetylcysteine loosens mucus by:",
+"choices": {
+"A": "Breaking disulfide bonds in mucoproteins",
+"B": "Stimulating beta-2 receptors",
+"C": "Increasing cilia beat by cholinergic action",
+"D": "Blocking histamine"
+},
+"correctAnswer": "A",
+"correctAnswerText": "Breaking disulfide bonds in mucoproteins",
+"rationale": "Its free sulfhydryl group splits disulfide bonds, lowering mucus viscosity. It is also the antidote for paracetamol overdose.",
+"choiceRationales": {
+"A": "Correct. It breaks disulfide bonds.",
+"B": "It is not a beta agonist.",
+"C": "That is not its mechanism.",
+"D": "It does not block histamine."
+},
+"questionBankCategory": "GENERATED",
+"origin": "GENERATED",
+"generationSource": "Written by Claude, patterned on this concept's samplex questions",
+"bookTitle": "Katzung's Basic & Clinical Pharmacology",
+"bookEdition": "16e",
+"bookChapter": "Ch. 20 Drugs Used in Asthma"
+}
+],
+"Allergic rhinitis and antihistamines": [
+{
+"id": "GEN-PHARMA-RSP-041",
+"subject": "PHARMA",
+"topic": "Respiratory Drugs",
+"lectureLabel": "Respiratory Drugs",
+"questionType": "MCQ",
+"stem": "Which drug is the most effective single treatment for persistent allergic rhinitis?",
+"choices": {
+"A": "Intranasal corticosteroid",
+"B": "Oral decongestant",
+"C": "First-generation antihistamine",
+"D": "Topical decongestant spray for weeks"
+},
+"correctAnswer": "A",
+"correctAnswerText": "Intranasal corticosteroid",
+"rationale": "Intranasal steroids control congestion, sneezing and itch better than oral antihistamines.",
+"choiceRationales": {
+"A": "Correct. Intranasal steroids work best.",
+"B": "Decongestants do not treat inflammation.",
+"C": "Sedating antihistamines are less effective.",
+"D": "Long use of sprays causes rebound."
+},
+"questionBankCategory": "GENERATED",
+"origin": "GENERATED",
+"generationSource": "Written by Claude, patterned on this concept's samplex questions",
+"bookTitle": "Katzung's Basic & Clinical Pharmacology",
+"bookEdition": "16e",
+"bookChapter": "Ch. 20 Drugs Used in Asthma"
+}
+],
+"Asthma drugs in pregnancy, preterm labor and neonatal lungs": [
+{
+"id": "GEN-PHARMA-RSP-042",
+"subject": "PHARMA",
+"topic": "Respiratory Drugs",
+"lectureLabel": "Respiratory Drugs",
+"questionType": "MCQ",
+"stem": "Which steroid is given to a mother in preterm labor to speed fetal lung maturity?",
+"choices": {
+"A": "Betamethasone",
+"B": "Hydrocortisone",
+"C": "Prednisone",
+"D": "Fluticasone"
+},
+"correctAnswer": "A",
+"correctAnswerText": "Betamethasone",
+"rationale": "Betamethasone and dexamethasone cross the placenta; hydrocortisone and prednisone are inactivated by placental enzymes.",
+"choiceRationales": {
+"A": "Correct. Betamethasone reaches the fetus.",
+"B": "Hydrocortisone is inactivated by the placenta.",
+"C": "Prednisone is largely inactivated.",
+"D": "Fluticasone is inhaled."
+},
+"questionBankCategory": "GENERATED",
+"origin": "GENERATED",
+"generationSource": "Written by Claude, patterned on this concept's samplex questions",
+"bookTitle": "Katzung's Basic & Clinical Pharmacology",
+"bookEdition": "16e",
+"bookChapter": "Ch. 20 Drugs Used in Asthma"
+}
+]
 }
 }
 }
