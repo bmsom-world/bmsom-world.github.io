@@ -552,6 +552,9 @@
   function sourceFile(t) {
     var s = String(t == null ? '' : t).replace(/\s+/g, ' ').trim();
     if (!s) return 'Source not recorded';
+    /* Every item taken from the SCSS (Superflex) compilation files under
+       one label, however its import described the file. */
+    if (/SCSS|SUPERFLEX/i.test(s)) return 'SCSS';
     s = s.replace(/^\[\s*(done|inc|incomplete|wip|ok|new|dup)\s*\]\s*/i, '');
     s = s.replace(/\.(pdf|docx?|jpe?g|png|xlsx?|csv|txt)$/i, '');
     s = s.replace(/[\s_-]*\b(compressed|compiled copy|copy|final|v\d+ copy)\b\s*$/i, '');
