@@ -18281,6 +18281,1881 @@
 "bookChapter": "Ch. 54 Cancer Chemotherapy"
 }
 ]
+},
+"GI Drugs & Pharmaconutrition": {
+"PPIs: prodrug activation, timing, 24-hour effect, CYP2C19": [
+{
+"id": "GEN-PHARMA-GI-001",
+"subject": "PHARMA",
+"topic": "GI Drugs & Pharmaconutrition",
+"lectureLabel": "GI Drugs & Pharmaconutrition",
+"questionType": "MCQ",
+"stem": "Omeprazole is best taken:",
+"choices": {
+"A": "30–60 minutes before breakfast",
+"B": "At bedtime with food",
+"C": "After meals",
+"D": "Only when pain occurs"
+},
+"correctAnswer": "A",
+"correctAnswerText": "30–60 minutes before breakfast",
+"rationale": "PPIs are acid-activated prodrugs that bind pumps activated by a meal.",
+"choiceRationales": {
+"A": "Correct. Before the first meal.",
+"B": "Bedtime dosing is less effective.",
+"C": "Pumps are already active after meals.",
+"D": "PPIs need regular dosing."
+},
+"questionBankCategory": "GENERATED",
+"origin": "GENERATED",
+"generationSource": "Written by Claude, patterned on this concept's samplex questions",
+"bookTitle": "Katzung's Basic & Clinical Pharmacology",
+"bookEdition": "16e",
+"bookChapter": "Ch. 62 Drugs Used in the Treatment of Gastrointestinal Diseases"
+},
+{
+"id": "GEN-PHARMA-GI-002",
+"subject": "PHARMA",
+"topic": "GI Drugs & Pharmaconutrition",
+"lectureLabel": "GI Drugs & Pharmaconutrition",
+"questionType": "MCQ",
+"stem": "PPIs suppress acid for over 24 hours despite a short half-life because they:",
+"choices": {
+"A": "Bind the proton pump irreversibly",
+"B": "Are slowly absorbed",
+"C": "Have active metabolites",
+"D": "Are stored in fat"
+},
+"correctAnswer": "A",
+"correctAnswerText": "Bind the proton pump irreversibly",
+"rationale": "New pumps must be made to restore acid secretion.",
+"choiceRationales": {
+"A": "Correct. Irreversible binding.",
+"B": "Not the reason.",
+"C": "Not the reason.",
+"D": "Not the reason."
+},
+"questionBankCategory": "GENERATED",
+"origin": "GENERATED",
+"generationSource": "Written by Claude, patterned on this concept's samplex questions",
+"bookTitle": "Katzung's Basic & Clinical Pharmacology",
+"bookEdition": "16e",
+"bookChapter": "Ch. 62 Drugs Used in the Treatment of Gastrointestinal Diseases"
+}
+],
+"H2 blockers: nocturnal acid, cimetidine interactions, endocrine effects": [
+{
+"id": "GEN-PHARMA-GI-003",
+"subject": "PHARMA",
+"topic": "GI Drugs & Pharmaconutrition",
+"lectureLabel": "GI Drugs & Pharmaconutrition",
+"questionType": "MCQ",
+"stem": "H2 blockers are especially effective against:",
+"choices": {
+"A": "Nocturnal acid secretion",
+"B": "Meal-stimulated acid",
+"C": "Gastrin release",
+"D": "Mucus production"
+},
+"correctAnswer": "A",
+"correctAnswerText": "Nocturnal acid secretion",
+"rationale": "Night acid is largely histamine-driven.",
+"choiceRationales": {
+"A": "Correct. They suppress nocturnal acid.",
+"B": "PPIs suppress meal acid better.",
+"C": "They do not block gastrin release.",
+"D": "They do not affect mucus."
+},
+"questionBankCategory": "GENERATED",
+"origin": "GENERATED",
+"generationSource": "Written by Claude, patterned on this concept's samplex questions",
+"bookTitle": "Katzung's Basic & Clinical Pharmacology",
+"bookEdition": "16e",
+"bookChapter": "Ch. 62 Drugs Used in the Treatment of Gastrointestinal Diseases"
+}
+],
+"PPI vs H2 blocker: target pH and which to use": [
+{
+"id": "GEN-PHARMA-GI-004",
+"subject": "PHARMA",
+"topic": "GI Drugs & Pharmaconutrition",
+"lectureLabel": "GI Drugs & Pharmaconutrition",
+"questionType": "MCQ",
+"stem": "QUANTITATIVE COMPARISON: 24-hour acid suppression: (1) omeprazole (2) famotidine",
+"choices": {
+"A": "1 > 2",
+"B": "1 < 2",
+"C": "1 = 2"
+},
+"correctAnswer": "A",
+"correctAnswerText": "1 > 2",
+"rationale": "PPIs block the final step of acid secretion and suppress about 90–98% of daily acid.",
+"choiceRationales": {
+"A": "Correct. PPIs suppress more.",
+"B": "H2 blockers suppress less.",
+"C": "They differ."
+},
+"questionBankCategory": "GENERATED",
+"origin": "GENERATED",
+"generationSource": "Written by Claude, patterned on this concept's samplex questions",
+"bookTitle": "Katzung's Basic & Clinical Pharmacology",
+"bookEdition": "16e",
+"bookChapter": "Ch. 62 Drugs Used in the Treatment of Gastrointestinal Diseases"
+}
+],
+"Potassium-competitive acid blockers: vonoprazan": [
+{
+"id": "GEN-PHARMA-GI-005",
+"subject": "PHARMA",
+"topic": "GI Drugs & Pharmaconutrition",
+"lectureLabel": "GI Drugs & Pharmaconutrition",
+"questionType": "MCQ",
+"stem": "Vonoprazan differs from PPIs because it:",
+"choices": {
+"A": "Blocks the pump reversibly without acid activation",
+"B": "Is an H2 blocker",
+"C": "Is a prodrug needing acid",
+"D": "Inhibits gastrin"
+},
+"correctAnswer": "A",
+"correctAnswerText": "Blocks the pump reversibly without acid activation",
+"rationale": "It acts quickly regardless of meal timing.",
+"choiceRationales": {
+"A": "Correct. It is a P-CAB.",
+"B": "It is not an H2 blocker.",
+"C": "It does not need acid activation.",
+"D": "It does not inhibit gastrin."
+},
+"questionBankCategory": "GENERATED",
+"origin": "GENERATED",
+"generationSource": "Written by Claude, patterned on this concept's samplex questions",
+"bookTitle": "Katzung's Basic & Clinical Pharmacology",
+"bookEdition": "16e",
+"bookChapter": "Ch. 62 Drugs Used in the Treatment of Gastrointestinal Diseases"
+}
+],
+"Antacids: absorbable vs non-absorbable, interactions": [
+{
+"id": "GEN-PHARMA-GI-006",
+"subject": "PHARMA",
+"topic": "GI Drugs & Pharmaconutrition",
+"lectureLabel": "GI Drugs & Pharmaconutrition",
+"questionType": "MCQ",
+"stem": "Which antacid causes constipation?",
+"choices": {
+"A": "Aluminum hydroxide",
+"B": "Magnesium hydroxide",
+"C": "Sodium bicarbonate",
+"D": "Simethicone"
+},
+"correctAnswer": "A",
+"correctAnswerText": "Aluminum hydroxide",
+"rationale": "Magnesium causes diarrhea, so the two are combined.",
+"choiceRationales": {
+"A": "Correct. Aluminum constipates.",
+"B": "Magnesium causes diarrhea.",
+"C": "Bicarbonate causes belching and alkalosis.",
+"D": "Simethicone is antiflatulent."
+},
+"questionBankCategory": "GENERATED",
+"origin": "GENERATED",
+"generationSource": "Written by Claude, patterned on this concept's samplex questions",
+"bookTitle": "Katzung's Basic & Clinical Pharmacology",
+"bookEdition": "16e",
+"bookChapter": "Ch. 62 Drugs Used in the Treatment of Gastrointestinal Diseases"
+}
+],
+"Mucosal protectants and NSAID ulcers: sucralfate, misoprostol, bismuth": [
+{
+"id": "GEN-PHARMA-GI-007",
+"subject": "PHARMA",
+"topic": "GI Drugs & Pharmaconutrition",
+"lectureLabel": "GI Drugs & Pharmaconutrition",
+"questionType": "MCQ",
+"stem": "Sucralfate protects ulcers by:",
+"choices": {
+"A": "Forming a sticky barrier over the ulcer in acid",
+"B": "Blocking H2 receptors",
+"C": "Inhibiting the proton pump",
+"D": "Killing H. pylori"
+},
+"correctAnswer": "A",
+"correctAnswerText": "Forming a sticky barrier over the ulcer in acid",
+"rationale": "It needs an acid pH, so antacids should not be taken at the same time.",
+"choiceRationales": {
+"A": "Correct. It coats ulcers.",
+"B": "Not an H2 blocker.",
+"C": "Not a PPI.",
+"D": "Not an antibiotic."
+},
+"questionBankCategory": "GENERATED",
+"origin": "GENERATED",
+"generationSource": "Written by Claude, patterned on this concept's samplex questions",
+"bookTitle": "Katzung's Basic & Clinical Pharmacology",
+"bookEdition": "16e",
+"bookChapter": "Ch. 62 Drugs Used in the Treatment of Gastrointestinal Diseases"
+}
+],
+"H. pylori eradication": [
+{
+"id": "GEN-PHARMA-GI-008",
+"subject": "PHARMA",
+"topic": "GI Drugs & Pharmaconutrition",
+"lectureLabel": "GI Drugs & Pharmaconutrition",
+"questionType": "MCQ",
+"stem": "A standard H. pylori regimen combines a PPI with:",
+"choices": {
+"A": "Two antibiotics such as clarithromycin and amoxicillin",
+"B": "Sucralfate alone",
+"C": "An H2 blocker alone",
+"D": "Misoprostol"
+},
+"correctAnswer": "A",
+"correctAnswerText": "Two antibiotics such as clarithromycin and amoxicillin",
+"rationale": "Bismuth quadruple therapy is used where clarithromycin resistance is high.",
+"choiceRationales": {
+"A": "Correct. Triple therapy.",
+"B": "Not enough.",
+"C": "Not enough.",
+"D": "Not used."
+},
+"questionBankCategory": "GENERATED",
+"origin": "GENERATED",
+"generationSource": "Written by Claude, patterned on this concept's samplex questions",
+"bookTitle": "Katzung's Basic & Clinical Pharmacology",
+"bookEdition": "16e",
+"bookChapter": "Ch. 62 Drugs Used in the Treatment of Gastrointestinal Diseases"
+}
+],
+"Antiemetics: 5-HT3, D2, H1, antimuscarinic, cannabinoid": [
+{
+"id": "GEN-PHARMA-GI-009",
+"subject": "PHARMA",
+"topic": "GI Drugs & Pharmaconutrition",
+"lectureLabel": "GI Drugs & Pharmaconutrition",
+"questionType": "MCQ",
+"stem": "Which antiemetic is preferred for motion sickness?",
+"choices": {
+"A": "Scopolamine or meclizine",
+"B": "Ondansetron",
+"C": "Metoclopramide",
+"D": "Dexamethasone"
+},
+"correctAnswer": "A",
+"correctAnswerText": "Scopolamine or meclizine",
+"rationale": "Motion sickness is mediated by vestibular muscarinic and H1 pathways.",
+"choiceRationales": {
+"A": "Correct. They act on vestibular pathways.",
+"B": "Ondansetron works poorly here.",
+"C": "Not preferred.",
+"D": "Not preferred."
+},
+"questionBankCategory": "GENERATED",
+"origin": "GENERATED",
+"generationSource": "Written by Claude, patterned on this concept's samplex questions",
+"bookTitle": "Katzung's Basic & Clinical Pharmacology",
+"bookEdition": "16e",
+"bookChapter": "Ch. 62 Drugs Used in the Treatment of Gastrointestinal Diseases"
+}
+],
+"Prokinetics: metoclopramide, domperidone, erythromycin, neostigmine, 5-HT4": [
+{
+"id": "GEN-PHARMA-GI-010",
+"subject": "PHARMA",
+"topic": "GI Drugs & Pharmaconutrition",
+"lectureLabel": "GI Drugs & Pharmaconutrition",
+"questionType": "MCQ",
+"stem": "Neostigmine is used for acute colonic pseudo-obstruction because it:",
+"choices": {
+"A": "Increases acetylcholine and colonic contraction",
+"B": "Blocks dopamine",
+"C": "Stimulates motilin receptors",
+"D": "Blocks 5-HT3"
+},
+"correctAnswer": "A",
+"correctAnswerText": "Increases acetylcholine and colonic contraction",
+"rationale": "Atropine should be available for bradycardia.",
+"choiceRationales": {
+"A": "Correct. It raises ACh.",
+"B": "Not its action.",
+"C": "That is erythromycin.",
+"D": "That is ondansetron."
+},
+"questionBankCategory": "GENERATED",
+"origin": "GENERATED",
+"generationSource": "Written by Claude, patterned on this concept's samplex questions",
+"bookTitle": "Katzung's Basic & Clinical Pharmacology",
+"bookEdition": "16e",
+"bookChapter": "Ch. 62 Drugs Used in the Treatment of Gastrointestinal Diseases"
+}
+],
+"Laxatives: classes, mechanisms, onset and adverse effects": [
+{
+"id": "GEN-PHARMA-GI-011",
+"subject": "PHARMA",
+"topic": "GI Drugs & Pharmaconutrition",
+"lectureLabel": "GI Drugs & Pharmaconutrition",
+"questionType": "MCQ",
+"stem": "Lactulose is used in hepatic encephalopathy because it:",
+"choices": {
+"A": "Traps ammonia as ammonium in the acidified colon",
+"B": "Kills ammonia-producing bacteria",
+"C": "Blocks ammonia synthesis in the liver",
+"D": "Stimulates colonic secretion only"
+},
+"correctAnswer": "A",
+"correctAnswerText": "Traps ammonia as ammonium in the acidified colon",
+"rationale": "Colonic bacteria ferment it to acids that convert NH3 to NH4+.",
+"choiceRationales": {
+"A": "Correct. It traps ammonium.",
+"B": "Rifaximin reduces bacteria.",
+"C": "Not its action.",
+"D": "Its key effect is ammonia trapping."
+},
+"questionBankCategory": "GENERATED",
+"origin": "GENERATED",
+"generationSource": "Written by Claude, patterned on this concept's samplex questions",
+"bookTitle": "Katzung's Basic & Clinical Pharmacology",
+"bookEdition": "16e",
+"bookChapter": "Ch. 62 Drugs Used in the Treatment of Gastrointestinal Diseases"
+},
+{
+"id": "GEN-PHARMA-GI-012",
+"subject": "PHARMA",
+"topic": "GI Drugs & Pharmaconutrition",
+"lectureLabel": "GI Drugs & Pharmaconutrition",
+"questionType": "MCQ",
+"stem": "Which laxative acts by stimulating the colon's myenteric plexus?",
+"choices": {
+"A": "Bisacodyl",
+"B": "Psyllium",
+"C": "Lactulose",
+"D": "Docusate"
+},
+"correctAnswer": "A",
+"correctAnswerText": "Bisacodyl",
+"rationale": "Senna and bisacodyl are stimulant laxatives acting in 6–12 hours.",
+"choiceRationales": {
+"A": "Correct. Bisacodyl is a stimulant.",
+"B": "Psyllium is bulk-forming.",
+"C": "Lactulose is osmotic.",
+"D": "Docusate is a stool softener."
+},
+"questionBankCategory": "GENERATED",
+"origin": "GENERATED",
+"generationSource": "Written by Claude, patterned on this concept's samplex questions",
+"bookTitle": "Katzung's Basic & Clinical Pharmacology",
+"bookEdition": "16e",
+"bookChapter": "Ch. 62 Drugs Used in the Treatment of Gastrointestinal Diseases"
+}
+],
+"Antidiarrheals: loperamide, diphenoxylate, octreotide": [
+{
+"id": "GEN-PHARMA-GI-013",
+"subject": "PHARMA",
+"topic": "GI Drugs & Pharmaconutrition",
+"lectureLabel": "GI Drugs & Pharmaconutrition",
+"questionType": "MCQ",
+"stem": "Loperamide controls diarrhea without central opioid effects because it:",
+"choices": {
+"A": "Is a P-glycoprotein substrate that does not enter the brain",
+"B": "Is not an opioid",
+"C": "Blocks 5-HT3",
+"D": "Is a somatostatin analog"
+},
+"correctAnswer": "A",
+"correctAnswerText": "Is a P-glycoprotein substrate that does not enter the brain",
+"rationale": "It acts on gut mu receptors.",
+"choiceRationales": {
+"A": "Correct. P-gp keeps it out of the brain.",
+"B": "It is an opioid agonist.",
+"C": "Not its action.",
+"D": "That is octreotide."
+},
+"questionBankCategory": "GENERATED",
+"origin": "GENERATED",
+"generationSource": "Written by Claude, patterned on this concept's samplex questions",
+"bookTitle": "Katzung's Basic & Clinical Pharmacology",
+"bookEdition": "16e",
+"bookChapter": "Ch. 62 Drugs Used in the Treatment of Gastrointestinal Diseases"
+}
+],
+"IBS and ulcerative colitis": [
+{
+"id": "GEN-PHARMA-GI-014",
+"subject": "PHARMA",
+"topic": "GI Drugs & Pharmaconutrition",
+"lectureLabel": "GI Drugs & Pharmaconutrition",
+"questionType": "MCQ",
+"stem": "Mesalamine (5-ASA) is used in ulcerative colitis because it:",
+"choices": {
+"A": "Acts topically on the colonic mucosa to reduce inflammation",
+"B": "Kills bacteria",
+"C": "Blocks TNF",
+"D": "Is an opioid"
+},
+"correctAnswer": "A",
+"correctAnswerText": "Acts topically on the colonic mucosa to reduce inflammation",
+"rationale": "Formulations release it in the colon.",
+"choiceRationales": {
+"A": "Correct. It acts locally.",
+"B": "It is not an antibiotic.",
+"C": "Infliximab blocks TNF.",
+"D": "It is not an opioid."
+},
+"questionBankCategory": "GENERATED",
+"origin": "GENERATED",
+"generationSource": "Written by Claude, patterned on this concept's samplex questions",
+"bookTitle": "Katzung's Basic & Clinical Pharmacology",
+"bookEdition": "16e",
+"bookChapter": "Ch. 62 Drugs Used in the Treatment of Gastrointestinal Diseases"
+}
+],
+"Gallstone dissolution and variceal bleeding": [
+{
+"id": "GEN-PHARMA-GI-015",
+"subject": "PHARMA",
+"topic": "GI Drugs & Pharmaconutrition",
+"lectureLabel": "GI Drugs & Pharmaconutrition",
+"questionType": "MCQ",
+"stem": "Which drug lowers portal pressure in acute variceal bleeding?",
+"choices": {
+"A": "Octreotide",
+"B": "Ursodiol",
+"C": "Omeprazole",
+"D": "Lactulose"
+},
+"correctAnswer": "A",
+"correctAnswerText": "Octreotide",
+"rationale": "Octreotide reduces splanchnic blood flow; non-selective beta blockers prevent rebleeding.",
+"choiceRationales": {
+"A": "Correct. Octreotide lowers portal pressure.",
+"B": "Ursodiol dissolves gallstones.",
+"C": "PPIs do not lower portal pressure.",
+"D": "Lactulose treats encephalopathy."
+},
+"questionBankCategory": "GENERATED",
+"origin": "GENERATED",
+"generationSource": "Written by Claude, patterned on this concept's samplex questions",
+"bookTitle": "Katzung's Basic & Clinical Pharmacology",
+"bookEdition": "16e",
+"bookChapter": "Ch. 62 Drugs Used in the Treatment of Gastrointestinal Diseases"
+}
+]
+},
+"Thyroid Hormones, Anti-Thyroid & Anti-Osteoporosis Agents": {
+"T4 vs T3: half-life, potency, binding": [
+{
+"id": "GEN-PHARMA-THY-001",
+"subject": "PHARMA",
+"topic": "Thyroid Hormones, Anti-Thyroid & Anti-Osteoporosis Agents",
+"lectureLabel": "Thyroid Hormones, Anti-Thyroid & Anti-Osteoporosis Agents",
+"questionType": "MCQ",
+"stem": "QUANTITATIVE COMPARISON: Half-life: (1) T4 (2) T3",
+"choices": {
+"A": "1 > 2",
+"B": "1 < 2",
+"C": "1 = 2"
+},
+"correctAnswer": "A",
+"correctAnswerText": "1 > 2",
+"rationale": "T4 has a half-life of about 7 days; T3 about 1 day.",
+"choiceRationales": {
+"A": "Correct. T4 lasts longer.",
+"B": "T3 is shorter-lived.",
+"C": "They differ."
+},
+"questionBankCategory": "GENERATED",
+"origin": "GENERATED",
+"generationSource": "Written by Claude, patterned on this concept's samplex questions",
+"bookTitle": "Katzung's Basic & Clinical Pharmacology",
+"bookEdition": "16e",
+"bookChapter": "Ch. 38 Thyroid & Antithyroid Drugs"
+}
+],
+"Levothyroxine replacement: dosing, absorption, interactions, overdose": [
+{
+"id": "GEN-PHARMA-THY-002",
+"subject": "PHARMA",
+"topic": "Thyroid Hormones, Anti-Thyroid & Anti-Osteoporosis Agents",
+"lectureLabel": "Thyroid Hormones, Anti-Thyroid & Anti-Osteoporosis Agents",
+"questionType": "MCQ",
+"stem": "Levothyroxine should be taken:",
+"choices": {
+"A": "On an empty stomach, apart from calcium and iron",
+"B": "With calcium supplements",
+"C": "With iron tablets",
+"D": "With antacids"
+},
+"correctAnswer": "A",
+"correctAnswerText": "On an empty stomach, apart from calcium and iron",
+"rationale": "Calcium, iron and antacids bind it and reduce absorption.",
+"choiceRationales": {
+"A": "Correct. Empty stomach, separated from binders.",
+"B": "Calcium reduces absorption.",
+"C": "Iron reduces absorption.",
+"D": "Antacids reduce absorption."
+},
+"questionBankCategory": "GENERATED",
+"origin": "GENERATED",
+"generationSource": "Written by Claude, patterned on this concept's samplex questions",
+"bookTitle": "Katzung's Basic & Clinical Pharmacology",
+"bookEdition": "16e",
+"bookChapter": "Ch. 38 Thyroid & Antithyroid Drugs"
+},
+{
+"id": "GEN-PHARMA-THY-003",
+"subject": "PHARMA",
+"topic": "Thyroid Hormones, Anti-Thyroid & Anti-Osteoporosis Agents",
+"lectureLabel": "Thyroid Hormones, Anti-Thyroid & Anti-Osteoporosis Agents",
+"questionType": "MCQ",
+"stem": "In elderly patients with heart disease, levothyroxine should be started:",
+"choices": {
+"A": "At a low dose and increased slowly",
+"B": "At full replacement dose",
+"C": "With T3",
+"D": "Only IV"
+},
+"correctAnswer": "A",
+"correctAnswerText": "At a low dose and increased slowly",
+"rationale": "Rapid replacement can trigger angina or arrhythmia.",
+"choiceRationales": {
+"A": "Correct. Start low, go slow.",
+"B": "Full dose risks ischemia.",
+"C": "T3 is not needed.",
+"D": "Oral therapy is used."
+},
+"questionBankCategory": "GENERATED",
+"origin": "GENERATED",
+"generationSource": "Written by Claude, patterned on this concept's samplex questions",
+"bookTitle": "Katzung's Basic & Clinical Pharmacology",
+"bookEdition": "16e",
+"bookChapter": "Ch. 38 Thyroid & Antithyroid Drugs"
+}
+],
+"TBG binding and drugs that alter thyroid tests": [
+{
+"id": "GEN-PHARMA-THY-004",
+"subject": "PHARMA",
+"topic": "Thyroid Hormones, Anti-Thyroid & Anti-Osteoporosis Agents",
+"lectureLabel": "Thyroid Hormones, Anti-Thyroid & Anti-Osteoporosis Agents",
+"questionType": "MCQ",
+"stem": "Estrogen therapy raises total T4 because it:",
+"choices": {
+"A": "Increases thyroxine-binding globulin",
+"B": "Stimulates the thyroid",
+"C": "Blocks T4 metabolism",
+"D": "Lowers TSH"
+},
+"correctAnswer": "A",
+"correctAnswerText": "Increases thyroxine-binding globulin",
+"rationale": "Free T4 stays normal in a euthyroid patient.",
+"choiceRationales": {
+"A": "Correct. TBG rises.",
+"B": "Not direct stimulation.",
+"C": "Not the mechanism.",
+"D": "TSH is normal."
+},
+"questionBankCategory": "GENERATED",
+"origin": "GENERATED",
+"generationSource": "Written by Claude, patterned on this concept's samplex questions",
+"bookTitle": "Katzung's Basic & Clinical Pharmacology",
+"bookEdition": "16e",
+"bookChapter": "Ch. 38 Thyroid & Antithyroid Drugs"
+}
+],
+"Thioamides: mechanism and delayed onset": [
+{
+"id": "GEN-PHARMA-THY-005",
+"subject": "PHARMA",
+"topic": "Thyroid Hormones, Anti-Thyroid & Anti-Osteoporosis Agents",
+"lectureLabel": "Thyroid Hormones, Anti-Thyroid & Anti-Osteoporosis Agents",
+"questionType": "MCQ",
+"stem": "Thioamides take weeks to control hyperthyroidism because:",
+"choices": {
+"A": "They block new hormone synthesis but not release of stored hormone",
+"B": "They are slowly absorbed",
+"C": "They act only on TSH",
+"D": "They need conversion"
+},
+"correctAnswer": "A",
+"correctAnswerText": "They block new hormone synthesis but not release of stored hormone",
+"rationale": "Stored thyroglobulin keeps releasing hormone for weeks.",
+"choiceRationales": {
+"A": "Correct. Stored hormone must be used up.",
+"B": "They are well absorbed.",
+"C": "They do not act on TSH.",
+"D": "Not the reason."
+},
+"questionBankCategory": "GENERATED",
+"origin": "GENERATED",
+"generationSource": "Written by Claude, patterned on this concept's samplex questions",
+"bookTitle": "Katzung's Basic & Clinical Pharmacology",
+"bookEdition": "16e",
+"bookChapter": "Ch. 38 Thyroid & Antithyroid Drugs"
+}
+],
+"PTU vs methimazole: potency, kinetics, pregnancy, hepatotoxicity": [
+{
+"id": "GEN-PHARMA-THY-006",
+"subject": "PHARMA",
+"topic": "Thyroid Hormones, Anti-Thyroid & Anti-Osteoporosis Agents",
+"lectureLabel": "Thyroid Hormones, Anti-Thyroid & Anti-Osteoporosis Agents",
+"questionType": "MCQ",
+"stem": "PTU is preferred in the first trimester of pregnancy because:",
+"choices": {
+"A": "Methimazole is linked to aplasia cutis and embryopathy",
+"B": "PTU is more potent",
+"C": "PTU has no side effects",
+"D": "Methimazole is inactive in pregnancy"
+},
+"correctAnswer": "A",
+"correctAnswerText": "Methimazole is linked to aplasia cutis and embryopathy",
+"rationale": "Methimazole is then used in the second and third trimesters because PTU is hepatotoxic.",
+"choiceRationales": {
+"A": "Correct. Methimazole embryopathy is the concern.",
+"B": "Methimazole is more potent.",
+"C": "PTU causes hepatotoxicity.",
+"D": "Methimazole is active."
+},
+"questionBankCategory": "GENERATED",
+"origin": "GENERATED",
+"generationSource": "Written by Claude, patterned on this concept's samplex questions",
+"bookTitle": "Katzung's Basic & Clinical Pharmacology",
+"bookEdition": "16e",
+"bookChapter": "Ch. 38 Thyroid & Antithyroid Drugs"
+},
+{
+"id": "GEN-PHARMA-THY-007",
+"subject": "PHARMA",
+"topic": "Thyroid Hormones, Anti-Thyroid & Anti-Osteoporosis Agents",
+"lectureLabel": "Thyroid Hormones, Anti-Thyroid & Anti-Osteoporosis Agents",
+"questionType": "MCQ",
+"stem": "QUANTITATIVE COMPARISON: Inhibition of peripheral T4-to-T3 conversion: (1) PTU (2) methimazole",
+"choices": {
+"A": "1 > 2",
+"B": "1 < 2",
+"C": "1 = 2"
+},
+"correctAnswer": "A",
+"correctAnswerText": "1 > 2",
+"rationale": "PTU also inhibits deiodinase, which helps in thyroid storm.",
+"choiceRationales": {
+"A": "Correct. PTU blocks conversion.",
+"B": "Methimazole does not.",
+"C": "They differ."
+},
+"questionBankCategory": "GENERATED",
+"origin": "GENERATED",
+"generationSource": "Written by Claude, patterned on this concept's samplex questions",
+"bookTitle": "Katzung's Basic & Clinical Pharmacology",
+"bookEdition": "16e",
+"bookChapter": "Ch. 38 Thyroid & Antithyroid Drugs"
+}
+],
+"Thioamide adverse effects: agranulocytosis and rash": [
+{
+"id": "GEN-PHARMA-THY-008",
+"subject": "PHARMA",
+"topic": "Thyroid Hormones, Anti-Thyroid & Anti-Osteoporosis Agents",
+"lectureLabel": "Thyroid Hormones, Anti-Thyroid & Anti-Osteoporosis Agents",
+"questionType": "MCQ",
+"stem": "A patient on methimazole develops fever and sore throat. What should be done first?",
+"choices": {
+"A": "Stop the drug and check a white cell count",
+"B": "Double the dose",
+"C": "Add PTU",
+"D": "Give aspirin and continue"
+},
+"correctAnswer": "A",
+"correctAnswerText": "Stop the drug and check a white cell count",
+"rationale": "These may be signs of agranulocytosis.",
+"choiceRationales": {
+"A": "Correct. Rule out agranulocytosis.",
+"B": "Never increase the dose.",
+"C": "Cross-reactivity is possible.",
+"D": "Do not continue blindly."
+},
+"questionBankCategory": "GENERATED",
+"origin": "GENERATED",
+"generationSource": "Written by Claude, patterned on this concept's samplex questions",
+"bookTitle": "Katzung's Basic & Clinical Pharmacology",
+"bookEdition": "16e",
+"bookChapter": "Ch. 38 Thyroid & Antithyroid Drugs"
+}
+],
+"Iodides: Wolff-Chaikoff, preoperative Lugol's, escape": [
+{
+"id": "GEN-PHARMA-THY-009",
+"subject": "PHARMA",
+"topic": "Thyroid Hormones, Anti-Thyroid & Anti-Osteoporosis Agents",
+"lectureLabel": "Thyroid Hormones, Anti-Thyroid & Anti-Osteoporosis Agents",
+"questionType": "MCQ",
+"stem": "Lugol's iodine before thyroidectomy:",
+"choices": {
+"A": "Reduces gland vascularity and hormone release",
+"B": "Increases hormone synthesis",
+"C": "Has long-lasting effect",
+"D": "Replaces thioamides permanently"
+},
+"correctAnswer": "A",
+"correctAnswerText": "Reduces gland vascularity and hormone release",
+"rationale": "The Wolff–Chaikoff effect inhibits release; escape occurs after about 2 weeks.",
+"choiceRationales": {
+"A": "Correct. It makes surgery easier.",
+"B": "It inhibits synthesis and release.",
+"C": "Its effect is short-lived.",
+"D": "It is not a long-term therapy."
+},
+"questionBankCategory": "GENERATED",
+"origin": "GENERATED",
+"generationSource": "Written by Claude, patterned on this concept's samplex questions",
+"bookTitle": "Katzung's Basic & Clinical Pharmacology",
+"bookEdition": "16e",
+"bookChapter": "Ch. 38 Thyroid & Antithyroid Drugs"
+}
+],
+"Radioactive iodine": [
+{
+"id": "GEN-PHARMA-THY-010",
+"subject": "PHARMA",
+"topic": "Thyroid Hormones, Anti-Thyroid & Anti-Osteoporosis Agents",
+"lectureLabel": "Thyroid Hormones, Anti-Thyroid & Anti-Osteoporosis Agents",
+"questionType": "MCQ",
+"stem": "Radioactive iodine is contraindicated in:",
+"choices": {
+"A": "Pregnancy",
+"B": "Elderly Graves disease",
+"C": "Toxic nodular goiter",
+"D": "Recurrent hyperthyroidism"
+},
+"correctAnswer": "A",
+"correctAnswerText": "Pregnancy",
+"rationale": "It destroys the fetal thyroid.",
+"choiceRationales": {
+"A": "Correct. Pregnancy is a contraindication.",
+"B": "Often used in older patients.",
+"C": "Used for toxic nodules.",
+"D": "Used after relapse."
+},
+"questionBankCategory": "GENERATED",
+"origin": "GENERATED",
+"generationSource": "Written by Claude, patterned on this concept's samplex questions",
+"bookTitle": "Katzung's Basic & Clinical Pharmacology",
+"bookEdition": "16e",
+"bookChapter": "Ch. 38 Thyroid & Antithyroid Drugs"
+}
+],
+"Beta-blockers, steroids, thyroid storm and T4-to-T3 conversion": [
+{
+"id": "GEN-PHARMA-THY-011",
+"subject": "PHARMA",
+"topic": "Thyroid Hormones, Anti-Thyroid & Anti-Osteoporosis Agents",
+"lectureLabel": "Thyroid Hormones, Anti-Thyroid & Anti-Osteoporosis Agents",
+"questionType": "MCQ",
+"stem": "In thyroid storm, propranolol is useful because it:",
+"choices": {
+"A": "Controls adrenergic symptoms and reduces T4-to-T3 conversion",
+"B": "Blocks thyroid hormone synthesis",
+"C": "Destroys the gland",
+"D": "Raises TBG"
+},
+"correctAnswer": "A",
+"correctAnswerText": "Controls adrenergic symptoms and reduces T4-to-T3 conversion",
+"rationale": "PTU, iodide, steroids and supportive care are also given.",
+"choiceRationales": {
+"A": "Correct. It controls symptoms.",
+"B": "Thioamides block synthesis.",
+"C": "RAI destroys the gland.",
+"D": "Not its effect."
+},
+"questionBankCategory": "GENERATED",
+"origin": "GENERATED",
+"generationSource": "Written by Claude, patterned on this concept's samplex questions",
+"bookTitle": "Katzung's Basic & Clinical Pharmacology",
+"bookEdition": "16e",
+"bookChapter": "Ch. 38 Thyroid & Antithyroid Drugs"
+}
+],
+"Other antithyroid agents: lithium, perchlorate, amiodarone": [
+{
+"id": "GEN-PHARMA-THY-012",
+"subject": "PHARMA",
+"topic": "Thyroid Hormones, Anti-Thyroid & Anti-Osteoporosis Agents",
+"lectureLabel": "Thyroid Hormones, Anti-Thyroid & Anti-Osteoporosis Agents",
+"questionType": "MCQ",
+"stem": "Amiodarone can cause:",
+"choices": {
+"A": "Both hypothyroidism and hyperthyroidism",
+"B": "Only goiter",
+"C": "Only thyroid cancer",
+"D": "No thyroid effects"
+},
+"correctAnswer": "A",
+"correctAnswerText": "Both hypothyroidism and hyperthyroidism",
+"rationale": "It contains a large amount of iodine and can damage the gland.",
+"choiceRationales": {
+"A": "Correct. Both can occur.",
+"B": "Goiter is not the only effect.",
+"C": "Not typical.",
+"D": "It often affects the thyroid."
+},
+"questionBankCategory": "GENERATED",
+"origin": "GENERATED",
+"generationSource": "Written by Claude, patterned on this concept's samplex questions",
+"bookTitle": "Katzung's Basic & Clinical Pharmacology",
+"bookEdition": "16e",
+"bookChapter": "Ch. 38 Thyroid & Antithyroid Drugs"
+}
+],
+"Bisphosphonates: mechanism, administration, adverse effects": [
+{
+"id": "GEN-PHARMA-THY-013",
+"subject": "PHARMA",
+"topic": "Thyroid Hormones, Anti-Thyroid & Anti-Osteoporosis Agents",
+"lectureLabel": "Thyroid Hormones, Anti-Thyroid & Anti-Osteoporosis Agents",
+"questionType": "MCQ",
+"stem": "Oral alendronate must be taken:",
+"choices": {
+"A": "With plain water while upright, 30 minutes before food",
+"B": "With milk at bedtime",
+"C": "With calcium",
+"D": "Lying down"
+},
+"correctAnswer": "A",
+"correctAnswerText": "With plain water while upright, 30 minutes before food",
+"rationale": "This improves absorption and prevents esophagitis.",
+"choiceRationales": {
+"A": "Correct. Water, upright, fasting.",
+"B": "Milk blocks absorption.",
+"C": "Calcium blocks absorption.",
+"D": "Lying down risks esophagitis."
+},
+"questionBankCategory": "GENERATED",
+"origin": "GENERATED",
+"generationSource": "Written by Claude, patterned on this concept's samplex questions",
+"bookTitle": "Katzung's Basic & Clinical Pharmacology",
+"bookEdition": "16e",
+"bookChapter": "Ch. 42 Agents That Affect Bone Mineral Homeostasis"
+}
+],
+"Denosumab and RANKL": [
+{
+"id": "GEN-PHARMA-THY-014",
+"subject": "PHARMA",
+"topic": "Thyroid Hormones, Anti-Thyroid & Anti-Osteoporosis Agents",
+"lectureLabel": "Thyroid Hormones, Anti-Thyroid & Anti-Osteoporosis Agents",
+"questionType": "MCQ",
+"stem": "Denosumab prevents bone loss by:",
+"choices": {
+"A": "Binding RANKL and blocking osteoclast formation",
+"B": "Stimulating osteoblasts",
+"C": "Inhibiting farnesyl diphosphate synthase",
+"D": "Blocking estrogen receptors"
+},
+"correctAnswer": "A",
+"correctAnswerText": "Binding RANKL and blocking osteoclast formation",
+"rationale": "Stopping it suddenly can cause rebound vertebral fractures.",
+"choiceRationales": {
+"A": "Correct. It is a RANKL antibody.",
+"B": "Teriparatide stimulates osteoblasts.",
+"C": "Bisphosphonates inhibit FPPS.",
+"D": "Raloxifene modulates estrogen receptors."
+},
+"questionBankCategory": "GENERATED",
+"origin": "GENERATED",
+"generationSource": "Written by Claude, patterned on this concept's samplex questions",
+"bookTitle": "Katzung's Basic & Clinical Pharmacology",
+"bookEdition": "16e",
+"bookChapter": "Ch. 42 Agents That Affect Bone Mineral Homeostasis"
+}
+],
+"Bone-forming agents: teriparatide, abaloparatide, romosozumab": [
+{
+"id": "GEN-PHARMA-THY-015",
+"subject": "PHARMA",
+"topic": "Thyroid Hormones, Anti-Thyroid & Anti-Osteoporosis Agents",
+"lectureLabel": "Thyroid Hormones, Anti-Thyroid & Anti-Osteoporosis Agents",
+"questionType": "MCQ",
+"stem": "Teriparatide builds bone when given:",
+"choices": {
+"A": "Intermittently, once daily",
+"B": "Continuously by infusion",
+"C": "Monthly",
+"D": "Only with denosumab"
+},
+"correctAnswer": "A",
+"correctAnswerText": "Intermittently, once daily",
+"rationale": "Intermittent PTH favours formation; continuous PTH causes resorption.",
+"choiceRationales": {
+"A": "Correct. Intermittent dosing.",
+"B": "Continuous use resorbs bone.",
+"C": "It is daily.",
+"D": "Not required."
+},
+"questionBankCategory": "GENERATED",
+"origin": "GENERATED",
+"generationSource": "Written by Claude, patterned on this concept's samplex questions",
+"bookTitle": "Katzung's Basic & Clinical Pharmacology",
+"bookEdition": "16e",
+"bookChapter": "Ch. 42 Agents That Affect Bone Mineral Homeostasis"
+}
+],
+"Raloxifene, estrogen and SERMs": [
+{
+"id": "GEN-PHARMA-THY-016",
+"subject": "PHARMA",
+"topic": "Thyroid Hormones, Anti-Thyroid & Anti-Osteoporosis Agents",
+"lectureLabel": "Thyroid Hormones, Anti-Thyroid & Anti-Osteoporosis Agents",
+"questionType": "MCQ",
+"stem": "Raloxifene reduces vertebral fractures and also:",
+"choices": {
+"A": "Lowers breast cancer risk but raises clot risk",
+"B": "Raises endometrial cancer risk",
+"C": "Relieves hot flushes",
+"D": "Increases breast cancer risk"
+},
+"correctAnswer": "A",
+"correctAnswerText": "Lowers breast cancer risk but raises clot risk",
+"rationale": "It acts as an estrogen agonist in bone and an antagonist in breast and uterus.",
+"choiceRationales": {
+"A": "Correct. Breast protection with VTE risk.",
+"B": "It does not stimulate the endometrium.",
+"C": "It can worsen hot flushes.",
+"D": "It lowers breast cancer risk."
+},
+"questionBankCategory": "GENERATED",
+"origin": "GENERATED",
+"generationSource": "Written by Claude, patterned on this concept's samplex questions",
+"bookTitle": "Katzung's Basic & Clinical Pharmacology",
+"bookEdition": "16e",
+"bookChapter": "Ch. 42 Agents That Affect Bone Mineral Homeostasis"
+}
+],
+"Calcitonin, PTH, vitamin D, calcium and FGF23": [
+{
+"id": "GEN-PHARMA-THY-017",
+"subject": "PHARMA",
+"topic": "Thyroid Hormones, Anti-Thyroid & Anti-Osteoporosis Agents",
+"lectureLabel": "Thyroid Hormones, Anti-Thyroid & Anti-Osteoporosis Agents",
+"questionType": "MCQ",
+"stem": "Which vitamin D form is used in chronic kidney disease?",
+"choices": {
+"A": "Calcitriol",
+"B": "Cholecalciferol only",
+"C": "Ergocalciferol only",
+"D": "25-hydroxyvitamin D only"
+},
+"correctAnswer": "A",
+"correctAnswerText": "Calcitriol",
+"rationale": "Failing kidneys cannot perform 1-alpha hydroxylation.",
+"choiceRationales": {
+"A": "Correct. Calcitriol is already active.",
+"B": "Needs renal activation.",
+"C": "Needs renal activation.",
+"D": "Needs renal activation."
+},
+"questionBankCategory": "GENERATED",
+"origin": "GENERATED",
+"generationSource": "Written by Claude, patterned on this concept's samplex questions",
+"bookTitle": "Katzung's Basic & Clinical Pharmacology",
+"bookEdition": "16e",
+"bookChapter": "Ch. 42 Agents That Affect Bone Mineral Homeostasis"
+}
+],
+"Choosing an osteoporosis drug": [
+{
+"id": "GEN-PHARMA-THY-018",
+"subject": "PHARMA",
+"topic": "Thyroid Hormones, Anti-Thyroid & Anti-Osteoporosis Agents",
+"lectureLabel": "Thyroid Hormones, Anti-Thyroid & Anti-Osteoporosis Agents",
+"questionType": "MCQ",
+"stem": "For a patient with very high fracture risk and multiple vertebral fractures, which is often started first?",
+"choices": {
+"A": "An anabolic agent such as teriparatide or romosozumab",
+"B": "Calcitonin",
+"C": "Vitamin D alone",
+"D": "Raloxifene alone"
+},
+"correctAnswer": "A",
+"correctAnswerText": "An anabolic agent such as teriparatide or romosozumab",
+"rationale": "Anabolic therapy followed by an antiresorptive gives the largest gains.",
+"choiceRationales": {
+"A": "Correct. Anabolics first in very high risk.",
+"B": "Calcitonin is weak.",
+"C": "Not enough alone.",
+"D": "Not enough alone."
+},
+"questionBankCategory": "GENERATED",
+"origin": "GENERATED",
+"generationSource": "Written by Claude, patterned on this concept's samplex questions",
+"bookTitle": "Katzung's Basic & Clinical Pharmacology",
+"bookEdition": "16e",
+"bookChapter": "Ch. 42 Agents That Affect Bone Mineral Homeostasis"
+}
+]
+},
+"Pancreatic Hormones and Anti-Diabetic Drugs": {
+"Insulin physiology: secretion, GLUT transporters and metabolic actions": [
+{
+"id": "GEN-PHARMA-DM-001",
+"subject": "PHARMA",
+"topic": "Pancreatic Hormones and Anti-Diabetic Drugs",
+"lectureLabel": "Pancreatic Hormones and Anti-Diabetic Drugs",
+"questionType": "MCQ",
+"stem": "Glucose enters the pancreatic beta cell mainly through:",
+"choices": {
+"A": "GLUT2",
+"B": "GLUT4",
+"C": "SGLT2",
+"D": "GLUT1 only"
+},
+"correctAnswer": "A",
+"correctAnswerText": "GLUT2",
+"rationale": "GLUT2 lets the beta cell sense blood glucose.",
+"choiceRationales": {
+"A": "Correct. GLUT2 is the beta-cell sensor.",
+"B": "GLUT4 is insulin-responsive in muscle and fat.",
+"C": "SGLT2 is in the kidney.",
+"D": "Not the main beta-cell transporter."
+},
+"questionBankCategory": "GENERATED",
+"origin": "GENERATED",
+"generationSource": "Written by Claude, patterned on this concept's samplex questions",
+"bookTitle": "Katzung's Basic & Clinical Pharmacology",
+"bookEdition": "16e",
+"bookChapter": "Ch. 41 Pancreatic Hormones & Antidiabetic Drugs"
+},
+{
+"id": "GEN-PHARMA-DM-002",
+"subject": "PHARMA",
+"topic": "Pancreatic Hormones and Anti-Diabetic Drugs",
+"lectureLabel": "Pancreatic Hormones and Anti-Diabetic Drugs",
+"questionType": "MCQ",
+"stem": "Insulin increases glucose uptake in skeletal muscle by:",
+"choices": {
+"A": "Moving GLUT4 to the cell membrane",
+"B": "Opening GLUT2",
+"C": "Inhibiting SGLT1",
+"D": "Blocking glucagon receptors"
+},
+"correctAnswer": "A",
+"correctAnswerText": "Moving GLUT4 to the cell membrane",
+"rationale": "GLUT4 translocation is the main insulin-dependent uptake mechanism.",
+"choiceRationales": {
+"A": "Correct. GLUT4 translocation.",
+"B": "GLUT2 is not insulin-dependent.",
+"C": "Not insulin's action.",
+"D": "Not the mechanism."
+},
+"questionBankCategory": "GENERATED",
+"origin": "GENERATED",
+"generationSource": "Written by Claude, patterned on this concept's samplex questions",
+"bookTitle": "Katzung's Basic & Clinical Pharmacology",
+"bookEdition": "16e",
+"bookChapter": "Ch. 41 Pancreatic Hormones & Antidiabetic Drugs"
+}
+],
+"Hypoglycemia: recognising it and rescue with glucose or glucagon": [
+{
+"id": "GEN-PHARMA-DM-003",
+"subject": "PHARMA",
+"topic": "Pancreatic Hormones and Anti-Diabetic Drugs",
+"lectureLabel": "Pancreatic Hormones and Anti-Diabetic Drugs",
+"questionType": "MCQ",
+"stem": "An unconscious diabetic with hypoglycemia at home, with no IV access, should receive:",
+"choices": {
+"A": "Glucagon IM or intranasal",
+"B": "Oral glucose",
+"C": "Insulin",
+"D": "Metformin"
+},
+"correctAnswer": "A",
+"correctAnswerText": "Glucagon IM or intranasal",
+"rationale": "Glucagon raises glucose by glycogenolysis; nothing is given by mouth to an unconscious patient.",
+"choiceRationales": {
+"A": "Correct. Glucagon is used.",
+"B": "Unsafe in an unconscious patient.",
+"C": "Worsens hypoglycemia.",
+"D": "Does not raise glucose."
+},
+"questionBankCategory": "GENERATED",
+"origin": "GENERATED",
+"generationSource": "Written by Claude, patterned on this concept's samplex questions",
+"bookTitle": "Katzung's Basic & Clinical Pharmacology",
+"bookEdition": "16e",
+"bookChapter": "Ch. 41 Pancreatic Hormones & Antidiabetic Drugs"
+}
+],
+"Rapid- vs short-acting insulin: structure, onset and meal timing": [
+{
+"id": "GEN-PHARMA-DM-004",
+"subject": "PHARMA",
+"topic": "Pancreatic Hormones and Anti-Diabetic Drugs",
+"lectureLabel": "Pancreatic Hormones and Anti-Diabetic Drugs",
+"questionType": "MCQ",
+"stem": "Insulin lispro acts faster than regular insulin because:",
+"choices": {
+"A": "Swapping B28 and B29 reduces hexamer formation",
+"B": "It is more concentrated",
+"C": "It binds albumin",
+"D": "It is given IV"
+},
+"correctAnswer": "A",
+"correctAnswerText": "Swapping B28 and B29 reduces hexamer formation",
+"rationale": "Monomers are absorbed quickly, so it is injected just before meals.",
+"choiceRationales": {
+"A": "Correct. Less hexamer formation.",
+"B": "Not the reason.",
+"C": "That is detemir.",
+"D": "It is given subcutaneously."
+},
+"questionBankCategory": "GENERATED",
+"origin": "GENERATED",
+"generationSource": "Written by Claude, patterned on this concept's samplex questions",
+"bookTitle": "Katzung's Basic & Clinical Pharmacology",
+"bookEdition": "16e",
+"bookChapter": "Ch. 41 Pancreatic Hormones & Antidiabetic Drugs"
+}
+],
+"Insulin absorption and clearance: injection site, exercise, kidney": [
+{
+"id": "GEN-PHARMA-DM-005",
+"subject": "PHARMA",
+"topic": "Pancreatic Hormones and Anti-Diabetic Drugs",
+"lectureLabel": "Pancreatic Hormones and Anti-Diabetic Drugs",
+"questionType": "MCQ",
+"stem": "Which factor speeds insulin absorption from the injection site?",
+"choices": {
+"A": "Exercising the injected limb or local heat",
+"B": "Cold skin",
+"C": "Lipohypertrophy",
+"D": "Injecting into the thigh at rest"
+},
+"correctAnswer": "A",
+"correctAnswerText": "Exercising the injected limb or local heat",
+"rationale": "More blood flow speeds absorption.",
+"choiceRationales": {
+"A": "Correct. Blood flow increases absorption.",
+"B": "Cold slows it.",
+"C": "Lipohypertrophy slows it.",
+"D": "The thigh is slower than the abdomen."
+},
+"questionBankCategory": "GENERATED",
+"origin": "GENERATED",
+"generationSource": "Written by Claude, patterned on this concept's samplex questions",
+"bookTitle": "Katzung's Basic & Clinical Pharmacology",
+"bookEdition": "16e",
+"bookChapter": "Ch. 41 Pancreatic Hormones & Antidiabetic Drugs"
+}
+],
+"Basal insulins: glargine, detemir, degludec vs NPH": [
+{
+"id": "GEN-PHARMA-DM-006",
+"subject": "PHARMA",
+"topic": "Pancreatic Hormones and Anti-Diabetic Drugs",
+"lectureLabel": "Pancreatic Hormones and Anti-Diabetic Drugs",
+"questionType": "MCQ",
+"stem": "Insulin glargine gives a peakless profile because it:",
+"choices": {
+"A": "Precipitates at neutral pH in tissue and dissolves slowly",
+"B": "Binds albumin",
+"C": "Is a monomer",
+"D": "Contains protamine"
+},
+"correctAnswer": "A",
+"correctAnswerText": "Precipitates at neutral pH in tissue and dissolves slowly",
+"rationale": "Its acidic solution forms microprecipitates under the skin; it should not be mixed with other insulins.",
+"choiceRationales": {
+"A": "Correct. Microprecipitation gives slow release.",
+"B": "That is detemir.",
+"C": "That describes rapid analogs.",
+"D": "That is NPH."
+},
+"questionBankCategory": "GENERATED",
+"origin": "GENERATED",
+"generationSource": "Written by Claude, patterned on this concept's samplex questions",
+"bookTitle": "Katzung's Basic & Clinical Pharmacology",
+"bookEdition": "16e",
+"bookChapter": "Ch. 41 Pancreatic Hormones & Antidiabetic Drugs"
+},
+{
+"id": "GEN-PHARMA-DM-007",
+"subject": "PHARMA",
+"topic": "Pancreatic Hormones and Anti-Diabetic Drugs",
+"lectureLabel": "Pancreatic Hormones and Anti-Diabetic Drugs",
+"questionType": "MCQ",
+"stem": "QUANTITATIVE COMPARISON: Risk of nocturnal hypoglycemia: (1) NPH (2) insulin glargine",
+"choices": {
+"A": "1 > 2",
+"B": "1 < 2",
+"C": "1 = 2"
+},
+"correctAnswer": "A",
+"correctAnswerText": "1 > 2",
+"rationale": "NPH peaks at 4–10 hours, which can fall during the night.",
+"choiceRationales": {
+"A": "Correct. NPH carries more risk.",
+"B": "Glargine is peakless.",
+"C": "They differ."
+},
+"questionBankCategory": "GENERATED",
+"origin": "GENERATED",
+"generationSource": "Written by Claude, patterned on this concept's samplex questions",
+"bookTitle": "Katzung's Basic & Clinical Pharmacology",
+"bookEdition": "16e",
+"bookChapter": "Ch. 41 Pancreatic Hormones & Antidiabetic Drugs"
+}
+],
+"Insulin regimens: when to start, adding mealtime doses, premixes, fixing fasting or night lows": [
+{
+"id": "GEN-PHARMA-DM-008",
+"subject": "PHARMA",
+"topic": "Pancreatic Hormones and Anti-Diabetic Drugs",
+"lectureLabel": "Pancreatic Hormones and Anti-Diabetic Drugs",
+"questionType": "MCQ",
+"stem": "A patient on glargine has good fasting glucose but high readings after lunch and dinner. What should be added?",
+"choices": {
+"A": "Rapid-acting insulin before those meals",
+"B": "More glargine",
+"C": "NPH at bedtime",
+"D": "A sulfonylurea at bedtime"
+},
+"correctAnswer": "A",
+"correctAnswerText": "Rapid-acting insulin before those meals",
+"rationale": "Basal insulin controls fasting glucose; prandial insulin covers meals.",
+"choiceRationales": {
+"A": "Correct. Add mealtime insulin.",
+"B": "More basal causes night lows.",
+"C": "NPH does not cover meals.",
+"D": "Not the best fix."
+},
+"questionBankCategory": "GENERATED",
+"origin": "GENERATED",
+"generationSource": "Written by Claude, patterned on this concept's samplex questions",
+"bookTitle": "Katzung's Basic & Clinical Pharmacology",
+"bookEdition": "16e",
+"bookChapter": "Ch. 41 Pancreatic Hormones & Antidiabetic Drugs"
+}
+],
+"IV regular insulin: DKA, surgery and acute care": [
+{
+"id": "GEN-PHARMA-DM-009",
+"subject": "PHARMA",
+"topic": "Pancreatic Hormones and Anti-Diabetic Drugs",
+"lectureLabel": "Pancreatic Hormones and Anti-Diabetic Drugs",
+"questionType": "MCQ",
+"stem": "Which insulin is given by IV infusion in diabetic ketoacidosis?",
+"choices": {
+"A": "Regular insulin",
+"B": "Glargine",
+"C": "Detemir",
+"D": "NPH"
+},
+"correctAnswer": "A",
+"correctAnswerText": "Regular insulin",
+"rationale": "Regular insulin is the only form routinely given IV; potassium must be monitored.",
+"choiceRationales": {
+"A": "Correct. Regular insulin is used IV.",
+"B": "Not given IV.",
+"C": "Not given IV.",
+"D": "Not given IV."
+},
+"questionBankCategory": "GENERATED",
+"origin": "GENERATED",
+"generationSource": "Written by Claude, patterned on this concept's samplex questions",
+"bookTitle": "Katzung's Basic & Clinical Pharmacology",
+"bookEdition": "16e",
+"bookChapter": "Ch. 41 Pancreatic Hormones & Antidiabetic Drugs"
+}
+],
+"Insulin adverse effects: hypoglycemia, weight gain, lipodystrophy, allergy": [
+{
+"id": "GEN-PHARMA-DM-010",
+"subject": "PHARMA",
+"topic": "Pancreatic Hormones and Anti-Diabetic Drugs",
+"lectureLabel": "Pancreatic Hormones and Anti-Diabetic Drugs",
+"questionType": "MCQ",
+"stem": "Repeated injections at the same site can cause:",
+"choices": {
+"A": "Lipohypertrophy with erratic absorption",
+"B": "Lipoatrophy only from human insulin",
+"C": "Hyperkalemia",
+"D": "Weight loss"
+},
+"correctAnswer": "A",
+"correctAnswerText": "Lipohypertrophy with erratic absorption",
+"rationale": "Rotating sites prevents it.",
+"choiceRationales": {
+"A": "Correct. Lipohypertrophy is common.",
+"B": "Lipoatrophy was linked to older insulins.",
+"C": "Insulin lowers potassium.",
+"D": "Insulin causes weight gain."
+},
+"questionBankCategory": "GENERATED",
+"origin": "GENERATED",
+"generationSource": "Written by Claude, patterned on this concept's samplex questions",
+"bookTitle": "Katzung's Basic & Clinical Pharmacology",
+"bookEdition": "16e",
+"bookChapter": "Ch. 41 Pancreatic Hormones & Antidiabetic Drugs"
+}
+],
+"Sulfonylureas: KATP mechanism, generations and kinetics": [
+{
+"id": "GEN-PHARMA-DM-011",
+"subject": "PHARMA",
+"topic": "Pancreatic Hormones and Anti-Diabetic Drugs",
+"lectureLabel": "Pancreatic Hormones and Anti-Diabetic Drugs",
+"questionType": "MCQ",
+"stem": "Sulfonylureas increase insulin release by:",
+"choices": {
+"A": "Closing beta-cell KATP channels, depolarizing the cell",
+"B": "Opening KATP channels",
+"C": "Inhibiting DPP-4",
+"D": "Activating PPAR-gamma"
+},
+"correctAnswer": "A",
+"correctAnswerText": "Closing beta-cell KATP channels, depolarizing the cell",
+"rationale": "Depolarization opens calcium channels and triggers insulin release.",
+"choiceRationales": {
+"A": "Correct. They close KATP.",
+"B": "Diazoxide opens KATP.",
+"C": "Gliptins inhibit DPP-4.",
+"D": "TZDs activate PPAR-gamma."
+},
+"questionBankCategory": "GENERATED",
+"origin": "GENERATED",
+"generationSource": "Written by Claude, patterned on this concept's samplex questions",
+"bookTitle": "Katzung's Basic & Clinical Pharmacology",
+"bookEdition": "16e",
+"bookChapter": "Ch. 41 Pancreatic Hormones & Antidiabetic Drugs"
+}
+],
+"Sulfonylureas: hypoglycemia, weight gain and who is at risk": [
+{
+"id": "GEN-PHARMA-DM-012",
+"subject": "PHARMA",
+"topic": "Pancreatic Hormones and Anti-Diabetic Drugs",
+"lectureLabel": "Pancreatic Hormones and Anti-Diabetic Drugs",
+"questionType": "MCQ",
+"stem": "Which sulfonylurea is avoided in the elderly because of prolonged hypoglycemia?",
+"choices": {
+"A": "Glibenclamide (glyburide)",
+"B": "Glipizide",
+"C": "Gliclazide",
+"D": "Tolbutamide"
+},
+"correctAnswer": "A",
+"correctAnswerText": "Glibenclamide (glyburide)",
+"rationale": "It has active metabolites cleared by the kidney.",
+"choiceRationales": {
+"A": "Correct. Glibenclamide is long-acting.",
+"B": "Glipizide is shorter-acting.",
+"C": "Gliclazide is safer.",
+"D": "Tolbutamide is short-acting."
+},
+"questionBankCategory": "GENERATED",
+"origin": "GENERATED",
+"generationSource": "Written by Claude, patterned on this concept's samplex questions",
+"bookTitle": "Katzung's Basic & Clinical Pharmacology",
+"bookEdition": "16e",
+"bookChapter": "Ch. 41 Pancreatic Hormones & Antidiabetic Drugs"
+}
+],
+"Meglitinides: short-acting prandial secretagogues": [
+{
+"id": "GEN-PHARMA-DM-013",
+"subject": "PHARMA",
+"topic": "Pancreatic Hormones and Anti-Diabetic Drugs",
+"lectureLabel": "Pancreatic Hormones and Anti-Diabetic Drugs",
+"questionType": "MCQ",
+"stem": "Repaglinide is suited to a patient with irregular meals because it:",
+"choices": {
+"A": "Acts fast and briefly, taken only with meals",
+"B": "Lasts 24 hours",
+"C": "Never causes hypoglycemia",
+"D": "Is injected"
+},
+"correctAnswer": "A",
+"correctAnswerText": "Acts fast and briefly, taken only with meals",
+"rationale": "Skip the meal, skip the dose.",
+"choiceRationales": {
+"A": "Correct. It is a prandial agent.",
+"B": "It is short-acting.",
+"C": "It can cause hypoglycemia.",
+"D": "It is oral."
+},
+"questionBankCategory": "GENERATED",
+"origin": "GENERATED",
+"generationSource": "Written by Claude, patterned on this concept's samplex questions",
+"bookTitle": "Katzung's Basic & Clinical Pharmacology",
+"bookEdition": "16e",
+"bookChapter": "Ch. 41 Pancreatic Hormones & Antidiabetic Drugs"
+}
+],
+"Which antidiabetics need working beta cells": [
+{
+"id": "GEN-PHARMA-DM-014",
+"subject": "PHARMA",
+"topic": "Pancreatic Hormones and Anti-Diabetic Drugs",
+"lectureLabel": "Pancreatic Hormones and Anti-Diabetic Drugs",
+"questionType": "MCQ",
+"stem": "Which drug lowers glucose without needing functioning beta cells?",
+"choices": {
+"A": "Dapagliflozin",
+"B": "Glimepiride",
+"C": "Repaglinide",
+"D": "Sitagliptin"
+},
+"correctAnswer": "A",
+"correctAnswerText": "Dapagliflozin",
+"rationale": "SGLT2 inhibitors act in the kidney; metformin and acarbose also work without beta cells.",
+"choiceRationales": {
+"A": "Correct. SGLT2 inhibitors are independent of insulin.",
+"B": "Sulfonylureas need beta cells.",
+"C": "Meglitinides need beta cells.",
+"D": "DPP-4 inhibitors need beta cells."
+},
+"questionBankCategory": "GENERATED",
+"origin": "GENERATED",
+"generationSource": "Written by Claude, patterned on this concept's samplex questions",
+"bookTitle": "Katzung's Basic & Clinical Pharmacology",
+"bookEdition": "16e",
+"bookChapter": "Ch. 41 Pancreatic Hormones & Antidiabetic Drugs"
+}
+],
+"Metformin: hepatic glucose output, AMPK and first-line use": [
+{
+"id": "GEN-PHARMA-DM-015",
+"subject": "PHARMA",
+"topic": "Pancreatic Hormones and Anti-Diabetic Drugs",
+"lectureLabel": "Pancreatic Hormones and Anti-Diabetic Drugs",
+"questionType": "MCQ",
+"stem": "Metformin lowers glucose mainly by:",
+"choices": {
+"A": "Reducing hepatic glucose production",
+"B": "Stimulating insulin release",
+"C": "Blocking intestinal glucose uptake",
+"D": "Increasing urinary glucose"
+},
+"correctAnswer": "A",
+"correctAnswerText": "Reducing hepatic glucose production",
+"rationale": "It activates AMPK and reduces gluconeogenesis, without causing hypoglycemia alone.",
+"choiceRationales": {
+"A": "Correct. Hepatic output falls.",
+"B": "It does not stimulate insulin release.",
+"C": "That is acarbose's area.",
+"D": "That is SGLT2 inhibitors."
+},
+"questionBankCategory": "GENERATED",
+"origin": "GENERATED",
+"generationSource": "Written by Claude, patterned on this concept's samplex questions",
+"bookTitle": "Katzung's Basic & Clinical Pharmacology",
+"bookEdition": "16e",
+"bookChapter": "Ch. 41 Pancreatic Hormones & Antidiabetic Drugs"
+}
+],
+"Metformin adverse effects: GI upset, B12, lactic acidosis and renal limits": [
+{
+"id": "GEN-PHARMA-DM-016",
+"subject": "PHARMA",
+"topic": "Pancreatic Hormones and Anti-Diabetic Drugs",
+"lectureLabel": "Pancreatic Hormones and Anti-Diabetic Drugs",
+"questionType": "MCQ",
+"stem": "Metformin should be stopped when eGFR falls below:",
+"choices": {
+"A": "30 mL/min",
+"B": "60 mL/min",
+"C": "90 mL/min",
+"D": "120 mL/min"
+},
+"correctAnswer": "A",
+"correctAnswerText": "30 mL/min",
+"rationale": "Accumulation raises lactic acidosis risk; doses are reduced at 30–45.",
+"choiceRationales": {
+"A": "Correct. Below 30 it is contraindicated.",
+"B": "It can be used at 60.",
+"C": "It can be used at 90.",
+"D": "Normal function."
+},
+"questionBankCategory": "GENERATED",
+"origin": "GENERATED",
+"generationSource": "Written by Claude, patterned on this concept's samplex questions",
+"bookTitle": "Katzung's Basic & Clinical Pharmacology",
+"bookEdition": "16e",
+"bookChapter": "Ch. 41 Pancreatic Hormones & Antidiabetic Drugs"
+}
+],
+"Thiazolidinediones: PPAR-gamma, insulin sensitizing and lipids": [
+{
+"id": "GEN-PHARMA-DM-017",
+"subject": "PHARMA",
+"topic": "Pancreatic Hormones and Anti-Diabetic Drugs",
+"lectureLabel": "Pancreatic Hormones and Anti-Diabetic Drugs",
+"questionType": "MCQ",
+"stem": "Pioglitazone improves insulin sensitivity by:",
+"choices": {
+"A": "Activating PPAR-gamma in adipose tissue",
+"B": "Inhibiting alpha-glucosidase",
+"C": "Closing KATP channels",
+"D": "Blocking SGLT2"
+},
+"correctAnswer": "A",
+"correctAnswerText": "Activating PPAR-gamma in adipose tissue",
+"rationale": "Gene changes take weeks, so its full effect is delayed.",
+"choiceRationales": {
+"A": "Correct. PPAR-gamma activation.",
+"B": "That is acarbose.",
+"C": "That is sulfonylureas.",
+"D": "That is gliflozins."
+},
+"questionBankCategory": "GENERATED",
+"origin": "GENERATED",
+"generationSource": "Written by Claude, patterned on this concept's samplex questions",
+"bookTitle": "Katzung's Basic & Clinical Pharmacology",
+"bookEdition": "16e",
+"bookChapter": "Ch. 41 Pancreatic Hormones & Antidiabetic Drugs"
+}
+],
+"Thiazolidinedione adverse effects: edema, heart failure, fractures, liver": [
+{
+"id": "GEN-PHARMA-DM-018",
+"subject": "PHARMA",
+"topic": "Pancreatic Hormones and Anti-Diabetic Drugs",
+"lectureLabel": "Pancreatic Hormones and Anti-Diabetic Drugs",
+"questionType": "MCQ",
+"stem": "TZDs are contraindicated in:",
+"choices": {
+"A": "NYHA class III–IV heart failure",
+"B": "Mild hypertension",
+"C": "Gout",
+"D": "Asthma"
+},
+"correctAnswer": "A",
+"correctAnswerText": "NYHA class III–IV heart failure",
+"rationale": "Fluid retention can worsen heart failure.",
+"choiceRationales": {
+"A": "Correct. Heart failure is a contraindication.",
+"B": "Not a contraindication.",
+"C": "Not a contraindication.",
+"D": "Not a contraindication."
+},
+"questionBankCategory": "GENERATED",
+"origin": "GENERATED",
+"generationSource": "Written by Claude, patterned on this concept's samplex questions",
+"bookTitle": "Katzung's Basic & Clinical Pharmacology",
+"bookEdition": "16e",
+"bookChapter": "Ch. 41 Pancreatic Hormones & Antidiabetic Drugs"
+}
+],
+"Alpha-glucosidase inhibitors: carbohydrate absorption and flatulence": [
+{
+"id": "GEN-PHARMA-DM-019",
+"subject": "PHARMA",
+"topic": "Pancreatic Hormones and Anti-Diabetic Drugs",
+"lectureLabel": "Pancreatic Hormones and Anti-Diabetic Drugs",
+"questionType": "MCQ",
+"stem": "Hypoglycemia in a patient on acarbose plus a sulfonylurea should be treated with:",
+"choices": {
+"A": "Glucose (dextrose), not sucrose",
+"B": "Table sugar",
+"C": "Starch",
+"D": "Fruit juice containing sucrose"
+},
+"correctAnswer": "A",
+"correctAnswerText": "Glucose (dextrose), not sucrose",
+"rationale": "Acarbose blocks the breakdown of sucrose and starch.",
+"choiceRationales": {
+"A": "Correct. Glucose is absorbed directly.",
+"B": "Sucrose needs breakdown.",
+"C": "Starch needs breakdown.",
+"D": "Sucrose needs breakdown."
+},
+"questionBankCategory": "GENERATED",
+"origin": "GENERATED",
+"generationSource": "Written by Claude, patterned on this concept's samplex questions",
+"bookTitle": "Katzung's Basic & Clinical Pharmacology",
+"bookEdition": "16e",
+"bookChapter": "Ch. 41 Pancreatic Hormones & Antidiabetic Drugs"
+}
+],
+"GLP-1 receptor agonists: actions, weight loss and adverse effects": [
+{
+"id": "GEN-PHARMA-DM-020",
+"subject": "PHARMA",
+"topic": "Pancreatic Hormones and Anti-Diabetic Drugs",
+"lectureLabel": "Pancreatic Hormones and Anti-Diabetic Drugs",
+"questionType": "MCQ",
+"stem": "GLP-1 agonists cause weight loss mainly by:",
+"choices": {
+"A": "Slowing gastric emptying and reducing appetite",
+"B": "Increasing urinary glucose",
+"C": "Inhibiting fat absorption",
+"D": "Raising metabolic rate through thyroid"
+},
+"correctAnswer": "A",
+"correctAnswerText": "Slowing gastric emptying and reducing appetite",
+"rationale": "Nausea is common early.",
+"choiceRationales": {
+"A": "Correct. Satiety and slower emptying.",
+"B": "That is SGLT2 inhibitors.",
+"C": "That is orlistat.",
+"D": "Not the mechanism."
+},
+"questionBankCategory": "GENERATED",
+"origin": "GENERATED",
+"generationSource": "Written by Claude, patterned on this concept's samplex questions",
+"bookTitle": "Katzung's Basic & Clinical Pharmacology",
+"bookEdition": "16e",
+"bookChapter": "Ch. 41 Pancreatic Hormones & Antidiabetic Drugs"
+},
+{
+"id": "GEN-PHARMA-DM-021",
+"subject": "PHARMA",
+"topic": "Pancreatic Hormones and Anti-Diabetic Drugs",
+"lectureLabel": "Pancreatic Hormones and Anti-Diabetic Drugs",
+"questionType": "MCQ",
+"stem": "GLP-1 agonists are avoided in patients with a history of:",
+"choices": {
+"A": "Medullary thyroid cancer or MEN2",
+"B": "Hypertension",
+"C": "Asthma",
+"D": "Gout"
+},
+"correctAnswer": "A",
+"correctAnswerText": "Medullary thyroid cancer or MEN2",
+"rationale": "C-cell tumors occurred in rodents.",
+"choiceRationales": {
+"A": "Correct. MTC/MEN2 is a contraindication.",
+"B": "Not a contraindication.",
+"C": "Not a contraindication.",
+"D": "Not a contraindication."
+},
+"questionBankCategory": "GENERATED",
+"origin": "GENERATED",
+"generationSource": "Written by Claude, patterned on this concept's samplex questions",
+"bookTitle": "Katzung's Basic & Clinical Pharmacology",
+"bookEdition": "16e",
+"bookChapter": "Ch. 41 Pancreatic Hormones & Antidiabetic Drugs"
+}
+],
+"DPP-4 inhibitors: incretin prolongation, renal dosing, low hypoglycemia": [
+{
+"id": "GEN-PHARMA-DM-022",
+"subject": "PHARMA",
+"topic": "Pancreatic Hormones and Anti-Diabetic Drugs",
+"lectureLabel": "Pancreatic Hormones and Anti-Diabetic Drugs",
+"questionType": "MCQ",
+"stem": "Which DPP-4 inhibitor needs no renal dose adjustment?",
+"choices": {
+"A": "Linagliptin",
+"B": "Sitagliptin",
+"C": "Saxagliptin",
+"D": "Alogliptin"
+},
+"correctAnswer": "A",
+"correctAnswerText": "Linagliptin",
+"rationale": "Linagliptin is mainly excreted in bile.",
+"choiceRationales": {
+"A": "Correct. Linagliptin is not renally cleared.",
+"B": "Sitagliptin needs adjustment.",
+"C": "Saxagliptin needs adjustment.",
+"D": "Alogliptin needs adjustment."
+},
+"questionBankCategory": "GENERATED",
+"origin": "GENERATED",
+"generationSource": "Written by Claude, patterned on this concept's samplex questions",
+"bookTitle": "Katzung's Basic & Clinical Pharmacology",
+"bookEdition": "16e",
+"bookChapter": "Ch. 41 Pancreatic Hormones & Antidiabetic Drugs"
+}
+],
+"Pramlintide: the amylin analog": [
+{
+"id": "GEN-PHARMA-DM-023",
+"subject": "PHARMA",
+"topic": "Pancreatic Hormones and Anti-Diabetic Drugs",
+"lectureLabel": "Pancreatic Hormones and Anti-Diabetic Drugs",
+"questionType": "MCQ",
+"stem": "When pramlintide is started, the mealtime insulin dose is:",
+"choices": {
+"A": "Reduced to avoid hypoglycemia",
+"B": "Increased",
+"C": "Unchanged",
+"D": "Replaced completely"
+},
+"correctAnswer": "A",
+"correctAnswerText": "Reduced to avoid hypoglycemia",
+"rationale": "Pramlintide slows gastric emptying and suppresses glucagon.",
+"choiceRationales": {
+"A": "Correct. Insulin is reduced.",
+"B": "That would cause hypoglycemia.",
+"C": "Hypoglycemia risk rises.",
+"D": "It is an adjunct, not a replacement."
+},
+"questionBankCategory": "GENERATED",
+"origin": "GENERATED",
+"generationSource": "Written by Claude, patterned on this concept's samplex questions",
+"bookTitle": "Katzung's Basic & Clinical Pharmacology",
+"bookEdition": "16e",
+"bookChapter": "Ch. 41 Pancreatic Hormones & Antidiabetic Drugs"
+}
+],
+"SGLT2 inhibitors: mechanism, genital infections, volume loss, renal limits": [
+{
+"id": "GEN-PHARMA-DM-024",
+"subject": "PHARMA",
+"topic": "Pancreatic Hormones and Anti-Diabetic Drugs",
+"lectureLabel": "Pancreatic Hormones and Anti-Diabetic Drugs",
+"questionType": "MCQ",
+"stem": "A common adverse effect of SGLT2 inhibitors is:",
+"choices": {
+"A": "Genital mycotic infections",
+"B": "Hypoglycemia alone",
+"C": "Weight gain",
+"D": "Hyperkalemia"
+},
+"correctAnswer": "A",
+"correctAnswerText": "Genital mycotic infections",
+"rationale": "Glucose in the urine promotes yeast growth; euglycemic DKA is a rare serious risk.",
+"choiceRationales": {
+"A": "Correct. Genital infections are common.",
+"B": "They rarely cause hypoglycemia alone.",
+"C": "They cause weight loss.",
+"D": "Not typical."
+},
+"questionBankCategory": "GENERATED",
+"origin": "GENERATED",
+"generationSource": "Written by Claude, patterned on this concept's samplex questions",
+"bookTitle": "Katzung's Basic & Clinical Pharmacology",
+"bookEdition": "16e",
+"bookChapter": "Ch. 41 Pancreatic Hormones & Antidiabetic Drugs"
+}
+],
+"Comparing classes: HbA1c drop, weight and hypoglycemia risk": [
+{
+"id": "GEN-PHARMA-DM-025",
+"subject": "PHARMA",
+"topic": "Pancreatic Hormones and Anti-Diabetic Drugs",
+"lectureLabel": "Pancreatic Hormones and Anti-Diabetic Drugs",
+"questionType": "MCQ",
+"stem": "Which antidiabetic causes weight gain?",
+"choices": {
+"A": "Pioglitazone",
+"B": "Metformin",
+"C": "Empagliflozin",
+"D": "Liraglutide"
+},
+"correctAnswer": "A",
+"correctAnswerText": "Pioglitazone",
+"rationale": "TZDs, sulfonylureas and insulin cause weight gain.",
+"choiceRationales": {
+"A": "Correct. Pioglitazone causes weight gain.",
+"B": "Metformin is weight-neutral.",
+"C": "SGLT2 inhibitors cause weight loss.",
+"D": "GLP-1 agonists cause weight loss."
+},
+"questionBankCategory": "GENERATED",
+"origin": "GENERATED",
+"generationSource": "Written by Claude, patterned on this concept's samplex questions",
+"bookTitle": "Katzung's Basic & Clinical Pharmacology",
+"bookEdition": "16e",
+"bookChapter": "Ch. 41 Pancreatic Hormones & Antidiabetic Drugs"
+}
+],
+"Choosing an antidiabetic for the patient": [
+{
+"id": "GEN-PHARMA-DM-026",
+"subject": "PHARMA",
+"topic": "Pancreatic Hormones and Anti-Diabetic Drugs",
+"lectureLabel": "Pancreatic Hormones and Anti-Diabetic Drugs",
+"questionType": "MCQ",
+"stem": "A type 2 diabetic with established heart failure should be considered for:",
+"choices": {
+"A": "An SGLT2 inhibitor",
+"B": "A TZD",
+"C": "Saxagliptin",
+"D": "Glibenclamide"
+},
+"correctAnswer": "A",
+"correctAnswerText": "An SGLT2 inhibitor",
+"rationale": "SGLT2 inhibitors reduce heart failure hospitalizations and death.",
+"choiceRationales": {
+"A": "Correct. SGLT2 inhibitors help heart failure.",
+"B": "TZDs worsen heart failure.",
+"C": "Saxagliptin raised HF admissions.",
+"D": "Not preferred."
+},
+"questionBankCategory": "GENERATED",
+"origin": "GENERATED",
+"generationSource": "Written by Claude, patterned on this concept's samplex questions",
+"bookTitle": "Katzung's Basic & Clinical Pharmacology",
+"bookEdition": "16e",
+"bookChapter": "Ch. 41 Pancreatic Hormones & Antidiabetic Drugs"
+}
+],
+"Drugs and conditions that raise or lower blood glucose": [
+{
+"id": "GEN-PHARMA-DM-027",
+"subject": "PHARMA",
+"topic": "Pancreatic Hormones and Anti-Diabetic Drugs",
+"lectureLabel": "Pancreatic Hormones and Anti-Diabetic Drugs",
+"questionType": "MCQ",
+"stem": "Which drug can raise blood glucose?",
+"choices": {
+"A": "Prednisone",
+"B": "Propranolol",
+"C": "Aspirin at high dose",
+"D": "Alcohol in fasting"
+},
+"correctAnswer": "A",
+"correctAnswerText": "Prednisone",
+"rationale": "Glucocorticoids increase gluconeogenesis and insulin resistance.",
+"choiceRationales": {
+"A": "Correct. Steroids raise glucose.",
+"B": "Beta blockers mask or prolong hypoglycemia.",
+"C": "High-dose salicylates can lower glucose.",
+"D": "Alcohol in fasting lowers glucose."
+},
+"questionBankCategory": "GENERATED",
+"origin": "GENERATED",
+"generationSource": "Written by Claude, patterned on this concept's samplex questions",
+"bookTitle": "Katzung's Basic & Clinical Pharmacology",
+"bookEdition": "16e",
+"bookChapter": "Ch. 41 Pancreatic Hormones & Antidiabetic Drugs"
+}
+],
+"Antidiabetic classes, examples and other uses": [
+{
+"id": "GEN-PHARMA-DM-028",
+"subject": "PHARMA",
+"topic": "Pancreatic Hormones and Anti-Diabetic Drugs",
+"lectureLabel": "Pancreatic Hormones and Anti-Diabetic Drugs",
+"questionType": "MCQ",
+"stem": "Which pairing of class and example is correct?",
+"choices": {
+"A": "DPP-4 inhibitor — sitagliptin",
+"B": "SGLT2 inhibitor — pioglitazone",
+"C": "Biguanide — glipizide",
+"D": "Meglitinide — acarbose"
+},
+"correctAnswer": "A",
+"correctAnswerText": "DPP-4 inhibitor — sitagliptin",
+"rationale": "Gliptins are DPP-4 inhibitors.",
+"choiceRationales": {
+"A": "Correct. This pairing is right.",
+"B": "Pioglitazone is a TZD.",
+"C": "Glipizide is a sulfonylurea.",
+"D": "Acarbose is an alpha-glucosidase inhibitor."
+},
+"questionBankCategory": "GENERATED",
+"origin": "GENERATED",
+"generationSource": "Written by Claude, patterned on this concept's samplex questions",
+"bookTitle": "Katzung's Basic & Clinical Pharmacology",
+"bookEdition": "16e",
+"bookChapter": "Ch. 41 Pancreatic Hormones & Antidiabetic Drugs"
+}
+]
 }
 }
 }
