@@ -5,7 +5,7 @@ const keys=[[/clinical pathology|^cp$/i,'clin-path'],[/clinical epi/i,'epi'],[/m
 const tags=new Set(['SECTION','ARTICLE','DIV','H2','H3','H4','P','UL','OL','LI','A','EM','STRONG','CITE','SMALL']);
 function add(p,t,s,c){const n=document.createElement(t);if(s)n.textContent=s;if(c)n.className=c;p.append(n);return n;}
 let fetched,dialog,body,tabs,active=0;
-function doc(){return fetched||(fetched=fetch('/study-tips.html?panel=2',{credentials:'same-origin'}).then(r=>{if(!r.ok)throw Error();return r.text();}).then(h=>new DOMParser().parseFromString(h,'text/html')).catch(e=>{fetched=null;throw e;}));}
+function doc(){return fetched||(fetched=fetch('/study-tips.html?panel=3',{credentials:'same-origin'}).then(r=>{if(!r.ok)throw Error();return r.text();}).then(h=>new DOMParser().parseFromString(h,'text/html')).catch(e=>{fetched=null;throw e;}));}
 function safe(n){
  if(n.nodeType===3)return document.createTextNode(n.textContent);
  if(n.nodeType!==1||!tags.has(n.tagName))return null;
