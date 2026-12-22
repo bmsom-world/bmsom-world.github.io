@@ -5,11 +5,17 @@
   'use strict';
   if (window.__bmsomUiFixes) return; window.__bmsomUiFixes = true;
   var FLOAT = '#bmw-radio .bmw-launch,#bmsomSyncPill:not(.sp-failed)';
-  var DOCK = '#mmFriendsControls,#sxSavePending,#usSavePending';
+  var DOCK = '#sxSavePending,#usSavePending';
   var css = [
     FLOAT.split(',').map(function (s) { return s; }).join(',') + '{transition:transform .25s ease,opacity .25s ease}',
     'body.bmFloatAway ' + FLOAT.split(',').join(',body.bmFloatAway ') + '{transform:translateY(140%)!important;opacity:0!important;pointer-events:none!important}',
     DOCK + '{bottom:calc(12px + env(safe-area-inset-bottom,0px))!important;translate:0 var(--bm-visible-dock-y,0px)!important}',
+    /* Friends · Map no longer floats: in iPad split view and Stage Manager a
+       fixed pill landed in the middle of the question. It now sits in its own
+       row above the samplex hub (or at the end of the page), so it can never
+       cover a question or a button. */
+    '#bmFriendsSlot{display:flex;justify-content:flex-end;margin:6px 0 8px}',
+    '#bmFriendsSlot>#mmFriendsControls{position:relative!important;left:auto!important;right:auto!important;top:auto!important;bottom:auto!important;translate:none!important;transform:none!important;z-index:5!important}',
     /* The music button sat on top of the start of the Friends · Map pill. */
     '#bmw-radio .bmw-launch{bottom:calc(70px + env(safe-area-inset-bottom,0px))!important}',
     /* Keep the generic save note small so it never hides an answer choice. */
@@ -117,6 +123,23 @@
     }).observe(document.documentElement, { childList: true, subtree: true });
   }
   scheduleDock();
+
+  function placeFriends() {
+    var el = document.getElementById('mmFriendsControls');
+    if (!el || !document.body) return;
+    var hub = [document.getElementById('sxHub'), document.getElementById('usHub')].filter(function (h) { return h && h.getClientRects().length; })[0];
+    var slot = document.getElementById('bmFriendsSlot');
+    if (!slot) { slot = document.createElement('div'); slot.id = 'bmFriendsSlot'; }
+    if (hub && hub.parentNode) { if (slot.parentNode !== hub.parentNode || slot.nextSibling !== hub) hub.parentNode.insertBefore(slot, hub); }
+    else if (slot.parentNode !== document.body) document.body.appendChild(slot);
+    if (el.parentNode !== slot) slot.appendChild(el);
+    ['position:relative','left:auto','right:auto','top:auto','bottom:auto','transform:none','translate:none'].forEach(function (d) { var kv = d.split(':'); if (el.style.getPropertyValue(kv[0]) !== kv[1] || el.style.getPropertyPriority(kv[0]) !== 'important') el.style.setProperty(kv[0], kv[1], 'important'); });
+  }
+  var friendsTimer = null;
+  function scheduleFriends() { if (friendsTimer) return; friendsTimer = setTimeout(function () { friendsTimer = null; placeFriends(); }, 80); }
+  if (typeof MutationObserver === 'function') new MutationObserver(scheduleFriends).observe(document.documentElement, { childList: true, subtree: true });
+  scheduleFriends();
+  document.addEventListener('click', scheduleFriends, true);
 
   // The quiz's strike-out buttons carry the wrong letter in their screen-reader
   // label (row A says "option D"). Relabel each from the answer beside it.

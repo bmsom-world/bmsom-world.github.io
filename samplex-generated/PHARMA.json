@@ -20676,19 +20676,19 @@
 "questionType": "MCQ",
 "stem": "Compared with estradiol, ethinyl estradiol given orally:",
 "choices": {
-"A": "Has a shorter half-life",
-"B": "Is more potent because the ethinyl group slows hepatic metabolism",
-"C": "Is a weak partial agonist",
-"D": "Is inactive by mouth"
+"A": "It has a shorter half-life",
+"B": "It is more potent by mouth",
+"C": "It is a weak partial agonist",
+"D": "It is inactive by mouth"
 },
 "correctAnswer": "B",
-"correctAnswerText": "Is more potent because the ethinyl group slows hepatic metabolism",
+"correctAnswerText": "It is more potent by mouth",
 "rationale": "The 17α-ethinyl group protects it from first-pass breakdown, which is why it is used in oral contraceptives.",
 "choiceRationales": {
-"A": "Its half-life is longer.",
-"B": "Correct. It resists first-pass metabolism.",
-"C": "It is a full agonist.",
-"D": "It is the main oral estrogen in pills."
+"A": "Its half-life is longer than estradiol because the liver breaks it down more slowly.",
+"B": "Correct. The ethinyl group slows first-pass hepatic metabolism, so ethinyl estradiol is far more potent orally.",
+"C": "It is a full estrogen receptor agonist, not a weak partial one.",
+"D": "Ethinyl estradiol is very active orally; that is why it is used in combined pills."
 },
 "questionBankCategory": "GENERATED",
 "origin": "GENERATED",
@@ -20707,19 +20707,19 @@
 "questionType": "MCQ",
 "stem": "Which effect of estrogen raises the risk of venous thrombosis?",
 "choices": {
-"A": "Increased hepatic synthesis of clotting factors II, VII, IX and X",
-"B": "Lower fibrinogen",
-"C": "Lower HDL",
-"D": "Increased antithrombin III"
+"A": "More hepatic clotting factors",
+"B": "Lower plasma fibrinogen",
+"C": "Lower plasma HDL levels",
+"D": "Higher antithrombin III"
 },
 "correctAnswer": "A",
-"correctAnswerText": "Increased hepatic synthesis of clotting factors II, VII, IX and X",
+"correctAnswerText": "More hepatic clotting factors",
 "rationale": "Oral estrogen raises clotting factors and lowers antithrombin, especially through the first-pass liver effect.",
 "choiceRationales": {
-"A": "Correct. Clotting factor synthesis rises.",
-"B": "Fibrinogen does not fall.",
-"C": "Estrogen raises HDL.",
-"D": "Antithrombin III falls."
+"A": "Correct. Estrogen raises hepatic synthesis of factors II, VII, IX and X, which tilts the balance toward clotting.",
+"B": "Estrogen tends to raise fibrinogen, not lower it.",
+"C": "Oral estrogen actually raises HDL, and HDL has nothing to do with venous clots.",
+"D": "Estrogen lowers antithrombin III; a rise would protect against clots."
 },
 "questionBankCategory": "GENERATED",
 "origin": "GENERATED",
@@ -20767,19 +20767,19 @@
 "questionType": "MCQ",
 "stem": "A 15-year-old girl has primary hypogonadism and no breast development. Estrogen replacement should be:",
 "choices": {
-"A": "Started at a low dose and increased gradually, with a progestin added later",
-"B": "Started at full adult dose",
-"C": "Given with testosterone",
-"D": "Avoided until age 18"
+"A": "Low dose, raised slowly, progestin added later",
+"B": "Full adult dose from the start",
+"C": "Given together with testosterone",
+"D": "Withheld until she turns 18"
 },
 "correctAnswer": "A",
-"correctAnswerText": "Started at a low dose and increased gradually, with a progestin added later",
+"correctAnswerText": "Low dose, raised slowly, progestin added later",
 "rationale": "Slow increases mimic puberty and allow growth before the epiphyses close.",
 "choiceRationales": {
-"A": "Correct. Low dose first, then add a progestin once bleeding starts.",
-"B": "Too fast closes the epiphyses early.",
-"C": "Androgens are not part of this.",
-"D": "Delay harms bone and growth."
+"A": "Correct. A low starting dose mimics normal puberty and allows full height gain; a progestin is added once bleeding starts or after about 2 years.",
+"B": "A full adult dose closes the growth plates early and gives poor breast development.",
+"C": "Testosterone has no role; it would cause virilization.",
+"D": "Delaying treatment costs bone mass and delays normal puberty."
 },
 "questionBankCategory": "GENERATED",
 "origin": "GENERATED",
@@ -20798,19 +20798,19 @@
 "questionType": "MCQ",
 "stem": "A woman with an intact uterus starts estrogen for hot flushes. A progestin is added to:",
 "choices": {
-"A": "Prevent endometrial hyperplasia and cancer",
+"A": "Prevent endometrial cancer",
 "B": "Prevent breast cancer",
 "C": "Lower the risk of clots",
-"D": "Improve hot flushes"
+"D": "Improve the hot flushes"
 },
 "correctAnswer": "A",
-"correctAnswerText": "Prevent endometrial hyperplasia and cancer",
+"correctAnswerText": "Prevent endometrial cancer",
 "rationale": "After hysterectomy, estrogen alone can be used.",
 "choiceRationales": {
-"A": "Correct. It protects the endometrium.",
-"B": "Progestins may slightly raise breast cancer risk.",
-"C": "They do not lower clot risk.",
-"D": "Estrogen treats the flushes."
+"A": "Correct. Unopposed estrogen causes endometrial hyperplasia and cancer; a progestin prevents this.",
+"B": "Adding a progestin slightly raises, rather than lowers, breast cancer risk.",
+"C": "The progestin does not lower clot risk and may add to it.",
+"D": "Estrogen alone controls hot flushes; the progestin is not added for this."
 },
 "questionBankCategory": "GENERATED",
 "origin": "GENERATED",
@@ -20828,18 +20828,18 @@
 "stem": "A woman on oral estrogen starts rifampin. What is expected?",
 "choices": {
 "A": "Rifampin toxicity",
-"B": "No interaction",
+"B": "No change in estrogen",
 "C": "Higher estrogen levels",
-"D": "Lower estrogen levels because rifampin induces its metabolism"
+"D": "Lower estrogen levels"
 },
 "correctAnswer": "D",
-"correctAnswerText": "Lower estrogen levels because rifampin induces its metabolism",
+"correctAnswerText": "Lower estrogen levels",
 "rationale": "Enzyme inducers can reduce estrogen effect and contraceptive reliability.",
 "choiceRationales": {
-"A": "Not the issue.",
-"B": "There is a clinically important interaction.",
-"C": "Levels fall, not rise.",
-"D": "Correct. CYP3A4 induction lowers levels."
+"A": "Estrogen does not raise rifampin levels; the effect runs the other way.",
+"B": "This is a well-known interaction, so backup contraception is needed.",
+"C": "Higher levels would come from a CYP3A4 inhibitor, not an inducer.",
+"D": "Correct. Rifampin induces CYP3A4, which speeds estrogen breakdown and can cause contraceptive failure."
 },
 "questionBankCategory": "GENERATED",
 "origin": "GENERATED",
@@ -20858,19 +20858,19 @@
 "questionType": "MCQ",
 "stem": "The main contraceptive action of combined oral contraceptives is:",
 "choices": {
-"A": "Suppressing the midcycle LH surge and ovulation",
+"A": "Blocking the LH surge and ovulation",
 "B": "Preventing implantation only",
-"C": "Killing sperm",
-"D": "Increasing FSH"
+"C": "Killing sperm in the vagina",
+"D": "Raising FSH secretion"
 },
 "correctAnswer": "A",
-"correctAnswerText": "Suppressing the midcycle LH surge and ovulation",
+"correctAnswerText": "Blocking the LH surge and ovulation",
 "rationale": "Thickened cervical mucus and endometrial changes add to this.",
 "choiceRationales": {
-"A": "Correct. Ovulation is inhibited.",
-"B": "This is a minor effect.",
-"C": "They are not spermicides.",
-"D": "FSH is suppressed."
+"A": "Correct. Estrogen and progestin feedback suppresses the midcycle LH surge, so ovulation does not happen.",
+"B": "Endometrial and cervical mucus changes help, but blocking ovulation is the main action.",
+"C": "Spermicides such as nonoxynol-9 kill sperm; combined pills do not.",
+"D": "Combined pills suppress FSH, which stops follicle growth."
 },
 "questionBankCategory": "GENERATED",
 "origin": "GENERATED",
@@ -20887,19 +20887,19 @@
 "questionType": "MCQ",
 "stem": "Combined oral contraceptive use lowers the risk of:",
 "choices": {
-"A": "Gallstones",
-"B": "Hypertension",
-"C": "Venous thrombosis",
+"A": "Gallstone disease",
+"B": "High blood pressure",
+"C": "Deep vein thrombosis",
 "D": "Ovarian and endometrial cancer"
 },
 "correctAnswer": "D",
 "correctAnswerText": "Ovarian and endometrial cancer",
 "rationale": "The protection against ovarian and endometrial cancer lasts years after stopping.",
 "choiceRationales": {
-"A": "Gallstone risk rises.",
-"B": "Blood pressure may rise.",
-"C": "Thrombosis risk rises.",
-"D": "Correct."
+"A": "Estrogen raises cholesterol in bile and slightly increases gallstone risk.",
+"B": "Combined pills can raise blood pressure in some women.",
+"C": "The estrogen in combined pills raises the risk of venous thrombosis.",
+"D": "Correct. Fewer ovulations and progestin effects on the endometrium lower the risk of both cancers."
 },
 "questionBankCategory": "GENERATED",
 "origin": "GENERATED",
@@ -20948,18 +20948,18 @@
 "stem": "After stopping depot medroxyprogesterone acetate, a woman wanting pregnancy should know that:",
 "choices": {
 "A": "It must be reversed with estrogen",
-"B": "Fertility returns within a week",
+"B": "Fertility returns within one week",
 "C": "It causes permanent infertility",
-"D": "Return of ovulation may be delayed for many months"
+"D": "Ovulation may return only after months"
 },
 "correctAnswer": "D",
-"correctAnswerText": "Return of ovulation may be delayed for many months",
+"correctAnswerText": "Ovulation may return only after months",
 "rationale": "Bone loss with long-term use is the other main concern.",
 "choiceRationales": {
-"A": "No reversal is needed.",
-"B": "The delay is much longer.",
-"C": "Infertility is not permanent.",
-"D": "Correct. Delay can last up to 18 months."
+"A": "No reversal drug is needed or used; the effect fades on its own.",
+"B": "The injection keeps acting well past its 3-month interval, so fertility does not return in a week.",
+"C": "The delay is temporary; fertility does come back.",
+"D": "Correct. The depot slowly wears off, so ovulation can take 6 to 18 months to return."
 },
 "questionBankCategory": "GENERATED",
 "origin": "GENERATED",
@@ -20976,19 +20976,19 @@
 "questionType": "MCQ",
 "stem": "The most common reason women stop progestin-only methods is:",
 "choices": {
-"A": "Clots",
-"B": "Hypertension",
+"A": "Venous blood clots",
+"B": "Rising blood pressure",
 "C": "Irregular breakthrough bleeding",
-"D": "Hair loss"
+"D": "Hair loss on the scalp"
 },
 "correctAnswer": "C",
 "correctAnswerText": "Irregular breakthrough bleeding",
 "rationale": "Unpredictable spotting is common, especially in the first months.",
 "choiceRationales": {
-"A": "Clot risk is low with progestin alone.",
-"B": "Not typical.",
-"C": "Correct.",
-"D": "Not the usual reason."
+"A": "Progestin-only methods carry little clot risk compared with estrogen-containing pills.",
+"B": "Progestin-only methods have little effect on blood pressure, which is why they suit women with hypertension.",
+"C": "Correct. Unpredictable spotting and bleeding is the most common reason for stopping progestin-only methods.",
+"D": "Hair loss is uncommon and is not a main reason for stopping."
 },
 "questionBankCategory": "GENERATED",
 "origin": "GENERATED",
@@ -21007,19 +21007,19 @@
 "questionType": "MCQ",
 "stem": "A teenager has heavy, prolonged menstrual bleeding and is anemic but stable. The usual hormonal treatment is:",
 "choices": {
-"A": "Clomiphene",
-"B": "Testosterone",
-"C": "High-dose combined estrogen-progestin, then tapering",
-"D": "Bromocriptine"
+"A": "Clomiphene to restart ovulation",
+"B": "Testosterone injections",
+"C": "High-dose combined pills, then a taper",
+"D": "Bromocriptine by mouth"
 },
 "correctAnswer": "C",
-"correctAnswerText": "High-dose combined estrogen-progestin, then tapering",
+"correctAnswerText": "High-dose combined pills, then a taper",
 "rationale": "Estrogen stabilises the endometrium quickly; the progestin then lets it shed in an orderly way.",
 "choiceRationales": {
-"A": "Clomiphene induces ovulation.",
-"B": "Not used.",
-"C": "Correct.",
-"D": "Only for high prolactin."
+"A": "Clomiphene induces ovulation and does not stop acute bleeding.",
+"B": "Testosterone has no role and would cause virilization.",
+"C": "Correct. High-dose estrogen-progestin stabilizes the endometrium and stops bleeding, then the dose is tapered.",
+"D": "Bromocriptine lowers prolactin and is not used for acute heavy bleeding."
 },
 "questionBankCategory": "GENERATED",
 "origin": "GENERATED",
@@ -21038,19 +21038,19 @@
 "questionType": "MCQ",
 "stem": "Danazol relieves endometriosis mainly by:",
 "choices": {
-"A": "Stimulating ovulation",
-"B": "Suppressing gonadotropins and ovarian steroid production",
+"A": "Stimulating ovulation in the ovary",
+"B": "Suppressing gonadotropins and ovarian steroids",
 "C": "Inhibiting 5-alpha reductase",
 "D": "Blocking estrogen receptors in the breast"
 },
 "correctAnswer": "B",
-"correctAnswerText": "Suppressing gonadotropins and ovarian steroid production",
+"correctAnswerText": "Suppressing gonadotropins and ovarian steroids",
 "rationale": "Its weak androgenic action causes acne, hirsutism, weight gain and voice change.",
 "choiceRationales": {
-"A": "It suppresses ovulation.",
-"B": "Correct. It suppresses the pituitary-ovarian axis.",
-"C": "Not its action.",
-"D": "Not its action."
+"A": "Danazol suppresses rather than stimulates ovulation.",
+"B": "Correct. Danazol suppresses the midcycle LH and FSH surge and ovarian steroid synthesis, so endometrial implants shrink.",
+"C": "5-alpha reductase inhibition describes finasteride.",
+"D": "Breast estrogen receptor blockade describes tamoxifen."
 },
 "questionBankCategory": "GENERATED",
 "origin": "GENERATED",
@@ -21067,19 +21067,19 @@
 "questionType": "MCQ",
 "stem": "Before surgery for a large fibroid, which drug shrinks the fibroid and reduces bleeding?",
 "choices": {
-"A": "Oxytocin",
+"A": "Oxytocin infusion",
 "B": "Continuous leuprolide",
 "C": "Pulsatile GnRH",
-"D": "Clomiphene"
+"D": "Clomiphene citrate"
 },
 "correctAnswer": "B",
 "correctAnswerText": "Continuous leuprolide",
 "rationale": "Continuous GnRH agonist causes a reversible menopausal state; it is used for a few months.",
 "choiceRationales": {
-"A": "Not used for fibroids.",
-"B": "Correct. Continuous agonist suppresses estrogen.",
-"C": "Pulsatile GnRH stimulates the ovary.",
-"D": "Clomiphene stimulates the ovary."
+"A": "Oxytocin contracts the pregnant uterus and has no role here.",
+"B": "Correct. Continuous GnRH agonist therapy lowers estrogen, which shrinks the fibroid and cuts bleeding before surgery.",
+"C": "Pulsatile GnRH stimulates the ovaries and would raise estrogen.",
+"D": "Clomiphene stimulates ovulation and would not shrink a fibroid."
 },
 "questionBankCategory": "GENERATED",
 "origin": "GENERATED",
@@ -21098,19 +21098,19 @@
 "questionType": "MCQ",
 "stem": "Tamoxifen raises the risk of endometrial cancer because it:",
 "choices": {
-"A": "Is a progestin",
-"B": "Acts as an estrogen agonist in the uterus",
-"C": "Blocks estrogen in the uterus",
-"D": "Inhibits aromatase"
+"A": "It acts as a progestin",
+"B": "It acts as an agonist in the uterus",
+"C": "It blocks estrogen in the uterus",
+"D": "It inhibits the aromatase enzyme"
 },
 "correctAnswer": "B",
-"correctAnswerText": "Acts as an estrogen agonist in the uterus",
+"correctAnswerText": "It acts as an agonist in the uterus",
 "rationale": "It is an antagonist in breast tissue but a partial agonist in the endometrium and bone.",
 "choiceRationales": {
-"A": "Not a progestin.",
-"B": "Correct.",
-"C": "It stimulates rather than blocks.",
-"D": "That is letrozole and anastrozole."
+"A": "Tamoxifen is a SERM, not a progestin.",
+"B": "Correct. Tamoxifen blocks estrogen in the breast but acts as an agonist in the endometrium.",
+"C": "Blocking estrogen in the uterus would lower, not raise, endometrial cancer risk.",
+"D": "Aromatase inhibition describes letrozole and anastrozole."
 },
 "questionBankCategory": "GENERATED",
 "origin": "GENERATED",
@@ -21158,19 +21158,19 @@
 "questionType": "MCQ",
 "stem": "A postmenopausal woman has ER-positive breast cancer. Letrozole works by:",
 "choices": {
-"A": "Suppressing LH",
+"A": "Suppressing LH release",
 "B": "Blocking estrogen receptors",
 "C": "Degrading estrogen receptors",
-"D": "Inhibiting aromatase, lowering conversion of androgens to estrogen"
+"D": "Inhibiting aromatase"
 },
 "correctAnswer": "D",
-"correctAnswerText": "Inhibiting aromatase, lowering conversion of androgens to estrogen",
+"correctAnswerText": "Inhibiting aromatase",
 "rationale": "After menopause, most estrogen comes from aromatization in fat.",
 "choiceRationales": {
-"A": "Not its action.",
-"B": "That is tamoxifen.",
-"C": "That is fulvestrant.",
-"D": "Correct."
+"A": "LH suppression describes GnRH agonists and antagonists.",
+"B": "Receptor blockade describes tamoxifen.",
+"C": "Receptor degradation describes fulvestrant.",
+"D": "Correct. Letrozole inhibits aromatase, so less androgen is converted to estrogen in fat and tumour tissue."
 },
 "questionBankCategory": "GENERATED",
 "origin": "GENERATED",
@@ -21187,19 +21187,19 @@
 "questionType": "MCQ",
 "stem": "Fulvestrant is described as:",
 "choices": {
-"A": "An aromatase inhibitor",
-"B": "A GnRH antagonist",
-"C": "A SERM with bone agonism",
-"D": "A pure estrogen receptor antagonist that speeds receptor breakdown"
+"A": "An aromatase enzyme inhibitor",
+"B": "A GnRH receptor antagonist",
+"C": "A SERM with agonist action on bone",
+"D": "A pure receptor antagonist and degrader"
 },
 "correctAnswer": "D",
-"correctAnswerText": "A pure estrogen receptor antagonist that speeds receptor breakdown",
+"correctAnswerText": "A pure receptor antagonist and degrader",
 "rationale": "It is used when disease progresses on tamoxifen.",
 "choiceRationales": {
-"A": "Not an aromatase inhibitor.",
-"B": "Not a GnRH drug.",
-"C": "It has no agonist effects.",
-"D": "Correct."
+"A": "Aromatase inhibitors include letrozole and anastrozole.",
+"B": "GnRH antagonists include degarelix and elagolix.",
+"C": "SERMs with bone agonism include raloxifene and tamoxifen.",
+"D": "Correct. Fulvestrant has no agonist effect and speeds estrogen receptor breakdown."
 },
 "questionBankCategory": "GENERATED",
 "origin": "GENERATED",
@@ -21219,18 +21219,18 @@
 "stem": "Clomiphene induces ovulation by:",
 "choices": {
 "A": "Directly stimulating the ovary",
-"B": "Blocking hypothalamic estrogen feedback, raising FSH and LH",
-"C": "Lowering prolactin",
-"D": "Acting as FSH"
+"B": "Blocking hypothalamic estrogen feedback",
+"C": "Lowering prolactin release",
+"D": "Acting as an FSH analog"
 },
 "correctAnswer": "B",
-"correctAnswerText": "Blocking hypothalamic estrogen feedback, raising FSH and LH",
+"correctAnswerText": "Blocking hypothalamic estrogen feedback",
 "rationale": "The brain senses less estrogen and releases more gonadotropins.",
 "choiceRationales": {
-"A": "It acts centrally.",
-"B": "Correct.",
-"C": "That is bromocriptine.",
-"D": "It is not a gonadotropin."
+"A": "Clomiphene acts centrally; gonadotropins such as FSH act directly on the ovary.",
+"B": "Correct. Clomiphene blocks estrogen receptors in the hypothalamus, so GnRH, FSH and LH rise and drive ovulation.",
+"C": "Lowering prolactin describes dopamine agonists such as bromocriptine.",
+"D": "Recombinant FSH (follitropin) acts as FSH; clomiphene does not."
 },
 "questionBankCategory": "GENERATED",
 "origin": "GENERATED",
@@ -21276,19 +21276,19 @@
 "questionType": "MCQ",
 "stem": "Why does continuous leuprolide suppress the gonads, while pulsatile GnRH stimulates them?",
 "choices": {
-"A": "Continuous exposure downregulates pituitary GnRH receptors",
+"A": "Constant exposure downregulates GnRH receptors",
 "B": "Leuprolide blocks the receptor directly",
-"C": "Leuprolide inhibits aromatase",
-"D": "Pulsatile GnRH is an antagonist"
+"C": "Leuprolide inhibits the aromatase enzyme",
+"D": "Pulsatile GnRH is a receptor antagonist"
 },
 "correctAnswer": "A",
-"correctAnswerText": "Continuous exposure downregulates pituitary GnRH receptors",
+"correctAnswerText": "Constant exposure downregulates GnRH receptors",
 "rationale": "There is an initial flare of LH and FSH before suppression.",
 "choiceRationales": {
-"A": "Correct. Receptor desensitisation follows the flare.",
-"B": "That is degarelix or ganirelix.",
-"C": "Not its action.",
-"D": "Pulsatile GnRH is the physiologic agonist."
+"A": "Correct. Steady agonist exposure desensitizes pituitary GnRH receptors, so LH and FSH fall after an initial flare.",
+"B": "Leuprolide is an agonist; degarelix is the direct antagonist.",
+"C": "Leuprolide acts at the pituitary, not on aromatase.",
+"D": "Pulsatile GnRH is an agonist that mimics the normal pattern and stimulates the gonads."
 },
 "questionBankCategory": "GENERATED",
 "origin": "GENERATED",
@@ -21305,19 +21305,19 @@
 "questionType": "MCQ",
 "stem": "Compared with leuprolide, degarelix in prostate cancer:",
 "choices": {
-"A": "Lowers testosterone without an initial flare",
+"A": "Lowers testosterone with no flare",
 "B": "Is given in pulses",
-"C": "Causes a larger flare",
-"D": "Raises LH"
+"C": "Causes a larger initial flare",
+"D": "Raises LH levels"
 },
 "correctAnswer": "A",
-"correctAnswerText": "Lowers testosterone without an initial flare",
+"correctAnswerText": "Lowers testosterone with no flare",
 "rationale": "As a GnRH antagonist, it blocks the receptor right away.",
 "choiceRationales": {
-"A": "Correct.",
-"B": "It is given as a depot.",
-"C": "Agonists cause the flare.",
-"D": "It lowers LH."
+"A": "Correct. Degarelix is a GnRH antagonist, so testosterone falls quickly without the initial surge seen with agonists.",
+"B": "Pulsed dosing is used for GnRH when the goal is to stimulate the gonads.",
+"C": "The flare comes from agonists such as leuprolide, not from antagonists.",
+"D": "Degarelix lowers LH by blocking GnRH receptors."
 },
 "questionBankCategory": "GENERATED",
 "origin": "GENERATED",
@@ -21396,19 +21396,19 @@
 "questionType": "MCQ",
 "stem": "Which effect of androgens in women may be irreversible?",
 "choices": {
-"A": "Deepening of the voice",
+"A": "A deeper voice",
 "B": "Oily skin",
-"C": "Acne",
-"D": "Menstrual changes"
+"C": "Acne breakouts",
+"D": "Missed periods"
 },
 "correctAnswer": "A",
-"correctAnswerText": "Deepening of the voice",
+"correctAnswerText": "A deeper voice",
 "rationale": "Voice changes and clitoral enlargement may persist after stopping.",
 "choiceRationales": {
-"A": "Correct.",
-"B": "Resolves.",
-"C": "Acne usually clears.",
-"D": "Resolves."
+"A": "Correct. Androgen effects on the larynx are usually permanent even after the drug is stopped.",
+"B": "Oily skin resolves when androgen exposure ends.",
+"C": "Acne usually improves after the androgen is stopped.",
+"D": "Menstrual changes reverse once the androgen is stopped."
 },
 "questionBankCategory": "GENERATED",
 "origin": "GENERATED",
@@ -21428,18 +21428,18 @@
 "stem": "Finasteride reduces prostate size by:",
 "choices": {
 "A": "Blocking androgen receptors",
-"B": "Inhibiting type 2 5-alpha reductase, lowering DHT",
-"C": "Lowering LH",
+"B": "Inhibiting 5-alpha reductase type 2",
+"C": "Lowering LH secretion",
 "D": "Relaxing prostate smooth muscle"
 },
 "correctAnswer": "B",
-"correctAnswerText": "Inhibiting type 2 5-alpha reductase, lowering DHT",
+"correctAnswerText": "Inhibiting 5-alpha reductase type 2",
 "rationale": "It takes months to work and also lowers PSA by about half.",
 "choiceRationales": {
-"A": "That is flutamide or bicalutamide.",
-"B": "Correct.",
-"C": "Not its action.",
-"D": "That is tamsulosin."
+"A": "Androgen receptor blockade describes flutamide and bicalutamide.",
+"B": "Correct. Finasteride lowers DHT, the main androgen driving prostate growth.",
+"C": "Lowering LH describes GnRH agonists and antagonists.",
+"D": "Relaxing prostate smooth muscle describes alpha-1 blockers such as tamsulosin."
 },
 "questionBankCategory": "GENERATED",
 "origin": "GENERATED",
@@ -21456,19 +21456,19 @@
 "questionType": "MCQ",
 "stem": "Flutamide is added when starting leuprolide for prostate cancer to:",
 "choices": {
-"A": "Block the effect of the initial testosterone flare",
+"A": "Block the initial testosterone flare",
 "B": "Inhibit DHT synthesis",
 "C": "Prevent hot flushes",
-"D": "Increase LH"
+"D": "Increase LH release"
 },
 "correctAnswer": "A",
-"correctAnswerText": "Block the effect of the initial testosterone flare",
+"correctAnswerText": "Block the initial testosterone flare",
 "rationale": "Androgen receptor blockade prevents bone pain and other flare symptoms.",
 "choiceRationales": {
-"A": "Correct.",
-"B": "That is finasteride.",
-"C": "It does not prevent them.",
-"D": "Not the goal."
+"A": "Correct. Leuprolide first raises testosterone, and flutamide blocks androgen receptors during that flare.",
+"B": "DHT synthesis is blocked by finasteride, not flutamide.",
+"C": "Flutamide does not prevent hot flushes, which come from low testosterone.",
+"D": "Flutamide does not raise LH as a goal; the aim is to block androgen action."
 },
 "questionBankCategory": "GENERATED",
 "origin": "GENERATED",
@@ -21485,19 +21485,19 @@
 "questionType": "MCQ",
 "stem": "Spironolactone helps hirsutism in women because it:",
 "choices": {
-"A": "Blocks androgen receptors and lowers androgen synthesis",
-"B": "Raises SHBG directly",
-"C": "Is a progestin",
-"D": "Is an aromatase inhibitor"
+"A": "It blocks androgen receptors",
+"B": "It raises SHBG directly",
+"C": "It acts as a progestin",
+"D": "It inhibits the aromatase enzyme"
 },
 "correctAnswer": "A",
-"correctAnswerText": "Blocks androgen receptors and lowers androgen synthesis",
+"correctAnswerText": "It blocks androgen receptors",
 "rationale": "It is often combined with an oral contraceptive.",
 "choiceRationales": {
-"A": "Correct.",
-"B": "Not its main action.",
-"C": "Not a progestin.",
-"D": "Not its action."
+"A": "Correct. Spironolactone blocks androgen receptors in hair follicles and also lowers androgen synthesis.",
+"B": "Raising SHBG is an effect of combined oral contraceptives, not spironolactone.",
+"C": "Spironolactone is an aldosterone and androgen antagonist, not a progestin.",
+"D": "Aromatase inhibitors lower estrogen and do not treat hirsutism."
 },
 "questionBankCategory": "GENERATED",
 "origin": "GENERATED",
@@ -21516,19 +21516,19 @@
 "questionType": "MCQ",
 "stem": "Mifepristone is combined with misoprostol for early pregnancy termination because it:",
 "choices": {
-"A": "Blocks progesterone receptors so the decidua breaks down",
-"B": "Blocks oxytocin receptors",
-"C": "Is a prostaglandin",
-"D": "Stimulates progesterone receptors"
+"A": "It blocks progesterone receptors",
+"B": "It blocks oxytocin receptors",
+"C": "It is a prostaglandin analog",
+"D": "It stimulates progesterone receptors"
 },
 "correctAnswer": "A",
-"correctAnswerText": "Blocks progesterone receptors so the decidua breaks down",
+"correctAnswerText": "It blocks progesterone receptors",
 "rationale": "It also blocks glucocorticoid receptors at higher doses.",
 "choiceRationales": {
-"A": "Correct.",
-"B": "That is atosiban.",
-"C": "Misoprostol is the prostaglandin.",
-"D": "It is an antagonist."
+"A": "Correct. Without progesterone action, the decidua breaks down and the cervix softens; misoprostol then contracts the uterus.",
+"B": "Atosiban blocks oxytocin receptors and is used as a tocolytic.",
+"C": "Misoprostol is the prostaglandin; mifepristone is an antiprogestin.",
+"D": "Stimulating progesterone receptors would support, not end, the pregnancy."
 },
 "questionBankCategory": "GENERATED",
 "origin": "GENERATED",
@@ -21576,19 +21576,19 @@
 "questionType": "MCQ",
 "stem": "A woman receiving magnesium sulfate loses her patellar reflexes. What should be done?",
 "choices": {
-"A": "Add terbutaline",
-"B": "Stop the infusion and give calcium gluconate",
-"C": "Increase the dose",
-"D": "Give oxytocin"
+"A": "Add a terbutaline dose",
+"B": "Stop it and give calcium gluconate",
+"C": "Increase the infusion rate",
+"D": "Start an oxytocin drip"
 },
 "correctAnswer": "B",
-"correctAnswerText": "Stop the infusion and give calcium gluconate",
+"correctAnswerText": "Stop it and give calcium gluconate",
 "rationale": "Loss of reflexes comes before respiratory depression in magnesium toxicity.",
 "choiceRationales": {
-"A": "Not the antidote.",
-"B": "Correct.",
-"C": "This worsens toxicity.",
-"D": "Not relevant."
+"A": "Terbutaline is a tocolytic and does not reverse magnesium toxicity.",
+"B": "Correct. Lost reflexes signal magnesium toxicity; stopping the drip and giving calcium reverses it before breathing is affected.",
+"C": "More magnesium would worsen the toxicity and risk respiratory arrest.",
+"D": "Oxytocin has nothing to do with magnesium toxicity."
 },
 "questionBankCategory": "GENERATED",
 "origin": "GENERATED",
@@ -21605,19 +21605,19 @@
 "questionType": "MCQ",
 "stem": "Indomethacin used as a tocolytic after 32 weeks can cause:",
 "choices": {
-"A": "Neonatal hyperglycemia",
-"B": "Premature closure of the fetal ductus arteriosus",
+"A": "Neonatal high blood glucose",
+"B": "Early closure of the fetal ductus",
 "C": "Fetal tachycardia",
 "D": "Maternal hypertension"
 },
 "correctAnswer": "B",
-"correctAnswerText": "Premature closure of the fetal ductus arteriosus",
+"correctAnswerText": "Early closure of the fetal ductus",
 "rationale": "Prostaglandins keep the ductus open; NSAIDs remove that effect.",
 "choiceRationales": {
-"A": "Not typical.",
-"B": "Correct.",
-"C": "Not typical.",
-"D": "Not typical."
+"A": "Neonatal hypoglycemia, not hyperglycemia, is linked to beta-agonist tocolytics.",
+"B": "Correct. Prostaglandins keep the ductus open, so indomethacin late in pregnancy can close it early.",
+"C": "Fetal tachycardia is linked to beta-agonists such as terbutaline.",
+"D": "Indomethacin is not known for causing maternal hypertension."
 },
 "questionBankCategory": "GENERATED",
 "origin": "GENERATED",
@@ -21637,18 +21637,18 @@
 "stem": "Ergonovine should be avoided in postpartum hemorrhage when the mother has:",
 "choices": {
 "A": "Asthma",
-"B": "Hypertension or preeclampsia",
+"B": "Preeclampsia",
 "C": "Uterine atony",
 "D": "Diabetes"
 },
 "correctAnswer": "B",
-"correctAnswerText": "Hypertension or preeclampsia",
+"correctAnswerText": "Preeclampsia",
 "rationale": "Ergot alkaloids cause vasoconstriction as well as sustained uterine contraction.",
 "choiceRationales": {
-"A": "Carboprost is the concern in asthma.",
-"B": "Correct.",
-"C": "Atony is the indication.",
-"D": "Not a contraindication."
+"A": "Asthma is a reason to avoid carboprost (PGF2-alpha), not ergonovine.",
+"B": "Correct. Ergonovine constricts vessels and can cause a dangerous rise in blood pressure in hypertension or preeclampsia.",
+"C": "Uterine atony is the reason to give ergonovine, not a reason to avoid it.",
+"D": "Diabetes is not a contraindication to ergonovine."
 },
 "questionBankCategory": "GENERATED",
 "origin": "GENERATED",
@@ -21665,19 +21665,19 @@
 "questionType": "MCQ",
 "stem": "High doses of oxytocin can cause water intoxication because oxytocin:",
 "choices": {
-"A": "Resembles vasopressin and has antidiuretic action",
-"B": "Is a diuretic",
-"C": "Blocks aldosterone",
-"D": "Raises sodium"
+"A": "It has antidiuretic action",
+"B": "It acts as a diuretic",
+"C": "It blocks aldosterone",
+"D": "It raises plasma sodium"
 },
 "correctAnswer": "A",
-"correctAnswerText": "Resembles vasopressin and has antidiuretic action",
+"correctAnswerText": "It has antidiuretic action",
 "rationale": "The two peptides differ by only two amino acids.",
 "choiceRationales": {
-"A": "Correct.",
-"B": "It holds water.",
-"C": "Not its action.",
-"D": "Sodium falls."
+"A": "Correct. Oxytocin resembles vasopressin and at high doses acts on V2 receptors, retaining water.",
+"B": "A diuretic would cause water loss, not water intoxication.",
+"C": "Blocking aldosterone causes salt loss but not water intoxication.",
+"D": "Water intoxication lowers plasma sodium; it does not raise it."
 },
 "questionBankCategory": "GENERATED",
 "origin": "GENERATED",
@@ -21725,19 +21725,19 @@
 "questionType": "MCQ",
 "stem": "Alprostadil is given to a newborn with ductus-dependent cyanotic heart disease to:",
 "choices": {
-"A": "Lower pulmonary pressure permanently",
+"A": "Lower lung pressures",
 "B": "Close the ductus",
 "C": "Stimulate breathing",
-"D": "Keep the ductus arteriosus open until surgery"
+"D": "Keep the ductus open"
 },
 "correctAnswer": "D",
-"correctAnswerText": "Keep the ductus arteriosus open until surgery",
+"correctAnswerText": "Keep the ductus open",
 "rationale": "Apnea is a known adverse effect, so monitoring is needed.",
 "choiceRationales": {
-"A": "Not its role.",
-"B": "Indomethacin closes it.",
-"C": "It can cause apnea.",
-"D": "Correct."
+"A": "It does not permanently lower pulmonary pressure; its job is ductal patency.",
+"B": "Closing the ductus is done with indomethacin or ibuprofen.",
+"C": "Alprostadil can cause apnea; it does not stimulate breathing.",
+"D": "Correct. Alprostadil (PGE1) keeps the ductus arteriosus open until the heart defect can be repaired."
 },
 "questionBankCategory": "GENERATED",
 "origin": "GENERATED",

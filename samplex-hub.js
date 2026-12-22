@@ -3524,8 +3524,8 @@ function comparisonBoxes(parts, neutralFace) {
       var keep = block.slice(0, marks[0].start);
       marks.forEach(function(cur, index) {
         var end = index + 1 < marks.length ? marks[index + 1].start : block.length;
-        var body = sxPlainRatioKey(block.slice(cur.body, end));
-        if (body && letters.indexOf(cur.label) >= 0 && body === exact[cur.label]) removed = true;
+        var body = sxPlainRatioKey(block.slice(cur.body, end)), bare = body.replace(/^(?:in)?correct\b[.:,;\s-]*/i, '');
+        if (body && letters.indexOf(cur.label) >= 0 && (body === exact[cur.label] || letters.some(function(l) { return exact[l] && (exact[l] === body || exact[l] === bare); }))) removed = true;
         else keep += block.slice(cur.start, end);
       });
       parts[p] = keep;
@@ -3601,11 +3601,83 @@ function comparisonBoxes(parts, neutralFace) {
       if (group.length < 2) continue;
       group.sort(function(a, b) { return letters.indexOf(a) - letters.indexOf(b); });
       labels[h] = group;
-      texts[h] = joined.filter(function(t) { return plain(t); }).map(function(t) { return String(t).trim(); }).join(' ');
+      var jt = joined.filter(function(t) { return plain(t); }).map(function(t) { return String(t).trim(); });
+      texts[h] = (jt.length === group.length && sxSharedReason(r, group, jt)) || jt.join(' ');
       var seen = Object.create(null), keep = [];
       group.forEach(function(m) { (cut && cut[m] && !(textOnly[m] && keep.length) ? [cut[m]] : []).forEach(function(x) { if (!seen[x]) { seen[x] = 1; keep.push(x); } }); cuts[m] = []; });
       cuts[h] = keep;
     }
+  }
+  /* Shared reason for wrong choices that say the same thing: when each note
+     opens with its own choice's name, show the shortest once as "Each ...". */
+  function sxSharedReason(r, group, joined) {
+    var bodies = [], ok = group.length === joined.length;
+    group.forEach(function(m, i) {
+      if (!ok) return;
+      var t = String(joined[i] || '').trim(), n = plain(r.choices[m] || '').trim();
+      if (!n || t.toLowerCase().indexOf(n.toLowerCase()) !== 0) { ok = false; return; }
+      var rest = t.slice(n.length).replace(/^\s*(?:\([^)]*\)\s*)?/, '');
+      if (!/^[a-z]/.test(rest)) { ok = false; return; }
+      bodies.push(rest);
+    });
+    if (ok && bodies.length) {
+      bodies.sort(function(a, b) { return a.length - b.length; });
+      return 'Each ' + bodies[0];
+    }
+    var names = group.map(function(m) { return plain(r.choices[m] || '').trim().toLowerCase(); }).filter(Boolean);
+    var short = joined.slice().sort(function(a, b) { return String(a).length - String(b).length; })[0];
+    if (short && !names.some(function(n) { return String(short).toLowerCase().indexOf(n) >= 0; })) return String(short).trim();
+    return '';
+  }
+  /* Choice order. Plain multiple-choice questions show their choices in a new
+     order each round, unless a choice points at other choices or at order
+     ("both A and B", "all of the above") or a note names choices by letter
+     in a way that can't be moved with them. Answers are always stored under
+     the original letters; only the letters shown change. */
+  var SX_ORDER_RE = /\b(?:all|none|both|neither|either)\b|\b(?:above|below|of these|preceding|following)\b|\b[A-J]\s*(?:,|&|\+|and|or)\s*[A-J]\b|^\s*\(?[A-J1-9]\)?\s*$|^\s*(?:I|II|III|IV|V)\b|\b(?:1|2|3|4|I|II|III|IV)\s*(?:,|&|and)\s*(?:2|3|4|II|III|IV)\b|\bonly\b/i;
+  var SX_LET_SAFE = /\b(?:Choices?|Options?|Letters?)\s+[A-J](?:\s*(?:,|&|and|or)\s*[A-J])*\b|\((?:Choice\s+)?[A-J]\)|(?:^|\n|<br\s*\/?>)[ \t]*\(?[A-J][.):](?=\s)/gi;
+  function sxLooseLetters(t) {
+    t = String(t || '').replace(SX_LET_SAFE, ' ');
+    var re = /(^|[^A-Za-z0-9])([A-J])(?![A-Za-z0-9])/g, m;
+    while ((m = re.exec(t))) {
+      var before = t.slice(Math.max(0, m.index - 14), m.index + m[1].length).toLowerCase(), after = t.slice(re.lastIndex, re.lastIndex + 12);
+      if (m[2] === 'A' && /^ [a-z]/.test(after)) continue;
+      if (/^[-–]/.test(after) || /^\.? ?(?:coli|cells?\b|lymph)/i.test(after) || /^ cells?\b/i.test(after)) continue;
+      if (/(?:vitamin|hepatitis|type|group|class|factor|protein|phase|stage|grade|schedule|zone|band|apo|ig|complex|site|chain|subunit|ring|influenza|panel|toxin|coenzyme|cluster|category|plan|hba1|hb|wave|point|level|tier|step|part|section|set|form|version|lead)\s*$/.test(before)) continue;
+      return true;
+    }
+    return false;
+  }
+  function sxChoiceOrder(q, r) {
+    var ls = q.letters || [];
+    if (ls.length < 3 || q.open) return null;
+    if (ls.some(function(l) { return SX_ORDER_RE.test(plain(r.choices[l] || '')); })) return null;
+    if (ls.every(function(l) { return /^[\s\d.,%<>=+\-–\/]+(?:\s*[a-zµμ%\/]+)?$/i.test(plain(r.choices[l] || '')); })) return null;
+    if (/(?:^|\s)\(?[A-J][.)]\s/.test(String(r.stem || '')) || sxLooseLetters(r.stem)) return null;
+    var notes = [r.rationale].concat(ls.map(function(l) { return r.choiceRationales && r.choiceRationales[l]; }));
+    if (notes.some(sxLooseLetters)) return null;
+    var seed = String(q.id) + '|' + ((S.rounds && S.rounds.length) || 0), h = 0;
+    for (var i = 0; i < seed.length; i++) h = (h * 31 + seed.charCodeAt(i)) | 0;
+    var out = ls.slice(), rnd = function() { h = (h * 1103515245 + 12345) | 0; return ((h >>> 0) % 100000) / 100000; };
+    for (var j = out.length - 1; j > 0; j--) { var k = Math.floor(rnd() * (j + 1)), t = out[j]; out[j] = out[k]; out[k] = t; }
+    return out;
+  }
+  function sxRemapLetters(t, map) {
+    if (typeof t !== 'string' || !map) return t;
+    var f = function(l) { return map[l.toUpperCase()] ? '\u0000' + map[l.toUpperCase()] : l; };
+    return t.replace(SX_LET_SAFE, function(all) { return all.replace(/([^A-Za-z]|^)([A-J])(?![A-Za-z])/g, function(x, a, l) { return a + f(l); }); }).replace(/\u0000/g, '');
+  }
+  var sxShown = { id: '', toOrig: null };
+  /* When an explanation's "X. Correct." line backs a different choice than the
+     key, say so instead of hiding it. Returns that choice's original letter. */
+  function sxKeyConflict(r, letters, key) {
+    var main = String(r.rationale || ''), re = /(?:^|\n|<br\s*\/?>)[ \t]*\(?[A-J][.):][ \t]+correct\b[.:,;\s-]*([^\n]+)/gi, m, hit = '';
+    var notes = {}; letters.forEach(function(l) { notes[l] = sxPlainRatioKey(r.choiceRationales && r.choiceRationales[l]); });
+    while ((m = re.exec(main))) {
+      var body = sxPlainRatioKey(m[1]);
+      letters.forEach(function(l) { if (!hit && body && notes[l] && notes[l] === body && l !== key) hit = l; });
+    }
+    return hit;
   }
   var sxModifiedErgotaminePick = '';
   function sxModifiedErgotamine(q) { return !!q && String(q.id)==='YL2DOC-PHARMA-B2029-C-E8AEE2B04B'; }
@@ -3689,6 +3761,10 @@ function comparisonBoxes(parts, neutralFace) {
       }
     }
     var ratioPlan = x && !q.open && !worked && !tf ? sxChoiceRatioPlan(r,q.letters,q.cut,q.key) : null;
+    var ord = !q.open && !qcs && !tf && !tfl && !simpleTF && !idOpen && !worked ? sxChoiceOrder(q, r) : null, show = null;
+    if (ord) { show = {}; var back = {}; ord.forEach(function(l, i) { var d = String.fromCharCode(65 + i); show[l] = d; back[d] = l; }); sxShown = { id: q.id, toOrig: back }; }
+    else sxShown = { id: q.id, toOrig: null };
+    var L = function(l) { return show && show[l] ? show[l] : l; }, RM = function(t) { return show ? sxRemapLetters(t, show) : t; };
     var out = q.open ? '' : eliminated(q);
     var html = (S.tab === 'sbr' ? sbBar(q) : '') + '<div class="sxTags"><span class="sxTag s-yr">' + esc(q.yr) + '</span>' +
       (q.rs ? '<span class="sxTag s-rep" title="Asked in these batches">🔁 Repeated ' + q.rs.n + '×: ' + esc(q.rs.yrs.join(' · ')) + '</span>' : '') + (TYN > 1 ? '<span class="sxTag s-ty">' + esc(q.ty) + '</span>' : '') + '<span class="sxTag">' + esc(q.tp) + '</span>' +
@@ -3714,7 +3790,7 @@ function comparisonBoxes(parts, neutralFace) {
         var kw = r.choiceRationales && r.choiceRationales[q.key], other = q.letters.filter(function (l) { return l !== q.key; })[0], ow = r.choiceRationales && r.choiceRationales[other];
         mainRatio = [mainRatio, kw, ow].map(sxTFWhy).filter(function (v) { return plain(v).length > 8; })[0] || '';
       }
-      html += '<div class="sxOpts' + (tfl ? ' s-tf' + (x ? ' s-done' : '') : '') + '">' + q.letters.map(function (l) {
+      html += '<div class="sxOpts' + (tfl ? ' s-tf' + (x ? ' s-done' : '') : '') + '">' + (ord || q.letters).map(function (l) {
         var cl = '', bl = '';
         if (x) { cl = l === q.key ? 's-ok' : (l === x.p ? 's-bad' : 's-dim'); bl = l === q.key ? 's-key' : (l === x.p ? 's-pick' : ''); }
         else if (h >= 2 && l === out) cl = 's-out';
@@ -3729,12 +3805,13 @@ function comparisonBoxes(parts, neutralFace) {
           }
           var cutList = ratioPlan ? ratioPlan.cuts[l] || [] : (q.cut[l] ? [q.cut[l]] : []);
           if (plain(rt) || cutList.length) {
-            why = '<div class="sxWhy rBlocks">' + (tied ? '<div class="s-h"><strong>Choices '+esc(tied.join(', '))+'</strong></div>' : '') + (tf && plain(rt) ? '<div class="s-h"><strong>Additional explanation' + (simpleTF ? '' : ': ' + rich(r.choices[l])) + '</strong></div>' : '') + rationaleRich(rt || '') +
+            if (show) rt = RM(rt);
+            why = '<div class="sxWhy rBlocks">' + (tied ? '<div class="s-h"><strong>Choices '+esc(tied.map(L).sort().join(', '))+'</strong></div>' : '') + (tf && plain(rt) ? '<div class="s-h"><strong>Additional explanation' + (simpleTF ? '' : ': ' + rich(r.choices[l])) + '</strong></div>' : '') + rationaleRich(rt || '') +
               cutList.map(function (c) { return '<div class="sxCut">' + img(c, 'Reference for choice' + (tied ? 's ' + tied.join(', ') : ' ' + l)) + '</div>'; }).join('') + '</div>';
           }
         }
         return '<div class="sxBlock ' + bl + '">' +
-          '<button class="sxOpt ' + cl + '" data-l="' + l + '" ' + (x ? 'disabled' : '') + '><span class="s-L">' + l + '</span><span>' + (tfl ? tfl[l] : questionFace(r.choices[l], x)) + '</span></button>' +
+          '<button class="sxOpt ' + cl + '" data-l="' + l + '" ' + (x ? 'disabled' : '') + '><span class="s-L">' + L(l) + '</span><span>' + (tfl ? tfl[l] : questionFace(r.choices[l], x)) + '</span></button>' +
           why + '</div>';
       }).join('') + '</div>';
     }
@@ -3749,7 +3826,7 @@ function comparisonBoxes(parts, neutralFace) {
         var a0 = accepted(q)[0] || '';
         html += '<div class="sxHint"><b>Hint 2 · Clue:</b> starts with “' + esc(a0.slice(0, Math.max(1, Math.ceil(a0.length / 4)))) + '…” (' + a0.split(/\s+/).length + ' word' + (a0.split(/\s+/).length > 1 ? 's' : '') + ')</div>';
       } else if (out) {
-        html += '<div class="sxHint"><b>Hint 2 · Eliminate ' + (qcs ? esc((qcButtonsList(q, qcs, x).filter(function (b) { return b.letter === out; })[0] || {}).shown ? QC_SHOW[qcButtonsList(q, qcs, x).filter(function (b) { return b.letter === out; })[0].shown] : out) : out) + ':</b> ' + rich(plain(r.choiceRationales && r.choiceRationales[out]) ? r.choiceRationales[out] : 'this choice does not fit the stem.') + '</div>';
+        html += '<div class="sxHint"><b>Hint 2 · Eliminate ' + (qcs ? esc((qcButtonsList(q, qcs, x).filter(function (b) { return b.letter === out; })[0] || {}).shown ? QC_SHOW[qcButtonsList(q, qcs, x).filter(function (b) { return b.letter === out; })[0].shown] : out) : L(out)) + ':</b> ' + rich(plain(r.choiceRationales && r.choiceRationales[out]) ? RM(r.choiceRationales[out]) : 'this choice does not fit the stem.') + '</div>';
       } else html += '<div class="sxHint"><b>Hint 2 · Clue:</b> check what the question is asking you to decide.</div>';
     }
     html += '</div>';
@@ -3761,7 +3838,7 @@ function comparisonBoxes(parts, neutralFace) {
       } else if (showFeedbackBox) {
         html += '<div class="sxFb ' + (x.ok ? 's-ok' : 's-bad') + '"><div class="sxVd">' + (x.ok ? '✔ Correct' : '✘ Not quite.') + '</div>';
       } else if (!qcs) {
-        html += '<span class="sxSrOnly">Incorrect. You picked ' + esc(x.p) + '. Correct answer: ' + esc(q.key) + '. ' +
+        html += '<span class="sxSrOnly">Incorrect. You picked ' + esc(L(x.p)) + '. Correct answer: ' + esc(L(q.key)) + '. ' +
           esc(plain(r.choices[q.key] || r.correctAnswerText || '')) + '</span>';
       }
       if (q.open) {
@@ -3778,11 +3855,13 @@ function comparisonBoxes(parts, neutralFace) {
       } else if (showFeedbackBox && simpleTF) {
         html += '<span class="sxSrOnly">Correct answer: '+esc(plain(r.choices[q.key]))+'</span>';
       } else if (showFeedbackBox) {
-        html += '<div class="sxAns">Answer: ' + esc(q.key) + '. ' + rich(r.choices[q.key] || r.correctAnswerText || '') + '</div>';
+        html += '<div class="sxAns">Answer: ' + esc(L(q.key)) + '. ' + rich(r.choices[q.key] || r.correctAnswerText || '') + '</div>';
       }
       if (showFeedbackBox) html += '</div>';
+      var kc = !q.open && !qcs && !tf && !tfl ? sxKeyConflict(r, q.letters, q.key) : '';
+      if (kc) html += '<p class="sxNote" role="note">The answer key says ' + esc(L(q.key)) + ', but this item’s explanation backs ' + esc(L(kc)) + ', ' + esc(plain(r.choices[kc] || '')) + '.</p>';
       var rImgs = (r.rationaleImages || []).filter(Boolean);
-      var ratioDisplay = ratioPlan ? ratioPlan.main : mainRatio;
+      var ratioDisplay = RM(ratioPlan ? ratioPlan.main : mainRatio);
       var diag = !q.open && (worked || plain(mainRatio) || (tf && rImgs.length)) ? teachingDiagram(q) : '';
       var showRImgs = rImgs.length && (tf || tfl || plain(mainRatio).length > 40);
       var tfFig = tfl && typeof tfCuts !== 'undefined' && tfCuts.length ? '<div class="sxFig">' + tfCuts.map(function (c) { return img(c, 'Reference from the trans'); }).join('') + '</div>' : '';
@@ -4233,7 +4312,7 @@ function comparisonBoxes(parts, neutralFace) {
     if(gk&&(/^[A-J]$/.test(k)||k==='H'||k==='S'))return;
     var cqc = cq && !asking ? sxQC(cq) : null;
     if (cqc && /^[A-J]$/.test(k)) { var cb = qcButtonsList(cq, cqc, S.ans[cq.id])[k.charCodeAt(0) - 65]; if (cb) { answer(cb.letter); e.preventDefault(); } }
-    else if (/^[A-J]$/.test(k) && cq && cq.letters.indexOf(k) >= 0) { answer(k); e.preventDefault(); }
+    else if (/^[A-J]$/.test(k) && cq && (sxShown.id === cq.id && sxShown.toOrig ? sxShown.toOrig[k] : cq.letters.indexOf(k) >= 0 && k)) { answer(sxShown.id === cq.id && sxShown.toOrig ? sxShown.toOrig[k] : k); e.preventDefault(); }
     else if (e.key === 'ArrowLeft') { go(-1); e.preventDefault(); }
     else if (e.key === 'ArrowRight') { go(1); e.preventDefault(); }
     else if (k === 'H') hint();
