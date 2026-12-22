@@ -158,6 +158,7 @@
     '#sxHub .sxRat{margin-top:8px;font-size:14px;color:var(--ink)}#sxHub .sxRat .s-h{font-weight:700;color:var(--mute);margin-right:6px}',
     '#sxHub .sxXp{margin-top:10px;font-size:14px;background:var(--p2);border:1px solid var(--line);border-radius:6px;padding:10px 12px;color:var(--ink)}',
     '#sxHub .sxXp summary{cursor:pointer;font-weight:700;color:var(--blue)}',
+    '#sxHub .sxOl{margin:10px 0 8px;border:1px solid var(--line);border-radius:6px;background:var(--p);overflow:hidden}#sxHub .sxOlTog{display:flex;justify-content:space-between;width:100%;text-align:left;background:none;border:0;padding:9px 12px;font:700 13px Arial,Helvetica,sans-serif;color:var(--ink);cursor:pointer}#sxHub .sxOlL,#sxHub .sxOlCs{list-style:none;margin:0;padding:0}#sxHub .sxOlL{max-height:42vh;overflow:auto;-webkit-overflow-scrolling:touch;border-top:1px solid var(--line)}#sxHub .sxOlLi+.sxOlLi{border-top:1px solid var(--line)}#sxHub .sxOlLes,#sxHub .sxOlC{display:flex;align-items:center;gap:8px;width:100%;background:none;border:0;text-align:left;font:inherit;color:var(--ink);cursor:pointer;min-height:40px}#sxHub .sxOlLes{padding:7px 12px;font-weight:700;font-size:14px}#sxHub .sxOlLi.s-cur>.sxOlLes{color:var(--blue)}#sxHub .sxOlCar{flex:none;width:1em;color:var(--mute)}#sxHub .sxOlC{padding:5px 12px 5px 34px;font-size:13px;color:var(--mute);border-left:3px solid transparent}#sxHub .sxOlC.s-cur{color:var(--ink);font-weight:700;background:var(--p2);border-left-color:var(--blue)}#sxHub .sxOlC.s-done .sxOlP{color:var(--okln);font-weight:700}#sxHub .sxOlC.s-part .sxOlP{color:var(--blue)}#sxHub .sxOlN{flex:none;min-width:1.7em;color:var(--mute);font-weight:700}#sxHub .sxOlT{flex:1;min-width:0}#sxHub .sxOlP{flex:none;font-size:12px;color:var(--mute)}#sxHub .sxOlBar{flex:none;width:56px;height:5px;border-radius:3px;background:var(--line);overflow:hidden;display:block}#sxHub .sxOlBar b{display:block;height:100%;background:var(--blue)}#sxHub .sxOlGrp{padding:7px 12px 2px 34px;font:700 10.5px Arial,Helvetica,sans-serif;letter-spacing:.05em;text-transform:uppercase;color:var(--mute)}',
     '#sxHub .sxOpts.s-tf{display:flex;flex-wrap:wrap;gap:8px}#sxHub .sxOpts.s-tf>.sxBlock{flex:1 1 40%;min-width:0;margin:0}#sxHub .sxOpts.s-tf.s-done>.sxBlock{flex-basis:100%}#sxHub .sxOpts.s-tf .s-L{display:none}#sxHub .sxOpts.s-tf .sxOpt{justify-content:center;text-align:center;font-weight:700;min-height:48px}',
     '#sxHub .sxcList{margin:8px 0 4px;border:1px solid var(--line);border-radius:6px;background:var(--p);overflow:hidden}#sxHub .sxcHd{font:700 11px Arial,Helvetica,sans-serif;letter-spacing:.05em;text-transform:uppercase;color:var(--mute);padding:7px 10px;border-bottom:1px solid var(--line)}#sxHub .sxcList ol{list-style:none;margin:0;padding:0}#sxHub .sxcList li+li{border-top:1px solid var(--line)}#sxHub .sxcItem{display:flex;gap:8px;align-items:baseline;width:100%;text-align:left;background:none;border:0;border-left:3px solid transparent;padding:7px 10px;font:inherit;font-size:13px;color:var(--mute);cursor:pointer}#sxHub .sxcItem.s-cur{border-left-color:var(--blue);color:var(--ink);font-weight:700;background:var(--p2)}#sxHub .sxcN{flex:none;min-width:2.2em}#sxHub .sxcT{flex:1;min-width:0}#sxHub .sxcM{flex:none;font-weight:700}#sxHub .sxcItem.s-ok .sxcM{color:var(--okln)}#sxHub .sxcItem.s-bad .sxcM{color:var(--badln)}',
     /* grouped matching sets */
@@ -941,6 +942,36 @@
   }
   /* The bar above a card in SBR mode: which concept, its questions as
      squares, and a way to move between concepts. */
+  /* The SBR outline: lessons in course order, each opening to its concepts
+     (grouped under the sheet topic when a lesson spans several), with
+     progress; the current concept is marked and any concept is one tap. */
+  var sbOutline = (function () { try { return localStorage.getItem('sxSbOutline') !== '0'; } catch (e) { return true; } })(), sbOpen = {};
+  function sbOutlineHtml(lessons, L, c) {
+    var h = '<div class="sxOl"><button type="button" class="sxOlTog" data-sbol="1" aria-expanded="' + sbOutline + '"><span>' + (sbOutline ? '▾' : '▸') + ' Lessons and concepts</span><span class="sxOlP">' + lessons.length + ' lessons</span></button>';
+    if (!sbOutline) return h + '</div>';
+    h += '<ol class="sxOlL">' + lessons.map(function (x, k) {
+      var open = sbOpen[k] != null ? sbOpen[k] : x === L, pct = x.total ? Math.round(100 * x.done / x.total) : 0;
+      var row = '<li class="sxOlLi' + (x === L ? ' s-cur' : '') + '"><button type="button" class="sxOlLes" data-sbles="' + k + '" aria-expanded="' + open + '"><span class="sxOlCar">' + (open ? '▾' : '▸') + '</span><span class="sxOlN">' + (k + 1) + '.</span><span class="sxOlT">' + esc(x.short) + '</span><i class="sxOlBar" aria-hidden="true"><b style="width:' + pct + '%"></b></i><span class="sxOlP">' + x.done + '/' + x.total + '</span></button>';
+      if (open) {
+        var dom = function (e) { var best = '', n = -1; Object.keys(e.tps).forEach(function (t) { if (e.tps[t] > n) { n = e.tps[t]; best = t; } }); return best; };
+        var groups = x.list.map(dom), multi = groups.filter(function (g, i) { return g && groups.indexOf(g) === i; }).length > 1, last = null;
+        row += '<ol class="sxOlCs">' + x.list.map(function (e, j) {
+          var head = '';
+          if (multi && groups[j] !== last) { last = groups[j]; head = '<li class="sxOlGrp" aria-hidden="true">' + esc(groups[j] || 'Other') + '</li>'; }
+          var cur = e.c === c, all = e.done >= e.n;
+          return head + '<li><button type="button" class="sxOlC' + (cur ? ' s-cur' : '') + (all ? ' s-done' : e.done ? ' s-part' : '') + '" data-clgo="' + e.at + '"' + (cur ? ' aria-current="true"' : '') + '><span class="sxOlN">' + (j + 1) + '.</span><span class="sxOlT">' + esc(e.c.label) + '</span><span class="sxOlP">' + (all ? '✔ ' : '') + e.done + '/' + e.n + '</span></button></li>';
+        }).join('') + '</ol>';
+      }
+      return row + '</li>';
+    }).join('') + '</ol>';
+    return h + '</div>';
+  }
+  function sbOlScroll() {
+    var list = $('#sxCard .sxOlL'), cur = list && list.querySelector('.sxOlC.s-cur');
+    if (!list || !cur) return;
+    var top = cur.offsetTop - list.offsetTop;
+    if (top < list.scrollTop || top > list.scrollTop + list.clientHeight - 40) list.scrollTop = Math.max(0, top - 60);
+  }
   function sbBar(q) {
     var c = q.cl; if (!c) return '';
     var from = idx, to = idx;
@@ -954,8 +985,9 @@
       var L = byL[k.lesson];
       if (!L) { L = byL[k.lesson] = { name: k.lesson, short: k.short || k.lesson, at: j, list: [], done: 0, total: 0 }; lessons.push(L); }
       L.total++; if (visibleRecorded(x)) L.done++;
-      if (!seen[k.id]) { seen[k.id] = { c: k, at: j, n: 0, done: 0 }; L.list.push(seen[k.id]); }
+      if (!seen[k.id]) { seen[k.id] = { c: k, at: j, n: 0, done: 0, tps: {} }; L.list.push(seen[k.id]); }
       seen[k.id].n++; if (visibleRecorded(x)) seen[k.id].done++;
+      if (!x.gen && x.tp) seen[k.id].tps[x.tp] = (seen[k.id].tps[x.tp] || 0) + 1;
     });
     var all = []; lessons.forEach(function (L) { L.list.forEach(function (e) { all.push(e); }); });
     var at = 0; all.forEach(function (e, k) { if (e.c === c) at = k; });
@@ -977,13 +1009,8 @@
       '<div class="sxClSub">Question ' + (idx - from + 1) + ' of ' + (to - from + 1) + ' in this concept' + (nGen ? ' (' + (to - from + 1 - nGen) + ' samplex, <span class="sxGenTxt">' + nGen + ' generated</span>)' : '') + ' · ' + L.done + ' of ' + L.total + ' answered in this lesson</div>' +
       '<div class="sxClDots">' + dots + '</div>' +
       (genAll ? '<div class="sxGenRow"><button type="button" class="sxBtn sxGenBtn' + (S.gen ? ' s-on' : '') + '" data-gen="1" aria-pressed="' + (S.gen ? 'true' : 'false') + '">' + (S.gen ? '✓ Generated questions included' : '➕ Include generated questions') + '</button><span>' + (genHere ? genHere + ' for this concept · ' : 'None for this concept yet · ') + genAll + ' in all, added after the samplex ones</span></div>' : '') +
+      sbOutlineHtml(lessons, L, c) +
       '<div class="sxClNav">' +
-      '<label class="sxClSel"><span>Lesson</span><select id="sxLesPick">' + lessons.map(function (x, k) {
-        return '<option value="' + x.at + '"' + (x === L ? ' selected' : '') + '>' + (k + 1) + '. ' + esc(x.short) + ' · ' + x.done + '/' + x.total + '</option>';
-      }).join('') + '</select></label>' +
-      '<label class="sxClSel"><span>Concept</span><select id="sxClPick">' + L.list.map(function (e, k) {
-        return '<option value="' + e.at + '"' + (e.c === c ? ' selected' : '') + '>' + (k + 1) + '. ' + esc(e.c.label) + ' (' + (e.done ? e.done + '/' : '') + e.n + ')</option>';
-      }).join('') + '</select></label>' +
       '<div class="sxClBtns"><button type="button" class="sxBtn" data-clgo="' + (at > 0 ? all[at - 1].at : '') + '"' + (at > 0 ? '' : ' disabled') + '>◀ Previous concept</button>' +
       '<button type="button" class="sxBtn" data-clgo="' + (at < all.length - 1 ? all[at + 1].at : '') + '"' + (at < all.length - 1 ? '' : ' disabled') + '>Next concept ▶</button></div></div></div>';
   }
@@ -3067,7 +3094,7 @@
     html += '</section>';
     html += padHtml(view[g.a]);
     html += '<div class="sxNav"><button class="sxNb" id="sxPrev"' + (g.a === 0 ? ' disabled' : '') + '>← Prev</button><span class="sxCtr">' + (g.a + 1) + '–' + (g.b + 1) + ' of ' + view.length + '</span><button class="sxNb" id="sxNext">' + (g.b === view.length - 1 ? 'Finish ✓' : 'Next →') + '</button></div>';
-    el.innerHTML = html; padMount();
+    el.innerHTML = html; padMount(); sbOlScroll();
   }
   var sxgDraft = {};
   function sxgCheck() {
@@ -3737,7 +3764,7 @@ function comparisonBoxes(parts, neutralFace) {
     html += '<div class="sxNav"><button class="sxNb" id="sxPrev" ' + (idx ? '' : 'disabled') + '>← Prev</button><span class="sxCtr">' + (idx + 1) + ' of ' + view.length + '</span><button class="sxNb" id="sxNext" >' + (idx < view.length - 1 ? 'Next →' : 'Finish ✓') + '</button></div>';
     if(mg&&mg.solo) html='<p class="sxNote"><button type="button" class="sxBtn" data-sxm-grouped="1">Return to grouped matching</button></p>'+html;
     if(mg&&mg.reason) html='<p class="sxNote">'+esc(mg.reason)+'</p>'+html;
-    el.innerHTML = html; padMount();
+    el.innerHTML = html; padMount(); sbOlScroll();
     var inp = $('#sxIdIn'); if (inp && document.activeElement && document.activeElement.closest && document.activeElement.closest('#sxHub')) inp.focus({ preventScroll: true });
   }
   /* When the current card was first shown, so an attempt can carry a response
@@ -4059,6 +4086,8 @@ function comparisonBoxes(parts, neutralFace) {
     if (t.id === 'sxSaveNote') { retryMs = 0; flush(); return; }
     if (t.dataset.pad) { padAct(t.dataset.pad); return; }
     if (t.dataset.gen) { S.gen = !S.gen; var keep = view[idx]; touch(); all(); if (keep && view.indexOf(keep) >= 0) { idx = view.indexOf(keep); soft(); } return; }
+    if (t.dataset.sbol) { sbOutline = !sbOutline; try { localStorage.setItem('sxSbOutline', sbOutline ? '1' : '0'); } catch (e2) {} soft(); var tg = $('.sxOlTog'); if (tg) tg.focus({ preventScroll: true }); return; }
+    if (t.dataset.sbles != null) { var lk = +t.dataset.sbles, isOpen = $('[data-sbles="' + lk + '"]').getAttribute('aria-expanded') === 'true'; sbOpen[lk] = !isOpen; soft(); var lb = $('[data-sbles="' + lk + '"]'); if (lb) lb.focus({ preventScroll: true }); return; }
     if (t.dataset.clgo) { idx = +t.dataset.clgo; asking = false; shownAt = Date.now(); soft(); touch(); $('#sxCard').scrollIntoView({ block: 'nearest' }); return; }
     if (t.classList.contains('sxTab')) { S.tab = t.dataset.tab; touch(); all(); return; }
     if (t.dataset.more) { chipOpen[t.dataset.more] = !chipOpen[t.dataset.more]; renderFilters(); return; }
