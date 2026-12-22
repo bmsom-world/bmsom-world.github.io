@@ -1,8 +1,8 @@
 /* BMSOM loader: validate the current Apps Script page before rendering;
-   retain cached HTML as an offline fallback. */
+   render cached HTML only after verified site access. */
 (function () {
   'use strict';
-  var CACHE_NAME = 'bmsom-page-v1';
+  var CACHE_NAME = 'bmsom-page-access-v2';
   var CACHE_KEY = 'bmsom-page-cache';
 
   function openCache() {
@@ -43,7 +43,7 @@
 
   function render(html, hash, checkForUpdate) {
     html = supportNestedNoteBullets(html);
-    var inject = '<script src="bridge.js"><\/script>' +
+    var inject = '<script src="bridge.js?v=access-1"><\/script>' +
       '<script src="/music.js" defer><\/script>' +
       '<script src="/microbiology-reviewer-link.js?v=samplex" defer><\/script>' +
       '<script src="/samplex-hub.js?v=46" defer><\/script>' +
@@ -59,7 +59,7 @@
     if (checkForUpdate) {
       inject += '<script>addEventListener("load",function(){setTimeout(function(){' +
         'window.__bmsomCheckForUpdate&&window.__bmsomCheckForUpdate();},5000);});<\/script>' +
-        '<script src="loader.js" data-role="updater"><\/script>';
+        '<script src="loader.js?v=access-1" data-role="updater"><\/script>';
     }
     var out = /<head[^>]*>/i.test(html)
       ? html.replace(/<head[^>]*>/i, function (m) { return m + inject; })
@@ -99,7 +99,7 @@
 
   // Validate the cached application bundle before rendering it. An old
   // cached frontend can otherwise retain outdated quiz-loading logic.
-  // Retain the cached page only as an offline/error fallback.
+  // Never render the cached application unless the server confirms site access.
   readCached().then(function (cached) {
     showStatus(cached ? 'Checking for the latest BMSOM…' : 'Loading BMSOM for the first time…');
     return fetchFresh(cached ? cached.hash : '').then(function (res) {
@@ -109,9 +109,6 @@
       }
       if (!res || !res.html) throw new Error('The server sent an empty page.');
       return saveCached(res.hash, res.html).then(function () { render(res.html, res.hash, true); });
-    }).catch(function (err) {
-      if (!cached) throw err;
-      render(cached.html, cached.hash, true);
     });
   }).catch(function (err) {
     showStatus('Could not load BMSOM: ' + ((err && err.message) || err) + '. Check your connection and reload.');
