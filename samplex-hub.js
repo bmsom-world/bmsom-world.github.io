@@ -2285,7 +2285,7 @@
       back.sort(function (a, b) { return behind[a.id] - behind[b.id]; });
       view = back.concat(view.filter(function (q) { return !behind[q.id]; }));
     }
-    view = sxgCluster(view);
+    if (typeof sxgCluster === 'function') view = sxgCluster(view);
     var p = S.pos[key], at = -1, next = -1;
     for (var i = 0; i < view.length; i++) if (view[i].id === p) { at = i; break; }
     if (freshView && !reviewing()) {
