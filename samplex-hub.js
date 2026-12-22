@@ -193,6 +193,7 @@
     '#sxHub .sxBarN{text-align:right;color:var(--dim);font-variant-numeric:tabular-nums}',
     '#sxHub .sxBtn.s-go{margin-top:10px}',
     '#sxHub .sxBarsWide li{grid-template-columns:1fr 150px 46px 40px}',
+    '#sxHub .sxRepD{margin:-2px 0 10px;font-size:12.5px;color:var(--mute)}#sxHub .sxRepD summary{cursor:pointer;font-weight:700;color:var(--gold,#c9a84a)}#sxHub .sxRepD ul{margin:6px 0 0;padding-left:18px}#sxHub .sxRepD li{margin:2px 0}#sxHub .sxRepD li.s-me{font-weight:700;color:var(--ink)}',
     '#sxHub .sxReps{list-style:none;margin:8px 0 0;padding:0;display:grid;gap:6px}',
     '#sxHub .sxRep{width:100%;display:grid;grid-template-columns:38px 1fr 110px 150px;align-items:center;gap:10px;text-align:left;padding:8px 10px;border:1px solid var(--line);border-radius:5px;background:var(--p2);color:var(--ink);font:inherit;font-size:12.5px;cursor:pointer}',
     '#sxHub .sxRep:hover{border-color:var(--gold,#c9a84a)}',
@@ -546,6 +547,165 @@
     return keep.sort().slice(0, 10).join(' ');
   }
 
+  /* ---------- repeats: one question asked again in another batch ----------
+     Questions are matched on their stem words and their answer: the same or
+     nearly the same stem (patient ages, punctuation and choice order may
+     differ) with the same keyed answer. A match only counts as a repeat when
+     the copies come from batches that cannot be the same year, so the two
+     transcriptions of one paper are not counted twice. The work runs in short
+     slices after the hub is on screen, so it never holds up the page. */
+  var RX_STOP = {};
+  ('a an the of to in on for with and or is are was were be been being this that these those which what ' +
+   'who whom whose how why when where from by as at into than then there it its his her their he she they ' +
+   'following true correct statement statements regarding about most likely all except not none best').split(' ')
+    .forEach(function (w) { RX_STOP[w] = 1; });
+  var RX_TRIVIAL = /^(?:t|f|true|false|yes|no|both|neither|all of the above|none of the above|all of these|none of these|[a-e]|[a-e] and [a-e]|[ivx]+(?: and [ivx]+)*)$/;
+  function rxWords(s) {
+    var t = String(s == null ? '' : s).replace(/<[^>]+>/g, ' ').replace(/\*\*|__/g, '')
+      .replace(/&nbsp;/g, ' ').replace(/&amp;/g, '&').toLowerCase();
+    if (t.normalize) t = t.normalize('NFKD').replace(/[\u0300-\u036f]/g, '');
+    t = t.replace(/^\s*(?:q(?:uestion)?\s*)?\(?\d{1,3}[.)\]:]\s+/, '');
+    return t.match(/[a-z0-9]+/g) || [];
+  }
+  function rxNorm(s) { return rxWords(s).join(' '); }
+  function rxSet(words) {
+    var o = {}, n = 0;
+    words.forEach(function (w) { if (w && !RX_STOP[w] && !o[w]) { o[w] = 1; n++; } });
+    return { w: o, n: n };
+  }
+  function rxSim(a, b) {
+    if (!a.n || !b.n) return 0;
+    var small = a.n <= b.n ? a : b, big = small === a ? b : a, k = 0;
+    for (var w in small.w) if (big.w[w]) k++;
+    return k / (a.n + b.n - k);
+  }
+  /* A batch year as a range [first, last, label]; null when unknown.
+     "≤2026" (an undated compilation made by that batch) is any year up to 2026. */
+  function rxYears(v) {
+    var s = String(v == null ? '' : v).trim(), m;
+    if ((m = s.match(/^(?:batch\s*)?b?\s*((?:19|20)\d\d)$/i))) return [+m[1], +m[1], m[1]];
+    if ((m = s.match(/^(?:≤|<=)\s*((?:19|20)\d\d)$/))) return [0, +m[1], '≤' + m[1]];
+    if ((m = s.match(/^((?:19|20)\d\d)\s*[–-]\s*((?:19|20)\d\d)$/))) return [+m[1], +m[2], m[1] + '–' + m[2]];
+    return null;
+  }
+  function rxItem(q) {
+    var r = q.raw, ch = {}, cs = {}, nc = 0;
+    (q.letters || []).forEach(function (l) {
+      ch[l] = rxNorm(r.choices && r.choices[l]);
+      if (ch[l] && !cs[ch[l]]) { cs[ch[l]] = 1; nc++; }
+    });
+    var ans = !q.open && q.key && ch[q.key] != null ? ch[q.key] : rxNorm(r.correctAnswerText || r.correctAnswer);
+    var words = rxWords(r.stem);
+    return { q: q, s: rxSet(words), full: words.join(' '), ans: ans, as: rxSet(ans.split(' ')),
+      triv: !ans || RX_TRIVIAL.test(ans), cs: cs, nc: nc,
+      y: rxYears(r.batchYear) || rxYears(r.samplexBatch) || rxYears(r.sourceYearBatch) };
+  }
+  function rxSame(a, b) {
+    if (!a.ans !== !b.ans || (a.nc > 0) !== (b.nc > 0)) return false;
+    /* the same answer reworded slightly ("Aspirin" / "Aspirin 325 mg") */
+    if (a.ans !== b.ans && (a.triv || b.triv || rxSim(a.as, b.as) < 0.8)) return false;
+    var sim = a.full === b.full ? 1 : rxSim(a.s, b.s), ov = -1;
+    if (a.nc && b.nc) { var k = 0; for (var c in a.cs) if (b.cs[c]) k++; ov = k / Math.min(a.nc, b.nc); }
+    /* Short or yes/no items say little in their stem, so they must match exactly. */
+    if (Math.min(a.s.n, b.s.n) < 5) return a.full === b.full && (ov < 0 || ov >= 0.75);
+    if (sim >= 0.9) return !a.triv || ov < 0 || ov >= 0.5;
+    if (a.triv) return false;
+    if (sim >= 0.8) return true;
+    return sim >= 0.7 && ov >= 0.75;
+  }
+  function rxLabelN(n) { return n >= 4 ? '4+ batches' : n + ' batches'; }
+  var RX = { key: '', ready: false, sets: [], job: 0 }, RXC = {};
+  function rxReady() { return RX.ready && RX.subj === SUBJ; }
+  function rxStart(subj, list) {
+    var key = subj + '|' + list.length;
+    if (list.length && list[0].rxk === key && list[list.length - 1].rxk === key && RXC[key]) { RXC[key].job = ++RX.job; RX = RXC[key]; return; }
+    var job = ++RX.job;
+    RX = { subj: subj, key: key, ready: false, sets: [], job: job };
+    var items = [], df = {}, par = [], index = {}, seen = [], i = 0, phase = 0;
+    function root(k) { while (par[k] !== k) { par[k] = par[par[k]]; k = par[k]; } return k; }
+    function one() {
+      if (phase === 0) {
+        var it = rxItem(list[i]); items.push(it); par.push(i); seen.push(-1);
+        for (var w in it.s.w) df[w] = (df[w] || 0) + 1;
+        return;
+      }
+      /* Prefix filtering: with words ordered rarest first, two stems sharing
+         at least 70% of their words (Jaccard) must share one of the first
+         n - ceil(0.7 n) + 1 words of each, so only those are indexed. */
+      var a = items[i], ws = Object.keys(a.s.w);
+      if (!ws.length) return;
+      ws.sort(function (x, y) { return df[x] - df[y] || (x < y ? -1 : 1); });
+      var pre = ws.slice(0, ws.length - Math.ceil(0.7 * ws.length) + 1);
+      for (var p = 0; p < pre.length; p++) {
+        var post = index[pre[p]] || (index[pre[p]] = []);
+        for (var k = 0; k < post.length; k++) {
+          var j = post[k]; if (seen[j] === i) continue; seen[j] = i;
+          var b = items[j];
+          if (b.s.n < 0.7 * a.s.n || a.s.n < 0.7 * b.s.n) continue;
+          if (a.ans !== b.ans && (a.triv || b.triv)) continue;
+          if (root(i) !== root(j) && rxSame(a, b)) par[root(i)] = root(j);
+        }
+        post.push(i);
+      }
+    }
+    function finish() {
+      var groups = {};
+      items.forEach(function (it, k) { it.q.rs = null; it.q.rc = ''; it.q.ry = it.y ? it.y[1] : -1; it.q.rxk = key; var r = root(k); (groups[r] || (groups[r] = [])).push(it); });
+      var sets = [];
+      Object.keys(groups).forEach(function (r) {
+        var m = groups[r]; if (m.length < 2) return;
+        var known = m.filter(function (it) { return it.y; }), apart = false;
+        for (var x = 0; x < known.length && !apart; x++)
+          for (var y = x + 1; y < known.length; y++)
+            if (known[x].y[1] < known[y].y[0] || known[y].y[1] < known[x].y[0]) { apart = true; break; }
+        if (!apart) return;
+        /* Single batch years first; a range ("2019–2026", "≤2026") is listed
+           only when no single year inside it is already listed. */
+        var labels = {};
+        known.forEach(function (it) { if (it.y[0] === it.y[1]) labels[it.y[2]] = it.y; });
+        known.forEach(function (it) {
+          if (it.y[0] === it.y[1] || labels[it.y[2]]) return;
+          for (var l in labels) if (labels[l][0] === labels[l][1] && labels[l][0] >= it.y[0] && labels[l][0] <= it.y[1]) return;
+          labels[it.y[2]] = it.y;
+        });
+        var yrs = Object.keys(labels).sort(function (u, v) { return labels[u][1] - labels[v][1] || labels[u][0] - labels[v][0]; });
+        var set = { id: 'rx' + sets.length, members: m.map(function (it) { return it.q; }), yrs: yrs, n: yrs.length,
+          top: Math.max.apply(null, known.map(function (it) { return it.y[1]; })) };
+        set.members.sort(function (u, v) { return v.ry - u.ry || u.o - v.o; });
+        set.members.forEach(function (q) { q.rs = set; q.rc = rxLabelN(set.n); });
+        sets.push(set);
+      });
+      sets.sort(function (u, v) { return v.n - u.n || v.members.length - u.members.length || v.top - u.top; });
+      RX.sets = sets; RX.ready = true; RXC[key] = RX;
+      if (!mounted || mounted.subj !== subj || SUBJ !== subj) return;
+      if (S.tab === 'rep' || S.tab === 'trend') all(); else if (!asking && view.length) soft();
+    }
+    (function slice() {
+      if (RX.job !== job) return;
+      var t0 = Date.now();
+      while (Date.now() - t0 < 12) {
+        if (i >= list.length) {
+          if (phase === 0) { phase = 1; i = 0; continue; }
+          finish(); return;
+        }
+        one(); i++;
+      }
+      setTimeout(slice, 0);
+    })();
+  }
+  /* The copy shown for a repeat set: the newest batch among those in view. */
+  function rxBetter(a, b) { return a.ry !== b.ry ? a.ry > b.ry : a.o < b.o; }
+  function rxStrip(q) {
+    var set = q.rs; if (!set) return '';
+    return '<details class="sxRepD"><summary>🔁 Asked in ' + set.n + ' batches: ' + esc(set.yrs.join(' · ')) + '</summary><ul>' +
+      set.members.map(function (m) {
+        var y = m.ry >= 0 ? rxYears(m.raw.batchYear) || rxYears(m.raw.samplexBatch) || rxYears(m.raw.sourceYearBatch) : null;
+        var bits = [y ? 'Batch ' + y[2] : 'Batch unknown', m.ex || 'Unlabeled assessment'];
+        if (m.sf && m.sf !== 'Source not recorded') bits.push(m.sf.length > 40 ? m.sf.slice(0, 38) + '…' : m.sf);
+        return '<li' + (m === q ? ' class="s-me"' : '') + '>' + esc(bits.join(' · ')) + (m === q ? ' (this card)' : '') + '</li>';
+      }).join('') + '</ul></details>';
+  }
+
   /* The file a question was transcribed from. Titles arrive as raw filenames,
      so the extension and the "compressed"/"done" bookkeeping are trimmed and
      the variants of one scan collapse to a single entry. */
@@ -847,7 +1007,7 @@
   var SUBJ = '', D = [], view = [], idx = 0, S = null, mounted = null, loading = false, stateOwner = '';
   var TPO = [], YRO = [], EXO = [], SFO = [], SHO = ['1st shifting', '2nd shifting', 'Other'], TYN = 0;
   function blankState() {
-    return { tab: 'year', f: { as: [], yr: [], sh: [], tp: [], ty: [], src: [], sf: [], more: [] }, qx: '', ans: {}, hint: {}, star: {}, starT: {}, touch: 0, rDirty: 0, pos: {}, shuffle: 0, h: {}, rounds: [], mode: '', modeIds: null, reopened: {} };
+    return { tab: 'year', f: { as: [], yr: [], sh: [], tp: [], ty: [], src: [], sf: [], more: [], rc: [] }, qx: '', ans: {}, hint: {}, star: {}, starT: {}, touch: 0, rDirty: 0, pos: {}, shuffle: 0, h: {}, rounds: [], mode: '', modeIds: null, reopened: {} };
   }
   function owner() { try { return authToken && currentUser && currentUser.userId ? String(currentUser.userId) : ''; } catch(e){return '';} }
   function stateKey(code,who){return STORE_KEY+(who?who+'|':'guest|')+code;}
@@ -1403,6 +1563,7 @@
       askBtn('mistakes', '❌ Mistakes only', miss ? qs(miss) : 'No mistakes here', false, !miss);
     if (done || S.mode) h += askBtn('unfinished', '⏳ Unfinished only', left ? qs(left) : 'All answered', false, !left);
     if (due) h += askBtn('dues', '📆 Due for review', qs(due));
+    if (S.tab !== 'rep' && rxReady() && RX.sets.length) h += askBtn('repeats', '🔁 Repeats only', RX.sets.length.toLocaleString() + ' asked in 2+ batches');
     if (at < 0) h += askBtn('review', '👀 Review answers', 'Look back at this round');
     if (S.mode) h += askBtn('all', '📚 All questions', 'Leave ' + MODE_NAME[S.mode].toLowerCase());
     h += '</div><p role="status">' + (!who ? 'Saved on this device only. Sign in to continue on your other devices.' : st === 'error' ? 'Could not reach your account. Your progress is safe on this device and will sync later.' : st === 'ready' ? 'Saved to your account. A new round keeps your past scores.' : 'Checking your other devices…') + '</p></div>';
@@ -1412,6 +1573,7 @@
     if (go === 'new' || go === 'order') { asking = false; newRound(go === 'new'); return; }
     if (MODE_NAME[go]) { startMode(go); return; }
     if (go === 'all') { asking = false; exitMode(); return; }
+    if (go === 'repeats') { asking = false; S.tab = 'rep'; touch(); all(); $('#sxCard').scrollIntoView({ block: 'start' }); return; }
     if (go === 'review') idx = 0; else { var at = nextOpen(); if (at >= 0) idx = at; }
     asking = false; shownAt = Date.now(); soft();
     $('#sxCard').scrollIntoView({ block: 'start' });
@@ -1422,6 +1584,10 @@
     var f = S.f;
     if (S.mode && S.modeIds && !S.modeIds[q.id]) return false;
     if (S.tab === 'case' && !q.isCase) return false;
+    if (S.tab === 'rep') {
+      if (!q.rs) return false;
+      if (skip !== 'rc' && f.rc && f.rc.length && f.rc.indexOf(q.rc) < 0) return false;
+    }
     if (skip !== 'as' && f.as.length && f.as.indexOf(q.as) < 0) return false;
     if (skip !== 'yr' && f.yr.length && f.yr.indexOf(q.yr) < 0) return false;
     if (skip !== 'sh' && f.sh.length && f.sh.indexOf(q.sh) < 0) return false;
@@ -1472,6 +1638,11 @@
     freshView = key !== viewKey;
     if (freshView) { viewKey = key; stay = {}; behind = null; }
     view = D.filter(function (q) { return pass(q); });
+    if (S.tab === 'rep') {
+      var best = {};
+      view.forEach(function (q) { var b = best[q.rs.id]; if (!b || rxBetter(q, b)) best[q.rs.id] = q; });
+      view = view.filter(function (q) { return best[q.rs.id] === q; });
+    }
     if (S.shuffle) {
       view.forEach(function (q) { q.r = seeded(S.shuffle + q.o * 7.13); });
       view.sort(function (a, b) { return a.r - b.r; });
@@ -1479,6 +1650,8 @@
       view.sort(function (a, b) { return TYPE_ORDER.indexOf(a.ty) - TYPE_ORDER.indexOf(b.ty) || a.o - b.o; });
     } else if (S.tab === 'exam') {
       view.sort(function (a, b) { return EXO.indexOf(a.as) - EXO.indexOf(b.as) || a.o - b.o; });
+    } else if (S.tab === 'rep') {
+      view.sort(function (a, b) { return b.rs.n - a.rs.n || b.rs.members.length - a.rs.members.length || b.ry - a.ry || a.o - b.o; });
     } else view.sort(function (a, b) { return a.o - b.o; });
     if (!behind) {
       behind = {};
@@ -1508,8 +1681,18 @@
   var CHIP_CAP = 12, chipOpen = {};
   function chipRow(lab, key, order) {
     var counts = {};
-    D.forEach(function (q) { if (pass(q, key)) counts[q[key]] = (counts[q[key]] || 0) + 1; });
+    /* On the repeats tab a chip counts repeat sets, not their copies. */
+    var setSeen = {}, sets = 0;
+    D.forEach(function (q) {
+      if (!pass(q, key)) return;
+      if (S.tab === 'rep') {
+        if (!setSeen[q.rs.id]) { setSeen[q.rs.id] = 1; sets++; }
+        var sk = q.rs.id + '|' + q[key]; if (setSeen[sk]) return; setSeen[sk] = 1;
+      }
+      counts[q[key]] = (counts[q[key]] || 0) + 1;
+    });
     var total = 0; Object.keys(counts).forEach(function (k) { total += counts[k]; });
+    if (S.tab === 'rep') total = sets;
     var sel = S.f[key];
     var live = order.filter(function (v) { return (counts[v] || 0) > 0 || sel.indexOf(v) >= 0; });
     if (live.length < 2 && !sel.length) return '';
@@ -1537,8 +1720,10 @@
   function moreRow() {
     var opts = ['High-yield ★', 'Starred', 'Unanswered', 'Wrong', 'Missed 2+'];
     var counts = { 'High-yield ★': 0, Starred: 0, Unanswered: 0, Wrong: 0, 'Missed 2+': 0 };
+    var setSeen = {};
     D.forEach(function (q) {
       if (!pass(q, 'more')) return;
+      if (S.tab === 'rep') { if (setSeen[q.rs.id]) return; setSeen[q.rs.id] = 1; }
       var a = S.ans[q.id], h = S.h[q.id];
       if (q.hy) counts['High-yield ★']++;
       if (S.star[q.id]) counts.Starred++;
@@ -1595,9 +1780,10 @@
       as: chipRow('Exam', 'as', EXO), yr: chipRow('Batch', 'yr', YRO), sh: chipRow('Shift', 'sh', SHO),
       tp: chipRow('Lesson', 'tp', TPO), ty: chipRow('Type', 'ty', TYPE_ORDER),
       src: chipRow('Source', 'src', ['Original samplex', 'Modified samplex', 'Authentic exam archive', 'Other']),
-      sf: chipRow('Source file', 'sf', SFO)
+      sf: chipRow('Source file', 'sf', SFO),
+      rc: S.tab === 'rep' ? chipRow('Asked in', 'rc', ['4+ batches', '3 batches', '2 batches']) : ''
     };
-    var order = S.tab === 'type' ? ['ty', 'yr', 'sh', 'tp', 'sf', 'src'] : S.tab === 'case' ? ['yr', 'sh', 'tp', 'sf', 'src'] : S.tab === 'exam' ? ['yr', 'as', 'sh', 'ty', 'sf', 'src'] : ['yr', 'sh', 'tp', 'ty', 'sf', 'src'];
+    var order = S.tab === 'rep' ? ['rc', 'yr', 'sh', 'tp', 'ty', 'sf', 'src'] : S.tab === 'type' ? ['ty', 'yr', 'sh', 'tp', 'sf', 'src'] : S.tab === 'case' ? ['yr', 'sh', 'tp', 'sf', 'src'] : S.tab === 'exam' ? ['yr', 'as', 'sh', 'ty', 'sf', 'src'] : ['yr', 'sh', 'tp', 'ty', 'sf', 'src'];
     var focused = document.activeElement && document.activeElement.id;
     if (S.tab === 'stats') $('#sxFilters').innerHTML = chipRow('Lesson', 'tp', TPO) + chipRow('Batch', 'yr', YRO);
     else if (S.tab === 'trend') $('#sxFilters').innerHTML = chipRow('Batch', 'yr', YRO) + chipRow('Shift', 'sh', SHO) + chipRow('Exam', 'as', EXO) + chipRow('Source file', 'sf', SFO) + searchRow();
@@ -1703,7 +1889,17 @@
       var g = groups[q.ck] || (groups[q.ck] = { ids: [], yrs: {}, tp: q.tp });
       g.ids.push(q.id); g.yrs[q.yr] = 1;
     });
-    var repeats = Object.keys(groups).map(function (k) {
+    var repeats;
+    if (rxReady()) {
+      /* The matched repeat sets: a set is in view when any copy of it is. */
+      var inSet = {};
+      inView.forEach(function (q) { if (q.rs && !inSet[q.rs.id]) inSet[q.rs.id] = q; });
+      repeats = RX.sets.filter(function (g) { return inSet[g.id]; }).map(function (g) {
+        return { key: g.id, ids: [inSet[g.id].id], tp: inSet[g.id].tp, yrs: g.yrs.map(function (y) { return 'Batch ' + y; }), n: g.n };
+      });
+      return { total: total, topics: topics, repeats: repeats, inView: inView, exact: true };
+    }
+    repeats = Object.keys(groups).map(function (k) {
       var g = groups[k];
       var yrs = Object.keys(g.yrs).sort(function (a, b) { return yearRank(a) - yearRank(b); });
       return { key: k, ids: g.ids, tp: g.tp, yrs: yrs, n: yrs.length };
@@ -1731,8 +1927,9 @@
     if (!t.repeats.length) {
       h += '<p class="sxNote">Nothing in this view has been asked in two different batches yet. Widen the filters — the whole subject, all batches — and the repeats show up.</p>';
     } else {
-      h += '<p class="sxNote">' + t.repeats.length.toLocaleString() + ' concept' + (t.repeats.length === 1 ? '' : 's') +
-        ' asked in two or more batches. These are the ones history says to learn first.</p><ul class="sxReps">' +
+      h += '<p class="sxNote">' + t.repeats.length.toLocaleString() + (t.exact ? ' question' : ' concept') + (t.repeats.length === 1 ? '' : 's') +
+        ' asked in two or more batches. These are the ones history says to learn first.' +
+        (t.exact ? ' <button type="button" class="sxBtn" data-ask="repeats">🔁 Practice them in Repeats only</button>' : '') + '</p><ul class="sxReps">' +
         t.repeats.slice(0, 25).map(function (g) {
           var q = t.inView.filter(function (x) { return x.id === g.ids[0]; })[0];
           var label = q ? plain(q.raw.stem).replace(/\s+/g, ' ').slice(0, 110) : g.key;
@@ -2493,7 +2690,12 @@ function comparisonBoxes(parts, neutralFace) {
     if (S.tab === 'stats') { $('#sxCard').innerHTML = renderStats(); return; }
     if (S.tab === 'trend') { $('#sxCard').innerHTML = renderTrends(); return; }
     var el = $('#sxCard');
-    if (!view.length) { el.innerHTML = '<div class="sxEmpty">No questions match these filters. Tap “All” in a row to widen them.</div>'; return; }
+    if (!view.length) {
+      el.innerHTML = '<div class="sxEmpty">' + (S.tab !== 'rep' ? 'No questions match these filters. Tap “All” in a row to widen them.'
+        : !rxReady() ? (loading ? 'The repeats show once the whole question bank has downloaded.' : 'Finding the questions asked in more than one batch…')
+        : 'No question in this view was asked in two different batches. Tap “All” in a row to widen the filters.') + '</div>';
+      return;
+    }
     if (asking) { renderAsk(el); return; }
     var q = view[idx], r = q.raw, x = S.ans[q.id], h = S.hint[q.id] || 0;
     S.pos[posKey()] = q.id;
@@ -2518,7 +2720,7 @@ function comparisonBoxes(parts, neutralFace) {
       (q.ex && q.as !== q.tp ? '<span class="sxTag" title="' + esc(q.exRaw || q.ex) + '">' + esc(q.as) + '</span>' : '') +
       (q.sf && q.sf !== 'Source not recorded' && q.sf.toLowerCase() !== String(q.ex || '').toLowerCase() ? '<span class="sxTag s-sf" title="Source file: ' + esc(String(q.raw.sourceTitle || q.sf)) + '">\uD83D\uDCC4 ' + esc(q.sf.length > 38 ? q.sf.slice(0, 36) + '…' : q.sf) + '</span>' : '') +
       (q.hy ? '<span class="sxTag s-hy">★ High-yield</span>' : '') +
-      '<button class="sxStar ' + (S.star[q.id] ? 's-on' : '') + '" id="sxStarBtn" aria-pressed="' + !!S.star[q.id] + '">' + (S.star[q.id] ? '★ Starred' : '☆ Star') + '</button></div>' +
+      '<button class="sxStar ' + (S.star[q.id] ? 's-on' : '') + '" id="sxStarBtn" aria-pressed="' + !!S.star[q.id] + '">' + (S.star[q.id] ? '★ Starred' : '☆ Star') + '</button></div>' + rxStrip(q) +
       (comparison ? comparisonBoxes(comparison,questionFace)+'<div class="sxQ"><span class="sxN">'+(idx+1)+'.</span>'+(comparison.prompt?questionFace(comparison.prompt,x):'<span class="sxSrOnly">Compare the displayed items.</span>')+'</div>' : caseBox ? sxCaseHeader(caseBox)+'<div class="sxQ"><span class="sxN">' + (idx + 1) + '.</span>' + questionFace(caseBox.prompt,x) + '</div>' : priorBox ? sxPriorHeader(priorBox,!!x)+'<div class="sxQ"><span class="sxN">'+(idx+1)+'.</span>'+questionFace(priorBox.followup,x)+'</div>' : (function(){var m=sxmKnown(q,true), text=m?sxmCase(r.stem,m.directions,m.caseFoldDirections):r.stem, show=m&&text!==String(r.stem||"");return (show?sxmBox("Instructions",m.directions,x)+sxmBox("Shared case",m.sharedCaseText,x):"")+'<div class="sxQ"><span class="sxN">' + (idx + 1) + '.</span>' + questionFace(show?text:untangleOptions(sxSimpleTFStem(printedMatchingStem(r.stem),simpleTF),r.choices,q.letters), x) + '</div>';})()) +
       (q.fig.length ? '<div class="sxFig">' + q.fig.map(function (f) { return img(f, 'Question figure'); }).join('') + '</div>' : '');
     if (q.open) {
@@ -2707,7 +2909,7 @@ function comparisonBoxes(parts, neutralFace) {
       '<div class="sxBar"><div class="sxPill" id="sxScore">0 / 0 correct</div><div class="sxBtns">' +
       '<button class="sxBtn" id="sxRounds" title="Continue, new round, mistakes only and more">🔁 Change round</button>' +
       '<button class="sxBtn" id="sxShuffle">🔀 Shuffle</button><button class="sxBtn" id="sxToLessons">Lessons ↓</button></div></div>' +
-      '<div class="sxTabs" role="tablist"><button class="sxTab" role="tab" data-tab="year">📅 By batch</button><button class="sxTab" role="tab" data-tab="type">🧩 By question type</button><button class="sxTab" role="tab" data-tab="exam">📝 By assessment</button><button class="sxTab" role="tab" data-tab="case">🩺 Case analysis</button><button class="sxTab" role="tab" data-tab="trend">📈 Exam trends</button><button class="sxTab" role="tab" data-tab="stats">📊 Progress</button></div>' +
+      '<div class="sxTabs" role="tablist"><button class="sxTab" role="tab" data-tab="year">📅 By batch</button><button class="sxTab" role="tab" data-tab="type">🧩 By question type</button><button class="sxTab" role="tab" data-tab="exam">📝 By assessment</button><button class="sxTab" role="tab" data-tab="case">🩺 Case analysis</button><button class="sxTab" role="tab" data-tab="rep">🔁 Repeats only</button><button class="sxTab" role="tab" data-tab="trend">📈 Exam trends</button><button class="sxTab" role="tab" data-tab="stats">📊 Progress</button></div>' +
       '<div class="sxFiltBar"><button class="sxBtn sxFiltT" id="sxFiltToggle" aria-controls="sxFilters" aria-expanded="true">Filters<b id="sxFiltN"></b></button></div>' +
       '<div class="sxFilters" id="sxFilters"><div class="sxLoad" id="sxLoad" style="margin:0">Loading questions…</div></div>' +
       '<section class="sxCard" id="sxCard" aria-live="polite"></section>' +
@@ -2793,7 +2995,7 @@ function comparisonBoxes(parts, neutralFace) {
         return;
       }
       all();
-      if (!partial) applyPending();
+      if (!partial) { applyPending(); rxStart(subj, D); }
   }
   /* Switching subject inside the hub: keep the panel where it is, swap the
      data. Each subject keeps its own saved answers and filters. */
@@ -2838,7 +3040,7 @@ function comparisonBoxes(parts, neutralFace) {
     window.__bmsomSamplexFocus = null;
     if (p.kind === 'exam') {
       var hits = EXO.filter(function (e) { return /\bfinals?\b/i.test(e); });
-      if (hits.length) { S.tab = 'exam'; S.f = { as: hits, yr: [], sh: [], tp: [], ty: [], src: [], more: [] }; S.qx = ''; all(); }
+      if (hits.length) { S.tab = 'exam'; S.f = { as: hits, yr: [], sh: [], tp: [], ty: [], src: [], sf: [], more: [], rc: [] }; S.qx = ''; all(); }
     }
     if (mounted.sec) mounted.sec.scrollIntoView({ block: 'start' });
   }
@@ -2934,7 +3136,7 @@ function comparisonBoxes(parts, neutralFace) {
       S.tab = 'year'; computeView();
       var at = -1;
       for (var ri = 0; ri < view.length; ri++) { if (view[ri].id === want) { at = ri; break; } }
-      if (at < 0) { S.f = { as: [], yr: [], sh: [], tp: [], ty: [], src: [], sf: [], more: [] }; S.qx = ''; computeView();
+      if (at < 0) { S.f = { as: [], yr: [], sh: [], tp: [], ty: [], src: [], sf: [], more: [], rc: [] }; S.qx = ''; computeView();
         for (var rj = 0; rj < view.length; rj++) { if (view[rj].id === want) { at = rj; break; } } }
       idx = Math.max(0, at); gridPage = -1;
       renderFilters(); renderCard(); renderGrid(); scoreView(); save();
@@ -2975,7 +3177,7 @@ function comparisonBoxes(parts, neutralFace) {
       case 'sxDrill':
         closeRound(); asking = false;
         S.tab = 'year';
-        S.f = { as: [], yr: [], sh: [], tp: S.f.tp.slice(), ty: [], src: [], sf: [], more: ['Missed 2+'] };
+        S.f = { as: [], yr: [], sh: [], tp: S.f.tp.slice(), ty: [], src: [], sf: [], more: ['Missed 2+'], rc: [] };
         S.qx = '';
         view.forEach(function (q) { reopenQuestion(q.id); });
         D.forEach(function (q) { if (S.h[q.id] && S.h[q.id].w >= 2) { reopenQuestion(q.id); } });
