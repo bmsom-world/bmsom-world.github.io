@@ -471,6 +471,35 @@
     var m = {}; m[q.letters[0]] = a === 'T' ? 'True' : 'False'; m[q.letters[1]] = b === 'T' ? 'True' : 'False';
     return m;
   }
+  /* One plain explanation for a true/false item: no "printed source key"
+     notes, no "FALSE CLAIM: ..." restatement of the stem. */
+  function sxTFWhy(t) {
+    var s = String(t == null ? '' : t);
+    var DROP = /^(?:(?:exact\s+)?false\s+claim|exact\s+incorrect\s+(?:clause|claim)|source\s+q[ca]|earlier\s+source\/reviewer\s+context|source(?:\s+https?\S*)?|original\s+reviewer\s+answer|historical\s+exam\s+answer|evidence(?:\s+https?\S*)?|verified\s+references|correct\s+per\s+the\s+printed\s+key|not\s+the\s+key|source-verified\s+original\s+exam\s+key\s+[a-e])$/i;
+    var WHY = /^(?:why\s+(?:it\s+is\s+)?(?:false|true|incorrect|correct)|why\s+false\s+is\s+incorrect|why)$/i;
+    var FIX = /^(?:correct(?:ed)?\s+true\s+statement|correct(?:ed)?\s+statement|clinically\s+correct\s+statement|the\s+corrected\s+statement\s+is)$/i;
+    var LAB = /((?:EXACT\s+)?FALSE\s+CLAIM|Exact\s+incorrect\s+(?:clause|claim)|SOURCE\s+Q[CA]|Earlier\s+source\/reviewer\s+context|Source(?:\s+https?:\/\/\S+)?|Original\s+reviewer\s+answer|Historical\s+exam\s+answer|Evidence(?:\s+https?:\/\/\S+)?|Verified\s+references|Correct\s+per\s+the\s+printed\s+key|Not\s+the\s+key|SOURCE-VERIFIED\s+ORIGINAL\s+EXAM\s+KEY\s+[A-E]|WHY\s+(?:IT\s+IS\s+)?(?:FALSE|TRUE|INCORRECT|CORRECT)|Why\s+FALSE\s+is\s+incorrect|CORRECT(?:ED)?\s+TRUE\s+STATEMENT|Correct(?:ed)?\s+statement|CLINICALLY\s+CORRECT\s+STATEMENT|The\s+corrected\s+statement\s+is)\s*:/gi;
+    var parts = s.split(LAB);
+    if (parts.length > 1) {
+      var out = [parts[0]];
+      for (var i = 1; i < parts.length; i += 2) {
+        var lab = parts[i].trim(), body = (parts[i + 1] || '').trim();
+        if (DROP.test(lab)) continue;
+        if (FIX.test(lab)) { if (body) out.push('\n\n**Correct statement:** ' + body); continue; }
+        if (WHY.test(lab)) { out.push(' ' + body); continue; }
+        out.push(' ' + body);
+      }
+      s = out.join('');
+    }
+    s = s.replace(/\b(?:TRUE|FALSE)\s*\(\s*[AB]\s*\)\s*(?:current|recorded|printed|study|answer)?[\w ]{0,20}?\bkey\b\.?\s*/gi, '')
+      .replace(/(?:^|\s)(?:Historical\s+)?printed\s+source\s+(?:key|answer)\s*:?\s*[A-E]?\b\.?/gi, ' ')
+      .replace(/\bSee the explanation under the correct answer\.?/gi, '')
+      .replace(/(?:^|\s)Incorrect\s+claim\s*:\s*[“"][^”"]*[”"]\.?/gi, ' ')
+      .replace(/(?:^|\s)Source-image\s+confirmed\s*:\s*/gi, ' ')
+      .replace(/^\s*(?:Correct|Incorrect|True|False)\s*[:.—–-]\s*/i, '')
+      .replace(/[ \t]{2,}/g, ' ').replace(/\n{3,}/g, '\n\n').trim();
+    return s;
+  }
   function sxTFClean(stem, on) {
     var s = String(stem == null ? '' : stem);
     if (!on) return s;
@@ -2199,13 +2228,26 @@
            S.h carries the shared record, so a question done from a lesson
            samplex button is not offered again here as unanswered. */
         if (m === 'Unanswered' && everAnswered(q)) return false;
-        if(m==='Wrong'&&!(latestRecorded(q)&&!latestRecorded(q).ok))return false;
-        if (m === 'Missed 2+' && !(S.h[q.id] && S.h[q.id].w >= 2)) return false;
+        if(m==='Wrong'&&!(grpLatest(q)&&!grpLatest(q).ok))return false;
+        if (m === 'Missed 2+' && !(grpH(q) && grpH(q).w >= 2)) return false;
       }
     }
     if (S.qx && q.search.indexOf(S.qx.toLowerCase()) < 0) return false;
     return true;
   }
+  /* Copies of one question (repeats across batches, same-paper duplicates)
+     keep one record: attempts on any copy add up, the newest answer counts. */
+  function grpH(q){
+    var ms=q&&q.dm||[q],n=0,w=0,f=1,l=0,at=0,p;
+    ms.forEach(function(m){var h=S.h[m.id];if(!h||!h.n)return;n+=h.n;w+=h.w;if(!h.f)f=0;if(Number(h.at||0)>=at){at=Number(h.at||0);l=h.l;p=h.p;}});
+    return n?{n:n,w:w,f:f,l:l,at:at,p:p}:null;
+  }
+  function grpLatest(q){
+    var ms=q&&q.dm||[q],best=null;
+    ms.forEach(function(m){var x=latestRecorded(m);if(x&&(!best||Number(x.at||0)>Number(best.at||0)))best=x;});
+    return best;
+  }
+  function dgOf(q){return q.dg||q.id;}
   function everAnswered(q){
     var hit=function(m){return !!(S.ans[m.id]||(S.h[m.id]&&S.h[m.id].n));};
     return hit(q)||!!(q.dm&&q.dm.some(hit));
@@ -2240,6 +2282,13 @@
       var best = {};
       view.forEach(function (q) { var b = best[q.rs.id]; if (!b || rxPick(q, b)) best[q.rs.id] = q; });
       view = view.filter(function (q) { return best[q.rs.id] === q; });
+    }
+    if (S.tab !== 'rep' && S.tab !== 'sbr') {
+      /* One card per question: copies from other batches share one record and
+         show once (the 🔁 tag lists the years). */
+      var one = {};
+      view.forEach(function (q) { var k = dgOf(q), b = one[k]; if (!b || (!!S.ans[q.id] !== !!S.ans[b.id] ? !!S.ans[q.id] : rxPick(q, b))) one[k] = q; });
+      view = view.filter(function (q) { return one[dgOf(q)] === q; });
     }
     if (S.tab === 'sbr') {
       /* one card per question (copies count once); a concept needs two questions in view */
@@ -2309,7 +2358,7 @@
     var setSeen = {}, sets = 0;
     D.forEach(function (q) {
       if (!pass(q, key)) return;
-      if (S.tab === 'sbr') { if (setSeen[q.dg]) return; setSeen[q.dg] = 1; }
+      if (S.tab !== 'rep') { var ck = dgOf(q) + '|' + q[key]; if (setSeen[ck]) return; setSeen[ck] = 1; }
       if (S.tab === 'rep') {
         if (!setSeen[q.rs.id]) { setSeen[q.rs.id] = 1; sets++; }
         var sk = q.rs.id + '|' + q[key]; if (setSeen[sk]) return; setSeen[sk] = 1;
@@ -2348,12 +2397,12 @@
     var setSeen = {};
     D.forEach(function (q) {
       if (!pass(q, 'more')) return;
-      if (S.tab === 'rep') { if (setSeen[q.rs.id]) return; setSeen[q.rs.id] = 1; }
-      var a = S.ans[q.id], h = S.h[q.id];
+      var sk = S.tab === 'rep' ? q.rs.id : dgOf(q); if (setSeen[sk]) return; setSeen[sk] = 1;
+      var a = S.ans[q.id], h = grpH(q);
       if (q.hy) counts['High-yield ★']++;
       if (S.star[q.id]) counts.Starred++;
       if (!everAnswered(q)) counts.Unanswered++;
-      if(latestRecorded(q)&&!latestRecorded(q).ok)counts.Wrong++;
+      if(grpLatest(q)&&!grpLatest(q).ok)counts.Wrong++;
       if (h && h.w >= 2) counts['Missed 2+']++;
     });
     return '<div class="sxRow"><span class="sxLab">Focus</span><div class="sxChips">' + opts.map(function (v) {
@@ -2427,8 +2476,10 @@
   }
   function masteryOf(list) {
     var mastered = 0, seen = 0, firstOk = 0, firstN = 0, stuck = 0;
+    var one = {};
+    list = list.filter(function (q) { var k = dgOf(q); if (one[k]) return false; one[k] = 1; return true; });
     list.forEach(function (q) {
-      var h = S.h[q.id];
+      var h = grpH(q);
       if (!h || !h.n) return;
       seen++; firstN++; if (h.f) firstOk++;
       if (h.l) mastered++;
@@ -2450,8 +2501,10 @@
     var rounds = (S.rounds || []).slice().reverse();
     /* weak lessons: fewest mastered as a share of what has been attempted */
     var byLesson = {};
+    var oneL = {};
     inView.forEach(function (q) {
-      var h = S.h[q.id]; if (!h || !h.n) return;
+      var k = dgOf(q) + '|' + q.tp; if (oneL[k]) return; oneL[k] = 1;
+      var h = grpH(q); if (!h || !h.n) return;
       var b = byLesson[q.tp] || (byLesson[q.tp] = { n: 0, ok: 0 });
       b.n++; if (h.l) b.ok++;
     });
@@ -2590,13 +2643,13 @@
     var days = h.l ? Math.pow(2, Math.min(5, Math.max(1, h.n - h.w))) : 1;
     return Date.now() >= (h.at || 0) + days * 86400000;
   }
-  function dueCount() { var n = 0; D.forEach(function (q) { if (isDue(S.h[q.id])) n++; }); return n; }
+  function dueCount() { var n = 0, one = {}; D.forEach(function (q) { var k = dgOf(q); if (one[k]) return; one[k] = 1; if (isDue(grpH(q))) n++; }); return n; }
   function modeIds(m) {
     var ids = {}, n = 0, keep = S.mode; S.mode = '';
     D.forEach(function (q) {
       if (!pass(q)) return;
-      var h = S.h[q.id];
-      var hit = m === 'mistakes' ? !!(latestRecorded(q)&&!latestRecorded(q).ok)
+      var h = grpH(q);
+      var hit = m === 'mistakes' ? !!(grpLatest(q)&&!grpLatest(q).ok)
         : m === 'unfinished' ? !visibleRecorded(q)
         : isDue(h);
       if (hit) { ids[q.id] = 1; n++; }
@@ -3598,12 +3651,18 @@ function comparisonBoxes(parts, neutralFace) {
       html += qcBody(q, qcs, x);
     } else {
       /* Each choice carries its own rationale directly underneath once answered. */
+      var tfCuts = [];
+      if (x && tfl) {
+        var kw = r.choiceRationales && r.choiceRationales[q.key], other = q.letters.filter(function (l) { return l !== q.key; })[0], ow = r.choiceRationales && r.choiceRationales[other];
+        mainRatio = [mainRatio, kw, ow].map(sxTFWhy).filter(function (v) { return plain(v).length > 8; })[0] || '';
+      }
       html += '<div class="sxOpts' + (tfl ? ' s-tf' + (x ? ' s-done' : '') : '') + '">' + q.letters.map(function (l) {
         var cl = '', bl = '';
         if (x) { cl = l === q.key ? 's-ok' : (l === x.p ? 's-bad' : 's-dim'); bl = l === q.key ? 's-key' : (l === x.p ? 's-pick' : ''); }
         else if (h >= 2 && l === out) cl = 's-out';
         var why = '';
-        if (x) {
+        if (x && tfl) { (q.cut[l] ? [q.cut[l]] : []).forEach(function (c) { tfCuts.push(c); }); }
+        else if (x) {
           var rt = ratioPlan ? ratioPlan.texts[l] : !worked && r.choiceRationales && r.choiceRationales[l], tied = ratioPlan && ratioPlan.labels[l];
           if (tf && (tfRationalePlaceholder(rt) || tfCoveredByMain(rt, mainRatio))) rt = '';
           if (!ratioPlan && q.ty !== 'True or False') {
@@ -3667,10 +3726,11 @@ function comparisonBoxes(parts, neutralFace) {
       var rImgs = (r.rationaleImages || []).filter(Boolean);
       var ratioDisplay = ratioPlan ? ratioPlan.main : mainRatio;
       var diag = !q.open && (worked || plain(mainRatio) || (tf && rImgs.length)) ? teachingDiagram(q) : '';
-      var showRImgs = rImgs.length && (tf || plain(mainRatio).length > 40);
-      if (!q.open && (worked || plain(ratioDisplay) || showRImgs || diag)) {
-        var ratioLabel = worked ? 'Worked solution' : tf ? 'Explanation' : 'Full rationale';
-        html += '<section class="sxXp rBlocks" aria-label="' + ratioLabel + '">' + (worked || tf ? '<div class="s-h"><strong>' + ratioLabel + '</strong></div>' : '') + sxOptInEquationLines(ratioDisplay, q, x, function(value){return sxWorkedRationale(value, worked);}) + (showRImgs ? '<div class="sxFig">' + rImgs.map(function (f) { return img(f, 'Rationale figure'); }).join('') + '</div>' : '') + diag + '</section>';
+      var showRImgs = rImgs.length && (tf || tfl || plain(mainRatio).length > 40);
+      var tfFig = tfl && typeof tfCuts !== 'undefined' && tfCuts.length ? '<div class="sxFig">' + tfCuts.map(function (c) { return img(c, 'Reference from the trans'); }).join('') + '</div>' : '';
+      if (!q.open && (worked || plain(ratioDisplay) || showRImgs || diag || tfFig)) {
+        var ratioLabel = worked ? 'Worked solution' : tf || tfl ? 'Explanation' : 'Full rationale';
+        html += '<section class="sxXp rBlocks" aria-label="' + ratioLabel + '">' + (worked || tf || tfl ? '<div class="s-h"><strong>' + ratioLabel + '</strong></div>' : '') + sxOptInEquationLines(ratioDisplay, q, x, function(value){return sxWorkedRationale(value, worked);}) + (showRImgs ? '<div class="sxFig">' + rImgs.map(function (f) { return img(f, 'Rationale figure'); }).join('') + '</div>' : '') + tfFig + diag + '</section>';
       }
     }
     html += padHtml(view[idx]);
@@ -4054,7 +4114,7 @@ function comparisonBoxes(parts, neutralFace) {
         S.f = { as: [], yr: [], sh: [], tp: S.f.tp.slice(), ty: [], src: [], sf: [], more: ['Missed 2+'], rc: [] };
         S.qx = '';
         view.forEach(function (q) { reopenQuestion(q.id); });
-        D.forEach(function (q) { if (S.h[q.id] && S.h[q.id].w >= 2) { reopenQuestion(q.id); } });
+        D.forEach(function (q) { var gh = grpH(q); if (gh && gh.w >= 2) { reopenQuestion(q.id); } });
         idx = 0; view = []; viewKey = null; touch(); all();
         $('#sxCard').scrollIntoView({ block: 'start' });
         break;
