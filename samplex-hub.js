@@ -2003,6 +2003,43 @@ function comparisonBoxes(parts, neutralFace) {
     el.innerHTML=html;
     Array.prototype.forEach.call(el.querySelectorAll('[data-sx-modified-tf]'),function(b){b.addEventListener('click',function(e){e.stopPropagation();sxModifiedErgotaminePick=b.getAttribute('data-sx-modified-tf');sxRenderModifiedErgotamine(el);});});
   }
+  // Display-only prior-item boxes for individually verified source rows. A
+  // matching prefix alone isn't evidence that an annotation is a prior premise.
+  var sxPriorContextRows = new Set([
+    'SF26-P0215-N9-7fd46f','SF26-P0246-N56-7a93ff',
+    'SF26-P1621-PAGE-Q90-ANAPHYLAXIS-MOA','SF26-P0283-N9-e050a2',
+    'SF26-P0246-N59-82c418','SF26-P1601-N19-4c8934',
+    'SF26-P0959-N33-b86a10','SF26-P0529-N3-196dbf',
+    'SCSS-HISTNSAID-P2080-C-Q02B-REVIEWONLY',
+    'SCSS-SETB-3SHIFT-RATIONALE-P939-Q14-SOURCEONLY'
+  ]);
+  function sxPriorWords(value) {
+    return plain(value).toLowerCase().replace(/[^a-z0-9]+/g,' ').trim();
+  }
+  function sxPriorParts(q,subject) {
+    if(subject!=='PHARMA'||!q||!q.raw||!sxPriorContextRows.has(q.id))return null;
+    var r=q.raw, type=String(r.questionType||'').toUpperCase();
+    if(!/^(?:MCQ|MULTIPLE_CHOICE|IDENTIFICATION)$/.test(type))return null;
+    if(/REVIEW|QUARANTINED|HOLD/i.test(String(r.questionStatus||r.status||'')))return null;
+    var raw=String(r.stem||'');
+    if((raw.match(/\bAnswer[ \t]*:/gi)||[]).length!==1)return null;
+    var match=/^Refer to the previous item:[ \t]*([\s\S]+?)[ \t]*\(Answer:[ \t]*([^()\r\n<>]{1,140})\)(?:(?:[ \t]*(?:\r\n|\r|\n|<br[ \t]*\/?\s*>))+|[ \t]+\/[ \t]+)([\s\S]+)$/i.exec(raw);
+    if(!match)return null;
+    var earlier=match[1].trim(), premise=match[2].trim(), followup=match[3].trim();
+    if(!earlier||!premise||!followup||/^Refer to the previous item:/i.test(followup))return null;
+    // No ordinal can leak a current letter, and a direct textual echo of the
+    // current answer is not included in the pre-answer card or hidden markup.
+    var current=type==='IDENTIFICATION'?String(r.correctAnswerText||r.correctAnswer||''):String(r.choices&&r.choices[q.key]||'');
+    var p=sxPriorWords(premise), c=sxPriorWords(current || '');
+    var suspicious=/^[A-J](?:[.)]|[ \t]|$)/i.test(premise)||!p||
+      (c&&(' '+p+' ').indexOf(' '+c+' ')>=0);
+    return {earlier:earlier,premise:premise,followup:followup,withhold:!!suspicious};
+  }
+  function sxPriorHeader(parts,answered) {
+    var prior=parts.earlier;
+    if(answered||!parts.withhold)prior+='\nGiven from the previous item: '+parts.premise;
+    return sxmBox('Previous item context',prior,false);
+  }
   function renderCard() {
     if (S.tab === 'stats') { $('#sxCard').innerHTML = renderStats(); return; }
     if (S.tab === 'trend') { $('#sxCard').innerHTML = renderTrends(); return; }
@@ -2013,6 +2050,7 @@ function comparisonBoxes(parts, neutralFace) {
     if(sxModifiedErgotamine(q)){sxRenderModifiedErgotamine(el);return;}
     var mg=sxmActive();if(mg&&mg.rows){sxmRender(el,mg);return;}
     var caseBox=sxCaseContext(q), comparison=caseBox?null:sxComparisonActive(q);
+    var priorBox=caseBox||comparison||sxmKnown(q,true)?null:sxPriorParts(q,SUBJ);
     var idOpen=sxIdentification(q), idKey=idOpen?sxIdentificationKey(q):'', idRevealed=idOpen&&!x&&idKey&&sxIDRevealed(q);
     var tf = isGenuineTF(q), simpleTF = sxSimpleNativeTF(q), mainRatio = r.rationale, worked = sxWorkedFor(q, x);
     if (tf && x) {
@@ -2030,7 +2068,7 @@ function comparisonBoxes(parts, neutralFace) {
       (q.sf && q.sf !== 'Source not recorded' && q.sf.toLowerCase() !== String(q.ex || '').toLowerCase() ? '<span class="sxTag s-sf" title="Source file: ' + esc(String(q.raw.sourceTitle || q.sf)) + '">\uD83D\uDCC4 ' + esc(q.sf.length > 38 ? q.sf.slice(0, 36) + '…' : q.sf) + '</span>' : '') +
       (q.hy ? '<span class="sxTag s-hy">★ High-yield</span>' : '') +
       '<button class="sxStar ' + (S.star[q.id] ? 's-on' : '') + '" id="sxStarBtn" aria-pressed="' + !!S.star[q.id] + '">' + (S.star[q.id] ? '★ Starred' : '☆ Star') + '</button></div>' +
-      (comparison ? comparisonBoxes(comparison,questionFace)+'<div class="sxQ"><span class="sxN">'+(idx+1)+'.</span>'+(comparison.prompt?questionFace(comparison.prompt,x):'<span class="sxSrOnly">Compare the displayed items.</span>')+'</div>' : caseBox ? sxCaseHeader(caseBox)+'<div class="sxQ"><span class="sxN">' + (idx + 1) + '.</span>' + questionFace(caseBox.prompt,x) + '</div>' : (function(){var m=sxmKnown(q,true), text=m?sxmCase(r.stem,m.directions,m.caseFoldDirections):r.stem, show=m&&text!==String(r.stem||"");return (show?sxmBox("Instructions",m.directions,x)+sxmBox("Shared case",m.sharedCaseText,x):"")+'<div class="sxQ"><span class="sxN">' + (idx + 1) + '.</span>' + questionFace(show?text:untangleOptions(sxSimpleTFStem(printedMatchingStem(r.stem),simpleTF),r.choices,q.letters), x) + '</div>';})()) +
+      (comparison ? comparisonBoxes(comparison,questionFace)+'<div class="sxQ"><span class="sxN">'+(idx+1)+'.</span>'+(comparison.prompt?questionFace(comparison.prompt,x):'<span class="sxSrOnly">Compare the displayed items.</span>')+'</div>' : caseBox ? sxCaseHeader(caseBox)+'<div class="sxQ"><span class="sxN">' + (idx + 1) + '.</span>' + questionFace(caseBox.prompt,x) + '</div>' : priorBox ? sxPriorHeader(priorBox,!!x)+'<div class="sxQ"><span class="sxN">'+(idx+1)+'.</span>'+questionFace(priorBox.followup,x)+'</div>' : (function(){var m=sxmKnown(q,true), text=m?sxmCase(r.stem,m.directions,m.caseFoldDirections):r.stem, show=m&&text!==String(r.stem||"");return (show?sxmBox("Instructions",m.directions,x)+sxmBox("Shared case",m.sharedCaseText,x):"")+'<div class="sxQ"><span class="sxN">' + (idx + 1) + '.</span>' + questionFace(show?text:untangleOptions(sxSimpleTFStem(printedMatchingStem(r.stem),simpleTF),r.choices,q.letters), x) + '</div>';})()) +
       (q.fig.length ? '<div class="sxFig">' + q.fig.map(function (f) { return img(f, 'Question figure'); }).join('') + '</div>' : '');
     if (q.open) {
       if (!x && idOpen) {
