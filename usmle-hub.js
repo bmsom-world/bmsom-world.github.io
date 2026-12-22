@@ -1689,7 +1689,7 @@
       if(button)button.setAttribute('aria-pressed',String(bank===name));
     });
     var title=$('.usTitle',mounted.sec), band=$('.usBand',mounted.sec);
-    if(title)title.textContent=bank==='Mock'?'NBMSOM · Samplex Hub':'UWorld · USMLE SBR';
+    if(title)title.textContent=bank==='Mock'?'NBMSOM · Samplex Hub':'USMLE Question Bank';
     if(band)band.textContent=bank==='Mock'?'NBMSOM':'USMLE';
     var legend=$('#usSavedLegend',mounted.sec);if(legend)legend.textContent=bank==='Mock'?'NBMSOM progress is saved separately in this browser.':'Your answers and stars are saved in this browser, so reloading keeps your progress.';
     var select=$('#usSubj',mounted.sec);if(select&&select.parentElement)select.parentElement.hidden=bank==='Mock';
@@ -1705,10 +1705,10 @@
     var sec = document.createElement('section');
     sec.id = 'usHub';
     sec.innerHTML =
-      '<nav id="usBankSwitch" aria-label="USMLE banks"><button type="button" class="usBtn" id="usSelectUworld" aria-controls="usUworldPanel" aria-pressed="true">UWorld question bank</button><button type="button" class="usBtn" id="usSelectMock" aria-controls="usUworldPanel" aria-pressed="false">NBMSOM</button><button type="button" class="usBtn" id="usSelectRecall" aria-controls="usRecallPanel" aria-pressed="false">Active Recall</button></nav>' +
+      '<nav id="usBankSwitch" aria-label="USMLE banks"><button type="button" class="usBtn" id="usSelectUworld" aria-controls="usUworldPanel" aria-pressed="true">USMLE Question Bank</button><button type="button" class="usBtn" id="usSelectMock" aria-controls="usUworldPanel" aria-pressed="false">NBMSOM</button><button type="button" class="usBtn" id="usSelectRecall" aria-controls="usRecallPanel" aria-pressed="false">Active Recall</button></nav>' +
       '<section id="usMockPanel" hidden aria-hidden="true"></section>' +
-      '<section id="usRecallPanel" aria-labelledby="usRecallTitle" hidden><h3 id="usRecallTitle">USMLE Active Recall</h3><p>Try these original prompts before revealing the answer. This section is separate from the UWorld bank and official assessments.</p></section>' +
-      '<div id="usUworldPanel"><div class="usHead"><div class="usHL"><div class="usTitle" role="heading" aria-level="2">UWorld · USMLE SBR</div><p id="usSub">Loading…</p>' + subjectSwitcher() + '</div><div class="usBand">' + esc(SUBJ) + '</div></div>' +
+      '<section id="usRecallPanel" aria-labelledby="usRecallTitle" hidden><h3 id="usRecallTitle">USMLE Active Recall</h3><p>Try these original prompts before revealing the answer. This section is separate from the main question bank and official assessments.</p></section>' +
+      '<div id="usUworldPanel"><div class="usHead"><div class="usHL"><div class="usTitle" role="heading" aria-level="2">USMLE Question Bank</div><p id="usSub">Loading…</p>' + subjectSwitcher() + '</div><div class="usBand">' + esc(SUBJ) + '</div></div>' +
       "<nav class=\"usBtns usWorkspaceNav\" aria-label=\"USMLE study workspace\"><a class=\"usBtn\" href=\"#usCard\">Question bank</a><button type=\"button\" class=\"usBtn\" id=\"usShowAll\" hidden>Show all questions</button><a class=\"usBtn\" href=\"#usStudy\">Study next</a><button type=\"button\" class=\"usBtn\" id=\"usOpenResources\" aria-controls=\"usResourcePanel\">Resources</button></nav>" +
       '<div class="usBar"><div class="usPill" id="usScore">0 / 0 correct</div><div class="usBtns">' +
       '<button class="usBtn" id="usNewRound" title="Clear the answers in this view and start a fresh shuffled round">🆕 New round</button>' +
