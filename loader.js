@@ -1,4 +1,4 @@
-/* BMSOM World loader: validate the current Apps Script page before rendering;
+/* BMSOM loader: validate the current Apps Script page before rendering;
    retain cached HTML as an offline fallback. */
 (function () {
   'use strict';
@@ -101,7 +101,7 @@
   // cached frontend can otherwise retain outdated quiz-loading logic.
   // Retain the cached page only as an offline/error fallback.
   readCached().then(function (cached) {
-    showStatus(cached ? 'Checking for the latest BMSOM World…' : 'Loading BMSOM World for the first time…');
+    showStatus(cached ? 'Checking for the latest BMSOM…' : 'Loading BMSOM for the first time…');
     return fetchFresh(cached ? cached.hash : '').then(function (res) {
       if (res && res.unchanged && cached) {
         render(cached.html, cached.hash, true);
@@ -114,6 +114,6 @@
       render(cached.html, cached.hash, true);
     });
   }).catch(function (err) {
-    showStatus('Could not load BMSOM World: ' + ((err && err.message) || err) + '. Check your connection and reload.');
+    showStatus('Could not load BMSOM: ' + ((err && err.message) || err) + '. Check your connection and reload.');
   });
 })();
