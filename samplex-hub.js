@@ -1195,7 +1195,10 @@
     return matches.length===1?matches[0]:undefined;
   }
   function latestRecorded(q){var h=S.h[q.id],a=S.ans[q.id];if(a&&Number(a.at||0)>Number(h&&h.at||0))return a;return h&&h.n?{ok:!!h.l,p:answerPick(q,h.p),at:h.at}:a;}
-  function visibleRecorded(q){if(sxModifiedErgotamine(q))return null;var h=latestRecorded(q),r=Number(S.reopened[q.id]||0);return S.ans[q.id]||(!r||(h&&Number(h.at||0)>r)?h:null);}
+  /* A question asked in several batches is one record: answering any copy
+     marks every copy answered, so Unanswered, Continue and the grid skip the
+     others. A copy reopened for a new round only counts a later answer. */
+  function visibleRecorded(q){if(sxModifiedErgotamine(q))return null;var own=function(m){var h=latestRecorded(m),r=Number(S.reopened[m.id]||0);return S.ans[m.id]||(!r||(h&&Number(h.at||0)>r)?h:null);},x=own(q);if(x||!q.rs)return x;var r=Number(S.reopened[q.id]||0),best=null;q.rs.members.forEach(function(m){if(m===q||sxModifiedErgotamine(m))return;var y=own(m);if(y&&Number(y.at||0)>=r&&(!best||Number(y.at||0)>Number(best.at||0)))best=y;});return best;}
   function replayPendingHistory(state,subj,who){
     var known=normalHistory(state.h);
     outbox(subj,who).forEach(function(a){
@@ -1605,13 +1608,17 @@
         /* Answered and wrong mean answered anywhere, not just in this view:
            S.h carries the shared record, so a question done from a lesson
            samplex button is not offered again here as unanswered. */
-        if (m === 'Unanswered' && (a || (S.h[q.id] && S.h[q.id].n))) return false;
+        if (m === 'Unanswered' && everAnswered(q)) return false;
         if(m==='Wrong'&&!(latestRecorded(q)&&!latestRecorded(q).ok))return false;
         if (m === 'Missed 2+' && !(S.h[q.id] && S.h[q.id].w >= 2)) return false;
       }
     }
     if (S.qx && q.search.indexOf(S.qx.toLowerCase()) < 0) return false;
     return true;
+  }
+  function everAnswered(q){
+    var hit=function(m){return !!(S.ans[m.id]||(S.h[m.id]&&S.h[m.id].n));};
+    return hit(q)||!!(q.rs&&q.rs.members.some(hit));
   }
   function seeded(n) { var x = Math.sin(n) * 10000; return x - Math.floor(x); }
   // Keep the selected topics in view, but resume in the topic just opened.
@@ -1728,7 +1735,7 @@
       var a = S.ans[q.id], h = S.h[q.id];
       if (q.hy) counts['High-yield ★']++;
       if (S.star[q.id]) counts.Starred++;
-      if (!a && !(h && h.n)) counts.Unanswered++;
+      if (!everAnswered(q)) counts.Unanswered++;
       if(latestRecorded(q)&&!latestRecorded(q).ok)counts.Wrong++;
       if (h && h.w >= 2) counts['Missed 2+']++;
     });
