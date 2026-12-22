@@ -920,7 +920,7 @@
       var batch = outbox(subj).slice(0, BATCH);
       if (!batch.length) return;
       try {
-        navigator.sendBeacon(BEACON_URL(), new Blob([JSON.stringify({ fn: 'commitSamplexHubRound', args: [payload(subj, batch)], gateToken: access })], { type: 'text/plain;charset=utf-8' }));
+        navigator.sendBeacon(BEACON_URL(), new Blob([JSON.stringify({ fn: 'commitSamplexHubRound', args: [payload(subj, batch)], gateToken: access, accountToken: (function () { try { return localStorage.getItem('bmsom_auth_token') || ''; } catch (_) { return ''; } })() })], { type: 'text/plain;charset=utf-8' }));
       } catch (e) {}
     });
   }

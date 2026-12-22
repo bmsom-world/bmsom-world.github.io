@@ -43,13 +43,13 @@
 
   function render(html, hash, checkForUpdate) {
     html = supportNestedNoteBullets(html);
-    var inject = '<script src="bridge.js?v=site-lock-49"><\/script>' +
+    var inject = '<script src="bridge.js?v=site-lock-50"><\/script>' +
       '<script src="/music.js" defer><\/script>' +
       '<script src="/microbiology-reviewer-link.js?v=samplex" defer><\/script>' +
-      '<script src="/samplex-hub.js?v=96" defer><\/script>' +
+      '<script src="/samplex-hub.js?v=97" defer><\/script>' +
       '<script src="/year3-hub.js?v=12" defer><\/script>' +
       '<script src="/bmsom-study-tips.js?v=2" defer><\/script>' +
-      '<script src="/usmle-hub.js?v=36" defer><\/script>' +
+      '<script src="/usmle-hub.js?v=37" defer><\/script>' +
       '<script src="/practice-bank.js?v=2" defer><\/script>' +
       '<script src="/notes-reader.js?v=5" defer><\/script>' +
       '<script src="/speed.js?v=1" defer><\/script>' +

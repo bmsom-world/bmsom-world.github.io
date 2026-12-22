@@ -2013,7 +2013,7 @@
       var batch = outbox(subj).slice(0, BATCH);
       if (!batch.length) return;
       try {
-        navigator.sendBeacon(BEACON_URL(), new Blob([JSON.stringify({ fn: 'commitSamplexHubRound', args: [payload(subj, batch)], gateToken: access })], { type: 'text/plain;charset=utf-8' }));
+        navigator.sendBeacon(BEACON_URL(), new Blob([JSON.stringify({ fn: 'commitSamplexHubRound', args: [payload(subj, batch)], gateToken: access, accountToken: (function () { try { return localStorage.getItem('bmsom_auth_token') || ''; } catch (_) { return ''; } })() })], { type: 'text/plain;charset=utf-8' }));
       } catch (e) {}
     });
   }
@@ -2181,7 +2181,7 @@
     Object.keys(RS).forEach(function (k) {
       var slot = RS[k]; if (!slot.pulled || !slot.state || !slot.state.rDirty || slot.who !== owner()) return;
       try {
-        var body = JSON.stringify({ fn: 'saveMyStudyProgress', args: [{ authToken: token(), key: 'sxhub.' + slot.subj, data: roundPack(roundMerge(slot.doc, roundEncode(slot.state))), clientUpdatedAt: new Date().toISOString() }], gateToken: access });
+        var body = JSON.stringify({ fn: 'saveMyStudyProgress', args: [{ authToken: token(), key: 'sxhub.' + slot.subj, data: roundPack(roundMerge(slot.doc, roundEncode(slot.state))), clientUpdatedAt: new Date().toISOString() }], gateToken: access, accountToken: (function () { try { return localStorage.getItem('bmsom_auth_token') || ''; } catch (_) { return ''; } })() });
         if (body.length < 60000) navigator.sendBeacon(BEACON_URL(), new Blob([body], { type: 'text/plain;charset=utf-8' }));
       } catch (e) {}
     });

@@ -21,11 +21,16 @@
       else sessionStorage.removeItem(ACCESS_KEY);
     } catch (_) {}
   }
+  // A signed-in account the owner listed on the server skips the site password.
+  // The server checks the signed account token; a name alone is never enough.
+  function accountToken() {
+    try { return localStorage.getItem('bmsom_auth_token') || ''; } catch (_) { return ''; }
+  }
   function rawRequest(fn, args, token) {
     return fetch(EXEC_URL, {
       method: 'POST',
       headers: { 'Content-Type': 'text/plain;charset=utf-8' },
-      body: JSON.stringify({ fn: fn, args: args || [], gateToken: token || '' }),
+      body: JSON.stringify({ fn: fn, args: args || [], gateToken: token || '', accountToken: accountToken() }),
       redirect: 'follow',
       credentials: 'omit',
       cache: 'no-store'
