@@ -1470,6 +1470,2647 @@
 "bookChapter": "Ch. 3 Pharmacokinetics & Pharmacodynamics: Rational Dosing & the Time Course of Drug Action"
 }
 ]
+},
+"Pharmacodynamics": {
+"Graded vs quantal dose-response curves": [
+{
+"id": "GEN-PHARMA-PD-001",
+"subject": "PHARMA",
+"topic": "Pharmacodynamics",
+"lectureLabel": "Pharmacodynamics",
+"questionType": "MCQ",
+"stem": "Which parameter can be read from a quantal dose–response curve but not from a graded one?",
+"choices": {
+"A": "Median lethal dose (LD50)",
+"B": "Maximal efficacy (Emax)",
+"C": "Intensity of response in one subject",
+"D": "Slope of response in one tissue"
+},
+"correctAnswer": "A",
+"correctAnswerText": "Median lethal dose (LD50)",
+"rationale": "A quantal curve plots the fraction of a population showing an all-or-none effect at each dose, so it gives ED50, TD50 and LD50 and therefore the therapeutic index.",
+"choiceRationales": {
+"A": "Correct. LD50 is a population, all-or-none measure.",
+"B": "Emax comes from a graded curve.",
+"C": "Intensity in one subject is a graded measure.",
+"D": "A graded curve describes one tissue or subject."
+},
+"questionBankCategory": "GENERATED",
+"origin": "GENERATED",
+"generationSource": "Written by Claude, patterned on this concept's samplex questions",
+"bookTitle": "Katzung's Basic & Clinical Pharmacology",
+"bookEdition": "16e",
+"bookChapter": "Ch. 2 Drug Receptors & Pharmacodynamics"
+},
+{
+"id": "GEN-PHARMA-PD-002",
+"subject": "PHARMA",
+"topic": "Pharmacodynamics",
+"lectureLabel": "Pharmacodynamics",
+"questionType": "MCQ",
+"stem": "A graded dose–response curve describes:",
+"choices": {
+"A": "How the size of the response in one subject or tissue changes with dose",
+"B": "The percentage of a population that responds at each dose",
+"C": "The dose that kills half the animals",
+"D": "The variation in sensitivity across a population"
+},
+"correctAnswer": "A",
+"correctAnswerText": "How the size of the response in one subject or tissue changes with dose",
+"rationale": "Graded curves relate dose to the magnitude of effect in a single system, giving Emax and EC50.",
+"choiceRationales": {
+"A": "Correct. Graded curves measure how big the response is.",
+"B": "That describes a quantal curve.",
+"C": "LD50 comes from a quantal curve.",
+"D": "Population variation is shown by a quantal curve."
+},
+"questionBankCategory": "GENERATED",
+"origin": "GENERATED",
+"generationSource": "Written by Claude, patterned on this concept's samplex questions",
+"bookTitle": "Katzung's Basic & Clinical Pharmacology",
+"bookEdition": "16e",
+"bookChapter": "Ch. 2 Drug Receptors & Pharmacodynamics"
+},
+{
+"id": "GEN-PHARMA-PD-003",
+"subject": "PHARMA",
+"topic": "Pharmacodynamics",
+"lectureLabel": "Pharmacodynamics",
+"questionType": "MCQ",
+"stem": "Which parameter can be estimated from BOTH graded and quantal dose–response curves?",
+"choices": {
+"A": "Potency",
+"B": "Maximal efficacy",
+"C": "Therapeutic index",
+"D": "Lethal dose 50"
+},
+"correctAnswer": "A",
+"correctAnswerText": "Potency",
+"rationale": "Potency (the dose needed for a given effect: EC50 in a graded curve, ED50 in a quantal one) can be read from either curve.",
+"choiceRationales": {
+"A": "Correct. Both curves show the dose needed for a set effect.",
+"B": "Emax needs a graded curve.",
+"C": "TI needs quantal data for both effect and toxicity.",
+"D": "LD50 is a quantal measure."
+},
+"questionBankCategory": "GENERATED",
+"origin": "GENERATED",
+"generationSource": "Written by Claude, patterned on this concept's samplex questions",
+"bookTitle": "Katzung's Basic & Clinical Pharmacology",
+"bookEdition": "16e",
+"bookChapter": "Ch. 2 Drug Receptors & Pharmacodynamics"
+}
+],
+"Potency vs efficacy (EC50 and Emax)": [
+{
+"id": "GEN-PHARMA-PD-004",
+"subject": "PHARMA",
+"topic": "Pharmacodynamics",
+"lectureLabel": "Pharmacodynamics",
+"questionType": "MCQ",
+"stem": "Drug X has an EC50 of 1 nM and an Emax of 60%. Drug Y has an EC50 of 100 nM and an Emax of 100%. Which statement is correct?",
+"choices": {
+"A": "X is more potent; Y is more efficacious",
+"B": "X is more potent and more efficacious",
+"C": "Y is more potent; X is more efficacious",
+"D": "They are equally efficacious"
+},
+"correctAnswer": "A",
+"correctAnswerText": "X is more potent; Y is more efficacious",
+"rationale": "Potency reflects the EC50 (lower = more potent). Efficacy is the maximal effect. X works at lower concentrations but cannot reach Y's maximum.",
+"choiceRationales": {
+"A": "Correct. X has the lower EC50; Y has the higher Emax.",
+"B": "X's Emax is only 60%.",
+"C": "Y needs a hundredfold higher concentration.",
+"D": "Their Emax values differ."
+},
+"questionBankCategory": "GENERATED",
+"origin": "GENERATED",
+"generationSource": "Written by Claude, patterned on this concept's samplex questions",
+"bookTitle": "Katzung's Basic & Clinical Pharmacology",
+"bookEdition": "16e",
+"bookChapter": "Ch. 2 Drug Receptors & Pharmacodynamics"
+},
+{
+"id": "GEN-PHARMA-PD-005",
+"subject": "PHARMA",
+"topic": "Pharmacodynamics",
+"lectureLabel": "Pharmacodynamics",
+"questionType": "MCQ",
+"stem": "For clinical decisions, which property of a drug usually matters more?",
+"choices": {
+"A": "Efficacy, the maximum effect it can produce",
+"B": "Potency, as long as the dose is practical",
+"C": "The EC50 alone",
+"D": "The molecular weight"
+},
+"correctAnswer": "A",
+"correctAnswerText": "Efficacy, the maximum effect it can produce",
+"rationale": "A more potent drug just needs a smaller dose. Efficacy decides whether a drug can produce the size of effect the patient needs, for example a loop vs a thiazide diuretic.",
+"choiceRationales": {
+"A": "Correct. Efficacy sets how much effect is achievable.",
+"B": "Potency matters only if the dose becomes impractical.",
+"C": "EC50 is potency, not the maximal effect.",
+"D": "Molecular weight is not a pharmacodynamic property."
+},
+"questionBankCategory": "GENERATED",
+"origin": "GENERATED",
+"generationSource": "Written by Claude, patterned on this concept's samplex questions",
+"bookTitle": "Katzung's Basic & Clinical Pharmacology",
+"bookEdition": "16e",
+"bookChapter": "Ch. 2 Drug Receptors & Pharmacodynamics"
+},
+{
+"id": "GEN-PHARMA-PD-006",
+"subject": "PHARMA",
+"topic": "Pharmacodynamics",
+"lectureLabel": "Pharmacodynamics",
+"questionType": "MCQ",
+"stem": "QUANTITATIVE COMPARISON: Maximal diuretic effect: (1) furosemide (2) hydrochlorothiazide",
+"choices": {
+"A": "1 > 2",
+"B": "1 < 2",
+"C": "1 = 2"
+},
+"correctAnswer": "A",
+"correctAnswerText": "1 > 2",
+"rationale": "Loop diuretics block NKCC2 in the thick ascending limb, where about 25% of filtered sodium is reabsorbed. Thiazides act where only about 5–10% is reabsorbed, so loops have higher efficacy.",
+"choiceRationales": {
+"A": "Correct. Loop diuretics have greater efficacy.",
+"B": "Thiazides have the lower ceiling.",
+"C": "Their maximal effects differ."
+},
+"questionBankCategory": "GENERATED",
+"origin": "GENERATED",
+"generationSource": "Written by Claude, patterned on this concept's samplex questions",
+"bookTitle": "Katzung's Basic & Clinical Pharmacology",
+"bookEdition": "16e",
+"bookChapter": "Ch. 2 Drug Receptors & Pharmacodynamics"
+}
+],
+"Therapeutic index and drug safety": [
+{
+"id": "GEN-PHARMA-PD-007",
+"subject": "PHARMA",
+"topic": "Pharmacodynamics",
+"lectureLabel": "Pharmacodynamics",
+"questionType": "MCQ",
+"stem": "Drug A has TD50 = 300 mg and ED50 = 100 mg. Drug B has TD50 = 800 mg and ED50 = 200 mg. Which is safer by therapeutic index?",
+"choices": {
+"A": "Drug B (TI = 4)",
+"B": "Drug A (TI = 3)",
+"C": "Both are equally safe",
+"D": "Cannot be judged from these data"
+},
+"correctAnswer": "A",
+"correctAnswerText": "Drug B (TI = 4)",
+"rationale": "TI = TD50 ÷ ED50. Drug A = 3, Drug B = 4, so B has the wider margin.",
+"choiceRationales": {
+"A": "Correct. 800 ÷ 200 = 4 is larger than 300 ÷ 100 = 3.",
+"B": "A's TI of 3 is smaller.",
+"C": "The TIs differ.",
+"D": "These data are enough to calculate TI."
+},
+"questionBankCategory": "GENERATED",
+"origin": "GENERATED",
+"generationSource": "Written by Claude, patterned on this concept's samplex questions",
+"bookTitle": "Katzung's Basic & Clinical Pharmacology",
+"bookEdition": "16e",
+"bookChapter": "Ch. 2 Drug Receptors & Pharmacodynamics"
+},
+{
+"id": "GEN-PHARMA-PD-008",
+"subject": "PHARMA",
+"topic": "Pharmacodynamics",
+"lectureLabel": "Pharmacodynamics",
+"questionType": "MCQ",
+"stem": "QUANTITATIVE COMPARISON: Margin of safety: (1) a drug with TI = 2 (2) a drug with TI = 50",
+"choices": {
+"A": "1 > 2",
+"B": "1 < 2",
+"C": "1 = 2"
+},
+"correctAnswer": "B",
+"correctAnswerText": "1 < 2",
+"rationale": "A higher therapeutic index means the toxic dose is much further from the effective dose.",
+"choiceRationales": {
+"A": "A TI of 2 is a narrow margin.",
+"B": "Correct. TI = 50 is the wider margin.",
+"C": "They differ twenty-five-fold."
+},
+"questionBankCategory": "GENERATED",
+"origin": "GENERATED",
+"generationSource": "Written by Claude, patterned on this concept's samplex questions",
+"bookTitle": "Katzung's Basic & Clinical Pharmacology",
+"bookEdition": "16e",
+"bookChapter": "Ch. 2 Drug Receptors & Pharmacodynamics"
+},
+{
+"id": "GEN-PHARMA-PD-009",
+"subject": "PHARMA",
+"topic": "Pharmacodynamics",
+"lectureLabel": "Pharmacodynamics",
+"questionType": "MCQ",
+"stem": "Why is the therapeutic window more useful in practice than the therapeutic index?",
+"choices": {
+"A": "It is the range between the lowest effective and the lowest toxic concentrations in patients",
+"B": "It is derived only from animal LD50 data",
+"C": "It ignores toxicity",
+"D": "It is always larger than the TI"
+},
+"correctAnswer": "A",
+"correctAnswerText": "It is the range between the lowest effective and the lowest toxic concentrations in patients",
+"rationale": "The therapeutic window uses clinical concentration ranges that give benefit without unacceptable toxicity, so it guides dosing and level monitoring.",
+"choiceRationales": {
+"A": "Correct. It is a clinical range for dosing.",
+"B": "TI, not the window, is based on median doses, often from animals.",
+"C": "The window is defined by toxicity as well as effect.",
+"D": "The two are different measures and are not compared that way."
+},
+"questionBankCategory": "GENERATED",
+"origin": "GENERATED",
+"generationSource": "Written by Claude, patterned on this concept's samplex questions",
+"bookTitle": "Katzung's Basic & Clinical Pharmacology",
+"bookEdition": "16e",
+"bookChapter": "Ch. 2 Drug Receptors & Pharmacodynamics"
+}
+],
+"Spare receptors and Kd vs EC50": [
+{
+"id": "GEN-PHARMA-PD-010",
+"subject": "PHARMA",
+"topic": "Pharmacodynamics",
+"lectureLabel": "Pharmacodynamics",
+"questionType": "MCQ",
+"stem": "Spare receptors are present when:",
+"choices": {
+"A": "The EC50 is lower than the Kd",
+"B": "The EC50 equals the Kd",
+"C": "The EC50 is higher than the Kd",
+"D": "Bmax is zero"
+},
+"correctAnswer": "A",
+"correctAnswerText": "The EC50 is lower than the Kd",
+"rationale": "If maximal response is reached with only some receptors occupied, a smaller concentration than that needed for 50% occupancy (Kd) gives 50% of the maximal effect. So EC50 < Kd.",
+"choiceRationales": {
+"A": "Correct. Spare receptors make EC50 smaller than Kd.",
+"B": "EC50 = Kd means the response tracks occupancy, with no spares.",
+"C": "EC50 > Kd does not describe spare receptors.",
+"D": "Bmax of zero means no receptors at all."
+},
+"questionBankCategory": "GENERATED",
+"origin": "GENERATED",
+"generationSource": "Written by Claude, patterned on this concept's samplex questions",
+"bookTitle": "Katzung's Basic & Clinical Pharmacology",
+"bookEdition": "16e",
+"bookChapter": "Ch. 2 Drug Receptors & Pharmacodynamics"
+},
+{
+"id": "GEN-PHARMA-PD-011",
+"subject": "PHARMA",
+"topic": "Pharmacodynamics",
+"lectureLabel": "Pharmacodynamics",
+"questionType": "MCQ",
+"stem": "VARIATION RELATIONSHIP: (1) number of spare receptors (2) agonist EC50",
+"choices": {
+"A": "An increase in 1 will increase 2",
+"B": "An increase in 1 will decrease 2",
+"C": "An increase in 1 will have no change in 2"
+},
+"correctAnswer": "B",
+"correctAnswerText": "An increase in 1 will decrease 2",
+"rationale": "More spare receptors mean a smaller fraction must be occupied for a given response, so a lower concentration reaches half the maximal effect.",
+"choiceRationales": {
+"A": "More spare receptors make the agonist look more potent.",
+"B": "Correct. EC50 falls as spare receptors increase.",
+"C": "Spare receptors directly shift the EC50."
+},
+"questionBankCategory": "GENERATED",
+"origin": "GENERATED",
+"generationSource": "Written by Claude, patterned on this concept's samplex questions",
+"bookTitle": "Katzung's Basic & Clinical Pharmacology",
+"bookEdition": "16e",
+"bookChapter": "Ch. 2 Drug Receptors & Pharmacodynamics"
+},
+{
+"id": "GEN-PHARMA-PD-012",
+"subject": "PHARMA",
+"topic": "Pharmacodynamics",
+"lectureLabel": "Pharmacodynamics",
+"questionType": "MCQ",
+"stem": "An irreversible antagonist is added in small amounts to a tissue with many spare receptors. What happens to the full agonist's curve at first?",
+"choices": {
+"A": "It shifts right with no fall in Emax",
+"B": "Emax falls at once",
+"C": "It shifts left",
+"D": "Nothing changes at any dose"
+},
+"correctAnswer": "A",
+"correctAnswerText": "It shifts right with no fall in Emax",
+"rationale": "While spare receptors remain, the agonist can still reach its maximal response at higher concentrations, so the curve moves right. Emax falls only after the spares are used up.",
+"choiceRationales": {
+"A": "Correct. Spare receptors keep Emax at first.",
+"B": "Emax falls only once the spares are exhausted.",
+"C": "Fewer receptors never make the agonist more potent.",
+"D": "Losing receptors does change the curve."
+},
+"questionBankCategory": "GENERATED",
+"origin": "GENERATED",
+"generationSource": "Written by Claude, patterned on this concept's samplex questions",
+"bookTitle": "Katzung's Basic & Clinical Pharmacology",
+"bookEdition": "16e",
+"bookChapter": "Ch. 2 Drug Receptors & Pharmacodynamics"
+}
+],
+"Full vs partial agonists": [
+{
+"id": "GEN-PHARMA-PD-013",
+"subject": "PHARMA",
+"topic": "Pharmacodynamics",
+"lectureLabel": "Pharmacodynamics",
+"questionType": "MCQ",
+"stem": "When a partial agonist is added to a high concentration of a full agonist, the response:",
+"choices": {
+"A": "Decreases toward the partial agonist's own maximum",
+"B": "Increases above the full agonist's maximum",
+"C": "Is unchanged",
+"D": "Rises to the sum of the two effects"
+},
+"correctAnswer": "A",
+"correctAnswerText": "Decreases toward the partial agonist's own maximum",
+"rationale": "The partial agonist competes for the same receptors but activates them less well, so in the presence of a full agonist it acts like an antagonist.",
+"choiceRationales": {
+"A": "Correct. It displaces the full agonist and lowers the response.",
+"B": "A partial agonist cannot exceed the full agonist's effect.",
+"C": "Competition for the receptor changes the response.",
+"D": "Effects at one receptor do not simply add."
+},
+"questionBankCategory": "GENERATED",
+"origin": "GENERATED",
+"generationSource": "Written by Claude, patterned on this concept's samplex questions",
+"bookTitle": "Katzung's Basic & Clinical Pharmacology",
+"bookEdition": "16e",
+"bookChapter": "Ch. 2 Drug Receptors & Pharmacodynamics"
+},
+{
+"id": "GEN-PHARMA-PD-014",
+"subject": "PHARMA",
+"topic": "Pharmacodynamics",
+"lectureLabel": "Pharmacodynamics",
+"questionType": "MCQ",
+"stem": "Which drug acts as a partial agonist at opioid mu receptors?",
+"choices": {
+"A": "Buprenorphine",
+"B": "Morphine",
+"C": "Naloxone",
+"D": "Fentanyl"
+},
+"correctAnswer": "A",
+"correctAnswerText": "Buprenorphine",
+"rationale": "Buprenorphine binds mu receptors tightly but activates them only partly, which gives a ceiling to respiratory depression and can precipitate withdrawal in people on full agonists.",
+"choiceRationales": {
+"A": "Correct. Buprenorphine is a mu partial agonist.",
+"B": "Morphine is a full mu agonist.",
+"C": "Naloxone is a competitive antagonist.",
+"D": "Fentanyl is a full mu agonist."
+},
+"questionBankCategory": "GENERATED",
+"origin": "GENERATED",
+"generationSource": "Written by Claude, patterned on this concept's samplex questions",
+"bookTitle": "Katzung's Basic & Clinical Pharmacology",
+"bookEdition": "16e",
+"bookChapter": "Ch. 2 Drug Receptors & Pharmacodynamics"
+},
+{
+"id": "GEN-PHARMA-PD-015",
+"subject": "PHARMA",
+"topic": "Pharmacodynamics",
+"lectureLabel": "Pharmacodynamics",
+"questionType": "MCQ",
+"stem": "QUANTITATIVE COMPARISON: Maximal response: (1) full agonist (2) partial agonist at full receptor occupancy",
+"choices": {
+"A": "1 > 2",
+"B": "1 < 2",
+"C": "1 = 2"
+},
+"correctAnswer": "A",
+"correctAnswerText": "1 > 2",
+"rationale": "A partial agonist cannot produce the full response even when it occupies every receptor.",
+"choiceRationales": {
+"A": "Correct. The full agonist reaches the higher maximum.",
+"B": "A partial agonist has the lower Emax.",
+"C": "Their maximal responses differ by definition."
+},
+"questionBankCategory": "GENERATED",
+"origin": "GENERATED",
+"generationSource": "Written by Claude, patterned on this concept's samplex questions",
+"bookTitle": "Katzung's Basic & Clinical Pharmacology",
+"bookEdition": "16e",
+"bookChapter": "Ch. 2 Drug Receptors & Pharmacodynamics"
+}
+],
+"Inverse agonists, neutral antagonists and the two-state model": [
+{
+"id": "GEN-PHARMA-PD-016",
+"subject": "PHARMA",
+"topic": "Pharmacodynamics",
+"lectureLabel": "Pharmacodynamics",
+"questionType": "MCQ",
+"stem": "In the two-state receptor model, an inverse agonist:",
+"choices": {
+"A": "Prefers the inactive state and lowers constitutive activity",
+"B": "Prefers the active state",
+"C": "Binds both states equally",
+"D": "Destroys the receptor"
+},
+"correctAnswer": "A",
+"correctAnswerText": "Prefers the inactive state and lowers constitutive activity",
+"rationale": "An inverse agonist binds the inactive (Ri) state more strongly, shifting the equilibrium away from Ra and reducing activity below the baseline seen with no drug.",
+"choiceRationales": {
+"A": "Correct. It reduces activity below baseline.",
+"B": "Agonists prefer the active state.",
+"C": "A neutral antagonist binds both states equally.",
+"D": "Inverse agonists bind reversibly."
+},
+"questionBankCategory": "GENERATED",
+"origin": "GENERATED",
+"generationSource": "Written by Claude, patterned on this concept's samplex questions",
+"bookTitle": "Katzung's Basic & Clinical Pharmacology",
+"bookEdition": "16e",
+"bookChapter": "Ch. 2 Drug Receptors & Pharmacodynamics"
+},
+{
+"id": "GEN-PHARMA-PD-017",
+"subject": "PHARMA",
+"topic": "Pharmacodynamics",
+"lectureLabel": "Pharmacodynamics",
+"questionType": "MCQ",
+"stem": "QUANTITATIVE COMPARISON: Fraction of receptors in the active state (Ra): (1) with a full agonist (2) with a neutral antagonist",
+"choices": {
+"A": "1 > 2",
+"B": "1 < 2",
+"C": "1 = 2"
+},
+"correctAnswer": "A",
+"correctAnswerText": "1 > 2",
+"rationale": "A full agonist shifts receptors strongly to Ra. A neutral antagonist leaves the baseline proportion unchanged.",
+"choiceRationales": {
+"A": "Correct. The full agonist pushes more receptors into Ra.",
+"B": "A neutral antagonist does not increase Ra above baseline.",
+"C": "They have different effects on Ra."
+},
+"questionBankCategory": "GENERATED",
+"origin": "GENERATED",
+"generationSource": "Written by Claude, patterned on this concept's samplex questions",
+"bookTitle": "Katzung's Basic & Clinical Pharmacology",
+"bookEdition": "16e",
+"bookChapter": "Ch. 2 Drug Receptors & Pharmacodynamics"
+},
+{
+"id": "GEN-PHARMA-PD-018",
+"subject": "PHARMA",
+"topic": "Pharmacodynamics",
+"lectureLabel": "Pharmacodynamics",
+"questionType": "MCQ",
+"stem": "A neutral competitive antagonist given alone to a system with no agonist and no constitutive activity produces:",
+"choices": {
+"A": "No effect",
+"B": "A maximal response",
+"C": "A response below baseline",
+"D": "A partial response"
+},
+"correctAnswer": "A",
+"correctAnswerText": "No effect",
+"rationale": "A neutral antagonist binds without favouring either state, so it does nothing on its own. It acts only by blocking agonists or inverse agonists.",
+"choiceRationales": {
+"A": "Correct. It has no intrinsic activity.",
+"B": "Only an agonist gives a response.",
+"C": "Lowering activity below baseline is what an inverse agonist does.",
+"D": "A partial response needs a partial agonist."
+},
+"questionBankCategory": "GENERATED",
+"origin": "GENERATED",
+"generationSource": "Written by Claude, patterned on this concept's samplex questions",
+"bookTitle": "Katzung's Basic & Clinical Pharmacology",
+"bookEdition": "16e",
+"bookChapter": "Ch. 2 Drug Receptors & Pharmacodynamics"
+}
+],
+"Competitive, noncompetitive and irreversible antagonism": [
+{
+"id": "GEN-PHARMA-PD-019",
+"subject": "PHARMA",
+"topic": "Pharmacodynamics",
+"lectureLabel": "Pharmacodynamics",
+"questionType": "MCQ",
+"stem": "A competitive reversible antagonist shifts the agonist dose–response curve:",
+"choices": {
+"A": "To the right, with the same maximum",
+"B": "Down, with a lower maximum",
+"C": "To the left",
+"D": "Upward"
+},
+"correctAnswer": "A",
+"correctAnswerText": "To the right, with the same maximum",
+"rationale": "Raising the agonist concentration can outcompete a reversible antagonist, so the same Emax is reached at higher doses (a parallel shift to the right).",
+"choiceRationales": {
+"A": "Correct. Potency falls but efficacy is preserved.",
+"B": "A lower maximum suggests an irreversible or noncompetitive antagonist.",
+"C": "A left shift means increased potency.",
+"D": "Antagonists do not raise the maximal response."
+},
+"questionBankCategory": "GENERATED",
+"origin": "GENERATED",
+"generationSource": "Written by Claude, patterned on this concept's samplex questions",
+"bookTitle": "Katzung's Basic & Clinical Pharmacology",
+"bookEdition": "16e",
+"bookChapter": "Ch. 2 Drug Receptors & Pharmacodynamics"
+},
+{
+"id": "GEN-PHARMA-PD-020",
+"subject": "PHARMA",
+"topic": "Pharmacodynamics",
+"lectureLabel": "Pharmacodynamics",
+"questionType": "MCQ",
+"stem": "Which is an IRREVERSIBLE alpha-adrenoceptor antagonist?",
+"choices": {
+"A": "Phenoxybenzamine",
+"B": "Phentolamine",
+"C": "Prazosin",
+"D": "Labetalol"
+},
+"correctAnswer": "A",
+"correctAnswerText": "Phenoxybenzamine",
+"rationale": "Phenoxybenzamine forms a covalent bond with alpha receptors. Its effect lasts until new receptors are made, and more agonist cannot overcome it.",
+"choiceRationales": {
+"A": "Correct. Phenoxybenzamine binds covalently.",
+"B": "Phentolamine is a reversible competitive antagonist.",
+"C": "Prazosin is a reversible alpha-1 antagonist.",
+"D": "Labetalol is a reversible alpha and beta blocker."
+},
+"questionBankCategory": "GENERATED",
+"origin": "GENERATED",
+"generationSource": "Written by Claude, patterned on this concept's samplex questions",
+"bookTitle": "Katzung's Basic & Clinical Pharmacology",
+"bookEdition": "16e",
+"bookChapter": "Ch. 2 Drug Receptors & Pharmacodynamics"
+},
+{
+"id": "GEN-PHARMA-PD-021",
+"subject": "PHARMA",
+"topic": "Pharmacodynamics",
+"lectureLabel": "Pharmacodynamics",
+"questionType": "MCQ",
+"stem": "VARIATION RELATIONSHIP: In the presence of a fixed dose of a reversible competitive antagonist, (1) agonist concentration (2) degree of receptor block",
+"choices": {
+"A": "An increase in 1 will increase 2",
+"B": "An increase in 1 will decrease 2",
+"C": "An increase in 1 will have no change in 2"
+},
+"correctAnswer": "B",
+"correctAnswerText": "An increase in 1 will decrease 2",
+"rationale": "The two drugs compete for the same site, so more agonist displaces the antagonist and the block is overcome.",
+"choiceRationales": {
+"A": "More agonist reduces, not increases, the block.",
+"B": "Correct. Higher agonist concentration overcomes competitive block.",
+"C": "Competition makes the block depend on agonist concentration."
+},
+"questionBankCategory": "GENERATED",
+"origin": "GENERATED",
+"generationSource": "Written by Claude, patterned on this concept's samplex questions",
+"bookTitle": "Katzung's Basic & Clinical Pharmacology",
+"bookEdition": "16e",
+"bookChapter": "Ch. 2 Drug Receptors & Pharmacodynamics"
+}
+],
+"Drug interactions: additive, synergism, potentiation, physiologic antagonism": [
+{
+"id": "GEN-PHARMA-PD-022",
+"subject": "PHARMA",
+"topic": "Pharmacodynamics",
+"lectureLabel": "Pharmacodynamics",
+"questionType": "MCQ",
+"stem": "Epinephrine reverses histamine-induced bronchospasm in anaphylaxis by acting on beta-2 receptors. This is:",
+"choices": {
+"A": "Physiologic antagonism",
+"B": "Competitive antagonism",
+"C": "Chemical antagonism",
+"D": "Potentiation"
+},
+"correctAnswer": "A",
+"correctAnswerText": "Physiologic antagonism",
+"rationale": "Epinephrine acts on a different receptor and produces the opposite effect (bronchodilation, vasoconstriction), which is physiologic antagonism.",
+"choiceRationales": {
+"A": "Correct. Different receptors, opposite effects.",
+"B": "Competitive antagonism is at the same receptor, as with an H1 blocker.",
+"C": "Chemical antagonism means binding the drug itself, as protamine binds heparin.",
+"D": "Potentiation means one drug increasing another's effect."
+},
+"questionBankCategory": "GENERATED",
+"origin": "GENERATED",
+"generationSource": "Written by Claude, patterned on this concept's samplex questions",
+"bookTitle": "Katzung's Basic & Clinical Pharmacology",
+"bookEdition": "16e",
+"bookChapter": "Ch. 2 Drug Receptors & Pharmacodynamics"
+},
+{
+"id": "GEN-PHARMA-PD-023",
+"subject": "PHARMA",
+"topic": "Pharmacodynamics",
+"lectureLabel": "Pharmacodynamics",
+"questionType": "MCQ",
+"stem": "Protamine neutralizes heparin by binding it directly. This is an example of:",
+"choices": {
+"A": "Chemical antagonism",
+"B": "Physiologic antagonism",
+"C": "Competitive receptor antagonism",
+"D": "Synergism"
+},
+"correctAnswer": "A",
+"correctAnswerText": "Chemical antagonism",
+"rationale": "Protamine is positively charged and forms an inactive complex with negatively charged heparin, without any receptor involved.",
+"choiceRationales": {
+"A": "Correct. It binds and inactivates the drug.",
+"B": "Physiologic antagonists act on different receptors.",
+"C": "Protamine does not act at a receptor.",
+"D": "Synergism means the effects add up to more than expected."
+},
+"questionBankCategory": "GENERATED",
+"origin": "GENERATED",
+"generationSource": "Written by Claude, patterned on this concept's samplex questions",
+"bookTitle": "Katzung's Basic & Clinical Pharmacology",
+"bookEdition": "16e",
+"bookChapter": "Ch. 2 Drug Receptors & Pharmacodynamics"
+},
+{
+"id": "GEN-PHARMA-PD-024",
+"subject": "PHARMA",
+"topic": "Pharmacodynamics",
+"lectureLabel": "Pharmacodynamics",
+"questionType": "MCQ",
+"stem": "Trimethoprim combined with sulfamethoxazole gives a greater antibacterial effect than the sum of each alone. This is:",
+"choices": {
+"A": "Synergism",
+"B": "Addition",
+"C": "Potentiation",
+"D": "Antagonism"
+},
+"correctAnswer": "A",
+"correctAnswerText": "Synergism",
+"rationale": "The two block sequential steps in folate synthesis, and the combined effect exceeds the sum of the separate effects.",
+"choiceRationales": {
+"A": "Correct. The effect is more than additive.",
+"B": "An additive effect equals the sum of each.",
+"C": "Potentiation is when one drug, inactive alone, enhances another.",
+"D": "The combined effect is increased, not reduced."
+},
+"questionBankCategory": "GENERATED",
+"origin": "GENERATED",
+"generationSource": "Written by Claude, patterned on this concept's samplex questions",
+"bookTitle": "Katzung's Basic & Clinical Pharmacology",
+"bookEdition": "16e",
+"bookChapter": "Ch. 2 Drug Receptors & Pharmacodynamics"
+}
+],
+"Receptor types and signaling": [
+{
+"id": "GEN-PHARMA-PD-025",
+"subject": "PHARMA",
+"topic": "Pharmacodynamics",
+"lectureLabel": "Pharmacodynamics",
+"questionType": "MCQ",
+"stem": "Which receptor type acts fastest, within milliseconds?",
+"choices": {
+"A": "Ligand-gated ion channel",
+"B": "G protein-coupled receptor",
+"C": "Receptor tyrosine kinase",
+"D": "Intracellular steroid receptor"
+},
+"correctAnswer": "A",
+"correctAnswerText": "Ligand-gated ion channel",
+"rationale": "Ligand-gated channels such as the nicotinic receptor open directly when the ligand binds, so ions flow within milliseconds.",
+"choiceRationales": {
+"A": "Correct. Ion channels respond fastest.",
+"B": "GPCRs act over seconds through second messengers.",
+"C": "Kinase-linked receptors act over minutes.",
+"D": "Nuclear receptors change gene transcription over hours."
+},
+"questionBankCategory": "GENERATED",
+"origin": "GENERATED",
+"generationSource": "Written by Claude, patterned on this concept's samplex questions",
+"bookTitle": "Katzung's Basic & Clinical Pharmacology",
+"bookEdition": "16e",
+"bookChapter": "Ch. 2 Drug Receptors & Pharmacodynamics"
+},
+{
+"id": "GEN-PHARMA-PD-026",
+"subject": "PHARMA",
+"topic": "Pharmacodynamics",
+"lectureLabel": "Pharmacodynamics",
+"questionType": "MCQ",
+"stem": "Which drug acts on an intracellular receptor that changes gene transcription?",
+"choices": {
+"A": "Prednisone",
+"B": "Insulin",
+"C": "Epinephrine",
+"D": "Diazepam"
+},
+"correctAnswer": "A",
+"correctAnswerText": "Prednisone",
+"rationale": "Corticosteroids cross the cell membrane and bind cytoplasmic receptors that move to the nucleus to regulate genes, so their effects take hours to appear.",
+"choiceRationales": {
+"A": "Correct. Glucocorticoid receptors are intracellular.",
+"B": "Insulin acts on a receptor tyrosine kinase at the membrane.",
+"C": "Epinephrine acts on G protein-coupled receptors.",
+"D": "Diazepam modulates the GABA-A chloride channel."
+},
+"questionBankCategory": "GENERATED",
+"origin": "GENERATED",
+"generationSource": "Written by Claude, patterned on this concept's samplex questions",
+"bookTitle": "Katzung's Basic & Clinical Pharmacology",
+"bookEdition": "16e",
+"bookChapter": "Ch. 2 Drug Receptors & Pharmacodynamics"
+},
+{
+"id": "GEN-PHARMA-PD-027",
+"subject": "PHARMA",
+"topic": "Pharmacodynamics",
+"lectureLabel": "Pharmacodynamics",
+"questionType": "MCQ",
+"stem": "Activation of a Gs-coupled receptor such as the beta-1 receptor:",
+"choices": {
+"A": "Stimulates adenylyl cyclase and raises cAMP",
+"B": "Inhibits adenylyl cyclase",
+"C": "Activates phospholipase C and raises IP3",
+"D": "Opens a chloride channel directly"
+},
+"correctAnswer": "A",
+"correctAnswerText": "Stimulates adenylyl cyclase and raises cAMP",
+"rationale": "Gs activates adenylyl cyclase, so cAMP rises and protein kinase A is activated.",
+"choiceRationales": {
+"A": "Correct. Gs raises cAMP.",
+"B": "Inhibiting adenylyl cyclase is the Gi pathway (e.g. alpha-2, M2).",
+"C": "PLC and IP3 are the Gq pathway (e.g. alpha-1, M1, M3).",
+"D": "Chloride channels are opened by GABA-A, not by Gs."
+},
+"questionBankCategory": "GENERATED",
+"origin": "GENERATED",
+"generationSource": "Written by Claude, patterned on this concept's samplex questions",
+"bookTitle": "Katzung's Basic & Clinical Pharmacology",
+"bookEdition": "16e",
+"bookChapter": "Ch. 2 Drug Receptors & Pharmacodynamics"
+}
+],
+"Receptor occupancy, affinity, Kd and Bmax": [
+{
+"id": "GEN-PHARMA-PD-028",
+"subject": "PHARMA",
+"topic": "Pharmacodynamics",
+"lectureLabel": "Pharmacodynamics",
+"questionType": "MCQ",
+"stem": "Kd is best described as:",
+"choices": {
+"A": "The drug concentration that occupies 50% of the receptors",
+"B": "The maximal number of binding sites",
+"C": "The concentration giving 50% of the maximal effect",
+"D": "The dose that kills half the animals"
+},
+"correctAnswer": "A",
+"correctAnswerText": "The drug concentration that occupies 50% of the receptors",
+"rationale": "Kd is the equilibrium dissociation constant. A lower Kd means higher affinity.",
+"choiceRationales": {
+"A": "Correct. Kd is the concentration for half-maximal binding.",
+"B": "That is Bmax.",
+"C": "That is EC50.",
+"D": "That is LD50."
+},
+"questionBankCategory": "GENERATED",
+"origin": "GENERATED",
+"generationSource": "Written by Claude, patterned on this concept's samplex questions",
+"bookTitle": "Katzung's Basic & Clinical Pharmacology",
+"bookEdition": "16e",
+"bookChapter": "Ch. 2 Drug Receptors & Pharmacodynamics"
+},
+{
+"id": "GEN-PHARMA-PD-029",
+"subject": "PHARMA",
+"topic": "Pharmacodynamics",
+"lectureLabel": "Pharmacodynamics",
+"questionType": "MCQ",
+"stem": "VARIATION RELATIONSHIP: (1) affinity of a drug for its receptor (2) Kd",
+"choices": {
+"A": "An increase in 1 will increase 2",
+"B": "An increase in 1 will decrease 2",
+"C": "An increase in 1 will have no change in 2"
+},
+"correctAnswer": "B",
+"correctAnswerText": "An increase in 1 will decrease 2",
+"rationale": "Kd and affinity are inversely related; a high-affinity drug occupies half the receptors at a lower concentration.",
+"choiceRationales": {
+"A": "Higher affinity means a lower Kd.",
+"B": "Correct. Kd falls as affinity rises.",
+"C": "Kd is a direct measure of affinity."
+},
+"questionBankCategory": "GENERATED",
+"origin": "GENERATED",
+"generationSource": "Written by Claude, patterned on this concept's samplex questions",
+"bookTitle": "Katzung's Basic & Clinical Pharmacology",
+"bookEdition": "16e",
+"bookChapter": "Ch. 2 Drug Receptors & Pharmacodynamics"
+}
+],
+"Tolerance, tachyphylaxis and desensitization": [
+{
+"id": "GEN-PHARMA-PD-030",
+"subject": "PHARMA",
+"topic": "Pharmacodynamics",
+"lectureLabel": "Pharmacodynamics",
+"questionType": "MCQ",
+"stem": "A rapid fall in response to repeated doses of a drug over minutes, as with ephedrine, is called:",
+"choices": {
+"A": "Tachyphylaxis",
+"B": "Tolerance",
+"C": "Idiosyncrasy",
+"D": "Hypersensitivity"
+},
+"correctAnswer": "A",
+"correctAnswerText": "Tachyphylaxis",
+"rationale": "Tachyphylaxis is acute tolerance. With indirect sympathomimetics like ephedrine, stored noradrenaline runs out with repeated dosing.",
+"choiceRationales": {
+"A": "Correct. Tachyphylaxis develops quickly.",
+"B": "Tolerance develops more slowly over days to weeks.",
+"C": "Idiosyncrasy is an unusual, often genetic, response.",
+"D": "Hypersensitivity is an immune reaction."
+},
+"questionBankCategory": "GENERATED",
+"origin": "GENERATED",
+"generationSource": "Written by Claude, patterned on this concept's samplex questions",
+"bookTitle": "Katzung's Basic & Clinical Pharmacology",
+"bookEdition": "16e",
+"bookChapter": "Ch. 2 Drug Receptors & Pharmacodynamics"
+},
+{
+"id": "GEN-PHARMA-PD-031",
+"subject": "PHARMA",
+"topic": "Pharmacodynamics",
+"lectureLabel": "Pharmacodynamics",
+"questionType": "MCQ",
+"stem": "Long-term use of a beta-blocker can lead to:",
+"choices": {
+"A": "Up-regulation of beta receptors and rebound on abrupt withdrawal",
+"B": "Down-regulation of beta receptors",
+"C": "No change in receptor number",
+"D": "Loss of all beta receptors"
+},
+"correctAnswer": "A",
+"correctAnswerText": "Up-regulation of beta receptors and rebound on abrupt withdrawal",
+"rationale": "Chronic blockade increases receptor number. Stopping suddenly exposes the extra receptors to catecholamines, causing tachycardia, hypertension or angina.",
+"choiceRationales": {
+"A": "Correct. Antagonists tend to up-regulate receptors.",
+"B": "Down-regulation follows chronic agonist exposure.",
+"C": "Chronic blockade does change receptor number.",
+"D": "Receptors are not lost with blockers."
+},
+"questionBankCategory": "GENERATED",
+"origin": "GENERATED",
+"generationSource": "Written by Claude, patterned on this concept's samplex questions",
+"bookTitle": "Katzung's Basic & Clinical Pharmacology",
+"bookEdition": "16e",
+"bookChapter": "Ch. 2 Drug Receptors & Pharmacodynamics"
+}
+],
+"Variability in drug response": [
+{
+"id": "GEN-PHARMA-PD-032",
+"subject": "PHARMA",
+"topic": "Pharmacodynamics",
+"lectureLabel": "Pharmacodynamics",
+"questionType": "MCQ",
+"stem": "Which factor can make one patient respond more strongly than another to the same plasma concentration of a drug?",
+"choices": {
+"A": "Differences in receptor number or function",
+"B": "Differences in tablet colour",
+"C": "Differences in the drug's molecular weight",
+"D": "Differences in brand price"
+},
+"correctAnswer": "A",
+"correctAnswerText": "Differences in receptor number or function",
+"rationale": "Variation in response at the same concentration reflects pharmacodynamic differences, such as receptor number, receptor variants or downstream signalling.",
+"choiceRationales": {
+"A": "Correct. Receptor differences change sensitivity.",
+"B": "Tablet colour has no pharmacologic effect.",
+"C": "The drug's molecular weight is the same for every patient.",
+"D": "Price has no effect on response."
+},
+"questionBankCategory": "GENERATED",
+"origin": "GENERATED",
+"generationSource": "Written by Claude, patterned on this concept's samplex questions",
+"bookTitle": "Katzung's Basic & Clinical Pharmacology",
+"bookEdition": "16e",
+"bookChapter": "Ch. 2 Drug Receptors & Pharmacodynamics"
+},
+{
+"id": "GEN-PHARMA-PD-033",
+"subject": "PHARMA",
+"topic": "Pharmacodynamics",
+"lectureLabel": "Pharmacodynamics",
+"questionType": "MCQ",
+"stem": "Which source of variability is pharmacokinetic rather than pharmacodynamic?",
+"choices": {
+"A": "A difference in the plasma concentration reached",
+"B": "A difference in receptor number",
+"C": "A difference in post-receptor signalling",
+"D": "A difference in the physiologic state of the target organ"
+},
+"correctAnswer": "A",
+"correctAnswerText": "A difference in the plasma concentration reached",
+"rationale": "Pharmacokinetic variability changes how much drug reaches the site. Pharmacodynamic variability changes the response to the same concentration.",
+"choiceRationales": {
+"A": "Correct. Concentration differences are pharmacokinetic.",
+"B": "Receptor number is pharmacodynamic.",
+"C": "Post-receptor signalling is pharmacodynamic.",
+"D": "Target organ state is pharmacodynamic."
+},
+"questionBankCategory": "GENERATED",
+"origin": "GENERATED",
+"generationSource": "Written by Claude, patterned on this concept's samplex questions",
+"bookTitle": "Katzung's Basic & Clinical Pharmacology",
+"bookEdition": "16e",
+"bookChapter": "Ch. 2 Drug Receptors & Pharmacodynamics"
+}
+],
+"Adrenergic receptor selectivity of specific drugs": [
+{
+"id": "GEN-PHARMA-PD-034",
+"subject": "PHARMA",
+"topic": "Pharmacodynamics",
+"lectureLabel": "Pharmacodynamics",
+"questionType": "MCQ",
+"stem": "Which drug is selective for alpha-1 receptors?",
+"choices": {
+"A": "Phenylephrine",
+"B": "Isoproterenol",
+"C": "Dobutamine",
+"D": "Clonidine"
+},
+"correctAnswer": "A",
+"correctAnswerText": "Phenylephrine",
+"rationale": "Phenylephrine is an alpha-1 agonist used for vasoconstriction and mydriasis.",
+"choiceRationales": {
+"A": "Correct. Phenylephrine acts on alpha-1.",
+"B": "Isoproterenol acts on beta-1 and beta-2.",
+"C": "Dobutamine acts mainly on beta-1.",
+"D": "Clonidine acts on central alpha-2 receptors."
+},
+"questionBankCategory": "GENERATED",
+"origin": "GENERATED",
+"generationSource": "Written by Claude, patterned on this concept's samplex questions",
+"bookTitle": "Katzung's Basic & Clinical Pharmacology",
+"bookEdition": "16e",
+"bookChapter": "Ch. 2 Drug Receptors & Pharmacodynamics"
+},
+{
+"id": "GEN-PHARMA-PD-035",
+"subject": "PHARMA",
+"topic": "Pharmacodynamics",
+"lectureLabel": "Pharmacodynamics",
+"questionType": "MCQ",
+"stem": "Which catecholamine acts on alpha-1, alpha-2 and beta-1 receptors but has little beta-2 effect?",
+"choices": {
+"A": "Norepinephrine",
+"B": "Epinephrine",
+"C": "Isoproterenol",
+"D": "Dopamine at low dose"
+},
+"correctAnswer": "A",
+"correctAnswerText": "Norepinephrine",
+"rationale": "Norepinephrine is a potent alpha and beta-1 agonist with weak beta-2 activity, so it raises both systolic and diastolic pressure.",
+"choiceRationales": {
+"A": "Correct. Norepinephrine spares beta-2.",
+"B": "Epinephrine acts strongly on beta-2 as well.",
+"C": "Isoproterenol is a pure beta agonist.",
+"D": "Low-dose dopamine acts mainly on D1 receptors."
+},
+"questionBankCategory": "GENERATED",
+"origin": "GENERATED",
+"generationSource": "Written by Claude, patterned on this concept's samplex questions",
+"bookTitle": "Katzung's Basic & Clinical Pharmacology",
+"bookEdition": "16e",
+"bookChapter": "Ch. 2 Drug Receptors & Pharmacodynamics"
+}
+],
+"Antipsychotics and D2 receptor effects": [
+{
+"id": "GEN-PHARMA-PD-036",
+"subject": "PHARMA",
+"topic": "Pharmacodynamics",
+"lectureLabel": "Pharmacodynamics",
+"questionType": "MCQ",
+"stem": "Extrapyramidal side effects of antipsychotics are due to D2 blockade in the:",
+"choices": {
+"A": "Nigrostriatal pathway",
+"B": "Mesolimbic pathway",
+"C": "Tuberoinfundibular pathway",
+"D": "Chemoreceptor trigger zone"
+},
+"correctAnswer": "A",
+"correctAnswerText": "Nigrostriatal pathway",
+"rationale": "Blocking D2 receptors in the striatum causes parkinsonism, acute dystonia and akathisia.",
+"choiceRationales": {
+"A": "Correct. The nigrostriatal pathway controls movement.",
+"B": "Mesolimbic blockade gives the antipsychotic effect.",
+"C": "Tuberoinfundibular blockade raises prolactin.",
+"D": "Blockade there gives an antiemetic effect."
+},
+"questionBankCategory": "GENERATED",
+"origin": "GENERATED",
+"generationSource": "Written by Claude, patterned on this concept's samplex questions",
+"bookTitle": "Katzung's Basic & Clinical Pharmacology",
+"bookEdition": "16e",
+"bookChapter": "Ch. 2 Drug Receptors & Pharmacodynamics"
+},
+{
+"id": "GEN-PHARMA-PD-037",
+"subject": "PHARMA",
+"topic": "Pharmacodynamics",
+"lectureLabel": "Pharmacodynamics",
+"questionType": "MCQ",
+"stem": "Dry mouth, blurred vision and constipation with chlorpromazine reflect blockade of:",
+"choices": {
+"A": "Muscarinic receptors",
+"B": "D2 receptors",
+"C": "Alpha-1 receptors",
+"D": "H1 receptors"
+},
+"correctAnswer": "A",
+"correctAnswerText": "Muscarinic receptors",
+"rationale": "Many low-potency antipsychotics also block muscarinic receptors, which gives anticholinergic effects.",
+"choiceRationales": {
+"A": "Correct. These are antimuscarinic effects.",
+"B": "D2 blockade gives antipsychotic and extrapyramidal effects.",
+"C": "Alpha-1 blockade gives orthostatic hypotension.",
+"D": "H1 blockade gives sedation and weight gain."
+},
+"questionBankCategory": "GENERATED",
+"origin": "GENERATED",
+"generationSource": "Written by Claude, patterned on this concept's samplex questions",
+"bookTitle": "Katzung's Basic & Clinical Pharmacology",
+"bookEdition": "16e",
+"bookChapter": "Ch. 2 Drug Receptors & Pharmacodynamics"
+}
+],
+"Antiepileptic mechanisms and CYP effects": [
+{
+"id": "GEN-PHARMA-PD-038",
+"subject": "PHARMA",
+"topic": "Pharmacodynamics",
+"lectureLabel": "Pharmacodynamics",
+"questionType": "MCQ",
+"stem": "Which antiepileptic is a strong CYP inducer that can lower oral contraceptive levels?",
+"choices": {
+"A": "Carbamazepine",
+"B": "Valproate",
+"C": "Levetiracetam",
+"D": "Gabapentin"
+},
+"correctAnswer": "A",
+"correctAnswerText": "Carbamazepine",
+"rationale": "Carbamazepine induces CYP3A4 and speeds the metabolism of many drugs, including estrogens and progestins.",
+"choiceRationales": {
+"A": "Correct. Carbamazepine is a strong inducer.",
+"B": "Valproate is an enzyme inhibitor.",
+"C": "Levetiracetam has few CYP interactions.",
+"D": "Gabapentin is renally excreted with few interactions."
+},
+"questionBankCategory": "GENERATED",
+"origin": "GENERATED",
+"generationSource": "Written by Claude, patterned on this concept's samplex questions",
+"bookTitle": "Katzung's Basic & Clinical Pharmacology",
+"bookEdition": "16e",
+"bookChapter": "Ch. 2 Drug Receptors & Pharmacodynamics"
+},
+{
+"id": "GEN-PHARMA-PD-039",
+"subject": "PHARMA",
+"topic": "Pharmacodynamics",
+"lectureLabel": "Pharmacodynamics",
+"questionType": "MCQ",
+"stem": "Phenytoin and carbamazepine control seizures mainly by:",
+"choices": {
+"A": "Prolonging inactivation of voltage-gated sodium channels",
+"B": "Enhancing GABA-A chloride channel opening",
+"C": "Blocking T-type calcium channels",
+"D": "Binding SV2A synaptic vesicle protein"
+},
+"correctAnswer": "A",
+"correctAnswerText": "Prolonging inactivation of voltage-gated sodium channels",
+"rationale": "Both stabilise the inactive state of sodium channels and limit repetitive firing.",
+"choiceRationales": {
+"A": "Correct. They are sodium channel blockers.",
+"B": "That is how benzodiazepines and barbiturates act.",
+"C": "T-type calcium blockade is ethosuximide's mechanism.",
+"D": "SV2A binding is levetiracetam's mechanism."
+},
+"questionBankCategory": "GENERATED",
+"origin": "GENERATED",
+"generationSource": "Written by Claude, patterned on this concept's samplex questions",
+"bookTitle": "Katzung's Basic & Clinical Pharmacology",
+"bookEdition": "16e",
+"bookChapter": "Ch. 2 Drug Receptors & Pharmacodynamics"
+}
+]
+},
+"Autonomic Nervous System": {
+"Organophosphate poisoning: signs and antidotes (atropine, pralidoxime)": [
+{
+"id": "GEN-PHARMA-ANS-001",
+"subject": "PHARMA",
+"topic": "Autonomic Nervous System",
+"lectureLabel": "Autonomic Nervous System",
+"questionType": "MCQ",
+"stem": "A farmer exposed to parathion has miosis, bronchorrhea, bradycardia and muscle fasciculations. Which drug reverses the muscle weakness by reactivating acetylcholinesterase?",
+"choices": {
+"A": "Pralidoxime",
+"B": "Atropine",
+"C": "Physostigmine",
+"D": "Glycopyrrolate"
+},
+"correctAnswer": "A",
+"correctAnswerText": "Pralidoxime",
+"rationale": "Pralidoxime regenerates phosphorylated cholinesterase if given before the enzyme 'ages'. It works at the neuromuscular junction, where atropine has no effect.",
+"choiceRationales": {
+"A": "Correct. Pralidoxime reactivates the enzyme and helps nicotinic weakness.",
+"B": "Atropine blocks muscarinic effects only and does not help weakness.",
+"C": "Physostigmine inhibits cholinesterase and would worsen poisoning.",
+"D": "Glycopyrrolate is a peripheral antimuscarinic and does not reactivate the enzyme."
+},
+"questionBankCategory": "GENERATED",
+"origin": "GENERATED",
+"generationSource": "Written by Claude, patterned on this concept's samplex questions",
+"bookTitle": "Katzung's Basic & Clinical Pharmacology",
+"bookEdition": "16e",
+"bookChapter": "Ch. 7 Cholinoceptor-Activating & Cholinesterase-Inhibiting Drugs"
+},
+{
+"id": "GEN-PHARMA-ANS-002",
+"subject": "PHARMA",
+"topic": "Autonomic Nervous System",
+"lectureLabel": "Autonomic Nervous System",
+"questionType": "MCQ",
+"stem": "In organophosphate poisoning, the endpoint for titrating atropine is:",
+"choices": {
+"A": "Drying of bronchial secretions",
+"B": "Normal pupil size",
+"C": "Return of muscle strength",
+"D": "Heart rate above 140/min"
+},
+"correctAnswer": "A",
+"correctAnswerText": "Drying of bronchial secretions",
+"rationale": "Atropine is given repeatedly until bronchorrhea clears and breathing improves. Pupils are unreliable and atropine does not fix nicotinic weakness.",
+"choiceRationales": {
+"A": "Correct. Dry chest secretions are the target.",
+"B": "Miosis can persist despite adequate atropine.",
+"C": "Weakness is nicotinic and needs pralidoxime and support.",
+"D": "Marked tachycardia is not the goal."
+},
+"questionBankCategory": "GENERATED",
+"origin": "GENERATED",
+"generationSource": "Written by Claude, patterned on this concept's samplex questions",
+"bookTitle": "Katzung's Basic & Clinical Pharmacology",
+"bookEdition": "16e",
+"bookChapter": "Ch. 7 Cholinoceptor-Activating & Cholinesterase-Inhibiting Drugs"
+},
+{
+"id": "GEN-PHARMA-ANS-003",
+"subject": "PHARMA",
+"topic": "Autonomic Nervous System",
+"lectureLabel": "Autonomic Nervous System",
+"questionType": "MCQ",
+"stem": "Why must pralidoxime be given early in organophosphate poisoning?",
+"choices": {
+"A": "The phosphorylated enzyme 'ages' and can no longer be reactivated",
+"B": "It is absorbed slowly",
+"C": "It crosses the blood–brain barrier only early",
+"D": "It is inactivated by atropine"
+},
+"correctAnswer": "A",
+"correctAnswerText": "The phosphorylated enzyme 'ages' and can no longer be reactivated",
+"rationale": "Over time the phosphorylated enzyme loses an alkyl group (aging), forming a very stable bond that oximes cannot break.",
+"choiceRationales": {
+"A": "Correct. Aging makes the inhibition permanent.",
+"B": "Speed of absorption is not the reason.",
+"C": "Pralidoxime crosses the blood–brain barrier poorly at any time.",
+"D": "Atropine and pralidoxime are given together."
+},
+"questionBankCategory": "GENERATED",
+"origin": "GENERATED",
+"generationSource": "Written by Claude, patterned on this concept's samplex questions",
+"bookTitle": "Katzung's Basic & Clinical Pharmacology",
+"bookEdition": "16e",
+"bookChapter": "Ch. 7 Cholinoceptor-Activating & Cholinesterase-Inhibiting Drugs"
+}
+],
+"Mushroom (muscarine) poisoning": [
+{
+"id": "GEN-PHARMA-ANS-004",
+"subject": "PHARMA",
+"topic": "Autonomic Nervous System",
+"lectureLabel": "Autonomic Nervous System",
+"questionType": "MCQ",
+"stem": "A man has sweating, salivation, miosis and diarrhea 30 minutes after eating wild mushrooms. Which drug treats these symptoms?",
+"choices": {
+"A": "Atropine",
+"B": "Pralidoxime",
+"C": "Neostigmine",
+"D": "Physostigmine"
+},
+"correctAnswer": "A",
+"correctAnswerText": "Atropine",
+"rationale": "Rapid-onset mushroom poisoning from Inocybe or Clitocybe species is muscarinic, so atropine reverses it.",
+"choiceRationales": {
+"A": "Correct. Atropine blocks the muscarinic effects.",
+"B": "Pralidoxime is for organophosphate poisoning.",
+"C": "Neostigmine would worsen cholinergic signs.",
+"D": "Physostigmine would worsen cholinergic signs."
+},
+"questionBankCategory": "GENERATED",
+"origin": "GENERATED",
+"generationSource": "Written by Claude, patterned on this concept's samplex questions",
+"bookTitle": "Katzung's Basic & Clinical Pharmacology",
+"bookEdition": "16e",
+"bookChapter": "Ch. 8 Cholinoceptor-Blocking Drugs"
+},
+{
+"id": "GEN-PHARMA-ANS-005",
+"subject": "PHARMA",
+"topic": "Autonomic Nervous System",
+"lectureLabel": "Autonomic Nervous System",
+"questionType": "MCQ",
+"stem": "Mushroom poisoning that begins 6–12 hours after ingestion, with later liver failure, is usually due to:",
+"choices": {
+"A": "Amatoxins from Amanita phalloides",
+"B": "Muscarine from Inocybe",
+"C": "Psilocybin",
+"D": "Ibotenic acid"
+},
+"correctAnswer": "A",
+"correctAnswerText": "Amatoxins from Amanita phalloides",
+"rationale": "Delayed-onset poisoning points to amatoxins, which inhibit RNA polymerase and cause liver and kidney failure. Atropine does not help.",
+"choiceRationales": {
+"A": "Correct. Amatoxins cause delayed hepatotoxicity.",
+"B": "Muscarine causes rapid cholinergic signs.",
+"C": "Psilocybin causes hallucinations.",
+"D": "Ibotenic acid causes rapid antimuscarinic-like signs."
+},
+"questionBankCategory": "GENERATED",
+"origin": "GENERATED",
+"generationSource": "Written by Claude, patterned on this concept's samplex questions",
+"bookTitle": "Katzung's Basic & Clinical Pharmacology",
+"bookEdition": "16e",
+"bookChapter": "Ch. 8 Cholinoceptor-Blocking Drugs"
+}
+],
+"Atropine: effects, toxicity and cautions": [
+{
+"id": "GEN-PHARMA-ANS-006",
+"subject": "PHARMA",
+"topic": "Autonomic Nervous System",
+"lectureLabel": "Autonomic Nervous System",
+"questionType": "MCQ",
+"stem": "A child who ate jimsonweed seeds is hot, flushed, dry, has dilated pupils and is delirious. These signs are due to:",
+"choices": {
+"A": "Muscarinic receptor blockade",
+"B": "Nicotinic receptor stimulation",
+"C": "Alpha-1 stimulation",
+"D": "Cholinesterase inhibition"
+},
+"correctAnswer": "A",
+"correctAnswerText": "Muscarinic receptor blockade",
+"rationale": "Jimsonweed contains atropine-like alkaloids: 'hot as a hare, dry as a bone, red as a beet, blind as a bat, mad as a hatter'.",
+"choiceRationales": {
+"A": "Correct. This is the antimuscarinic toxidrome.",
+"B": "Nicotinic stimulation gives fasciculations and tachycardia, not dry skin.",
+"C": "Alpha-1 stimulation does not cause delirium and dry skin.",
+"D": "Cholinesterase inhibition gives the opposite, cholinergic picture."
+},
+"questionBankCategory": "GENERATED",
+"origin": "GENERATED",
+"generationSource": "Written by Claude, patterned on this concept's samplex questions",
+"bookTitle": "Katzung's Basic & Clinical Pharmacology",
+"bookEdition": "16e",
+"bookChapter": "Ch. 8 Cholinoceptor-Blocking Drugs"
+},
+{
+"id": "GEN-PHARMA-ANS-007",
+"subject": "PHARMA",
+"topic": "Autonomic Nervous System",
+"lectureLabel": "Autonomic Nervous System",
+"questionType": "MCQ",
+"stem": "Atropine should be avoided in a patient with:",
+"choices": {
+"A": "Angle-closure glaucoma",
+"B": "Bradycardia after a myocardial infarction",
+"C": "Organophosphate poisoning",
+"D": "Excess bronchial secretions during anesthesia"
+},
+"correctAnswer": "A",
+"correctAnswerText": "Angle-closure glaucoma",
+"rationale": "Mydriasis can block aqueous outflow and trigger acute angle closure. Older men with prostatic enlargement are also at risk of urinary retention.",
+"choiceRationales": {
+"A": "Correct. Pupil dilation can precipitate angle closure.",
+"B": "Atropine is used for symptomatic bradycardia.",
+"C": "Atropine is a key antidote there.",
+"D": "Reducing secretions is a standard use."
+},
+"questionBankCategory": "GENERATED",
+"origin": "GENERATED",
+"generationSource": "Written by Claude, patterned on this concept's samplex questions",
+"bookTitle": "Katzung's Basic & Clinical Pharmacology",
+"bookEdition": "16e",
+"bookChapter": "Ch. 8 Cholinoceptor-Blocking Drugs"
+},
+{
+"id": "GEN-PHARMA-ANS-008",
+"subject": "PHARMA",
+"topic": "Autonomic Nervous System",
+"lectureLabel": "Autonomic Nervous System",
+"questionType": "MCQ",
+"stem": "VARIATION RELATIONSHIP: (1) dose of atropine (2) sweating",
+"choices": {
+"A": "An increase in 1 will increase 2",
+"B": "An increase in 1 will decrease 2",
+"C": "An increase in 1 will have no change in 2"
+},
+"correctAnswer": "B",
+"correctAnswerText": "An increase in 1 will decrease 2",
+"rationale": "Sweat glands are sympathetic but cholinergic (muscarinic). Atropine blocks them, so sweating falls and body temperature can rise, especially in children.",
+"choiceRationales": {
+"A": "Atropine reduces, not increases, sweating.",
+"B": "Correct. Sweating falls as atropine blocks muscarinic sweat glands.",
+"C": "Sweat glands are muscarinic, so atropine affects them."
+},
+"questionBankCategory": "GENERATED",
+"origin": "GENERATED",
+"generationSource": "Written by Claude, patterned on this concept's samplex questions",
+"bookTitle": "Katzung's Basic & Clinical Pharmacology",
+"bookEdition": "16e",
+"bookChapter": "Ch. 8 Cholinoceptor-Blocking Drugs"
+}
+],
+"Antimuscarinic uses: motion sickness, COPD, bladder, GI spasm": [
+{
+"id": "GEN-PHARMA-ANS-009",
+"subject": "PHARMA",
+"topic": "Autonomic Nervous System",
+"lectureLabel": "Autonomic Nervous System",
+"questionType": "MCQ",
+"stem": "Which antimuscarinic is used as a transdermal patch to prevent motion sickness?",
+"choices": {
+"A": "Scopolamine",
+"B": "Tiotropium",
+"C": "Oxybutynin",
+"D": "Glycopyrrolate"
+},
+"correctAnswer": "A",
+"correctAnswerText": "Scopolamine",
+"rationale": "Scopolamine crosses the blood–brain barrier and acts on vestibular pathways; a patch behind the ear lasts about 3 days.",
+"choiceRationales": {
+"A": "Correct. Scopolamine patches prevent motion sickness.",
+"B": "Tiotropium is inhaled for COPD.",
+"C": "Oxybutynin is for overactive bladder.",
+"D": "Glycopyrrolate is quaternary and barely enters the brain."
+},
+"questionBankCategory": "GENERATED",
+"origin": "GENERATED",
+"generationSource": "Written by Claude, patterned on this concept's samplex questions",
+"bookTitle": "Katzung's Basic & Clinical Pharmacology",
+"bookEdition": "16e",
+"bookChapter": "Ch. 8 Cholinoceptor-Blocking Drugs"
+},
+{
+"id": "GEN-PHARMA-ANS-010",
+"subject": "PHARMA",
+"topic": "Autonomic Nervous System",
+"lectureLabel": "Autonomic Nervous System",
+"questionType": "MCQ",
+"stem": "Why is ipratropium preferred over atropine for bronchospasm in COPD?",
+"choices": {
+"A": "It is a quaternary amine with little systemic absorption when inhaled",
+"B": "It is a beta-2 agonist",
+"C": "It is longer acting than tiotropium",
+"D": "It crosses into the brain"
+},
+"correctAnswer": "A",
+"correctAnswerText": "It is a quaternary amine with little systemic absorption when inhaled",
+"rationale": "Ipratropium is charged, so inhaled doses act in the airway with few systemic antimuscarinic effects.",
+"choiceRationales": {
+"A": "Correct. Its charge limits absorption and side effects.",
+"B": "It is an antimuscarinic, not a beta agonist.",
+"C": "Tiotropium lasts longer, allowing once-daily use.",
+"D": "Being quaternary, it does not enter the brain."
+},
+"questionBankCategory": "GENERATED",
+"origin": "GENERATED",
+"generationSource": "Written by Claude, patterned on this concept's samplex questions",
+"bookTitle": "Katzung's Basic & Clinical Pharmacology",
+"bookEdition": "16e",
+"bookChapter": "Ch. 8 Cholinoceptor-Blocking Drugs"
+},
+{
+"id": "GEN-PHARMA-ANS-011",
+"subject": "PHARMA",
+"topic": "Autonomic Nervous System",
+"lectureLabel": "Autonomic Nervous System",
+"questionType": "MCQ",
+"stem": "Which drug is used for overactive bladder with urge incontinence?",
+"choices": {
+"A": "Oxybutynin",
+"B": "Bethanechol",
+"C": "Neostigmine",
+"D": "Pilocarpine"
+},
+"correctAnswer": "A",
+"correctAnswerText": "Oxybutynin",
+"rationale": "Oxybutynin blocks M3 receptors on the detrusor, reducing involuntary contractions.",
+"choiceRationales": {
+"A": "Correct. Oxybutynin relaxes the detrusor.",
+"B": "Bethanechol contracts the bladder and treats retention.",
+"C": "Neostigmine increases bladder activity.",
+"D": "Pilocarpine is a muscarinic agonist."
+},
+"questionBankCategory": "GENERATED",
+"origin": "GENERATED",
+"generationSource": "Written by Claude, patterned on this concept's samplex questions",
+"bookTitle": "Katzung's Basic & Clinical Pharmacology",
+"bookEdition": "16e",
+"bookChapter": "Ch. 8 Cholinoceptor-Blocking Drugs"
+}
+],
+"Direct-acting cholinomimetics (bethanechol, pilocarpine)": [
+{
+"id": "GEN-PHARMA-ANS-012",
+"subject": "PHARMA",
+"topic": "Autonomic Nervous System",
+"lectureLabel": "Autonomic Nervous System",
+"questionType": "MCQ",
+"stem": "Bethanechol is used for postoperative urinary retention because it:",
+"choices": {
+"A": "Stimulates M3 receptors on the detrusor",
+"B": "Blocks nicotinic receptors",
+"C": "Inhibits cholinesterase",
+"D": "Relaxes the bladder neck through alpha-1 blockade"
+},
+"correctAnswer": "A",
+"correctAnswerText": "Stimulates M3 receptors on the detrusor",
+"rationale": "Bethanechol is a muscarinic agonist resistant to cholinesterase. It contracts the detrusor and has little nicotinic action.",
+"choiceRationales": {
+"A": "Correct. It is a muscarinic agonist.",
+"B": "It does not block receptors.",
+"C": "It acts directly, not through cholinesterase inhibition.",
+"D": "Alpha-1 blockade describes tamsulosin."
+},
+"questionBankCategory": "GENERATED",
+"origin": "GENERATED",
+"generationSource": "Written by Claude, patterned on this concept's samplex questions",
+"bookTitle": "Katzung's Basic & Clinical Pharmacology",
+"bookEdition": "16e",
+"bookChapter": "Ch. 7 Cholinoceptor-Activating & Cholinesterase-Inhibiting Drugs"
+},
+{
+"id": "GEN-PHARMA-ANS-013",
+"subject": "PHARMA",
+"topic": "Autonomic Nervous System",
+"lectureLabel": "Autonomic Nervous System",
+"questionType": "MCQ",
+"stem": "Pilocarpine lowers intraocular pressure by:",
+"choices": {
+"A": "Contracting the ciliary muscle to open the trabecular meshwork",
+"B": "Reducing aqueous humor production",
+"C": "Dilating the pupil",
+"D": "Blocking beta receptors on the ciliary body"
+},
+"correctAnswer": "A",
+"correctAnswerText": "Contracting the ciliary muscle to open the trabecular meshwork",
+"rationale": "Ciliary muscle contraction pulls on the trabecular meshwork and improves aqueous outflow; it also causes miosis.",
+"choiceRationales": {
+"A": "Correct. It improves outflow.",
+"B": "Reduced production describes timolol or acetazolamide.",
+"C": "Pilocarpine constricts the pupil.",
+"D": "That describes timolol."
+},
+"questionBankCategory": "GENERATED",
+"origin": "GENERATED",
+"generationSource": "Written by Claude, patterned on this concept's samplex questions",
+"bookTitle": "Katzung's Basic & Clinical Pharmacology",
+"bookEdition": "16e",
+"bookChapter": "Ch. 7 Cholinoceptor-Activating & Cholinesterase-Inhibiting Drugs"
+},
+{
+"id": "GEN-PHARMA-ANS-014",
+"subject": "PHARMA",
+"topic": "Autonomic Nervous System",
+"lectureLabel": "Autonomic Nervous System",
+"questionType": "MCQ",
+"stem": "Which is a tertiary-amine cholinomimetic that is well absorbed and also used to treat dry mouth in Sjögren syndrome?",
+"choices": {
+"A": "Pilocarpine",
+"B": "Bethanechol",
+"C": "Carbachol",
+"D": "Methacholine"
+},
+"correctAnswer": "A",
+"correctAnswerText": "Pilocarpine",
+"rationale": "Pilocarpine is lipid-soluble and stimulates salivary glands. Cevimeline is used the same way.",
+"choiceRationales": {
+"A": "Correct. Pilocarpine treats xerostomia.",
+"B": "Bethanechol is a quaternary choline ester.",
+"C": "Carbachol is used mainly in the eye.",
+"D": "Methacholine is used for bronchial challenge testing."
+},
+"questionBankCategory": "GENERATED",
+"origin": "GENERATED",
+"generationSource": "Written by Claude, patterned on this concept's samplex questions",
+"bookTitle": "Katzung's Basic & Clinical Pharmacology",
+"bookEdition": "16e",
+"bookChapter": "Ch. 7 Cholinoceptor-Activating & Cholinesterase-Inhibiting Drugs"
+}
+],
+"Cholinesterase inhibitors and myasthenia gravis (neostigmine, pyridostigmine, edrophonium)": [
+{
+"id": "GEN-PHARMA-ANS-015",
+"subject": "PHARMA",
+"topic": "Autonomic Nervous System",
+"lectureLabel": "Autonomic Nervous System",
+"questionType": "MCQ",
+"stem": "Which drug is used for long-term oral treatment of myasthenia gravis?",
+"choices": {
+"A": "Pyridostigmine",
+"B": "Edrophonium",
+"C": "Physostigmine",
+"D": "Atropine"
+},
+"correctAnswer": "A",
+"correctAnswerText": "Pyridostigmine",
+"rationale": "Pyridostigmine is a longer-acting quaternary cholinesterase inhibitor that raises ACh at the neuromuscular junction.",
+"choiceRationales": {
+"A": "Correct. Pyridostigmine is the standard oral agent.",
+"B": "Edrophonium is very short-acting and was used for diagnosis.",
+"C": "Physostigmine enters the brain and is used for antimuscarinic toxicity.",
+"D": "Atropine would not help myasthenia."
+},
+"questionBankCategory": "GENERATED",
+"origin": "GENERATED",
+"generationSource": "Written by Claude, patterned on this concept's samplex questions",
+"bookTitle": "Katzung's Basic & Clinical Pharmacology",
+"bookEdition": "16e",
+"bookChapter": "Ch. 7 Cholinoceptor-Activating & Cholinesterase-Inhibiting Drugs"
+},
+{
+"id": "GEN-PHARMA-ANS-016",
+"subject": "PHARMA",
+"topic": "Autonomic Nervous System",
+"lectureLabel": "Autonomic Nervous System",
+"questionType": "MCQ",
+"stem": "Which cholinesterase inhibitor crosses the blood–brain barrier and reverses central antimuscarinic toxicity?",
+"choices": {
+"A": "Physostigmine",
+"B": "Neostigmine",
+"C": "Pyridostigmine",
+"D": "Edrophonium"
+},
+"correctAnswer": "A",
+"correctAnswerText": "Physostigmine",
+"rationale": "Physostigmine is a tertiary amine. The others are quaternary and stay out of the brain.",
+"choiceRationales": {
+"A": "Correct. Physostigmine enters the CNS.",
+"B": "Neostigmine is quaternary.",
+"C": "Pyridostigmine is quaternary.",
+"D": "Edrophonium is quaternary."
+},
+"questionBankCategory": "GENERATED",
+"origin": "GENERATED",
+"generationSource": "Written by Claude, patterned on this concept's samplex questions",
+"bookTitle": "Katzung's Basic & Clinical Pharmacology",
+"bookEdition": "16e",
+"bookChapter": "Ch. 7 Cholinoceptor-Activating & Cholinesterase-Inhibiting Drugs"
+},
+{
+"id": "GEN-PHARMA-ANS-017",
+"subject": "PHARMA",
+"topic": "Autonomic Nervous System",
+"lectureLabel": "Autonomic Nervous System",
+"questionType": "MCQ",
+"stem": "Neostigmine is given at the end of surgery to:",
+"choices": {
+"A": "Reverse a nondepolarizing neuromuscular block",
+"B": "Reverse succinylcholine block in phase I",
+"C": "Treat malignant hyperthermia",
+"D": "Induce anesthesia"
+},
+"correctAnswer": "A",
+"correctAnswerText": "Reverse a nondepolarizing neuromuscular block",
+"rationale": "Raising ACh at the junction outcompetes nondepolarizing blockers such as rocuronium. Glycopyrrolate is given with it to block muscarinic effects.",
+"choiceRationales": {
+"A": "Correct. It reverses competitive blockers.",
+"B": "It would deepen a phase I depolarizing block.",
+"C": "Dantrolene treats malignant hyperthermia.",
+"D": "Neostigmine is not an anesthetic."
+},
+"questionBankCategory": "GENERATED",
+"origin": "GENERATED",
+"generationSource": "Written by Claude, patterned on this concept's samplex questions",
+"bookTitle": "Katzung's Basic & Clinical Pharmacology",
+"bookEdition": "16e",
+"bookChapter": "Ch. 7 Cholinoceptor-Activating & Cholinesterase-Inhibiting Drugs"
+}
+],
+"Glaucoma drugs": [
+{
+"id": "GEN-PHARMA-ANS-018",
+"subject": "PHARMA",
+"topic": "Autonomic Nervous System",
+"lectureLabel": "Autonomic Nervous System",
+"questionType": "MCQ",
+"stem": "Which glaucoma drug reduces aqueous humor production by blocking beta receptors on the ciliary epithelium?",
+"choices": {
+"A": "Timolol",
+"B": "Pilocarpine",
+"C": "Latanoprost",
+"D": "Atropine"
+},
+"correctAnswer": "A",
+"correctAnswerText": "Timolol",
+"rationale": "Timolol lowers aqueous secretion without changing pupil size. It can be absorbed and cause bradycardia or bronchospasm.",
+"choiceRationales": {
+"A": "Correct. Timolol reduces aqueous production.",
+"B": "Pilocarpine increases outflow.",
+"C": "Latanoprost increases uveoscleral outflow.",
+"D": "Atropine is contraindicated in angle-closure glaucoma."
+},
+"questionBankCategory": "GENERATED",
+"origin": "GENERATED",
+"generationSource": "Written by Claude, patterned on this concept's samplex questions",
+"bookTitle": "Katzung's Basic & Clinical Pharmacology",
+"bookEdition": "16e",
+"bookChapter": "Ch. 10 Adrenoceptor Antagonist Drugs"
+},
+{
+"id": "GEN-PHARMA-ANS-019",
+"subject": "PHARMA",
+"topic": "Autonomic Nervous System",
+"lectureLabel": "Autonomic Nervous System",
+"questionType": "MCQ",
+"stem": "Which glaucoma drug acts by increasing uveoscleral outflow and can darken the iris?",
+"choices": {
+"A": "Latanoprost",
+"B": "Timolol",
+"C": "Acetazolamide",
+"D": "Pilocarpine"
+},
+"correctAnswer": "A",
+"correctAnswerText": "Latanoprost",
+"rationale": "Latanoprost is a prostaglandin F2-alpha analog. It can increase iris pigmentation and eyelash growth.",
+"choiceRationales": {
+"A": "Correct. Prostaglandin analogs increase uveoscleral outflow.",
+"B": "Timolol reduces aqueous production.",
+"C": "Acetazolamide reduces production through carbonic anhydrase inhibition.",
+"D": "Pilocarpine increases trabecular outflow."
+},
+"questionBankCategory": "GENERATED",
+"origin": "GENERATED",
+"generationSource": "Written by Claude, patterned on this concept's samplex questions",
+"bookTitle": "Katzung's Basic & Clinical Pharmacology",
+"bookEdition": "16e",
+"bookChapter": "Ch. 10 Adrenoceptor Antagonist Drugs"
+}
+],
+"Neuromuscular blockers and malignant hyperthermia": [
+{
+"id": "GEN-PHARMA-ANS-020",
+"subject": "PHARMA",
+"topic": "Autonomic Nervous System",
+"lectureLabel": "Autonomic Nervous System",
+"questionType": "MCQ",
+"stem": "Which drug treats malignant hyperthermia triggered by succinylcholine and volatile anesthetics?",
+"choices": {
+"A": "Dantrolene",
+"B": "Neostigmine",
+"C": "Baclofen",
+"D": "Atropine"
+},
+"correctAnswer": "A",
+"correctAnswerText": "Dantrolene",
+"rationale": "Dantrolene blocks the RyR1 calcium release channel in skeletal muscle sarcoplasmic reticulum, stopping the runaway contraction and heat production.",
+"choiceRationales": {
+"A": "Correct. Dantrolene is the specific treatment.",
+"B": "Neostigmine reverses nondepolarizing blockers only.",
+"C": "Baclofen acts on spinal GABA-B receptors.",
+"D": "Atropine does not affect muscle calcium release."
+},
+"questionBankCategory": "GENERATED",
+"origin": "GENERATED",
+"generationSource": "Written by Claude, patterned on this concept's samplex questions",
+"bookTitle": "Katzung's Basic & Clinical Pharmacology",
+"bookEdition": "16e",
+"bookChapter": "Ch. 27 Skeletal Muscle Relaxants"
+},
+{
+"id": "GEN-PHARMA-ANS-021",
+"subject": "PHARMA",
+"topic": "Autonomic Nervous System",
+"lectureLabel": "Autonomic Nervous System",
+"questionType": "MCQ",
+"stem": "Why can succinylcholine cause hyperkalemia in burn or crush injury patients?",
+"choices": {
+"A": "Extra extrajunctional acetylcholine receptors release potassium when depolarized",
+"B": "It blocks potassium excretion in the kidney",
+"C": "It inhibits the Na/K ATPase",
+"D": "It causes renal failure"
+},
+"correctAnswer": "A",
+"correctAnswerText": "Extra extrajunctional acetylcholine receptors release potassium when depolarized",
+"rationale": "After burns, denervation or trauma, receptors spread over the muscle membrane. Succinylcholine depolarizes them all, releasing enough potassium to cause arrhythmia.",
+"choiceRationales": {
+"A": "Correct. Receptor upregulation drives the potassium release.",
+"B": "Its effect is in muscle, not the kidney.",
+"C": "It does not inhibit the Na/K pump.",
+"D": "Renal failure is not the mechanism."
+},
+"questionBankCategory": "GENERATED",
+"origin": "GENERATED",
+"generationSource": "Written by Claude, patterned on this concept's samplex questions",
+"bookTitle": "Katzung's Basic & Clinical Pharmacology",
+"bookEdition": "16e",
+"bookChapter": "Ch. 27 Skeletal Muscle Relaxants"
+}
+],
+"Botulinum toxin": [
+{
+"id": "GEN-PHARMA-ANS-022",
+"subject": "PHARMA",
+"topic": "Autonomic Nervous System",
+"lectureLabel": "Autonomic Nervous System",
+"questionType": "MCQ",
+"stem": "Botulinum toxin causes flaccid paralysis by:",
+"choices": {
+"A": "Cleaving SNARE proteins and blocking acetylcholine release",
+"B": "Blocking nicotinic receptors",
+"C": "Inhibiting acetylcholinesterase",
+"D": "Depleting stored acetylcholine"
+},
+"correctAnswer": "A",
+"correctAnswerText": "Cleaving SNARE proteins and blocking acetylcholine release",
+"rationale": "The toxin's light chain cleaves SNARE proteins such as SNAP-25 that vesicles need to fuse with the membrane, so ACh is not released.",
+"choiceRationales": {
+"A": "Correct. It blocks vesicle fusion.",
+"B": "It acts before the receptor, on release.",
+"C": "Cholinesterase inhibitors cause excess ACh.",
+"D": "It blocks release, it does not deplete stores like vesamicol."
+},
+"questionBankCategory": "GENERATED",
+"origin": "GENERATED",
+"generationSource": "Written by Claude, patterned on this concept's samplex questions",
+"bookTitle": "Katzung's Basic & Clinical Pharmacology",
+"bookEdition": "16e",
+"bookChapter": "Ch. 6 Introduction to Autonomic Pharmacology"
+},
+{
+"id": "GEN-PHARMA-ANS-023",
+"subject": "PHARMA",
+"topic": "Autonomic Nervous System",
+"lectureLabel": "Autonomic Nervous System",
+"questionType": "MCQ",
+"stem": "Which is a therapeutic use of botulinum toxin?",
+"choices": {
+"A": "Blepharospasm and spasticity",
+"B": "Myasthenia gravis",
+"C": "Organophosphate poisoning",
+"D": "Urinary retention"
+},
+"correctAnswer": "A",
+"correctAnswerText": "Blepharospasm and spasticity",
+"rationale": "Local injections relax overactive muscles in blepharospasm, dystonia, strabismus and spasticity, and treat hyperhidrosis and migraine.",
+"choiceRationales": {
+"A": "Correct. It relaxes overactive muscles.",
+"B": "It would worsen myasthenia.",
+"C": "It has no role in organophosphate poisoning.",
+"D": "It is used for overactive bladder, not retention."
+},
+"questionBankCategory": "GENERATED",
+"origin": "GENERATED",
+"generationSource": "Written by Claude, patterned on this concept's samplex questions",
+"bookTitle": "Katzung's Basic & Clinical Pharmacology",
+"bookEdition": "16e",
+"bookChapter": "Ch. 6 Introduction to Autonomic Pharmacology"
+}
+],
+"Pheochromocytoma and phenoxybenzamine": [
+{
+"id": "GEN-PHARMA-ANS-024",
+"subject": "PHARMA",
+"topic": "Autonomic Nervous System",
+"lectureLabel": "Autonomic Nervous System",
+"questionType": "MCQ",
+"stem": "Before surgery for pheochromocytoma, which drug is started first?",
+"choices": {
+"A": "Phenoxybenzamine",
+"B": "Propranolol",
+"C": "Epinephrine",
+"D": "Isoproterenol"
+},
+"correctAnswer": "A",
+"correctAnswerText": "Phenoxybenzamine",
+"rationale": "Alpha blockade comes first to control pressure. A beta blocker is added only after alpha blockade, to avoid unopposed alpha vasoconstriction.",
+"choiceRationales": {
+"A": "Correct. Alpha blockade comes first.",
+"B": "A beta blocker alone can cause a hypertensive crisis.",
+"C": "Epinephrine would worsen hypertension.",
+"D": "Isoproterenol would worsen tachycardia."
+},
+"questionBankCategory": "GENERATED",
+"origin": "GENERATED",
+"generationSource": "Written by Claude, patterned on this concept's samplex questions",
+"bookTitle": "Katzung's Basic & Clinical Pharmacology",
+"bookEdition": "16e",
+"bookChapter": "Ch. 10 Adrenoceptor Antagonist Drugs"
+},
+{
+"id": "GEN-PHARMA-ANS-025",
+"subject": "PHARMA",
+"topic": "Autonomic Nervous System",
+"lectureLabel": "Autonomic Nervous System",
+"questionType": "MCQ",
+"stem": "Phenoxybenzamine causes reflex tachycardia partly because it also blocks:",
+"choices": {
+"A": "Presynaptic alpha-2 receptors, increasing norepinephrine release",
+"B": "Beta-1 receptors",
+"C": "Muscarinic receptors on the heart",
+"D": "Nicotinic receptors"
+},
+"correctAnswer": "A",
+"correctAnswerText": "Presynaptic alpha-2 receptors, increasing norepinephrine release",
+"rationale": "Non-selective alpha blockers remove the alpha-2 brake on transmitter release. With baroreflex activation, more norepinephrine reaches cardiac beta-1 receptors.",
+"choiceRationales": {
+"A": "Correct. Alpha-2 blockade raises norepinephrine release.",
+"B": "It does not block beta receptors.",
+"C": "It does not block cardiac muscarinic receptors.",
+"D": "It does not block nicotinic receptors."
+},
+"questionBankCategory": "GENERATED",
+"origin": "GENERATED",
+"generationSource": "Written by Claude, patterned on this concept's samplex questions",
+"bookTitle": "Katzung's Basic & Clinical Pharmacology",
+"bookEdition": "16e",
+"bookChapter": "Ch. 10 Adrenoceptor Antagonist Drugs"
+}
+],
+"Anaphylaxis and epinephrine": [
+{
+"id": "GEN-PHARMA-ANS-026",
+"subject": "PHARMA",
+"topic": "Autonomic Nervous System",
+"lectureLabel": "Autonomic Nervous System",
+"questionType": "MCQ",
+"stem": "What is the first-line drug for anaphylactic shock?",
+"choices": {
+"A": "Intramuscular epinephrine",
+"B": "IV diphenhydramine",
+"C": "IV hydrocortisone",
+"D": "Inhaled salbutamol"
+},
+"correctAnswer": "A",
+"correctAnswerText": "Intramuscular epinephrine",
+"rationale": "Epinephrine reverses vasodilation (alpha-1), bronchospasm (beta-2) and supports the heart (beta-1). Antihistamines and steroids are adjuncts.",
+"choiceRationales": {
+"A": "Correct. Epinephrine is life-saving and given first.",
+"B": "Antihistamines do not reverse shock or bronchospasm fast enough.",
+"C": "Steroids act over hours.",
+"D": "Salbutamol does not treat hypotension."
+},
+"questionBankCategory": "GENERATED",
+"origin": "GENERATED",
+"generationSource": "Written by Claude, patterned on this concept's samplex questions",
+"bookTitle": "Katzung's Basic & Clinical Pharmacology",
+"bookEdition": "16e",
+"bookChapter": "Ch. 9 Adrenoceptor Agonists & Sympathomimetic Drugs"
+},
+{
+"id": "GEN-PHARMA-ANS-027",
+"subject": "PHARMA",
+"topic": "Autonomic Nervous System",
+"lectureLabel": "Autonomic Nervous System",
+"questionType": "MCQ",
+"stem": "A patient on propranolol has anaphylaxis that does not respond to epinephrine. Which drug can help?",
+"choices": {
+"A": "Glucagon",
+"B": "Atropine",
+"C": "Phentolamine",
+"D": "More propranolol"
+},
+"correctAnswer": "A",
+"correctAnswerText": "Glucagon",
+"rationale": "Glucagon raises cAMP in the heart through its own receptor, bypassing the blocked beta receptors.",
+"choiceRationales": {
+"A": "Correct. Glucagon bypasses beta blockade.",
+"B": "Atropine treats bradycardia but not the shock itself.",
+"C": "Phentolamine would worsen hypotension.",
+"D": "More beta blockade would make it worse."
+},
+"questionBankCategory": "GENERATED",
+"origin": "GENERATED",
+"generationSource": "Written by Claude, patterned on this concept's samplex questions",
+"bookTitle": "Katzung's Basic & Clinical Pharmacology",
+"bookEdition": "16e",
+"bookChapter": "Ch. 9 Adrenoceptor Agonists & Sympathomimetic Drugs"
+}
+],
+"Alpha-1 agonists (phenylephrine), decongestion and reflex bradycardia": [
+{
+"id": "GEN-PHARMA-ANS-028",
+"subject": "PHARMA",
+"topic": "Autonomic Nervous System",
+"lectureLabel": "Autonomic Nervous System",
+"questionType": "MCQ",
+"stem": "Phenylephrine given IV raises blood pressure and causes:",
+"choices": {
+"A": "Reflex bradycardia",
+"B": "Reflex tachycardia",
+"C": "Bronchodilation",
+"D": "Hypoglycemia"
+},
+"correctAnswer": "A",
+"correctAnswerText": "Reflex bradycardia",
+"rationale": "Alpha-1 vasoconstriction raises pressure, the baroreceptor reflex increases vagal tone and the heart slows.",
+"choiceRationales": {
+"A": "Correct. The baroreflex slows the heart.",
+"B": "Tachycardia follows vasodilators.",
+"C": "Phenylephrine has no beta-2 effect.",
+"D": "It does not cause hypoglycemia."
+},
+"questionBankCategory": "GENERATED",
+"origin": "GENERATED",
+"generationSource": "Written by Claude, patterned on this concept's samplex questions",
+"bookTitle": "Katzung's Basic & Clinical Pharmacology",
+"bookEdition": "16e",
+"bookChapter": "Ch. 9 Adrenoceptor Agonists & Sympathomimetic Drugs"
+},
+{
+"id": "GEN-PHARMA-ANS-029",
+"subject": "PHARMA",
+"topic": "Autonomic Nervous System",
+"lectureLabel": "Autonomic Nervous System",
+"questionType": "MCQ",
+"stem": "Using an oxymetazoline nasal spray for more than a few days can cause:",
+"choices": {
+"A": "Rebound congestion (rhinitis medicamentosa)",
+"B": "Permanent anosmia",
+"C": "Bradycardia",
+"D": "Mydriasis"
+},
+"correctAnswer": "A",
+"correctAnswerText": "Rebound congestion (rhinitis medicamentosa)",
+"rationale": "When the vasoconstrictor wears off, the mucosa swells again, leading to more spray use.",
+"choiceRationales": {
+"A": "Correct. Rebound congestion follows prolonged use.",
+"B": "Anosmia is not a typical effect.",
+"C": "Systemic effects are uncommon with short use.",
+"D": "Mydriasis is not a nasal spray effect."
+},
+"questionBankCategory": "GENERATED",
+"origin": "GENERATED",
+"generationSource": "Written by Claude, patterned on this concept's samplex questions",
+"bookTitle": "Katzung's Basic & Clinical Pharmacology",
+"bookEdition": "16e",
+"bookChapter": "Ch. 9 Adrenoceptor Agonists & Sympathomimetic Drugs"
+}
+],
+"Alpha-1 blockers: BPH, BP and first-dose hypotension": [
+{
+"id": "GEN-PHARMA-ANS-030",
+"subject": "PHARMA",
+"topic": "Autonomic Nervous System",
+"lectureLabel": "Autonomic Nervous System",
+"questionType": "MCQ",
+"stem": "Why is the first dose of prazosin given at bedtime?",
+"choices": {
+"A": "To avoid first-dose orthostatic hypotension",
+"B": "To reduce nocturia",
+"C": "Because it is sedating",
+"D": "To avoid hypoglycemia"
+},
+"correctAnswer": "A",
+"correctAnswerText": "To avoid first-dose orthostatic hypotension",
+"rationale": "Alpha-1 blockade can drop the pressure sharply on standing with the first dose, so it is taken lying down at night.",
+"choiceRationales": {
+"A": "Correct. This avoids fainting from orthostatic hypotension.",
+"B": "Nocturia is not the reason.",
+"C": "Sedation is not the main concern.",
+"D": "Prazosin does not cause hypoglycemia."
+},
+"questionBankCategory": "GENERATED",
+"origin": "GENERATED",
+"generationSource": "Written by Claude, patterned on this concept's samplex questions",
+"bookTitle": "Katzung's Basic & Clinical Pharmacology",
+"bookEdition": "16e",
+"bookChapter": "Ch. 10 Adrenoceptor Antagonist Drugs"
+},
+{
+"id": "GEN-PHARMA-ANS-031",
+"subject": "PHARMA",
+"topic": "Autonomic Nervous System",
+"lectureLabel": "Autonomic Nervous System",
+"questionType": "MCQ",
+"stem": "Tamsulosin is preferred for benign prostatic hyperplasia because it is selective for:",
+"choices": {
+"A": "Alpha-1A receptors in the prostate",
+"B": "Alpha-2 receptors",
+"C": "Beta-2 receptors",
+"D": "Alpha-1B receptors in blood vessels"
+},
+"correctAnswer": "A",
+"correctAnswerText": "Alpha-1A receptors in the prostate",
+"rationale": "Alpha-1A receptors dominate in prostate smooth muscle, so tamsulosin relaxes it with less effect on blood pressure.",
+"choiceRationales": {
+"A": "Correct. It targets prostate alpha-1A.",
+"B": "Alpha-2 blockade is not used for BPH.",
+"C": "Beta-2 receptors are not the target.",
+"D": "Vascular alpha-1B blockade causes hypotension."
+},
+"questionBankCategory": "GENERATED",
+"origin": "GENERATED",
+"generationSource": "Written by Claude, patterned on this concept's samplex questions",
+"bookTitle": "Katzung's Basic & Clinical Pharmacology",
+"bookEdition": "16e",
+"bookChapter": "Ch. 10 Adrenoceptor Antagonist Drugs"
+}
+],
+"Central alpha-2 agonists (clonidine, methyldopa)": [
+{
+"id": "GEN-PHARMA-ANS-032",
+"subject": "PHARMA",
+"topic": "Autonomic Nervous System",
+"lectureLabel": "Autonomic Nervous System",
+"questionType": "MCQ",
+"stem": "Stopping clonidine suddenly can cause:",
+"choices": {
+"A": "Rebound hypertension",
+"B": "Bradycardia",
+"C": "Hypoglycemia",
+"D": "Orthostatic hypotension"
+},
+"correctAnswer": "A",
+"correctAnswerText": "Rebound hypertension",
+"rationale": "Clonidine lowers central sympathetic outflow. Abrupt withdrawal releases it suddenly, causing a hypertensive rebound, so it is tapered.",
+"choiceRationales": {
+"A": "Correct. Rebound hypertension follows abrupt withdrawal.",
+"B": "Bradycardia is an effect while taking it.",
+"C": "It does not cause hypoglycemia.",
+"D": "Withdrawal raises, not lowers, the pressure."
+},
+"questionBankCategory": "GENERATED",
+"origin": "GENERATED",
+"generationSource": "Written by Claude, patterned on this concept's samplex questions",
+"bookTitle": "Katzung's Basic & Clinical Pharmacology",
+"bookEdition": "16e",
+"bookChapter": "Ch. 9 Adrenoceptor Agonists & Sympathomimetic Drugs"
+},
+{
+"id": "GEN-PHARMA-ANS-033",
+"subject": "PHARMA",
+"topic": "Autonomic Nervous System",
+"lectureLabel": "Autonomic Nervous System",
+"questionType": "MCQ",
+"stem": "Which antihypertensive is preferred in pregnancy and can cause a positive Coombs test?",
+"choices": {
+"A": "Methyldopa",
+"B": "Clonidine",
+"C": "Lisinopril",
+"D": "Losartan"
+},
+"correctAnswer": "A",
+"correctAnswerText": "Methyldopa",
+"rationale": "Methyldopa is converted to alpha-methylnorepinephrine, a central alpha-2 agonist. It has a long safety record in pregnancy.",
+"choiceRationales": {
+"A": "Correct. Methyldopa is used in pregnancy.",
+"B": "Clonidine is not the classic choice in pregnancy.",
+"C": "ACE inhibitors are contraindicated in pregnancy.",
+"D": "ARBs are contraindicated in pregnancy."
+},
+"questionBankCategory": "GENERATED",
+"origin": "GENERATED",
+"generationSource": "Written by Claude, patterned on this concept's samplex questions",
+"bookTitle": "Katzung's Basic & Clinical Pharmacology",
+"bookEdition": "16e",
+"bookChapter": "Ch. 9 Adrenoceptor Agonists & Sympathomimetic Drugs"
+}
+],
+"Beta blockers: selectivity, uses and cautions": [
+{
+"id": "GEN-PHARMA-ANS-034",
+"subject": "PHARMA",
+"topic": "Autonomic Nervous System",
+"lectureLabel": "Autonomic Nervous System",
+"questionType": "MCQ",
+"stem": "Which beta blocker is beta-1 selective?",
+"choices": {
+"A": "Metoprolol",
+"B": "Propranolol",
+"C": "Timolol",
+"D": "Nadolol"
+},
+"correctAnswer": "A",
+"correctAnswerText": "Metoprolol",
+"rationale": "Metoprolol, atenolol and bisoprolol are beta-1 selective at usual doses, which lowers, but does not remove, the bronchospasm risk.",
+"choiceRationales": {
+"A": "Correct. Metoprolol is cardioselective.",
+"B": "Propranolol is non-selective.",
+"C": "Timolol is non-selective.",
+"D": "Nadolol is non-selective."
+},
+"questionBankCategory": "GENERATED",
+"origin": "GENERATED",
+"generationSource": "Written by Claude, patterned on this concept's samplex questions",
+"bookTitle": "Katzung's Basic & Clinical Pharmacology",
+"bookEdition": "16e",
+"bookChapter": "Ch. 10 Adrenoceptor Antagonist Drugs"
+},
+{
+"id": "GEN-PHARMA-ANS-035",
+"subject": "PHARMA",
+"topic": "Autonomic Nervous System",
+"lectureLabel": "Autonomic Nervous System",
+"questionType": "MCQ",
+"stem": "Why should beta blockers be used with care in a diabetic on insulin?",
+"choices": {
+"A": "They mask the tachycardia and tremor of hypoglycemia",
+"B": "They cause hyperglycemia that cannot be treated",
+"C": "They raise insulin secretion",
+"D": "They cause diabetic ketoacidosis"
+},
+"correctAnswer": "A",
+"correctAnswerText": "They mask the tachycardia and tremor of hypoglycemia",
+"rationale": "The adrenergic warning signs of hypoglycemia are blunted, and recovery from it can be slowed. Sweating is cholinergic and stays.",
+"choiceRationales": {
+"A": "Correct. Warning signs are blunted.",
+"B": "Their glucose effects are modest.",
+"C": "They do not raise insulin secretion.",
+"D": "They do not cause ketoacidosis."
+},
+"questionBankCategory": "GENERATED",
+"origin": "GENERATED",
+"generationSource": "Written by Claude, patterned on this concept's samplex questions",
+"bookTitle": "Katzung's Basic & Clinical Pharmacology",
+"bookEdition": "16e",
+"bookChapter": "Ch. 10 Adrenoceptor Antagonist Drugs"
+},
+{
+"id": "GEN-PHARMA-ANS-036",
+"subject": "PHARMA",
+"topic": "Autonomic Nervous System",
+"lectureLabel": "Autonomic Nervous System",
+"questionType": "MCQ",
+"stem": "Which beta blocker also blocks alpha-1 receptors?",
+"choices": {
+"A": "Carvedilol",
+"B": "Atenolol",
+"C": "Esmolol",
+"D": "Metoprolol"
+},
+"correctAnswer": "A",
+"correctAnswerText": "Carvedilol",
+"rationale": "Carvedilol and labetalol block alpha-1 as well as beta receptors, adding vasodilation.",
+"choiceRationales": {
+"A": "Correct. Carvedilol blocks alpha-1 too.",
+"B": "Atenolol is beta-1 selective.",
+"C": "Esmolol is an ultra-short-acting beta-1 blocker.",
+"D": "Metoprolol is beta-1 selective."
+},
+"questionBankCategory": "GENERATED",
+"origin": "GENERATED",
+"generationSource": "Written by Claude, patterned on this concept's samplex questions",
+"bookTitle": "Katzung's Basic & Clinical Pharmacology",
+"bookEdition": "16e",
+"bookChapter": "Ch. 10 Adrenoceptor Antagonist Drugs"
+}
+],
+"Beta-2 agonists: asthma, tocolysis, hypokalemia and tremor": [
+{
+"id": "GEN-PHARMA-ANS-037",
+"subject": "PHARMA",
+"topic": "Autonomic Nervous System",
+"lectureLabel": "Autonomic Nervous System",
+"questionType": "MCQ",
+"stem": "A patient using high-dose nebulized salbutamol develops tremor and low serum potassium. Why?",
+"choices": {
+"A": "Beta-2 stimulation drives potassium into cells and acts on skeletal muscle",
+"B": "Alpha-1 stimulation of the kidney",
+"C": "Muscarinic blockade",
+"D": "Beta-1 stimulation of the heart only"
+},
+"correctAnswer": "A",
+"correctAnswerText": "Beta-2 stimulation drives potassium into cells and acts on skeletal muscle",
+"rationale": "Beta-2 receptors activate Na/K ATPase, shifting potassium into cells; beta-2 action on skeletal muscle causes tremor.",
+"choiceRationales": {
+"A": "Correct. Both are beta-2 effects.",
+"B": "Alpha-1 stimulation does not cause these.",
+"C": "Salbutamol is not antimuscarinic.",
+"D": "Beta-1 effects cause tachycardia, not hypokalemia."
+},
+"questionBankCategory": "GENERATED",
+"origin": "GENERATED",
+"generationSource": "Written by Claude, patterned on this concept's samplex questions",
+"bookTitle": "Katzung's Basic & Clinical Pharmacology",
+"bookEdition": "16e",
+"bookChapter": "Ch. 9 Adrenoceptor Agonists & Sympathomimetic Drugs"
+},
+{
+"id": "GEN-PHARMA-ANS-038",
+"subject": "PHARMA",
+"topic": "Autonomic Nervous System",
+"lectureLabel": "Autonomic Nervous System",
+"questionType": "MCQ",
+"stem": "Which drug is a long-acting beta-2 agonist that should not be used alone in asthma?",
+"choices": {
+"A": "Salmeterol",
+"B": "Salbutamol",
+"C": "Ipratropium",
+"D": "Montelukast"
+},
+"correctAnswer": "A",
+"correctAnswerText": "Salmeterol",
+"rationale": "Salmeterol lasts about 12 hours. In asthma it is always combined with an inhaled corticosteroid because LABA alone raised the risk of severe attacks.",
+"choiceRationales": {
+"A": "Correct. Salmeterol is a LABA.",
+"B": "Salbutamol is short-acting.",
+"C": "Ipratropium is an antimuscarinic.",
+"D": "Montelukast is a leukotriene receptor antagonist."
+},
+"questionBankCategory": "GENERATED",
+"origin": "GENERATED",
+"generationSource": "Written by Claude, patterned on this concept's samplex questions",
+"bookTitle": "Katzung's Basic & Clinical Pharmacology",
+"bookEdition": "16e",
+"bookChapter": "Ch. 9 Adrenoceptor Agonists & Sympathomimetic Drugs"
+}
+],
+"Dopamine and dobutamine in shock and heart failure": [
+{
+"id": "GEN-PHARMA-ANS-039",
+"subject": "PHARMA",
+"topic": "Autonomic Nervous System",
+"lectureLabel": "Autonomic Nervous System",
+"questionType": "MCQ",
+"stem": "At low doses (about 1–3 µg/kg/min), dopamine mainly stimulates:",
+"choices": {
+"A": "D1 receptors in renal and mesenteric vessels",
+"B": "Beta-1 receptors",
+"C": "Alpha-1 receptors",
+"D": "Beta-2 receptors"
+},
+"correctAnswer": "A",
+"correctAnswerText": "D1 receptors in renal and mesenteric vessels",
+"rationale": "Low doses act on D1 receptors, medium doses add beta-1 effects, and high doses add alpha-1 vasoconstriction.",
+"choiceRationales": {
+"A": "Correct. Low doses act on D1.",
+"B": "Beta-1 effects appear at medium doses.",
+"C": "Alpha-1 effects appear at high doses.",
+"D": "Dopamine has little beta-2 action."
+},
+"questionBankCategory": "GENERATED",
+"origin": "GENERATED",
+"generationSource": "Written by Claude, patterned on this concept's samplex questions",
+"bookTitle": "Katzung's Basic & Clinical Pharmacology",
+"bookEdition": "16e",
+"bookChapter": "Ch. 9 Adrenoceptor Agonists & Sympathomimetic Drugs"
+},
+{
+"id": "GEN-PHARMA-ANS-040",
+"subject": "PHARMA",
+"topic": "Autonomic Nervous System",
+"lectureLabel": "Autonomic Nervous System",
+"questionType": "MCQ",
+"stem": "Which drug increases cardiac contractility mainly through beta-1 stimulation, with little change in blood pressure, in acute heart failure?",
+"choices": {
+"A": "Dobutamine",
+"B": "Norepinephrine",
+"C": "Phenylephrine",
+"D": "Isoproterenol"
+},
+"correctAnswer": "A",
+"correctAnswerText": "Dobutamine",
+"rationale": "Dobutamine is mainly a beta-1 agonist. Its racemic mixture balances alpha and beta-2 effects, so resistance changes little.",
+"choiceRationales": {
+"A": "Correct. Dobutamine is an inotrope.",
+"B": "Norepinephrine is a strong vasoconstrictor.",
+"C": "Phenylephrine is a pure alpha-1 agonist.",
+"D": "Isoproterenol causes vasodilation and tachycardia."
+},
+"questionBankCategory": "GENERATED",
+"origin": "GENERATED",
+"generationSource": "Written by Claude, patterned on this concept's samplex questions",
+"bookTitle": "Katzung's Basic & Clinical Pharmacology",
+"bookEdition": "16e",
+"bookChapter": "Ch. 9 Adrenoceptor Agonists & Sympathomimetic Drugs"
+}
+],
+"Epinephrine and norepinephrine receptor effects": [
+{
+"id": "GEN-PHARMA-ANS-041",
+"subject": "PHARMA",
+"topic": "Autonomic Nervous System",
+"lectureLabel": "Autonomic Nervous System",
+"questionType": "MCQ",
+"stem": "QUANTITATIVE COMPARISON: Effect on diastolic blood pressure: (1) low-dose epinephrine (2) norepinephrine",
+"choices": {
+"A": "1 > 2",
+"B": "1 < 2",
+"C": "1 = 2"
+},
+"correctAnswer": "B",
+"correctAnswerText": "1 < 2",
+"rationale": "Low-dose epinephrine activates beta-2 receptors in muscle vessels, so diastolic pressure may fall. Norepinephrine has little beta-2 effect and raises diastolic pressure through alpha-1.",
+"choiceRationales": {
+"A": "Low-dose epinephrine tends to lower diastolic pressure.",
+"B": "Correct. Norepinephrine raises diastolic pressure more.",
+"C": "Their effects on diastolic pressure differ."
+},
+"questionBankCategory": "GENERATED",
+"origin": "GENERATED",
+"generationSource": "Written by Claude, patterned on this concept's samplex questions",
+"bookTitle": "Katzung's Basic & Clinical Pharmacology",
+"bookEdition": "16e",
+"bookChapter": "Ch. 9 Adrenoceptor Agonists & Sympathomimetic Drugs"
+},
+{
+"id": "GEN-PHARMA-ANS-042",
+"subject": "PHARMA",
+"topic": "Autonomic Nervous System",
+"lectureLabel": "Autonomic Nervous System",
+"questionType": "MCQ",
+"stem": "Norepinephrine infusion often causes a reflex:",
+"choices": {
+"A": "Slowing of the heart rate",
+"B": "Rise in heart rate",
+"C": "Bronchodilation",
+"D": "Fall in systolic pressure"
+},
+"correctAnswer": "A",
+"correctAnswerText": "Slowing of the heart rate",
+"rationale": "The rise in mean arterial pressure triggers the baroreflex, which can outweigh the direct beta-1 effect on heart rate.",
+"choiceRationales": {
+"A": "Correct. The baroreflex slows the heart.",
+"B": "Direct beta-1 effects are usually overridden by the reflex.",
+"C": "Norepinephrine has little beta-2 activity.",
+"D": "It raises systolic pressure."
+},
+"questionBankCategory": "GENERATED",
+"origin": "GENERATED",
+"generationSource": "Written by Claude, patterned on this concept's samplex questions",
+"bookTitle": "Katzung's Basic & Clinical Pharmacology",
+"bookEdition": "16e",
+"bookChapter": "Ch. 9 Adrenoceptor Agonists & Sympathomimetic Drugs"
+}
+],
+"Catecholamine structure-activity relationships": [
+{
+"id": "GEN-PHARMA-ANS-043",
+"subject": "PHARMA",
+"topic": "Autonomic Nervous System",
+"lectureLabel": "Autonomic Nervous System",
+"questionType": "MCQ",
+"stem": "Why is oral epinephrine ineffective?",
+"choices": {
+"A": "It is rapidly broken down by COMT and MAO in the gut and liver",
+"B": "It is too large to be absorbed",
+"C": "It is a prodrug",
+"D": "It is excreted unchanged in bile"
+},
+"correctAnswer": "A",
+"correctAnswerText": "It is rapidly broken down by COMT and MAO in the gut and liver",
+"rationale": "Catecholamines with intact 3,4-hydroxyl groups are rapidly metabolized by COMT and MAO, so they are given by injection or inhalation.",
+"choiceRationales": {
+"A": "Correct. First-pass metabolism by COMT and MAO destroys it.",
+"B": "Size is not the problem.",
+"C": "Epinephrine is active as given.",
+"D": "Biliary excretion is not the reason."
+},
+"questionBankCategory": "GENERATED",
+"origin": "GENERATED",
+"generationSource": "Written by Claude, patterned on this concept's samplex questions",
+"bookTitle": "Katzung's Basic & Clinical Pharmacology",
+"bookEdition": "16e",
+"bookChapter": "Ch. 9 Adrenoceptor Agonists & Sympathomimetic Drugs"
+},
+{
+"id": "GEN-PHARMA-ANS-044",
+"subject": "PHARMA",
+"topic": "Autonomic Nervous System",
+"lectureLabel": "Autonomic Nervous System",
+"questionType": "MCQ",
+"stem": "Removing the hydroxyl groups from the catechol ring (as in amphetamine) makes a drug:",
+"choices": {
+"A": "Orally active, longer-acting and more able to enter the brain",
+"B": "Unable to cross membranes",
+"C": "A direct beta-2 agonist",
+"D": "Rapidly destroyed by COMT"
+},
+"correctAnswer": "A",
+"correctAnswerText": "Orally active, longer-acting and more able to enter the brain",
+"rationale": "Without the catechol hydroxyls, COMT cannot inactivate the drug, lipid solubility rises and the drug enters the CNS.",
+"choiceRationales": {
+"A": "Correct. Non-catechols are oral, longer-acting and central.",
+"B": "Lipid solubility rises, not falls.",
+"C": "Amphetamine acts mainly by releasing catecholamines.",
+"D": "COMT needs the catechol group."
+},
+"questionBankCategory": "GENERATED",
+"origin": "GENERATED",
+"generationSource": "Written by Claude, patterned on this concept's samplex questions",
+"bookTitle": "Katzung's Basic & Clinical Pharmacology",
+"bookEdition": "16e",
+"bookChapter": "Ch. 9 Adrenoceptor Agonists & Sympathomimetic Drugs"
+}
+],
+"Autonomic receptors and transmitter fate": [
+{
+"id": "GEN-PHARMA-ANS-045",
+"subject": "PHARMA",
+"topic": "Autonomic Nervous System",
+"lectureLabel": "Autonomic Nervous System",
+"questionType": "MCQ",
+"stem": "The action of norepinephrine released at the synapse is ended mainly by:",
+"choices": {
+"A": "Reuptake into the nerve terminal by NET",
+"B": "Breakdown by acetylcholinesterase",
+"C": "Breakdown by COMT in the cleft",
+"D": "Diffusion into the bloodstream alone"
+},
+"correctAnswer": "A",
+"correctAnswerText": "Reuptake into the nerve terminal by NET",
+"rationale": "Uptake 1 (NET) is the main route. Cocaine and tricyclics block it and increase adrenergic effects.",
+"choiceRationales": {
+"A": "Correct. Reuptake is the main route.",
+"B": "Acetylcholinesterase acts on acetylcholine.",
+"C": "COMT has a smaller role.",
+"D": "Diffusion has a smaller role."
+},
+"questionBankCategory": "GENERATED",
+"origin": "GENERATED",
+"generationSource": "Written by Claude, patterned on this concept's samplex questions",
+"bookTitle": "Katzung's Basic & Clinical Pharmacology",
+"bookEdition": "16e",
+"bookChapter": "Ch. 6 Introduction to Autonomic Pharmacology"
+},
+{
+"id": "GEN-PHARMA-ANS-046",
+"subject": "PHARMA",
+"topic": "Autonomic Nervous System",
+"lectureLabel": "Autonomic Nervous System",
+"questionType": "MCQ",
+"stem": "Acetylcholine slows the heart rate through which receptor?",
+"choices": {
+"A": "M2",
+"B": "M3",
+"C": "N_N",
+"D": "Beta-1"
+},
+"correctAnswer": "A",
+"correctAnswerText": "M2",
+"rationale": "M2 receptors on the SA and AV nodes are Gi-coupled; they open potassium channels and lower cAMP.",
+"choiceRationales": {
+"A": "Correct. Cardiac muscarinic receptors are M2.",
+"B": "M3 receptors are on glands and smooth muscle.",
+"C": "Nn receptors are in ganglia.",
+"D": "Beta-1 receptors increase heart rate."
+},
+"questionBankCategory": "GENERATED",
+"origin": "GENERATED",
+"generationSource": "Written by Claude, patterned on this concept's samplex questions",
+"bookTitle": "Katzung's Basic & Clinical Pharmacology",
+"bookEdition": "16e",
+"bookChapter": "Ch. 6 Introduction to Autonomic Pharmacology"
+}
+],
+"D2 antagonists: metoclopramide and domperidone": [
+{
+"id": "GEN-PHARMA-ANS-047",
+"subject": "PHARMA",
+"topic": "Autonomic Nervous System",
+"lectureLabel": "Autonomic Nervous System",
+"questionType": "MCQ",
+"stem": "Why does domperidone cause fewer extrapyramidal effects than metoclopramide?",
+"choices": {
+"A": "It does not readily cross the blood–brain barrier",
+"B": "It is a D2 agonist",
+"C": "It is a 5-HT3 antagonist",
+"D": "It is given only IV"
+},
+"correctAnswer": "A",
+"correctAnswerText": "It does not readily cross the blood–brain barrier",
+"rationale": "Domperidone acts on peripheral D2 receptors and the chemoreceptor trigger zone, which lies outside the barrier, so it spares the striatum.",
+"choiceRationales": {
+"A": "Correct. It stays mostly outside the brain.",
+"B": "It is a D2 antagonist.",
+"C": "5-HT3 antagonism describes ondansetron.",
+"D": "It is given orally."
+},
+"questionBankCategory": "GENERATED",
+"origin": "GENERATED",
+"generationSource": "Written by Claude, patterned on this concept's samplex questions",
+"bookTitle": "Katzung's Basic & Clinical Pharmacology",
+"bookEdition": "16e",
+"bookChapter": "Ch. 8 Cholinoceptor-Blocking Drugs"
+},
+{
+"id": "GEN-PHARMA-ANS-048",
+"subject": "PHARMA",
+"topic": "Autonomic Nervous System",
+"lectureLabel": "Autonomic Nervous System",
+"questionType": "MCQ",
+"stem": "Long-term metoclopramide use can cause:",
+"choices": {
+"A": "Tardive dyskinesia",
+"B": "Hypokalemia",
+"C": "Hypoglycemia",
+"D": "Bradycardia"
+},
+"correctAnswer": "A",
+"correctAnswerText": "Tardive dyskinesia",
+"rationale": "Prolonged striatal D2 blockade can cause tardive dyskinesia, which may be irreversible.",
+"choiceRationales": {
+"A": "Correct. Tardive dyskinesia is a key risk.",
+"B": "Hypokalemia is not typical.",
+"C": "Hypoglycemia is not typical.",
+"D": "Bradycardia is not typical."
+},
+"questionBankCategory": "GENERATED",
+"origin": "GENERATED",
+"generationSource": "Written by Claude, patterned on this concept's samplex questions",
+"bookTitle": "Katzung's Basic & Clinical Pharmacology",
+"bookEdition": "16e",
+"bookChapter": "Ch. 8 Cholinoceptor-Blocking Drugs"
+}
+],
+"Ergot alkaloids and uterine drugs": [
+{
+"id": "GEN-PHARMA-ANS-049",
+"subject": "PHARMA",
+"topic": "Autonomic Nervous System",
+"lectureLabel": "Autonomic Nervous System",
+"questionType": "MCQ",
+"stem": "Which ergot derivative is used to stop postpartum hemorrhage?",
+"choices": {
+"A": "Methylergonovine",
+"B": "Bromocriptine",
+"C": "Ergotamine",
+"D": "Cabergoline"
+},
+"correctAnswer": "A",
+"correctAnswerText": "Methylergonovine",
+"rationale": "Methylergonovine causes strong sustained uterine contraction. It is avoided in hypertension.",
+"choiceRationales": {
+"A": "Correct. Methylergonovine treats postpartum hemorrhage.",
+"B": "Bromocriptine is a dopamine agonist for hyperprolactinemia.",
+"C": "Ergotamine is for migraine.",
+"D": "Cabergoline is a dopamine agonist."
+},
+"questionBankCategory": "GENERATED",
+"origin": "GENERATED",
+"generationSource": "Written by Claude, patterned on this concept's samplex questions",
+"bookTitle": "Katzung's Basic & Clinical Pharmacology",
+"bookEdition": "16e",
+"bookChapter": "Ch. 9 Adrenoceptor Agonists & Sympathomimetic Drugs"
+},
+{
+"id": "GEN-PHARMA-ANS-050",
+"subject": "PHARMA",
+"topic": "Autonomic Nervous System",
+"lectureLabel": "Autonomic Nervous System",
+"questionType": "MCQ",
+"stem": "Which drug lowers prolactin by stimulating D2 receptors in the pituitary?",
+"choices": {
+"A": "Bromocriptine",
+"B": "Metoclopramide",
+"C": "Haloperidol",
+"D": "Methylergonovine"
+},
+"correctAnswer": "A",
+"correctAnswerText": "Bromocriptine",
+"rationale": "Dopamine normally inhibits prolactin release. Bromocriptine and cabergoline mimic it.",
+"choiceRationales": {
+"A": "Correct. D2 agonists lower prolactin.",
+"B": "Metoclopramide raises prolactin.",
+"C": "Haloperidol raises prolactin.",
+"D": "Methylergonovine acts on the uterus."
+},
+"questionBankCategory": "GENERATED",
+"origin": "GENERATED",
+"generationSource": "Written by Claude, patterned on this concept's samplex questions",
+"bookTitle": "Katzung's Basic & Clinical Pharmacology",
+"bookEdition": "16e",
+"bookChapter": "Ch. 9 Adrenoceptor Agonists & Sympathomimetic Drugs"
+}
+]
 }
 }
 }
