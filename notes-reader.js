@@ -68,6 +68,9 @@
     '.nrOn section.ce6Sec{padding-bottom:4px}',
     '.nrOn section.ce6Sec>h5:first-child{position:sticky;top:var(--nrTop,90px);z-index:5;background:var(--card);margin:0;padding:12px 14px;border-bottom:1px solid var(--line);font-size:calc(var(--nrFs) - .5px)}',
     '.nrOn .ce6Sec table{border-collapse:collapse;font-size:calc(var(--nrFs) - 1.5px)}',
+    '.nrTableScroll{max-width:100%;min-width:0;overflow-x:auto;overscroll-behavior-inline:contain}',
+    '.nrTableScroll:focus-visible{outline:2px solid var(--c,#689dff);outline-offset:-2px}',
+    '@media print{.nrTableScroll{overflow:visible}}',
     '.nrOn .ce6Sec th{background:color-mix(in srgb,var(--c) 12%,var(--card));color:var(--ink);text-align:left;font-weight:800;padding:7px 9px;border-bottom:1px solid var(--line)}',
     '.nrOn .ce6Sec td{padding:7px 9px;border-top:1px solid color-mix(in srgb,var(--line) 70%,transparent);vertical-align:top}',
     '.nrOn .ce6Sec tr:nth-child(even) td{background:color-mix(in srgb,var(--c) 3%,transparent)}',
@@ -139,6 +142,42 @@
     while (group.firstChild) main.appendChild(group.firstChild);
     lay.appendChild(toc); lay.appendChild(main);
     group.appendChild(bar); group.appendChild(lay);
+
+    // Keep wide direct-child tables readable without widening the whole page.
+    // Leave nested tables and any existing responsive wrapper alone.
+    var tables = [];
+    secs.forEach(function (sec) {
+      sec.querySelectorAll(':scope>table').forEach(function (table) {
+        var wrapper = h('div', 'nrTableScroll');
+        var label = table.getAttribute('aria-label') || txt(table.caption) || title(sec) + ' table';
+        table.before(wrapper); wrapper.appendChild(table);
+        tables.push({ wrapper: wrapper, table: table, label: label });
+      });
+    });
+    function tableFocus() {
+      tables.forEach(function (entry) {
+        var wrap = entry.wrapper;
+        if (wrap.clientWidth > 0 && wrap.scrollWidth > wrap.clientWidth + 1) {
+          wrap.tabIndex = 0;
+          wrap.setAttribute('role', 'region');
+          wrap.setAttribute('aria-label', entry.label);
+        } else {
+          wrap.removeAttribute('tabindex');
+          wrap.removeAttribute('role');
+          wrap.removeAttribute('aria-label');
+        }
+      });
+    }
+    if (tables.length) {
+      requestAnimationFrame(tableFocus);
+      if (window.ResizeObserver) {
+        var tableObserver = new ResizeObserver(tableFocus);
+        tables.forEach(function (entry) { tableObserver.observe(entry.wrapper); tableObserver.observe(entry.table); });
+      } else {
+        window.addEventListener('resize', tableFocus, {passive:true});
+        secs.forEach(function (sec) { if (isDet(sec)) sec.addEventListener('toggle', tableFocus); });
+      }
+    }
 
     var inp = bar.querySelector('input'), cnt = bar.querySelector('.nrCnt');
     function applySize() { scope.style.setProperty('--nrFs', size + 'px'); }
