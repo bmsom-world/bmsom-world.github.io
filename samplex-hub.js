@@ -716,19 +716,109 @@
   }
   function owner() { try { return authToken && currentUser && currentUser.userId ? String(currentUser.userId) : ''; } catch(e){return '';} }
   function stateKey(code,who){return STORE_KEY+(who?who+'|':'guest|')+code;}
+  /* Account-scoped IndexedDB backup: localStorage can be full (especially on
+     Safari); response history and pending attempts must survive a reload. */
+  var progressDb = null, saveT = {}, progressWarning = false;
+  function progressStore() {
+    if (progressDb) return progressDb;
+    progressDb = new Promise(function(resolve) {
+      try {
+        if (!window.indexedDB) return resolve(null);
+        var request = indexedDB.open('bmsom-samplex-progress-v1', 1);
+        request.onupgradeneeded = function() { if (!request.result.objectStoreNames.contains('snapshots')) request.result.createObjectStore('snapshots'); };
+        request.onsuccess = function() { resolve(request.result); };
+        request.onerror = request.onblocked = function() { resolve(null); };
+      } catch (_) { resolve(null); }
+    });
+    return progressDb;
+  }
+  function progressGet(key) {
+    return progressStore().then(function(db) { return new Promise(function(resolve) {
+      try { if(!db)return resolve(null); var req=db.transaction('snapshots').objectStore('snapshots').get(key); req.onsuccess=function(){resolve(req.result||null);}; req.onerror=function(){resolve(null);}; }
+      catch(_){resolve(null);}
+    }); });
+  }
+  function progressPut(key, value) {
+    return progressStore().then(function(db) { return new Promise(function(resolve) {
+      try { if(!db)return resolve(false); var tx=db.transaction('snapshots','readwrite'); tx.objectStore('snapshots').put(value,key); tx.oncomplete=function(){resolve(true);}; tx.onerror=tx.onabort=function(){resolve(false);}; }
+      catch(_){resolve(false);}
+    }); });
+  }
+  function progressPrefix(prefix) {
+    return progressStore().then(function(db) { return new Promise(function(resolve) {
+      var out=[];
+      try { if(!db)return resolve(out); var req=db.transaction('snapshots').objectStore('snapshots').openCursor(IDBKeyRange.bound(prefix,prefix+'\uffff')); req.onsuccess=function(){var c=req.result;if(!c)return resolve(out);out.push({key:String(c.key),value:c.value});c.continue();};req.onerror=function(){resolve(out);}; }
+      catch(_){resolve(out);}
+    }); });
+  }
+  function normalHistory(raw) {
+    var out=Object.create(null);
+    Object.keys(raw||{}).forEach(function(id){
+      var h=raw[id],n=Number(h&&h.n)||0;if(n<=0)return;
+      var at=typeof h.at==='number'?h.at:Date.parse(h.at)||0;
+      out[id]={n:n,w:Math.min(n,Math.max(0,Number(h.w)||0)),f:Number(h.f)?1:0,l:Number(h.l)?1:0,at:at,p:typeof h.p==='string'?h.p:undefined};
+    });return out;
+  }
+  /* Merge snapshots monotonically: a failed/stale/partial response never removes
+     an answered question, nor does merging the same record add attempts twice. */
+  function mergeHistory(primary, fallback) {
+    var out=normalHistory(primary), other=normalHistory(fallback);
+    Object.keys(other).forEach(function(id){
+      var old=out[id],incoming=other[id];
+      if(!old){out[id]=incoming;return;}
+      var latest=incoming.at>old.at?incoming:old;
+      out[id]={n:Math.max(old.n,incoming.n),w:Math.max(old.w,incoming.w),f:old.f,l:latest.l,at:latest.at,p:latest.p==null&&old.at===incoming.at?(old.p==null?incoming.p:old.p):latest.p};
+      out[id].w=Math.min(out[id].n,out[id].w);
+    });return out;
+  }
+  function normalizeState(st) {
+    st.f=Object.assign(blankState().f,st.f||{});st.h=normalHistory(st.h);st.ans=st.ans||{};st.reopened=st.reopened||{};st.hint=st.hint||{};st.star=st.star||{};st.pos=st.pos||{};
+    // Legacy versions persisted an undated reopen flag forever, hiding verified
+    // history on later visits. Keep only deliberate, timestamped retest flags.
+    Object.keys(st.reopened).forEach(function(id){if(Number(st.reopened[id])<=1)delete st.reopened[id];});
+    return st;
+  }
+  function persistState(code, state) {
+    if(!state)return;
+    if(state._recovering&&!Object.keys(state.h||{}).length&&!Object.keys(state.ans||{}).length)return;
+    state._savedAt=Date.now();
+    var snapshot;try{snapshot=JSON.stringify(state);}catch(_){return;}
+    var stored=false;
+    try{localStorage.setItem(code,snapshot);stored=true;}catch(_){}
+    progressPut('state:'+code,snapshot).then(function(backup){
+      if(!stored&&!backup&&!progressWarning){progressWarning=true;console.warn('[samplex hub] Storage is full; keep this tab open until responses sync.');}
+    });
+  }
+  function persistActive(){
+    if(!SUBJ||!S)return;
+    var code=stateKey(SUBJ,stateOwner);clearTimeout(saveT[code]);delete saveT[code];persistState(code,S);
+  }
   function loadState() {
     S=blankState();stateOwner=owner();
+    var who=stateOwner,subject=SUBJ,code=stateKey(subject,who),hadLocal=false;
     try {
-      var local=JSON.parse(localStorage.getItem(stateKey(SUBJ,stateOwner))||'null');
-      if(local){S=Object.assign(S,local);S.f=Object.assign(blankState().f,local.f||{});}
+      var local=JSON.parse(localStorage.getItem(code)||'null');
+      if(local){S=Object.assign(S,local);hadLocal=true;}
       else {var legacy=JSON.parse(localStorage.getItem(STORE_KEY+SUBJ)||'null');if(legacy){S.f=Object.assign(blankState().f,legacy.f||{});S.tab=legacy.tab||'year';S.qx=legacy.qx||'';}}
     }catch(e){}
+    S=normalizeState(S);
+    var state=S;state._recovering=true;
+    progressGet('state:'+code).then(function(raw){
+      delete state._recovering;if(!raw||S!==state||SUBJ!==subject||stateOwner!==who)return;
+      var backup;try{backup=normalizeState(JSON.parse(raw));}catch(_){return;}
+      delete backup._recovering;if(!hadLocal&&!state._savedAt&&backup._savedAt){Object.assign(state,backup);}
+      else {
+        state.h=mergeHistory(state.h,backup.h);
+        Object.keys(backup.ans||{}).forEach(function(id){var x=backup.ans[id],old=state.ans[id];if(!x||Number(state.reopened[id]||0)>=(Number(x.at)||1))return;if(!old||Number(x.at||0)>Number(old.at||0))state.ans[id]=x;});
+      }
+      if(mounted&&mounted.subj===subject&&D.length){hydrateHistory();all();syncLabel();}
+    });
+    if(who)restorePending(who);
   }
-  var saveT = {};
   function save() {
-    var code = stateKey(SUBJ,stateOwner), state = S;
+    var code=stateKey(SUBJ,stateOwner),state=S;
     clearTimeout(saveT[code]);
-    saveT[code] = setTimeout(function () { try { localStorage.setItem(code, JSON.stringify(state)); } catch (e) {} delete saveT[code]; }, 250);
+    saveT[code]=setTimeout(function(){persistState(code,state);delete saveT[code];},250);
   }
 
   /* ---------- shared answer history ----------
@@ -753,8 +843,39 @@
   function token() { try { return authToken; } catch (e) { return ''; } }
 
   function outPrefix(who){return OUT_KEY+(who?who+'|':'guest|');}
-  function outbox(subj,who){try{return JSON.parse(localStorage.getItem(outPrefix(who===undefined?owner():who)+subj)||'[]')||[];}catch(e){return [];}}
-  function setOutbox(subj,list,who){try{localStorage.setItem(outPrefix(who===undefined?owner():who)+subj,JSON.stringify(list));}catch(e){}}
+  var outMemory=Object.create(null),restoreFlight=Object.create(null);
+  function outKey(subj,who){return outPrefix(who===undefined?owner():who)+subj;}
+  function outbox(subj,who){
+    var key=outKey(subj,who),mem=outMemory[key];
+    try {
+      var raw=localStorage.getItem(key),stamp=Number(localStorage.getItem('bmsom-outbox-stamp:'+key))||0;
+      if(raw!==null&&(!mem||stamp>mem.at)){var list=JSON.parse(raw);if(Array.isArray(list))mem=outMemory[key]={at:stamp,items:list};}
+    }catch(_){}
+    return mem?mem.items.slice():[];
+  }
+  function setOutbox(subj,list,who){
+    var key=outKey(subj,who),entry={at:Date.now(),items:list.slice()};
+    outMemory[key]=entry;
+    try{localStorage.setItem(key,JSON.stringify(entry.items));localStorage.setItem('bmsom-outbox-stamp:'+key,String(entry.at));}catch(_){}
+    progressPut('outbox:'+key,entry);
+  }
+  function restorePending(who){
+    if(!who||restoreFlight[who])return;
+    restoreFlight[who]=true;
+    var prefix=outPrefix(who);
+    progressPrefix('outbox:'+prefix).then(function(entries){
+      entries.forEach(function(row){
+        var key=row.key.slice(7),subject=key.slice(prefix.length),saved=row.value;
+        if(!saved||!Array.isArray(saved.items)||!subject)return;
+        var localExists=false,localStamp=0;
+        try{localExists=localStorage.getItem(key)!==null;localStamp=Number(localStorage.getItem('bmsom-outbox-stamp:'+key))||0;}catch(_){}
+        var mem=outMemory[key];
+        if((mem&&mem.at>=saved.at)||(localExists&&(!localStamp||localStamp>=saved.at)))return;
+        outMemory[key]=saved;
+      });
+      if(owner()===who){if(mounted&&S&&stateOwner===who){var pendingState={h:{}};replayPendingHistory(pendingState,SUBJ,who);S.h=mergeHistory(S.h,pendingState.h);hydrateHistory();if(D.length)all();}showPending();flushSoon(500);}
+    });
+  }
 
   /* Fold one server record into the local one. The server is authoritative for
      anything it already knows; local-only attempts that have not been sent yet
@@ -763,15 +884,32 @@
   function syncLabel(){
     var el=$('#sxSync');if(!el||!mounted)return;
     var status=histStatus[syncKey(SUBJ)],who=owner();
-    el.textContent=!who?'Sign in to sync responses':status==='loading'?'Syncing saved responses…':status==='error'?'Response sync failed · Retry':status==='ready'?(D.filter(function(q){return S.h[q.id]&&S.h[q.id].n;}).length.toLocaleString()+' synced questions · Refresh'):'Waiting for response sync…';
+    var known=D.filter(function(q){return S.h[q.id]&&S.h[q.id].n;}).length.toLocaleString();
+    el.textContent=!who?'Sign in to sync responses':status==='loading'?'Syncing saved responses… · '+known+' known':status==='error'?'Sync delayed · '+known+' retained · Retry':status==='ready'?(known+' saved questions · Refresh'):'Waiting for response sync…';
     el.disabled=!who||status==='loading';
   }
-  function latestRecorded(q){var h=S.h[q.id];return h&&h.n?{ok:!!h.l,p:h.p}:S.ans[q.id];}
-  function visibleRecorded(q){if(sxModifiedErgotamine(q))return null;return S.ans[q.id]||(!S.reopened[q.id]?latestRecorded(q):null);}
+  function answerPick(q,raw){
+    if(typeof raw!=='string')return undefined;if(q.open)return raw;
+    var p=raw.trim().toUpperCase();if(q.letters.indexOf(p)>=0)return p;
+    var hit=p.match(/^([A-J])[\s.):\-]/);if(hit&&q.letters.indexOf(hit[1])>=0)return hit[1];
+    var label=plain(raw).trim().toLowerCase();
+    var matches=q.letters.filter(function(l){return plain(q.raw.choices[l]).trim().toLowerCase()===label;});
+    return matches.length===1?matches[0]:undefined;
+  }
+  function latestRecorded(q){var h=S.h[q.id],a=S.ans[q.id];if(a&&Number(a.at||0)>Number(h&&h.at||0))return a;return h&&h.n?{ok:!!h.l,p:answerPick(q,h.p),at:h.at}:a;}
+  function visibleRecorded(q){if(sxModifiedErgotamine(q))return null;var h=latestRecorded(q),r=Number(S.reopened[q.id]||0);return S.ans[q.id]||(!r||(h&&Number(h.at||0)>r)?h:null);}
+  function replayPendingHistory(state,subj,who){
+    var known=normalHistory(state.h);
+    outbox(subj,who).forEach(function(a){
+      var h=known[a.questionId],at=Date.parse(a.answeredAt)||0;if(h&&at<=h.at)return;
+      if(!h)h=known[a.questionId]={n:0,w:0,f:a.ok?1:0,l:0,at:0};
+      h.n++;if(!a.ok)h.w++;h.l=a.ok?1:0;h.at=at;h.p=String(a.selected==null?'':a.selected);
+    });state.h=known;
+  }
   function seedHistory(subj,force){
     var run=bridge(),who=owner(),key=syncKey(subj);
     if(!run||!who||!mounted||mounted.subj!==subj||stateOwner!==who){syncLabel();return;}
-    if(histFlight[key]||(!force&&histLoaded[key]&&Date.now()-histLoaded[key]<60000)){syncLabel();return;}
+    if(histFlight[key]||(!force&&histLoaded[key]&&Date.now()-histLoaded[key]<60000&&Object.keys(S.h||{}).length)){syncLabel();return;}
     var state=S,mount=mounted,finished=false;
     histFlight[key]=1;histStatus[key]='loading';syncLabel();
     function current(){return S===state&&mounted===mount&&mounted.subj===subj&&owner()===who;}
@@ -779,33 +917,33 @@
       if(finished)return;finished=true;clearTimeout(timer);delete histFlight[key];histStatus[key]='error';histLoaded[key]=Date.now()-45000;
       console.warn('[samplex hub] account history sync failed',err&&err.message||'Unavailable');if(current()){syncLabel();if(D.length){scoreView();if(S.tab==='stats')renderCard();}}
     }
-    var timer=setTimeout(function(){failed(new Error('History request timed out'));},45000);
+    var timer=setTimeout(function(){failed(new Error('History request timed out; local responses retained'));},180000);
     run.withSuccessHandler(function(res){
       if(finished)return;
       if(!res||!res.history||typeof res.history!=='object'||res.ok===false){failed(new Error('Missing review history'));return;}
       finished=true;clearTimeout(timer);delete histFlight[key];histLoaded[key]=Date.now();
       if(!current()){histLoaded[key]=0;return;}
-      var merged=Object.create(null);
-      Object.keys(res.history).forEach(function(id){var a=res.history[id];if(a&&Number(a.n))merged[id]={n:Number(a.n),w:Number(a.w)||0,f:Number(a.f)?1:0,l:Number(a.l)?1:0,at:typeof a.at==='number'?a.at:Date.parse(a.at)||0,p:typeof a.p==='string'?a.p:undefined};});
-      outbox(subj,who).forEach(function(a){var h=merged[a.questionId],at=Date.parse(a.answeredAt)||0;if(h&&at<=h.at)return;if(!h)h=merged[a.questionId]={n:0,w:0,f:a.ok?1:0,l:0,at:0};h.n++;if(!a.ok)h.w++;h.l=a.ok?1:0;h.at=at;h.p=String(a.selected==null?'':a.selected);});
-      Object.keys(state.h).forEach(function(id){var h=state.h[id];if(h&&h.n&&(!merged[id]||(h.at||0)>merged[id].at))merged[id]=h;});
-      state.h=merged;hydrateHistory();
+      var serverState={h:normalHistory(res.history)};
+      replayPendingHistory(serverState,subj,who);
+      state.h=mergeHistory(serverState.h,state.h);hydrateHistory();
+      persistState(stateKey(subj,who),state);
       histStatus[key]='ready';if(D.length)all();syncLabel();
     }).withFailureHandler(failed).getSamplexHubHistory({subject:subj,authToken:token()});
   }
   function hydrateHistory(){
     D.forEach(function(q){
-      var h=S.h[q.id],a=S.ans[q.id];if(!h||!h.n||S.reopened[q.id]||typeof h.p!=='string')return;
-      var p=q.open?h.p:String(h.p).trim().toUpperCase();if(!q.open&&q.letters.indexOf(p)<0)return;
-      if(!a||a.synced||!a.at||h.at>a.at)S.ans[q.id]={p:p,ok:!!h.l,synced:true,at:h.at};
+      var h=S.h[q.id],a=S.ans[q.id],reopen=Number(S.reopened[q.id]||0);if(!h||!h.n||(reopen&&h.at<=reopen))return;
+      if(reopen&&h.at>reopen)delete S.reopened[q.id];
+      var p=answerPick(q,h.p);if(p===undefined)return;
+      if(!a||!a.at||h.at>=a.at)S.ans[q.id]={p:p,ok:!!h.l,synced:true,at:h.at};
     });
   }
   function refreshHistory(force){
     if(!mounted||!S)return;
-    if(stateOwner!==owner()){loadState();if(D.length)all();showPending();}
+    if(stateOwner!==owner()){persistActive();loadState();if(D.length){hydrateHistory();all();}showPending();}
     seedHistory(SUBJ,force);
   }
-  function reopenQuestion(id){S.reopened[id]=1;delete S.ans[id];delete S.hint[id];sxIDForget(id);}
+  function reopenQuestion(id){S.reopened[id]=Date.now();delete S.ans[id];delete S.hint[id];sxIDForget(id);}
 
   function queueAttempt(q, picked, ok, startedAt) {
     if (!SUBJ) return;
@@ -820,9 +958,10 @@
       selected: picked,
       ok: !!ok,
       responseTimeSec: Math.max(0, Math.round((Date.now() - (startedAt || Date.now())) / 1000)),
-      answeredAt: new Date().toISOString()
+      answeredAt: new Date(S.h[q.id]&&S.h[q.id].at||Date.now()).toISOString()
     });
     setOutbox(SUBJ, list,stateOwner);
+    persistActive();
     flushSoon();
   }
 
@@ -845,6 +984,7 @@
         if (k && k.indexOf(prefix) === 0 && outbox(k.slice(prefix.length),who).length) out.push(k.slice(prefix.length));
       }
     } catch (e) {}
+    Object.keys(outMemory).forEach(function(k){if(k.indexOf(prefix)===0){var subj=k.slice(prefix.length);if(outbox(subj,who).length&&out.indexOf(subj)<0)out.push(subj);}});
     out.sort(function (a, b) { return (b === SUBJ) - (a === SUBJ); });
     return out;
   }
@@ -879,7 +1019,8 @@
     if (!run) { flushSoon(3000); return; } /* not signed in yet: look again shortly */
     var who=owner(),batch=outbox(subj,who).slice(0,BATCH);
     sending = true; showPending();
-    run.withSuccessHandler(function () {
+    run.withSuccessHandler(function (result) {
+      if(result&&result.ok===false){sending=false;retryMs=Math.min(60000,retryMs?retryMs*2:5000);showPending();flushSoon(retryMs);return;}
       sending = false; retryMs = 0;
       /* Drop exactly the attempts that were sent, by id, from the subject they
          were sent for, even if the student switched subjects meanwhile. */
@@ -919,11 +1060,13 @@
      attempts stay in the outbox until a normal send confirms them. */
   function beaconAll() {
     if (!navigator.sendBeacon || !token()) return;
+    var access='';try{access=sessionStorage.getItem('bmsom-site-access-token-v1')||'';}catch(_){}
+    if(!access)return;
     pendingSubjects().forEach(function (subj) {
       var batch = outbox(subj).slice(0, BATCH);
       if (!batch.length) return;
       try {
-        navigator.sendBeacon(BEACON_URL(), new Blob([JSON.stringify({ fn: 'commitSamplexHubRound', args: [payload(subj, batch)] })], { type: 'text/plain;charset=utf-8' }));
+        navigator.sendBeacon(BEACON_URL(), new Blob([JSON.stringify({ fn: 'commitSamplexHubRound', args: [payload(subj, batch)], gateToken: access })], { type: 'text/plain;charset=utf-8' }));
       } catch (e) {}
     });
   }
@@ -931,8 +1074,8 @@
     return 'https://script.google.com/macros/s/AKfycbz-Rp0KBD6_Pzlzb15eC4aLGBt0NrO6WNQOUd4HfNXKcuV8qBKFBe_oFEVMFnv5mvXV/exec';
   }
   try {
-    window.addEventListener('visibilitychange', function () { if (document.hidden) { flush(); } else { retryMs = 0; flushSoon(500); refreshHistory(true); } });
-    window.addEventListener('pagehide', beaconAll);
+    window.addEventListener('visibilitychange', function () { if (document.hidden) { persistActive(); flush(); } else { retryMs = 0; flushSoon(500); refreshHistory(true); } });
+    window.addEventListener('pagehide', function(){persistActive();beaconAll();});
     window.addEventListener('online', function () { retryMs = 0; flushSoon(500); refreshHistory(true); });
     window.addEventListener('focus',function(){refreshHistory(false);});
     /* Answers left over from an earlier visit go out as soon as the page is up. */
@@ -1241,7 +1384,8 @@
   function scoreView() {
     var c = 0, a = 0;
     view.forEach(function (q) { var x = visibleRecorded(q); if (x) { a++; if (x.ok) c++; } });
-    $('#sxScore').innerHTML = !a&&owner()&&histStatus[syncKey(SUBJ)]!=='ready' ? '<small>Checking saved responses…</small>' : c + ' / ' + a + ' correct<small>' + a + ' of ' + view.length + ' answered</small>';
+    var historyStatus=histStatus[syncKey(SUBJ)];
+    $('#sxScore').innerHTML = !a&&owner()&&historyStatus!=='ready' ? '<small>'+(historyStatus==='error'?'Saved responses not fully synced · Retry':'Checking saved responses…')+'</small>' : c + ' / ' + a + ' correct<small>' + a + ' of ' + view.length + ' answered</small>';
     var gs = $('#sxGstat'); if (gs) gs.textContent = a + ' answered · ' + (a ? Math.round(100 * c / a) : 0) + '%';
     $('#sxShuffle').classList.toggle('s-on', !!S.shuffle);
     [['sxMistakes', 'mistakes'], ['sxUnfinished', 'unfinished'], ['sxDues', 'dues']].forEach(function (b) {
@@ -1276,6 +1420,7 @@
      Unfinished keeps the answers already given in this round. */
   function startMode(m) {
     if (S.mode === m) { exitMode(); return; }
+    if(m==='unfinished'&&owner()&&histStatus[syncKey(SUBJ)]!=='ready'){seedHistory(SUBJ,true);flashSub('Waiting for complete saved history before identifying unfinished questions.');return;}
     var ids = modeIds(m);
     if(!ids&&owner()&&histStatus[syncKey(SUBJ)]!=='ready'){seedHistory(SUBJ,true);flashSub('Saved history not synced yet. Retry after sync.');return;}
     if (!ids) { flashSub(m === 'mistakes' ? 'No mistakes in this view yet.' : m === 'unfinished' ? 'Everything in this view is answered. Press New round to go again.' : 'Nothing is due for review right now.'); return; }
@@ -1875,6 +2020,7 @@ function comparisonBoxes(parts, neutralFace) {
     if (!h.n) h.f = ok ? 1 : 0;
     h.n++; if (!ok) h.w++; h.l = ok ? 1 : 0;
     h.at = Date.now();
+    delete S.reopened[q.id];
     if(S.ans[q.id]){S.ans[q.id].at=h.at;h.p=String(S.ans[q.id].p==null?'':S.ans[q.id].p);}
   }
   function answer(l) {
@@ -2040,6 +2186,7 @@ function comparisonBoxes(parts, neutralFace) {
     pinned = code;
     pinnedPage = String(window.currentTopicSubject || '').trim();
     if (mounted && mounted.home) { try { localStorage.setItem('bmsom-samplex-hub-home', code); } catch (e) {} }
+    persistActive();
     SUBJ = code;
     mounted.subj = code;
     loadState();
@@ -2057,6 +2204,7 @@ function comparisonBoxes(parts, neutralFace) {
 
   function closeHub(silent) {
     if (!mounted) return;
+    persistActive();
     ++loadGeneration; loading = false;
     if (mounted.sec && mounted.sec.parentNode) mounted.sec.remove();
     if (homeMounted === mounted) homeMounted = null;
