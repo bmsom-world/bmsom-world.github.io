@@ -750,96 +750,47 @@
   }
   var SB = { key: '', ready: false, clusters: [], job: 0 }, SBC = {};
   function sbReady() { return SB.ready && SB.subj === SUBJ; }
+  /* SBR concepts are assigned question by question (read by hand, lesson by
+     lesson) and published as samplex-concepts/<SUBJECT>.json. Lessons not
+     done yet simply don't appear in SBR mode. */
+  var SB_FILE_VER = '1', SBF = {};
+  function sbLoad(subj, done) {
+    var f = SBF[subj];
+    if (f && f.data !== undefined) return done(f.data);
+    if (f) { f.wait.push(done); return; }
+    f = SBF[subj] = { wait: [done] };
+    var fin = function (d) { f.data = d; f.wait.splice(0).forEach(function (cb) { cb(d); }); };
+    try {
+      fetch('samplex-concepts/' + encodeURIComponent(subj) + '.json?v=' + SB_FILE_VER, { cache: 'no-cache' })
+        .then(function (r) { return r.ok ? r.json() : null; }).then(fin, function () { fin(null); });
+    } catch (e) { fin(null); }
+  }
   function sbStart(subj, list, key) {
     if (SBC[key]) { SBC[key].job = ++SB.job; SB = SBC[key]; return; }
     var job = ++SB.job;
-    SB = { subj: subj, key: key, ready: false, clusters: [], job: job };
-    var reps = [], seenG = {};
-    list.forEach(function (q) { if (!seenG[q.dg]) { seenG[q.dg] = 1; reps.push(q); } });
-    var items = [], df = {}, byTp = {}, inv = {}, nb = [], i = 0, phase = 0, N = reps.length;
-    function add(f, k, w) { f[k] = (f[k] || 0) + w; }
-    function step() {
-      if (phase === 0) {
-        var q = reps[i], sw = sbWords(q.raw.stem), aw = sbWords(sbAnswer(q)), f = {}, k;
-        sw.forEach(function (w) { add(f, w, 1); }); aw.forEach(function (w) { add(f, w, 2); });
-        for (k = 0; k + 1 < sw.length; k++) add(f, sw[k] + ' ' + sw[k + 1], 1.5);
-        for (k = 0; k + 1 < aw.length; k++) add(f, aw[k] + ' ' + aw[k + 1], 3);
-        for (k in f) df[k] = (df[k] || 0) + 1;
-        items.push({ q: q, f: f, tp: q.tp });
-      } else if (phase === 1) {
-        var it = items[i], n = 0, w;
-        for (w in it.f) { it.f[w] *= Math.log(N / df[w]); n += it.f[w] * it.f[w]; }
-        n = Math.sqrt(n) || 1;
-        for (w in it.f) { it.f[w] /= n; var key2 = it.tp + '\u0001' + w; (inv[key2] || (inv[key2] = [])).push(i); }
-        (byTp[it.tp] || (byTp[it.tp] = [])).push(i);
-      } else {
-        var a = items[i], cap = Math.max(20, byTp[a.tp].length * 0.05), acc = {};
-        for (var f2 in a.f) {
-          var post = inv[a.tp + '\u0001' + f2]; if (post.length > cap) continue;
-          for (var p = 0; p < post.length; p++) { var j = post[p]; if (j !== i) acc[j] = (acc[j] || 0) + a.f[f2] * items[j].f[f2]; }
-        }
-        nb[i] = Object.keys(acc).filter(function (j) { return acc[j] >= 0.3; }).sort(function (x, y) { return acc[y] - acc[x]; }).map(Number);
-      }
-    }
-    function label(mem) {
-      var votes = {}, shown = {}, best = '', top = 0;
-      mem.forEach(function (it) {
-        var a = sbAnswer(it.q), k = a.toLowerCase().replace(/[^a-z0-9]+/g, ' ').trim().split(' ').slice(0, 5).join(' ');
-        if (!k || RX_TRIVIAL.test(k)) return;
-        votes[k] = (votes[k] || 0) + 1; shown[k] = shown[k] || a;
-        if (votes[k] > top) { top = votes[k]; best = k; }
-      });
-      var cut = function (t) { return t.length > 70 ? t.slice(0, 68) + '…' : t; };
-      if (top >= 2 && top * 2 >= mem.length) return cut(shown[best]);
-      /* no shared answer: name it after the centre question's answer */
-      var seed = sbAnswer(mem[0].q), sk = seed.toLowerCase().replace(/[^a-z0-9]+/g, ' ').trim();
-      if (sk && !RX_TRIVIAL.test(sk) && /[a-z]{4}/.test(sk) && seed.length <= 60) return cut(seed) + ' and related';
-      var need = Math.max(2, Math.ceil(mem.length * 0.6)), cnt = {};
-      mem.forEach(function (it) { for (var w in it.f) cnt[w] = (cnt[w] || 0) + 1; });
-      var words = Object.keys(cnt).filter(function (w) { return cnt[w] >= need; }).sort(function (x, y) {
-        return cnt[y] - cnt[x] || df[x] - df[y];
-      });
-      var pick = [];
-      words.forEach(function (w) { if (pick.length < 2 && !pick.some(function (p) { return p.indexOf(w) >= 0 || w.indexOf(p) >= 0; })) pick.push(w); });
-      var t = pick.join(' · ') || mem[0].tp;
-      return t.charAt(0).toUpperCase() + t.slice(1);
-    }
-    function finish() {
-      var used = {}, clusters = [];
-      Object.keys(byTp).forEach(function (tp) {
-        var ids = byTp[tp].slice().sort(function (x, y) { return nb[y].length - nb[x].length || x - y; });
-        ids.forEach(function (s0) {
-          if (used[s0]) return;
-          var mem = [s0];
-          for (var k = 0; k < nb[s0].length && mem.length < 12; k++) { var j = nb[s0][k]; if (!used[j]) mem.push(j); }
-          if (mem.length < 2) return;
-          mem.forEach(function (j) { used[j] = 1; });
-          clusters.push({ tp: tp, items: mem.map(function (j) { return items[j]; }) });
+    SB = { subj: subj, key: key, ready: false, clusters: [], job: job, none: false };
+    sbLoad(subj, function (data) {
+      if (SB.job !== job) return;
+      var byId = {};
+      list.forEach(function (q) { q.cl = null; byId[q.id] = q; });
+      var clusters = [];
+      Object.keys((data && data.lessons) || {}).forEach(function (lesson) {
+        data.lessons[lesson].forEach(function (c) {
+          var mem = [], seenG = {}, tps = {};
+          (c.ids || []).forEach(function (id) { var q = byId[id]; if (!q || q.cl) return; mem.push(q); tps[q.tp] = (tps[q.tp] || 0) + 1; seenG[q.dg || q.id] = 1; });
+          var n = Object.keys(seenG).length;
+          if (n < 2) return;
+          var tp = Object.keys(tps).sort(function (u, v) { return tps[v] - tps[u]; })[0];
+          var cl = { tp: tp, label: String(c.n || ''), n: n, lesson: lesson };
+          mem.forEach(function (q) { q.cl = cl; });
+          clusters.push(cl);
         });
       });
-      list.forEach(function (q) { q.cl = null; });
-      clusters.forEach(function (c) {
-        c.label = label(c.items); c.n = c.items.length;
-        c.items.forEach(function (it) { (it.q.dm || [it.q]).forEach(function (q) { q.cl = c; }); });
-        delete c.items;
-      });
-      clusters.sort(function (u, v) { return v.n - u.n || TPO.indexOf(u.tp) - TPO.indexOf(v.tp) || (u.label < v.label ? -1 : 1); });
+      clusters.sort(function (u, v) { return (TPO.indexOf(u.tp) < 0 ? 999 : TPO.indexOf(u.tp)) - (TPO.indexOf(v.tp) < 0 ? 999 : TPO.indexOf(v.tp)) || v.n - u.n || (u.label < v.label ? -1 : 1); });
       clusters.forEach(function (c, k) { c.id = 'cl' + k; c.k = k; });
-      SB.clusters = clusters; SB.ready = true; SBC[key] = SB;
+      SB.clusters = clusters; SB.ready = true; SB.none = !clusters.length; SBC[key] = SB;
       if (mounted && mounted.subj === subj && SUBJ === subj && S.tab === 'sbr') all();
-    }
-    (function slice() {
-      if (SB.job !== job) return;
-      var t0 = Date.now();
-      while (Date.now() - t0 < 12) {
-        if (i >= (phase === 0 ? reps.length : items.length)) {
-          if (phase < 2) { phase++; i = 0; continue; }
-          finish(); return;
-        }
-        step(); i++;
-      }
-      setTimeout(slice, 0);
-    })();
+    });
   }
   /* The bar above a card in SBR mode: which concept, its questions as
      squares, and a way to move between concepts. */
@@ -3066,7 +3017,7 @@ function comparisonBoxes(parts, neutralFace) {
     if (S.tab === 'trend') { $('#sxCard').innerHTML = renderTrends(); return; }
     var el = $('#sxCard');
     if (!view.length) {
-      if (S.tab === 'sbr') { el.innerHTML = '<div class="sxEmpty">' + (!sbReady() ? (loading ? 'SBR mode opens once the whole question bank has downloaded.' : 'Grouping the questions by the concept they test…') : 'No concept in this view has two or more questions. Tap “All” in a row to widen the filters.') + '</div>'; return; }
+      if (S.tab === 'sbr') { el.innerHTML = '<div class="sxEmpty">' + (!sbReady() ? (loading ? 'SBR mode opens once the whole question bank has downloaded.' : 'Loading the concept groups…') : SB.none ? 'The concept groups for this subject are still being written. Pharmacology lessons come first.' : 'No concept in this view has two or more questions. Tap “All” in a row to widen the filters.') + '</div>'; return; }
       el.innerHTML = '<div class="sxEmpty">' + (S.tab !== 'rep' ? 'No questions match these filters. Tap “All” in a row to widen them.'
         : !rxReady() ? (loading ? 'The repeats show once the whole question bank has downloaded.' : 'Finding the questions asked in more than one batch…')
         : 'No question in this view was asked in two different batches. Tap “All” in a row to widen the filters.') + '</div>';
