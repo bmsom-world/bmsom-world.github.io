@@ -16884,6 +16884,1403 @@
 "bookChapter": "Ch. 47 Antimycobacterial Drugs"
 }
 ]
+},
+"Antivirals": {
+"Acyclovir family: activation, chain termination and resistance": [
+{
+"id": "GEN-PHARMA-AVR-001",
+"subject": "PHARMA",
+"topic": "Antivirals",
+"lectureLabel": "Antivirals",
+"questionType": "MCQ",
+"stem": "Acyclovir is selective for herpes-infected cells because it is first phosphorylated by:",
+"choices": {
+"A": "Viral thymidine kinase",
+"B": "Human thymidine kinase",
+"C": "Viral protease",
+"D": "Reverse transcriptase"
+},
+"correctAnswer": "A",
+"correctAnswerText": "Viral thymidine kinase",
+"rationale": "Only infected cells activate it well; TK-deficient strains are resistant.",
+"choiceRationales": {
+"A": "Correct. Viral TK activates it.",
+"B": "Human TK activates it poorly.",
+"C": "Protease is not involved.",
+"D": "RT is not involved."
+},
+"questionBankCategory": "GENERATED",
+"origin": "GENERATED",
+"generationSource": "Written by Claude, patterned on this concept's samplex questions",
+"bookTitle": "Katzung's Basic & Clinical Pharmacology",
+"bookEdition": "16e",
+"bookChapter": "Ch. 49 Antiviral Agents"
+}
+],
+"Acyclovir toxicity and renal dosing": [
+{
+"id": "GEN-PHARMA-AVR-002",
+"subject": "PHARMA",
+"topic": "Antivirals",
+"lectureLabel": "Antivirals",
+"questionType": "MCQ",
+"stem": "High-dose IV acyclovir can cause:",
+"choices": {
+"A": "Crystal nephropathy unless the patient is well hydrated",
+"B": "Bone marrow suppression as the main effect",
+"C": "Hemolysis",
+"D": "Hearing loss"
+},
+"correctAnswer": "A",
+"correctAnswerText": "Crystal nephropathy unless the patient is well hydrated",
+"rationale": "Acyclovir precipitates in renal tubules; doses are adjusted in kidney disease.",
+"choiceRationales": {
+"A": "Correct. Crystalluria is the risk.",
+"B": "Marrow suppression is typical of ganciclovir.",
+"C": "Hemolysis is not typical.",
+"D": "Hearing loss is not typical."
+},
+"questionBankCategory": "GENERATED",
+"origin": "GENERATED",
+"generationSource": "Written by Claude, patterned on this concept's samplex questions",
+"bookTitle": "Katzung's Basic & Clinical Pharmacology",
+"bookEdition": "16e",
+"bookChapter": "Ch. 49 Antiviral Agents"
+}
+],
+"Treating herpes simplex and varicella-zoster": [
+{
+"id": "GEN-PHARMA-AVR-003",
+"subject": "PHARMA",
+"topic": "Antivirals",
+"lectureLabel": "Antivirals",
+"questionType": "MCQ",
+"stem": "Which drug is preferred for shingles because it has better oral bioavailability than acyclovir?",
+"choices": {
+"A": "Valacyclovir",
+"B": "Ganciclovir",
+"C": "Oseltamivir",
+"D": "Ribavirin"
+},
+"correctAnswer": "A",
+"correctAnswerText": "Valacyclovir",
+"rationale": "Valacyclovir is a prodrug of acyclovir, allowing less frequent dosing.",
+"choiceRationales": {
+"A": "Correct. Valacyclovir is better absorbed.",
+"B": "Ganciclovir is for CMV.",
+"C": "Oseltamivir is for influenza.",
+"D": "Ribavirin is for RSV and HCV."
+},
+"questionBankCategory": "GENERATED",
+"origin": "GENERATED",
+"generationSource": "Written by Claude, patterned on this concept's samplex questions",
+"bookTitle": "Katzung's Basic & Clinical Pharmacology",
+"bookEdition": "16e",
+"bookChapter": "Ch. 49 Antiviral Agents"
+}
+],
+"CMV drugs: ganciclovir, valganciclovir, foscarnet, cidofovir": [
+{
+"id": "GEN-PHARMA-AVR-004",
+"subject": "PHARMA",
+"topic": "Antivirals",
+"lectureLabel": "Antivirals",
+"questionType": "MCQ",
+"stem": "Which CMV drug does not need viral kinase activation and works against TK-deficient strains?",
+"choices": {
+"A": "Foscarnet",
+"B": "Ganciclovir",
+"C": "Valganciclovir",
+"D": "Acyclovir"
+},
+"correctAnswer": "A",
+"correctAnswerText": "Foscarnet",
+"rationale": "Foscarnet directly inhibits viral DNA polymerase; it causes nephrotoxicity and electrolyte loss.",
+"choiceRationales": {
+"A": "Correct. Foscarnet acts directly.",
+"B": "Ganciclovir needs UL97 kinase.",
+"C": "Valganciclovir needs UL97 kinase.",
+"D": "Acyclovir needs TK."
+},
+"questionBankCategory": "GENERATED",
+"origin": "GENERATED",
+"generationSource": "Written by Claude, patterned on this concept's samplex questions",
+"bookTitle": "Katzung's Basic & Clinical Pharmacology",
+"bookEdition": "16e",
+"bookChapter": "Ch. 49 Antiviral Agents"
+},
+{
+"id": "GEN-PHARMA-AVR-005",
+"subject": "PHARMA",
+"topic": "Antivirals",
+"lectureLabel": "Antivirals",
+"questionType": "MCQ",
+"stem": "The main toxicity of ganciclovir is:",
+"choices": {
+"A": "Bone marrow suppression",
+"B": "Nephrogenic DI",
+"C": "Peripheral neuropathy",
+"D": "Pancreatitis"
+},
+"correctAnswer": "A",
+"correctAnswerText": "Bone marrow suppression",
+"rationale": "Neutropenia and thrombocytopenia are dose-limiting.",
+"choiceRationales": {
+"A": "Correct. Myelosuppression.",
+"B": "Not typical.",
+"C": "Not typical.",
+"D": "Not typical."
+},
+"questionBankCategory": "GENERATED",
+"origin": "GENERATED",
+"generationSource": "Written by Claude, patterned on this concept's samplex questions",
+"bookTitle": "Katzung's Basic & Clinical Pharmacology",
+"bookEdition": "16e",
+"bookChapter": "Ch. 49 Antiviral Agents"
+}
+],
+"Influenza drugs: neuraminidase inhibitors, M2 blockers, baloxavir": [
+{
+"id": "GEN-PHARMA-AVR-006",
+"subject": "PHARMA",
+"topic": "Antivirals",
+"lectureLabel": "Antivirals",
+"questionType": "MCQ",
+"stem": "Oseltamivir works by inhibiting:",
+"choices": {
+"A": "Neuraminidase, preventing release of new virions",
+"B": "M2 ion channel",
+"C": "Cap-dependent endonuclease",
+"D": "Viral DNA polymerase"
+},
+"correctAnswer": "A",
+"correctAnswerText": "Neuraminidase, preventing release of new virions",
+"rationale": "It is most effective within 48 hours of symptom onset.",
+"choiceRationales": {
+"A": "Correct. It is a neuraminidase inhibitor.",
+"B": "Amantadine blocks M2.",
+"C": "Baloxavir blocks the endonuclease.",
+"D": "Influenza is an RNA virus."
+},
+"questionBankCategory": "GENERATED",
+"origin": "GENERATED",
+"generationSource": "Written by Claude, patterned on this concept's samplex questions",
+"bookTitle": "Katzung's Basic & Clinical Pharmacology",
+"bookEdition": "16e",
+"bookChapter": "Ch. 49 Antiviral Agents"
+}
+],
+"HIV NRTIs: mechanism and toxicity": [
+{
+"id": "GEN-PHARMA-AVR-007",
+"subject": "PHARMA",
+"topic": "Antivirals",
+"lectureLabel": "Antivirals",
+"questionType": "MCQ",
+"stem": "Which NRTI requires HLA-B*5701 screening before use?",
+"choices": {
+"A": "Abacavir",
+"B": "Tenofovir",
+"C": "Lamivudine",
+"D": "Zidovudine"
+},
+"correctAnswer": "A",
+"correctAnswerText": "Abacavir",
+"rationale": "HLA-B*5701 predicts a serious hypersensitivity reaction.",
+"choiceRationales": {
+"A": "Correct. Abacavir requires screening.",
+"B": "Tenofovir is linked to kidney and bone effects.",
+"C": "Lamivudine is well tolerated.",
+"D": "Zidovudine causes anemia."
+},
+"questionBankCategory": "GENERATED",
+"origin": "GENERATED",
+"generationSource": "Written by Claude, patterned on this concept's samplex questions",
+"bookTitle": "Katzung's Basic & Clinical Pharmacology",
+"bookEdition": "16e",
+"bookChapter": "Ch. 49 Antiviral Agents"
+}
+],
+"HIV NNRTIs: efavirenz, nevirapine, rilpivirine": [
+{
+"id": "GEN-PHARMA-AVR-008",
+"subject": "PHARMA",
+"topic": "Antivirals",
+"lectureLabel": "Antivirals",
+"questionType": "MCQ",
+"stem": "A common early side effect of efavirenz is:",
+"choices": {
+"A": "Vivid dreams and dizziness",
+"B": "Hemolysis",
+"C": "Hearing loss",
+"D": "Tooth staining"
+},
+"correctAnswer": "A",
+"correctAnswerText": "Vivid dreams and dizziness",
+"rationale": "CNS effects are common at the start; taking it at bedtime helps.",
+"choiceRationales": {
+"A": "Correct. CNS effects are typical.",
+"B": "Not typical.",
+"C": "Not typical.",
+"D": "Not typical."
+},
+"questionBankCategory": "GENERATED",
+"origin": "GENERATED",
+"generationSource": "Written by Claude, patterned on this concept's samplex questions",
+"bookTitle": "Katzung's Basic & Clinical Pharmacology",
+"bookEdition": "16e",
+"bookChapter": "Ch. 49 Antiviral Agents"
+}
+],
+"HIV protease inhibitors and ritonavir boosting": [
+{
+"id": "GEN-PHARMA-AVR-009",
+"subject": "PHARMA",
+"topic": "Antivirals",
+"lectureLabel": "Antivirals",
+"questionType": "MCQ",
+"stem": "Low-dose ritonavir is added to other protease inhibitors to:",
+"choices": {
+"A": "Inhibit CYP3A4 and raise their levels",
+"B": "Add antiviral potency directly",
+"C": "Reduce side effects",
+"D": "Speed excretion"
+},
+"correctAnswer": "A",
+"correctAnswerText": "Inhibit CYP3A4 and raise their levels",
+"rationale": "Boosting allows less frequent dosing but causes many drug interactions.",
+"choiceRationales": {
+"A": "Correct. It is a CYP3A4 inhibitor booster.",
+"B": "Its antiviral effect at low dose is minimal.",
+"C": "It adds side effects.",
+"D": "It slows metabolism."
+},
+"questionBankCategory": "GENERATED",
+"origin": "GENERATED",
+"generationSource": "Written by Claude, patterned on this concept's samplex questions",
+"bookTitle": "Katzung's Basic & Clinical Pharmacology",
+"bookEdition": "16e",
+"bookChapter": "Ch. 49 Antiviral Agents"
+}
+],
+"HIV entry, fusion and integrase inhibitors": [
+{
+"id": "GEN-PHARMA-AVR-010",
+"subject": "PHARMA",
+"topic": "Antivirals",
+"lectureLabel": "Antivirals",
+"questionType": "MCQ",
+"stem": "Dolutegravir works by inhibiting:",
+"choices": {
+"A": "HIV integrase",
+"B": "Reverse transcriptase",
+"C": "Protease",
+"D": "CCR5"
+},
+"correctAnswer": "A",
+"correctAnswerText": "HIV integrase",
+"rationale": "Integrase inhibitors block insertion of viral DNA into the host genome.",
+"choiceRationales": {
+"A": "Correct. It is an integrase inhibitor.",
+"B": "NRTIs and NNRTIs inhibit RT.",
+"C": "PIs inhibit protease.",
+"D": "Maraviroc blocks CCR5."
+},
+"questionBankCategory": "GENERATED",
+"origin": "GENERATED",
+"generationSource": "Written by Claude, patterned on this concept's samplex questions",
+"bookTitle": "Katzung's Basic & Clinical Pharmacology",
+"bookEdition": "16e",
+"bookChapter": "Ch. 49 Antiviral Agents"
+}
+],
+"Starting ART: regimens, timing with TB or cryptococcus, pregnancy": [
+{
+"id": "GEN-PHARMA-AVR-011",
+"subject": "PHARMA",
+"topic": "Antivirals",
+"lectureLabel": "Antivirals",
+"questionType": "MCQ",
+"stem": "In HIV with cryptococcal meningitis, ART is usually started:",
+"choices": {
+"A": "After 4–6 weeks of antifungal therapy",
+"B": "Immediately on the same day",
+"C": "Never",
+"D": "Only after 1 year"
+},
+"correctAnswer": "A",
+"correctAnswerText": "After 4–6 weeks of antifungal therapy",
+"rationale": "Early ART in cryptococcal meningitis increased deaths from IRIS.",
+"choiceRationales": {
+"A": "Correct. ART is delayed.",
+"B": "Immediate start raised mortality.",
+"C": "ART is needed.",
+"D": "Waiting a year is too long."
+},
+"questionBankCategory": "GENERATED",
+"origin": "GENERATED",
+"generationSource": "Written by Claude, patterned on this concept's samplex questions",
+"bookTitle": "Katzung's Basic & Clinical Pharmacology",
+"bookEdition": "16e",
+"bookChapter": "Ch. 49 Antiviral Agents"
+}
+],
+"Hepatitis B antivirals": [
+{
+"id": "GEN-PHARMA-AVR-012",
+"subject": "PHARMA",
+"topic": "Antivirals",
+"lectureLabel": "Antivirals",
+"questionType": "MCQ",
+"stem": "Which drug is first-line for chronic hepatitis B?",
+"choices": {
+"A": "Tenofovir or entecavir",
+"B": "Oseltamivir",
+"C": "Acyclovir",
+"D": "Sofosbuvir"
+},
+"correctAnswer": "A",
+"correctAnswerText": "Tenofovir or entecavir",
+"rationale": "Both have high barriers to resistance.",
+"choiceRationales": {
+"A": "Correct. Tenofovir or entecavir.",
+"B": "Oseltamivir is for influenza.",
+"C": "Acyclovir is for herpes.",
+"D": "Sofosbuvir is for hepatitis C."
+},
+"questionBankCategory": "GENERATED",
+"origin": "GENERATED",
+"generationSource": "Written by Claude, patterned on this concept's samplex questions",
+"bookTitle": "Katzung's Basic & Clinical Pharmacology",
+"bookEdition": "16e",
+"bookChapter": "Ch. 49 Antiviral Agents"
+}
+],
+"Hepatitis C direct-acting antivirals and interferon": [
+{
+"id": "GEN-PHARMA-AVR-013",
+"subject": "PHARMA",
+"topic": "Antivirals",
+"lectureLabel": "Antivirals",
+"questionType": "MCQ",
+"stem": "Sofosbuvir inhibits:",
+"choices": {
+"A": "HCV NS5B RNA polymerase",
+"B": "NS3/4A protease",
+"C": "Reverse transcriptase",
+"D": "Neuraminidase"
+},
+"correctAnswer": "A",
+"correctAnswerText": "HCV NS5B RNA polymerase",
+"rationale": "It is a nucleotide analog combined with NS5A inhibitors such as velpatasvir.",
+"choiceRationales": {
+"A": "Correct. It inhibits NS5B.",
+"B": "Glecaprevir inhibits NS3/4A.",
+"C": "Not an HCV target.",
+"D": "Not an HCV target."
+},
+"questionBankCategory": "GENERATED",
+"origin": "GENERATED",
+"generationSource": "Written by Claude, patterned on this concept's samplex questions",
+"bookTitle": "Katzung's Basic & Clinical Pharmacology",
+"bookEdition": "16e",
+"bookChapter": "Ch. 49 Antiviral Agents"
+}
+],
+"COVID-19 therapeutics and vaccines": [
+{
+"id": "GEN-PHARMA-AVR-014",
+"subject": "PHARMA",
+"topic": "Antivirals",
+"lectureLabel": "Antivirals",
+"questionType": "MCQ",
+"stem": "Nirmatrelvir is combined with ritonavir in Paxlovid to:",
+"choices": {
+"A": "Boost nirmatrelvir levels through CYP3A4 inhibition",
+"B": "Block viral entry",
+"C": "Reduce inflammation",
+"D": "Replace vaccination"
+},
+"correctAnswer": "A",
+"correctAnswerText": "Boost nirmatrelvir levels through CYP3A4 inhibition",
+"rationale": "Ritonavir raises levels but causes many interactions.",
+"choiceRationales": {
+"A": "Correct. Ritonavir boosts levels.",
+"B": "It does not block entry.",
+"C": "It is not an anti-inflammatory.",
+"D": "It does not replace vaccination."
+},
+"questionBankCategory": "GENERATED",
+"origin": "GENERATED",
+"generationSource": "Written by Claude, patterned on this concept's samplex questions",
+"bookTitle": "Katzung's Basic & Clinical Pharmacology",
+"bookEdition": "16e",
+"bookChapter": "Ch. 49 Antiviral Agents"
+}
+]
+},
+"Antimalarials, Antiprotozoals, Antihelmintics": {
+"Malaria stages: blood vs tissue schizonticides, relapse vs recrudescence": [
+{
+"id": "GEN-PHARMA-PAR-001",
+"subject": "PHARMA",
+"topic": "Antimalarials, Antiprotozoals, Antihelmintics",
+"lectureLabel": "Antimalarials, Antiprotozoals, Antihelmintics",
+"questionType": "MCQ",
+"stem": "Relapse of vivax malaria months after treatment is due to:",
+"choices": {
+"A": "Dormant liver hypnozoites",
+"B": "Resistant blood forms",
+"C": "Reinfection only",
+"D": "Gametocytes in blood"
+},
+"correctAnswer": "A",
+"correctAnswerText": "Dormant liver hypnozoites",
+"rationale": "Blood schizonticides do not kill hypnozoites; primaquine does.",
+"choiceRationales": {
+"A": "Correct. Hypnozoites cause relapse.",
+"B": "That is recrudescence.",
+"C": "Reinfection is a new bite.",
+"D": "Gametocytes do not cause relapse."
+},
+"questionBankCategory": "GENERATED",
+"origin": "GENERATED",
+"generationSource": "Written by Claude, patterned on this concept's samplex questions",
+"bookTitle": "Katzung's Basic & Clinical Pharmacology",
+"bookEdition": "16e",
+"bookChapter": "Ch. 52 Antiprotozoal Drugs"
+}
+],
+"Primaquine and tafenoquine: radical cure and G6PD hemolysis": [
+{
+"id": "GEN-PHARMA-PAR-002",
+"subject": "PHARMA",
+"topic": "Antimalarials, Antiprotozoals, Antihelmintics",
+"lectureLabel": "Antimalarials, Antiprotozoals, Antihelmintics",
+"questionType": "MCQ",
+"stem": "Before giving primaquine, which test is required?",
+"choices": {
+"A": "G6PD activity",
+"B": "HLA-B*5801",
+"C": "Creatinine clearance only",
+"D": "Hearing test"
+},
+"correctAnswer": "A",
+"correctAnswerText": "G6PD activity",
+"rationale": "Primaquine causes hemolysis in G6PD deficiency.",
+"choiceRationales": {
+"A": "Correct. G6PD must be checked.",
+"B": "That relates to allopurinol.",
+"C": "Not the key test.",
+"D": "Not relevant."
+},
+"questionBankCategory": "GENERATED",
+"origin": "GENERATED",
+"generationSource": "Written by Claude, patterned on this concept's samplex questions",
+"bookTitle": "Katzung's Basic & Clinical Pharmacology",
+"bookEdition": "16e",
+"bookChapter": "Ch. 52 Antiprotozoal Drugs"
+}
+],
+"Chloroquine: mechanism, resistance and retinopathy": [
+{
+"id": "GEN-PHARMA-PAR-003",
+"subject": "PHARMA",
+"topic": "Antimalarials, Antiprotozoals, Antihelmintics",
+"lectureLabel": "Antimalarials, Antiprotozoals, Antihelmintics",
+"questionType": "MCQ",
+"stem": "Chloroquine kills blood-stage parasites by:",
+"choices": {
+"A": "Blocking heme polymerization to hemozoin",
+"B": "Inhibiting DHFR",
+"C": "Killing hypnozoites",
+"D": "Inhibiting mitochondrial electron transport"
+},
+"correctAnswer": "A",
+"correctAnswerText": "Blocking heme polymerization to hemozoin",
+"rationale": "Toxic free heme builds up in the parasite's food vacuole.",
+"choiceRationales": {
+"A": "Correct. Heme detoxification is blocked.",
+"B": "Pyrimethamine inhibits DHFR.",
+"C": "Primaquine kills hypnozoites.",
+"D": "Atovaquone acts on mitochondria."
+},
+"questionBankCategory": "GENERATED",
+"origin": "GENERATED",
+"generationSource": "Written by Claude, patterned on this concept's samplex questions",
+"bookTitle": "Katzung's Basic & Clinical Pharmacology",
+"bookEdition": "16e",
+"bookChapter": "Ch. 52 Antiprotozoal Drugs"
+}
+],
+"Quinine and mefloquine: cinchonism, hypoglycemia, neuropsychiatric effects": [
+{
+"id": "GEN-PHARMA-PAR-004",
+"subject": "PHARMA",
+"topic": "Antimalarials, Antiprotozoals, Antihelmintics",
+"lectureLabel": "Antimalarials, Antiprotozoals, Antihelmintics",
+"questionType": "MCQ",
+"stem": "Tinnitus, headache and blurred vision on quinine suggest:",
+"choices": {
+"A": "Cinchonism",
+"B": "G6PD hemolysis",
+"C": "Serotonin syndrome",
+"D": "Disulfiram reaction"
+},
+"correctAnswer": "A",
+"correctAnswerText": "Cinchonism",
+"rationale": "Cinchonism is a dose-related toxicity of quinine; hypoglycemia is another risk.",
+"choiceRationales": {
+"A": "Correct. This is cinchonism.",
+"B": "Not hemolysis.",
+"C": "Not serotonin syndrome.",
+"D": "Not a disulfiram reaction."
+},
+"questionBankCategory": "GENERATED",
+"origin": "GENERATED",
+"generationSource": "Written by Claude, patterned on this concept's samplex questions",
+"bookTitle": "Katzung's Basic & Clinical Pharmacology",
+"bookEdition": "16e",
+"bookChapter": "Ch. 52 Antiprotozoal Drugs"
+},
+{
+"id": "GEN-PHARMA-PAR-005",
+"subject": "PHARMA",
+"topic": "Antimalarials, Antiprotozoals, Antihelmintics",
+"lectureLabel": "Antimalarials, Antiprotozoals, Antihelmintics",
+"questionType": "MCQ",
+"stem": "Mefloquine should be avoided in patients with:",
+"choices": {
+"A": "Psychiatric illness or seizures",
+"B": "Hypertension",
+"C": "Gout",
+"D": "Asthma"
+},
+"correctAnswer": "A",
+"correctAnswerText": "Psychiatric illness or seizures",
+"rationale": "Mefloquine can cause anxiety, psychosis and seizures.",
+"choiceRationales": {
+"A": "Correct. Neuropsychiatric history is a contraindication.",
+"B": "Not a contraindication.",
+"C": "Not a contraindication.",
+"D": "Not a contraindication."
+},
+"questionBankCategory": "GENERATED",
+"origin": "GENERATED",
+"generationSource": "Written by Claude, patterned on this concept's samplex questions",
+"bookTitle": "Katzung's Basic & Clinical Pharmacology",
+"bookEdition": "16e",
+"bookChapter": "Ch. 52 Antiprotozoal Drugs"
+}
+],
+"Artemisinins and combination therapy for falciparum malaria": [
+{
+"id": "GEN-PHARMA-PAR-006",
+"subject": "PHARMA",
+"topic": "Antimalarials, Antiprotozoals, Antihelmintics",
+"lectureLabel": "Antimalarials, Antiprotozoals, Antihelmintics",
+"questionType": "MCQ",
+"stem": "Artemisinins are always combined with a partner drug because:",
+"choices": {
+"A": "Their very short half-life allows recrudescence and resistance",
+"B": "They are toxic alone",
+"C": "They do not kill blood stages",
+"D": "They are inactive orally"
+},
+"correctAnswer": "A",
+"correctAnswerText": "Their very short half-life allows recrudescence and resistance",
+"rationale": "The partner drug (e.g. lumefantrine) clears remaining parasites.",
+"choiceRationales": {
+"A": "Correct. Combination prevents recrudescence.",
+"B": "They are well tolerated.",
+"C": "They kill blood stages rapidly.",
+"D": "They work orally."
+},
+"questionBankCategory": "GENERATED",
+"origin": "GENERATED",
+"generationSource": "Written by Claude, patterned on this concept's samplex questions",
+"bookTitle": "Katzung's Basic & Clinical Pharmacology",
+"bookEdition": "16e",
+"bookChapter": "Ch. 52 Antiprotozoal Drugs"
+}
+],
+"Malaria chemoprophylaxis for travelers": [
+{
+"id": "GEN-PHARMA-PAR-007",
+"subject": "PHARMA",
+"topic": "Antimalarials, Antiprotozoals, Antihelmintics",
+"lectureLabel": "Antimalarials, Antiprotozoals, Antihelmintics",
+"questionType": "MCQ",
+"stem": "Which daily drug is used for malaria prophylaxis and is started 1–2 days before travel?",
+"choices": {
+"A": "Atovaquone–proguanil",
+"B": "Mefloquine weekly started 1 day before",
+"C": "Primaquine for falciparum treatment",
+"D": "Quinine"
+},
+"correctAnswer": "A",
+"correctAnswerText": "Atovaquone–proguanil",
+"rationale": "It is continued for 7 days after leaving; doxycycline is another daily option.",
+"choiceRationales": {
+"A": "Correct. Atovaquone–proguanil is daily.",
+"B": "Mefloquine is weekly and started 2–3 weeks early.",
+"C": "Primaquine is not used that way here.",
+"D": "Quinine is not used for prophylaxis."
+},
+"questionBankCategory": "GENERATED",
+"origin": "GENERATED",
+"generationSource": "Written by Claude, patterned on this concept's samplex questions",
+"bookTitle": "Katzung's Basic & Clinical Pharmacology",
+"bookEdition": "16e",
+"bookChapter": "Ch. 52 Antiprotozoal Drugs"
+}
+],
+"Antifolate antimalarials and atovaquone-proguanil": [
+{
+"id": "GEN-PHARMA-PAR-008",
+"subject": "PHARMA",
+"topic": "Antimalarials, Antiprotozoals, Antihelmintics",
+"lectureLabel": "Antimalarials, Antiprotozoals, Antihelmintics",
+"questionType": "MCQ",
+"stem": "Pyrimethamine works by inhibiting:",
+"choices": {
+"A": "Parasite dihydrofolate reductase",
+"B": "Heme polymerization",
+"C": "Mitochondrial cytochrome bc1",
+"D": "Neuraminidase"
+},
+"correctAnswer": "A",
+"correctAnswerText": "Parasite dihydrofolate reductase",
+"rationale": "It is combined with sulfadoxine for sequential folate blockade.",
+"choiceRationales": {
+"A": "Correct. It inhibits DHFR.",
+"B": "That is chloroquine.",
+"C": "That is atovaquone.",
+"D": "Not a parasite target."
+},
+"questionBankCategory": "GENERATED",
+"origin": "GENERATED",
+"generationSource": "Written by Claude, patterned on this concept's samplex questions",
+"bookTitle": "Katzung's Basic & Clinical Pharmacology",
+"bookEdition": "16e",
+"bookChapter": "Ch. 52 Antiprotozoal Drugs"
+}
+],
+"Malaria in pregnancy and quinine with a partner drug": [
+{
+"id": "GEN-PHARMA-PAR-009",
+"subject": "PHARMA",
+"topic": "Antimalarials, Antiprotozoals, Antihelmintics",
+"lectureLabel": "Antimalarials, Antiprotozoals, Antihelmintics",
+"questionType": "MCQ",
+"stem": "Which antimalarial is contraindicated in pregnancy?",
+"choices": {
+"A": "Primaquine",
+"B": "Quinine",
+"C": "Chloroquine",
+"D": "Artemether–lumefantrine in the 2nd trimester"
+},
+"correctAnswer": "A",
+"correctAnswerText": "Primaquine",
+"rationale": "The fetus may be G6PD deficient; radical cure is delayed until after delivery.",
+"choiceRationales": {
+"A": "Correct. Primaquine is avoided.",
+"B": "Quinine with clindamycin is used.",
+"C": "Chloroquine is safe.",
+"D": "ACTs are used after the first trimester."
+},
+"questionBankCategory": "GENERATED",
+"origin": "GENERATED",
+"generationSource": "Written by Claude, patterned on this concept's samplex questions",
+"bookTitle": "Katzung's Basic & Clinical Pharmacology",
+"bookEdition": "16e",
+"bookChapter": "Ch. 52 Antiprotozoal Drugs"
+}
+],
+"Choosing treatment for falciparum vs vivax malaria": [
+{
+"id": "GEN-PHARMA-PAR-010",
+"subject": "PHARMA",
+"topic": "Antimalarials, Antiprotozoals, Antihelmintics",
+"lectureLabel": "Antimalarials, Antiprotozoals, Antihelmintics",
+"questionType": "MCQ",
+"stem": "Uncomplicated vivax malaria in a G6PD-normal patient is treated with:",
+"choices": {
+"A": "A blood schizonticide plus primaquine",
+"B": "Primaquine alone",
+"C": "Doxycycline alone",
+"D": "No treatment"
+},
+"correctAnswer": "A",
+"correctAnswerText": "A blood schizonticide plus primaquine",
+"rationale": "Chloroquine or an ACT clears the blood; primaquine prevents relapse.",
+"choiceRationales": {
+"A": "Correct. Both stages must be treated.",
+"B": "Primaquine alone does not clear blood stages.",
+"C": "Doxycycline alone is not standard.",
+"D": "Treatment is needed."
+},
+"questionBankCategory": "GENERATED",
+"origin": "GENERATED",
+"generationSource": "Written by Claude, patterned on this concept's samplex questions",
+"bookTitle": "Katzung's Basic & Clinical Pharmacology",
+"bookEdition": "16e",
+"bookChapter": "Ch. 52 Antiprotozoal Drugs"
+}
+],
+"Amebiasis: luminal vs tissue amebicides": [
+{
+"id": "GEN-PHARMA-PAR-011",
+"subject": "PHARMA",
+"topic": "Antimalarials, Antiprotozoals, Antihelmintics",
+"lectureLabel": "Antimalarials, Antiprotozoals, Antihelmintics",
+"questionType": "MCQ",
+"stem": "After metronidazole for amebic liver abscess, which drug is added?",
+"choices": {
+"A": "A luminal agent such as paromomycin",
+"B": "Chloroquine",
+"C": "Praziquantel",
+"D": "Albendazole"
+},
+"correctAnswer": "A",
+"correctAnswerText": "A luminal agent such as paromomycin",
+"rationale": "Metronidazole does not clear cysts in the bowel lumen.",
+"choiceRationales": {
+"A": "Correct. A luminal agent is added.",
+"B": "Not used for this.",
+"C": "Not used for this.",
+"D": "Not used for this."
+},
+"questionBankCategory": "GENERATED",
+"origin": "GENERATED",
+"generationSource": "Written by Claude, patterned on this concept's samplex questions",
+"bookTitle": "Katzung's Basic & Clinical Pharmacology",
+"bookEdition": "16e",
+"bookChapter": "Ch. 52 Antiprotozoal Drugs"
+}
+],
+"Metronidazole: mechanism, disulfiram reaction, trichomoniasis": [
+{
+"id": "GEN-PHARMA-PAR-012",
+"subject": "PHARMA",
+"topic": "Antimalarials, Antiprotozoals, Antihelmintics",
+"lectureLabel": "Antimalarials, Antiprotozoals, Antihelmintics",
+"questionType": "MCQ",
+"stem": "Patients on metronidazole should avoid alcohol because of:",
+"choices": {
+"A": "A disulfiram-like reaction",
+"B": "Hepatic necrosis",
+"C": "Hypoglycemia",
+"D": "Seizures"
+},
+"correctAnswer": "A",
+"correctAnswerText": "A disulfiram-like reaction",
+"rationale": "Flushing, nausea and palpitations occur.",
+"choiceRationales": {
+"A": "Correct. Disulfiram-like reaction.",
+"B": "Not the main risk.",
+"C": "Not the main risk.",
+"D": "Not the main risk."
+},
+"questionBankCategory": "GENERATED",
+"origin": "GENERATED",
+"generationSource": "Written by Claude, patterned on this concept's samplex questions",
+"bookTitle": "Katzung's Basic & Clinical Pharmacology",
+"bookEdition": "16e",
+"bookChapter": "Ch. 52 Antiprotozoal Drugs"
+}
+],
+"Benzimidazoles and pyrantel for intestinal worms": [
+{
+"id": "GEN-PHARMA-PAR-013",
+"subject": "PHARMA",
+"topic": "Antimalarials, Antiprotozoals, Antihelmintics",
+"lectureLabel": "Antimalarials, Antiprotozoals, Antihelmintics",
+"questionType": "MCQ",
+"stem": "Albendazole kills worms by:",
+"choices": {
+"A": "Binding beta-tubulin and blocking microtubule formation",
+"B": "Opening glutamate-gated chloride channels",
+"C": "Increasing calcium permeability",
+"D": "Depolarizing neuromuscular junctions"
+},
+"correctAnswer": "A",
+"correctAnswerText": "Binding beta-tubulin and blocking microtubule formation",
+"rationale": "It is avoided in the first trimester.",
+"choiceRationales": {
+"A": "Correct. It blocks tubulin.",
+"B": "Ivermectin opens chloride channels.",
+"C": "Praziquantel increases calcium permeability.",
+"D": "Pyrantel depolarizes the NMJ."
+},
+"questionBankCategory": "GENERATED",
+"origin": "GENERATED",
+"generationSource": "Written by Claude, patterned on this concept's samplex questions",
+"bookTitle": "Katzung's Basic & Clinical Pharmacology",
+"bookEdition": "16e",
+"bookChapter": "Ch. 53 Clinical Pharmacology of the Antihelminthic Drugs"
+}
+],
+"Praziquantel: schistosomiasis, flukes, tapeworms and cysticercosis": [
+{
+"id": "GEN-PHARMA-PAR-014",
+"subject": "PHARMA",
+"topic": "Antimalarials, Antiprotozoals, Antihelmintics",
+"lectureLabel": "Antimalarials, Antiprotozoals, Antihelmintics",
+"questionType": "MCQ",
+"stem": "Praziquantel kills schistosomes by:",
+"choices": {
+"A": "Increasing calcium permeability, causing contraction and paralysis",
+"B": "Blocking tubulin",
+"C": "Inhibiting DHFR",
+"D": "Opening chloride channels"
+},
+"correctAnswer": "A",
+"correctAnswerText": "Increasing calcium permeability, causing contraction and paralysis",
+"rationale": "It is the drug of choice for schistosomiasis.",
+"choiceRationales": {
+"A": "Correct. Calcium influx paralyzes the worm.",
+"B": "Albendazole blocks tubulin.",
+"C": "Not its mechanism.",
+"D": "Ivermectin opens chloride channels."
+},
+"questionBankCategory": "GENERATED",
+"origin": "GENERATED",
+"generationSource": "Written by Claude, patterned on this concept's samplex questions",
+"bookTitle": "Katzung's Basic & Clinical Pharmacology",
+"bookEdition": "16e",
+"bookChapter": "Ch. 53 Clinical Pharmacology of the Antihelminthic Drugs"
+}
+],
+"Ivermectin and DEC: filariasis, onchocerciasis, strongyloidiasis, Mazzotti": [
+{
+"id": "GEN-PHARMA-PAR-015",
+"subject": "PHARMA",
+"topic": "Antimalarials, Antiprotozoals, Antihelmintics",
+"lectureLabel": "Antimalarials, Antiprotozoals, Antihelmintics",
+"questionType": "MCQ",
+"stem": "Which drug is first-line for strongyloidiasis?",
+"choices": {
+"A": "Ivermectin",
+"B": "Praziquantel",
+"C": "Metronidazole",
+"D": "Pyrantel"
+},
+"correctAnswer": "A",
+"correctAnswerText": "Ivermectin",
+"rationale": "Ivermectin is preferred; albendazole is an alternative.",
+"choiceRationales": {
+"A": "Correct. Ivermectin is first-line.",
+"B": "Praziquantel is for flukes and tapeworms.",
+"C": "Metronidazole is for protozoa.",
+"D": "Pyrantel is for roundworms and pinworms."
+},
+"questionBankCategory": "GENERATED",
+"origin": "GENERATED",
+"generationSource": "Written by Claude, patterned on this concept's samplex questions",
+"bookTitle": "Katzung's Basic & Clinical Pharmacology",
+"bookEdition": "16e",
+"bookChapter": "Ch. 53 Clinical Pharmacology of the Antihelminthic Drugs"
+}
+],
+"Matching antiparasitic drugs to adverse effects and properties": [
+{
+"id": "GEN-PHARMA-PAR-016",
+"subject": "PHARMA",
+"topic": "Antimalarials, Antiprotozoals, Antihelmintics",
+"lectureLabel": "Antimalarials, Antiprotozoals, Antihelmintics",
+"questionType": "MCQ",
+"stem": "Which pairing of drug and adverse effect is correct?",
+"choices": {
+"A": "Chloroquine — retinopathy",
+"B": "Albendazole — disulfiram reaction",
+"C": "Ivermectin — cinchonism",
+"D": "Praziquantel — gray baby syndrome"
+},
+"correctAnswer": "A",
+"correctAnswerText": "Chloroquine — retinopathy",
+"rationale": "Long-term chloroquine can damage the retina.",
+"choiceRationales": {
+"A": "Correct. This pairing is right.",
+"B": "Disulfiram reaction is metronidazole.",
+"C": "Cinchonism is quinine.",
+"D": "Gray baby is chloramphenicol."
+},
+"questionBankCategory": "GENERATED",
+"origin": "GENERATED",
+"generationSource": "Written by Claude, patterned on this concept's samplex questions",
+"bookTitle": "Katzung's Basic & Clinical Pharmacology",
+"bookEdition": "16e",
+"bookChapter": "Ch. 52 Antiprotozoal Drugs"
+}
+]
+},
+"Antineoplastic Agents": {
+"Principles: cell-cycle specificity, log kill, combinations, resistance": [
+{
+"id": "GEN-PHARMA-NEO-001",
+"subject": "PHARMA",
+"topic": "Antineoplastic Agents",
+"lectureLabel": "Antineoplastic Agents",
+"questionType": "MCQ",
+"stem": "Which drug class is cell-cycle specific for S phase?",
+"choices": {
+"A": "Antimetabolites such as methotrexate",
+"B": "Alkylating agents",
+"C": "Platinum compounds",
+"D": "Anthracyclines"
+},
+"correctAnswer": "A",
+"correctAnswerText": "Antimetabolites such as methotrexate",
+"rationale": "Antimetabolites act during DNA synthesis; alkylators work in all phases.",
+"choiceRationales": {
+"A": "Correct. Antimetabolites are S-phase specific.",
+"B": "Alkylators are not phase-specific.",
+"C": "Platinum agents are not phase-specific.",
+"D": "Anthracyclines are largely non-specific."
+},
+"questionBankCategory": "GENERATED",
+"origin": "GENERATED",
+"generationSource": "Written by Claude, patterned on this concept's samplex questions",
+"bookTitle": "Katzung's Basic & Clinical Pharmacology",
+"bookEdition": "16e",
+"bookChapter": "Ch. 54 Cancer Chemotherapy"
+}
+],
+"Alkylating agents: mechanism and special agents": [
+{
+"id": "GEN-PHARMA-NEO-002",
+"subject": "PHARMA",
+"topic": "Antineoplastic Agents",
+"lectureLabel": "Antineoplastic Agents",
+"questionType": "MCQ",
+"stem": "Alkylating agents kill cells by:",
+"choices": {
+"A": "Cross-linking DNA strands",
+"B": "Inhibiting tubulin",
+"C": "Inhibiting topoisomerase",
+"D": "Blocking hormone receptors"
+},
+"correctAnswer": "A",
+"correctAnswerText": "Cross-linking DNA strands",
+"rationale": "Cyclophosphamide and nitrogen mustards add alkyl groups to guanine.",
+"choiceRationales": {
+"A": "Correct. They cross-link DNA.",
+"B": "Vinca alkaloids act on tubulin.",
+"C": "Etoposide acts on topoisomerase.",
+"D": "Tamoxifen blocks receptors."
+},
+"questionBankCategory": "GENERATED",
+"origin": "GENERATED",
+"generationSource": "Written by Claude, patterned on this concept's samplex questions",
+"bookTitle": "Katzung's Basic & Clinical Pharmacology",
+"bookEdition": "16e",
+"bookChapter": "Ch. 54 Cancer Chemotherapy"
+}
+],
+"Hemorrhagic cystitis, acrolein and mesna": [
+{
+"id": "GEN-PHARMA-NEO-003",
+"subject": "PHARMA",
+"topic": "Antineoplastic Agents",
+"lectureLabel": "Antineoplastic Agents",
+"questionType": "MCQ",
+"stem": "Mesna is given with cyclophosphamide to prevent:",
+"choices": {
+"A": "Hemorrhagic cystitis from acrolein",
+"B": "Cardiotoxicity",
+"C": "Neuropathy",
+"D": "Pulmonary fibrosis"
+},
+"correctAnswer": "A",
+"correctAnswerText": "Hemorrhagic cystitis from acrolein",
+"rationale": "Mesna binds acrolein in the bladder.",
+"choiceRationales": {
+"A": "Correct. Mesna protects the bladder.",
+"B": "Dexrazoxane protects the heart.",
+"C": "Not related.",
+"D": "Not related."
+},
+"questionBankCategory": "GENERATED",
+"origin": "GENERATED",
+"generationSource": "Written by Claude, patterned on this concept's samplex questions",
+"bookTitle": "Katzung's Basic & Clinical Pharmacology",
+"bookEdition": "16e",
+"bookChapter": "Ch. 54 Cancer Chemotherapy"
+}
+],
+"Methotrexate: DHFR inhibition, toxicity and leucovorin rescue": [
+{
+"id": "GEN-PHARMA-NEO-004",
+"subject": "PHARMA",
+"topic": "Antineoplastic Agents",
+"lectureLabel": "Antineoplastic Agents",
+"questionType": "MCQ",
+"stem": "High-dose methotrexate is followed by leucovorin to:",
+"choices": {
+"A": "Rescue normal cells by bypassing DHFR",
+"B": "Increase methotrexate effect",
+"C": "Speed excretion",
+"D": "Prevent hemorrhagic cystitis"
+},
+"correctAnswer": "A",
+"correctAnswerText": "Rescue normal cells by bypassing DHFR",
+"rationale": "Urine alkalinization and hydration also speed methotrexate excretion.",
+"choiceRationales": {
+"A": "Correct. Leucovorin rescues normal cells.",
+"B": "It reduces toxicity.",
+"C": "Not its role.",
+"D": "That is mesna."
+},
+"questionBankCategory": "GENERATED",
+"origin": "GENERATED",
+"generationSource": "Written by Claude, patterned on this concept's samplex questions",
+"bookTitle": "Katzung's Basic & Clinical Pharmacology",
+"bookEdition": "16e",
+"bookChapter": "Ch. 54 Cancer Chemotherapy"
+}
+],
+"Purine and pyrimidine antimetabolites: 6-MP, 5-FU, cytarabine": [
+{
+"id": "GEN-PHARMA-NEO-005",
+"subject": "PHARMA",
+"topic": "Antineoplastic Agents",
+"lectureLabel": "Antineoplastic Agents",
+"questionType": "MCQ",
+"stem": "Why must 6-mercaptopurine doses be reduced with allopurinol?",
+"choices": {
+"A": "Xanthine oxidase normally inactivates 6-MP",
+"B": "Allopurinol activates 6-MP",
+"C": "They compete for absorption",
+"D": "Allopurinol causes hepatitis"
+},
+"correctAnswer": "A",
+"correctAnswerText": "Xanthine oxidase normally inactivates 6-MP",
+"rationale": "Blocking xanthine oxidase raises 6-MP levels and marrow toxicity.",
+"choiceRationales": {
+"A": "Correct. Its breakdown is blocked.",
+"B": "Not activation.",
+"C": "Not the issue.",
+"D": "Not the issue."
+},
+"questionBankCategory": "GENERATED",
+"origin": "GENERATED",
+"generationSource": "Written by Claude, patterned on this concept's samplex questions",
+"bookTitle": "Katzung's Basic & Clinical Pharmacology",
+"bookEdition": "16e",
+"bookChapter": "Ch. 54 Cancer Chemotherapy"
+}
+],
+"Anthracyclines: cardiotoxicity, dexrazoxane, radiation recall": [
+{
+"id": "GEN-PHARMA-NEO-006",
+"subject": "PHARMA",
+"topic": "Antineoplastic Agents",
+"lectureLabel": "Antineoplastic Agents",
+"questionType": "MCQ",
+"stem": "The dose-limiting chronic toxicity of doxorubicin is:",
+"choices": {
+"A": "Dilated cardiomyopathy",
+"B": "Pulmonary fibrosis",
+"C": "Hemorrhagic cystitis",
+"D": "Peripheral neuropathy"
+},
+"correctAnswer": "A",
+"correctAnswerText": "Dilated cardiomyopathy",
+"rationale": "Risk rises with cumulative dose; dexrazoxane reduces it.",
+"choiceRationales": {
+"A": "Correct. Cardiomyopathy is dose-limiting.",
+"B": "That is bleomycin.",
+"C": "That is cyclophosphamide.",
+"D": "That is vincristine."
+},
+"questionBankCategory": "GENERATED",
+"origin": "GENERATED",
+"generationSource": "Written by Claude, patterned on this concept's samplex questions",
+"bookTitle": "Katzung's Basic & Clinical Pharmacology",
+"bookEdition": "16e",
+"bookChapter": "Ch. 54 Cancer Chemotherapy"
+}
+],
+"Bleomycin and pulmonary toxicity": [
+{
+"id": "GEN-PHARMA-NEO-007",
+"subject": "PHARMA",
+"topic": "Antineoplastic Agents",
+"lectureLabel": "Antineoplastic Agents",
+"questionType": "MCQ",
+"stem": "Bleomycin is notable for:",
+"choices": {
+"A": "Pulmonary fibrosis with little marrow suppression",
+"B": "Severe marrow suppression",
+"C": "Cardiotoxicity",
+"D": "Hemorrhagic cystitis"
+},
+"correctAnswer": "A",
+"correctAnswerText": "Pulmonary fibrosis with little marrow suppression",
+"rationale": "It is marrow-sparing, which suits combinations.",
+"choiceRationales": {
+"A": "Correct. Lung toxicity is the main concern.",
+"B": "It spares the marrow.",
+"C": "Not typical.",
+"D": "Not typical."
+},
+"questionBankCategory": "GENERATED",
+"origin": "GENERATED",
+"generationSource": "Written by Claude, patterned on this concept's samplex questions",
+"bookTitle": "Katzung's Basic & Clinical Pharmacology",
+"bookEdition": "16e",
+"bookChapter": "Ch. 54 Cancer Chemotherapy"
+}
+],
+"Vinca alkaloids and taxanes: neurotoxicity and hypersensitivity": [
+{
+"id": "GEN-PHARMA-NEO-008",
+"subject": "PHARMA",
+"topic": "Antineoplastic Agents",
+"lectureLabel": "Antineoplastic Agents",
+"questionType": "MCQ",
+"stem": "The dose-limiting toxicity of vincristine is:",
+"choices": {
+"A": "Peripheral neuropathy",
+"B": "Marrow suppression",
+"C": "Cardiotoxicity",
+"D": "Nephrotoxicity"
+},
+"correctAnswer": "A",
+"correctAnswerText": "Peripheral neuropathy",
+"rationale": "Vinblastine is more myelosuppressive; vincristine is more neurotoxic.",
+"choiceRationales": {
+"A": "Correct. Neuropathy limits vincristine.",
+"B": "That is vinblastine.",
+"C": "Not typical.",
+"D": "Not typical."
+},
+"questionBankCategory": "GENERATED",
+"origin": "GENERATED",
+"generationSource": "Written by Claude, patterned on this concept's samplex questions",
+"bookTitle": "Katzung's Basic & Clinical Pharmacology",
+"bookEdition": "16e",
+"bookChapter": "Ch. 54 Cancer Chemotherapy"
+}
+],
+"Platinum agents: nephrotoxicity, ototoxicity, emesis": [
+{
+"id": "GEN-PHARMA-NEO-009",
+"subject": "PHARMA",
+"topic": "Antineoplastic Agents",
+"lectureLabel": "Antineoplastic Agents",
+"questionType": "MCQ",
+"stem": "Cisplatin nephrotoxicity is reduced by:",
+"choices": {
+"A": "Vigorous hydration with saline and amifostine",
+"B": "Leucovorin",
+"C": "Mesna",
+"D": "Dexrazoxane"
+},
+"correctAnswer": "A",
+"correctAnswerText": "Vigorous hydration with saline and amifostine",
+"rationale": "Chloride diuresis and amifostine protect the kidney.",
+"choiceRationales": {
+"A": "Correct. Hydration protects the kidney.",
+"B": "Leucovorin is for methotrexate.",
+"C": "Mesna is for acrolein.",
+"D": "Dexrazoxane is for anthracyclines."
+},
+"questionBankCategory": "GENERATED",
+"origin": "GENERATED",
+"generationSource": "Written by Claude, patterned on this concept's samplex questions",
+"bookTitle": "Katzung's Basic & Clinical Pharmacology",
+"bookEdition": "16e",
+"bookChapter": "Ch. 54 Cancer Chemotherapy"
+}
+],
+"Topoisomerase inhibitors and therapy-related leukemia": [
+{
+"id": "GEN-PHARMA-NEO-010",
+"subject": "PHARMA",
+"topic": "Antineoplastic Agents",
+"lectureLabel": "Antineoplastic Agents",
+"questionType": "MCQ",
+"stem": "Etoposide works by inhibiting:",
+"choices": {
+"A": "Topoisomerase II",
+"B": "Topoisomerase I",
+"C": "DHFR",
+"D": "Tubulin"
+},
+"correctAnswer": "A",
+"correctAnswerText": "Topoisomerase II",
+"rationale": "It can cause secondary leukemia; irinotecan and topotecan inhibit topoisomerase I.",
+"choiceRationales": {
+"A": "Correct. Etoposide inhibits topo II.",
+"B": "Irinotecan inhibits topo I.",
+"C": "Methotrexate inhibits DHFR.",
+"D": "Vinca alkaloids act on tubulin."
+},
+"questionBankCategory": "GENERATED",
+"origin": "GENERATED",
+"generationSource": "Written by Claude, patterned on this concept's samplex questions",
+"bookTitle": "Katzung's Basic & Clinical Pharmacology",
+"bookEdition": "16e",
+"bookChapter": "Ch. 54 Cancer Chemotherapy"
+}
+],
+"Hormonal therapy: tamoxifen, aromatase inhibitors, antiandrogens": [
+{
+"id": "GEN-PHARMA-NEO-011",
+"subject": "PHARMA",
+"topic": "Antineoplastic Agents",
+"lectureLabel": "Antineoplastic Agents",
+"questionType": "MCQ",
+"stem": "Tamoxifen increases the risk of:",
+"choices": {
+"A": "Endometrial cancer and thromboembolism",
+"B": "Osteoporosis in postmenopausal women",
+"C": "Hypercalcemia only",
+"D": "Gynecomastia in women"
+},
+"correctAnswer": "A",
+"correctAnswerText": "Endometrial cancer and thromboembolism",
+"rationale": "It acts as an estrogen agonist in the uterus and on clotting.",
+"choiceRationales": {
+"A": "Correct. These are known risks.",
+"B": "It protects bone in postmenopausal women.",
+"C": "Not the main risk.",
+"D": "Not applicable."
+},
+"questionBankCategory": "GENERATED",
+"origin": "GENERATED",
+"generationSource": "Written by Claude, patterned on this concept's samplex questions",
+"bookTitle": "Katzung's Basic & Clinical Pharmacology",
+"bookEdition": "16e",
+"bookChapter": "Ch. 54 Cancer Chemotherapy"
+}
+],
+"Targeted therapy, monoclonal antibodies and immunotherapy": [
+{
+"id": "GEN-PHARMA-NEO-012",
+"subject": "PHARMA",
+"topic": "Antineoplastic Agents",
+"lectureLabel": "Antineoplastic Agents",
+"questionType": "MCQ",
+"stem": "Trastuzumab carries a risk of:",
+"choices": {
+"A": "Cardiotoxicity",
+"B": "Pulmonary fibrosis",
+"C": "Hemorrhagic cystitis",
+"D": "Neuropathy"
+},
+"correctAnswer": "A",
+"correctAnswerText": "Cardiotoxicity",
+"rationale": "HER2 blockade can lower ejection fraction, especially with anthracyclines.",
+"choiceRationales": {
+"A": "Correct. Cardiac function is monitored.",
+"B": "Not typical.",
+"C": "Not typical.",
+"D": "Not typical."
+},
+"questionBankCategory": "GENERATED",
+"origin": "GENERATED",
+"generationSource": "Written by Claude, patterned on this concept's samplex questions",
+"bookTitle": "Katzung's Basic & Clinical Pharmacology",
+"bookEdition": "16e",
+"bookChapter": "Ch. 54 Cancer Chemotherapy"
+}
+],
+"Drug choice for leukemias and lymphomas": [
+{
+"id": "GEN-PHARMA-NEO-013",
+"subject": "PHARMA",
+"topic": "Antineoplastic Agents",
+"lectureLabel": "Antineoplastic Agents",
+"questionType": "MCQ",
+"stem": "Imatinib treats chronic myeloid leukemia by inhibiting:",
+"choices": {
+"A": "BCR-ABL tyrosine kinase",
+"B": "HER2",
+"C": "CD20",
+"D": "EGFR"
+},
+"correctAnswer": "A",
+"correctAnswerText": "BCR-ABL tyrosine kinase",
+"rationale": "It targets the Philadelphia chromosome product.",
+"choiceRationales": {
+"A": "Correct. It inhibits BCR-ABL.",
+"B": "Trastuzumab targets HER2.",
+"C": "Rituximab targets CD20.",
+"D": "Erlotinib targets EGFR."
+},
+"questionBankCategory": "GENERATED",
+"origin": "GENERATED",
+"generationSource": "Written by Claude, patterned on this concept's samplex questions",
+"bookTitle": "Katzung's Basic & Clinical Pharmacology",
+"bookEdition": "16e",
+"bookChapter": "Ch. 54 Cancer Chemotherapy"
+}
+],
+"Other agents: L-asparaginase, hydroxyurea, mitomycin, procarbazine": [
+{
+"id": "GEN-PHARMA-NEO-014",
+"subject": "PHARMA",
+"topic": "Antineoplastic Agents",
+"lectureLabel": "Antineoplastic Agents",
+"questionType": "MCQ",
+"stem": "Hydroxyurea inhibits:",
+"choices": {
+"A": "Ribonucleotide reductase",
+"B": "Thymidylate synthase",
+"C": "Topoisomerase II",
+"D": "Asparagine synthesis"
+},
+"correctAnswer": "A",
+"correctAnswerText": "Ribonucleotide reductase",
+"rationale": "It is used in CML and sickle cell disease, where it raises fetal hemoglobin.",
+"choiceRationales": {
+"A": "Correct. It inhibits ribonucleotide reductase.",
+"B": "5-FU inhibits thymidylate synthase.",
+"C": "Etoposide inhibits topo II.",
+"D": "Asparaginase depletes asparagine."
+},
+"questionBankCategory": "GENERATED",
+"origin": "GENERATED",
+"generationSource": "Written by Claude, patterned on this concept's samplex questions",
+"bookTitle": "Katzung's Basic & Clinical Pharmacology",
+"bookEdition": "16e",
+"bookChapter": "Ch. 54 Cancer Chemotherapy"
+}
+],
+"Dose-limiting toxicities across anticancer drugs": [
+{
+"id": "GEN-PHARMA-NEO-015",
+"subject": "PHARMA",
+"topic": "Antineoplastic Agents",
+"lectureLabel": "Antineoplastic Agents",
+"questionType": "MCQ",
+"stem": "Which drug is matched with its dose-limiting toxicity correctly?",
+"choices": {
+"A": "Cisplatin — nephrotoxicity",
+"B": "Bleomycin — marrow suppression",
+"C": "Vincristine — cardiomyopathy",
+"D": "Doxorubicin — pulmonary fibrosis"
+},
+"correctAnswer": "A",
+"correctAnswerText": "Cisplatin — nephrotoxicity",
+"rationale": "Each drug has a characteristic limiting toxicity.",
+"choiceRationales": {
+"A": "Correct. This pairing is right.",
+"B": "Bleomycin limits through lung toxicity.",
+"C": "Vincristine limits through neuropathy.",
+"D": "Doxorubicin limits through cardiotoxicity."
+},
+"questionBankCategory": "GENERATED",
+"origin": "GENERATED",
+"generationSource": "Written by Claude, patterned on this concept's samplex questions",
+"bookTitle": "Katzung's Basic & Clinical Pharmacology",
+"bookEdition": "16e",
+"bookChapter": "Ch. 54 Cancer Chemotherapy"
+}
+]
 }
 }
 }
