@@ -17,6 +17,7 @@
   function txt(el) { return (el && el.textContent || '').replace(/\s+/g, ' ').trim(); }
   function hash(s) { var x = 5381; for (var i = 0; i < s.length; i++) x = ((x << 5) + x + s.charCodeAt(i)) | 0; return (x >>> 0).toString(36); }
   var HL = !!(window.CSS && CSS.highlights && window.Highlight);
+  var tocWide = window.matchMedia('(min-width:980px)'), nextTocId = 0;
 
   /* ---------- styles ---------- */
   var css = [
@@ -293,16 +294,34 @@
       secs.forEach(function (s) { if (isDet(s)) s.open = open; });
       all.querySelector('.lb').textContent = open ? 'Close all' : 'Open all';
     };
+    var secsButton = bar.querySelector('.nrSecs');
+    toc.id = 'nr-toc-' + (++nextTocId);
+    secsButton.setAttribute('aria-label', 'Sections');
+    secsButton.setAttribute('aria-controls', toc.id);
+    function reflectSections() {
+      var expanded = tocWide.matches ? lay.classList.contains('toc') : toc.classList.contains('drop');
+      secsButton.setAttribute('aria-expanded', String(expanded));
+      secsButton.classList.toggle('on', expanded);
+    }
+    function resetSectionPlacement() {
+      toc.classList.remove('drop');
+      if (toc.parentNode !== lay) lay.insertBefore(toc, main);
+      reflectSections();
+    }
     function toggleDrop(on) {
-      var wide = window.matchMedia('(min-width:980px)').matches;
-      if (wide) { lay.classList.toggle('toc'); put('toc', lay.classList.contains('toc')); return; }
-      if (on === undefined) on = !toc.classList.contains('drop');
-      toc.classList.toggle('drop', on);
-      if (on) { bar.after(toc); } else { lay.insertBefore(toc, main); }
-      bar.querySelector('.nrSecs').classList.toggle('on', on);
+      if (tocWide.matches) {
+        lay.classList.toggle('toc');
+        put('toc', lay.classList.contains('toc'));
+      } else {
+        if (on === undefined) on = !toc.classList.contains('drop');
+        toc.classList.toggle('drop', on);
+        if (on) bar.after(toc); else lay.insertBefore(toc, main);
+      }
+      reflectSections();
     }
     if (get('toc', true) === false) lay.classList.remove('toc');
-    bar.querySelector('.nrSecs').onclick = function () { toggleDrop(); };
+    resetSectionPlacement();
+    secsButton.onclick = function () { toggleDrop(); };
     bar.querySelector('.nrSm').onclick = function () { size = Math.max(12.5, size - 1); put('size', size); applySize(); };
     bar.querySelector('.nrLg').onclick = function () { size = Math.min(20.5, size + 1); put('size', size); applySize(); };
     bar.querySelector('.nrPr').onclick = function () {
@@ -388,11 +407,16 @@
     if (window.matchMedia('(hover:hover) and (pointer:fine)').matches) bar.appendChild(hint);
     if (window.ResizeObserver) new ResizeObserver(topOff).observe(bar);
 
-    readers.push({ scope: scope, secs: secs, inp: inp, go: go, setRead: setRead, isRead: isRead });
+    readers.push({ scope: scope, secs: secs, inp: inp, go: go, setRead: setRead, isRead: isRead, resetSectionPlacement: resetSectionPlacement });
   }
 
   /* ---------- keyboard: acts on the reader currently on screen ---------- */
   var readers = [];
+  function placeSectionsOnResize() {
+    readers.forEach(function (r) { if (r.scope.isConnected) r.resetSectionPlacement(); });
+  }
+  if (tocWide.addEventListener) tocWide.addEventListener('change', placeSectionsOnResize);
+  else if (tocWide.addListener) tocWide.addListener(placeSectionsOnResize);
   function active() {
     for (var i = 0; i < readers.length; i++) {
       var r = readers[i]; if (!r.scope.isConnected) continue;
