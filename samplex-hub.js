@@ -2155,16 +2155,19 @@ function comparisonBoxes(parts, neutralFace) {
     }
     html += '</div>';
     if (x) {
-      var showFeedbackBox = x.ok || q.open;
-      if (showFeedbackBox) {
+      var selfGraded = idOpen && x.selfGrade === true;
+      var showFeedbackBox = !selfGraded && (x.ok || q.open);
+      if (selfGraded) {
+        html += '<span class="sxSrOnly">Self-graded ' + (x.ok ? 'correct' : 'wrong') + '.</span>';
+      } else if (showFeedbackBox) {
         html += '<div class="sxFb ' + (x.ok ? 's-ok' : 's-bad') + '"><div class="sxVd">' + (x.ok ? '✔ Correct' : '✘ Not quite.') + '</div>';
       } else {
         html += '<span class="sxSrOnly">Incorrect. You picked ' + esc(x.p) + '. Correct answer: ' + esc(q.key) + '. ' +
           esc(plain(r.choices[q.key] || r.correctAnswerText || '')) + '</span>';
       }
       if (q.open) {
-        if (idOpen && x.selfGrade===true) {
-          html += '<div class="sxAns">Answer: '+esc(idKey)+'</div><p class="sxNote">Self-graded</p>';
+        if (selfGraded) {
+          html += '<div class="sxXp"><div class="sxAns">Answer: '+esc(idKey)+'</div><p class="sxNote">Self-graded</p></div>';
           var idFigures=(r.rationaleImages||[]).filter(Boolean);
           if(plain(r.rationale)||idFigures.length) html+='<div class="sxXp rBlocks">'+rationaleRich(r.rationale||'')+idFigures.map(function(f){return img(f,'Rationale figure');}).join('')+'</div>';
         } else {
