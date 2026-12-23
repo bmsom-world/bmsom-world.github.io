@@ -13544,6 +13544,35 @@
 "bookTitle": "Katzung's Basic & Clinical Pharmacology",
 "bookEdition": "16e",
 "bookChapter": "Ch. 20 Drugs Used in Asthma"
+},
+{
+"id": "GEN-PHARMA-RES-D017",
+"subject": "PHARMA",
+"topic": "Respiratory Drugs",
+"lectureLabel": "Respiratory Drugs",
+"questionType": "MCQ",
+"stem": "If a beta blocker is needed in an asthmatic, the safest choice is:",
+"choices": {
+"A": "Nadolol",
+"B": "Bisoprolol",
+"C": "Propranolol",
+"D": "Timolol"
+},
+"correctAnswer": "B",
+"correctAnswerText": "Bisoprolol",
+"rationale": "Beta-1 selective blockers carry less bronchospasm risk, though selectivity falls at high doses. Nonselective blockers, even eye drops like timolol, can trigger attacks.",
+"choiceRationales": {
+"A": "Nadolol is nonselective.",
+"B": "Correct. **<u>Bisoprolol</u>** is cardioselective, so it carries less bronchospasm risk.",
+"C": "Propranolol is nonselective.",
+"D": "Timolol is nonselective, even topically."
+},
+"questionBankCategory": "GENERATED",
+"origin": "GENERATED",
+"generationSource": "Written by Claude, patterned on this concept's samplex questions",
+"bookTitle": "Katzung's Basic & Clinical Pharmacology",
+"bookEdition": "16e",
+"bookChapter": "Ch. 20 Drugs Used in Asthma"
 }
 ],
 "Theophylline mechanism: PDE inhibition, adenosine block, HDAC": [
@@ -13635,6 +13664,35 @@
 "bookTitle": "Katzung's Basic & Clinical Pharmacology",
 "bookEdition": "16e",
 "bookChapter": "Ch. 20 Drugs Used in Asthma"
+},
+{
+"id": "GEN-PHARMA-RES-D001",
+"subject": "PHARMA",
+"topic": "Respiratory Drugs",
+"lectureLabel": "Respiratory Drugs",
+"questionType": "MCQ",
+"stem": "Which drug RAISES theophylline levels and can cause toxicity?",
+"choices": {
+"A": "Cigarette smoking",
+"B": "Ciprofloxacin",
+"C": "Phenytoin",
+"D": "Rifampicin"
+},
+"correctAnswer": "B",
+"correctAnswerText": "Ciprofloxacin",
+"rationale": "Ciprofloxacin, erythromycin and cimetidine inhibit CYP1A2 and raise theophylline levels. Smoking, rifampicin and phenytoin induce its metabolism and lower levels.",
+"choiceRationales": {
+"A": "Smoking induces CYP1A2 and lowers levels.",
+"B": "Correct. **<u>Ciprofloxacin</u>** inhibits CYP1A2.",
+"C": "Phenytoin induces metabolism.",
+"D": "Rifampicin induces metabolism and lowers levels."
+},
+"questionBankCategory": "GENERATED",
+"origin": "GENERATED",
+"generationSource": "Written by Claude, patterned on this concept's samplex questions",
+"bookTitle": "Katzung's Basic & Clinical Pharmacology",
+"bookEdition": "16e",
+"bookChapter": "Ch. 20 Drugs Used in Asthma"
 }
 ],
 "Theophylline toxicity, narrow therapeutic index and dosing": [
@@ -13688,6 +13746,35 @@
 "B": "It has many side effects.",
 "C": "Vd is not the reason for monitoring.",
 "D": "Correct. Its therapeutic index is narrow."
+},
+"questionBankCategory": "GENERATED",
+"origin": "GENERATED",
+"generationSource": "Written by Claude, patterned on this concept's samplex questions",
+"bookTitle": "Katzung's Basic & Clinical Pharmacology",
+"bookEdition": "16e",
+"bookChapter": "Ch. 20 Drugs Used in Asthma"
+},
+{
+"id": "GEN-PHARMA-RES-D002",
+"subject": "PHARMA",
+"topic": "Respiratory Drugs",
+"lectureLabel": "Respiratory Drugs",
+"questionType": "MCQ",
+"stem": "Severe theophylline toxicity is most dangerous because of:",
+"choices": {
+"A": "Seizures and arrhythmias",
+"B": "Bradycardia",
+"C": "Hypoglycemia only",
+"D": "Bronchospasm"
+},
+"correctAnswer": "A",
+"correctAnswerText": "Seizures and arrhythmias",
+"rationale": "Theophylline has a narrow therapeutic index; high levels cause vomiting, tachyarrhythmias and seizures, which can be fatal.",
+"choiceRationales": {
+"A": "Correct. **<u>Seizures and arrhythmias</u>** are life-threatening.",
+"B": "It causes tachycardia, not bradycardia.",
+"C": "Hypoglycemia is not the main danger.",
+"D": "Theophylline is a bronchodilator."
 },
 "questionBankCategory": "GENERATED",
 "origin": "GENERATED",
@@ -13784,6 +13871,35 @@
 "bookTitle": "Katzung's Basic & Clinical Pharmacology",
 "bookEdition": "16e",
 "bookChapter": "Ch. 20 Drugs Used in Asthma"
+},
+{
+"id": "GEN-PHARMA-RES-D003",
+"subject": "PHARMA",
+"topic": "Respiratory Drugs",
+"lectureLabel": "Respiratory Drugs",
+"questionType": "MCQ",
+"stem": "Salmeterol is not used to relieve an acute attack because it:",
+"choices": {
+"A": "Acts only for minutes",
+"B": "Is a beta-2 antagonist",
+"C": "Has a slow onset",
+"D": "Is an anticholinergic"
+},
+"correctAnswer": "C",
+"correctAnswerText": "Has a slow onset",
+"rationale": "Salmeterol is a lipophilic LABA with slow onset (about 20 minutes) and 12-hour action; formoterol is a LABA with fast onset that can be used as a reliever with ICS.",
+"choiceRationales": {
+"A": "It acts for about 12 hours.",
+"B": "It is a beta-2 agonist.",
+"C": "Correct. Salmeterol has a **<u>slow onset</u>**.",
+"D": "It is not an anticholinergic."
+},
+"questionBankCategory": "GENERATED",
+"origin": "GENERATED",
+"generationSource": "Written by Claude, patterned on this concept's samplex questions",
+"bookTitle": "Katzung's Basic & Clinical Pharmacology",
+"bookEdition": "16e",
+"bookChapter": "Ch. 20 Drugs Used in Asthma"
 }
 ],
 "ICS-formoterol and fixed-dose combinations: reliever vs controller": [
@@ -13808,6 +13924,35 @@
 "B": "Epinephrine is required in anaphylaxis.",
 "C": "It is used mainly in asthma.",
 "D": "Correct. It can be used as maintenance and reliever."
+},
+"questionBankCategory": "GENERATED",
+"origin": "GENERATED",
+"generationSource": "Written by Claude, patterned on this concept's samplex questions",
+"bookTitle": "Katzung's Basic & Clinical Pharmacology",
+"bookEdition": "16e",
+"bookChapter": "Ch. 20 Drugs Used in Asthma"
+},
+{
+"id": "GEN-PHARMA-RES-D004",
+"subject": "PHARMA",
+"topic": "Respiratory Drugs",
+"lectureLabel": "Respiratory Drugs",
+"questionType": "MCQ",
+"stem": "ICS-formoterol can be used as BOTH reliever and controller because formoterol has:",
+"choices": {
+"A": "Slow onset and short action",
+"B": "Rapid onset and long action",
+"C": "Anticholinergic action",
+"D": "No beta-2 activity"
+},
+"correctAnswer": "B",
+"correctAnswerText": "Rapid onset and long action",
+"rationale": "Formoterol acts within minutes and lasts 12 hours, so budesonide-formoterol can be taken daily and as needed (maintenance and reliever therapy).",
+"choiceRationales": {
+"A": "Salmeterol has slow onset.",
+"B": "Correct. Formoterol has **<u>rapid onset and long action</u>**.",
+"C": "Formoterol is not anticholinergic.",
+"D": "Formoterol is a beta-2 agonist."
 },
 "questionBankCategory": "GENERATED",
 "origin": "GENERATED",
@@ -13868,6 +14013,35 @@
 "B": "Potassium falls, not rises, with high-dose salbutamol.",
 "C": "Glucose rises, not falls, with high-dose salbutamol.",
 "D": "Sodium is not typically changed by salbutamol."
+},
+"questionBankCategory": "GENERATED",
+"origin": "GENERATED",
+"generationSource": "Written by Claude, patterned on this concept's samplex questions",
+"bookTitle": "Katzung's Basic & Clinical Pharmacology",
+"bookEdition": "16e",
+"bookChapter": "Ch. 20 Drugs Used in Asthma"
+},
+{
+"id": "GEN-PHARMA-RES-D005",
+"subject": "PHARMA",
+"topic": "Respiratory Drugs",
+"lectureLabel": "Respiratory Drugs",
+"questionType": "MCQ",
+"stem": "A common adverse effect of inhaled salbutamol is:",
+"choices": {
+"A": "Fine tremor",
+"B": "Bradycardia",
+"C": "Oral thrush",
+"D": "Hyperkalemia"
+},
+"correctAnswer": "A",
+"correctAnswerText": "Fine tremor",
+"rationale": "Beta-2 stimulation of skeletal muscle causes tremor; tachycardia, hypokalemia and hyperglycemia can also occur.",
+"choiceRationales": {
+"A": "Correct. **<u>Tremor</u>** is common.",
+"B": "Salbutamol causes tachycardia.",
+"C": "Thrush is an inhaled steroid effect.",
+"D": "It causes hypokalemia."
 },
 "questionBankCategory": "GENERATED",
 "origin": "GENERATED",
@@ -13937,6 +14111,35 @@
 "bookTitle": "Katzung's Basic & Clinical Pharmacology",
 "bookEdition": "16e",
 "bookChapter": "Ch. 20 Drugs Used in Asthma"
+},
+{
+"id": "GEN-PHARMA-RES-D006",
+"subject": "PHARMA",
+"topic": "Respiratory Drugs",
+"lectureLabel": "Respiratory Drugs",
+"questionType": "MCQ",
+"stem": "Frequent SABA use reduces response over time; this is reversed by adding:",
+"choices": {
+"A": "More SABA",
+"B": "An antihistamine",
+"C": "A beta blocker",
+"D": "An inhaled corticosteroid"
+},
+"correctAnswer": "D",
+"correctAnswerText": "An inhaled corticosteroid",
+"rationale": "Corticosteroids increase beta-2 receptor expression and reduce inflammation, restoring responsiveness; heavy SABA reliance signals poor control.",
+"choiceRationales": {
+"A": "More SABA worsens tolerance.",
+"B": "Antihistamines do not restore beta response.",
+"C": "Beta blockers worsen asthma.",
+"D": "Correct. **<u>Corticosteroids</u>** restore beta-2 response."
+},
+"questionBankCategory": "GENERATED",
+"origin": "GENERATED",
+"generationSource": "Written by Claude, patterned on this concept's samplex questions",
+"bookTitle": "Katzung's Basic & Clinical Pharmacology",
+"bookEdition": "16e",
+"bookChapter": "Ch. 20 Drugs Used in Asthma"
 }
 ],
 "ICS local adverse effects and why ICS is safe": [
@@ -13990,6 +14193,35 @@
 "B": "Some inhaled steroid is absorbed, so high doses can have systemic effects.",
 "C": "Correct. A small dose goes straight to the lungs, and swallowed drug is largely inactivated by first-pass metabolism.",
 "D": "They do act on glucocorticoid receptors in the airway."
+},
+"questionBankCategory": "GENERATED",
+"origin": "GENERATED",
+"generationSource": "Written by Claude, patterned on this concept's samplex questions",
+"bookTitle": "Katzung's Basic & Clinical Pharmacology",
+"bookEdition": "16e",
+"bookChapter": "Ch. 20 Drugs Used in Asthma"
+},
+{
+"id": "GEN-PHARMA-RES-D007",
+"subject": "PHARMA",
+"topic": "Respiratory Drugs",
+"lectureLabel": "Respiratory Drugs",
+"questionType": "MCQ",
+"stem": "Rinsing the mouth after an inhaled steroid prevents:",
+"choices": {
+"A": "Tremor",
+"B": "Oral candidiasis",
+"C": "Hypokalemia",
+"D": "Tachycardia"
+},
+"correctAnswer": "B",
+"correctAnswerText": "Oral candidiasis",
+"rationale": "Steroid deposited in the mouth and throat suppresses local immunity, causing thrush and hoarseness; a spacer and rinsing reduce this.",
+"choiceRationales": {
+"A": "Tremor is a beta-agonist effect.",
+"B": "Correct. Rinsing prevents **<u>oral candidiasis</u>**.",
+"C": "Hypokalemia is a beta-agonist effect.",
+"D": "Tachycardia is a beta-agonist effect."
 },
 "questionBankCategory": "GENERATED",
 "origin": "GENERATED",
@@ -14059,6 +14291,35 @@
 "bookTitle": "Katzung's Basic & Clinical Pharmacology",
 "bookEdition": "16e",
 "bookChapter": "Ch. 20 Drugs Used in Asthma"
+},
+{
+"id": "GEN-PHARMA-RES-D018",
+"subject": "PHARMA",
+"topic": "Respiratory Drugs",
+"lectureLabel": "Respiratory Drugs",
+"questionType": "MCQ",
+"stem": "In an acute asthma exacerbation, systemic steroids are given mainly to:",
+"choices": {
+"A": "Treat infection",
+"B": "Lower potassium",
+"C": "Give immediate bronchodilation",
+"D": "Reduce airway inflammation"
+},
+"correctAnswer": "D",
+"correctAnswerText": "Reduce airway inflammation",
+"rationale": "Oral or IV steroids reduce inflammation and speed recovery; their effect starts after several hours, so bronchodilators are given at the same time.",
+"choiceRationales": {
+"A": "They do not treat infection.",
+"B": "They do not treat potassium levels.",
+"C": "Their effect takes hours.",
+"D": "Correct. They reduce **<u>airway inflammation</u>**."
+},
+"questionBankCategory": "GENERATED",
+"origin": "GENERATED",
+"generationSource": "Written by Claude, patterned on this concept's samplex questions",
+"bookTitle": "Katzung's Basic & Clinical Pharmacology",
+"bookEdition": "16e",
+"bookChapter": "Ch. 20 Drugs Used in Asthma"
 }
 ],
 "Anti-IgE therapy: omalizumab": [
@@ -14083,6 +14344,35 @@
 "B": "Omalizumab is an antibody, not a beta agonist.",
 "C": "Blocking IL-5 is how mepolizumab and reslizumab work.",
 "D": "Blocking leukotriene receptors is how montelukast works."
+},
+"questionBankCategory": "GENERATED",
+"origin": "GENERATED",
+"generationSource": "Written by Claude, patterned on this concept's samplex questions",
+"bookTitle": "Katzung's Basic & Clinical Pharmacology",
+"bookEdition": "16e",
+"bookChapter": "Ch. 20 Drugs Used in Asthma"
+},
+{
+"id": "GEN-PHARMA-RES-D008",
+"subject": "PHARMA",
+"topic": "Respiratory Drugs",
+"lectureLabel": "Respiratory Drugs",
+"questionType": "MCQ",
+"stem": "Omalizumab treats severe allergic asthma by:",
+"choices": {
+"A": "Stabilizing mast cells directly",
+"B": "Blocking leukotrienes",
+"C": "Blocking IL-5",
+"D": "Binding free IgE"
+},
+"correctAnswer": "D",
+"correctAnswerText": "Binding free IgE",
+"rationale": "Omalizumab binds circulating IgE, preventing it from attaching to mast cells and basophils; it is dosed by IgE level and body weight.",
+"choiceRationales": {
+"A": "Cromolyn stabilizes mast cells.",
+"B": "Montelukast blocks leukotriene receptors.",
+"C": "Mepolizumab blocks IL-5.",
+"D": "Correct. Omalizumab binds **<u>free IgE</u>**."
 },
 "questionBankCategory": "GENERATED",
 "origin": "GENERATED",
@@ -14150,6 +14440,35 @@
 "bookTitle": "Katzung's Basic & Clinical Pharmacology",
 "bookEdition": "16e",
 "bookChapter": "Ch. 20 Drugs Used in Asthma"
+},
+{
+"id": "GEN-PHARMA-RES-D009",
+"subject": "PHARMA",
+"topic": "Respiratory Drugs",
+"lectureLabel": "Respiratory Drugs",
+"questionType": "MCQ",
+"stem": "Mepolizumab is best suited for severe asthma with high:",
+"choices": {
+"A": "Serum IgE only",
+"B": "Neutrophils",
+"C": "Blood glucose",
+"D": "Blood eosinophils"
+},
+"correctAnswer": "D",
+"correctAnswerText": "Blood eosinophils",
+"rationale": "Anti-IL-5 drugs (mepolizumab, reslizumab) and the IL-5 receptor antibody benralizumab reduce eosinophils and exacerbations in eosinophilic asthma.",
+"choiceRationales": {
+"A": "High IgE points to omalizumab.",
+"B": "Neutrophilic asthma responds poorly.",
+"C": "Glucose is unrelated.",
+"D": "Correct. Anti-IL-5 therapy targets **<u>eosinophilic</u>** asthma."
+},
+"questionBankCategory": "GENERATED",
+"origin": "GENERATED",
+"generationSource": "Written by Claude, patterned on this concept's samplex questions",
+"bookTitle": "Katzung's Basic & Clinical Pharmacology",
+"bookEdition": "16e",
+"bookChapter": "Ch. 20 Drugs Used in Asthma"
 }
 ],
 "Leukotriene modifiers and aspirin-exacerbated asthma": [
@@ -14210,6 +14529,35 @@
 "bookTitle": "Katzung's Basic & Clinical Pharmacology",
 "bookEdition": "16e",
 "bookChapter": "Ch. 20 Drugs Used in Asthma"
+},
+{
+"id": "GEN-PHARMA-RES-D010",
+"subject": "PHARMA",
+"topic": "Respiratory Drugs",
+"lectureLabel": "Respiratory Drugs",
+"questionType": "MCQ",
+"stem": "Zileuton requires liver function monitoring because it:",
+"choices": {
+"A": "Causes hypokalemia",
+"B": "Can raise liver enzymes",
+"C": "Causes kidney failure",
+"D": "Causes agranulocytosis"
+},
+"correctAnswer": "B",
+"correctAnswerText": "Can raise liver enzymes",
+"rationale": "Zileuton inhibits 5-lipoxygenase and can be hepatotoxic; it also inhibits theophylline metabolism.",
+"choiceRationales": {
+"A": "Hypokalemia is a beta-agonist effect.",
+"B": "Correct. Zileuton can cause **<u>hepatotoxicity</u>**.",
+"C": "Kidney failure is not typical.",
+"D": "Agranulocytosis is not typical."
+},
+"questionBankCategory": "GENERATED",
+"origin": "GENERATED",
+"generationSource": "Written by Claude, patterned on this concept's samplex questions",
+"bookTitle": "Katzung's Basic & Clinical Pharmacology",
+"bookEdition": "16e",
+"bookChapter": "Ch. 20 Drugs Used in Asthma"
 }
 ],
 "Mast-cell stabilizer: cromolyn": [
@@ -14234,6 +14582,35 @@
 "B": "Correct. Cromolyn stabilizes mast cells and works only as prevention before exposure.",
 "C": "Cromolyn does not relieve an acute attack.",
 "D": "Cromolyn is poorly absorbed when swallowed."
+},
+"questionBankCategory": "GENERATED",
+"origin": "GENERATED",
+"generationSource": "Written by Claude, patterned on this concept's samplex questions",
+"bookTitle": "Katzung's Basic & Clinical Pharmacology",
+"bookEdition": "16e",
+"bookChapter": "Ch. 20 Drugs Used in Asthma"
+},
+{
+"id": "GEN-PHARMA-RES-D011",
+"subject": "PHARMA",
+"topic": "Respiratory Drugs",
+"lectureLabel": "Respiratory Drugs",
+"questionType": "MCQ",
+"stem": "Cromolyn must be used before allergen exposure because it:",
+"choices": {
+"A": "Prevents mast cell degranulation",
+"B": "Is a beta-2 agonist",
+"C": "Relaxes bronchial muscle directly",
+"D": "Blocks released histamine"
+},
+"correctAnswer": "A",
+"correctAnswerText": "Prevents mast cell degranulation",
+"rationale": "Cromolyn stabilizes mast cells and has no bronchodilator effect, so it only prevents, not relieves, attacks.",
+"choiceRationales": {
+"A": "Correct. It **<u>prevents degranulation</u>**.",
+"B": "It is not a beta agonist.",
+"C": "It is not a bronchodilator.",
+"D": "It does not block histamine receptors."
 },
 "questionBankCategory": "GENERATED",
 "origin": "GENERATED",
@@ -14294,6 +14671,35 @@
 "B": "Antimuscarinics do not change potassium.",
 "C": "Correct. In COPD, vagal cholinergic tone is the main reversible part of airway narrowing.",
 "D": "Antimuscarinics act on muscarinic, not beta, receptors."
+},
+"questionBankCategory": "GENERATED",
+"origin": "GENERATED",
+"generationSource": "Written by Claude, patterned on this concept's samplex questions",
+"bookTitle": "Katzung's Basic & Clinical Pharmacology",
+"bookEdition": "16e",
+"bookChapter": "Ch. 20 Drugs Used in Asthma"
+},
+{
+"id": "GEN-PHARMA-RES-D012",
+"subject": "PHARMA",
+"topic": "Respiratory Drugs",
+"lectureLabel": "Respiratory Drugs",
+"questionType": "MCQ",
+"stem": "Tiotropium is preferred over ipratropium for COPD maintenance because it:",
+"choices": {
+"A": "Acts for 24 hours",
+"B": "Acts faster",
+"C": "Is a beta-2 agonist",
+"D": "Enters the brain"
+},
+"correctAnswer": "A",
+"correctAnswerText": "Acts for 24 hours",
+"rationale": "Tiotropium is a long-acting muscarinic antagonist (LAMA) given once daily; ipratropium is short-acting and dosed several times daily.",
+"choiceRationales": {
+"A": "Correct. Tiotropium is **<u>long-acting</u>**.",
+"B": "Its onset is not faster.",
+"C": "It is an antimuscarinic.",
+"D": "Quaternary antimuscarinics do not enter the brain."
 },
 "questionBankCategory": "GENERATED",
 "origin": "GENERATED",
@@ -14394,6 +14800,35 @@
 "bookTitle": "Katzung's Basic & Clinical Pharmacology",
 "bookEdition": "16e",
 "bookChapter": "Ch. 20 Drugs Used in Asthma"
+},
+{
+"id": "GEN-PHARMA-RES-D013",
+"subject": "PHARMA",
+"topic": "Respiratory Drugs",
+"lectureLabel": "Respiratory Drugs",
+"questionType": "MCQ",
+"stem": "In severe acute asthma not responding to bronchodilators, which IV drug may be added?",
+"choices": {
+"A": "Montelukast",
+"B": "Propranolol",
+"C": "Magnesium sulfate",
+"D": "Cromolyn"
+},
+"correctAnswer": "C",
+"correctAnswerText": "Magnesium sulfate",
+"rationale": "IV magnesium relaxes bronchial smooth muscle by blocking calcium entry and helps severe exacerbations alongside SABA, ipratropium and systemic steroids.",
+"choiceRationales": {
+"A": "Montelukast is a controller.",
+"B": "Propranolol would worsen bronchospasm.",
+"C": "Correct. IV **<u>magnesium sulfate</u>** helps severe attacks.",
+"D": "Cromolyn is preventive only."
+},
+"questionBankCategory": "GENERATED",
+"origin": "GENERATED",
+"generationSource": "Written by Claude, patterned on this concept's samplex questions",
+"bookTitle": "Katzung's Basic & Clinical Pharmacology",
+"bookEdition": "16e",
+"bookChapter": "Ch. 20 Drugs Used in Asthma"
 }
 ],
 "Controller selection and stepping up asthma therapy": [
@@ -14456,6 +14891,35 @@
 "bookTitle": "Katzung's Basic & Clinical Pharmacology",
 "bookEdition": "16e",
 "bookChapter": "Ch. 20 Drugs Used in Asthma"
+},
+{
+"id": "GEN-PHARMA-RES-D019",
+"subject": "PHARMA",
+"topic": "Respiratory Drugs",
+"lectureLabel": "Respiratory Drugs",
+"questionType": "MCQ",
+"stem": "Exercise-induced bronchospasm is best prevented by:",
+"choices": {
+"A": "Oral steroid after exercise",
+"B": "Antibiotics",
+"C": "SABA 15 minutes before exercise",
+"D": "Propranolol before exercise"
+},
+"correctAnswer": "C",
+"correctAnswerText": "SABA 15 minutes before exercise",
+"rationale": "A SABA taken shortly before exercise prevents bronchospasm; regular ICS is added if symptoms are frequent.",
+"choiceRationales": {
+"A": "Steroids after exercise do not prevent attacks.",
+"B": "Antibiotics have no role.",
+"C": "Correct. A **<u>SABA before exercise</u>** prevents attacks.",
+"D": "Propranolol worsens bronchospasm."
+},
+"questionBankCategory": "GENERATED",
+"origin": "GENERATED",
+"generationSource": "Written by Claude, patterned on this concept's samplex questions",
+"bookTitle": "Katzung's Basic & Clinical Pharmacology",
+"bookEdition": "16e",
+"bookChapter": "Ch. 20 Drugs Used in Asthma"
 }
 ],
 "COPD maintenance and exacerbation therapy": [
@@ -14480,6 +14944,35 @@
 "B": "Montelukast has no established role in COPD.",
 "C": "Theophylline alone is not a preferred COPD treatment.",
 "D": "Long-term oral steroids are harmful in COPD."
+},
+"questionBankCategory": "GENERATED",
+"origin": "GENERATED",
+"generationSource": "Written by Claude, patterned on this concept's samplex questions",
+"bookTitle": "Katzung's Basic & Clinical Pharmacology",
+"bookEdition": "16e",
+"bookChapter": "Ch. 20 Drugs Used in Asthma"
+},
+{
+"id": "GEN-PHARMA-RES-D014",
+"subject": "PHARMA",
+"topic": "Respiratory Drugs",
+"lectureLabel": "Respiratory Drugs",
+"questionType": "MCQ",
+"stem": "The mainstay of maintenance therapy for symptomatic COPD is:",
+"choices": {
+"A": "Inhaled steroid alone",
+"B": "Antibiotics daily",
+"C": "Long-acting bronchodilators",
+"D": "Oral theophylline alone"
+},
+"correctAnswer": "C",
+"correctAnswerText": "Long-acting bronchodilators",
+"rationale": "LAMA and LABA reduce symptoms and exacerbations; inhaled steroids are added for frequent exacerbations or high eosinophils.",
+"choiceRationales": {
+"A": "ICS alone is not recommended in COPD.",
+"B": "Antibiotics are used for exacerbations.",
+"C": "Correct. **<u>LAMA and LABA</u>** are the mainstay.",
+"D": "Theophylline is a weak add-on."
 },
 "questionBankCategory": "GENERATED",
 "origin": "GENERATED",
@@ -14540,6 +15033,35 @@
 "B": "Very small particles are exhaled.",
 "C": "Large particles stop in the mouth.",
 "D": "Large particles stop in the mouth."
+},
+"questionBankCategory": "GENERATED",
+"origin": "GENERATED",
+"generationSource": "Written by Claude, patterned on this concept's samplex questions",
+"bookTitle": "Katzung's Basic & Clinical Pharmacology",
+"bookEdition": "16e",
+"bookChapter": "Ch. 20 Drugs Used in Asthma"
+},
+{
+"id": "GEN-PHARMA-RES-D015",
+"subject": "PHARMA",
+"topic": "Respiratory Drugs",
+"lectureLabel": "Respiratory Drugs",
+"questionType": "MCQ",
+"stem": "A spacer with a metered-dose inhaler helps by:",
+"choices": {
+"A": "Increasing mouth deposition",
+"B": "Raising the drug dose",
+"C": "Speeding drug metabolism",
+"D": "Increasing lung delivery"
+},
+"correctAnswer": "D",
+"correctAnswerText": "Increasing lung delivery",
+"rationale": "A spacer slows the aerosol and lets large particles settle in the chamber, so more drug reaches the lungs and less deposits in the mouth.",
+"choiceRationales": {
+"A": "It reduces mouth deposition.",
+"B": "The dose released is the same.",
+"C": "It does not change metabolism.",
+"D": "Correct. A spacer **<u>increases lung delivery</u>**."
 },
 "questionBankCategory": "GENERATED",
 "origin": "GENERATED",
@@ -14640,6 +15162,35 @@
 "bookTitle": "Katzung's Basic & Clinical Pharmacology",
 "bookEdition": "16e",
 "bookChapter": "Ch. 20 Drugs Used in Asthma"
+},
+{
+"id": "GEN-PHARMA-RES-D016",
+"subject": "PHARMA",
+"topic": "Respiratory Drugs",
+"lectureLabel": "Respiratory Drugs",
+"questionType": "MCQ",
+"stem": "N-acetylcysteine acts as a mucolytic by:",
+"choices": {
+"A": "Breaking disulfide bonds in mucus",
+"B": "Suppressing cough",
+"C": "Blocking histamine",
+"D": "Stimulating cilia"
+},
+"correctAnswer": "A",
+"correctAnswerText": "Breaking disulfide bonds in mucus",
+"rationale": "The free sulfhydryl group of acetylcysteine cleaves disulfide bonds in mucoproteins, thinning mucus; it is also the paracetamol antidote.",
+"choiceRationales": {
+"A": "Correct. It breaks **<u>disulfide bonds</u>**.",
+"B": "It is not an antitussive.",
+"C": "It is not an antihistamine.",
+"D": "It does not directly stimulate cilia."
+},
+"questionBankCategory": "GENERATED",
+"origin": "GENERATED",
+"generationSource": "Written by Claude, patterned on this concept's samplex questions",
+"bookTitle": "Katzung's Basic & Clinical Pharmacology",
+"bookEdition": "16e",
+"bookChapter": "Ch. 20 Drugs Used in Asthma"
 }
 ],
 "Allergic rhinitis and antihistamines": [
@@ -14695,6 +15246,35 @@
 "B": "Prednisone is largely inactivated.",
 "C": "Hydrocortisone is inactivated by the placenta.",
 "D": "Correct. Betamethasone reaches the fetus."
+},
+"questionBankCategory": "GENERATED",
+"origin": "GENERATED",
+"generationSource": "Written by Claude, patterned on this concept's samplex questions",
+"bookTitle": "Katzung's Basic & Clinical Pharmacology",
+"bookEdition": "16e",
+"bookChapter": "Ch. 20 Drugs Used in Asthma"
+},
+{
+"id": "GEN-PHARMA-RES-D020",
+"subject": "PHARMA",
+"topic": "Respiratory Drugs",
+"lectureLabel": "Respiratory Drugs",
+"questionType": "MCQ",
+"stem": "Antenatal betamethasone is given before preterm delivery to:",
+"choices": {
+"A": "Stop contractions",
+"B": "Speed fetal lung maturity",
+"C": "Prevent neonatal sepsis",
+"D": "Close the ductus"
+},
+"correctAnswer": "B",
+"correctAnswerText": "Speed fetal lung maturity",
+"rationale": "Antenatal corticosteroids increase surfactant production and reduce respiratory distress syndrome when given 24–48 hours before preterm birth.",
+"choiceRationales": {
+"A": "Tocolytics stop contractions.",
+"B": "Correct. They speed **<u>fetal lung maturity</u>**.",
+"C": "Antibiotics prevent sepsis.",
+"D": "NSAIDs close the ductus."
 },
 "questionBankCategory": "GENERATED",
 "origin": "GENERATED",
