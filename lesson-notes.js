@@ -7,7 +7,7 @@
   'use strict';
   if (window.__bmsomLessonNotes) return;
   window.__bmsomLessonNotes = true;
-  var VER = '3';
+  var VER = '4';
   var BASE = '/lesson-notes/';
   var IDX = {}, LES = {}, SRCH = {};
 
@@ -154,7 +154,8 @@
     '.lnRoot .lnArt .lnNum{opacity:1;color:inherit}',
     '.lnRoot .lnArt ul{list-style:disc}.lnRoot .lnArt ul ul{list-style:circle}.lnRoot .lnArt ul ul ul{list-style:square}',
     '.lnRoot .lnArt li::marker,.lnRoot .lnArt ul ul>li::marker,.lnRoot .lnArt ul ul ul>li::marker{color:#111}',
-    '.lnRoot .lnArt strong{color:#000}.lnRoot .lnArt em{color:#222}',
+    '#sxHub .lnRoot strong,#sxHub .lnRoot em,#lnPage .lnRoot strong,.lnRoot .lnArt strong,.lnRoot .lnArt em{color:inherit!important}',
+    '#sxHub .lnRoot.lnEx,#sxHub .lnRoot .lnTbl td{color:#111}#sxHub .lnRoot .lnTbl th,#sxHub .lnRoot .lnTbl td.lnC0,#sxHub .lnRoot .lnTbl td.lnRowH{color:#000!important}',
     '.lnRoot .lnArt li>strong,.lnRoot .lnArt p>strong{background:none;padding:0}',
     '.lnC-r{color:#990000}.lnC-g{color:#38761d}.lnC-t{color:#008b8b}.lnC-b{color:#1155cc}.lnC-o{color:#b45f06}.lnC-p{color:#741b47}',
     '.lnRoot .lnLab{display:block;background:none;border:0;padding:0;color:#000;margin:12px 0 4px;font-size:15px}',
@@ -279,8 +280,8 @@
       var u = sec + '.' + (ctr.n++);
       var live = r.filter(function (c) { return c !== null; });
       var filled = live.filter(function (c) { return c.length; });
-      if (live.length === r.length && filled.length === 1 && r.length > 1 && r[0] && r[0].length) {
-        out += '<tr class="lnU" id="u-' + u + '" data-u="' + u + '"><td colspan="' + ncol + '" class="lnRowH">' + cellHtml(r[0]) + '</td></tr>';
+      if (live.length === r.length && filled.length === 1 && r.length > 1 && ((r[0] && r[0].length) || isBoldCell(filled[0]))) {
+        out += '<tr class="lnU" id="u-' + u + '" data-u="' + u + '"><td colspan="' + ncol + '" class="lnRowH">' + cellHtml(filled[0]) + '</td></tr>';
         return;
       }
       out += '<tr class="lnU" id="u-' + u + '" data-u="' + u + '">';
@@ -593,7 +594,7 @@
           rows.forEach(function (r, ri) {
             if (headRow && ri === 0) return;
             r.forEach(function (c, ci) { if (c !== null) { carry[ci] = ctext(c); carryC[ci] = c; } });
-            out.push({ u: s.id + '.' + (ctr++), sec: s, row: r.map(function (c, ci) { return c === null ? (carryC[ci] || []) : c; }), head: headRow ? rows[0] : null, text: r.map(function (c, ci) { return c === null ? (carry[ci] || '') : ctext(c); }).join(' '), hdr: hdr });
+            out.push({ u: s.id + '.' + (ctr++), sec: s, row: r.map(function (c, ci) { return c === null ? (carryC[ci] || []) : c; }), tb: b, head: headRow ? rows[0] : null, text: r.map(function (c, ci) { return c === null ? (carry[ci] || '') : ctext(c); }).join(' '), hdr: hdr });
           });
         }
       });
@@ -680,6 +681,22 @@
     if (u.b) return noIds(blockHtml(u.b, 'x', ctr, imgBase));
     return '';
   }
+  /* Rows picked from one table are shown as one table with one header row,
+     and the whole table as it stands when every row is picked. */
+  function unitsHtml(L, list) {
+    var out = '', i = 0;
+    while (i < list.length) {
+      var u = list[i];
+      if (!u.row || !u.tb) { out += unitHtml(L, u); i++; continue; }
+      var g = [u];
+      while (i + g.length < list.length && list[i + g.length].tb === u.tb && list[i + g.length].row) g.push(list[i + g.length]);
+      var all = (u.tb.r || []).length - (u.head ? 1 : 0);
+      if (g.length >= all) out += noIds(tableHtml(u.tb, 'x', { n: 0 }));
+      else out += noIds(tableHtml({ t: 'tbl', r: (u.head ? [u.head] : []).concat(g.map(function (x) { return x.row; })) }, 'x', { n: 0 }));
+      i += g.length;
+    }
+    return out;
+  }
   function keepNode(n) {
     if (n.nodeType !== 1) return false;
     if (n.matches('.sxFig, .sxVrAns, .lnEx') || /diag|fig|img|pic/i.test(String(n.className || ''))) return true;
@@ -695,7 +712,7 @@
     var secLen = inSec.reduce(function (n, u) { return n + u.text.length; }, 0);
     var mine = secLen <= 900 ? inSec : r.filter(function (h) { return h.u.sec === sec && h.sc >= top * 0.45; }).slice(0, 4).map(function (h) { return h.u; }).sort(function (a, b) { return a.i - b.i; });
     var other = r.filter(function (h) { return h.u.sec !== sec && h.sc >= top * 0.8; })[0];
-    var body = mine.map(function (u) { return unitHtml(L, u); }).join('') +
+    var body = unitsHtml(L, mine) +
       (other ? '<div class="lnExSub">' + esc((other.u.sec.n ? other.u.sec.n + ' ' : '') + titleCase(other.u.sec.t)) + '</div>' + unitHtml(L, other.u) : '');
     if (!body) return false;
     var ex = document.createElement('div');
