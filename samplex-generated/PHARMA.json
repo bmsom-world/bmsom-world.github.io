@@ -4067,6 +4067,64 @@
 "bookTitle": "Katzung's Basic & Clinical Pharmacology",
 "bookEdition": "16e",
 "bookChapter": "Ch. 7 Cholinoceptor-Activating & Cholinesterase-Inhibiting Drugs"
+},
+{
+"id": "GEN-PHARMA-ANS-D001",
+"subject": "PHARMA",
+"topic": "Autonomic Nervous System",
+"lectureLabel": "Autonomic Nervous System",
+"questionType": "MCQ",
+"stem": "Pralidoxime must be given early in organophosphate poisoning because:",
+"choices": {
+"A": "It causes seizures later",
+"B": "The enzyme-poison bond ages",
+"C": "It only works orally",
+"D": "It is quickly excreted"
+},
+"correctAnswer": "B",
+"correctAnswerText": "The enzyme-poison bond ages",
+"rationale": "Pralidoxime regenerates acetylcholinesterase by removing the phosphate group, but once the phosphorylated enzyme loses an alkyl group ('ages'), the bond becomes permanent and the oxime no longer works.",
+"choiceRationales": {
+"A": "Late seizures are not caused by pralidoxime.",
+"B": "Correct. **<u>Aging</u>** of the phosphorylated enzyme makes it resistant to pralidoxime.",
+"C": "Pralidoxime is given intravenously.",
+"D": "Its excretion is not the reason for early use."
+},
+"questionBankCategory": "GENERATED",
+"origin": "GENERATED",
+"generationSource": "Written by Claude, patterned on this concept's samplex questions",
+"bookTitle": "Katzung's Basic & Clinical Pharmacology",
+"bookEdition": "16e",
+"bookChapter": "Ch. 7 Cholinoceptor-Activating & Cholinesterase-Inhibiting Drugs"
+},
+{
+"id": "GEN-PHARMA-ANS-D002",
+"subject": "PHARMA",
+"topic": "Autonomic Nervous System",
+"lectureLabel": "Autonomic Nervous System",
+"questionType": "MCQ",
+"stem": "Which sign of organophosphate poisoning is NOT reversed by atropine?",
+"choices": {
+"A": "Skeletal muscle weakness",
+"B": "Bronchorrhea",
+"C": "Bradycardia",
+"D": "Miosis"
+},
+"correctAnswer": "A",
+"correctAnswerText": "Skeletal muscle weakness",
+"rationale": "Atropine blocks muscarinic receptors only. Weakness and fasciculations come from nicotinic receptors at the neuromuscular junction, which need pralidoxime and ventilatory support.",
+"choiceRationales": {
+"A": "Correct. **<u>Nicotinic</u>** muscle effects are not blocked by atropine.",
+"B": "Bronchial secretions are muscarinic and respond to atropine.",
+"C": "Bradycardia is a muscarinic (M2) effect.",
+"D": "Miosis is muscarinic."
+},
+"questionBankCategory": "GENERATED",
+"origin": "GENERATED",
+"generationSource": "Written by Claude, patterned on this concept's samplex questions",
+"bookTitle": "Katzung's Basic & Clinical Pharmacology",
+"bookEdition": "16e",
+"bookChapter": "Ch. 7 Cholinoceptor-Activating & Cholinesterase-Inhibiting Drugs"
 }
 ],
 "Mushroom (muscarine) poisoning": [
@@ -4127,6 +4185,35 @@
 "bookTitle": "Katzung's Basic & Clinical Pharmacology",
 "bookEdition": "16e",
 "bookChapter": "Ch. 8 Cholinoceptor-Blocking Drugs"
+},
+{
+"id": "GEN-PHARMA-ANS-D003",
+"subject": "PHARMA",
+"topic": "Autonomic Nervous System",
+"lectureLabel": "Autonomic Nervous System",
+"questionType": "MCQ",
+"stem": "A patient who ate wild mushrooms develops sweating, salivation, miosis and bradycardia within 30 minutes. The best treatment is:",
+"choices": {
+"A": "Atropine",
+"B": "Physostigmine",
+"C": "Pralidoxime",
+"D": "Epinephrine"
+},
+"correctAnswer": "A",
+"correctAnswerText": "Atropine",
+"rationale": "Rapid-onset mushroom poisoning with muscarinic signs (Inocybe or Clitocybe species) is treated with atropine, a muscarinic antagonist.",
+"choiceRationales": {
+"A": "Correct. **<u>Atropine</u>** blocks the muscarinic excess.",
+"B": "Physostigmine would worsen cholinergic excess.",
+"C": "Pralidoxime regenerates cholinesterase after organophosphates.",
+"D": "Epinephrine does not block muscarinic receptors."
+},
+"questionBankCategory": "GENERATED",
+"origin": "GENERATED",
+"generationSource": "Written by Claude, patterned on this concept's samplex questions",
+"bookTitle": "Katzung's Basic & Clinical Pharmacology",
+"bookEdition": "16e",
+"bookChapter": "Ch. 7 Cholinoceptor-Activating & Cholinesterase-Inhibiting Drugs"
 }
 ],
 "Atropine: effects, toxicity and cautions": [
@@ -4207,6 +4294,64 @@
 "A": "Atropine reduces, not increases, sweating.",
 "B": "Sweat glands are muscarinic, so atropine affects them.",
 "C": "Correct. Sweating falls as atropine blocks muscarinic sweat glands."
+},
+"questionBankCategory": "GENERATED",
+"origin": "GENERATED",
+"generationSource": "Written by Claude, patterned on this concept's samplex questions",
+"bookTitle": "Katzung's Basic & Clinical Pharmacology",
+"bookEdition": "16e",
+"bookChapter": "Ch. 8 Cholinoceptor-Blocking Drugs"
+},
+{
+"id": "GEN-PHARMA-ANS-D004",
+"subject": "PHARMA",
+"topic": "Autonomic Nervous System",
+"lectureLabel": "Autonomic Nervous System",
+"questionType": "MCQ",
+"stem": "Atropine poisoning in a child classically causes:",
+"choices": {
+"A": "Pinpoint pupils",
+"B": "Bradycardia",
+"C": "Hot, dry, flushed skin",
+"D": "Profuse sweating"
+},
+"correctAnswer": "C",
+"correctAnswerText": "Hot, dry, flushed skin",
+"rationale": "Muscarinic blockade stops sweating, causing hyperthermia and flushed dry skin, with mydriasis, tachycardia, delirium and urinary retention ('hot as a hare, dry as a bone, red as a beet, mad as a hatter').",
+"choiceRationales": {
+"A": "Atropine dilates the pupils.",
+"B": "Atropine causes tachycardia.",
+"C": "Correct. Loss of sweating gives **<u>hot, dry skin</u>**.",
+"D": "Sweat glands are blocked, so sweating stops."
+},
+"questionBankCategory": "GENERATED",
+"origin": "GENERATED",
+"generationSource": "Written by Claude, patterned on this concept's samplex questions",
+"bookTitle": "Katzung's Basic & Clinical Pharmacology",
+"bookEdition": "16e",
+"bookChapter": "Ch. 8 Cholinoceptor-Blocking Drugs"
+},
+{
+"id": "GEN-PHARMA-ANS-D005",
+"subject": "PHARMA",
+"topic": "Autonomic Nervous System",
+"lectureLabel": "Autonomic Nervous System",
+"questionType": "MCQ",
+"stem": "Antimuscarinics are used cautiously in an elderly man because they may cause:",
+"choices": {
+"A": "Miosis",
+"B": "Urinary retention",
+"C": "Bronchospasm",
+"D": "Diarrhea"
+},
+"correctAnswer": "B",
+"correctAnswerText": "Urinary retention",
+"rationale": "Blocking M3 receptors relaxes the detrusor and can cause urinary retention, especially with prostatic hyperplasia. They also risk angle-closure glaucoma, constipation and confusion.",
+"choiceRationales": {
+"A": "They dilate the pupil.",
+"B": "Correct. **<u>Urinary retention</u>** is a key risk in BPH.",
+"C": "They relax bronchial smooth muscle.",
+"D": "Antimuscarinics cause constipation."
 },
 "questionBankCategory": "GENERATED",
 "origin": "GENERATED",
@@ -4392,6 +4537,35 @@
 "bookTitle": "Katzung's Basic & Clinical Pharmacology",
 "bookEdition": "16e",
 "bookChapter": "Ch. 7 Cholinoceptor-Activating & Cholinesterase-Inhibiting Drugs"
+},
+{
+"id": "GEN-PHARMA-ANS-D006",
+"subject": "PHARMA",
+"topic": "Autonomic Nervous System",
+"lectureLabel": "Autonomic Nervous System",
+"questionType": "MCQ",
+"stem": "Pilocarpine taken orally is used for:",
+"choices": {
+"A": "Dry mouth in Sjögren syndrome",
+"B": "Motion sickness",
+"C": "Myasthenia gravis",
+"D": "Bradycardia"
+},
+"correctAnswer": "A",
+"correctAnswerText": "Dry mouth in Sjögren syndrome",
+"rationale": "Pilocarpine stimulates muscarinic receptors on salivary and lacrimal glands, increasing secretions in Sjögren syndrome or after head and neck radiation.",
+"choiceRationales": {
+"A": "Correct. Pilocarpine increases **<u>salivation</u>**.",
+"B": "Motion sickness is treated with scopolamine.",
+"C": "Myasthenia is treated with cholinesterase inhibitors.",
+"D": "Pilocarpine can slow the heart, not treat bradycardia."
+},
+"questionBankCategory": "GENERATED",
+"origin": "GENERATED",
+"generationSource": "Written by Claude, patterned on this concept's samplex questions",
+"bookTitle": "Katzung's Basic & Clinical Pharmacology",
+"bookEdition": "16e",
+"bookChapter": "Ch. 7 Cholinoceptor-Activating & Cholinesterase-Inhibiting Drugs"
 }
 ],
 "Cholinesterase inhibitors and myasthenia gravis (neostigmine, pyridostigmine, edrophonium)": [
@@ -4481,6 +4655,64 @@
 "bookTitle": "Katzung's Basic & Clinical Pharmacology",
 "bookEdition": "16e",
 "bookChapter": "Ch. 7 Cholinoceptor-Activating & Cholinesterase-Inhibiting Drugs"
+},
+{
+"id": "GEN-PHARMA-ANS-D007",
+"subject": "PHARMA",
+"topic": "Autonomic Nervous System",
+"lectureLabel": "Autonomic Nervous System",
+"questionType": "MCQ",
+"stem": "Which cholinesterase inhibitor is used for long-term oral treatment of myasthenia gravis?",
+"choices": {
+"A": "Edrophonium",
+"B": "Pyridostigmine",
+"C": "Physostigmine",
+"D": "Echothiophate"
+},
+"correctAnswer": "B",
+"correctAnswerText": "Pyridostigmine",
+"rationale": "Pyridostigmine has a longer action (3 to 6 hours) and is used orally for maintenance. Edrophonium is ultra-short and was used for diagnosis.",
+"choiceRationales": {
+"A": "Edrophonium acts for only minutes.",
+"B": "Correct. **<u>Pyridostigmine</u>** is the maintenance drug.",
+"C": "Physostigmine enters the brain and is used for anticholinergic toxicity.",
+"D": "Echothiophate was used topically for glaucoma."
+},
+"questionBankCategory": "GENERATED",
+"origin": "GENERATED",
+"generationSource": "Written by Claude, patterned on this concept's samplex questions",
+"bookTitle": "Katzung's Basic & Clinical Pharmacology",
+"bookEdition": "16e",
+"bookChapter": "Ch. 7 Cholinoceptor-Activating & Cholinesterase-Inhibiting Drugs"
+},
+{
+"id": "GEN-PHARMA-ANS-D008",
+"subject": "PHARMA",
+"topic": "Autonomic Nervous System",
+"lectureLabel": "Autonomic Nervous System",
+"questionType": "MCQ",
+"stem": "Which cholinesterase inhibitor crosses the blood-brain barrier and reverses atropine delirium?",
+"choices": {
+"A": "Neostigmine",
+"B": "Physostigmine",
+"C": "Pyridostigmine",
+"D": "Edrophonium"
+},
+"correctAnswer": "B",
+"correctAnswerText": "Physostigmine",
+"rationale": "Physostigmine is a tertiary amine and enters the CNS. Neostigmine, pyridostigmine and edrophonium are quaternary and stay in the periphery.",
+"choiceRationales": {
+"A": "Neostigmine is quaternary and does not enter the CNS.",
+"B": "Correct. **<u>Physostigmine</u>** is a tertiary amine that enters the brain.",
+"C": "Pyridostigmine is quaternary.",
+"D": "Edrophonium is quaternary and very short-acting."
+},
+"questionBankCategory": "GENERATED",
+"origin": "GENERATED",
+"generationSource": "Written by Claude, patterned on this concept's samplex questions",
+"bookTitle": "Katzung's Basic & Clinical Pharmacology",
+"bookEdition": "16e",
+"bookChapter": "Ch. 7 Cholinoceptor-Activating & Cholinesterase-Inhibiting Drugs"
 }
 ],
 "Glaucoma drugs": [
@@ -4534,6 +4766,64 @@
 "B": "Correct. Prostaglandin analogs increase uveoscleral outflow.",
 "C": "Acetazolamide reduces production through carbonic anhydrase inhibition.",
 "D": "Pilocarpine increases trabecular outflow."
+},
+"questionBankCategory": "GENERATED",
+"origin": "GENERATED",
+"generationSource": "Written by Claude, patterned on this concept's samplex questions",
+"bookTitle": "Katzung's Basic & Clinical Pharmacology",
+"bookEdition": "16e",
+"bookChapter": "Ch. 10 Adrenoceptor Antagonist Drugs"
+},
+{
+"id": "GEN-PHARMA-ANS-D009",
+"subject": "PHARMA",
+"topic": "Autonomic Nervous System",
+"lectureLabel": "Autonomic Nervous System",
+"questionType": "MCQ",
+"stem": "Topical timolol lowers intraocular pressure by:",
+"choices": {
+"A": "Increasing uveoscleral outflow",
+"B": "Reducing aqueous production",
+"C": "Dilating the pupil",
+"D": "Contracting the ciliary muscle"
+},
+"correctAnswer": "B",
+"correctAnswerText": "Reducing aqueous production",
+"rationale": "Beta blockers reduce aqueous humor secretion by the ciliary epithelium. Prostaglandin analogs increase uveoscleral outflow, and pilocarpine contracts the ciliary muscle to open the trabecular meshwork.",
+"choiceRationales": {
+"A": "Latanoprost increases uveoscleral outflow.",
+"B": "Correct. Beta blockers reduce **<u>aqueous production</u>**.",
+"C": "Timolol does not dilate the pupil.",
+"D": "Pilocarpine contracts the ciliary muscle."
+},
+"questionBankCategory": "GENERATED",
+"origin": "GENERATED",
+"generationSource": "Written by Claude, patterned on this concept's samplex questions",
+"bookTitle": "Katzung's Basic & Clinical Pharmacology",
+"bookEdition": "16e",
+"bookChapter": "Ch. 10 Adrenoceptor Antagonist Drugs"
+},
+{
+"id": "GEN-PHARMA-ANS-D010",
+"subject": "PHARMA",
+"topic": "Autonomic Nervous System",
+"lectureLabel": "Autonomic Nervous System",
+"questionType": "MCQ",
+"stem": "Which antiglaucoma drug may darken the iris and lengthen the eyelashes?",
+"choices": {
+"A": "Pilocarpine",
+"B": "Acetazolamide",
+"C": "Timolol",
+"D": "Latanoprost"
+},
+"correctAnswer": "D",
+"correctAnswerText": "Latanoprost",
+"rationale": "Prostaglandin F2-alpha analogs such as latanoprost increase uveoscleral outflow and can cause brown iris pigmentation and eyelash growth.",
+"choiceRationales": {
+"A": "Pilocarpine causes miosis and brow ache.",
+"B": "Acetazolamide causes paresthesia and acidosis.",
+"C": "Timolol may cause bradycardia or bronchospasm.",
+"D": "Correct. **<u>Latanoprost</u>** can darken the iris."
 },
 "questionBankCategory": "GENERATED",
 "origin": "GENERATED",
@@ -4601,6 +4891,35 @@
 "bookTitle": "Katzung's Basic & Clinical Pharmacology",
 "bookEdition": "16e",
 "bookChapter": "Ch. 6 Introduction to Autonomic Pharmacology"
+},
+{
+"id": "GEN-PHARMA-ANS-D011",
+"subject": "PHARMA",
+"topic": "Autonomic Nervous System",
+"lectureLabel": "Autonomic Nervous System",
+"questionType": "MCQ",
+"stem": "Botulinum toxin is used clinically for:",
+"choices": {
+"A": "Organophosphate poisoning",
+"B": "Blepharospasm and spasticity",
+"C": "Postoperative ileus",
+"D": "Myasthenia gravis"
+},
+"correctAnswer": "B",
+"correctAnswerText": "Blepharospasm and spasticity",
+"rationale": "Botulinum toxin cleaves SNARE proteins and blocks acetylcholine release, relaxing overactive muscles in blepharospasm, dystonia, spasticity and cosmetic uses.",
+"choiceRationales": {
+"A": "It does not treat cholinergic excess.",
+"B": "Correct. Blocking ACh release relaxes **<u>overactive muscles</u>**.",
+"C": "It would further reduce gut motility.",
+"D": "It would worsen myasthenic weakness."
+},
+"questionBankCategory": "GENERATED",
+"origin": "GENERATED",
+"generationSource": "Written by Claude, patterned on this concept's samplex questions",
+"bookTitle": "Katzung's Basic & Clinical Pharmacology",
+"bookEdition": "16e",
+"bookChapter": "Ch. 6 Introduction to Autonomic Pharmacology"
 }
 ],
 "Pheochromocytoma and phenoxybenzamine": [
@@ -4654,6 +4973,64 @@
 "B": "It does not block cardiac muscarinic receptors.",
 "C": "It does not block ganglionic nicotinic receptors.",
 "D": "Correct. Blocking presynaptic alpha-2 removes feedback inhibition, so more norepinephrine reaches cardiac beta-1 receptors."
+},
+"questionBankCategory": "GENERATED",
+"origin": "GENERATED",
+"generationSource": "Written by Claude, patterned on this concept's samplex questions",
+"bookTitle": "Katzung's Basic & Clinical Pharmacology",
+"bookEdition": "16e",
+"bookChapter": "Ch. 10 Adrenoceptor Antagonist Drugs"
+},
+{
+"id": "GEN-PHARMA-ANS-D012",
+"subject": "PHARMA",
+"topic": "Autonomic Nervous System",
+"lectureLabel": "Autonomic Nervous System",
+"questionType": "MCQ",
+"stem": "Before pheochromocytoma surgery, the patient is given:",
+"choices": {
+"A": "Propranolol alone first",
+"B": "Epinephrine infusion",
+"C": "Bethanechol",
+"D": "Phenoxybenzamine first"
+},
+"correctAnswer": "D",
+"correctAnswerText": "Phenoxybenzamine first",
+"rationale": "Alpha blockade with phenoxybenzamine controls hypertension first. A beta blocker is added only after alpha blockade to avoid unopposed alpha vasoconstriction.",
+"choiceRationales": {
+"A": "A beta blocker alone leaves alpha vasoconstriction unopposed.",
+"B": "Epinephrine would worsen the crisis.",
+"C": "Bethanechol is a muscarinic agonist.",
+"D": "Correct. **<u>Alpha blockade</u>** comes before any beta blocker."
+},
+"questionBankCategory": "GENERATED",
+"origin": "GENERATED",
+"generationSource": "Written by Claude, patterned on this concept's samplex questions",
+"bookTitle": "Katzung's Basic & Clinical Pharmacology",
+"bookEdition": "16e",
+"bookChapter": "Ch. 10 Adrenoceptor Antagonist Drugs"
+},
+{
+"id": "GEN-PHARMA-ANS-D013",
+"subject": "PHARMA",
+"topic": "Autonomic Nervous System",
+"lectureLabel": "Autonomic Nervous System",
+"questionType": "MCQ",
+"stem": "Why is a beta blocker never started first in pheochromocytoma?",
+"choices": {
+"A": "It blocks catecholamine synthesis",
+"B": "It increases tumor size",
+"C": "It causes hypoglycemia",
+"D": "Unopposed alpha vasoconstriction"
+},
+"correctAnswer": "D",
+"correctAnswerText": "Unopposed alpha vasoconstriction",
+"rationale": "Blocking beta2-mediated vasodilation leaves circulating catecholamines acting only on alpha receptors, which can cause a severe hypertensive crisis.",
+"choiceRationales": {
+"A": "Metyrosine, not beta blockers, blocks synthesis.",
+"B": "Beta blockers do not affect tumor size.",
+"C": "Hypoglycemia is not the main danger.",
+"D": "Correct. It leaves **<u>alpha vasoconstriction unopposed</u>**."
 },
 "questionBankCategory": "GENERATED",
 "origin": "GENERATED",
@@ -4721,6 +5098,35 @@
 "bookTitle": "Katzung's Basic & Clinical Pharmacology",
 "bookEdition": "16e",
 "bookChapter": "Ch. 9 Adrenoceptor Agonists & Sympathomimetic Drugs"
+},
+{
+"id": "GEN-PHARMA-ANS-D014",
+"subject": "PHARMA",
+"topic": "Autonomic Nervous System",
+"lectureLabel": "Autonomic Nervous System",
+"questionType": "MCQ",
+"stem": "The route and dose of epinephrine for anaphylaxis in an adult is:",
+"choices": {
+"A": "0.3–0.5 mg IM, 1:1000",
+"B": "0.1 mg inhaled",
+"C": "1 mg IV push, 1:10 000",
+"D": "5 mg orally"
+},
+"correctAnswer": "A",
+"correctAnswerText": "0.3–0.5 mg IM, 1:1000",
+"rationale": "Intramuscular epinephrine 0.3 to 0.5 mg of 1 mg/mL (1:1000) into the thigh is first-line; IV boluses are reserved for cardiac arrest because of arrhythmia risk.",
+"choiceRationales": {
+"A": "Correct. **<u>IM epinephrine</u>** 1:1000 is first-line.",
+"B": "Inhaled epinephrine does not treat shock.",
+"C": "1 mg IV is the cardiac arrest dose.",
+"D": "Oral epinephrine is inactivated."
+},
+"questionBankCategory": "GENERATED",
+"origin": "GENERATED",
+"generationSource": "Written by Claude, patterned on this concept's samplex questions",
+"bookTitle": "Katzung's Basic & Clinical Pharmacology",
+"bookEdition": "16e",
+"bookChapter": "Ch. 9 Adrenoceptor Agonists & Sympathomimetic Drugs"
 }
 ],
 "Alpha-1 agonists (phenylephrine), decongestion and reflex bradycardia": [
@@ -4774,6 +5180,64 @@
 "B": "Mydriasis comes from eye drops, not from a nasal spray.",
 "C": "Systemic effects such as bradycardia are uncommon with ordinary nasal use.",
 "D": "Correct. Prolonged vasoconstriction causes rebound vasodilation and congestion, rhinitis medicamentosa."
+},
+"questionBankCategory": "GENERATED",
+"origin": "GENERATED",
+"generationSource": "Written by Claude, patterned on this concept's samplex questions",
+"bookTitle": "Katzung's Basic & Clinical Pharmacology",
+"bookEdition": "16e",
+"bookChapter": "Ch. 9 Adrenoceptor Agonists & Sympathomimetic Drugs"
+},
+{
+"id": "GEN-PHARMA-ANS-D015",
+"subject": "PHARMA",
+"topic": "Autonomic Nervous System",
+"lectureLabel": "Autonomic Nervous System",
+"questionType": "MCQ",
+"stem": "An IV phenylephrine bolus raises BP. The heart rate typically:",
+"choices": {
+"A": "Rises by vagal blockade",
+"B": "Falls by baroreceptor reflex",
+"C": "Rises by beta-1 stimulation",
+"D": "Stays unchanged"
+},
+"correctAnswer": "B",
+"correctAnswerText": "Falls by baroreceptor reflex",
+"rationale": "Phenylephrine is a pure alpha-1 agonist with no beta action; the rise in pressure triggers a vagal baroreceptor reflex that slows the heart.",
+"choiceRationales": {
+"A": "Phenylephrine does not block the vagus.",
+"B": "Correct. **<u>Reflex bradycardia</u>** follows the pressor effect.",
+"C": "Phenylephrine has no beta-1 activity.",
+"D": "The baroreceptor reflex changes heart rate."
+},
+"questionBankCategory": "GENERATED",
+"origin": "GENERATED",
+"generationSource": "Written by Claude, patterned on this concept's samplex questions",
+"bookTitle": "Katzung's Basic & Clinical Pharmacology",
+"bookEdition": "16e",
+"bookChapter": "Ch. 9 Adrenoceptor Agonists & Sympathomimetic Drugs"
+},
+{
+"id": "GEN-PHARMA-ANS-D016",
+"subject": "PHARMA",
+"topic": "Autonomic Nervous System",
+"lectureLabel": "Autonomic Nervous System",
+"questionType": "MCQ",
+"stem": "Rebound nasal congestion after several days of oxymetazoline spray is called:",
+"choices": {
+"A": "Vasomotor rhinitis",
+"B": "Rhinitis medicamentosa",
+"C": "Allergic rhinitis",
+"D": "Atrophic rhinitis"
+},
+"correctAnswer": "B",
+"correctAnswerText": "Rhinitis medicamentosa",
+"rationale": "Prolonged alpha-agonist decongestant use causes rebound vasodilation and congestion when the drug wears off, so use is limited to about 3 days.",
+"choiceRationales": {
+"A": "Vasomotor rhinitis is not drug-induced.",
+"B": "Correct. Rebound congestion is **<u>rhinitis medicamentosa</u>**.",
+"C": "Allergic rhinitis is IgE-mediated.",
+"D": "Atrophic rhinitis involves mucosal atrophy."
 },
 "questionBankCategory": "GENERATED",
 "origin": "GENERATED",
@@ -4841,6 +5305,35 @@
 "bookTitle": "Katzung's Basic & Clinical Pharmacology",
 "bookEdition": "16e",
 "bookChapter": "Ch. 10 Adrenoceptor Antagonist Drugs"
+},
+{
+"id": "GEN-PHARMA-ANS-D017",
+"subject": "PHARMA",
+"topic": "Autonomic Nervous System",
+"lectureLabel": "Autonomic Nervous System",
+"questionType": "MCQ",
+"stem": "Which alpha-1 blocker is uroselective (alpha-1A) and least likely to lower BP?",
+"choices": {
+"A": "Tamsulosin",
+"B": "Terazosin",
+"C": "Prazosin",
+"D": "Doxazosin"
+},
+"correctAnswer": "A",
+"correctAnswerText": "Tamsulosin",
+"rationale": "Tamsulosin prefers alpha-1A receptors in the prostate and bladder neck, so it relieves BPH symptoms with less orthostatic hypotension.",
+"choiceRationales": {
+"A": "Correct. **<u>Tamsulosin</u>** is alpha-1A selective.",
+"B": "Terazosin is nonselective among alpha-1 subtypes.",
+"C": "Prazosin blocks all alpha-1 subtypes and lowers BP.",
+"D": "Doxazosin is nonselective among alpha-1 subtypes."
+},
+"questionBankCategory": "GENERATED",
+"origin": "GENERATED",
+"generationSource": "Written by Claude, patterned on this concept's samplex questions",
+"bookTitle": "Katzung's Basic & Clinical Pharmacology",
+"bookEdition": "16e",
+"bookChapter": "Ch. 10 Adrenoceptor Antagonist Drugs"
 }
 ],
 "Central alpha-2 agonists (clonidine, methyldopa)": [
@@ -4894,6 +5387,64 @@
 "B": "ARBs are contraindicated in pregnancy.",
 "C": "ACE inhibitors are contraindicated in pregnancy.",
 "D": "Correct. Methyldopa is used in pregnancy."
+},
+"questionBankCategory": "GENERATED",
+"origin": "GENERATED",
+"generationSource": "Written by Claude, patterned on this concept's samplex questions",
+"bookTitle": "Katzung's Basic & Clinical Pharmacology",
+"bookEdition": "16e",
+"bookChapter": "Ch. 9 Adrenoceptor Agonists & Sympathomimetic Drugs"
+},
+{
+"id": "GEN-PHARMA-ANS-D018",
+"subject": "PHARMA",
+"topic": "Autonomic Nervous System",
+"lectureLabel": "Autonomic Nervous System",
+"questionType": "MCQ",
+"stem": "Abrupt stopping of clonidine can cause:",
+"choices": {
+"A": "Severe hypotension",
+"B": "Hypoglycemia",
+"C": "Rebound hypertensive crisis",
+"D": "Bradycardia"
+},
+"correctAnswer": "C",
+"correctAnswerText": "Rebound hypertensive crisis",
+"rationale": "Clonidine lowers central sympathetic outflow; sudden withdrawal releases a surge of catecholamines, causing rebound hypertension, tachycardia and anxiety.",
+"choiceRationales": {
+"A": "Hypotension occurs on the drug, not after stopping.",
+"B": "Clonidine withdrawal does not cause hypoglycemia.",
+"C": "Correct. Withdrawal causes **<u>rebound hypertension</u>**.",
+"D": "Tachycardia, not bradycardia, follows withdrawal."
+},
+"questionBankCategory": "GENERATED",
+"origin": "GENERATED",
+"generationSource": "Written by Claude, patterned on this concept's samplex questions",
+"bookTitle": "Katzung's Basic & Clinical Pharmacology",
+"bookEdition": "16e",
+"bookChapter": "Ch. 9 Adrenoceptor Agonists & Sympathomimetic Drugs"
+},
+{
+"id": "GEN-PHARMA-ANS-D019",
+"subject": "PHARMA",
+"topic": "Autonomic Nervous System",
+"lectureLabel": "Autonomic Nervous System",
+"questionType": "MCQ",
+"stem": "Methyldopa can cause a positive Coombs test because it:",
+"choices": {
+"A": "Suppresses the marrow",
+"B": "Inhibits G6PD",
+"C": "Induces autoantibodies to red cells",
+"D": "Blocks folate absorption"
+},
+"correctAnswer": "C",
+"correctAnswerText": "Induces autoantibodies to red cells",
+"rationale": "Long-term methyldopa use produces a positive direct Coombs test in many patients and, rarely, autoimmune hemolytic anemia.",
+"choiceRationales": {
+"A": "Marrow suppression is not the mechanism.",
+"B": "It does not inhibit G6PD.",
+"C": "Correct. It induces **<u>red cell autoantibodies</u>**.",
+"D": "Methyldopa does not block folate absorption."
 },
 "questionBankCategory": "GENERATED",
 "origin": "GENERATED",
@@ -4990,6 +5541,64 @@
 "bookTitle": "Katzung's Basic & Clinical Pharmacology",
 "bookEdition": "16e",
 "bookChapter": "Ch. 10 Adrenoceptor Antagonist Drugs"
+},
+{
+"id": "GEN-PHARMA-ANS-D020",
+"subject": "PHARMA",
+"topic": "Autonomic Nervous System",
+"lectureLabel": "Autonomic Nervous System",
+"questionType": "MCQ",
+"stem": "Which beta blocker has INTRINSIC sympathomimetic activity?",
+"choices": {
+"A": "Propranolol",
+"B": "Atenolol",
+"C": "Metoprolol",
+"D": "Pindolol"
+},
+"correctAnswer": "D",
+"correctAnswerText": "Pindolol",
+"rationale": "Pindolol and acebutolol are partial agonists, so they cause less resting bradycardia and less lipid change than pure antagonists.",
+"choiceRationales": {
+"A": "Propranolol is a pure nonselective antagonist.",
+"B": "Atenolol is a pure beta-1 antagonist.",
+"C": "Metoprolol is a pure beta-1 antagonist.",
+"D": "Correct. **<u>Pindolol</u>** has intrinsic sympathomimetic activity."
+},
+"questionBankCategory": "GENERATED",
+"origin": "GENERATED",
+"generationSource": "Written by Claude, patterned on this concept's samplex questions",
+"bookTitle": "Katzung's Basic & Clinical Pharmacology",
+"bookEdition": "16e",
+"bookChapter": "Ch. 10 Adrenoceptor Antagonist Drugs"
+},
+{
+"id": "GEN-PHARMA-ANS-D021",
+"subject": "PHARMA",
+"topic": "Autonomic Nervous System",
+"lectureLabel": "Autonomic Nervous System",
+"questionType": "MCQ",
+"stem": "A diabetic on insulin is given propranolol. A specific concern is that it may:",
+"choices": {
+"A": "Mask hypoglycemic tachycardia",
+"B": "Cause ketoacidosis",
+"C": "Increase insulin secretion",
+"D": "Raise blood glucose sharply"
+},
+"correctAnswer": "A",
+"correctAnswerText": "Mask hypoglycemic tachycardia",
+"rationale": "Beta blockade hides the tachycardia and tremor that warn of hypoglycemia and can slow recovery from it. Sweating, a cholinergic sign, still occurs.",
+"choiceRationales": {
+"A": "Correct. Beta blockers **<u>mask hypoglycemia</u>** warning signs.",
+"B": "Ketoacidosis is not a beta-blocker effect.",
+"C": "Beta blockade does not increase insulin release.",
+"D": "The main concern is masked hypoglycemia, not hyperglycemia."
+},
+"questionBankCategory": "GENERATED",
+"origin": "GENERATED",
+"generationSource": "Written by Claude, patterned on this concept's samplex questions",
+"bookTitle": "Katzung's Basic & Clinical Pharmacology",
+"bookEdition": "16e",
+"bookChapter": "Ch. 10 Adrenoceptor Antagonist Drugs"
 }
 ],
 "Beta-2 agonists: asthma, tocolysis, hypokalemia and tremor": [
@@ -5043,6 +5652,35 @@
 "B": "Ipratropium is an antimuscarinic bronchodilator, not a beta-2 agonist.",
 "C": "Salbutamol is a short-acting beta-2 agonist used for relief of attacks.",
 "D": "Montelukast is a leukotriene receptor antagonist."
+},
+"questionBankCategory": "GENERATED",
+"origin": "GENERATED",
+"generationSource": "Written by Claude, patterned on this concept's samplex questions",
+"bookTitle": "Katzung's Basic & Clinical Pharmacology",
+"bookEdition": "16e",
+"bookChapter": "Ch. 9 Adrenoceptor Agonists & Sympathomimetic Drugs"
+},
+{
+"id": "GEN-PHARMA-ANS-D022",
+"subject": "PHARMA",
+"topic": "Autonomic Nervous System",
+"lectureLabel": "Autonomic Nervous System",
+"questionType": "MCQ",
+"stem": "High-dose salbutamol can cause which electrolyte change?",
+"choices": {
+"A": "Hypokalemia",
+"B": "Hypernatremia",
+"C": "Hypercalcemia",
+"D": "Hyperkalemia"
+},
+"correctAnswer": "A",
+"correctAnswerText": "Hypokalemia",
+"rationale": "Beta-2 stimulation activates the Na+/K+-ATPase and shifts potassium into cells, lowering serum potassium; it is even used to treat hyperkalemia.",
+"choiceRationales": {
+"A": "Correct. Beta-2 agonists shift K+ into cells, causing **<u>hypokalemia</u>**.",
+"B": "Sodium is not significantly changed.",
+"C": "Calcium is not significantly changed.",
+"D": "They lower, not raise, potassium."
 },
 "questionBankCategory": "GENERATED",
 "origin": "GENERATED",
@@ -5110,6 +5748,35 @@
 "bookTitle": "Katzung's Basic & Clinical Pharmacology",
 "bookEdition": "16e",
 "bookChapter": "Ch. 9 Adrenoceptor Agonists & Sympathomimetic Drugs"
+},
+{
+"id": "GEN-PHARMA-ANS-D023",
+"subject": "PHARMA",
+"topic": "Autonomic Nervous System",
+"lectureLabel": "Autonomic Nervous System",
+"questionType": "MCQ",
+"stem": "At low doses (1–2 mcg/kg/min), dopamine mainly acts on:",
+"choices": {
+"A": "D1 receptors in renal vessels",
+"B": "Alpha-1 receptors",
+"C": "Beta-2 receptors",
+"D": "Muscarinic receptors"
+},
+"correctAnswer": "A",
+"correctAnswerText": "D1 receptors in renal vessels",
+"rationale": "Low-dose dopamine stimulates D1 receptors, dilating renal and mesenteric vessels. Moderate doses add beta-1 inotropy, and high doses add alpha-1 vasoconstriction.",
+"choiceRationales": {
+"A": "Correct. Low doses act on **<u>D1 receptors</u>**.",
+"B": "Alpha-1 effects appear at high doses.",
+"C": "Dopamine has little beta-2 activity.",
+"D": "Dopamine does not act on muscarinic receptors."
+},
+"questionBankCategory": "GENERATED",
+"origin": "GENERATED",
+"generationSource": "Written by Claude, patterned on this concept's samplex questions",
+"bookTitle": "Katzung's Basic & Clinical Pharmacology",
+"bookEdition": "16e",
+"bookChapter": "Ch. 9 Adrenoceptor Agonists & Sympathomimetic Drugs"
 }
 ],
 "Epinephrine and norepinephrine receptor effects": [
@@ -5161,6 +5828,35 @@
 "B": "Norepinephrine has little beta-2 activity.",
 "C": "Correct. The baroreflex slows the heart.",
 "D": "Norepinephrine raises systolic and diastolic pressure through alpha-1 vasoconstriction."
+},
+"questionBankCategory": "GENERATED",
+"origin": "GENERATED",
+"generationSource": "Written by Claude, patterned on this concept's samplex questions",
+"bookTitle": "Katzung's Basic & Clinical Pharmacology",
+"bookEdition": "16e",
+"bookChapter": "Ch. 9 Adrenoceptor Agonists & Sympathomimetic Drugs"
+},
+{
+"id": "GEN-PHARMA-ANS-D024",
+"subject": "PHARMA",
+"topic": "Autonomic Nervous System",
+"lectureLabel": "Autonomic Nervous System",
+"questionType": "MCQ",
+"stem": "Norepinephrine infusion usually causes:",
+"choices": {
+"A": "Lower BP with tachycardia",
+"B": "Bronchodilation",
+"C": "Lower peripheral resistance",
+"D": "Higher BP with reflex slowing"
+},
+"correctAnswer": "D",
+"correctAnswerText": "Higher BP with reflex slowing",
+"rationale": "Norepinephrine acts on alpha-1 and beta-1 but little on beta-2, so peripheral resistance and BP rise, and the reflex vagal response often slows the heart despite direct beta-1 stimulation.",
+"choiceRationales": {
+"A": "It raises BP.",
+"B": "It has little beta-2 activity.",
+"C": "It raises peripheral resistance.",
+"D": "Correct. **<u>Alpha-1</u>** vasoconstriction raises BP and triggers reflex bradycardia."
 },
 "questionBankCategory": "GENERATED",
 "origin": "GENERATED",
@@ -5228,6 +5924,35 @@
 "bookTitle": "Katzung's Basic & Clinical Pharmacology",
 "bookEdition": "16e",
 "bookChapter": "Ch. 9 Adrenoceptor Agonists & Sympathomimetic Drugs"
+},
+{
+"id": "GEN-PHARMA-ANS-D025",
+"subject": "PHARMA",
+"topic": "Autonomic Nervous System",
+"lectureLabel": "Autonomic Nervous System",
+"questionType": "MCQ",
+"stem": "Adding a bulky alkyl group (such as isopropyl) to the amino nitrogen of a catecholamine increases:",
+"choices": {
+"A": "Beta receptor activity",
+"B": "MAO susceptibility",
+"C": "CNS penetration",
+"D": "Alpha receptor activity"
+},
+"correctAnswer": "A",
+"correctAnswerText": "Beta receptor activity",
+"rationale": "Larger substituents on the amino group raise beta activity and lower alpha activity, as with isoproterenol. Removing ring hydroxyls increases CNS entry and oral activity.",
+"choiceRationales": {
+"A": "Correct. Bulky N-substituents increase **<u>beta activity</u>**.",
+"B": "MAO action is reduced by alpha-carbon substitution.",
+"C": "CNS entry rises when ring hydroxyls are removed.",
+"D": "Alpha activity falls as the substituent grows."
+},
+"questionBankCategory": "GENERATED",
+"origin": "GENERATED",
+"generationSource": "Written by Claude, patterned on this concept's samplex questions",
+"bookTitle": "Katzung's Basic & Clinical Pharmacology",
+"bookEdition": "16e",
+"bookChapter": "Ch. 9 Adrenoceptor Agonists & Sympathomimetic Drugs"
 }
 ],
 "Autonomic receptors and transmitter fate": [
@@ -5281,6 +6006,35 @@
 "B": "Beta-1 receptors increase heart rate.",
 "C": "M3 receptors are on glands and smooth muscle.",
 "D": "Correct. Cardiac muscarinic receptors are M2."
+},
+"questionBankCategory": "GENERATED",
+"origin": "GENERATED",
+"generationSource": "Written by Claude, patterned on this concept's samplex questions",
+"bookTitle": "Katzung's Basic & Clinical Pharmacology",
+"bookEdition": "16e",
+"bookChapter": "Ch. 6 Introduction to Autonomic Pharmacology"
+},
+{
+"id": "GEN-PHARMA-ANS-D026",
+"subject": "PHARMA",
+"topic": "Autonomic Nervous System",
+"lectureLabel": "Autonomic Nervous System",
+"questionType": "MCQ",
+"stem": "Acetylcholine action at the synapse ends mainly by:",
+"choices": {
+"A": "Hydrolysis by acetylcholinesterase",
+"B": "Reuptake into the nerve",
+"C": "Diffusion into blood",
+"D": "Breakdown by MAO"
+},
+"correctAnswer": "A",
+"correctAnswerText": "Hydrolysis by acetylcholinesterase",
+"rationale": "Acetylcholine is hydrolyzed to choline and acetate within milliseconds; choline is then taken back up. Norepinephrine, by contrast, is mainly ended by reuptake (NET).",
+"choiceRationales": {
+"A": "Correct. **<u>Acetylcholinesterase</u>** ends ACh action.",
+"B": "Reuptake ends norepinephrine action.",
+"C": "Diffusion plays a minor role.",
+"D": "MAO breaks down catecholamines."
 },
 "questionBankCategory": "GENERATED",
 "origin": "GENERATED",
@@ -5348,6 +6102,66 @@
 "bookTitle": "Katzung's Basic & Clinical Pharmacology",
 "bookEdition": "16e",
 "bookChapter": "Ch. 2 Drug Receptors & Pharmacodynamics"
+},
+{
+"id": "GEN-PHARMA-ANS-D028",
+"subject": "PHARMA",
+"topic": "Autonomic Nervous System",
+"lectureLabel": "Autonomic Nervous System",
+"questionType": "MCQ",
+"stem": "Which drug is a selective beta-1 agonist used for cardiogenic shock?",
+"choices": {
+"A": "Isoproterenol",
+"B": "Terbutaline",
+"C": "Dobutamine",
+"D": "Phenylephrine"
+},
+"correctAnswer": "C",
+"correctAnswerText": "Dobutamine",
+"rationale": "Dobutamine mainly stimulates beta-1 receptors, increasing contractility with little change in heart rate or resistance.",
+"choiceRationales": {
+"A": "Isoproterenol stimulates beta-1 and beta-2 equally.",
+"B": "Terbutaline is a beta-2 agonist.",
+"C": "Correct. **<u>Dobutamine</u>** is beta-1 selective.",
+"D": "Phenylephrine is an alpha-1 agonist."
+},
+"questionBankCategory": "GENERATED",
+"origin": "GENERATED",
+"generationSource": "Written by Claude, patterned on this concept's samplex questions",
+"bookTitle": "Katzung's Basic & Clinical Pharmacology",
+"bookEdition": "16e",
+"bookChapter": "Ch. 9 Adrenoceptor Agonists & Sympathomimetic Drugs"
+}
+],
+"Amphetamine clinical uses": [
+{
+"id": "GEN-PHARMA-ANS-D027",
+"subject": "PHARMA",
+"topic": "Autonomic Nervous System",
+"lectureLabel": "Autonomic Nervous System",
+"questionType": "MCQ",
+"stem": "Amphetamine-type drugs are used clinically today mainly for:",
+"choices": {
+"A": "Asthma",
+"B": "Nasal decongestion",
+"C": "Septic shock",
+"D": "ADHD and narcolepsy"
+},
+"correctAnswer": "D",
+"correctAnswerText": "ADHD and narcolepsy",
+"rationale": "Amphetamines release catecholamines centrally and are used for ADHD and narcolepsy; their pressor and decongestant uses have been abandoned because of abuse and toxicity.",
+"choiceRationales": {
+"A": "Asthma is treated with selective beta-2 agonists.",
+"B": "Safer alpha agonists are used for decongestion.",
+"C": "Septic shock is treated with norepinephrine.",
+"D": "Correct. Their remaining uses are **<u>ADHD and narcolepsy</u>**."
+},
+"questionBankCategory": "GENERATED",
+"origin": "GENERATED",
+"generationSource": "Written by Claude, patterned on this concept's samplex questions",
+"bookTitle": "Katzung's Basic & Clinical Pharmacology",
+"bookEdition": "16e",
+"bookChapter": "Ch. 9 Adrenoceptor Agonists & Sympathomimetic Drugs"
 }
 ]
 },
