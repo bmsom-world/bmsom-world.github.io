@@ -48,7 +48,7 @@
       '<script src="/microbiology-reviewer-link.js?v=samplex" defer><\/script>' +
       '<script src="/samplex-repeat-evidence.js?v=2" defer><\/script>' +
       '<script src="/samplex-hub.js?v=135" defer><\/script>' +
-      '<script src="/lesson-notes.js?v=17" defer><\/script>' +
+      '<script src="/lesson-notes.js?v=18" defer><\/script>' +
       '<script src="/year3-hub.js?v=12" defer><\/script>' +
       '<script src="/bmsom-study-tips.js?v=2" defer><\/script>' +
       '<script src="/usmle-hub.js?v=39" defer><\/script>' +
@@ -56,7 +56,7 @@
       '<script src="/practice-bank.js?v=2" defer><\/script>' +
       '<script src="/notes-reader.js?v=7" defer><\/script>' +
       '<script src="/speed.js?v=1" defer><\/script>' +
-      '<script src="/ui-fixes.js?v=7" defer><\/script>' +
+      '<script src="/ui-fixes.js?v=8" defer><\/script>' +
       '<script src="/owner-lock.js?v=1" defer><\/script>' +
       '<style>#home .samplexTrends .samplexTrendHelp{display:none}</style>' +
       '<script>window.__BMSOM_PAGE_HASH=' + JSON.stringify(hash) + ';<\/script>';
