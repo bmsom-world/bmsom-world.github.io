@@ -1087,7 +1087,9 @@
       var row = '<li class="sxOlLi' + (x === L ? ' s-cur' : '') + '"><button type="button" class="sxOlLes" data-sbles="' + k + '" aria-expanded="' + open + '"><span class="sxOlCar">' + (open ? '▾' : '▸') + '</span><span class="sxOlN">' + (k + 1) + '.</span><span class="sxOlT">' + esc(x.short) + '</span><span class="sxOlP">' + x.done + '/' + x.total + '</span>' + sbMBar(x.done, x.total, x.bad) + '</button>';
       if (open) {
         var dom = function (e) { var best = '', n = -1; Object.keys(e.tps).forEach(function (t) { if (e.tps[t] > n) { n = e.tps[t]; best = t; } }); return best; };
-        var groups = x.list.map(dom), multi = groups.filter(function (g, i) { return g && groups.indexOf(g) === i; }).length > 1, last = null;
+        /* No source-topic sub-headers: a lesson's concepts read as one list
+           (biggest first, Unclassified last), so a header never repeats. */
+        var groups = x.list.map(dom), multi = false, last = null;
         row += '<ol class="sxOlCs">' + x.list.map(function (e, j) {
           var head = '';
           if (multi && groups[j] !== last) { last = groups[j]; head = '<li class="sxOlGrp" aria-hidden="true">' + esc(groups[j] || 'Other') + '</li>'; }
