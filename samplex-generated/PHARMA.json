@@ -8633,8 +8633,7 @@
 "A": "AT1 receptor",
 "B": "H1 receptor",
 "C": "H2 receptor",
-"D": "5-HT3 receptor",
-"E": "Kinin B2 receptor"
+"D": "5-HT3 receptor"
 },
 "correctAnswer": "C",
 "correctAnswerText": "H2 receptor",
@@ -8643,8 +8642,7 @@
 "A": "AT1 is blocked by valsartan.",
 "B": "H1 is blocked by cetirizine or diphenhydramine.",
 "C": "Correct. Famotidine blocks the **<u>H2 receptor</u>**.",
-"D": "5-HT3 is blocked by ondansetron.",
-"E": "Kinin B2 is blocked by icatibant."
+"D": "5-HT3 is blocked by ondansetron."
 },
 "questionBankCategory": "GENERATED",
 "origin": "GENERATED",
@@ -9526,11 +9524,11 @@
 "choices": {
 "A": "Increasing renin release",
 "B": "Direct tubular necrosis",
-"C": "Blocking renal vasodilator prostaglandins",
+"C": "Blocking renal prostaglandins",
 "D": "Blocking ADH"
 },
 "correctAnswer": "C",
-"correctAnswerText": "Blocking renal vasodilator prostaglandins",
+"correctAnswerText": "Blocking renal prostaglandins",
 "rationale": "In volume depletion, heart failure or cirrhosis, renal blood flow depends on vasodilator prostaglandins. NSAIDs remove them, constricting the afferent arteriole.",
 "choiceRationales": {
 "A": "NSAIDs tend to reduce renin.",
@@ -10001,10 +9999,10 @@
 "A": "Is a kappa antagonist",
 "B": "Is a full mu agonist",
 "C": "Blocks GABA receptors",
-"D": "Also inhibits serotonin and NE reuptake"
+"D": "Also blocks 5-HT reuptake"
 },
 "correctAnswer": "D",
-"correctAnswerText": "Also inhibits serotonin and NE reuptake",
+"correctAnswerText": "Also blocks 5-HT reuptake",
 "rationale": "Tramadol is a weak mu agonist that also blocks serotonin and norepinephrine reuptake, lowering the seizure threshold and causing serotonin syndrome with SSRIs or MAOIs.",
 "choiceRationales": {
 "A": "It is not a kappa antagonist.",
@@ -11036,10 +11034,10 @@
 "A": "Oral carbamazepine",
 "B": "IM haloperidol",
 "C": "Oral ethosuximide",
-"D": "IV fosphenytoin or levetiracetam"
+"D": "IV fosphenytoin"
 },
 "correctAnswer": "D",
-"correctAnswerText": "IV fosphenytoin or levetiracetam",
+"correctAnswerText": "IV fosphenytoin",
 "rationale": "After a benzodiazepine, a second-line IV drug (fosphenytoin, levetiracetam or valproate) is given; refractory cases need anesthetic doses of midazolam or propofol.",
 "choiceRationales": {
 "A": "Oral drugs act too slowly.",
@@ -11240,11 +11238,11 @@
 "choices": {
 "A": "Opening GABA-A channels",
 "B": "Blocking GABA reuptake",
-"C": "Irreversibly inhibiting GABA transaminase",
+"C": "Inhibiting GABA transaminase",
 "D": "Blocking SV2A"
 },
 "correctAnswer": "C",
-"correctAnswerText": "Irreversibly inhibiting GABA transaminase",
+"correctAnswerText": "Inhibiting GABA transaminase",
 "rationale": "Vigabatrin irreversibly inhibits GABA-T, the enzyme that breaks down GABA. Visual field loss limits its use. Tiagabine blocks GABA reuptake.",
 "choiceRationales": {
 "A": "Benzodiazepines enhance GABA-A opening.",
@@ -12336,11 +12334,11 @@
 "choices": {
 "A": "Acute dopamine excess",
 "B": "Serotonin depletion",
-"C": "Dopamine receptor supersensitivity",
+"C": "Receptor supersensitivity",
 "D": "Cholinergic blockade"
 },
 "correctAnswer": "C",
-"correctAnswerText": "Dopamine receptor supersensitivity",
+"correctAnswerText": "Receptor supersensitivity",
 "rationale": "Chronic D2 blockade up-regulates striatal dopamine receptors, causing involuntary orofacial movements. Antimuscarinics do not help and may worsen it; VMAT2 inhibitors are used.",
 "choiceRationales": {
 "A": "It follows chronic blockade, not acute excess.",
@@ -12661,16 +12659,16 @@
 "choices": {
 "A": "Physostigmine",
 "B": "Epinephrine",
-"C": "Dantrolene or bromocriptine",
+"C": "Dantrolene",
 "D": "Haloperidol"
 },
 "correctAnswer": "C",
-"correctAnswerText": "Dantrolene or bromocriptine",
+"correctAnswerText": "Dantrolene",
 "rationale": "Stopping the antipsychotic, cooling and fluids are first steps; dantrolene relaxes muscle and bromocriptine restores dopamine activity.",
 "choiceRationales": {
 "A": "Physostigmine treats anticholinergic toxicity.",
 "B": "Epinephrine has no role.",
-"C": "Correct. **<u>Dantrolene or bromocriptine</u>** treat NMS.",
+"C": "Correct. **<u>Dantrolene</u>** relaxes muscle; bromocriptine is another option.",
 "D": "More antipsychotic would worsen it."
 },
 "questionBankCategory": "GENERATED",
@@ -12986,11 +12984,11 @@
 "choices": {
 "A": "Renal failure",
 "B": "Hypoglycemia",
-"C": "Cardiac sodium channel blockade",
+"C": "Sodium channel blockade",
 "D": "Hepatic necrosis"
 },
 "correctAnswer": "C",
-"correctAnswerText": "Cardiac sodium channel blockade",
+"correctAnswerText": "Sodium channel blockade",
 "rationale": "TCAs block cardiac sodium channels, widening the QRS and causing arrhythmias, plus seizures and anticholinergic effects. Sodium bicarbonate is the antidote.",
 "choiceRationales": {
 "A": "Renal failure is not the main danger.",
@@ -15171,13 +15169,13 @@
 "questionType": "MCQ",
 "stem": "N-acetylcysteine acts as a mucolytic by:",
 "choices": {
-"A": "Breaking disulfide bonds in mucus",
+"A": "Cleaving disulfide bonds",
 "B": "Suppressing cough",
 "C": "Blocking histamine",
 "D": "Stimulating cilia"
 },
 "correctAnswer": "A",
-"correctAnswerText": "Breaking disulfide bonds in mucus",
+"correctAnswerText": "Cleaving disulfide bonds",
 "rationale": "The free sulfhydryl group of acetylcysteine cleaves disulfide bonds in mucoproteins, thinning mucus; it is also the paracetamol antidote.",
 "choiceRationales": {
 "A": "Correct. It breaks **<u>disulfide bonds</u>**.",
@@ -16612,10 +16610,10 @@
 "A": "Has no toxicity",
 "B": "Gives instant pain relief",
 "C": "Cures the disease",
-"D": "Slows joint damage and is well tolerated"
+"D": "It slows joint damage"
 },
 "correctAnswer": "D",
-"correctAnswerText": "Slows joint damage and is well tolerated",
+"correctAnswerText": "It slows joint damage",
 "rationale": "Methotrexate reduces inflammation and radiographic progression, partly by raising adenosine; it is the first-line DMARD and the base for combinations.",
 "choiceRationales": {
 "A": "It needs blood and liver monitoring.",
@@ -16700,11 +16698,11 @@
 "choices": {
 "A": "Increase its efficacy",
 "B": "Speed its excretion",
-"C": "Reduce mouth ulcers and GI toxicity",
+"C": "Reduce GI and mouth toxicity",
 "D": "Prevent hepatitis B"
 },
 "correctAnswer": "C",
-"correctAnswerText": "Reduce mouth ulcers and GI toxicity",
+"correctAnswerText": "Reduce GI and mouth toxicity",
 "rationale": "Folic acid or folinic acid reduces stomatitis, nausea and liver enzyme rises without losing the anti-arthritis effect.",
 "choiceRationales": {
 "A": "It does not increase efficacy.",
@@ -17415,12 +17413,12 @@
 "stem": "Febuxostat differs from allopurinol because it is:",
 "choices": {
 "A": "Renally contraindicated",
-"B": "A non-purine xanthine oxidase inhibitor",
+"B": "A non-purine XO inhibitor",
 "C": "A urate oxidase enzyme",
 "D": "A uricosuric"
 },
 "correctAnswer": "B",
-"correctAnswerText": "A non-purine xanthine oxidase inhibitor",
+"correctAnswerText": "A non-purine XO inhibitor",
 "rationale": "Febuxostat is a non-purine selective xanthine oxidase inhibitor that needs less dose change in kidney disease but may carry cardiovascular risk.",
 "choiceRationales": {
 "A": "It needs less renal adjustment.",
@@ -18790,11 +18788,11 @@
 "choices": {
 "A": "Blocks ENaC",
 "B": "Is a loop diuretic",
-"C": "Is more selective for mineralocorticoid receptors",
+"C": "More MR-selective",
 "D": "Does not cause hyperkalemia"
 },
 "correctAnswer": "C",
-"correctAnswerText": "Is more selective for mineralocorticoid receptors",
+"correctAnswerText": "More MR-selective",
 "rationale": "Spironolactone also blocks androgen and progesterone receptors, causing gynecomastia; eplerenone is more selective, though hyperkalemia still occurs.",
 "choiceRationales": {
 "A": "Amiloride blocks ENaC.",
@@ -19537,11 +19535,11 @@
 "choices": {
 "A": "Raise bradykinin",
 "B": "Inhibit chymase",
-"C": "Block the AT1 receptor itself",
+"C": "Block AT1 receptors",
 "D": "Inhibit renin"
 },
 "correctAnswer": "C",
-"correctAnswerText": "Block the AT1 receptor itself",
+"correctAnswerText": "Block AT1 receptors",
 "rationale": "Some angiotensin II is formed by non-ACE enzymes such as chymase; ARBs block AT1 receptors regardless of where angiotensin II comes from.",
 "choiceRationales": {
 "A": "ARBs do not raise bradykinin.",
@@ -19629,10 +19627,10 @@
 "A": "Tooth discoloration",
 "B": "Neural tube defects",
 "C": "Gray baby syndrome",
-"D": "Fetal renal damage and oligohydramnios"
+"D": "Fetal kidney damage"
 },
 "correctAnswer": "D",
-"correctAnswerText": "Fetal renal damage and oligohydramnios",
+"correctAnswerText": "Fetal kidney damage",
 "rationale": "In the second and third trimesters RAS blockade causes fetal renal failure, oligohydramnios, skull hypoplasia and death.",
 "choiceRationales": {
 "A": "Tooth discoloration is linked to tetracyclines.",
@@ -20499,13 +20497,13 @@
 "questionType": "MCQ",
 "stem": "Nitrates relieve exertional angina mainly by:",
 "choices": {
-"A": "Reducing preload through venodilation",
+"A": "Lowering preload",
 "B": "Increasing contractility",
 "C": "Raising afterload",
 "D": "Increasing heart rate"
 },
 "correctAnswer": "A",
-"correctAnswerText": "Reducing preload through venodilation",
+"correctAnswerText": "Lowering preload",
 "rationale": "Nitroglycerin releases NO, dilating veins more than arteries; lower preload reduces wall stress and myocardial oxygen demand.",
 "choiceRationales": {
 "A": "Correct. Nitrates **<u>reduce preload</u>**.",
@@ -20890,13 +20888,13 @@
 "questionType": "MCQ",
 "stem": "An absolute contraindication to fibrinolytic therapy is:",
 "choices": {
-"A": "Smoking",
-"B": "Age over 65",
-"C": "Prior intracranial hemorrhage",
-"D": "Diabetes"
+"A": "Current smoking",
+"B": "Age over 65 years",
+"C": "Prior brain hemorrhage",
+"D": "Well-controlled diabetes"
 },
 "correctAnswer": "C",
-"correctAnswerText": "Prior intracranial hemorrhage",
+"correctAnswerText": "Prior brain hemorrhage",
 "rationale": "Any previous intracranial hemorrhage, recent ischemic stroke, active bleeding or suspected aortic dissection rules out fibrinolysis.",
 "choiceRationales": {
 "A": "Smoking is not a contraindication.",
@@ -23032,16 +23030,16 @@
 "A": "Ceftriaxone",
 "B": "Metronidazole",
 "C": "Chloramphenicol",
-"D": "First-generation cephalosporins"
+"D": "Cefazolin"
 },
 "correctAnswer": "D",
-"correctAnswerText": "First-generation cephalosporins",
+"correctAnswerText": "Cefazolin",
 "rationale": "Cefazolin and other first-generation cephalosporins do not reach useful CSF levels; ceftriaxone, chloramphenicol and metronidazole do.",
 "choiceRationales": {
 "A": "Ceftriaxone is used for meningitis.",
 "B": "Metronidazole enters CSF well.",
 "C": "Chloramphenicol enters CSF well.",
-"D": "Correct. **<u>First-generation cephalosporins</u>** do not enter CSF well."
+"D": "Correct. **<u>Cefazolin</u>**, a first-generation cephalosporin, does not enter CSF well."
 },
 "questionBankCategory": "GENERATED",
 "origin": "GENERATED",
@@ -24120,10 +24118,10 @@
 "A": "Pseudomonas",
 "B": "Candida",
 "C": "Tuberculosis",
-"D": "Pneumocystis jirovecii pneumonia"
+"D": "Pneumocystis"
 },
 "correctAnswer": "D",
-"correctAnswerText": "Pneumocystis jirovecii pneumonia",
+"correctAnswerText": "Pneumocystis",
 "rationale": "In HIV with low CD4 counts and other immunosuppressed patients, co-trimoxazole prevents Pneumocystis pneumonia and toxoplasmosis.",
 "choiceRationales": {
 "A": "It does not cover Pseudomonas.",
@@ -26035,12 +26033,12 @@
 "stem": "A metabolic adverse effect common to HIV protease inhibitors is:",
 "choices": {
 "A": "Hypokalemia",
-"B": "Lipodystrophy and hyperlipidemia",
+"B": "Lipodystrophy",
 "C": "Hypoglycemia",
 "D": "Weight loss"
 },
 "correctAnswer": "B",
-"correctAnswerText": "Lipodystrophy and hyperlipidemia",
+"correctAnswerText": "Lipodystrophy",
 "rationale": "Protease inhibitors cause fat redistribution, insulin resistance and dyslipidemia; they also have many CYP3A4 interactions.",
 "choiceRationales": {
 "A": "Hypokalemia is not typical.",
@@ -28158,13 +28156,13 @@
 "questionType": "MCQ",
 "stem": "Polyethylene glycol (PEG) is used for bowel preparation because it is:",
 "choices": {
-"A": "An iso-osmotic, non-absorbed osmotic agent",
+"A": "A non-absorbed osmotic agent",
 "B": "A stool softener",
 "C": "A bulk-forming fiber",
 "D": "A stimulant laxative"
 },
 "correctAnswer": "A",
-"correctAnswerText": "An iso-osmotic, non-absorbed osmotic agent",
+"correctAnswerText": "A non-absorbed osmotic agent",
 "rationale": "PEG solutions retain water in the bowel without significant fluid or electrolyte shifts, cleansing the colon before colonoscopy.",
 "choiceRationales": {
 "A": "Correct. PEG is a **<u>non-absorbed osmotic</u>** agent.",
@@ -29219,13 +29217,13 @@
 "questionType": "MCQ",
 "stem": "Insulin glargine provides a peakless basal level because it:",
 "choices": {
-"A": "Forms a slowly dissolving precipitate",
+"A": "Precipitating under the skin",
 "B": "Is a rapid-acting analog",
 "C": "Binds albumin tightly",
 "D": "Is given IV"
 },
 "correctAnswer": "A",
-"correctAnswerText": "Forms a slowly dissolving precipitate",
+"correctAnswerText": "Precipitating under the skin",
 "rationale": "Glargine is soluble at acidic pH but precipitates at body pH under the skin, releasing insulin slowly over about 24 hours.",
 "choiceRationales": {
 "A": "Correct. It forms a **<u>slowly dissolving precipitate</u>**.",
@@ -33450,16 +33448,16 @@
 "questionType": "MCQ",
 "stem": "Lead inhibits which heme synthesis enzymes?",
 "choices": {
-"A": "ALA dehydratase and ferrochelatase",
+"A": "ALA dehydratase",
 "B": "Thymidylate synthase",
 "C": "Acetylcholinesterase",
 "D": "Cytochrome oxidase"
 },
 "correctAnswer": "A",
-"correctAnswerText": "ALA dehydratase and ferrochelatase",
+"correctAnswerText": "ALA dehydratase",
 "rationale": "Lead blocks ALA dehydratase and ferrochelatase, causing microcytic anemia with basophilic stippling.",
 "choiceRationales": {
-"A": "Correct. Lead inhibits **<u>ALA dehydratase and ferrochelatase</u>**.",
+"A": "Correct. Lead inhibits **<u>ALA dehydratase</u>** (and ferrochelatase).",
 "B": "5-FU inhibits thymidylate synthase.",
 "C": "Organophosphates inhibit acetylcholinesterase.",
 "D": "Cyanide inhibits cytochrome oxidase."
