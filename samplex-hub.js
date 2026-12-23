@@ -160,7 +160,8 @@
     '#sxHub .sxXp summary{cursor:pointer;font-weight:700;color:var(--blue)}',
     '#sxHub .sxOl{margin:10px 0 8px;border:1px solid var(--line);border-radius:6px;background:var(--p);overflow:hidden}#sxHub .sxOlTog{display:flex;justify-content:space-between;width:100%;text-align:left;background:none;border:0;padding:9px 12px;font:700 13px Arial,Helvetica,sans-serif;color:var(--ink);cursor:pointer}#sxHub .sxOlL,#sxHub .sxOlCs{list-style:none;margin:0;padding:0}#sxHub .sxOlL{max-height:42vh;overflow:auto;-webkit-overflow-scrolling:touch;border-top:1px solid var(--line)}#sxHub .sxOlLi+.sxOlLi{border-top:1px solid var(--line)}#sxHub .sxOlLes,#sxHub .sxOlC{display:flex;align-items:center;gap:8px;width:100%;background:none;border:0;text-align:left;font:inherit;color:var(--ink);cursor:pointer;min-height:40px}#sxHub .sxOlLes{padding:7px 12px;font-weight:700;font-size:14px}#sxHub .sxOlLi.s-cur>.sxOlLes{color:var(--blue)}#sxHub .sxOlCar{flex:none;width:1em;color:var(--mute)}#sxHub .sxOlC{padding:5px 12px 5px 34px;font-size:13px;color:var(--mute);border-left:3px solid transparent}#sxHub .sxOlC.s-cur{color:var(--ink);font-weight:700;background:var(--p2);border-left-color:var(--blue)}#sxHub .sxOlC.s-done .sxOlP{color:var(--okln);font-weight:700}#sxHub .sxOlC.s-part .sxOlP{color:var(--blue)}#sxHub .sxOlN{flex:none;min-width:1.7em;color:var(--mute);font-weight:700}#sxHub .sxOlT{flex:1;min-width:0}#sxHub .sxOlP{flex:none;font-size:12px;color:var(--mute)}#sxHub .sxOlBar{flex:none;width:56px;height:5px;border-radius:3px;background:var(--line);overflow:hidden;display:block}#sxHub .sxOlBar b{display:block;height:100%;background:var(--blue)}#sxHub .sxOlGrp{padding:7px 12px 2px 34px;font:700 10.5px Arial,Helvetica,sans-serif;letter-spacing:.05em;text-transform:uppercase;color:var(--mute)}' +
     '#sxHub .sxOlLes,#sxHub .sxOlC{flex-wrap:wrap;row-gap:4px}#sxHub .sxOlLes .sxOlBar,#sxHub .sxOlC .sxOlBar{order:9;flex:1 0 100%;width:auto;height:5px;margin:0 0 2px calc(1.7em + 8px)}#sxHub .sxOlLes .sxOlBar{margin-left:calc(2.7em + 16px);height:7px}#sxHub .sxOlBar.s-prog b{background:var(--blue)}#sxHub .sxOlBar.s-fix b{background:#e0a030}#sxHub .sxOlBar.s-ok b{background:#2fb36f}#sxHub .sxOlC.s-fixme .sxOlP{color:#d08a14;font-weight:700}#sxHub .sxOlC.s-done .sxOlP{color:#2fb36f}' +
-    '#sxHub .sxOlKey{display:flex;flex-wrap:wrap;gap:4px 12px;padding:0 12px 8px;font:600 11px Arial,Helvetica,sans-serif;color:var(--mute)}#sxHub .sxOlKey span{display:inline-flex;align-items:center;gap:5px}#sxHub .sxOlKey i{display:inline-block;width:14px;height:6px;border-radius:3px}#sxHub .sxOlKey .s-prog{background:var(--blue)}#sxHub .sxOlKey .s-fix{background:#e0a030}#sxHub .sxOlKey .s-ok{background:#2fb36f}#sxHub .sxOl.s-shut .sxOlKey{display:none}',
+    '#sxHub .sxOlKey{display:flex;flex-wrap:wrap;gap:4px 12px;padding:0 12px 8px;font:600 11px Arial,Helvetica,sans-serif;color:var(--mute)}#sxHub .sxOlKey span{display:inline-flex;align-items:center;gap:5px}#sxHub .sxOlKey i{display:inline-block;width:14px;height:6px;border-radius:3px}#sxHub .sxOlKey .s-prog{background:var(--blue)}#sxHub .sxOlKey .s-fix{background:#e0a030}#sxHub .sxOlKey .s-ok{background:#2fb36f}#sxHub .sxOl.s-shut .sxOlKey{display:none}' +
+    '#sxHub .katex{font-size:1.08em;color:inherit}#sxHub .katex-display{margin:.5em 0;overflow-x:auto;overflow-y:hidden;max-width:100%;padding:2px 0;-webkit-overflow-scrolling:touch}#sxHub .katex-display>.katex{white-space:nowrap}#sxHub .sxTex{white-space:nowrap}#sxHub span.katex:not(.katex-display .katex){display:inline-block;max-width:100%;overflow-x:auto;overflow-y:hidden;vertical-align:middle;padding:1px 0}',
     '#sxHub .sxOpts.s-tf{display:flex;flex-wrap:wrap;gap:8px}#sxHub .sxOpts.s-tf>.sxBlock{flex:1 1 40%;min-width:0;margin:0}#sxHub .sxOpts.s-tf.s-done>.sxBlock{flex-basis:100%}#sxHub .sxOpts.s-tf .s-L{display:none}#sxHub .sxOpts.s-tf .sxOpt{justify-content:center;text-align:center;font-weight:700;min-height:48px}',
     '#sxHub .sxcList{margin:8px 0 4px;border:1px solid var(--line);border-radius:6px;background:var(--p);overflow:hidden}#sxHub .sxcHd{font:700 11px Arial,Helvetica,sans-serif;letter-spacing:.05em;text-transform:uppercase;color:var(--mute);padding:7px 10px;border-bottom:1px solid var(--line)}#sxHub .sxcList ol{list-style:none;margin:0;padding:0}#sxHub .sxcList li+li{border-top:1px solid var(--line)}#sxHub .sxcItem{display:flex;gap:8px;align-items:baseline;width:100%;text-align:left;background:none;border:0;border-left:3px solid transparent;padding:7px 10px;font:inherit;font-size:13px;color:var(--mute);cursor:pointer}#sxHub .sxcItem.s-cur{border-left-color:var(--blue);color:var(--ink);font-weight:700;background:var(--p2)}#sxHub .sxcN{flex:none;min-width:2.2em}#sxHub .sxcT{flex:1;min-width:0}#sxHub .sxcM{flex:none;font-weight:700}#sxHub .sxcItem.s-ok .sxcM{color:var(--okln)}#sxHub .sxcItem.s-bad .sxcM{color:var(--badln)}',
     /* grouped matching sets */
@@ -277,7 +278,48 @@
     for (var i = 0; i < COLOR_RULES.length; i++) if (COLOR_RULES[i][1].test(text)) return COLOR_RULES[i][0];
     return '';
   }
+  /* Equations written as \( ... \) or \[ ... \] are kept exactly as typed
+     here (no line breaks, bold or colour inside them) and drawn by KaTeX
+     once the card is on screen. Text without those markers is untouched. */
+  var TEX_RE = /\\\[[\s\S]+?\\\]|\\\([\s\S]+?\\\)/g;
   function rich(s) {
+    var tex = [];
+    s = String(s == null ? '' : s).replace(TEX_RE, function (m) { tex.push(m); return '\u0000' + (tex.length - 1) + '\u0000'; });
+    var t = richCore(s);
+    return tex.length ? t.replace(/\u0000(\d+)\u0000/g, function (m, i) { return '<span class="sxTex">' + esc(tex[+i].replace(/\s*\n\s*/g, ' ')) + '</span>'; }) : t;
+  }
+  var texLoad = null, texBusy = false;
+  function texReady() {
+    if (texLoad) return texLoad;
+    texLoad = new Promise(function (ok, no) {
+      var css = document.createElement('link'); css.rel = 'stylesheet'; css.href = '/vendor/katex/katex.min.css'; document.head.appendChild(css);
+      var a = document.createElement('script'); a.src = '/vendor/katex/katex.min.js'; a.onerror = no;
+      a.onload = function () { var b = document.createElement('script'); b.src = '/vendor/katex/contrib/auto-render.min.js'; b.onload = ok; b.onerror = no; document.head.appendChild(b); };
+      document.head.appendChild(a);
+    });
+    return texLoad;
+  }
+  function texDraw(root) {
+    if (!root || texBusy) return;
+    var txt = root.textContent || '';
+    if (txt.indexOf('\\(') < 0 && txt.indexOf('\\[') < 0) return;
+    texReady().then(function () {
+      if (!window.renderMathInElement) return;
+      texBusy = true;
+      try { window.renderMathInElement(root, { delimiters: [{ left: '\\[', right: '\\]', display: true }, { left: '\\(', right: '\\)', display: false }], throwOnError: false, ignoredTags: ['script', 'noscript', 'style', 'textarea', 'pre', 'code', 'option', 'input'] }); }
+      catch (e) {}
+      texBusy = false;
+    }, function () { texLoad = null; });
+  }
+  var texObs = null, texT = 0, texRoot = null;
+  function texWatch(root) {
+    if (!root || !window.MutationObserver || root === texRoot) return;
+    if (texObs) texObs.disconnect(); texRoot = root;
+    texObs = new MutationObserver(function () { if (texBusy) return; clearTimeout(texT); texT = setTimeout(function () { texDraw(root); }, 30); });
+    texObs.observe(root, { childList: true, subtree: true, characterData: true });
+    texDraw(root);
+  }
+  function richCore(s) {
     var t = esc(s);
     t = t.replace(/&lt;(\/?)(u|b|i|em|strong|sup|sub)&gt;/gi, '<$1$2>').replace(/&lt;br\s*\/?&gt;/gi, '<br>');
     t = t.replace(/\*\*([\s\S]+?)\*\*/g, '<strong>$1</strong>');
@@ -3803,6 +3845,7 @@ function comparisonBoxes(parts, neutralFace) {
     return sxmBox('Previous item context',prior,false);
   }
   function renderCard() {
+    texWatch($('#sxHub'));
     if (S.tab === 'stats') { $('#sxCard').innerHTML = renderStats(); return; }
     if (S.tab === 'trend') { $('#sxCard').innerHTML = renderTrends(); return; }
     var el = $('#sxCard');
