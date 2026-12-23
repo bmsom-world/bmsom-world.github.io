@@ -1345,7 +1345,10 @@
     if (spec.kind === 'qc') return rel === '?' ? 'The relationship can’t be determined' : rich(it[0]) + ' <b>' + rel + '</b> ' + rich(it[1]);
     return 'If ' + rich(it[0]) + ' ' + (flip ? 'decreases' : 'increases') + ', ' + rich(it[1]) + ' <b>' + ({ up: 'increases', down: 'decreases', none: 'does not change' }[rel]) + '</b>';
   }
-  function qcBody(q, spec, x) {
+  function sxDisplayedChoiceLetters(q, x) {
+    return [q.key].concat(x && !x.ok && x.p !== q.key ? [x.p] : []).filter(function(l) { return q.letters.indexOf(l) >= 0; });
+  }
+  function qcBody(q, spec, x, ratioPlan) {
     var r = q.raw, list = qcButtonsList(q, spec, x);
     var h = '<div class="sxQcOpts" role="group" aria-label="Answer">' + list.map(function (b, k) {
       var cl = x ? (b.letter === q.key ? ' s-ok' : b.letter === x.p ? ' s-bad' : ' s-dim') : '';
@@ -1354,8 +1357,9 @@
     if (!x) return h;
     h += '<div class="sxFb ' + (x.ok ? 's-ok' : 's-bad') + '"><div class="sxVd">' + (x.ok ? '✔ Correct' : '✘ Not quite.') + '</div><div class="sxAns">' + qcAnswerText(q, spec, x) + '</div></div>';
     var why = function (l, label) {
-      var t = r.choiceRationales && r.choiceRationales[l];
-      return plain(t) ? '<div class="sxWhy rBlocks"><div class="s-h"><strong>' + label + '</strong></div>' + rationaleRich(t) + '</div>' : '';
+      var t = ratioPlan ? ratioPlan.texts[l] : r.choiceRationales && r.choiceRationales[l];
+      var title = ratioPlan && ratioPlan.labels[l] ? 'Shared explanation' : label;
+      return plain(t) ? '<div class="sxWhy rBlocks"><div class="s-h"><strong>' + title + '</strong></div>' + rationaleRich(t) + '</div>' : '';
     };
     h += why(q.key, 'Why');
     if (!x.ok && x.p && x.p !== q.key) h += why(x.p, 'Your pick');
@@ -3127,14 +3131,15 @@
         }).join('') + '</div>';
       if (x) {
         row += '<p class="sxGVerdict">' + (x.ok ? '✔ Correct · ' + esc(v.key) + '. ' + esc(plain(r.choices[v.key])) : '✘ You picked ' + esc(x.p) + '. Answer: ' + esc(v.key) + '. ' + esc(plain(r.choices[v.key]))) + '</p>';
-        var plan = sxChoiceRatioPlan(r, v.letters), main = plan ? plan.main : r.rationale;
+        var plan = sxChoiceRatioPlan(r, sxDisplayedChoiceLetters(v,x), null, v.key), main = plan ? plan.main : r.rationale;
         var keyWhy = plan ? plan.texts[v.key] : r.choiceRationales && r.choiceRationales[v.key];
         var pickWhy = !x.ok && (plan ? plan.texts[x.p] : r.choiceRationales && r.choiceRationales[x.p]);
         /* One note per item: the answer by name and why, then (only when wrong) why the pick doesn't fit. */
-        var kWhy = sxgWhyText(keyWhy) || sxgWhyText(main), pWhy = sxgWhyText(pickWhy);
+        var kWhy = sxgWhyText(keyWhy), pWhy = sxgWhyText(pickWhy);
         var kName = plain(r.choices[v.key]) || v.key, pName = x.ok ? '' : (plain(r.choices[x.p]) || x.p);
         var body = (kWhy ? '<div class="sxWhy rBlocks s-keyWhy"><strong>' + esc(kName) + '</strong>' + rationaleRich(kWhy) + '</div>' : '') +
-          (pWhy && plain(pWhy) !== plain(kWhy) ? '<div class="sxWhy rBlocks s-pickWhy"><strong>Why not ' + esc(pName) + '</strong>' + rationaleRich(pWhy) + '</div>' : '');
+          (pWhy && plain(pWhy) !== plain(kWhy) ? '<div class="sxWhy rBlocks s-pickWhy"><strong>Why not ' + esc(pName) + '</strong>' + rationaleRich(pWhy) + '</div>' : '') +
+          (plain(main) ? '<div class="sxXp rBlocks">' + rationaleRich(main) + '</div>' : '');
         if (body) row += '<details class="sxGWhy"' + (x.ok ? '' : ' open') + '><summary>Explanation</summary>' + body + '</details>';
       }
       return row + '</li>';
@@ -3529,11 +3534,11 @@ function comparisonBoxes(parts, neutralFace) {
         /(?:educational\s+objective|https?:\/\/|\]\(|[<>|*_`]|^\s*[-+•#]\s)/im.test(value.replace(/<br\s*\/?>/gi, ''))) return '';
     return value.normalize('NFC').replace(/<br\s*\/?>/gi, ' ').replace(/\s+/g, ' ').trim();
   }
-  function sxWithoutRepeatedMainChoiceBodies(main, choices, letters) {
+  function sxWithoutRepeatedMainChoiceBodies(main, choices, letters, originalChoices) {
     if (typeof main !== 'string' || !choices) return main;
     letters = letters || [];
-    var exact = {};
-    letters.forEach(function(l) { exact[l] = sxPlainRatioKey(choices[l]); });
+    var exact = {}, originals = {};
+    letters.forEach(function(l) { exact[l] = sxPlainRatioKey(choices[l]); originals[l] = sxPlainRatioKey(originalChoices && originalChoices[l]); });
     var parts = main.split(/((?:\r?\n[ \t]*\r?\n|<br\s*\/?>[ \t]*<br\s*\/?>)+)/gi), removed = false;
     for (var p = 0; p < parts.length; p += 2) {
       var block = parts[p], marks = [], m;
@@ -3541,14 +3546,14 @@ function comparisonBoxes(parts, neutralFace) {
       while ((m = re.exec(block))) marks.push({start:m.index,body:re.lastIndex,label:(m[2]||m[3]).toUpperCase()});
       if (!marks.length) {
         var whole = sxPlainRatioKey(block);
-        if (whole && letters.some(function(l) { return exact[l] === whole; })) { parts[p] = ''; removed = true; }
+        if (whole && letters.some(function(l) { return exact[l] === whole || originals[l] === whole; })) { parts[p] = ''; removed = true; }
         continue;
       }
       var keep = block.slice(0, marks[0].start);
       marks.forEach(function(cur, index) {
         var end = index + 1 < marks.length ? marks[index + 1].start : block.length;
-        var body = sxPlainRatioKey(block.slice(cur.body, end)), bare = body.replace(/^(?:in)?correct\b[.:,;\s-]*/i, '');
-        if (body && letters.indexOf(cur.label) >= 0 && (body === exact[cur.label] || letters.some(function(l) { return exact[l] && (exact[l] === body || exact[l] === bare); }))) removed = true;
+        var body = sxPlainRatioKey(block.slice(cur.body, end));
+        if (body && letters.indexOf(cur.label) >= 0 && body === exact[cur.label]) removed = true;
         else keep += block.slice(cur.start, end);
       });
       parts[p] = keep;
@@ -3577,80 +3582,29 @@ function comparisonBoxes(parts, neutralFace) {
       var group = groups.get(key) || [];
       group.push(l); groups.set(key,group);
     });
-    groups.forEach(function(ls) {
-      if (ls.length < 2) return;
-      labels[ls[0]] = ls;
-      ls.slice(1).forEach(function(l) { texts[l] = ''; });
-    });
     var cuts = Object.create(null);
     letters.forEach(function(l) { cuts[l] = cut && cut[l] ? [cut[l]] : []; });
-    if (key) sxMergeSharedWrong(r, letters, cut, key, texts, labels, cuts);
-    return {texts:texts, labels:labels, cuts:cuts, main:sxWithoutRepeatedMainChoiceBodies(r.rationale,comparable,letters)};
-  }
-  /* Wrong choices whose explanations say the same thing (the same trans
-     snippet, or the same sentence about a different drug) are shown once,
-     USMLE style, under "Choices A, B", with one copy of the trans snippet.
-     The answer key is never merged. */
-  function sxRatioWords(t, choice) {
-    var drop = Object.create(null);
-    plain(choice || '').toLowerCase().split(/[^a-z0-9]+/).forEach(function(w) { if (w) drop[w] = 1; });
-    return String(t || '').replace(/<[^>]+>|[*_`]/g, ' ').toLowerCase().split(/[^a-z0-9]+/).filter(function(w) { return w && !drop[w]; });
-  }
-  function sxRatioAlike(a, b) {
-    if (a.length < 4 || b.length < 4) return false;
-    var A = Object.create(null), B = Object.create(null), both = 0, all = 0, w;
-    a.forEach(function(x) { A[x] = 1; }); b.forEach(function(x) { B[x] = 1; });
-    for (w in A) { all++; if (B[w]) both++; }
-    for (w in B) if (!A[w]) all++;
-    return all > 0 && both / all >= 0.7;
-  }
-  function sxMergeSharedWrong(r, letters, cut, key, texts, labels, cuts) {
-    var heads = letters.filter(function(l) { return l !== key && (plain(texts[l]) || cuts[l].length) && !(labels[l] && labels[l].indexOf(key) >= 0); });
-    var member = Object.create(null);
-    letters.forEach(function(l) { if (labels[l]) labels[l].forEach(function(m) { member[m] = l; }); });
-    heads = heads.filter(function(l) { return !member[l] || member[l] === l; });
-    var ids = function(h) { return (labels[h] || [h]).map(function(m) { return cut && cut[m]; }).filter(Boolean); };
-    for (var i = 0; i < heads.length; i++) {
-      var h = heads[i]; if (!h) continue;
-      var textOnly = Object.create(null), group = (labels[h] || [h]).slice(), words = sxRatioWords(texts[h], r.choices[h]), joined = [texts[h]];
-      for (var j = i + 1; j < heads.length; j++) {
-        var o = heads[j]; if (!o) continue;
-        var sameCut = ids(h).some(function(x) { return ids(o).indexOf(x) >= 0; });
-        if (!sameCut && !sxRatioAlike(words, sxRatioWords(texts[o], r.choices[o]))) continue;
-        (labels[o] || [o]).forEach(function(m) { group.push(m); if (!sameCut) textOnly[m] = 1; });
-        if (plain(texts[o])) joined.push(texts[o]);
-        texts[o] = ''; delete labels[o]; heads[j] = null;
+    groups.forEach(function(ls) {
+      if (ls.length < 2) return;
+      // Only identical normalized bodies are shared. Preserve every distinct figure.
+      // Prefer the keyed option as the shared explanation's anchor if present.
+      var head = ls.indexOf(key) >= 0 ? key : ls[0], seen = new Set(), allCuts = [];
+      // A plural source label is redundant only when it names this exact group.
+      var tagged = /^\s*\(Choices ([A-J](?:[ \t]*(?:,[ \t]*(?:and[ \t]+)?|and[ \t]+|&[ \t]*)[A-J])*)\)[ \t]+/i.exec(texts[head]);
+      if (tagged) {
+        var named = tagged[1].replace(/,[ \t]*and[ \t]+/gi, ',').split(/[ \t]*(?:,|and|&)[ \t]*/i).map(function(l){return l.toUpperCase();});
+        var body = texts[head].slice(tagged[0].length);
+        if (new Set(named).size !== ls.length || named.length !== ls.length || !ls.every(function(l){return named.indexOf(l)>=0;}) || !/\S/.test(body)) return;
+        texts[head] = body;
       }
-      if (group.length < 2) continue;
-      group.sort(function(a, b) { return letters.indexOf(a) - letters.indexOf(b); });
-      labels[h] = group;
-      var jt = joined.filter(function(t) { return plain(t); }).map(function(t) { return String(t).trim(); });
-      texts[h] = (jt.length === group.length && sxSharedReason(r, group, jt)) || jt.join(' ');
-      var seen = Object.create(null), keep = [];
-      group.forEach(function(m) { (cut && cut[m] && !(textOnly[m] && keep.length) ? [cut[m]] : []).forEach(function(x) { if (!seen[x]) { seen[x] = 1; keep.push(x); } }); cuts[m] = []; });
-      cuts[h] = keep;
-    }
-  }
-  /* Shared reason for wrong choices that say the same thing: when each note
-     opens with its own choice's name, show the shortest once as "Each ...". */
-  function sxSharedReason(r, group, joined) {
-    var bodies = [], ok = group.length === joined.length;
-    group.forEach(function(m, i) {
-      if (!ok) return;
-      var t = String(joined[i] || '').trim(), n = plain(r.choices[m] || '').trim();
-      if (!n || t.toLowerCase().indexOf(n.toLowerCase()) !== 0) { ok = false; return; }
-      var rest = t.slice(n.length).replace(/^\s*(?:\([^)]*\)\s*)?/, '');
-      if (!/^[a-z]/.test(rest)) { ok = false; return; }
-      bodies.push(rest);
+      labels[head] = ls;
+      ls.forEach(function(l) {
+        (cuts[l] || []).forEach(function(id) { if (!seen.has(id)) { seen.add(id); allCuts.push(id); } });
+        if (l !== head) { texts[l] = ''; cuts[l] = []; }
+      });
+      cuts[head] = allCuts;
     });
-    if (ok && bodies.length) {
-      bodies.sort(function(a, b) { return a.length - b.length; });
-      return 'Each ' + bodies[0];
-    }
-    var names = group.map(function(m) { return plain(r.choices[m] || '').trim().toLowerCase(); }).filter(Boolean);
-    var short = joined.slice().sort(function(a, b) { return String(a).length - String(b).length; })[0];
-    if (short && !names.some(function(n) { return String(short).toLowerCase().indexOf(n) >= 0; })) return String(short).trim();
-    return '';
+    return {texts:texts, labels:labels, cuts:cuts, main:sxWithoutRepeatedMainChoiceBodies(r.rationale,comparable,letters,r.choiceRationales)};
   }
   /* Choice order. Plain multiple-choice questions show their choices in a new
      order each round, unless a choice points at other choices or at order
@@ -3783,7 +3737,7 @@ function comparisonBoxes(parts, neutralFace) {
         if (!tfRationalePlaceholder(sourceFalse)) mainRatio = sourceFalse;
       }
     }
-    var ratioPlan = x && !q.open && !worked && !tf ? sxChoiceRatioPlan(r,q.letters,q.cut,q.key) : null;
+    var ratioPlan = x && !q.open && !worked && !tf ? sxChoiceRatioPlan(r,qcs ? sxDisplayedChoiceLetters(q,x) : q.letters,qcs ? null : q.cut,q.key) : null;
     var ord = !q.open && !qcs && !tf && !tfl && !simpleTF && !idOpen && !worked ? sxChoiceOrder(q, r) : null, show = null;
     if (ord) { show = {}; var back = {}; ord.forEach(function(l, i) { var d = String.fromCharCode(65 + i); show[l] = d; back[d] = l; }); sxShown = { id: q.id, toOrig: back }; }
     else sxShown = { id: q.id, toOrig: null };
@@ -3805,7 +3759,7 @@ function comparisonBoxes(parts, neutralFace) {
         else html += '<div class="sxIdRow"><div class="sxAns" aria-live="polite">Answer: '+esc(idKey)+'</div><button type="button" class="sxNb" id="sxIdGradeCorrect">Correct</button><button type="button" class="sxBtn" id="sxIdGradeWrong">Wrong</button></div>';
       } else if (!x) html += '<div class="sxIdRow"><input class="sxIdIn" id="sxIdIn" placeholder="Type your answer" autocomplete="off"><button class="sxNb" id="sxIdGo">Check</button><button class="sxBtn" id="sxIdShow">Show answer</button></div>';
     } else if (qcs) {
-      html += qcBody(q, qcs, x);
+      html += qcBody(q, qcs, x, ratioPlan);
     } else {
       /* Each choice carries its own rationale directly underneath once answered. */
       var tfCuts = [];
