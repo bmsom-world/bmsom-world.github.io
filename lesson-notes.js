@@ -7,7 +7,7 @@
   'use strict';
   if (window.__bmsomLessonNotes) return;
   window.__bmsomLessonNotes = true;
-  var VER = '11';
+  var VER = '12';
   var BASE = '/lesson-notes/';
   var IDX = {}, LES = {}, SRCH = {};
   /* Katzung 16e chapters for each lesson (Drive file ids) */
@@ -50,9 +50,10 @@
     '.lnToc a.on{background:#3a2c1c;color:#ffe3ad!important}',
     '.lnArt{min-width:0}',
     '.lnSec{scroll-margin-top:70px}',
-    '.lnBookOn .lnArt,.lnBookOn .lnToc,.lnBookOn .lnHYBtn,.lnBookOn .lnFindBtn,.lnBookOn .lnTocBtn{display:none!important}.lnBookOn .lnBody{display:block!important}.lnBook{display:none}.lnBookOn .lnBook{display:block}',
+    '.lnBookOn .lnBody>.lnArt,.lnBookOn .lnToc,.lnBookOn .lnHYBtn,.lnBookOn .lnFindBtn,.lnBookOn .lnTocBtn{display:none!important}.lnBookOn .lnBody{display:block!important}.lnBook{display:none}.lnBookOn .lnBook{display:block}',
     '.lnBookTabs{display:flex;flex-wrap:wrap;gap:6px;align-items:center;margin:0 0 8px}.lnBookTab{appearance:none;border:1px solid #80c5c5;background:#fff;color:#006d6d;border-radius:16px;padding:5px 11px;font:600 12.5px Arial,sans-serif;cursor:pointer}.lnBookTab.on{background:#008b8b;color:#fff;border-color:#008b8b}',
     '.lnBookOpen{margin-left:auto;font:600 12.5px Arial,sans-serif;background:#fff;color:#006d6d!important;border:1px solid #80c5c5;border-radius:16px;padding:5px 11px;text-decoration:none!important}.lnBookF{display:block;width:100%;height:calc(100vh - 210px);min-height:480px;border:0;border-radius:8px;background:#fff}',
+    '.lnBookHead{font:800 18px/1.3 Poppins,Arial,sans-serif;color:#fff;background:#008b8b;border-radius:8px;padding:10px 14px;margin:4px 0 8px}.lnBookHead small{display:block;font:400 12.5px/1.4 Arial,sans-serif;opacity:.9;margin-top:3px}.lnBookWait{color:#666}',
     '.lnRoot .lnBar .lnBookBtn[aria-pressed="true"]{background:#008b8b!important;color:#fff!important;border-color:#008b8b!important}',
     '.lnHub .lnHead{background:#fff;border:0;border-top:4px solid #008b8b;border-radius:10px}.lnHub .lnHead h2{color:#006d6d!important;font-family:Poppins,Arial,sans-serif}',
     '.lnHubInline{background:#fff;color:#111;border:1px solid #80c5c5;border-top:4px solid #008b8b;border-radius:12px;padding:12px 14px;margin:14px 0}',
@@ -387,15 +388,28 @@
     var chs = bookOf(L), box = null;
     function show(i) {
       box.querySelectorAll('.lnBookTab').forEach(function (t, k) { t.classList.toggle('on', k === i); });
-      box.querySelector('iframe').src = 'https://drive.google.com/file/d/' + chs[i][2] + '/preview';
       box.querySelector('.lnBookOpen').href = 'https://drive.google.com/file/d/' + chs[i][2] + '/view';
+      var art = box.querySelector('.lnBookArt');
+      art.innerHTML = '<p class="lnBookWait">Loading\u2026</p>';
+      getLesson(L.subject || 'PHARMA', 'book/ch' + chs[i][0]).then(function (B) {
+        var ctr, html = '<div class="lnBookHead">Chapter ' + chs[i][0] + ' \u00b7 ' + esc(B.title) + '<small>Study notes for this Katzung chapter. Tap Book PDF to read the book itself.</small></div>';
+        (B.sections || []).forEach(function (s) {
+          var lvl = Math.min(4, s.l || 1), tag = lvl === 1 ? 'h3 class="lnH1"' : 'h4 class="lnH2"'; ctr = { n: 0 };
+          html += '<section class="lnSec lnL' + lvl + '" id="s-' + esc(s.id) + '"><' + tag + '><span class="lnNum">' + esc(s.n) + '</span>' + esc(s.t) + '</' + tag.split(' ')[0] + '>' +
+            (s.b || []).map(function (b) { return blockHtml(b, s.id, ctr, BASE); }).join('') + '</section>';
+        });
+        art.innerHTML = html;
+      }).catch(function () {
+        art.innerHTML = '<iframe class="lnBookF" title="Katzung chapter" loading="lazy" src="https://drive.google.com/file/d/' + chs[i][2] + '/preview"></iframe>';
+      });
+      try { box.scrollIntoView({ block: 'start' }); } catch (e) {}
     }
     b.onclick = function () {
       var on = !root.classList.contains('lnBookOn');
       if (on && !box) {
         box = document.createElement('div'); box.className = 'lnBook';
         box.innerHTML = '<div class="lnBookTabs">' + chs.map(function (c, k) { return '<button type="button" class="lnBookTab" data-i="' + k + '">Ch ' + c[0] + ' \u00b7 ' + esc(c[1]) + '</button>'; }).join('') +
-          '<a class="lnBookOpen" target="_blank" rel="noopener">Open in Drive \u2197</a></div><iframe class="lnBookF" title="Katzung chapter" loading="lazy" allow="autoplay"></iframe>';
+          '<a class="lnBookOpen" target="_blank" rel="noopener">Book PDF \u2197</a></div><article class="lnArt lnBookArt"></article>';
         box.querySelector('.lnBookTabs').onclick = function (e) { var t = e.target.closest('.lnBookTab'); if (t) show(+t.getAttribute('data-i')); };
         root.querySelector('.lnBody').appendChild(box); show(0);
       }
