@@ -1730,7 +1730,7 @@
       if(button)button.setAttribute('aria-pressed',String(bank===name));
     });
     var title=$('.usTitle',mounted.sec), band=$('.usBand',mounted.sec);
-    if(title)title.textContent=nb?nb.name+' · Samplex Hub':'USMLE Question Bank';
+    if(title)title.textContent=nb?nb.name+' · Samplex':'USMLE Question Bank';
     if(band)band.textContent=nb?nb.name:'USMLE';
     var legend=$('#usSavedLegend',mounted.sec);if(legend)legend.textContent=nb?nb.name+' progress is saved separately in this browser.':'Your answers and stars are saved in this browser, so reloading keeps your progress.';
     var select=$('#usSubj',mounted.sec);if(select&&select.parentElement)select.parentElement.hidden=!!nb;
@@ -1875,7 +1875,7 @@
     var band = $('.usBand', mounted.sec); if (band) band.textContent = code;
     var title = $('.usTitle', mounted.sec);
     var nice = (subjectList().filter(function (x) { return x.code === code; })[0] || {}).name || code;
-    if (title) title.textContent = 'Samplex Hub · ' + nice;
+    if (title) title.textContent = 'Samplex · ' + nice;
     var sub = $('#usSub', mounted.sec); if (sub) sub.textContent = 'Loading…';
     $('#usFilters').hidden = false;
     $('#usFilters').innerHTML = '<div class="usLoad" id="usLoad" style="margin:0">Loading questions…</div>';

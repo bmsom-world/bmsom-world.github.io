@@ -28,7 +28,7 @@
     function note() {
       if (!newer || document.getElementById('sxNewBuild')) return;
       var b = document.createElement('button'); b.id = 'sxNewBuild'; b.type = 'button';
-      b.textContent = 'The Samplex Hub was updated. Tap to reload.';
+      b.textContent = 'Samplex was updated. Tap to reload.';
       b.style.cssText = 'position:fixed;left:50%;top:calc(10px + env(safe-area-inset-top,0px));transform:translateX(-50%);z-index:2147483646;padding:7px 14px;border-radius:999px;border:1px solid #73a8ff;background:#15143c;color:#edefff;font:600 13px/1.3 system-ui,sans-serif;cursor:pointer;box-shadow:0 3px 14px rgba(0,0,0,.35)';
       b.onclick = function () { location.reload(); };
       document.body.appendChild(b);
@@ -4571,7 +4571,7 @@ function comparisonBoxes(parts, neutralFace) {
     var sec = document.createElement('section');
     sec.id = 'sxHub';
     sec.innerHTML =
-      '<div class="sxHead"><div class="sxHL"><div class="sxTitle" role="heading" aria-level="2">Samplex Hub · ' + esc(subjectName()) + '</div><p id="sxSub">Loading…</p><button class="sxBtn" id="sxSync" aria-live="polite">Waiting for response sync…</button>' + subjectSwitcher() + '</div><div class="sxBand">' + esc(SUBJ) + '</div></div>' +
+      '<div class="sxHead"><div class="sxHL"><div class="sxTitle" role="heading" aria-level="2">Samplex · ' + esc(subjectName()) + '</div><p id="sxSub">Loading…</p><button class="sxBtn" id="sxSync" aria-live="polite">Waiting for response sync…</button>' + subjectSwitcher() + '</div><div class="sxBand">' + esc(SUBJ) + '</div></div>' +
       '<div class="sxBar"><div class="sxPill" id="sxScore">0 / 0 correct</div><div class="sxBtns">' +
       '<button class="sxBtn" id="sxRounds" title="Continue, new round, mistakes only and more">🔁 Change round</button>' +
       '<button class="sxBtn" id="sxShuffle">🔀 Shuffle</button><button class="sxBtn" id="sxToLessons">Lessons ↓</button><button class="sxBtn" id="sxFlagsBtn" hidden>⚑ COTE</button></div></div>' +
@@ -4684,7 +4684,7 @@ function comparisonBoxes(parts, neutralFace) {
     var band = $('.sxBand', mounted.sec); if (band) band.textContent = code;
     var title = $('.sxTitle', mounted.sec);
     var nice = (subjectList().filter(function (x) { return x.code === code; })[0] || {}).name || code;
-    if (title) title.textContent = 'Samplex Hub · ' + nice;
+    if (title) title.textContent = 'Samplex · ' + nice;
     var sub = $('#sxSub', mounted.sec); if (sub) sub.textContent = 'Loading…';
     $('#sxFilters').hidden = false;
     $('#sxFilters').innerHTML = '<div class="sxLoad" id="sxLoad" style="margin:0">Loading questions…</div>';
@@ -4758,7 +4758,7 @@ function comparisonBoxes(parts, neutralFace) {
     if (bar && (bar.dataset.year !== want || !bar.isConnected)) { bar.remove(); bar = null; }
     if (bar || !tools) return;
     bar = document.createElement('button'); bar.type = 'button'; bar.className = 'sxYearBar'; bar.dataset.year = want;
-    bar.innerHTML = '<span>Year ' + want + ' Samplex Hub<small>Past exam questions for every Year ' + want + ' subject</small></span><i>Open ↓</i>';
+    bar.innerHTML = '<span>Year ' + want + ' Samplex<small>Past exam questions for every Year ' + want + ' subject</small></span><i>Open ↓</i>';
     bar.onclick = function () { setHomeYear(want); };
     if (y3) grid.parentElement.insertBefore(bar, grid); else tools.after(bar);
   }

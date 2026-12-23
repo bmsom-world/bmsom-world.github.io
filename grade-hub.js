@@ -346,10 +346,10 @@
     var sec = h('section'); sec.id = 'bmsomGradeHub'; sec.setAttribute('aria-labelledby', 'ghTitle');
     var head = h('div', 'ghHead');
     var left = h('div');
-    left.appendChild(h('p', 'ghKick', '✦ Grade Hub'));
+    left.appendChild(h('p', 'ghKick', '✦ Grade Calculator'));
     var t = h('h3', 'ghTitle', 'Your grades, every subject'); t.id = 'ghTitle'; left.appendChild(t);
     left.appendChild(h('p', 'ghSub', 'Type your scores and the hub works out your grade and what you need on the rest. Kept closed until you open it.'));
-    var btn = h('button', 'ghBtn ghPrimary', 'Open Grade Hub'); btn.type = 'button'; btn.id = 'ghToggle'; btn.setAttribute('aria-expanded', 'false'); btn.setAttribute('aria-controls', 'ghBody');
+    var btn = h('button', 'ghBtn ghPrimary', 'Open Grade Calculator'); btn.type = 'button'; btn.id = 'ghToggle'; btn.setAttribute('aria-expanded', 'false'); btn.setAttribute('aria-controls', 'ghBody');
     head.appendChild(left); head.appendChild(btn); sec.appendChild(head);
     var body = h('div', 'ghBody'); body.id = 'ghBody'; body.hidden = true; sec.appendChild(body);
     btn.addEventListener('click', function () { S.open ? closeHub() : openHub(); });
@@ -382,7 +382,7 @@
     var body = $('ghBody'), btn = $('ghToggle');
     S.open = false; S.edit = false;
     if (body) { body.hidden = true; body.innerHTML = ''; }
-    if (btn) { btn.textContent = 'Open Grade Hub'; btn.setAttribute('aria-expanded', 'false'); btn.className = 'ghBtn ghPrimary'; }
+    if (btn) { btn.textContent = 'Open Grade Calculator'; btn.setAttribute('aria-expanded', 'false'); btn.className = 'ghBtn ghPrimary'; }
   }
 
   function buildBody() {
@@ -685,13 +685,13 @@
     var box = $('bmsomGradeHubLink');
     if (!box) {
       box = h('div'); box.id = 'bmsomGradeHubLink';
-      box.appendChild(h('span', null, '📊 Your ' + subj(code).name + ' grades are in the Grade Hub at the bottom of the home page.'));
+      box.appendChild(h('span', null, '📊 Your ' + subj(code).name + ' grades are in the Grade Calculator on the home page.'));
       var b = h('button', null, 'Open my grades'); b.type = 'button'; box.appendChild(b);
       b.addEventListener('click', function () { goToHub(box.dataset.code); });
       ledger.parentNode.insertBefore(box, ledger);
     }
     box.dataset.code = code; box.hidden = false;
-    box.firstChild.textContent = '📊 Your ' + subj(code).name + ' grades are in the Grade Hub at the bottom of the home page.';
+    box.firstChild.textContent = '📊 Your ' + subj(code).name + ' grades are in the Grade Calculator on the home page.';
   }
   function goToHub(code) {
     try { if (typeof showStudyModeHub === 'function') showStudyModeHub(); } catch (e) {}

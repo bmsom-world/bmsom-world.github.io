@@ -7,7 +7,7 @@
   'use strict';
   if (window.__bmsomLessonNotes) return;
   window.__bmsomLessonNotes = true;
-  var VER = '37';
+  var VER = '38';
   var BASE = '/lesson-notes/';
   var IDX = {}, LES = {}, SRCH = {};
   /* Katzung 16e chapters for each lesson (Drive file ids) */
@@ -243,7 +243,7 @@
     '.lnFSub{display:flex;flex-wrap:wrap;gap:5px;align-items:center;margin:0 0 6px}.lnFSub .lnFGL{flex-basis:100%}.lnSChip{border:1px solid rgba(255,255,255,.4);background:transparent;color:#fff;border-radius:16px;padding:4px 10px;font:600 12.5px/1.25 system-ui,sans-serif;cursor:pointer}.lnSChip small{opacity:.7;font-weight:500;margin-left:4px}.lnSChip.has::before{content:"";display:inline-block;width:6px;height:6px;border-radius:50%;background:#ffd27a;margin-right:5px;vertical-align:1px}.lnSChip.on{background:#fff;color:#006d6d;border-color:#fff}',
     '.lnNone{max-width:520px;margin:40px auto;text-align:center;color:#fff;font:15px/1.5 system-ui,sans-serif}.lnNone p{margin:0 0 14px}.lnNone .lnBtn{margin:0 4px}',
     '.lnTabOff,#home .lnTabOff{display:none!important}#year3.lnSxOnly>:not(#sxHub):not(.sxYearBar){display:none!important}',
-    '#lnTabs{position:sticky;top:0;z-index:50;display:flex;align-items:center;gap:6px;margin:10px 0 12px;padding:7px 6px;background:rgba(15,21,29,.94);-webkit-backdrop-filter:blur(8px);backdrop-filter:blur(8px);border:1px solid rgba(231,192,120,.3);border-radius:14px}',
+    '#lnTabs{position:sticky;top:0;z-index:50;display:flex;align-items:center;gap:6px;margin:6px 0 10px!important;padding:7px 6px;background:rgba(15,21,29,.94);-webkit-backdrop-filter:blur(8px);backdrop-filter:blur(8px);border:1px solid rgba(231,192,120,.3);border-radius:14px}',
     '#lnTabs .lnTabArr{flex:0 0 auto;width:38px;height:38px;border-radius:50%;border:1px solid rgba(231,192,120,.45);background:transparent;color:#f5e8cf;font:700 20px/1 system-ui,sans-serif;cursor:pointer;padding:0}#lnTabs .lnTabArr:disabled{opacity:.3;cursor:default}',
     '#lnTabs .lnTabList{flex:1;display:flex;gap:6px;overflow-x:auto;scrollbar-width:none;justify-content:center}#lnTabs .lnTabList::-webkit-scrollbar{display:none}',
     '#lnTabs .lnTabB{flex:0 0 auto;border:1px solid transparent;background:transparent;color:#d9d2c3;border-radius:19px;padding:8px 14px;font:600 14px/1.2 system-ui,sans-serif;cursor:pointer;white-space:nowrap}#lnTabs .lnTabB.on{background:#f5e8cf;color:#1b2330;border-color:#f5e8cf}',
@@ -278,6 +278,7 @@
     '@media(max-width:640px){#lnHome .lnxHead{grid-template-columns:1fr}#lnHome .lnxBand{order:-1;padding:9px;min-width:0}#lnHome .lnxChips{flex-wrap:nowrap;overflow-x:auto;padding-bottom:4px}#lnHome .lnxChip{flex:none;white-space:nowrap}#lnHome .lnxLab{width:52px}}',
     '#savedProgressHome,.nrCont{display:none!important}',
     '#lnHome .lnArt{box-shadow:none!important;border:0!important;border-radius:0!important;max-width:none!important}#lnHome .lnHead{border-radius:0!important;box-shadow:none!important}#lnHome .lnToc{border-radius:0!important}',
+    '#home .homeHeader{margin-bottom:0!important}#home .homeHeader+*:empty{display:none!important}',
     '.lnHomeTH{display:flex;align-items:baseline;gap:12px;margin:18px 0 8px;padding-bottom:8px;border-bottom:1px solid rgba(231,192,120,.35)}.lnHomeTH span{font:500 clamp(22px,2.4vw,30px)/1.2 "Cinzel",Georgia,serif;color:#f5e8cf}.lnHomeTH small{font:600 12px "DM Sans",Arial,sans-serif;color:#a9a698;letter-spacing:.06em}',
     '.lnOpenCard{display:flex;align-items:center;justify-content:space-between;gap:12px;background:#fff;color:#111;border:1px solid #80c5c5;border-left:5px solid #008b8b;border-radius:10px;padding:12px 14px}.lnOpenCard b{display:block;font:700 16px/1.3 Poppins,Arial,sans-serif;color:#006d6d}.lnOpenCard span{font-size:13px;color:#555}',
     '.lnOpenCard .lnOpenNotes{background:#008b8b!important;color:#fff!important;border-color:#008b8b!important}',
@@ -819,7 +820,7 @@
       var nOn = cur.length > 1 ? cur.length : (one && cur[0] !== versionsOf(one)[0].s ? 1 : 0);
       var title = cur.length > 1 ? cur.length + ' lessons together' : one ? one.title : '';
       pg.innerHTML =
-        '<div class="lnxHead"><div class="lnxHL"><h2 class="lnxTitle">Trans Hub \u00b7 ' + esc(x.name) + '</h2><p>' + esc(stats) + '</p>' +
+        '<div class="lnxHead"><div class="lnxHL"><h2 class="lnxTitle">Transes \u00b7 ' + esc(x.name) + '</h2><p>' + esc(stats) + '</p>' +
           '<div class="lnxHRow"><label class="lnxSubj"><span>Subject</span><select aria-label="Subject">' + sel + '</select></label>' +
           (x.tip ? '<button type="button" class="lnxBtn lnxTip">\ud83d\udca1 Study tips</button>' : '') + '</div></div>' +
           '<div class="lnxBand">' + esc(y3 ? 'YEAR 3' : (x.code || '').replace(/^Y3:/, '').slice(0, 7)) + '</div></div>' +
@@ -957,7 +958,7 @@
     clr.onclick = function () { order = []; box.querySelectorAll('.lnHubCk input').forEach(function (i) { i.checked = false; }); upd(); };
   }
   function renderHubPage(pg, subj) {
-    pg.querySelector('.lnTT').textContent = 'Trans Hub';
+    pg.querySelector('.lnTT').textContent = 'Transes';
     Promise.all([getIdx(subj), getMarks(subj)]).then(function (r) {
       if (!pageOpen) return;
       var host = pg.querySelector('.lnHost');
@@ -1091,10 +1092,10 @@
     g2.classList.add('lnGone'); if (g3) g3.classList.add('lnGone');
     document.querySelectorAll('#year3 .lnHomeTH').forEach(function (h) { h.classList.add('lnGone'); });
     var hd = [].filter.call(g2.parentNode.children, function (e) { return e.classList.contains('lnHomeTH'); })[0];
-    if (!hd) { hd = document.createElement('div'); hd.className = 'lnHomeTH'; hd.innerHTML = '<span>\ud83d\udcda Trans Hub</span>'; g2.parentNode.insertBefore(hd, g2); }
+    if (!hd) { hd = document.createElement('div'); hd.className = 'lnHomeTH'; hd.innerHTML = '<span>\ud83d\udcda Transes</span>'; g2.parentNode.insertBefore(hd, g2); }
     if (!homeBox || !homeBox.isConnected) {
       homeBox = document.getElementById('lnHome');
-      if (!homeBox) { homeBox = document.createElement('div'); homeBox.id = 'lnHome'; homeBox.className = 'lnRoot'; homeBox.setAttribute('role', 'region'); homeBox.setAttribute('aria-label', 'Trans Hub'); }
+      if (!homeBox) { homeBox = document.createElement('div'); homeBox.id = 'lnHome'; homeBox.className = 'lnRoot'; homeBox.setAttribute('role', 'region'); homeBox.setAttribute('aria-label', 'Transes'); }
       hd.after(homeBox);
       var cur = '';
       try { cur = localStorage.getItem('bmsomHomeSubj') || ''; if (!cur) { var g = localStorage.getItem('bmsomNotesLast') || ''; cur = g.split('/')[0]; } } catch (e) {}
@@ -1104,9 +1105,9 @@
   }
   /* home page split into screens: one section shows at a time, picked from the tab bar or its arrows */
   var TABS = [
-    { k: 'tr', l: '\ud83d\udcda Trans Hub', q: ['#lnHome'] },
-    { k: 'sx', l: '\ud83e\uddea Samplex Hub', q: ['#sxHub.sxHubHome', '.sxYearBar'] },
-    { k: 'gr', l: '\ud83d\udcca Grade Hub', q: ['#bmsomGradeHub'] },
+    { k: 'tr', l: '\ud83d\udcda Transes', q: ['#lnHome'] },
+    { k: 'sx', l: '\ud83e\uddea Samplex', q: ['#sxHub.sxHubHome', '.sxYearBar'] },
+    { k: 'gr', l: '\ud83d\udcca Grade Calculator', q: ['#bmsomGradeHub'] },
     { k: 'us', l: '\ud83e\ude7a USMLE', q: ['#usmleHeader', '#home .usHubHome', '.usHubHome'] },
     { k: 'y3', l: '\ud83c\udf93 Year 3', q: ['#year3'] },
     { k: 'kr', l: '\u2728 Other', q: ['#home .krLaunchWrap', '.krLaunchWrap', '#photoCollageHome'] }
