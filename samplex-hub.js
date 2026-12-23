@@ -3559,6 +3559,9 @@ function comparisonBoxes(parts, neutralFace) {
   }
   // Only share plain, identical explanations. Keep formatting, citations, and figures.
   function sxPlainRatioKey(value) {
+    /* Buzzword styling (**<u>term</u>**) does not change what an explanation
+       says, so two choices whose notes differ only by it still share one. */
+    if (typeof value === 'string') value = value.replace(/\*\*<u>|<\/u>\*\*/g, '');
     if (typeof value !== 'string' ||
         /(?:educational\s+objective|https?:\/\/|\]\(|[<>|*_`]|^\s*[-+•#]\s)/im.test(value.replace(/<br\s*\/?>/gi, ''))) return '';
     return value.normalize('NFC').replace(/<br\s*\/?>/gi, ' ').replace(/\s+/g, ' ').trim();
