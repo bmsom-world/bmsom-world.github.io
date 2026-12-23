@@ -1559,9 +1559,10 @@
     var previousId = view[idx] && view[idx].id;
     gridPage = -1;
     computeView();
-    if (typeof resumeTopic === 'string' && resumeTopic && !S.mode && S.tab !== 'stats' && S.tab !== 'trend' &&
+    if (typeof resumeTopic === 'string' && resumeTopic && (!S.mode || S.mode === 'unfinished') && S.tab !== 'stats' && S.tab !== 'trend' &&
         S.f.more.indexOf('Wrong') < 0 && S.f.more.indexOf('Missed 2+') < 0) {
-      idx = nextUnansweredInTopic(view, idx, S.ans, S.h, resumeTopic);
+      // Unfinished rounds track current attempts, not prior-round history.
+      idx = nextUnansweredInTopic(view, idx, S.ans, S.mode === 'unfinished' ? {} : S.h, resumeTopic);
       if (view[idx] && view[idx].id !== previousId) shownAt = Date.now();
     }
     renderFilters(); renderCard(); renderGrid(); scoreView(); save();
@@ -1960,7 +1961,9 @@
       var k = t.dataset.k, v = t.dataset.v;
       var enterTopic = k === 'tp' && !!v && S.f.tp.indexOf(v) < 0;
       if (!v) S.f[k] = []; else { var a = S.f[k], i = a.indexOf(v); if (i < 0) a.push(v); else a.splice(i, 1); }
-      all(enterTopic ? v : null); return;
+      // Removing one of two selected topics also opens the sole remaining topic.
+      var resumeTopic = enterTopic ? v : k === 'tp' && !!v && S.f.tp.length === 1 ? S.f.tp[0] : null;
+      all(resumeTopic); return;
     }
     if (t.classList.contains('usOpt')) { answer(t.dataset.l); return; }
     if (t.classList.contains('usSq')) { idx = +t.dataset.i; soft(); $('#usCard').scrollIntoView({ block: 'nearest', behavior: 'smooth' }); return; }
