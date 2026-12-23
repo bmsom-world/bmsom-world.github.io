@@ -7,7 +7,7 @@
   'use strict';
   if (window.__bmsomLessonNotes) return;
   window.__bmsomLessonNotes = true;
-  var VER = '23';
+  var VER = '24';
   var BASE = '/lesson-notes/';
   var IDX = {}, LES = {}, SRCH = {};
   /* Katzung 16e chapters for each lesson (Drive file ids) */
@@ -228,6 +228,10 @@
     '#home .lnSubjList .studySubjectCard .studySubjectArrow{position:static!important}',
     '.lnTipBtn{display:flex;align-items:center;justify-content:center;width:34px;border:1px solid rgba(231,192,120,.4);border-left:0;background:linear-gradient(155deg,#2a2430,#17151f);color:#f2e5d0;border-radius:0 7px 7px 0;font:15px/1 system-ui;cursor:pointer;padding:0}.lnTipBtn span{display:none}.lnTipBtn:hover{background:#3a2f22}.lnTipBtn[disabled]{opacity:.35;cursor:default}',
     '.lnTopVer{display:flex;gap:4px;flex-wrap:wrap}#lnPage .lnTopVer .lnVer{background:transparent;color:#fff;border-color:rgba(255,255,255,.5)}#lnPage .lnTopVer .lnVer.on{background:#fff;color:#006d6d;border-color:#fff}',
+    '#lnPage{padding:0 6px 30px!important}#lnPage .lnTop .lnLesBtn[aria-pressed="true"]{background:#fff!important;color:#006d6d!important}',
+    '.lnFilt{position:sticky;top:52px;z-index:25;background:#00575b;padding:4px 0 8px;max-height:45vh;overflow:auto;border-bottom:1px solid rgba(255,255,255,.2)}.lnFilt[hidden]{display:none}',
+    '.lnFG{display:flex;flex-wrap:wrap;gap:5px;align-items:center;margin:4px 0}.lnFGL{font:700 11px/1.2 Poppins,Arial,sans-serif;color:#bfe6e6;text-transform:uppercase;letter-spacing:.06em;width:100%;margin:4px 0 0}',
+    '.lnChip{appearance:none;border:1px solid rgba(255,255,255,.45);background:rgba(255,255,255,.08);color:#fff;border-radius:14px;padding:4px 10px;font:600 12.5px/1.25 Arial,sans-serif;cursor:pointer}.lnChip b{opacity:.7;font-weight:700;margin-right:2px}.lnChip.on{background:#fff;color:#006d6d;border-color:#fff}',
     '.lnSemHd{grid-column:1/-1;margin:8px 4px 0;font:600 12px/1.3 "DM Sans",Arial,sans-serif;letter-spacing:.14em;text-transform:uppercase;color:#a9a698;border-top:1px solid rgba(231,192,120,.25);padding-top:10px}',
     '.lnHomeTH{display:flex;align-items:baseline;gap:12px;margin:18px 0 8px;padding-bottom:8px;border-bottom:1px solid rgba(231,192,120,.35)}.lnHomeTH span{font:500 clamp(22px,2.4vw,30px)/1.2 "Cinzel",Georgia,serif;color:#f5e8cf}.lnHomeTH small{font:600 12px "DM Sans",Arial,sans-serif;color:#a9a698;letter-spacing:.06em}',
     '.lnOpenCard{display:flex;align-items:center;justify-content:space-between;gap:12px;background:#fff;color:#111;border:1px solid #80c5c5;border-left:5px solid #008b8b;border-radius:10px;padding:12px 14px}.lnOpenCard b{display:block;font:700 16px/1.3 Poppins,Arial,sans-serif;color:#006d6d}.lnOpenCard span{font-size:13px;color:#555}',
@@ -626,11 +630,41 @@
     document.documentElement.classList.add('lnLock');
     pg.hidden = false;
     pg.innerHTML = '<div class="lnTop"><button type="button" class="lnBtn lnBack">\u2190 Back</button><span class="lnTT">Loading notes\u2026</span></div><div class="lnHost"></div>';
-    pg.querySelector('.lnBack').onclick = function () { if (history.state && history.state.lnPage) history.back(); else closePage(); };
+    pg.querySelector('.lnBack').onclick = function () {
+      var fromSubj = !!subjCtx;
+      if (history.state && history.state.lnPage) history.back(); else closePage();
+      if (fromSubj) { subjCtx = null; setTimeout(function () { var p = document.getElementById('topicListStep'); var b = p && [].slice.call(p.querySelectorAll('button')).filter(function (x) { return /subjects|home/i.test(x.textContent) || /showStudyModeHub|renderTopicSubjects/.test(x.getAttribute('onclick') || ''); })[0]; if (b) b.click(); }, 30); }
+    };
+    if (subjCtx) pg.querySelector('.lnBack').textContent = '\u2190 Subjects';
     if (push) { try { history.pushState({ lnPage: 1 }, '', '#notes/' + subj + (slug ? '/' + slug : '') + (unit ? '/' + encodeURIComponent(unit) : '')); } catch (e) {} }
-    var hubB = document.createElement('button'); hubB.type = 'button'; hubB.className = 'lnBtn lnHubBtn'; hubB.textContent = '\ud83d\udcda Trans Hub';
-    hubB.onclick = function () { openPage(subj, '', '', true); };
-    if (slug) pg.querySelector('.lnTop').appendChild(hubB);
+    if (slug) {
+      var lb = document.createElement('button'); lb.type = 'button'; lb.className = 'lnBtn lnLesBtn'; lb.textContent = '\u2630 Lessons';
+      var fp = document.createElement('div'); fp.className = 'lnFilt';
+      var cur = slug.split('+');
+      var fOpen = false; try { fOpen = localStorage.getItem('bmsomNotesFilt') === '1'; } catch (e) {}
+      function setF(on) { fOpen = on; fp.hidden = !on; lb.setAttribute('aria-pressed', String(on)); try { localStorage.setItem('bmsomNotesFilt', on ? '1' : ''); } catch (e) {} }
+      lb.onclick = function () { setF(!fOpen); };
+      pg.querySelector('.lnTop').appendChild(lb); pg.querySelector('.lnTop').after(fp); setF(fOpen);
+      getIdx(subj).then(function (idx) {
+        var les = idx.lessons || {}, by = {}, ord = { 1: '1st', 2: '2nd', 3: '3rd', 4: '4th' }, n = 0, h = '';
+        Object.keys(les).forEach(function (id) { var x = les[id]; (by[x.shifting || '?'] = by[x.shifting || '?'] || []).push(x); });
+        Object.keys(by).sort().forEach(function (sh) {
+          h += '<div class="lnFG"><span class="lnFGL">' + (ord[sh] || sh) + ' shifting</span>' + by[sh].map(function (x) {
+            n++; var vs = versionsOf(x).map(function (v) { return v.s; }), on = cur.filter(function (c) { return vs.indexOf(c) >= 0; })[0];
+            return '<button type="button" class="lnChip' + (on ? ' on' : '') + '" data-s="' + esc(on || x.slug) + '"><b>' + n + '</b> ' + esc(x.title) + '</button>';
+          }).join('') + '</div>';
+        });
+        fp.innerHTML = h;
+        fp.onclick = function (e) {
+          var c = e.target.closest('.lnChip'); if (!c) return;
+          var s2 = c.getAttribute('data-s'), list = cur.slice(), i = list.indexOf(s2);
+          if (i >= 0) list.splice(i, 1); else list.push(s2);
+          if (!list.length) return;
+          openPage(subj, list.join('+'), '', false);
+          try { history.replaceState({ lnPage: 1 }, '', '#notes/' + subj + '/' + list.join('+')); } catch (er) {}
+        };
+      });
+    }
     if (slug && lessonCtx) {
       var ctx = lessonCtx, tb = document.createElement('div'); tb.className = 'lnTopTabs';
       tb.innerHTML = '<button type="button" class="lnBtn on" aria-pressed="true">\ud83d\udcd6 Notes</button><button type="button" class="lnBtn" data-t="practice">\ud83c\udfaf Practice</button><button type="button" class="lnBtn" data-t="more">\ud83c\udfac Video</button>';
@@ -741,29 +775,21 @@
     });
   }
   /* the Trans Hub also sits on the subject page, above the lesson list */
+  var subjCtx = null;
   function syncSubjectHub() {
     var panel = document.getElementById('topicListStep');
     var subj = String(window.currentTopicSubject || '').trim().toUpperCase();
-    var old = document.getElementById('lnTransHub');
-    if (!panel || !panel.offsetParent || !subj) { if (old && (!panel || !panel.contains(old))) old.remove(); return; }
-    if (!old) panel.classList.remove('lnTH');
-    if (old && old.getAttribute('data-subj') === subj && panel.contains(old)) return;
-    if (old) old.remove();
+    var old = document.getElementById('lnTransHub'); if (old) old.remove();
+    if (!panel || !panel.offsetParent || !subj) { if (panel) delete panel.dataset.lnAuto; return; }
+    if (panel.dataset.lnAuto === subj || pageOpen) return;
+    panel.dataset.lnAuto = subj;
     getIdx(subj).then(function (idx) {
-      if (!Object.keys(idx.lessons || {}).length || document.getElementById('lnTransHub')) return;
-      getMarks(subj).then(function (marks) {
-        if (document.getElementById('lnTransHub')) return;
-        addCss();
-        var sec = document.createElement('section'); sec.id = 'lnTransHub'; sec.className = 'lnRoot lnHub lnHubInline lnHubPage'; sec.setAttribute('data-subj', subj);
-        sec.innerHTML = '<div class="lnHubTop"><div><div class="lnHubTitle">\ud83d\udcda Trans Hub</div><div class="lnMeta">' + Object.keys(idx.lessons).length + ' lessons \u00b7 tap a lesson to read it, pick a version under it, or tick several to read them one after the other</div></div>' +
-          '<div class="lnHubTools"><button type="button" class="lnBtn lnShowList" aria-pressed="false">\ud83d\udccb Lesson list</button></div></div>' + hubBody(subj, idx, marks, true);
-        panel.classList.add('lnTH');
-        function tog(btn, cls) { var on = !panel.classList.contains(cls); panel.classList.toggle(cls, on); btn.setAttribute('aria-pressed', String(on)); }
-        sec.querySelector('.lnShowList').onclick = function () { tog(this, 'lnTHlist'); };
-        var head = panel.querySelector('.studyPanelHeader');
-        if (head && head.parentNode === panel) head.after(sec); else panel.insertBefore(sec, panel.firstChild);
-        wireHub(sec, subj);
-      });
+      var les = idx.lessons || {}, ids = Object.keys(les); if (!ids.length || pageOpen) return;
+      var first = ids.map(function (k) { return les[k]; }).sort(function (a, b) { return (a.shifting || 9) - (b.shifting || 9); })[0].slug;
+      var last = ''; try { last = localStorage.getItem('bmsomNotesLast') || ''; } catch (e) {}
+      var slug = last.indexOf(subj + '/') === 0 ? last.slice(subj.length + 1) : first;
+      subjCtx = { panel: panel };
+      openPage(subj, slug, '', true);
     });
   }
   setInterval(syncSubjectHub, 1500);
