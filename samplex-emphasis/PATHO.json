@@ -8,35 +8,90 @@
 "points": [
 {
 "id": "hemo-3-1-4.2",
-"text": "One of the degradation products is D-dimer"
+"text": "One of the degradation products is D-dimer",
+"qids": [
+"PTL-TGC-B2025-Q024",
+"PTL-SCSS_S1_SE_B-CE1-Q024"
+],
+"has2029": false,
+"gen": [
+"GEN-PATHO-EMP-001"
+]
 },
 {
 "id": "hemo-5-5-3.1",
-"text": "Tissue Time before irreversible damage"
+"text": "Tissue Time before irreversible damage",
+"qids": [],
+"has2029": false,
+"gen": [
+"GEN-PATHO-EMP-002"
+]
 },
 {
 "id": "hemo-6-2.4",
-"text": "Hypovolemic Shock External Fluid Loss Hemorrhage Diarrhea Dehydration Decreased blood volume → Decreased venous return → Decreased cardiac output"
+"text": "Hypovolemic Shock External Fluid Loss Hemorrhage Diarrhea Dehydration Decreased blood volume → Decreased venous return → Decreased cardiac output",
+"qids": [
+"PTL-TGC-B2024-Q051",
+"PTL-SCSS_S1_SE_C-CE1-Q051"
+],
+"has2029": false,
+"gen": [
+"GEN-PATHO-EMP-003"
+]
 },
 {
 "id": "hemo-6-2.5",
-"text": "Hypovolemic Shock Internal Fluid Loss Endotoxemia Burns Trauma Anaphylaxis Internal fluid loss is part of the inflammatory cause of shock and is not much talked about in hypovolemic shock Increased vascular permeability → Interstitial fluid accumulation → Decreased intravascular fluid / blood volume → Decreased venous return → Decreased cardiac output"
+"text": "Hypovolemic Shock Internal Fluid Loss Endotoxemia Burns Trauma Anaphylaxis Internal fluid loss is part of the inflammatory cause of shock and is not much talked about in hypovolemic shock Increased vascular permeability → Interstitial fluid accumulation → Decreased intravascular fluid / blood volume → Decreased venous return → Decreased cardiac output",
+"qids": [
+"PTL-TGC-B2026-Q023",
+"PTL-SCSS_S1_SE_A-CE1-Q023"
+],
+"has2029": false,
+"gen": [
+"GEN-PATHO-EMP-004"
+]
 },
 {
 "id": "hemo-6-2.6",
-"text": "Hypovolemic Shock Internal Fluid Loss Endotoxemia Burns Trauma Anaphylaxis Internal fluid loss is part of the inflammatory cause of shock and is not much talked about in hypovolemic shock Increased vascular permeability → Interstitial fluid accumulation → Decreased intravascular fluid / blood volume → Decreased venous return → Decreased cardiac output"
+"text": "Hypovolemic Shock Internal Fluid Loss Endotoxemia Burns Trauma Anaphylaxis Internal fluid loss is part of the inflammatory cause of shock and is not much talked about in hypovolemic shock Increased vascular permeability → Interstitial fluid accumulation → Decreased intravascular fluid / blood volume → Decreased venous return → Decreased cardiac output",
+"qids": [
+"PTL-TGC-B2026-Q023",
+"PTL-SCSS_S1_SE_A-CE1-Q023"
+],
+"has2029": false,
+"gen": [
+"GEN-PATHO-EMP-004"
+]
 },
 {
 "id": "hemo-6-2.7",
-"text": "Cardiogenic Shock Myocardial Damage E.g. Cardiac infarct"
+"text": "Cardiogenic Shock Myocardial Damage E.g. Cardiac infarct",
+"qids": [
+"PTL-SCSS-CE1_ARCHIVE_B-P1356-Q017",
+"PTL-TGC-B2028-SETB-Q100"
+],
+"has2029": false,
+"gen": [
+"GEN-PATHO-EMP-005"
+]
 },
 {
 "id": "hemo-6-2.8",
-"text": "Cardiogenic Shock Outflow Obstruction E.g. Pulmonary embolism"
+"text": "Cardiogenic Shock Outflow Obstruction E.g. Pulmonary embolism",
+"qids": [],
+"has2029": false,
+"gen": [
+"GEN-PATHO-EMP-006"
+]
 },
 {
 "id": "hemo-6-2.9",
-"text": "Cardiogenic Shock Outflow Obstruction E.g. Pulmonary embolism"
+"text": "Cardiogenic Shock Outflow Obstruction E.g. Pulmonary embolism",
+"qids": [],
+"has2029": false,
+"gen": [
+"GEN-PATHO-EMP-006"
+]
 }
 ]
 },
@@ -45,23 +100,58 @@
 "points": [
 {
 "id": "inflam-3-3.11",
-"text": "Classical Pathway PRO-inflammatory M1 Macrophages Produces Nitric Oxide (NO), lysosomal enzymes that will enhance their capability to kill ingested organisms, and cytokines that stimulate inflammation"
+"text": "Classical Pathway PRO-inflammatory M1 Macrophages Produces Nitric Oxide (NO), lysosomal enzymes that will enhance their capability to kill ingested organisms, and cytokines that stimulate inflammation",
+"qids": [
+"PTL-SF-B2026-CE2-Q16"
+],
+"has2029": false,
+"gen": [
+"GEN-PATHO-EMP-007"
+]
 },
 {
 "id": "inflam-3-3.12",
-"text": "Alternative Pathway ANTI-inflammatory M2 Macrophages Produces growth factors Terminates inflammation and promotes tissue repair"
+"text": "Alternative Pathway ANTI-inflammatory M2 Macrophages Produces growth factors Terminates inflammation and promotes tissue repair",
+"qids": [],
+"has2029": false,
+"gen": [
+"GEN-PATHO-EMP-008"
+]
 },
 {
 "id": "inflam-5-3.18",
-"text": "1. 2. 3. 4. 5. Sentinel cells in tissues (macrophages, dendritic cells, and other cell types) recognize microbes and damaged cells and liberate mediators, which trigger the vascular and cellular reactions of inflammation. RECOGNITION of noxious agent of leukocytes and plasma proteins"
+"text": "1. 2. 3. 4. 5. Sentinel cells in tissues (macrophages, dendritic cells, and other cell types) recognize microbes and damaged cells and liberate mediators, which trigger the vascular and cellular reactions of inflammation. RECOGNITION of noxious agent of leukocytes and plasma proteins",
+"qids": [
+"PTL-TGC-B2024-Q037",
+"PTL-SCSS_S1_SE_C-CE1-Q037",
+"PTL-SF-B2026-CE2-Q01"
+],
+"has2029": false,
+"gen": [
+"GEN-PATHO-EMP-009"
+]
 },
 {
 "id": "inflam-5-3.19",
-"text": "1. 2. 3. 4. 5. Sentinel cells in tissues (macrophages, dendritic cells, and other cell types) recognize microbes and damaged cells and liberate mediators, which trigger the vascular and cellular reactions of inflammation. RECRUITMENT of noxious agent of leukocytes and plasma proteins"
+"text": "1. 2. 3. 4. 5. Sentinel cells in tissues (macrophages, dendritic cells, and other cell types) recognize microbes and damaged cells and liberate mediators, which trigger the vascular and cellular reactions of inflammation. RECRUITMENT of noxious agent of leukocytes and plasma proteins",
+"qids": [
+"PTL-SF-B2026-CE2-Q01"
+],
+"has2029": false,
+"gen": [
+"GEN-PATHO-EMP-009"
+]
 },
 {
 "id": "inflam-5-3.20",
-"text": "1. 2. 3. 4. 5. Sentinel cells in tissues (macrophages, dendritic cells, and other cell types) recognize microbes and damaged cells and liberate mediators, which trigger the vascular and cellular reactions of inflammation. into the tissues REMOVAL of the stimulus for inflammation REGULATION of the response to heal damaged tissue REPAIR of noxious agent of leukocytes and plasma proteins"
+"text": "1. 2. 3. 4. 5. Sentinel cells in tissues (macrophages, dendritic cells, and other cell types) recognize microbes and damaged cells and liberate mediators, which trigger the vascular and cellular reactions of inflammation. into the tissues REMOVAL of the stimulus for inflammation REGULATION of the response to heal damaged tissue REPAIR of noxious agent of leukocytes and plasma proteins",
+"qids": [
+"PTL-SF-B2026-CE2-Q01"
+],
+"has2029": false,
+"gen": [
+"GEN-PATHO-EMP-009"
+]
 }
 ]
 },
@@ -70,19 +160,46 @@
 "points": [
 {
 "id": "neo-2-1.10",
-"text": "REMEMBER: NOT all tumors with the suffix “-oma” are benign. EXCEPTIONS: Lymphoma : Malignant tumor of lymphocytes or their precursors Melanoma : Malignant tumor of melanocytes Mesothelioma : Malignant tumor of mesothelial cells Seminoma : Malignant tumor of the testes BENIGN TUMORS (Robbins & Cotran Pathologic Basis of Disease,, p. 268) Relatively innocent implies that it will remain localized, wi"
+"text": "REMEMBER: NOT all tumors with the suffix “-oma” are benign. EXCEPTIONS: Lymphoma : Malignant tumor of lymphocytes or their precursors Melanoma : Malignant tumor of melanocytes Mesothelioma : Malignant tumor of mesothelial cells Seminoma : Malignant tumor of the testes BENIGN TUMORS (Robbins & Cotran Pathologic Basis of Disease,, p. 268) Relatively innocent implies that it will remain localized, wi",
+"qids": [
+"PTL-TGC-B2024-Q079",
+"PTL-SCSS_S1_SE_C-CE1-Q079",
+"PTL-SCSS_LEC4_6_CE2-CE1-Q036"
+],
+"has2029": false,
+"gen": [
+"GEN-PATHO-EMP-010"
+]
 },
 {
 "id": "neo-4.3",
-"text": "Fig 33. Development of a cancer through stepwise acquisition of complementary mutations Driver Mutations Mutations that contribute to the acquisition of cancer hallmarks Initiating Mutations First driver mutation Cells bearing initiating mutations may be found in blood samples taken as long as a decade before diagnosis In Figure 33, the carcinogen-induced mutation is the initiating mutation Additi"
+"text": "Fig 33. Development of a cancer through stepwise acquisition of complementary mutations Driver Mutations Mutations that contribute to the acquisition of cancer hallmarks Initiating Mutations First driver mutation Cells bearing initiating mutations may be found in blood samples taken as long as a decade before diagnosis In Figure 33, the carcinogen-induced mutation is the initiating mutation Additi",
+"qids": [],
+"has2029": false,
+"gen": [
+"GEN-PATHO-EMP-011"
+]
 },
 {
 "id": "neo-5-1-1-5.9",
-"text": "Defects in G1-S checkpoints are the more important ones in"
+"text": "Defects in G1-S checkpoints are the more important ones in",
+"qids": [],
+"has2029": false,
+"gen": [
+"GEN-PATHO-EMP-012"
+]
 },
 {
 "id": "neo-5-1-1-5.30",
-"text": "Fig 38. Role of RB in regulated G1-S Checkpoint Left side: Hypophosphorylated RB RB is activated BINDS to E2F transcription factor → RB-E2F complex RB-E2F complex binds to DNA leading to inhibition of transcription of genes for the S phase of the cell cycle Right side: Hyperphosphorylated RB RB is inactivated RELEASES E2F transcription factor Leads to activation of transcription of S phase genes H"
+"text": "Fig 38. Role of RB in regulated G1-S Checkpoint Left side: Hypophosphorylated RB RB is activated BINDS to E2F transcription factor → RB-E2F complex RB-E2F complex binds to DNA leading to inhibition of transcription of genes for the S phase of the cell cycle Right side: Hyperphosphorylated RB RB is inactivated RELEASES E2F transcription factor Leads to activation of transcription of S phase genes H",
+"qids": [
+"PTL-SF-B2026-CE3-Q11",
+"PTL-TGC-B2025-Q094"
+],
+"has2029": false,
+"gen": [
+"GEN-PATHO-EMP-013"
+]
 }
 ]
 },
@@ -91,7 +208,14 @@
 "points": [
 {
 "id": "hn-1-4-1.2",
-"text": "Fig 15. Gross appearance of oral manifestation of hairy leukoplakia. Gross characteristics: White, confluent patches of fluffy (“hairy”), hyperkeratotic thickenings Almost always situated on the lateral border of the tongue Resembles oral candidiasis but this CANNOT be scraped"
+"text": "Fig 15. Gross appearance of oral manifestation of hairy leukoplakia. Gross characteristics: White, confluent patches of fluffy (“hairy”), hyperkeratotic thickenings Almost always situated on the lateral border of the tongue Resembles oral candidiasis but this CANNOT be scraped",
+"qids": [
+"PTL-SF-B2026-S2EX2-HN-Q22",
+"PTL-TGC20261031-2026-B-Q022",
+"PTL-SF-B2026-S4SE4-HN-Q53"
+],
+"has2029": true,
+"gen": []
 }
 ]
 },
@@ -100,11 +224,28 @@
 "points": [
 {
 "id": "cns-2.1",
-"text": "Gliosis is the most important histopathologic marker of CNS injury regardless of any etiology"
+"text": "Gliosis is the most important histopathologic marker of CNS injury regardless of any etiology",
+"qids": [
+"PTL-TGC20261031-2026-A-Q005",
+"PTL-TGC-V3-B2027-SE2-Q001"
+],
+"has2029": false,
+"gen": [
+"GEN-PATHO-EMP-014"
+]
 },
 {
 "id": "cns-8-2-2.3",
-"text": "Important in Dandy-Walker is Cystic Formation"
+"text": "Important in Dandy-Walker is Cystic Formation",
+"qids": [
+"PTL-SCSS-PNSCNS-P1442-Q039",
+"PTL-SCSS-S2EX2-P199-Q004",
+"PTL-SCSS-2017-NOV21-CE3-SETA-P1134-Q031"
+],
+"has2029": false,
+"gen": [
+"GEN-PATHO-EMP-015"
+]
 }
 ]
 },
@@ -113,7 +254,16 @@
 "points": [
 {
 "id": "cardio-5-3-3.0",
-"text": "Direct injury to valves or myocardium Can produce: Regurgitation and stenosis with CHF Ring abscess, perforation of the myocardium Vegetation on Heart Valves Classic hallmark of Infective Endocarditis Friable, bulky potentially destructive lesions containing fibrin, inflammatory cells, and bacteria or other organisms."
+"text": "Direct injury to valves or myocardium Can produce: Regurgitation and stenosis with CHF Ring abscess, perforation of the myocardium Vegetation on Heart Valves Classic hallmark of Infective Endocarditis Friable, bulky potentially destructive lesions containing fibrin, inflammatory cells, and bacteria or other organisms.",
+"qids": [
+"PTL-TGC-V3-B2027-SE2-Q054",
+"PTL-SCSS-INF-P01419-Q018",
+"PTL-SCSS-S2RATIO-P229-Q007"
+],
+"has2029": false,
+"gen": [
+"GEN-PATHO-EMP-016"
+]
 }
 ]
 },
@@ -122,79 +272,207 @@
 "points": [
 {
 "id": "env-1-1.0",
-"text": "The rising levels of greenhouse gasses such as carbon dioxide (CO2), ozone, and methane in the atmosphere. These gasses produce the greenhouse effect."
+"text": "The rising levels of greenhouse gasses such as carbon dioxide (CO2), ozone, and methane in the atmosphere. These gasses produce the greenhouse effect.",
+"qids": [
+"PTL-SCSS-2018-SE3-P295-Q103",
+"PTL-SCSS-2018-SE3-SETB-P464-Q103",
+"PTL-SCSS-2015-DEC10-SHIFT2-SETA-P1214-Q087"
+],
+"has2029": false,
+"gen": [
+"GEN-PATHO-EMP-017"
+]
 },
 {
 "id": "env-1-1.4",
-"text": "Burning fossil fuels like coal and oil is one of the major sources of energy used for powering transportation and businesses that humans use every day. This contributes greatly to greenhouse emissions in the world."
+"text": "Burning fossil fuels like coal and oil is one of the major sources of energy used for powering transportation and businesses that humans use every day. This contributes greatly to greenhouse emissions in the world.",
+"qids": [
+"PTH-B2027-2025-SE3-SETB-Q072",
+"PTL-SCSS-S2RATIO-P240-Q060"
+],
+"has2029": false,
+"gen": [
+"GEN-PATHO-EMP-018"
+]
 },
 {
 "id": "env-1-1.7",
-"text": "Increased levels of greenhouse gasses are projected to cause the global temperature to rise by 2°C to 5°C by the year 2100."
+"text": "Increased levels of greenhouse gasses are projected to cause the global temperature to rise by 2°C to 5°C by the year 2100.",
+"qids": [
+"PTH-B2028-S2CE6-Q021"
+],
+"has2029": false,
+"gen": [
+"GEN-PATHO-EMP-019"
+]
 },
 {
 "id": "env-1-2-1.0",
-"text": "High temperatures have been correlated with a high risk of developing cardiovascular disease."
+"text": "High temperatures have been correlated with a high risk of developing cardiovascular disease.",
+"qids": [],
+"has2029": false,
+"gen": [
+"GEN-PATHO-EMP-020"
+]
 },
 {
 "id": "env-1-2-2.1",
-"text": "Increases the amount of pollen and allergens produced by plants, mold proliferation, and the concentration of outer ozone and particulate matter at ground level. Can exacerbate diseases of the respiratory system such as asthma, rhinosinusitis, chronic obstructive pulmonary disease (COPD), and respiratory tract infection."
+"text": "Increases the amount of pollen and allergens produced by plants, mold proliferation, and the concentration of outer ozone and particulate matter at ground level. Can exacerbate diseases of the respiratory system such as asthma, rhinosinusitis, chronic obstructive pulmonary disease (COPD), and respiratory tract infection.",
+"qids": [],
+"has2029": false,
+"gen": [
+"GEN-PATHO-EMP-021"
+]
 },
 {
 "id": "env-2-1.0",
-"text": "1. The definition of a poison is not straightforward. It is a quantitative concept that depends on dosage. 2. Xenobiotics are exogenous chemicals in the environment in air, water, food, and soil. May be absorbed into the body through inhalation, ingestion, and skin contact. “All substances are poisons; the right dosage differentiates a poison from a remedy Ex: Paracetamol for fever, toxic at large"
+"text": "1. The definition of a poison is not straightforward. It is a quantitative concept that depends on dosage. 2. Xenobiotics are exogenous chemicals in the environment in air, water, food, and soil. May be absorbed into the body through inhalation, ingestion, and skin contact. “All substances are poisons; the right dosage differentiates a poison from a remedy Ex: Paracetamol for fever, toxic at large",
+"qids": [
+"PTL-SCSS-2018-SE3-SETB-P465-Q120",
+"PTL-SCSS-2018-SE3-P296-Q120"
+],
+"has2029": false,
+"gen": [
+"GEN-PATHO-EMP-022"
+]
 },
 {
 "id": "env-2-4-3.0",
-"text": "MOST ABUSED drug in the Philippines."
+"text": "MOST ABUSED drug in the Philippines.",
+"qids": [],
+"has2029": false,
+"gen": [
+"GEN-PATHO-EMP-023"
+]
 },
 {
 "id": "env-5-1-4.1",
-"text": "It has a high affinity for sulfhydryl groups and interferes with two enzymes involved in heme synthesis: Δ-aminolevulinic acid dehydratase Ferrochelatase Leading to hypochromic, microcytic anemia. ATPases in RBC membranes burst and die. Iron deposits (blue dots) surrounding the nucleus of an immature RBC in blood smear."
+"text": "It has a high affinity for sulfhydryl groups and interferes with two enzymes involved in heme synthesis: Δ-aminolevulinic acid dehydratase Ferrochelatase Leading to hypochromic, microcytic anemia. ATPases in RBC membranes burst and die. Iron deposits (blue dots) surrounding the nucleus of an immature RBC in blood smear.",
+"qids": [
+"PTL-TGC-V3-B2026-SE2-Q085",
+"PTL-SCSS-2006-MAR20-FINALS-SETA-P771-Q047"
+],
+"has2029": false,
+"gen": [
+"GEN-PATHO-EMP-024"
+]
 },
 {
 "id": "env-5-2-1.3",
-"text": "Metallic Mercury (Elemental Mercury) The mercury vapors released from metallic mercury are in dental amalgams, a possible occupational hazard for dental workers."
+"text": "Metallic Mercury (Elemental Mercury) The mercury vapors released from metallic mercury are in dental amalgams, a possible occupational hazard for dental workers.",
+"qids": [],
+"has2029": false,
+"gen": [
+"GEN-PATHO-EMP-025"
+]
 },
 {
 "id": "env-5-2-1.4",
-"text": "Inorganic Mercury (Mercuric Chloride) Inorganic mercury from the natural degassing of the earth’s crust or from industrial contamination is converted to organic compounds such as methyl mercury by bacteria. Almost 90% of ingested methylmercury is absorbed in the GI tract. The consumption of fish contaminated by the release of methyl mercury from industrial sources in Minamata Bay and the Agano Riv"
+"text": "Inorganic Mercury (Mercuric Chloride) Inorganic mercury from the natural degassing of the earth’s crust or from industrial contamination is converted to organic compounds such as methyl mercury by bacteria. Almost 90% of ingested methylmercury is absorbed in the GI tract. The consumption of fish contaminated by the release of methyl mercury from industrial sources in Minamata Bay and the Agano Riv",
+"qids": [
+"PTH-B2028-S2CE6-Q037",
+"PTH-B2027-2025-SE3-SETB-Q076"
+],
+"has2029": false,
+"gen": [
+"GEN-PATHO-EMP-026"
+]
 },
 {
 "id": "env-5-2-1.5",
-"text": "Organic Mercury (Methyl Mercury) The lipid solubility of methylmercury and metallic mercury facilitates their accumulation in the brain, disturbing neuromotor, cognitive, and behavioral functions. The developing brain is extremely sensitive to methylmercury. The main sources of exposure are contaminated fish (methylmercury) Fish that are high in mercury include swordfish, mackerel, *salmon, *tuna,"
+"text": "Organic Mercury (Methyl Mercury) The lipid solubility of methylmercury and metallic mercury facilitates their accumulation in the brain, disturbing neuromotor, cognitive, and behavioral functions. The developing brain is extremely sensitive to methylmercury. The main sources of exposure are contaminated fish (methylmercury) Fish that are high in mercury include swordfish, mackerel, *salmon, *tuna,",
+"qids": [
+"PTH-B2028-S2CE6-Q037"
+],
+"has2029": false,
+"gen": [
+"GEN-PATHO-EMP-027"
+]
 },
 {
 "id": "env-5-2-2.2",
-"text": "To protect against potential fetal brain damage, the CDC has recommended that pregnant women avoid consumption of fish known to contain high levels of mercury. Ingested mercury can injure the gut and cause ulcerations and blood diarrhea. In the kidneys, mercury can cause acute tubular necrosis and renal failure. Chronic exposure can cause nephrotic syndrome."
+"text": "To protect against potential fetal brain damage, the CDC has recommended that pregnant women avoid consumption of fish known to contain high levels of mercury. Ingested mercury can injure the gut and cause ulcerations and blood diarrhea. In the kidneys, mercury can cause acute tubular necrosis and renal failure. Chronic exposure can cause nephrotic syndrome.",
+"qids": [],
+"has2029": false,
+"gen": [
+"GEN-PATHO-EMP-027",
+"GEN-PATHO-EMP-028"
+]
 },
 {
 "id": "env-5-3-3.1",
-"text": "✤ Increased risk for the development of cancers is the most serious consequence of chronic exposure, particularly of the lung, bladder, and skin. Arsenic-induced skin tumors differ from those induced by sunlight: Often multiple and usually appear on the palms and soles. The mechanisms of arsenic carcinogenesis in the skin and lungs have not been elucidated but may involve defects in nucleotide exc"
+"text": "✤ Increased risk for the development of cancers is the most serious consequence of chronic exposure, particularly of the lung, bladder, and skin. Arsenic-induced skin tumors differ from those induced by sunlight: Often multiple and usually appear on the palms and soles. The mechanisms of arsenic carcinogenesis in the skin and lungs have not been elucidated but may involve defects in nucleotide exc",
+"qids": [
+"PTH-B2028-SE2-Q117"
+],
+"has2029": false,
+"gen": [
+"GEN-PATHO-EMP-029"
+]
 },
 {
 "id": "env-5-4.3",
-"text": "Food is the most important source of cadmium exposure for the general population."
+"text": "Food is the most important source of cadmium exposure for the general population.",
+"qids": [],
+"has2029": false,
+"gen": [
+"GEN-PATHO-EMP-030"
+]
 },
 {
 "id": "env-5-4-1.5",
-"text": "Cadmium is not directly genotoxic and most likely produces DNA damage through the generation of ROS."
+"text": "Cadmium is not directly genotoxic and most likely produces DNA damage through the generation of ROS.",
+"qids": [],
+"has2029": false,
+"gen": [
+"GEN-PATHO-EMP-031"
+]
 },
 {
 "id": "env-7-1.7",
-"text": "Used in controlling malaria DTT poisoning symptoms include vomiting, tremors, shakiness and seizures Non-pesticide organochlorines Polychlorinated biphenyls (PCBs) Dioxin (TCDD: 2,3,7,8-tetrachlorodibenzo-p-dioxin) Most organochlorines disrupt hormonal balance because of anti-estrogenic or anti-androgenic activity"
+"text": "Used in controlling malaria DTT poisoning symptoms include vomiting, tremors, shakiness and seizures Non-pesticide organochlorines Polychlorinated biphenyls (PCBs) Dioxin (TCDD: 2,3,7,8-tetrachlorodibenzo-p-dioxin) Most organochlorines disrupt hormonal balance because of anti-estrogenic or anti-androgenic activity",
+"qids": [
+"PTL-SCSS-B2026-ENV8-P338-Q016",
+"PTL-SCSS-2018-SE3-P296-Q118",
+"PTL-SCSS-2018-SE3-SETB-P465-Q118"
+],
+"has2029": false,
+"gen": [
+"GEN-PATHO-EMP-032"
+]
 },
 {
 "id": "env-8-3.1",
-"text": "Types of Injury Burn Ventricular Fibrillation or cardiac and respiratory center failure, resulting from disruption of nerve impulse conduction Type of injury, severity and extent of burns depend on: Strength (amperage) Duration Path of electric current within the body"
+"text": "Types of Injury Burn Ventricular Fibrillation or cardiac and respiratory center failure, resulting from disruption of nerve impulse conduction Type of injury, severity and extent of burns depend on: Strength (amperage) Duration Path of electric current within the body",
+"qids": [
+"PTL-TGC-V3-B2026-SE2-Q088"
+],
+"has2029": false,
+"gen": [
+"GEN-PATHO-EMP-033"
+]
 },
 {
 "id": "env-8-4.32",
-"text": "The first system affected with radiation is the hematopoietic system (e.g. leukemia)"
+"text": "The first system affected with radiation is the hematopoietic system (e.g. leukemia)",
+"qids": [
+"PTL-SCSS-2018-SE3-P295-Q101",
+"PTL-SCSS-2017-SE3B-P1429-Q115",
+"PTL-SCSS-2015-DEC10-SHIFT2-SETA-P1214-Q086"
+],
+"has2029": false,
+"gen": [
+"GEN-PATHO-EMP-034"
+]
 },
 {
 "id": "env-10-4-1.1",
-"text": "FUNCTIONS OF VITAMIN A Maintenance of Normal Vision Visual process involves four forms of vitamin A-containing pigments One rhodopsin Most light-sensitive pigment Three oidopsins Responsive to specific colors in bright light Cell Growth and Differentiation Vitamin A and retinoids play an important role in the orderly differentiation of mucus-secreting epithelium when a deficiency state exists, the"
+"text": "FUNCTIONS OF VITAMIN A Maintenance of Normal Vision Visual process involves four forms of vitamin A-containing pigments One rhodopsin Most light-sensitive pigment Three oidopsins Responsive to specific colors in bright light Cell Growth and Differentiation Vitamin A and retinoids play an important role in the orderly differentiation of mucus-secreting epithelium when a deficiency state exists, the",
+"qids": [],
+"has2029": false,
+"gen": [
+"GEN-PATHO-EMP-035"
+]
 }
 ]
 },
@@ -203,43 +481,93 @@
 "points": [
 {
 "id": "bone-1-1-3-1.15",
-"text": "proliferating chondrocytes activates the PTH receptor to maintain chondrocyte proliferation. Wnt growth factor (✤ expressed in the growth plate-proliferating zone): Bind receptors Frizzled and LRP5/6 to active Beta-catenin signaling Induces both proliferation and differentiation Bone morphogenic proteins (BMPs) , members of the TGF-β family, are expressed at various stages of chondrocyte developme"
+"text": "proliferating chondrocytes activates the PTH receptor to maintain chondrocyte proliferation. Wnt growth factor (✤ expressed in the growth plate-proliferating zone): Bind receptors Frizzled and LRP5/6 to active Beta-catenin signaling Induces both proliferation and differentiation Bone morphogenic proteins (BMPs) , members of the TGF-β family, are expressed at various stages of chondrocyte developme",
+"qids": [],
+"has2029": false,
+"gen": [
+"GEN-PATHO-EMP-036"
+]
 },
 {
 "id": "bone-1-3-1.2",
-"text": "Gain-of-function mutations in FGFR3 (Fibroblast Growth Factor Receptor 3) gene During endochondral ossification, FGFR3 inhibits proliferation of chondrocytes, thereby inhibiting endochondral growth Bone differentiates early"
+"text": "Gain-of-function mutations in FGFR3 (Fibroblast Growth Factor Receptor 3) gene During endochondral ossification, FGFR3 inhibits proliferation of chondrocytes, thereby inhibiting endochondral growth Bone differentiates early",
+"qids": [],
+"has2029": false,
+"gen": [
+"GEN-PATHO-EMP-037"
+]
 },
 {
 "id": "bone-1-3-1.4",
-"text": "Not associated with changes in longevity, intelligence or reproductive status Usually just the height that is affected"
+"text": "Not associated with changes in longevity, intelligence or reproductive status Usually just the height that is affected",
+"qids": [],
+"has2029": false,
+"gen": [
+"GEN-PATHO-EMP-037"
+]
 },
 {
 "id": "bone-3.5",
-"text": "Hallmark: mosaic pattern of lamellar bone (seen in the osteosclerotic phase) Jigsaw-like pattern: produced by unusually prominent cement lines These cement lines join haphazardly oriented units of lamellar bones"
+"text": "Hallmark: mosaic pattern of lamellar bone (seen in the osteosclerotic phase) Jigsaw-like pattern: produced by unusually prominent cement lines These cement lines join haphazardly oriented units of lamellar bones",
+"qids": [],
+"has2029": false,
+"gen": [
+"GEN-PATHO-EMP-038"
+]
 },
 {
 "id": "bone-1-9-2.5",
-"text": "60% occur on the knee (distal femur and proximal humerus), metaphyseal region"
+"text": "60% occur on the knee (distal femur and proximal humerus), metaphyseal region",
+"qids": [],
+"has2029": false,
+"gen": [
+"GEN-PATHO-EMP-039"
+]
 },
 {
 "id": "bone-1-11-1.2",
-"text": "Location: arise in the epiphysis , majority arise around the knee (distal femur and proximal tibia)"
+"text": "Location: arise in the epiphysis , majority arise around the knee (distal femur and proximal tibia)",
+"qids": [],
+"has2029": false,
+"gen": [
+"GEN-PATHO-EMP-040"
+]
 },
 {
 "id": "bone-1-12-2.5",
-"text": "“ _Onion skin”_ appearance The characteristic periosteal reaction produces layers of reactive bone deposited in an onion-skin fashion"
+"text": "“ _Onion skin”_ appearance The characteristic periosteal reaction produces layers of reactive bone deposited in an onion-skin fashion",
+"qids": [],
+"has2029": false,
+"gen": [
+"GEN-PATHO-EMP-041"
+]
 },
 {
 "id": "bone-1-12-2.9",
-"text": "EWS gene = Ewing sarcoma"
+"text": "EWS gene = Ewing sarcoma",
+"qids": [],
+"has2029": false,
+"gen": [
+"GEN-PATHO-EMP-042"
+]
 },
 {
 "id": "bone-2-2.1",
-"text": "“Rice bodies”: due to hyperplasia and proliferation of the synovial tissues."
+"text": "“Rice bodies”: due to hyperplasia and proliferation of the synovial tissues.",
+"qids": [],
+"has2029": false,
+"gen": [
+"GEN-PATHO-EMP-043"
+]
 },
 {
 "id": "bone-7-2.45",
-"text": "Indolent behavior Amplification of 12q13-q15 Key gene: MDM2 Molecular: t(12,16) - FUS-DDIT3 fusion Behavior Intermediate grade Relatively more aggressive course compared to well-differentiated liposarcoma Molecular: complex karyotype Very aggressive behavior Frequently metastasizes WELL-DIFFERENTIATED LIPOSARCOMA Adipocytes with scattered atypical spindle cells in the thick fibrous stroma Atypical"
+"text": "Indolent behavior Amplification of 12q13-q15 Key gene: MDM2 Molecular: t(12,16) - FUS-DDIT3 fusion Behavior Intermediate grade Relatively more aggressive course compared to well-differentiated liposarcoma Molecular: complex karyotype Very aggressive behavior Frequently metastasizes WELL-DIFFERENTIATED LIPOSARCOMA Adipocytes with scattered atypical spindle cells in the thick fibrous stroma Atypical",
+"qids": [],
+"has2029": false,
+"gen": [
+"GEN-PATHO-EMP-044"
+]
 }
 ]
 },
@@ -248,11 +576,21 @@
 "points": [
 {
 "id": "gi1-1-5.14",
-"text": "RULE OF 2’s Occurs in approximately 2% of the population Generally present within 2 feet (60cm) of the ileocecal valve Approximately 2 inches (5cm) long Male:female ratio of 2:1 Most often symptomatic by age 2 (although only ~4% are symptomatic)"
+"text": "RULE OF 2’s Occurs in approximately 2% of the population Generally present within 2 feet (60cm) of the ileocecal valve Approximately 2 inches (5cm) long Male:female ratio of 2:1 Most often symptomatic by age 2 (although only ~4% are symptomatic)",
+"qids": [],
+"has2029": false,
+"gen": [
+"GEN-PATHO-EMP-045"
+]
 },
 {
 "id": "gi1-5-4.8",
-"text": "TYPES OF COLONIC POLYPS (Robbins & Cotran Pathologic Basis of Disease, 10e, p. 807-808) Hyperplastic Polyps Benign epithelial proliferation often discovered at ages 60–70 NO malignant potential Most commonly found in the left colon Usually 5mm in diameter Smooth nodular protrusions of the mucosa composed of mature goblet and absorptive cells with a serrated surface architecture Hallmark: Serration"
+"text": "TYPES OF COLONIC POLYPS (Robbins & Cotran Pathologic Basis of Disease, 10e, p. 807-808) Hyperplastic Polyps Benign epithelial proliferation often discovered at ages 60–70 NO malignant potential Most commonly found in the left colon Usually 5mm in diameter Smooth nodular protrusions of the mucosa composed of mature goblet and absorptive cells with a serrated surface architecture Hallmark: Serration",
+"qids": [],
+"has2029": false,
+"gen": [
+"GEN-PATHO-EMP-046"
+]
 }
 ]
 },
@@ -261,11 +599,21 @@
 "points": [
 {
 "id": "breast-5-4.1",
-"text": "One member of this group, the radial sclerosing lesion (“radial scar”). Has an irregular shape Closely mimics invasive carcinoma"
+"text": "One member of this group, the radial sclerosing lesion (“radial scar”). Has an irregular shape Closely mimics invasive carcinoma",
+"qids": [],
+"has2029": false,
+"gen": [
+"GEN-PATHO-EMP-047"
+]
 },
 {
 "id": "breast-5-5.12",
-"text": "The most important cause of gynecomastia is cirrhosis of the liver. The liver is the one responsible for metabolizing estrogen."
+"text": "The most important cause of gynecomastia is cirrhosis of the liver. The liver is the one responsible for metabolizing estrogen.",
+"qids": [],
+"has2029": false,
+"gen": [
+"GEN-PATHO-EMP-048"
+]
 }
 ]
 },
@@ -274,7 +622,12 @@
 "points": [
 {
 "id": "fgt-4.4",
-"text": "Cystic ( except Benner Tumor; presents as solid lesions) Predominantly Cystic with Solid Foci Partly Cystic, Partly Solid to Entirely Solid"
+"text": "Cystic ( except Benner Tumor; presents as solid lesions) Predominantly Cystic with Solid Foci Partly Cystic, Partly Solid to Entirely Solid",
+"qids": [],
+"has2029": false,
+"gen": [
+"GEN-PATHO-EMP-049"
+]
 }
 ]
 },
@@ -283,11 +636,21 @@
 "points": [
 {
 "id": "renal-3-5.44",
-"text": "Collapsing variant 50% ESRD in 6 months (worst prognosis)"
+"text": "Collapsing variant 50% ESRD in 6 months (worst prognosis)",
+"qids": [],
+"has2029": false,
+"gen": [
+"GEN-PATHO-EMP-050"
+]
 },
 {
 "id": "renal-3-6.2",
-"text": "Primary Majority (75%) of cases of Membranous Nephropathy No known systemic cause Although recently, 70% of primary have antibodies against PLA2R (shed from podocytes) – most common/important Antibodies are raised against this podocyte antigen and then when these antibodies bind to this antigen somehow the entire complex gets shed so that it deposits in the subepithelial space Idiopathic, antibodi"
+"text": "Primary Majority (75%) of cases of Membranous Nephropathy No known systemic cause Although recently, 70% of primary have antibodies against PLA2R (shed from podocytes) – most common/important Antibodies are raised against this podocyte antigen and then when these antibodies bind to this antigen somehow the entire complex gets shed so that it deposits in the subepithelial space Idiopathic, antibodi",
+"qids": [],
+"has2029": false,
+"gen": [
+"GEN-PATHO-EMP-051"
+]
 }
 ]
 },
@@ -296,7 +659,12 @@
 "points": [
 {
 "id": "mgt-5-4-8.8",
-"text": "Microscopic Round or polygonal cells with abundant granular, eosinophilic cytoplasm and indistinct cell borders. Lipochrome pigment, lipid droplets and eosinophilic Reinke crystalloids"
+"text": "Microscopic Round or polygonal cells with abundant granular, eosinophilic cytoplasm and indistinct cell borders. Lipochrome pigment, lipid droplets and eosinophilic Reinke crystalloids",
+"qids": [],
+"has2029": false,
+"gen": [
+"GEN-PATHO-EMP-052"
+]
 }
 ]
 },
@@ -305,17 +673,33 @@
 "points": [
 {
 "id": "endo-2-1-1.0",
-"text": "DESCRIPTION Pituitary neuroendocrine tumor Most common cause of hyperpituitarism 10-15% of intracranial neoplasm Usually found in adults (peak incidence 35-60 years old) Classified according to size, hormone production and transcription factor expressed (+) Hormone and Transcription factor immunohistochemistry in both functioning and nonfunctional tumors MICROADENOMA <1cm/10mm < MACROADENOMA Micro"
+"text": "DESCRIPTION Pituitary neuroendocrine tumor Most common cause of hyperpituitarism 10-15% of intracranial neoplasm Usually found in adults (peak incidence 35-60 years old) Classified according to size, hormone production and transcription factor expressed (+) Hormone and Transcription factor immunohistochemistry in both functioning and nonfunctional tumors MICROADENOMA <1cm/10mm < MACROADENOMA Micro",
+"qids": [],
+"has2029": false,
+"gen": [
+"GEN-PATHO-EMP-053"
+]
 },
 {
 "id": "endo-2-2-5.6",
-"text": "Diagnostic criteria: Presence of metastasis (Only reliable/essential criteria) . Associated with multiple local recurrence. Hormone secreting tumors: Prolactin and ACTH (Functional tumor). Resembles adenoma in histology and IHC (Difficult to diagnose). PITUITARY BLASTOMA Rare; seen in children (<2 years old); An embryonal intrasellar neoplasm. Mutations of DICER1 (microRNA processing protein). Pre"
+"text": "Diagnostic criteria: Presence of metastasis (Only reliable/essential criteria) . Associated with multiple local recurrence. Hormone secreting tumors: Prolactin and ACTH (Functional tumor). Resembles adenoma in histology and IHC (Difficult to diagnose). PITUITARY BLASTOMA Rare; seen in children (<2 years old); An embryonal intrasellar neoplasm. Mutations of DICER1 (microRNA processing protein). Pre",
+"qids": [],
+"has2029": false,
+"gen": [
+"GEN-PATHO-EMP-054"
+]
 },
 {
 "id": "endo-5-1-1.2",
-"text": "PRIMARY HYPERPLASIA Sporadic or familial (MEN syndrome) Usually involves more than 1 gland Diffuse or nodular pattern Chief cell hyperplasia with no rim of normal tissues Water-clear hyperplasia - clear cytoplasm due to increased glycogen Decrease fat cells PARATHYROID CARCINOMA Difficult to distinguish from adenomas Invasion of surrounding tissues and metastasis are the only diagnostic criteria f"
+"text": "PRIMARY HYPERPLASIA Sporadic or familial (MEN syndrome) Usually involves more than 1 gland Diffuse or nodular pattern Chief cell hyperplasia with no rim of normal tissues Water-clear hyperplasia - clear cytoplasm due to increased glycogen Decrease fat cells PARATHYROID CARCINOMA Difficult to distinguish from adenomas Invasion of surrounding tissues and metastasis are the only diagnostic criteria f",
+"qids": [],
+"has2029": false,
+"gen": [
+"GEN-PATHO-EMP-055"
+]
 }
 ]
 }
-}
+},
+"note": "Each point lists the samplex question IDs that test it (any batch) and the generated questions written for points with no batch 2029 samplex question."
 }

@@ -962,6 +962,40 @@
 "bookTitle": "Robbins & Cotran Pathologic Basis of Disease",
 "bookEdition": "10e",
 "bookChapter": "Ch. 3 Inflammation and Repair"
+},
+{
+"id": "GEN-PATHO-EMP-009",
+"subject": "PATHO",
+"topic": "Inflammation & Repair",
+"lectureLabel": "Inflammation & Repair",
+"questionType": "MCQ",
+"stem": "Which shows the correct order of the five steps (5 Rs) of the inflammatory response?",
+"choices": {
+"A": "Recruitment, recognition, removal, repair, regulation",
+"B": "Recognition, recruitment, removal, regulation, repair",
+"C": "Recognition, removal, recruitment, regulation, repair",
+"D": "Removal, recognition, recruitment, repair, regulation"
+},
+"correctAnswer": "B",
+"correctAnswerText": "Recognition, recruitment, removal, regulation, repair",
+"rationale": "The 5 Rs: recognition, recruitment, removal, regulation, repair.",
+"choiceRationales": {
+"A": "**<u>Recruitment, recognition, removal, repair, regulation</u>**: Recognition by sentinel cells must come before leukocytes can be recruited.",
+"B": "**<u>Recognition, recruitment, removal, regulation, repair</u>**: Sentinel cells first recognize the agent, leukocytes are recruited, the agent is removed, the response is regulated, then tissue is repaired.",
+"C": "**<u>Recognition, removal, recruitment, regulation, repair</u>**: The agent cannot be removed before leukocytes are recruited to the site.",
+"D": "**<u>Removal, recognition, recruitment, repair, regulation</u>**: Removal needs recognition and recruitment to happen first."
+},
+"questionBankCategory": "GENERATED",
+"origin": "GENERATED",
+"generationSource": "Written by Claude for a lecture-emphasis point with no batch 2029 samplex question yet",
+"bookTitle": "Robbins & Cotran Pathologic Basis of Disease",
+"bookEdition": "10e",
+"bookChapter": "Ch. 3 Inflammation and Repair",
+"emphasis": [
+"inflam-5-3.18",
+"inflam-5-3.19",
+"inflam-5-3.20"
+]
 }
 ],
 "Vascular changes: vasodilation, permeability, exudate vs transudate": [
@@ -1560,6 +1594,70 @@
 "bookTitle": "Robbins & Cotran Pathologic Basis of Disease",
 "bookEdition": "10e",
 "bookChapter": "Ch. 3 Inflammation and Repair"
+},
+{
+"id": "GEN-PATHO-EMP-007",
+"subject": "PATHO",
+"topic": "Inflammation & Repair",
+"lectureLabel": "Inflammation & Repair",
+"questionType": "MCQ",
+"stem": "Macrophages activated by microbial products and interferon gamma (classical pathway) mainly:",
+"choices": {
+"A": "Release growth factors that end inflammation and start tissue repair",
+"B": "Make nitric oxide and lysosomal enzymes to kill microbes",
+"C": "Lay down collagen directly in the wound",
+"D": "Secrete IgE that coats mast cells"
+},
+"correctAnswer": "B",
+"correctAnswerText": "Make nitric oxide and lysosomal enzymes to kill microbes",
+"rationale": "M1 (classical) macrophages kill microbes and drive inflammation; M2 (alternative) macrophages end inflammation and promote repair.",
+"choiceRationales": {
+"A": "**<u>Release growth factors that end inflammation and start tissue repair</u>**: Growth factors for repair come from alternatively activated (M2) macrophages.",
+"B": "**<u>Make nitric oxide and lysosomal enzymes to kill microbes</u>**: Classically activated (M1) macrophages are pro-inflammatory: they make nitric oxide, lysosomal enzymes and inflammatory cytokines.",
+"C": "**<u>Lay down collagen directly in the wound</u>**: Collagen is laid down by fibroblasts, not macrophages.",
+"D": "**<u>Secrete IgE that coats mast cells</u>**: IgE is made by plasma cells, not macrophages."
+},
+"questionBankCategory": "GENERATED",
+"origin": "GENERATED",
+"generationSource": "Written by Claude for a lecture-emphasis point with no batch 2029 samplex question yet",
+"bookTitle": "Robbins & Cotran Pathologic Basis of Disease",
+"bookEdition": "10e",
+"bookChapter": "Ch. 3 Inflammation and Repair",
+"emphasis": [
+"inflam-3-3.11"
+]
+},
+{
+"id": "GEN-PATHO-EMP-008",
+"subject": "PATHO",
+"topic": "Inflammation & Repair",
+"lectureLabel": "Inflammation & Repair",
+"questionType": "MCQ",
+"stem": "Which function belongs to alternatively activated (M2) macrophages?",
+"choices": {
+"A": "Killing ingested microbes with nitric oxide and reactive oxygen species",
+"B": "Producing growth factors that end inflammation and promote repair",
+"C": "Presenting antigen to B cells in germinal centers",
+"D": "Releasing histamine at the start of acute inflammation"
+},
+"correctAnswer": "B",
+"correctAnswerText": "Producing growth factors that end inflammation and promote repair",
+"rationale": "M2 macrophages: anti-inflammatory, growth factors, repair.",
+"choiceRationales": {
+"A": "**<u>Killing ingested microbes with nitric oxide and reactive oxygen species</u>**: Microbial killing with nitric oxide and ROS is the role of classically activated (M1) macrophages.",
+"B": "**<u>Producing growth factors that end inflammation and promote repair</u>**: Alternatively activated macrophages are anti-inflammatory: they make growth factors, end inflammation and promote tissue repair.",
+"C": "**<u>Presenting antigen to B cells in germinal centers</u>**: Antigen presentation to B cells in germinal centers is done by follicular dendritic cells.",
+"D": "**<u>Releasing histamine at the start of acute inflammation</u>**: Histamine comes mainly from mast cells."
+},
+"questionBankCategory": "GENERATED",
+"origin": "GENERATED",
+"generationSource": "Written by Claude for a lecture-emphasis point with no batch 2029 samplex question yet",
+"bookTitle": "Robbins & Cotran Pathologic Basis of Disease",
+"bookEdition": "10e",
+"bookChapter": "Ch. 3 Inflammation and Repair",
+"emphasis": [
+"inflam-3-3.12"
+]
 }
 ],
 "Chronic and granulomatous inflammation": [
@@ -2462,6 +2560,38 @@
 "bookTitle": "Robbins & Cotran Pathologic Basis of Disease",
 "bookEdition": "10e",
 "bookChapter": "Ch. 4 Hemodynamic Disorders, Thromboembolic Disease, and Shock"
+},
+{
+"id": "GEN-PATHO-EMP-002",
+"subject": "PATHO",
+"topic": "Fluid and Hemodynamics",
+"lectureLabel": "Fluid and Hemodynamics",
+"questionType": "MCQ",
+"stem": "After blood flow stops, which cells suffer irreversible damage first, within about 3 to 4 minutes?",
+"choices": {
+"A": "Myocardial cells",
+"B": "Neurons",
+"C": "Fibroblasts",
+"D": "Skeletal muscle cells"
+},
+"correctAnswer": "B",
+"correctAnswerText": "Neurons",
+"rationale": "Tissue vulnerability to hypoxia: neurons 3 to 4 minutes, myocardium 20 to 30 minutes, fibroblasts hours.",
+"choiceRationales": {
+"A": "**<u>Myocardial cells</u>**: Myocardial cells last about 20 to 30 minutes before irreversible injury.",
+"B": "**<u>Neurons</u>**: Neurons tolerate only about 3 to 4 minutes of hypoxia before irreversible injury.",
+"C": "**<u>Fibroblasts</u>**: Fibroblasts survive hypoxia for hours.",
+"D": "**<u>Skeletal muscle cells</u>**: Skeletal muscle tolerates ischemia far longer than neurons."
+},
+"questionBankCategory": "GENERATED",
+"origin": "GENERATED",
+"generationSource": "Written by Claude for a lecture-emphasis point with no batch 2029 samplex question yet",
+"bookTitle": "Robbins & Cotran Pathologic Basis of Disease",
+"bookEdition": "10e",
+"bookChapter": "Ch. 4 Hemodynamic Disorders, Thromboembolism, and Shock",
+"emphasis": [
+"hemo-5-5-3.1"
+]
 }
 ],
 "Disseminated intravascular coagulation": [
@@ -2522,6 +2652,38 @@
 "bookTitle": "Robbins & Cotran Pathologic Basis of Disease",
 "bookEdition": "10e",
 "bookChapter": "Ch. 4 Hemodynamic Disorders, Thromboembolic Disease, and Shock"
+},
+{
+"id": "GEN-PATHO-EMP-001",
+"subject": "PATHO",
+"topic": "Fluid and Hemodynamics",
+"lectureLabel": "Fluid and Hemodynamics",
+"questionType": "MCQ",
+"stem": "Which fibrin breakdown product is measured in the blood as evidence of recent clot formation and lysis?",
+"choices": {
+"A": "Fibrinogen",
+"B": "D-dimer",
+"C": "Prothrombin",
+"D": "Antithrombin III"
+},
+"correctAnswer": "B",
+"correctAnswerText": "D-dimer",
+"rationale": "D-dimer comes only from the breakdown of cross-linked fibrin, which is why it rises in DIC and venous thromboembolism.",
+"choiceRationales": {
+"A": "**<u>Fibrinogen</u>**: Fibrinogen is the soluble precursor that is turned into fibrin, not a breakdown product.",
+"B": "**<u>D-dimer</u>**: Plasmin cleaves cross-linked fibrin into D-dimers, so a high level shows clots were made and broken down.",
+"C": "**<u>Prothrombin</u>**: Prothrombin is a clotting factor that becomes thrombin; it is not made from fibrin.",
+"D": "**<u>Antithrombin III</u>**: Antithrombin III is a natural anticoagulant protein, not a fibrin fragment."
+},
+"questionBankCategory": "GENERATED",
+"origin": "GENERATED",
+"generationSource": "Written by Claude for a lecture-emphasis point with no batch 2029 samplex question yet",
+"bookTitle": "Robbins & Cotran Pathologic Basis of Disease",
+"bookEdition": "10e",
+"bookChapter": "Ch. 4 Hemodynamic Disorders, Thromboembolism, and Shock",
+"emphasis": [
+"hemo-3-1-4.2"
+]
 }
 ],
 "Shock: types, stages and morphology": [
@@ -2582,6 +2744,136 @@
 "bookTitle": "Robbins & Cotran Pathologic Basis of Disease",
 "bookEdition": "10e",
 "bookChapter": "Ch. 4 Hemodynamic Disorders, Thromboembolic Disease, and Shock"
+},
+{
+"id": "GEN-PATHO-EMP-003",
+"subject": "PATHO",
+"topic": "Fluid and Hemodynamics",
+"lectureLabel": "Fluid and Hemodynamics",
+"questionType": "MCQ",
+"stem": "A child with severe watery diarrhea becomes hypotensive. Which sequence best explains the shock?",
+"choices": {
+"A": "Pump failure, then low cardiac output",
+"B": "Low blood volume, then less venous return and low cardiac output",
+"C": "Systemic vasodilation with pooling of blood in the periphery and low resistance",
+"D": "Obstruction of outflow from the right ventricle"
+},
+"correctAnswer": "B",
+"correctAnswerText": "Low blood volume, then less venous return and low cardiac output",
+"rationale": "Hemorrhage, diarrhea and dehydration cause hypovolemic shock through loss of circulating volume.",
+"choiceRationales": {
+"A": "**<u>Pump failure, then low cardiac output</u>**: Pump failure is the mechanism of cardiogenic shock.",
+"B": "**<u>Low blood volume, then less venous return and low cardiac output</u>**: External fluid loss lowers blood volume, which lowers venous return and cardiac output: hypovolemic shock.",
+"C": "**<u>Systemic vasodilation with pooling of blood in the periphery and low resistance</u>**: Vasodilation with pooling is the mechanism of septic and other distributive shock.",
+"D": "**<u>Obstruction of outflow from the right ventricle</u>**: Outflow obstruction, such as a large pulmonary embolus, is a cardiogenic (obstructive) mechanism."
+},
+"questionBankCategory": "GENERATED",
+"origin": "GENERATED",
+"generationSource": "Written by Claude for a lecture-emphasis point with no batch 2029 samplex question yet",
+"bookTitle": "Robbins & Cotran Pathologic Basis of Disease",
+"bookEdition": "10e",
+"bookChapter": "Ch. 4 Hemodynamic Disorders, Thromboembolism, and Shock",
+"emphasis": [
+"hemo-6-2.4"
+]
+},
+{
+"id": "GEN-PATHO-EMP-004",
+"subject": "PATHO",
+"topic": "Fluid and Hemodynamics",
+"lectureLabel": "Fluid and Hemodynamics",
+"questionType": "MCQ",
+"stem": "A patient with extensive burns develops hypovolemic shock even without visible blood loss. What is the main mechanism?",
+"choices": {
+"A": "Fluid leaks from vessels into the interstitium",
+"B": "Blood is lost externally through the burned skin surface",
+"C": "The myocardium is directly injured by heat and fails as a pump",
+"D": "Neural injury causes loss of sympathetic vascular tone"
+},
+"correctAnswer": "A",
+"correctAnswerText": "Fluid leaks from vessels into the interstitium",
+"rationale": "Internal fluid loss (burns, trauma, endotoxemia, anaphylaxis): increased permeability, interstitial fluid, less blood volume, less venous return, low cardiac output.",
+"choiceRationales": {
+"A": "**<u>Fluid leaks from vessels into the interstitium</u>**: Burns raise vascular permeability, so fluid moves into the interstitium and intravascular volume falls (internal fluid loss).",
+"B": "**<u>Blood is lost externally through the burned skin surface</u>**: Burns lose plasma into tissues rather than causing major external bleeding.",
+"C": "**<u>The myocardium is directly injured by heat and fails as a pump</u>**: Direct heat injury to the heart is not the cause; this would be cardiogenic shock.",
+"D": "**<u>Neural injury causes loss of sympathetic vascular tone</u>**: Loss of sympathetic tone describes neurogenic shock."
+},
+"questionBankCategory": "GENERATED",
+"origin": "GENERATED",
+"generationSource": "Written by Claude for a lecture-emphasis point with no batch 2029 samplex question yet",
+"bookTitle": "Robbins & Cotran Pathologic Basis of Disease",
+"bookEdition": "10e",
+"bookChapter": "Ch. 4 Hemodynamic Disorders, Thromboembolism, and Shock",
+"emphasis": [
+"hemo-6-2.5",
+"hemo-6-2.6"
+]
+},
+{
+"id": "GEN-PATHO-EMP-005",
+"subject": "PATHO",
+"topic": "Fluid and Hemodynamics",
+"lectureLabel": "Fluid and Hemodynamics",
+"questionType": "MCQ",
+"stem": "Cardiogenic shock caused by myocardial damage is most often due to:",
+"choices": {
+"A": "Myocardial infarction",
+"B": "Massive pulmonary embolism",
+"C": "Gram-negative septicemia",
+"D": "Severe hemorrhage from a peptic ulcer"
+},
+"correctAnswer": "A",
+"correctAnswerText": "Myocardial infarction",
+"rationale": "Cardiogenic shock: myocardial damage (infarct), ventricular rupture, arrhythmia, or outflow obstruction such as pulmonary embolism.",
+"choiceRationales": {
+"A": "**<u>Myocardial infarction</u>**: Myocardial infarction is the classic cause of pump failure (myocardial damage).",
+"B": "**<u>Massive pulmonary embolism</u>**: A massive pulmonary embolus causes cardiogenic shock by outflow obstruction, not myocardial damage.",
+"C": "**<u>Gram-negative septicemia</u>**: Gram-negative septicemia causes septic (distributive) shock.",
+"D": "**<u>Severe hemorrhage from a peptic ulcer</u>**: Hemorrhage causes hypovolemic shock."
+},
+"questionBankCategory": "GENERATED",
+"origin": "GENERATED",
+"generationSource": "Written by Claude for a lecture-emphasis point with no batch 2029 samplex question yet",
+"bookTitle": "Robbins & Cotran Pathologic Basis of Disease",
+"bookEdition": "10e",
+"bookChapter": "Ch. 4 Hemodynamic Disorders, Thromboembolism, and Shock",
+"emphasis": [
+"hemo-6-2.7"
+]
+},
+{
+"id": "GEN-PATHO-EMP-006",
+"subject": "PATHO",
+"topic": "Fluid and Hemodynamics",
+"lectureLabel": "Fluid and Hemodynamics",
+"questionType": "MCQ",
+"stem": "A saddle embolus lodges at the bifurcation of the pulmonary artery and the patient goes into shock. This is classified as cardiogenic shock because of:",
+"choices": {
+"A": "Myocardial necrosis",
+"B": "Obstruction of outflow from the heart",
+"C": "Peripheral vasodilation and blood pooling",
+"D": "Loss of circulating blood volume from hemorrhage"
+},
+"correctAnswer": "B",
+"correctAnswerText": "Obstruction of outflow from the heart",
+"rationale": "Pulmonary embolism is the lecture example of cardiogenic shock from outflow obstruction.",
+"choiceRationales": {
+"A": "**<u>Myocardial necrosis</u>**: Myocardial necrosis is the mechanism in infarction, not in embolism.",
+"B": "**<u>Obstruction of outflow from the heart</u>**: The embolus blocks outflow from the right heart, so cardiac output falls: cardiogenic shock from outflow obstruction.",
+"C": "**<u>Peripheral vasodilation and blood pooling</u>**: Vasodilation and pooling describe septic and other distributive shock.",
+"D": "**<u>Loss of circulating blood volume from hemorrhage</u>**: Volume loss describes hypovolemic shock."
+},
+"questionBankCategory": "GENERATED",
+"origin": "GENERATED",
+"generationSource": "Written by Claude for a lecture-emphasis point with no batch 2029 samplex question yet",
+"bookTitle": "Robbins & Cotran Pathologic Basis of Disease",
+"bookEdition": "10e",
+"bookChapter": "Ch. 4 Hemodynamic Disorders, Thromboembolism, and Shock",
+"emphasis": [
+"hemo-6-2.8",
+"hemo-6-2.9"
+]
 }
 ]
 },
@@ -3486,6 +3778,38 @@
 "bookTitle": "Robbins & Cotran Pathologic Basis of Disease",
 "bookEdition": "10e",
 "bookChapter": "Ch. 7 Neoplasia"
+},
+{
+"id": "GEN-PATHO-EMP-010",
+"subject": "PATHO",
+"topic": "Neoplasia & Cancer Genetics",
+"lectureLabel": "Neoplasia & Cancer Genetics",
+"questionType": "MCQ",
+"stem": "Which tumor is malignant even though its name ends in -oma?",
+"choices": {
+"A": "Lipoma",
+"B": "Seminoma",
+"C": "Adenoma",
+"D": "Leiomyoma"
+},
+"correctAnswer": "B",
+"correctAnswerText": "Seminoma",
+"rationale": "Not every -oma is benign: lymphoma, melanoma, mesothelioma and seminoma are malignant.",
+"choiceRationales": {
+"A": "**<u>Lipoma</u>**, **<u>Adenoma</u>** and **<u>Leiomyoma</u>**: Lipoma, adenoma and leiomyoma are benign tumors named with the usual -oma suffix.",
+"C": "**<u>Lipoma</u>**, **<u>Adenoma</u>** and **<u>Leiomyoma</u>**: Lipoma, adenoma and leiomyoma are benign tumors named with the usual -oma suffix.",
+"D": "**<u>Lipoma</u>**, **<u>Adenoma</u>** and **<u>Leiomyoma</u>**: Lipoma, adenoma and leiomyoma are benign tumors named with the usual -oma suffix.",
+"B": "**<u>Seminoma</u>**: Seminoma is a malignant germ cell tumor of the testis, one of the -oma exceptions with lymphoma, melanoma and mesothelioma."
+},
+"questionBankCategory": "GENERATED",
+"origin": "GENERATED",
+"generationSource": "Written by Claude for a lecture-emphasis point with no batch 2029 samplex question yet",
+"bookTitle": "Robbins & Cotran Pathologic Basis of Disease",
+"bookEdition": "10e",
+"bookChapter": "Ch. 7 Neoplasia",
+"emphasis": [
+"neo-2-1.10"
+]
 }
 ],
 "Mixed tumors, teratoma, hamartoma and choristoma": [
@@ -3966,6 +4290,70 @@
 "bookTitle": "Robbins & Cotran Pathologic Basis of Disease",
 "bookEdition": "10e",
 "bookChapter": "Ch. 7 Neoplasia"
+},
+{
+"id": "GEN-PATHO-EMP-012",
+"subject": "PATHO",
+"topic": "Neoplasia & Cancer Genetics",
+"lectureLabel": "Neoplasia & Cancer Genetics",
+"questionType": "MCQ",
+"stem": "Defects in which cell cycle checkpoint are the more important ones in cancer?",
+"choices": {
+"A": "G1 to S checkpoint",
+"B": "G2 to M checkpoint",
+"C": "Spindle assembly (metaphase to anaphase) checkpoint",
+"D": "G0 to G1 transition"
+},
+"correctAnswer": "A",
+"correctAnswerText": "G1 to S checkpoint",
+"rationale": "G1 to S checkpoint defects (RB, p53) are the more important ones in cancer.",
+"choiceRationales": {
+"A": "**<u>G1 to S checkpoint</u>**: Most cancers carry defects in the G1 to S checkpoint, usually through RB or p53 pathway changes.",
+"B": "**<u>G2 to M checkpoint</u>** and **<u>Spindle assembly (metaphase to anaphase) checkpoint</u>**: The G2 to M and spindle checkpoints matter, but the lecture stressed G1 to S as the more important one.",
+"C": "**<u>G2 to M checkpoint</u>** and **<u>Spindle assembly (metaphase to anaphase) checkpoint</u>**: The G2 to M and spindle checkpoints matter, but the lecture stressed G1 to S as the more important one.",
+"D": "**<u>G0 to G1 transition</u>**: G0 to G1 is entry into the cycle, not the key checkpoint lost in cancer."
+},
+"questionBankCategory": "GENERATED",
+"origin": "GENERATED",
+"generationSource": "Written by Claude for a lecture-emphasis point with no batch 2029 samplex question yet",
+"bookTitle": "Robbins & Cotran Pathologic Basis of Disease",
+"bookEdition": "10e",
+"bookChapter": "Ch. 7 Neoplasia",
+"emphasis": [
+"neo-5-1-1-5.9"
+]
+},
+{
+"id": "GEN-PATHO-EMP-013",
+"subject": "PATHO",
+"topic": "Neoplasia & Cancer Genetics",
+"lectureLabel": "Neoplasia & Cancer Genetics",
+"questionType": "MCQ",
+"stem": "When RB is hypophosphorylated, it:",
+"choices": {
+"A": "Binds E2F and keeps the cell in G1",
+"B": "Releases E2F so the cell moves into S phase",
+"C": "Is degraded by the HPV E6 protein",
+"D": "Phosphorylates cyclin D and CDK4"
+},
+"correctAnswer": "A",
+"correctAnswerText": "Binds E2F and keeps the cell in G1",
+"rationale": "Active RB is hypophosphorylated and holds E2F; cyclin D and CDK4 phosphorylate RB and free E2F.",
+"choiceRationales": {
+"A": "**<u>Binds E2F and keeps the cell in G1</u>**: Hypophosphorylated (active) RB binds E2F, blocking transcription of S phase genes.",
+"B": "**<u>Releases E2F so the cell moves into S phase</u>**: Release of E2F happens when RB is hyperphosphorylated (inactive).",
+"C": "**<u>Is degraded by the HPV E6 protein</u>**: HPV E6 targets p53; it is E7 that binds RB.",
+"D": "**<u>Phosphorylates cyclin D and CDK4</u>**: Cyclin D and CDK4 phosphorylate RB, not the other way around."
+},
+"questionBankCategory": "GENERATED",
+"origin": "GENERATED",
+"generationSource": "Written by Claude for a lecture-emphasis point with no batch 2029 samplex question yet",
+"bookTitle": "Robbins & Cotran Pathologic Basis of Disease",
+"bookEdition": "10e",
+"bookChapter": "Ch. 7 Neoplasia",
+"emphasis": [
+"neo-5-1-1-5.30"
+]
 }
 ],
 "Hallmarks: evading apoptosis, immortality, angiogenesis, Warburg metabolism": [
@@ -4026,6 +4414,38 @@
 "bookTitle": "Robbins & Cotran Pathologic Basis of Disease",
 "bookEdition": "10e",
 "bookChapter": "Ch. 7 Neoplasia"
+},
+{
+"id": "GEN-PATHO-EMP-011",
+"subject": "PATHO",
+"topic": "Neoplasia & Cancer Genetics",
+"lectureLabel": "Neoplasia & Cancer Genetics",
+"questionType": "MCQ",
+"stem": "The first driver mutation that sets a cell on the path to cancer is called the:",
+"choices": {
+"A": "Passenger mutation",
+"B": "Initiating mutation",
+"C": "Germline polymorphism",
+"D": "Silent mutation"
+},
+"correctAnswer": "B",
+"correctAnswerText": "Initiating mutation",
+"rationale": "Driver mutations confer cancer hallmarks; the first one is the initiating mutation.",
+"choiceRationales": {
+"A": "**<u>Passenger mutation</u>**: Passenger mutations are neutral changes that do not give a growth advantage.",
+"B": "**<u>Initiating mutation</u>**: The initiating mutation is the first driver mutation; cells carrying it can be found years before cancer is diagnosed.",
+"C": "**<u>Germline polymorphism</u>**: A germline polymorphism is a normal inherited variant, not a cancer-starting driver.",
+"D": "**<u>Silent mutation</u>**: A silent mutation does not change the protein."
+},
+"questionBankCategory": "GENERATED",
+"origin": "GENERATED",
+"generationSource": "Written by Claude for a lecture-emphasis point with no batch 2029 samplex question yet",
+"bookTitle": "Robbins & Cotran Pathologic Basis of Disease",
+"bookEdition": "10e",
+"bookChapter": "Ch. 7 Neoplasia",
+"emphasis": [
+"neo-4.3"
+]
 }
 ],
 "Invasion and cell adhesion: E-cadherin and anoikis": [
@@ -5445,6 +5865,263 @@
 "bookTitle": "Robbins & Cotran Pathologic Basis of Disease",
 "bookEdition": "10e",
 "bookChapter": "Ch. 9 Environmental and Nutritional Diseases"
+},
+{
+"id": "GEN-PATHO-EMP-024",
+"subject": "PATHO",
+"topic": "Environmental Pathology",
+"lectureLabel": "Environmental Pathology",
+"questionType": "MCQ",
+"stem": "Lead causes a hypochromic, microcytic anemia mainly by inhibiting:",
+"choices": {
+"A": "ALA dehydratase and ferrochelatase",
+"B": "Pyruvate kinase and G6PD in red cells",
+"C": "Transferrin and ferritin synthesis in the liver",
+"D": "Intrinsic factor and vitamin B12 absorption"
+},
+"correctAnswer": "A",
+"correctAnswerText": "ALA dehydratase and ferrochelatase",
+"rationale": "Lead blocks heme synthesis (ALA dehydratase, ferrochelatase) and causes basophilic stippling.",
+"choiceRationales": {
+"A": "**<u>ALA dehydratase and ferrochelatase</u>**: Lead binds sulfhydryl groups and blocks ALA dehydratase and ferrochelatase in heme synthesis.",
+"B": "**<u>Pyruvate kinase and G6PD in red cells</u>**: Red cell enzyme defects cause hemolysis, not the lead mechanism.",
+"C": "**<u>Transferrin and ferritin synthesis in the liver</u>**: Lead does not act by blocking transferrin or ferritin synthesis.",
+"D": "**<u>Intrinsic factor and vitamin B12 absorption</u>**: Intrinsic factor and B12 problems cause a macrocytic anemia."
+},
+"questionBankCategory": "GENERATED",
+"origin": "GENERATED",
+"generationSource": "Written by Claude for a lecture-emphasis point with no batch 2029 samplex question yet",
+"bookTitle": "Robbins & Cotran Pathologic Basis of Disease",
+"bookEdition": "10e",
+"bookChapter": "Ch. 9 Environmental and Nutritional Diseases",
+"emphasis": [
+"env-5-1-4.1"
+]
+},
+{
+"id": "GEN-PATHO-EMP-025",
+"subject": "PATHO",
+"topic": "Environmental Pathology",
+"lectureLabel": "Environmental Pathology",
+"questionType": "MCQ",
+"stem": "Mercury vapor released from metallic mercury in amalgams is an occupational hazard mainly for:",
+"choices": {
+"A": "Coal miners",
+"B": "Dental workers",
+"C": "Shipyard workers",
+"D": "Battery factory workers"
+},
+"correctAnswer": "B",
+"correctAnswerText": "Dental workers",
+"rationale": "Metallic mercury vapors from dental amalgams are a hazard for dental workers.",
+"choiceRationales": {
+"A": "**<u>Coal miners</u>**: Coal miners face coal dust (pneumoconiosis).",
+"B": "**<u>Dental workers</u>**: Elemental mercury in dental amalgams releases vapor, a possible hazard for dental workers.",
+"C": "**<u>Shipyard workers</u>**: Shipyard workers are classically exposed to asbestos.",
+"D": "**<u>Battery factory workers</u>**: Battery factory workers are classically exposed to cadmium and lead."
+},
+"questionBankCategory": "GENERATED",
+"origin": "GENERATED",
+"generationSource": "Written by Claude for a lecture-emphasis point with no batch 2029 samplex question yet",
+"bookTitle": "Robbins & Cotran Pathologic Basis of Disease",
+"bookEdition": "10e",
+"bookChapter": "Ch. 9 Environmental and Nutritional Diseases",
+"emphasis": [
+"env-5-2-1.3"
+]
+},
+{
+"id": "GEN-PATHO-EMP-026",
+"subject": "PATHO",
+"topic": "Environmental Pathology",
+"lectureLabel": "Environmental Pathology",
+"questionType": "MCQ",
+"stem": "Minamata disease came from eating fish contaminated with:",
+"choices": {
+"A": "Cadmium",
+"B": "Methylmercury",
+"C": "Arsenic",
+"D": "Inorganic lead"
+},
+"correctAnswer": "B",
+"correctAnswerText": "Methylmercury",
+"rationale": "Inorganic mercury is converted to methylmercury by bacteria; about 90% of ingested methylmercury is absorbed.",
+"choiceRationales": {
+"A": "**<u>Cadmium</u>**: Cadmium caused itai-itai disease, not Minamata disease.",
+"B": "**<u>Methylmercury</u>**: Industrial mercury released into Minamata Bay was converted by bacteria to methylmercury, which built up in fish.",
+"C": "**<u>Arsenic</u>**: Arsenic is linked to contaminated well water and skin cancers.",
+"D": "**<u>Inorganic lead</u>**: Lead exposure comes from paint, fuel and pipes, not this outbreak."
+},
+"questionBankCategory": "GENERATED",
+"origin": "GENERATED",
+"generationSource": "Written by Claude for a lecture-emphasis point with no batch 2029 samplex question yet",
+"bookTitle": "Robbins & Cotran Pathologic Basis of Disease",
+"bookEdition": "10e",
+"bookChapter": "Ch. 9 Environmental and Nutritional Diseases",
+"emphasis": [
+"env-5-2-1.4"
+]
+},
+{
+"id": "GEN-PATHO-EMP-027",
+"subject": "PATHO",
+"topic": "Environmental Pathology",
+"lectureLabel": "Environmental Pathology",
+"questionType": "MCQ",
+"stem": "Pregnant women are told to avoid fish high in mercury mainly to protect the:",
+"choices": {
+"A": "Maternal liver",
+"B": "Developing fetal brain",
+"C": "Placenta from infarcts",
+"D": "Fetal bone marrow and immune system"
+},
+"correctAnswer": "B",
+"correctAnswerText": "Developing fetal brain",
+"rationale": "The developing brain is extremely sensitive to methylmercury; in adults mercury can also injure the gut and kidneys.",
+"choiceRationales": {
+"A": "**<u>Maternal liver</u>**: The liver is not the main target of methylmercury.",
+"B": "**<u>Developing fetal brain</u>**: Methylmercury is lipid soluble and builds up in the brain; the developing brain is extremely sensitive to it.",
+"C": "**<u>Placenta from infarcts</u>**: Mercury is not known for causing placental infarcts.",
+"D": "**<u>Fetal bone marrow and immune system</u>**: Bone marrow and immune cells are not the organ the CDC advice aims to protect."
+},
+"questionBankCategory": "GENERATED",
+"origin": "GENERATED",
+"generationSource": "Written by Claude for a lecture-emphasis point with no batch 2029 samplex question yet",
+"bookTitle": "Robbins & Cotran Pathologic Basis of Disease",
+"bookEdition": "10e",
+"bookChapter": "Ch. 9 Environmental and Nutritional Diseases",
+"emphasis": [
+"env-5-2-1.5",
+"env-5-2-2.2"
+]
+},
+{
+"id": "GEN-PATHO-EMP-028",
+"subject": "PATHO",
+"topic": "Environmental Pathology",
+"lectureLabel": "Environmental Pathology",
+"questionType": "MCQ",
+"stem": "In the kidney, acute mercury exposure classically causes:",
+"choices": {
+"A": "Acute tubular necrosis",
+"B": "Renal cell carcinoma",
+"C": "Uric acid kidney stones",
+"D": "Papillary necrosis from analgesics"
+},
+"correctAnswer": "A",
+"correctAnswerText": "Acute tubular necrosis",
+"rationale": "Mercury: gut ulceration with bloody diarrhea, acute tubular necrosis, and nephrotic syndrome with chronic exposure.",
+"choiceRationales": {
+"A": "**<u>Acute tubular necrosis</u>**: Mercury injures tubules, causing acute tubular necrosis and renal failure; chronic exposure can cause nephrotic syndrome.",
+"B": "**<u>Renal cell carcinoma</u>**: Renal cell carcinoma is linked to smoking and cadmium, not acute mercury.",
+"C": "**<u>Uric acid kidney stones</u>**: Uric acid stones come from high uric acid levels, not mercury.",
+"D": "**<u>Papillary necrosis from analgesics</u>**: Papillary necrosis follows long-term analgesic use and diabetes."
+},
+"questionBankCategory": "GENERATED",
+"origin": "GENERATED",
+"generationSource": "Written by Claude for a lecture-emphasis point with no batch 2029 samplex question yet",
+"bookTitle": "Robbins & Cotran Pathologic Basis of Disease",
+"bookEdition": "10e",
+"bookChapter": "Ch. 9 Environmental and Nutritional Diseases",
+"emphasis": [
+"env-5-2-2.2"
+]
+},
+{
+"id": "GEN-PATHO-EMP-029",
+"subject": "PATHO",
+"topic": "Environmental Pathology",
+"lectureLabel": "Environmental Pathology",
+"questionType": "MCQ",
+"stem": "Skin tumors caused by arsenic differ from those caused by sunlight because they:",
+"choices": {
+"A": "Are often multiple and appear on the palms and soles",
+"B": "Arise singly on sun-exposed skin of the face and the back of the neck",
+"C": "Are always melanomas",
+"D": "Never become malignant"
+},
+"correctAnswer": "A",
+"correctAnswerText": "Are often multiple and appear on the palms and soles",
+"rationale": "Chronic arsenic: cancers of lung, bladder and skin; skin tumors multiple, on palms and soles.",
+"choiceRationales": {
+"A": "**<u>Are often multiple and appear on the palms and soles</u>**: Arsenic-related skin tumors are often multiple and usually on the palms and soles.",
+"B": "**<u>Arise singly on sun-exposed skin of the face and the back of the neck</u>**: Single lesions on sun-exposed face and neck are the sunlight pattern.",
+"C": "**<u>Are always melanomas</u>**: Arsenic causes mainly squamous and basal cell carcinomas, not only melanomas.",
+"D": "**<u>Never become malignant</u>**: Cancer is the most serious consequence of chronic arsenic exposure."
+},
+"questionBankCategory": "GENERATED",
+"origin": "GENERATED",
+"generationSource": "Written by Claude for a lecture-emphasis point with no batch 2029 samplex question yet",
+"bookTitle": "Robbins & Cotran Pathologic Basis of Disease",
+"bookEdition": "10e",
+"bookChapter": "Ch. 9 Environmental and Nutritional Diseases",
+"emphasis": [
+"env-5-3-3.1"
+]
+},
+{
+"id": "GEN-PATHO-EMP-030",
+"subject": "PATHO",
+"topic": "Environmental Pathology",
+"lectureLabel": "Environmental Pathology",
+"questionType": "MCQ",
+"stem": "For the general population, the most important source of cadmium exposure is:",
+"choices": {
+"A": "Drinking water",
+"B": "Food",
+"C": "Indoor air",
+"D": "Dental amalgam"
+},
+"correctAnswer": "B",
+"correctAnswerText": "Food",
+"rationale": "Food is the most important source of cadmium for most people.",
+"choiceRationales": {
+"A": "**<u>Drinking water</u>** and **<u>Indoor air</u>**: Water and indoor air contribute less than food.",
+"C": "**<u>Drinking water</u>** and **<u>Indoor air</u>**: Water and indoor air contribute less than food.",
+"B": "**<u>Food</u>**: Food is the most important source of cadmium for the general population.",
+"D": "**<u>Dental amalgam</u>**: Dental amalgam contains mercury, not cadmium."
+},
+"questionBankCategory": "GENERATED",
+"origin": "GENERATED",
+"generationSource": "Written by Claude for a lecture-emphasis point with no batch 2029 samplex question yet",
+"bookTitle": "Robbins & Cotran Pathologic Basis of Disease",
+"bookEdition": "10e",
+"bookChapter": "Ch. 9 Environmental and Nutritional Diseases",
+"emphasis": [
+"env-5-4.3"
+]
+},
+{
+"id": "GEN-PATHO-EMP-031",
+"subject": "PATHO",
+"topic": "Environmental Pathology",
+"lectureLabel": "Environmental Pathology",
+"questionType": "MCQ",
+"stem": "Cadmium most likely damages DNA through:",
+"choices": {
+"A": "Direct binding to DNA bases",
+"B": "Reactive oxygen species",
+"C": "Thymine dimer formation",
+"D": "Incorporation into microtubules"
+},
+"correctAnswer": "B",
+"correctAnswerText": "Reactive oxygen species",
+"rationale": "Cadmium is not directly genotoxic and most likely damages DNA through ROS.",
+"choiceRationales": {
+"A": "**<u>Direct binding to DNA bases</u>**: Cadmium does not bind DNA directly.",
+"B": "**<u>Reactive oxygen species</u>**: Cadmium is not directly genotoxic; it damages DNA mostly by generating reactive oxygen species.",
+"C": "**<u>Thymine dimer formation</u>**: Thymine dimers are caused by ultraviolet light.",
+"D": "**<u>Incorporation into microtubules</u>**: Microtubules are not part of cadmium injury."
+},
+"questionBankCategory": "GENERATED",
+"origin": "GENERATED",
+"generationSource": "Written by Claude for a lecture-emphasis point with no batch 2029 samplex question yet",
+"bookTitle": "Robbins & Cotran Pathologic Basis of Disease",
+"bookEdition": "10e",
+"bookChapter": "Ch. 9 Environmental and Nutritional Diseases",
+"emphasis": [
+"env-5-4-1.5"
+]
 }
 ],
 "Organic chemicals: benzene, vinyl chloride, PAHs, pesticides, BPA": [
@@ -5505,6 +6182,38 @@
 "bookTitle": "Robbins & Cotran Pathologic Basis of Disease",
 "bookEdition": "10e",
 "bookChapter": "Ch. 9 Environmental and Nutritional Diseases"
+},
+{
+"id": "GEN-PATHO-EMP-032",
+"subject": "PATHO",
+"topic": "Environmental Pathology",
+"lectureLabel": "Environmental Pathology",
+"questionType": "MCQ",
+"stem": "Organochlorines such as DDT, PCBs and dioxin cause disease mainly by:",
+"choices": {
+"A": "Anti-estrogen or anti-androgen effects",
+"B": "Irreversibly inhibiting acetylcholinesterase",
+"C": "Blocking oxygen binding to hemoglobin",
+"D": "Cross-linking DNA strands"
+},
+"correctAnswer": "A",
+"correctAnswerText": "Anti-estrogen or anti-androgen effects",
+"rationale": "Organochlorines (DDT, PCBs, dioxin) act as endocrine disruptors.",
+"choiceRationales": {
+"A": "**<u>Anti-estrogen or anti-androgen effects</u>**: Most organochlorines disrupt hormone balance through anti-estrogenic or anti-androgenic activity.",
+"B": "**<u>Irreversibly inhibiting acetylcholinesterase</u>**: Acetylcholinesterase inhibition is the action of organophosphates.",
+"C": "**<u>Blocking oxygen binding to hemoglobin</u>**: Blocking oxygen binding is the action of carbon monoxide.",
+"D": "**<u>Cross-linking DNA strands</u>**: DNA cross-linking is not their main action."
+},
+"questionBankCategory": "GENERATED",
+"origin": "GENERATED",
+"generationSource": "Written by Claude for a lecture-emphasis point with no batch 2029 samplex question yet",
+"bookTitle": "Robbins & Cotran Pathologic Basis of Disease",
+"bookEdition": "10e",
+"bookChapter": "Ch. 9 Environmental and Nutritional Diseases",
+"emphasis": [
+"env-7-1.7"
+]
 }
 ],
 "Drug injury and adverse drug reactions": [
@@ -5596,6 +6305,38 @@
 "bookTitle": "Robbins & Cotran Pathologic Basis of Disease",
 "bookEdition": "10e",
 "bookChapter": "Ch. 9 Environmental and Nutritional Diseases"
+},
+{
+"id": "GEN-PATHO-EMP-023",
+"subject": "PATHO",
+"topic": "Environmental Pathology",
+"lectureLabel": "Environmental Pathology",
+"questionType": "MCQ",
+"stem": "According to lecture, the most abused drug in the Philippines is:",
+"choices": {
+"A": "Marijuana",
+"B": "Methamphetamine (shabu)",
+"C": "Cocaine",
+"D": "Inhalants such as rugby (toluene)"
+},
+"correctAnswer": "B",
+"correctAnswerText": "Methamphetamine (shabu)",
+"rationale": "Shabu (methamphetamine) releases dopamine, causing euphoria followed by a crash, paranoia and psychosis.",
+"choiceRationales": {
+"A": "**<u>Marijuana</u>**, **<u>Cocaine</u>** and **<u>Inhalants such as rugby (toluene)</u>**: Marijuana, cocaine and inhalants are abused but were not named as the most abused drug.",
+"C": "**<u>Marijuana</u>**, **<u>Cocaine</u>** and **<u>Inhalants such as rugby (toluene)</u>**: Marijuana, cocaine and inhalants are abused but were not named as the most abused drug.",
+"D": "**<u>Marijuana</u>**, **<u>Cocaine</u>** and **<u>Inhalants such as rugby (toluene)</u>**: Marijuana, cocaine and inhalants are abused but were not named as the most abused drug.",
+"B": "**<u>Methamphetamine (shabu)</u>**: Methamphetamine (shabu) was stressed as the most abused drug in the Philippines."
+},
+"questionBankCategory": "GENERATED",
+"origin": "GENERATED",
+"generationSource": "Written by Claude for a lecture-emphasis point with no batch 2029 samplex question yet",
+"bookTitle": "Robbins & Cotran Pathologic Basis of Disease",
+"bookEdition": "10e",
+"bookChapter": "Ch. 9 Environmental and Nutritional Diseases",
+"emphasis": [
+"env-2-4-3.0"
+]
 }
 ],
 "Physical injury: burns, electrical, cold, noise and decompression": [
@@ -5656,6 +6397,38 @@
 "bookTitle": "Robbins & Cotran Pathologic Basis of Disease",
 "bookEdition": "10e",
 "bookChapter": "Ch. 9 Environmental and Nutritional Diseases"
+},
+{
+"id": "GEN-PATHO-EMP-033",
+"subject": "PATHO",
+"topic": "Environmental Pathology",
+"lectureLabel": "Environmental Pathology",
+"questionType": "MCQ",
+"stem": "Besides burns, electrical injury can kill by causing:",
+"choices": {
+"A": "Fat embolism",
+"B": "Ventricular fibrillation",
+"C": "Air embolism",
+"D": "Disseminated intravascular coagulation"
+},
+"correctAnswer": "B",
+"correctAnswerText": "Ventricular fibrillation",
+"rationale": "Electrical injury: burns, or ventricular fibrillation and cardiac or respiratory center failure; severity depends on amperage, duration and path.",
+"choiceRationales": {
+"A": "**<u>Fat embolism</u>**: Fat embolism follows long bone fractures.",
+"B": "**<u>Ventricular fibrillation</u>**: Current disrupts nerve impulse conduction, causing ventricular fibrillation or cardiac and respiratory center failure.",
+"C": "**<u>Air embolism</u>**: Air embolism follows decompression or entry of air into veins.",
+"D": "**<u>Disseminated intravascular coagulation</u>**: DIC is not the classic way electrical current kills."
+},
+"questionBankCategory": "GENERATED",
+"origin": "GENERATED",
+"generationSource": "Written by Claude for a lecture-emphasis point with no batch 2029 samplex question yet",
+"bookTitle": "Robbins & Cotran Pathologic Basis of Disease",
+"bookEdition": "10e",
+"bookChapter": "Ch. 9 Environmental and Nutritional Diseases",
+"emphasis": [
+"env-8-3.1"
+]
 }
 ],
 "Radiation: ionizing doses, sensitive tissues, UV and light": [
@@ -5716,6 +6489,38 @@
 "bookTitle": "Robbins & Cotran Pathologic Basis of Disease",
 "bookEdition": "10e",
 "bookChapter": "Ch. 9 Environmental and Nutritional Diseases"
+},
+{
+"id": "GEN-PATHO-EMP-034",
+"subject": "PATHO",
+"topic": "Environmental Pathology",
+"lectureLabel": "Environmental Pathology",
+"questionType": "MCQ",
+"stem": "The first organ system affected by ionizing radiation is the:",
+"choices": {
+"A": "Central nervous system",
+"B": "Hematopoietic system",
+"C": "Skeletal system",
+"D": "Respiratory system"
+},
+"correctAnswer": "B",
+"correctAnswerText": "Hematopoietic system",
+"rationale": "Rapidly dividing hematopoietic cells are the first to suffer radiation injury.",
+"choiceRationales": {
+"A": "**<u>Central nervous system</u>**: The CNS is affected only by very high doses.",
+"B": "**<u>Hematopoietic system</u>**: The hematopoietic system is affected first; leukemia is a later example.",
+"C": "**<u>Skeletal system</u>** and **<u>Respiratory system</u>**: Bone and lung are less radiosensitive than marrow.",
+"D": "**<u>Skeletal system</u>** and **<u>Respiratory system</u>**: Bone and lung are less radiosensitive than marrow."
+},
+"questionBankCategory": "GENERATED",
+"origin": "GENERATED",
+"generationSource": "Written by Claude for a lecture-emphasis point with no batch 2029 samplex question yet",
+"bookTitle": "Robbins & Cotran Pathologic Basis of Disease",
+"bookEdition": "10e",
+"bookChapter": "Ch. 9 Environmental and Nutritional Diseases",
+"emphasis": [
+"env-8-4.32"
+]
 }
 ],
 "Nutrition: malnutrition, obesity and vitamin deficiencies": [
@@ -5776,6 +6581,38 @@
 "bookTitle": "Robbins & Cotran Pathologic Basis of Disease",
 "bookEdition": "10e",
 "bookChapter": "Ch. 9 Environmental and Nutritional Diseases"
+},
+{
+"id": "GEN-PATHO-EMP-035",
+"subject": "PATHO",
+"topic": "Environmental Pathology",
+"lectureLabel": "Environmental Pathology",
+"questionType": "MCQ",
+"stem": "The most light-sensitive vitamin A pigment, used in dim light, is:",
+"choices": {
+"A": "Iodopsin",
+"B": "Rhodopsin",
+"C": "Melanopsin",
+"D": "Lipofuscin"
+},
+"correctAnswer": "B",
+"correctAnswerText": "Rhodopsin",
+"rationale": "Vision uses four vitamin A pigments: one rhodopsin and three iodopsins.",
+"choiceRationales": {
+"A": "**<u>Iodopsin</u>**: Iodopsins in the cones respond to specific colors in bright light.",
+"B": "**<u>Rhodopsin</u>**: Rhodopsin in the rods is the most light-sensitive vitamin A pigment.",
+"C": "**<u>Melanopsin</u>**: Melanopsin is not one of the four vitamin A visual pigments taught.",
+"D": "**<u>Lipofuscin</u>**: Lipofuscin is a wear-and-tear pigment, not a visual pigment."
+},
+"questionBankCategory": "GENERATED",
+"origin": "GENERATED",
+"generationSource": "Written by Claude for a lecture-emphasis point with no batch 2029 samplex question yet",
+"bookTitle": "Robbins & Cotran Pathologic Basis of Disease",
+"bookEdition": "10e",
+"bookChapter": "Ch. 9 Environmental and Nutritional Diseases",
+"emphasis": [
+"env-10-4-1.1"
+]
 }
 ],
 "Climate change and health": [
@@ -5807,6 +6644,166 @@
 "bookTitle": "Robbins & Cotran Pathologic Basis of Disease",
 "bookEdition": "10e",
 "bookChapter": "Ch. 9 Environmental and Nutritional Diseases"
+},
+{
+"id": "GEN-PATHO-EMP-017",
+"subject": "PATHO",
+"topic": "Environmental Pathology",
+"lectureLabel": "Environmental Pathology",
+"questionType": "MCQ",
+"stem": "Which set lists greenhouse gases that drive climate change?",
+"choices": {
+"A": "Carbon dioxide, ozone and methane",
+"B": "Nitrogen, oxygen and argon",
+"C": "Helium, neon and hydrogen gas in the upper air",
+"D": "Radon, lead fumes and asbestos fibers"
+},
+"correctAnswer": "A",
+"correctAnswerText": "Carbon dioxide, ozone and methane",
+"rationale": "Greenhouse gases named in lecture: carbon dioxide, ozone and methane.",
+"choiceRationales": {
+"A": "**<u>Carbon dioxide, ozone and methane</u>**: Rising carbon dioxide, ozone and methane trap heat and produce the greenhouse effect.",
+"B": "**<u>Nitrogen, oxygen and argon</u>**: Nitrogen, oxygen and argon make up most of the air but do not trap heat.",
+"C": "**<u>Helium, neon and hydrogen gas in the upper air</u>**: Helium, neon and hydrogen are not greenhouse gases.",
+"D": "**<u>Radon, lead fumes and asbestos fibers</u>**: Radon, lead and asbestos are pollutants with other health effects, not greenhouse gases."
+},
+"questionBankCategory": "GENERATED",
+"origin": "GENERATED",
+"generationSource": "Written by Claude for a lecture-emphasis point with no batch 2029 samplex question yet",
+"bookTitle": "Robbins & Cotran Pathologic Basis of Disease",
+"bookEdition": "10e",
+"bookChapter": "Ch. 9 Environmental and Nutritional Diseases",
+"emphasis": [
+"env-1-1.0"
+]
+},
+{
+"id": "GEN-PATHO-EMP-018",
+"subject": "PATHO",
+"topic": "Environmental Pathology",
+"lectureLabel": "Environmental Pathology",
+"questionType": "MCQ",
+"stem": "Burning coal and oil adds mainly which greenhouse gas to the atmosphere?",
+"choices": {
+"A": "Methane",
+"B": "Carbon dioxide",
+"C": "Ozone",
+"D": "Chlorofluorocarbons"
+},
+"correctAnswer": "B",
+"correctAnswerText": "Carbon dioxide",
+"rationale": "Fossil fuel combustion is a major source of carbon dioxide.",
+"choiceRationales": {
+"A": "**<u>Methane</u>**: Methane comes mostly from agriculture, landfills and gas leaks.",
+"B": "**<u>Carbon dioxide</u>**: Burning fossil fuels releases carbon dioxide, a major driver of greenhouse emissions.",
+"C": "**<u>Ozone</u>**: Ground-level ozone forms from traffic exhaust in sunlight rather than being released directly.",
+"D": "**<u>Chlorofluorocarbons</u>**: Chlorofluorocarbons came from refrigerants and aerosols, not from burning fuel."
+},
+"questionBankCategory": "GENERATED",
+"origin": "GENERATED",
+"generationSource": "Written by Claude for a lecture-emphasis point with no batch 2029 samplex question yet",
+"bookTitle": "Robbins & Cotran Pathologic Basis of Disease",
+"bookEdition": "10e",
+"bookChapter": "Ch. 9 Environmental and Nutritional Diseases",
+"emphasis": [
+"env-1-1.4"
+]
+},
+{
+"id": "GEN-PATHO-EMP-019",
+"subject": "PATHO",
+"topic": "Environmental Pathology",
+"lectureLabel": "Environmental Pathology",
+"questionType": "MCQ",
+"stem": "By the year 2100, rising greenhouse gases are projected to raise global temperature by about:",
+"choices": {
+"A": "0.5 to 1 °C",
+"B": "2 to 5 °C",
+"C": "6 to 8 °C",
+"D": "10 to 12 °C"
+},
+"correctAnswer": "B",
+"correctAnswerText": "2 to 5 °C",
+"rationale": "Global temperature is projected to rise 2 to 5 °C by 2100.",
+"choiceRationales": {
+"A": "**<u>0.5 to 1 °C</u>**, **<u>6 to 8 °C</u>** and **<u>10 to 12 °C</u>**: The other ranges do not match the projected 2 to 5 °C rise.",
+"C": "**<u>0.5 to 1 °C</u>**, **<u>6 to 8 °C</u>** and **<u>10 to 12 °C</u>**: The other ranges do not match the projected 2 to 5 °C rise.",
+"D": "**<u>0.5 to 1 °C</u>**, **<u>6 to 8 °C</u>** and **<u>10 to 12 °C</u>**: The other ranges do not match the projected 2 to 5 °C rise.",
+"B": "**<u>2 to 5 °C</u>**: Projections cited in lecture: a rise of 2 to 5 °C by 2100."
+},
+"questionBankCategory": "GENERATED",
+"origin": "GENERATED",
+"generationSource": "Written by Claude for a lecture-emphasis point with no batch 2029 samplex question yet",
+"bookTitle": "Robbins & Cotran Pathologic Basis of Disease",
+"bookEdition": "10e",
+"bookChapter": "Ch. 9 Environmental and Nutritional Diseases",
+"emphasis": [
+"env-1-1.7"
+]
+},
+{
+"id": "GEN-PATHO-EMP-020",
+"subject": "PATHO",
+"topic": "Environmental Pathology",
+"lectureLabel": "Environmental Pathology",
+"questionType": "MCQ",
+"stem": "High environmental temperatures have been linked to a higher risk of:",
+"choices": {
+"A": "Osteoarthritis",
+"B": "Cardiovascular disease",
+"C": "Multiple sclerosis",
+"D": "Inflammatory bowel disease"
+},
+"correctAnswer": "B",
+"correctAnswerText": "Cardiovascular disease",
+"rationale": "High temperatures correlate with a high risk of cardiovascular disease.",
+"choiceRationales": {
+"A": "**<u>Osteoarthritis</u>**, **<u>Multiple sclerosis</u>** and **<u>Inflammatory bowel disease</u>**: Osteoarthritis, multiple sclerosis and inflammatory bowel disease are not the conditions tied to heat in lecture.",
+"C": "**<u>Osteoarthritis</u>**, **<u>Multiple sclerosis</u>** and **<u>Inflammatory bowel disease</u>**: Osteoarthritis, multiple sclerosis and inflammatory bowel disease are not the conditions tied to heat in lecture.",
+"D": "**<u>Osteoarthritis</u>**, **<u>Multiple sclerosis</u>** and **<u>Inflammatory bowel disease</u>**: Osteoarthritis, multiple sclerosis and inflammatory bowel disease are not the conditions tied to heat in lecture.",
+"B": "**<u>Cardiovascular disease</u>**: Heat stresses the circulation, and high temperatures correlate with more cardiovascular disease."
+},
+"questionBankCategory": "GENERATED",
+"origin": "GENERATED",
+"generationSource": "Written by Claude for a lecture-emphasis point with no batch 2029 samplex question yet",
+"bookTitle": "Robbins & Cotran Pathologic Basis of Disease",
+"bookEdition": "10e",
+"bookChapter": "Ch. 9 Environmental and Nutritional Diseases",
+"emphasis": [
+"env-1-2-1.0"
+]
+},
+{
+"id": "GEN-PATHO-EMP-021",
+"subject": "PATHO",
+"topic": "Environmental Pathology",
+"lectureLabel": "Environmental Pathology",
+"questionType": "MCQ",
+"stem": "Climate change worsens asthma and COPD mainly by:",
+"choices": {
+"A": "Raising pollen, mold, ground-level ozone and particulates",
+"B": "Lowering ultraviolet light reaching the ground",
+"C": "Reducing humidity so that airways dry out",
+"D": "Lowering carbon dioxide levels in the air we breathe each day"
+},
+"correctAnswer": "A",
+"correctAnswerText": "Raising pollen, mold, ground-level ozone and particulates",
+"rationale": "Climate change raises pollen, mold, ozone and particulates, worsening asthma, rhinosinusitis, COPD and infections.",
+"choiceRationales": {
+"A": "**<u>Raising pollen, mold, ground-level ozone and particulates</u>**: Warming increases pollen, allergens and mold and raises ground-level ozone and particulate matter, all of which aggravate airway disease.",
+"B": "**<u>Lowering ultraviolet light reaching the ground</u>**: Ultraviolet light is not the link between climate change and airway disease.",
+"C": "**<u>Reducing humidity so that airways dry out</u>**: Lower humidity is not the mechanism stressed in lecture.",
+"D": "**<u>Lowering carbon dioxide levels in the air we breathe each day</u>**: Carbon dioxide is rising, not falling."
+},
+"questionBankCategory": "GENERATED",
+"origin": "GENERATED",
+"generationSource": "Written by Claude for a lecture-emphasis point with no batch 2029 samplex question yet",
+"bookTitle": "Robbins & Cotran Pathologic Basis of Disease",
+"bookEdition": "10e",
+"bookChapter": "Ch. 9 Environmental and Nutritional Diseases",
+"emphasis": [
+"env-1-2-2.1"
+]
 }
 ],
 "Emerging infectious diseases": [
@@ -5898,6 +6895,38 @@
 "bookTitle": "Robbins & Cotran Pathologic Basis of Disease",
 "bookEdition": "10e",
 "bookChapter": "Ch. 9 Environmental and Nutritional Diseases"
+},
+{
+"id": "GEN-PATHO-EMP-022",
+"subject": "PATHO",
+"topic": "Environmental Pathology",
+"lectureLabel": "Environmental Pathology",
+"questionType": "MCQ",
+"stem": "Which statement best describes a poison?",
+"choices": {
+"A": "Any substance that is harmful at every dose, however small",
+"B": "Whether a substance harms depends on its dose",
+"C": "A man-made chemical that never occurs in nature",
+"D": "A substance absorbed only through the skin"
+},
+"correctAnswer": "B",
+"correctAnswerText": "Whether a substance harms depends on its dose",
+"rationale": "All substances are poisons; the right dosage separates a poison from a remedy.",
+"choiceRationales": {
+"A": "**<u>Any substance that is harmful at every dose, however small</u>**: Many substances are safe at low doses and toxic only at high doses.",
+"B": "**<u>Whether a substance harms depends on its dose</u>**: Poison is a quantitative idea: the dose decides whether something is a remedy or a poison, as with paracetamol.",
+"C": "**<u>A man-made chemical that never occurs in nature</u>**: Natural substances can be poisons too.",
+"D": "**<u>A substance absorbed only through the skin</u>**: Xenobiotics enter by inhalation, ingestion and skin contact."
+},
+"questionBankCategory": "GENERATED",
+"origin": "GENERATED",
+"generationSource": "Written by Claude for a lecture-emphasis point with no batch 2029 samplex question yet",
+"bookTitle": "Robbins & Cotran Pathologic Basis of Disease",
+"bookEdition": "10e",
+"bookChapter": "Ch. 9 Environmental and Nutritional Diseases",
+"emphasis": [
+"env-2-1.0"
+]
 }
 ],
 "Injury and death in infancy and childhood": [
@@ -7493,6 +8522,38 @@
 "bookTitle": "Robbins & Cotran Pathologic Basis of Disease",
 "bookEdition": "10e",
 "bookChapter": "Ch. 12 The Heart"
+},
+{
+"id": "GEN-PATHO-EMP-016",
+"subject": "PATHO",
+"topic": "Cardiovascular Pathology",
+"lectureLabel": "Cardiovascular Pathology",
+"questionType": "MCQ",
+"stem": "The classic hallmark of infective endocarditis is:",
+"choices": {
+"A": "Friable, bulky vegetations containing organisms",
+"B": "Small, warty, sterile vegetations along the lines of closure",
+"C": "Small sterile vegetations on both surfaces of the valve",
+"D": "Sterile fibrin deposits in a patient with cancer"
+},
+"correctAnswer": "A",
+"correctAnswerText": "Friable, bulky vegetations containing organisms",
+"rationale": "Vegetations on heart valves are the classic hallmark of infective endocarditis.",
+"choiceRationales": {
+"A": "**<u>Friable, bulky vegetations containing organisms</u>**: Infective endocarditis forms friable, bulky, destructive vegetations of fibrin, inflammatory cells and organisms.",
+"B": "**<u>Small, warty, sterile vegetations along the lines of closure</u>**: Small warty sterile vegetations along closure lines are seen in rheumatic fever.",
+"C": "**<u>Small sterile vegetations on both surfaces of the valve</u>**: Small sterile vegetations on both valve surfaces are Libman-Sacks endocarditis of lupus.",
+"D": "**<u>Sterile fibrin deposits in a patient with cancer</u>**: Sterile fibrin deposits in debilitated or cancer patients are nonbacterial thrombotic endocarditis."
+},
+"questionBankCategory": "GENERATED",
+"origin": "GENERATED",
+"generationSource": "Written by Claude for a lecture-emphasis point with no batch 2029 samplex question yet",
+"bookTitle": "Robbins & Cotran Pathologic Basis of Disease",
+"bookEdition": "10e",
+"bookChapter": "Ch. 12 The Heart",
+"emphasis": [
+"cardio-5-3-3.0"
+]
 }
 ],
 "Cardiomyopathies: dilated, hypertrophic, restrictive": [
@@ -9640,6 +10701,38 @@
 "bookTitle": "Robbins & Cotran Pathologic Basis of Disease",
 "bookEdition": "10e",
 "bookChapter": "Ch. 28 The Central Nervous System"
+},
+{
+"id": "GEN-PATHO-EMP-014",
+"subject": "PATHO",
+"topic": "PNS & CNS Pathology",
+"lectureLabel": "PNS & CNS Pathology",
+"questionType": "MCQ",
+"stem": "What is the most important histologic marker of CNS injury, whatever the cause?",
+"choices": {
+"A": "Red neurons",
+"B": "Gliosis",
+"C": "Microglial nodules",
+"D": "Wallerian degeneration"
+},
+"correctAnswer": "B",
+"correctAnswerText": "Gliosis",
+"rationale": "Gliosis (astrocyte hypertrophy and hyperplasia) is the hallmark of CNS injury of any cause.",
+"choiceRationales": {
+"A": "**<u>Red neurons</u>**: Red neurons mark acute neuronal injury only.",
+"B": "**<u>Gliosis</u>**: Gliosis, the reaction of astrocytes, is the most important marker of CNS injury regardless of cause.",
+"C": "**<u>Microglial nodules</u>**: Microglial nodules point mainly to viral infection.",
+"D": "**<u>Wallerian degeneration</u>**: Wallerian degeneration describes the distal axon after it is cut."
+},
+"questionBankCategory": "GENERATED",
+"origin": "GENERATED",
+"generationSource": "Written by Claude for a lecture-emphasis point with no batch 2029 samplex question yet",
+"bookTitle": "Robbins & Cotran Pathologic Basis of Disease",
+"bookEdition": "10e",
+"bookChapter": "Ch. 28 The Central Nervous System",
+"emphasis": [
+"cns-2.1"
+]
 }
 ],
 "Brain edema, herniation and hydrocephalus": [
@@ -9760,6 +10853,38 @@
 "bookTitle": "Robbins & Cotran Pathologic Basis of Disease",
 "bookEdition": "10e",
 "bookChapter": "Ch. 28 The Central Nervous System"
+},
+{
+"id": "GEN-PATHO-EMP-015",
+"subject": "PATHO",
+"topic": "PNS & CNS Pathology",
+"lectureLabel": "PNS & CNS Pathology",
+"questionType": "MCQ",
+"stem": "The key feature of the Dandy-Walker malformation is:",
+"choices": {
+"A": "A midline cyst with an enlarged posterior fossa",
+"B": "A small posterior fossa with the cerebellar tonsils pushed down",
+"C": "Failure of the cranial end of the neural tube to close",
+"D": "Absence of the corpus callosum"
+},
+"correctAnswer": "A",
+"correctAnswerText": "A midline cyst with an enlarged posterior fossa",
+"rationale": "Important in Dandy-Walker: cyst formation in an enlarged posterior fossa.",
+"choiceRationales": {
+"A": "**<u>A midline cyst with an enlarged posterior fossa</u>**: Dandy-Walker has an enlarged posterior fossa with a large midline cyst; the cyst is the key feature.",
+"B": "**<u>A small posterior fossa with the cerebellar tonsils pushed down</u>**: A small posterior fossa with herniated tonsils describes Chiari malformations.",
+"C": "**<u>Failure of the cranial end of the neural tube to close</u>**: Failure of the cranial neural tube to close causes anencephaly.",
+"D": "**<u>Absence of the corpus callosum</u>**: Absent corpus callosum is agenesis of the corpus callosum."
+},
+"questionBankCategory": "GENERATED",
+"origin": "GENERATED",
+"generationSource": "Written by Claude for a lecture-emphasis point with no batch 2029 samplex question yet",
+"bookTitle": "Robbins & Cotran Pathologic Basis of Disease",
+"bookEdition": "10e",
+"bookChapter": "Ch. 28 The Central Nervous System",
+"emphasis": [
+"cns-8-2-2.3"
+]
 }
 ],
 "Head and spinal cord trauma: hematomas, concussion, contusions": [
@@ -10725,6 +11850,74 @@
 "bookEdition": "10e",
 "bookChapter": "Ch. 18 Liver and Gallbladder"
 }
+],
+"Meckel diverticulum and congenital GI anomalies": [
+{
+"id": "GEN-PATHO-EMP-045",
+"subject": "PATHO",
+"topic": "GI, Liver and Pancreas",
+"lectureLabel": "GI, Liver and Pancreas",
+"questionType": "MCQ",
+"stem": "By the rule of 2s, a Meckel diverticulum is usually found within about:",
+"choices": {
+"A": "2 inches (5 cm) of the ileocecal valve",
+"B": "2 feet (60 cm) of the ileocecal valve",
+"C": "6 feet (180 cm) of the pylorus",
+"D": "1 foot (30 cm) of the duodenojejunal flexure"
+},
+"correctAnswer": "B",
+"correctAnswerText": "2 feet (60 cm) of the ileocecal valve",
+"rationale": "Rule of 2s: 2% of people, within 2 feet of the ileocecal valve, 2 inches long, male to female 2:1, symptoms by age 2.",
+"choiceRationales": {
+"A": "**<u>2 inches (5 cm) of the ileocecal valve</u>**: 2 inches is its usual length, not its distance from the valve.",
+"B": "**<u>2 feet (60 cm) of the ileocecal valve</u>**: Meckel diverticulum lies within about 2 feet of the ileocecal valve; it is about 2 inches long.",
+"C": "**<u>6 feet (180 cm) of the pylorus</u>** and **<u>1 foot (30 cm) of the duodenojejunal flexure</u>**: Meckel diverticulum is measured from the ileocecal valve.",
+"D": "**<u>6 feet (180 cm) of the pylorus</u>** and **<u>1 foot (30 cm) of the duodenojejunal flexure</u>**: Meckel diverticulum is measured from the ileocecal valve."
+},
+"questionBankCategory": "GENERATED",
+"origin": "GENERATED",
+"generationSource": "Written by Claude for a lecture-emphasis point with no batch 2029 samplex question yet",
+"bookTitle": "Robbins & Cotran Pathologic Basis of Disease",
+"bookEdition": "10e",
+"bookChapter": "Ch. 17 The Gastrointestinal Tract",
+"emphasis": [
+"gi1-1-5.14"
+]
+}
+],
+"Colonic polyps": [
+{
+"id": "GEN-PATHO-EMP-046",
+"subject": "PATHO",
+"topic": "GI, Liver and Pancreas",
+"lectureLabel": "GI, Liver and Pancreas",
+"questionType": "MCQ",
+"stem": "The hallmark of a hyperplastic colonic polyp is:",
+"choices": {
+"A": "Dysplastic nuclei",
+"B": "Villous fronds",
+"C": "Serrated surface architecture",
+"D": "Branching bands of smooth muscle"
+},
+"correctAnswer": "C",
+"correctAnswerText": "Serrated surface architecture",
+"rationale": "Hyperplastic polyp: serration, usually small, left colon, ages 60 to 70, no malignant potential.",
+"choiceRationales": {
+"A": "**<u>Dysplastic nuclei</u>** and **<u>Villous fronds</u>**: Dysplastic nuclei and villous fronds describe adenomas.",
+"B": "**<u>Dysplastic nuclei</u>** and **<u>Villous fronds</u>**: Dysplastic nuclei and villous fronds describe adenomas.",
+"C": "**<u>Serrated surface architecture</u>**: Hyperplastic polyps show a serrated surface of mature goblet and absorptive cells, with no malignant potential.",
+"D": "**<u>Branching bands of smooth muscle</u>**: Branching smooth muscle describes Peutz-Jeghers polyps."
+},
+"questionBankCategory": "GENERATED",
+"origin": "GENERATED",
+"generationSource": "Written by Claude for a lecture-emphasis point with no batch 2029 samplex question yet",
+"bookTitle": "Robbins & Cotran Pathologic Basis of Disease",
+"bookEdition": "10e",
+"bookChapter": "Ch. 17 The Gastrointestinal Tract",
+"emphasis": [
+"gi1-5-4.8"
+]
+}
 ]
 },
 "Renal and Genitourinary": {
@@ -10940,6 +12133,106 @@
 "bookEdition": "10e",
 "bookChapter": "Ch. 21 The Lower Urinary Tract and Male Genital System"
 }
+],
+"Nephrotic syndrome: FSGS and membranous nephropathy": [
+{
+"id": "GEN-PATHO-EMP-050",
+"subject": "PATHO",
+"topic": "Renal and Genitourinary",
+"lectureLabel": "Renal and Genitourinary",
+"questionType": "MCQ",
+"stem": "Which variant of FSGS has the worst prognosis, with about half of patients reaching end-stage renal disease within months?",
+"choices": {
+"A": "Tip lesion",
+"B": "Collapsing variant",
+"C": "Perihilar variant",
+"D": "Not otherwise specified (NOS)"
+},
+"correctAnswer": "B",
+"correctAnswerText": "Collapsing variant",
+"rationale": "Collapsing FSGS has the worst prognosis.",
+"choiceRationales": {
+"A": "**<u>Tip lesion</u>**: The tip lesion has the best prognosis.",
+"B": "**<u>Collapsing variant</u>**: The collapsing variant progresses fastest, with about 50% reaching ESRD within 6 months.",
+"C": "**<u>Perihilar variant</u>** and **<u>Not otherwise specified (NOS)</u>**: Perihilar and NOS variants progress more slowly.",
+"D": "**<u>Perihilar variant</u>** and **<u>Not otherwise specified (NOS)</u>**: Perihilar and NOS variants progress more slowly."
+},
+"questionBankCategory": "GENERATED",
+"origin": "GENERATED",
+"generationSource": "Written by Claude for a lecture-emphasis point with no batch 2029 samplex question yet",
+"bookTitle": "Robbins & Cotran Pathologic Basis of Disease",
+"bookEdition": "10e",
+"bookChapter": "Ch. 20 The Kidney",
+"emphasis": [
+"renal-3-5.44"
+]
+},
+{
+"id": "GEN-PATHO-EMP-051",
+"subject": "PATHO",
+"topic": "Renal and Genitourinary",
+"lectureLabel": "Renal and Genitourinary",
+"questionType": "MCQ",
+"stem": "Most cases of primary membranous nephropathy have antibodies against:",
+"choices": {
+"A": "PLA2R on podocytes",
+"B": "Type IV collagen alpha-3 chain",
+"C": "Streptococcal antigens",
+"D": "Double-stranded DNA"
+},
+"correctAnswer": "A",
+"correctAnswerText": "PLA2R on podocytes",
+"rationale": "Primary membranous nephropathy: anti-PLA2R antibodies, subepithelial deposits.",
+"choiceRationales": {
+"A": "**<u>PLA2R on podocytes</u>**: About 70% of primary cases have antibodies to PLA2R, a podocyte antigen; complexes deposit subepithelially.",
+"B": "**<u>Type IV collagen alpha-3 chain</u>**: Antibodies to type IV collagen cause anti-GBM disease.",
+"C": "**<u>Streptococcal antigens</u>**: Streptococcal antigens drive poststreptococcal glomerulonephritis.",
+"D": "**<u>Double-stranded DNA</u>**: Anti-dsDNA points to lupus, a secondary cause."
+},
+"questionBankCategory": "GENERATED",
+"origin": "GENERATED",
+"generationSource": "Written by Claude for a lecture-emphasis point with no batch 2029 samplex question yet",
+"bookTitle": "Robbins & Cotran Pathologic Basis of Disease",
+"bookEdition": "10e",
+"bookChapter": "Ch. 20 The Kidney",
+"emphasis": [
+"renal-3-6.2"
+]
+}
+],
+"Testicular tumors": [
+{
+"id": "GEN-PATHO-EMP-052",
+"subject": "PATHO",
+"topic": "Renal and Genitourinary",
+"lectureLabel": "Renal and Genitourinary",
+"questionType": "MCQ",
+"stem": "Reinke crystalloids are a feature of which testicular tumor?",
+"choices": {
+"A": "Seminoma",
+"B": "Leydig cell tumor",
+"C": "Sertoli cell tumor",
+"D": "Yolk sac tumor"
+},
+"correctAnswer": "B",
+"correctAnswerText": "Leydig cell tumor",
+"rationale": "Leydig cell tumor: Reinke crystalloids.",
+"choiceRationales": {
+"A": "**<u>Seminoma</u>**: Seminoma has clear cells with lymphocytes.",
+"B": "**<u>Leydig cell tumor</u>**: Leydig cell tumors have polygonal cells with eosinophilic cytoplasm, lipochrome and Reinke crystalloids.",
+"C": "**<u>Sertoli cell tumor</u>**: Sertoli cell tumors form tubules.",
+"D": "**<u>Yolk sac tumor</u>**: Yolk sac tumors show Schiller-Duval bodies."
+},
+"questionBankCategory": "GENERATED",
+"origin": "GENERATED",
+"generationSource": "Written by Claude for a lecture-emphasis point with no batch 2029 samplex question yet",
+"bookTitle": "Robbins & Cotran Pathologic Basis of Disease",
+"bookEdition": "10e",
+"bookChapter": "Ch. 21 The Lower Urinary Tract and Male Genital System",
+"emphasis": [
+"mgt-5-4-8.8"
+]
+}
 ]
 },
 "Female Genital Tract and Breast": {
@@ -11061,6 +12354,106 @@
 "bookTitle": "Robbins & Cotran Pathologic Basis of Disease",
 "bookEdition": "10e",
 "bookChapter": "Ch. 22 The Female Genital Tract"
+}
+],
+"Benign breast lesions and gynecomastia": [
+{
+"id": "GEN-PATHO-EMP-047",
+"subject": "PATHO",
+"topic": "Female Genital Tract and Breast",
+"lectureLabel": "Female Genital Tract and Breast",
+"questionType": "MCQ",
+"stem": "A radial scar of the breast is clinically important because it closely mimics:",
+"choices": {
+"A": "Fibroadenoma",
+"B": "Invasive carcinoma",
+"C": "Fat necrosis",
+"D": "Intraductal papilloma"
+},
+"correctAnswer": "B",
+"correctAnswerText": "Invasive carcinoma",
+"rationale": "Radial sclerosing lesion: irregular shape that closely mimics invasive carcinoma.",
+"choiceRationales": {
+"A": "**<u>Fibroadenoma</u>**, **<u>Fat necrosis</u>** and **<u>Intraductal papilloma</u>**: Fibroadenoma, fat necrosis and papilloma are not what a radial scar is classically confused with.",
+"C": "**<u>Fibroadenoma</u>**, **<u>Fat necrosis</u>** and **<u>Intraductal papilloma</u>**: Fibroadenoma, fat necrosis and papilloma are not what a radial scar is classically confused with.",
+"D": "**<u>Fibroadenoma</u>**, **<u>Fat necrosis</u>** and **<u>Intraductal papilloma</u>**: Fibroadenoma, fat necrosis and papilloma are not what a radial scar is classically confused with.",
+"B": "**<u>Invasive carcinoma</u>**: Its irregular, stellate shape closely mimics an invasive carcinoma on imaging and gross exam."
+},
+"questionBankCategory": "GENERATED",
+"origin": "GENERATED",
+"generationSource": "Written by Claude for a lecture-emphasis point with no batch 2029 samplex question yet",
+"bookTitle": "Robbins & Cotran Pathologic Basis of Disease",
+"bookEdition": "10e",
+"bookChapter": "Ch. 23 The Breast",
+"emphasis": [
+"breast-5-4.1"
+]
+},
+{
+"id": "GEN-PATHO-EMP-048",
+"subject": "PATHO",
+"topic": "Female Genital Tract and Breast",
+"lectureLabel": "Female Genital Tract and Breast",
+"questionType": "MCQ",
+"stem": "According to lecture, the most important cause of gynecomastia is:",
+"choices": {
+"A": "Klinefelter syndrome",
+"B": "Liver cirrhosis",
+"C": "Testicular tumor",
+"D": "Puberty"
+},
+"correctAnswer": "B",
+"correctAnswerText": "Liver cirrhosis",
+"rationale": "Cirrhosis is the most important cause of gynecomastia because the liver metabolizes estrogen.",
+"choiceRationales": {
+"A": "**<u>Klinefelter syndrome</u>**, **<u>Testicular tumor</u>** and **<u>Puberty</u>**: Klinefelter syndrome, testicular tumors and puberty can cause it, but cirrhosis was named the most important cause.",
+"C": "**<u>Klinefelter syndrome</u>**, **<u>Testicular tumor</u>** and **<u>Puberty</u>**: Klinefelter syndrome, testicular tumors and puberty can cause it, but cirrhosis was named the most important cause.",
+"D": "**<u>Klinefelter syndrome</u>**, **<u>Testicular tumor</u>** and **<u>Puberty</u>**: Klinefelter syndrome, testicular tumors and puberty can cause it, but cirrhosis was named the most important cause.",
+"B": "**<u>Liver cirrhosis</u>**: The liver metabolizes estrogen, so cirrhosis leaves estrogen high and causes gynecomastia."
+},
+"questionBankCategory": "GENERATED",
+"origin": "GENERATED",
+"generationSource": "Written by Claude for a lecture-emphasis point with no batch 2029 samplex question yet",
+"bookTitle": "Robbins & Cotran Pathologic Basis of Disease",
+"bookEdition": "10e",
+"bookChapter": "Ch. 23 The Breast",
+"emphasis": [
+"breast-5-5.12"
+]
+}
+],
+"Ovarian tumors": [
+{
+"id": "GEN-PATHO-EMP-049",
+"subject": "PATHO",
+"topic": "Female Genital Tract and Breast",
+"lectureLabel": "Female Genital Tract and Breast",
+"questionType": "MCQ",
+"stem": "Most surface epithelial ovarian tumors are cystic. Which one typically presents as a solid tumor?",
+"choices": {
+"A": "Serous cystadenoma",
+"B": "Brenner tumor",
+"C": "Mucinous cystadenoma",
+"D": "Mature cystic teratoma"
+},
+"correctAnswer": "B",
+"correctAnswerText": "Brenner tumor",
+"rationale": "Surface epithelial tumors are mostly cystic, except Brenner tumor, which is solid.",
+"choiceRationales": {
+"A": "**<u>Serous cystadenoma</u>** and **<u>Mucinous cystadenoma</u>**: Serous and mucinous cystadenomas are cystic.",
+"C": "**<u>Serous cystadenoma</u>** and **<u>Mucinous cystadenoma</u>**: Serous and mucinous cystadenomas are cystic.",
+"B": "**<u>Brenner tumor</u>**: Brenner tumor is the exception that presents as a solid lesion.",
+"D": "**<u>Mature cystic teratoma</u>**: Mature cystic teratoma is a germ cell tumor and is cystic."
+},
+"questionBankCategory": "GENERATED",
+"origin": "GENERATED",
+"generationSource": "Written by Claude for a lecture-emphasis point with no batch 2029 samplex question yet",
+"bookTitle": "Robbins & Cotran Pathologic Basis of Disease",
+"bookEdition": "10e",
+"bookChapter": "Ch. 22 The Female Genital Tract",
+"emphasis": [
+"fgt-4.4"
+]
 }
 ]
 },
@@ -11336,6 +12729,403 @@
 "bookTitle": "Robbins & Cotran Pathologic Basis of Disease",
 "bookEdition": "10e",
 "bookChapter": "Ch. 25 The Skin"
+}
+],
+"Bone development, growth plate and skeletal dysplasias": [
+{
+"id": "GEN-PATHO-EMP-036",
+"subject": "PATHO",
+"topic": "Bone, Endocrine and Skin",
+"lectureLabel": "Bone, Endocrine and Skin",
+"questionType": "MCQ",
+"stem": "In the growth plate, Wnt growth factors signal through which receptors?",
+"choices": {
+"A": "RANK on osteoclast precursors",
+"B": "Frizzled and LRP5/6",
+"C": "FGFR3",
+"D": "Parathyroid hormone receptor 1"
+},
+"correctAnswer": "B",
+"correctAnswerText": "Frizzled and LRP5/6",
+"rationale": "Wnt, through Frizzled and LRP5/6 and beta-catenin, drives growth plate chondrocytes.",
+"choiceRationales": {
+"A": "**<u>RANK on osteoclast precursors</u>**: RANK binds RANKL to drive osteoclasts.",
+"B": "**<u>Frizzled and LRP5/6</u>**: Wnt binds Frizzled with LRP5/6 and turns on beta-catenin, driving chondrocyte proliferation and differentiation.",
+"C": "**<u>FGFR3</u>**: FGFR3 binds fibroblast growth factors and slows chondrocyte growth.",
+"D": "**<u>Parathyroid hormone receptor 1</u>**: The PTH receptor is activated by PTHrP to keep chondrocytes proliferating."
+},
+"questionBankCategory": "GENERATED",
+"origin": "GENERATED",
+"generationSource": "Written by Claude for a lecture-emphasis point with no batch 2029 samplex question yet",
+"bookTitle": "Robbins & Cotran Pathologic Basis of Disease",
+"bookEdition": "10e",
+"bookChapter": "Ch. 26 Bones, Joints, and Soft Tissue Tumors",
+"emphasis": [
+"bone-1-1-3-1.15"
+]
+},
+{
+"id": "GEN-PATHO-EMP-037",
+"subject": "PATHO",
+"topic": "Bone, Endocrine and Skin",
+"lectureLabel": "Bone, Endocrine and Skin",
+"questionType": "MCQ",
+"stem": "Which statement about achondroplasia is TRUE?",
+"choices": {
+"A": "It is caused by a loss-of-function mutation in the FGFR3 gene",
+"B": "It mainly affects height",
+"C": "It shortens life expectancy",
+"D": "It causes intellectual disability"
+},
+"correctAnswer": "B",
+"correctAnswerText": "It mainly affects height",
+"rationale": "Achondroplasia: gain-of-function FGFR3 mutation; short stature with normal intelligence, lifespan and fertility.",
+"choiceRationales": {
+"A": "**<u>It is caused by a loss-of-function mutation in the FGFR3 gene</u>**: The FGFR3 mutation is gain of function, not loss of function.",
+"B": "**<u>It mainly affects height</u>**: Gain-of-function FGFR3 slows growth plate chondrocytes; usually only height is affected.",
+"C": "**<u>It shortens life expectancy</u>** and **<u>It causes intellectual disability</u>**: Longevity, intelligence and reproduction are usually normal.",
+"D": "**<u>It shortens life expectancy</u>** and **<u>It causes intellectual disability</u>**: Longevity, intelligence and reproduction are usually normal."
+},
+"questionBankCategory": "GENERATED",
+"origin": "GENERATED",
+"generationSource": "Written by Claude for a lecture-emphasis point with no batch 2029 samplex question yet",
+"bookTitle": "Robbins & Cotran Pathologic Basis of Disease",
+"bookEdition": "10e",
+"bookChapter": "Ch. 26 Bones, Joints, and Soft Tissue Tumors",
+"emphasis": [
+"bone-1-3-1.2",
+"bone-1-3-1.4"
+]
+}
+],
+"Paget disease and metabolic bone disease": [
+{
+"id": "GEN-PATHO-EMP-038",
+"subject": "PATHO",
+"topic": "Bone, Endocrine and Skin",
+"lectureLabel": "Bone, Endocrine and Skin",
+"questionType": "MCQ",
+"stem": "The hallmark finding in the sclerotic phase of Paget disease of bone is:",
+"choices": {
+"A": "A mosaic pattern of lamellar bone",
+"B": "Brown tumors from intense osteoclast activity",
+"C": "Thin trabeculae without any osteoid seams at all",
+"D": "Codfish vertebrae"
+},
+"correctAnswer": "A",
+"correctAnswerText": "A mosaic pattern of lamellar bone",
+"rationale": "Paget disease hallmark: mosaic (jigsaw) lamellar bone from prominent cement lines.",
+"choiceRationales": {
+"A": "**<u>A mosaic pattern of lamellar bone</u>**: Prominent cement lines join haphazard units of lamellar bone into a jigsaw or mosaic pattern.",
+"B": "**<u>Brown tumors from intense osteoclast activity</u>**: Brown tumors are a feature of hyperparathyroidism.",
+"C": "**<u>Thin trabeculae without any osteoid seams at all</u>**: Thin trabeculae fit osteoporosis.",
+"D": "**<u>Codfish vertebrae</u>**: Codfish vertebrae are seen in osteoporosis and osteomalacia."
+},
+"questionBankCategory": "GENERATED",
+"origin": "GENERATED",
+"generationSource": "Written by Claude for a lecture-emphasis point with no batch 2029 samplex question yet",
+"bookTitle": "Robbins & Cotran Pathologic Basis of Disease",
+"bookEdition": "10e",
+"bookChapter": "Ch. 26 Bones, Joints, and Soft Tissue Tumors",
+"emphasis": [
+"bone-3.5"
+]
+}
+],
+"Bone tumors": [
+{
+"id": "GEN-PATHO-EMP-039",
+"subject": "PATHO",
+"topic": "Bone, Endocrine and Skin",
+"lectureLabel": "Bone, Endocrine and Skin",
+"questionType": "MCQ",
+"stem": "Most osteosarcomas arise in the:",
+"choices": {
+"A": "Metaphysis around the knee",
+"B": "Diaphysis of the femur and humerus",
+"C": "Epiphysis of long bones",
+"D": "Vertebral bodies"
+},
+"correctAnswer": "A",
+"correctAnswerText": "Metaphysis around the knee",
+"rationale": "Osteosarcoma: metaphysis, most often around the knee.",
+"choiceRationales": {
+"A": "**<u>Metaphysis around the knee</u>**: About 60% of osteosarcomas arise around the knee, in the metaphysis.",
+"B": "**<u>Diaphysis of the femur and humerus</u>**: The diaphysis is the usual site of Ewing sarcoma.",
+"C": "**<u>Epiphysis of long bones</u>**: The epiphysis is the usual site of giant cell tumor.",
+"D": "**<u>Vertebral bodies</u>**: Vertebral bodies are not the usual site."
+},
+"questionBankCategory": "GENERATED",
+"origin": "GENERATED",
+"generationSource": "Written by Claude for a lecture-emphasis point with no batch 2029 samplex question yet",
+"bookTitle": "Robbins & Cotran Pathologic Basis of Disease",
+"bookEdition": "10e",
+"bookChapter": "Ch. 26 Bones, Joints, and Soft Tissue Tumors",
+"emphasis": [
+"bone-1-9-2.5"
+]
+},
+{
+"id": "GEN-PATHO-EMP-040",
+"subject": "PATHO",
+"topic": "Bone, Endocrine and Skin",
+"lectureLabel": "Bone, Endocrine and Skin",
+"questionType": "MCQ",
+"stem": "Giant cell tumor of bone typically arises in the:",
+"choices": {
+"A": "Epiphysis near the knee",
+"B": "Diaphysis of the tibia",
+"C": "Metaphysis of the humerus",
+"D": "Medullary cavity of the ribs"
+},
+"correctAnswer": "A",
+"correctAnswerText": "Epiphysis near the knee",
+"rationale": "Giant cell tumor: epiphysis, around the knee.",
+"choiceRationales": {
+"A": "**<u>Epiphysis near the knee</u>**: Giant cell tumor arises in the epiphysis, mostly around the knee (distal femur, proximal tibia).",
+"B": "**<u>Diaphysis of the tibia</u>**: The diaphysis is the usual site of Ewing sarcoma.",
+"C": "**<u>Metaphysis of the humerus</u>**: The metaphysis is the usual site of osteosarcoma.",
+"D": "**<u>Medullary cavity of the ribs</u>**: Ribs are not the usual site."
+},
+"questionBankCategory": "GENERATED",
+"origin": "GENERATED",
+"generationSource": "Written by Claude for a lecture-emphasis point with no batch 2029 samplex question yet",
+"bookTitle": "Robbins & Cotran Pathologic Basis of Disease",
+"bookEdition": "10e",
+"bookChapter": "Ch. 26 Bones, Joints, and Soft Tissue Tumors",
+"emphasis": [
+"bone-1-11-1.2"
+]
+},
+{
+"id": "GEN-PATHO-EMP-041",
+"subject": "PATHO",
+"topic": "Bone, Endocrine and Skin",
+"lectureLabel": "Bone, Endocrine and Skin",
+"questionType": "MCQ",
+"stem": "The periosteal reaction of Ewing sarcoma gives an appearance described as:",
+"choices": {
+"A": "Sunburst",
+"B": "Onion skin",
+"C": "Codman triangle",
+"D": "Soap bubble"
+},
+"correctAnswer": "B",
+"correctAnswerText": "Onion skin",
+"rationale": "Ewing sarcoma: onion-skin periosteal reaction.",
+"choiceRationales": {
+"A": "**<u>Sunburst</u>** and **<u>Codman triangle</u>**: Sunburst and Codman triangle are classic for osteosarcoma.",
+"C": "**<u>Sunburst</u>** and **<u>Codman triangle</u>**: Sunburst and Codman triangle are classic for osteosarcoma.",
+"B": "**<u>Onion skin</u>**: Layers of reactive bone laid down by the periosteum give the onion-skin look of Ewing sarcoma.",
+"D": "**<u>Soap bubble</u>**: Soap bubble is the look of giant cell tumor."
+},
+"questionBankCategory": "GENERATED",
+"origin": "GENERATED",
+"generationSource": "Written by Claude for a lecture-emphasis point with no batch 2029 samplex question yet",
+"bookTitle": "Robbins & Cotran Pathologic Basis of Disease",
+"bookEdition": "10e",
+"bookChapter": "Ch. 26 Bones, Joints, and Soft Tissue Tumors",
+"emphasis": [
+"bone-1-12-2.5"
+]
+},
+{
+"id": "GEN-PATHO-EMP-042",
+"subject": "PATHO",
+"topic": "Bone, Endocrine and Skin",
+"lectureLabel": "Bone, Endocrine and Skin",
+"questionType": "MCQ",
+"stem": "Ewing sarcoma is defined by a gene fusion involving:",
+"choices": {
+"A": "EWSR1",
+"B": "SS18-SSX",
+"C": "PAX3",
+"D": "FUS"
+},
+"correctAnswer": "A",
+"correctAnswerText": "EWSR1",
+"rationale": "EWS gene = Ewing sarcoma.",
+"choiceRationales": {
+"A": "**<u>EWSR1</u>**: Ewing sarcoma carries an EWS (EWSR1) gene fusion, most often with FLI1.",
+"B": "**<u>SS18-SSX</u>**: SS18-SSX fusions define synovial sarcoma.",
+"C": "**<u>PAX3</u>**: PAX3 fusions occur in alveolar rhabdomyosarcoma.",
+"D": "**<u>FUS</u>**: FUS fusions occur in myxoid liposarcoma."
+},
+"questionBankCategory": "GENERATED",
+"origin": "GENERATED",
+"generationSource": "Written by Claude for a lecture-emphasis point with no batch 2029 samplex question yet",
+"bookTitle": "Robbins & Cotran Pathologic Basis of Disease",
+"bookEdition": "10e",
+"bookChapter": "Ch. 26 Bones, Joints, and Soft Tissue Tumors",
+"emphasis": [
+"bone-1-12-2.9"
+]
+}
+],
+"Joint disease: osteoarthritis, rheumatoid arthritis, gout": [
+{
+"id": "GEN-PATHO-EMP-043",
+"subject": "PATHO",
+"topic": "Bone, Endocrine and Skin",
+"lectureLabel": "Bone, Endocrine and Skin",
+"questionType": "MCQ",
+"stem": "In rheumatoid arthritis, rice bodies in the joint come from:",
+"choices": {
+"A": "Hyperplasia and proliferation of synovium",
+"B": "Crystals of monosodium urate",
+"C": "Fragments of degenerated articular cartilage shed into the joint space",
+"D": "Detached osteophytes"
+},
+"correctAnswer": "A",
+"correctAnswerText": "Hyperplasia and proliferation of synovium",
+"rationale": "Rice bodies: from synovial hyperplasia and proliferation.",
+"choiceRationales": {
+"A": "**<u>Hyperplasia and proliferation of synovium</u>**: Rice bodies form from hyperplastic, proliferating synovial tissue.",
+"B": "**<u>Crystals of monosodium urate</u>**: Urate crystals are the basis of gout.",
+"C": "**<u>Fragments of degenerated articular cartilage shed into the joint space</u>** and **<u>Detached osteophytes</u>**: Shed cartilage and osteophytes are features of osteoarthritis.",
+"D": "**<u>Fragments of degenerated articular cartilage shed into the joint space</u>** and **<u>Detached osteophytes</u>**: Shed cartilage and osteophytes are features of osteoarthritis."
+},
+"questionBankCategory": "GENERATED",
+"origin": "GENERATED",
+"generationSource": "Written by Claude for a lecture-emphasis point with no batch 2029 samplex question yet",
+"bookTitle": "Robbins & Cotran Pathologic Basis of Disease",
+"bookEdition": "10e",
+"bookChapter": "Ch. 26 Bones, Joints, and Soft Tissue Tumors",
+"emphasis": [
+"bone-2-2.1"
+]
+}
+],
+"Soft tissue tumors": [
+{
+"id": "GEN-PATHO-EMP-044",
+"subject": "PATHO",
+"topic": "Bone, Endocrine and Skin",
+"lectureLabel": "Bone, Endocrine and Skin",
+"questionType": "MCQ",
+"stem": "Well-differentiated liposarcoma is characterized by amplification of:",
+"choices": {
+"A": "MDM2 on 12q13 to 15",
+"B": "The t(12;16) FUS–DDIT3 fusion",
+"C": "HER2 on 17q",
+"D": "MYC on chromosome 8"
+},
+"correctAnswer": "A",
+"correctAnswerText": "MDM2 on 12q13 to 15",
+"rationale": "Well-differentiated liposarcoma: MDM2 amplification; myxoid: FUS–DDIT3; pleomorphic: complex karyotype.",
+"choiceRationales": {
+"A": "**<u>MDM2 on 12q13 to 15</u>**: Well-differentiated liposarcoma has amplified 12q13 to 15 with MDM2 as the key gene.",
+"B": "**<u>The t(12;16) FUS–DDIT3 fusion</u>**: The FUS–DDIT3 fusion defines myxoid liposarcoma.",
+"C": "**<u>HER2 on 17q</u>**: HER2 amplification is a feature of some breast cancers.",
+"D": "**<u>MYC on chromosome 8</u>**: MYC is not the defining change."
+},
+"questionBankCategory": "GENERATED",
+"origin": "GENERATED",
+"generationSource": "Written by Claude for a lecture-emphasis point with no batch 2029 samplex question yet",
+"bookTitle": "Robbins & Cotran Pathologic Basis of Disease",
+"bookEdition": "10e",
+"bookChapter": "Ch. 26 Bones, Joints, and Soft Tissue Tumors",
+"emphasis": [
+"bone-7-2.45"
+]
+}
+],
+"Pituitary and parathyroid disease": [
+{
+"id": "GEN-PATHO-EMP-053",
+"subject": "PATHO",
+"topic": "Bone, Endocrine and Skin",
+"lectureLabel": "Bone, Endocrine and Skin",
+"questionType": "MCQ",
+"stem": "The most common cause of hyperpituitarism is:",
+"choices": {
+"A": "Pituitary adenoma",
+"B": "Hypothalamic hamartoma",
+"C": "Pituitary carcinoma",
+"D": "Sheehan syndrome"
+},
+"correctAnswer": "A",
+"correctAnswerText": "Pituitary adenoma",
+"rationale": "Pituitary adenoma: most common cause of hyperpituitarism; microadenoma under 1 cm, macroadenoma 1 cm or more.",
+"choiceRationales": {
+"A": "**<u>Pituitary adenoma</u>**: Pituitary adenomas (pituitary neuroendocrine tumors) are the most common cause of hyperpituitarism.",
+"B": "**<u>Hypothalamic hamartoma</u>** and **<u>Pituitary carcinoma</u>**: Hypothalamic hamartoma and pituitary carcinoma are rare.",
+"C": "**<u>Hypothalamic hamartoma</u>** and **<u>Pituitary carcinoma</u>**: Hypothalamic hamartoma and pituitary carcinoma are rare.",
+"D": "**<u>Sheehan syndrome</u>**: Sheehan syndrome causes hypopituitarism."
+},
+"questionBankCategory": "GENERATED",
+"origin": "GENERATED",
+"generationSource": "Written by Claude for a lecture-emphasis point with no batch 2029 samplex question yet",
+"bookTitle": "Robbins & Cotran Pathologic Basis of Disease",
+"bookEdition": "10e",
+"bookChapter": "Ch. 24 The Endocrine System",
+"emphasis": [
+"endo-2-1-1.0"
+]
+},
+{
+"id": "GEN-PATHO-EMP-054",
+"subject": "PATHO",
+"topic": "Bone, Endocrine and Skin",
+"lectureLabel": "Bone, Endocrine and Skin",
+"questionType": "MCQ",
+"stem": "The only reliable criterion for diagnosing pituitary carcinoma is:",
+"choices": {
+"A": "Marked nuclear atypia",
+"B": "Metastasis",
+"C": "High mitotic count",
+"D": "Size over 1 cm"
+},
+"correctAnswer": "B",
+"correctAnswerText": "Metastasis",
+"rationale": "Pituitary carcinoma: metastasis is the only reliable criterion.",
+"choiceRationales": {
+"A": "**<u>Marked nuclear atypia</u>**, **<u>High mitotic count</u>** and **<u>Size over 1 cm</u>**: Atypia, mitoses and size do not separate carcinoma from adenoma.",
+"C": "**<u>Marked nuclear atypia</u>**, **<u>High mitotic count</u>** and **<u>Size over 1 cm</u>**: Atypia, mitoses and size do not separate carcinoma from adenoma.",
+"D": "**<u>Marked nuclear atypia</u>**, **<u>High mitotic count</u>** and **<u>Size over 1 cm</u>**: Atypia, mitoses and size do not separate carcinoma from adenoma.",
+"B": "**<u>Metastasis</u>**: Pituitary carcinoma looks like an adenoma; only metastasis proves it."
+},
+"questionBankCategory": "GENERATED",
+"origin": "GENERATED",
+"generationSource": "Written by Claude for a lecture-emphasis point with no batch 2029 samplex question yet",
+"bookTitle": "Robbins & Cotran Pathologic Basis of Disease",
+"bookEdition": "10e",
+"bookChapter": "Ch. 24 The Endocrine System",
+"emphasis": [
+"endo-2-2-5.6"
+]
+},
+{
+"id": "GEN-PATHO-EMP-055",
+"subject": "PATHO",
+"topic": "Bone, Endocrine and Skin",
+"lectureLabel": "Bone, Endocrine and Skin",
+"questionType": "MCQ",
+"stem": "Which finding favors primary parathyroid hyperplasia over a parathyroid adenoma?",
+"choices": {
+"A": "Involvement of more than one gland",
+"B": "A rim of normal parathyroid tissue around the lesion",
+"C": "A single enlarged gland",
+"D": "Invasion of surrounding tissue"
+},
+"correctAnswer": "A",
+"correctAnswerText": "Involvement of more than one gland",
+"rationale": "Primary hyperplasia: multiple glands, chief cell or water-clear, no normal rim; carcinoma needs invasion or metastasis.",
+"choiceRationales": {
+"A": "**<u>Involvement of more than one gland</u>**: Primary hyperplasia usually involves more than one gland, with no rim of normal tissue.",
+"B": "**<u>A rim of normal parathyroid tissue around the lesion</u>** and **<u>A single enlarged gland</u>**: A rim of normal tissue and a single gland point to adenoma.",
+"C": "**<u>A rim of normal parathyroid tissue around the lesion</u>** and **<u>A single enlarged gland</u>**: A rim of normal tissue and a single gland point to adenoma.",
+"D": "**<u>Invasion of surrounding tissue</u>**: Invasion and metastasis are the criteria for carcinoma."
+},
+"questionBankCategory": "GENERATED",
+"origin": "GENERATED",
+"generationSource": "Written by Claude for a lecture-emphasis point with no batch 2029 samplex question yet",
+"bookTitle": "Robbins & Cotran Pathologic Basis of Disease",
+"bookEdition": "10e",
+"bookChapter": "Ch. 24 The Endocrine System",
+"emphasis": [
+"endo-5-1-1.2"
+]
 }
 ]
 }
