@@ -7,7 +7,7 @@
   'use strict';
   if (window.__bmsomLessonNotes) return;
   window.__bmsomLessonNotes = true;
-  var VER = '15';
+  var VER = '17';
   var BASE = '/lesson-notes/';
   var IDX = {}, LES = {}, SRCH = {};
   /* Katzung 16e chapters for each lesson (Drive file ids) */
@@ -219,6 +219,15 @@
     '.lnHubMain{flex:1;min-width:0;display:flex;flex-direction:column}.lnHubV{display:flex;flex-wrap:wrap;gap:5px;padding:0 12px 9px 42px}.lnVer{appearance:none;border:1px solid #80c5c5;background:#fff;color:#006d6d;border-radius:12px;padding:2px 9px;font:600 11.5px/1.5 Arial,sans-serif;cursor:pointer}.lnVer.on{background:#008b8b;color:#fff;border-color:#008b8b}',
     '.lnHubCk{position:relative;flex-direction:column;justify-content:center}.lnHubOrd{font:700 11px Arial,sans-serif;color:#008b8b;font-style:normal;height:13px;margin-top:2px}.lnHubR.lnPicked{background:#eef8f8}',
     '@media(min-width:900px){.lnHubPage .lnHubL{display:grid;grid-template-columns:1fr 1fr}.lnHubPage .lnHubR{border-top:1px solid #e3eeee}}',
+    '#bmsomFinalsOpen{display:none!important}.bmsomYear2Guide,#year3 .year3Tools a.year3Guide[href$="#year-3"]{display:none!important}#year3 .year3Grid.lnSubjList .year3Card{min-height:84px}',
+    '#home .studySubjectGrid.lnSubjList,#year3 .studySubjectGrid.lnSubjList{display:grid!important;grid-template-columns:minmax(0,1fr) auto!important;gap:10px!important;align-items:stretch}',
+    '#home .lnSubjList .studySubjectCard,#year3 .lnSubjList .studySubjectCard{min-height:84px!important;display:flex!important;flex-direction:row!important;align-items:center!important;gap:14px!important;padding:10px 14px!important}',
+    '#home .lnSubjList .studySubjectCard .subjectSigilWrap{width:64px!important;height:64px!important;flex:0 0 64px!important}',
+    '#home .lnSubjList .studySubjectCard .subjectMeta{flex:1;min-width:0;flex-direction:row!important;align-items:baseline!important;justify-content:flex-start!important;gap:12px!important}',
+    '#home .lnSubjList .studySubjectCard .studySubjectCode{font-size:clamp(15px,1.4vw,18px)!important;overflow-wrap:normal!important;word-break:normal!important;margin:0!important}',
+    '#home .lnSubjList .studySubjectCard .studySubjectArrow{position:static!important}',
+    '.lnTipBtn{display:flex;flex-direction:column;align-items:center;justify-content:center;gap:2px;min-width:74px;border:1px solid rgba(231,192,120,.45);background:linear-gradient(155deg,#2a2430,#17151f);color:#f2e5d0;border-radius:6px;font:700 20px/1 system-ui;cursor:pointer;padding:6px 10px}.lnTipBtn span{font:600 11px/1.2 "DM Sans",Arial,sans-serif;letter-spacing:.08em;text-transform:uppercase;color:#e7c078}.lnTipBtn:hover{border-color:#e7c078}.lnTipBtn[disabled]{opacity:.35;cursor:default}',
+    '.lnHomeTH{display:flex;align-items:baseline;gap:12px;margin:22px 0 12px;padding-bottom:8px;border-bottom:1px solid rgba(231,192,120,.35)}.lnHomeTH span{font:500 clamp(22px,2.4vw,30px)/1.2 "Cinzel",Georgia,serif;color:#f5e8cf}.lnHomeTH small{font:600 12px "DM Sans",Arial,sans-serif;color:#a9a698;letter-spacing:.06em}',
     '.lnOpenCard{display:flex;align-items:center;justify-content:space-between;gap:12px;background:#fff;color:#111;border:1px solid #80c5c5;border-left:5px solid #008b8b;border-radius:10px;padding:12px 14px}.lnOpenCard b{display:block;font:700 16px/1.3 Poppins,Arial,sans-serif;color:#006d6d}.lnOpenCard span{font-size:13px;color:#555}',
     '.lnOpenCard .lnOpenNotes{background:#008b8b!important;color:#fff!important;border-color:#008b8b!important}',
     '.lnRoot .lnHead h2{-webkit-text-fill-color:#111!important;background:none!important;opacity:1!important}',
@@ -715,10 +724,9 @@
         addCss();
         var sec = document.createElement('section'); sec.id = 'lnTransHub'; sec.className = 'lnRoot lnHub lnHubInline lnHubPage'; sec.setAttribute('data-subj', subj);
         sec.innerHTML = '<div class="lnHubTop"><div><div class="lnHubTitle">\ud83d\udcda Trans Hub</div><div class="lnMeta">' + Object.keys(idx.lessons).length + ' lessons \u00b7 tap a lesson to read it, pick a version under it, or tick several to read them one after the other</div></div>' +
-          '<div class="lnHubTools"><button type="button" class="lnBtn lnShowSx" aria-pressed="false">\ud83c\udfaf Samplex Hub</button><button type="button" class="lnBtn lnShowList" aria-pressed="false">\ud83d\udccb Lesson list</button></div></div>' + hubBody(subj, idx, marks, true);
+          '<div class="lnHubTools"><button type="button" class="lnBtn lnShowList" aria-pressed="false">\ud83d\udccb Lesson list</button></div></div>' + hubBody(subj, idx, marks, true);
         panel.classList.add('lnTH');
         function tog(btn, cls) { var on = !panel.classList.contains(cls); panel.classList.toggle(cls, on); btn.setAttribute('aria-pressed', String(on)); }
-        sec.querySelector('.lnShowSx').onclick = function () { tog(this, 'lnTHsx'); };
         sec.querySelector('.lnShowList').onclick = function () { tog(this, 'lnTHlist'); };
         var head = panel.querySelector('.studyPanelHeader');
         if (head && head.parentNode === panel) head.after(sec); else panel.insertBefore(sec, panel.firstChild);
@@ -727,6 +735,56 @@
     });
   }
   setInterval(syncSubjectHub, 1500);
+  /* home page: the subject cards become the Trans Hub list, each with a tips button */
+  var TIPKEYS = [[/clinical pathology|^cp$/i, 'clin-path'], [/clinical epi/i, 'epi'], [/medical ethics|^eth$/i, 'ethics'], [/anesthesiology|^anes$/i, 'anes'], [/behavioral|^behmed$/i, 'behmed'], [/microbiology|^mcb$/i, 'micro'], [/parasitology|^para$/i, 'parasito'], [/conference|mpprc/i, 'mpprc'], [/pharmac|^pharma$/i, 'pharma'], [/neuro/i, 'neuro'], [/obstetrics|^ob$/i, 'ob'], [/pediatrics|^pedia$/i, 'pedia'], [/preventive|^prevmed$/i, 'prevmed'], [/surgery|^surg$/i, 'surgery'], [/pathology|^patho$/i, 'pathology'], [/medicine|^med$/i, 'medicine']];
+  function openTips(id) { var a = document.createElement('a'); a.href = '/study-tips.html#' + id; a.hidden = true; document.body.appendChild(a); a.click(); a.remove(); }
+  function unitsOf(card, code) {
+    var m = (card.textContent || '').match(/([\d.]+)\s*units?\b/i); if (m) return parseFloat(m[1]);
+    var list = window.bootstrapData && window.bootstrapData.subjects || [];
+    for (var i = 0; i < list.length; i++) if (String(list[i].code || '').toUpperCase() === String(code || '').toUpperCase() && list[i].units) return parseFloat(list[i].units) || 0;
+    return 0;
+  }
+  function syncHomeList() {
+    var sets = [];
+    var g2 = document.getElementById('homeSubjectGrid'); if (g2) sets.push([g2, 2]);
+    var g3 = document.querySelector('#year3 .year3Grid'); if (g3) sets.push([g3, 3]);
+    sets.forEach(function (pair) {
+      var g = pair[0], yr = pair[1];
+      var cards = g.querySelectorAll(yr === 3 ? '.year3Card' : '.studySubjectCard[data-subject]'); if (!cards.length) return;
+      addCss();
+      if (!g.classList.contains('lnSubjList')) {
+        g.classList.add('lnSubjList');
+        var hd = document.createElement('div'); hd.className = 'lnHomeTH'; hd.innerHTML = '<span>\ud83d\udcda Trans Hub</span><small>Year ' + yr + ' \u00b7 tap a subject for its lecture notes, or \ud83d\udca1 for its study tips</small>';
+        g.parentNode.insertBefore(hd, g);
+      }
+      cards.forEach(function (card, idx) {
+        var nx = card.nextElementSibling;
+        var name = (card.querySelector('.studySubjectCode') || card).textContent.trim(), code = card.getAttribute('data-subject') || '';
+        var u = unitsOf(card, code), ord = String(-Math.round(u * 100));
+        card.style.order = ord;
+        if (nx && nx.classList.contains('lnTipBtn')) { nx.style.order = ord; return; }
+        var id = '';
+        if (yr === 3) id = 'y3-' + (card.getAttribute('data-year3-subject') || '');
+        else { var k = TIPKEYS.filter(function (x) { return x[0].test(name) || x[0].test(code); })[0]; if (k) id = 'y2-' + k[1]; }
+        var b = document.createElement('button'); b.type = 'button'; b.className = 'lnTipBtn'; b.innerHTML = '\ud83d\udca1<span>Tips</span>';
+        b.setAttribute('aria-label', 'Study tips for ' + name); b.style.order = ord;
+        if (id) b.onclick = function (e) { e.preventDefault(); e.stopPropagation(); openTips(id); }; else b.disabled = true;
+        card.after(b);
+      });
+    });
+  }
+  /* home order: Year 2 Trans Hub, USMLE, then Year 3 and Krillion */
+  function syncHomeOrder() {
+    var us = document.querySelector('#home .usHubHome') || document.getElementById('usmleHeader');
+    if (!us || !us.parentElement) return;
+    var after = us, y3 = document.getElementById('year3'), kr = document.querySelector('#home .krLaunchWrap');
+    [y3, kr].forEach(function (el) {
+      if (!el || el === after) return;
+      if (after.nextElementSibling !== el) after.after(el);
+      after = el;
+    });
+  }
+  setInterval(function () { syncHomeList(); syncHomeOrder(); }, 1500);
   function closePage() {
     var pg = document.getElementById('lnPage'); if (!pg) return;
     pageOpen = false; pg.hidden = true; pg.innerHTML = '';
