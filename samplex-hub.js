@@ -903,12 +903,11 @@
     return p;
   }
   function sxEmpTag(q, subj) {
-    var p = sxEmp(q, subj); if (!p) return '';
-    return '<span class="sxTag s-emp" title="Stressed by the lecturer (' + esc(p[0].label) + '); the point shows after you answer">📌 Lecture emphasis</span>';
+    return '';
   }
   function sxEmpNote(q, subj) {
     var p = sxEmp(q, subj); if (!p) return '';
-    return '<div class="sxEmpN" role="note"><strong>📌 Lecture emphasis</strong> <small>· ' + esc(p[0].label) + '</small><ul>' +
+    return '<div class="sxEmpN" role="note"><strong>📌</strong> <small>' + esc(p[0].label) + '</small><ul>' +
       p.map(function (x) { return '<li>' + esc(x.text) + '</li>'; }).join('') + '</ul></div>';
   }
   function rxLabelN(n) { return n >= 4 ? '4+ batches' : n + ' batches'; }
@@ -1211,7 +1210,7 @@
   }
   function sbOutlineHtml(lessons, L, c) {
     var h = '<div class="sxOl' + (sbOutline ? '' : ' s-shut') + '"><button type="button" class="sxOlTog" data-sbol="1" aria-expanded="' + sbOutline + '"><span><span class="sxOlCaret">' + (sbOutline ? '▾' : '▸') + ' </span>Lessons and concepts</span><span class="sxOlP">' + lessons.length + ' lessons</span></button>';
-    h += '<div class="sxOlKey" aria-hidden="true"><span><i class="s-prog"></i>In progress</span><span><i class="s-fix"></i>Mistakes to fix</span><span><i class="s-ok"></i>Mastered</span><span><b class="s-29">29</b>Batch 2029 samplex</span><span><b class="s-28">28</b>Batch 2028 samplex</span><span><b class="s-emp">📌</b>Lecture emphasis</span></div>';
+    h += '<div class="sxOlKey" aria-hidden="true"><span><b class="s-29">29</b>2029</span><span><b class="s-28">28</b>2028</span><span><b class="s-emp">📌</b>Lec</span></div>';
     h += '<ol class="sxOlL">' + lessons.map(function (x, k) {
       var open = sbOpen[k] != null ? sbOpen[k] : x === L;
       var row = '<li class="sxOlLi' + (x === L ? ' s-cur' : '') + '"><button type="button" class="sxOlLes" data-sbles="' + k + '" aria-expanded="' + open + '"><span class="sxOlK">Lesson ' + (k + 1) + ' · ' + x.list.length + (x.list.length === 1 ? ' concept' : ' concepts') + '</span><span class="sxOlCar">' + (open ? '▾' : '▸') + '</span><span class="sxOlN">' + (k + 1) + '.</span><span class="sxOlT">' + esc(x.short) + '</span>' + sbHyChips({ y29: x.y29, y28: x.y28, emp: x.emp }) + '<span class="sxOlP">' + x.done + '/' + x.total + '</span>' + sbMBar(x.done, x.total, x.bad) + '</button>';
@@ -1328,7 +1327,7 @@
       '<div class="sxClName"><span class="sxClK">Concept ' + (li + 1) + '.' + (ci + 1) + '</span>' + esc(c.label) + (curE ? sbHyChips(curE) : '') + '</div>' +
       '<div class="sxClProg" title="' + L.done + ' of ' + L.total + ' answered in ' + esc(L.short) + '"><i style="width:' + pct + '%"></i></div>' +
       '<div class="sxClSub">Question ' + (idx - from + 1) + ' of ' + (to - from + 1) + ' in this concept' + (nGen ? ' (' + (to - from + 1 - nGen) + ' samplex, <span class="sxGenTxt">' + nGen + ' generated</span>)' : '') + ' · ' + L.done + ' of ' + L.total + ' answered in this lesson</div>' +
-      '<div class="sxClDots">' + dots + '</div>' + (curE && (curE.y29 || curE.y28 || curE.emp) ? '<div class="sxClKey" aria-hidden="true">' + (curE.y29 ? '<span><i style="background:#e8590c"></i>Batch 2029 samplex</span>' : '') + (curE.y28 ? '<span><i style="background:#1098ad"></i>Batch 2028 samplex</span>' : '') + (curE.emp ? '<span>📌 Lecture emphasis</span>' : '') + '</div>' : '') + crBox +
+      '<div class="sxClDots">' + dots + '</div>' + '' + crBox +
       (genAll ? '<div class="sxGenRow"><button type="button" class="sxBtn sxGenBtn' + (S.gen ? ' s-on' : '') + '" data-gen="1" aria-pressed="' + (S.gen ? 'true' : 'false') + '">' + (S.gen ? '✓ Generated questions included' : '➕ Include generated questions') + '</button><span>' + (genHere ? genHere + ' for this concept · ' : 'None for this concept yet · ') + genAll + ' in all, added after the samplex ones</span></div>' : '') +
       '<div class="sxClNav">' +
       '<div class="sxClBtns"><button type="button" class="sxBtn" data-clgo="' + (at > 0 ? all[at - 1].at : '') + '"' + (at > 0 ? '' : ' disabled') + '>◀ Previous concept</button>' +
