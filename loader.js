@@ -48,7 +48,7 @@
       '<script src="/microbiology-reviewer-link.js?v=samplex" defer><\/script>' +
       '<script src="/samplex-repeat-evidence.js?v=2" defer><\/script>' +
       '<script src="/samplex-hub.js?v=137" defer><\/script>' +
-      '<script src="/lesson-notes.js?v=42" defer><\/script>' +
+      '<script src="/lesson-notes.js?v=43" defer><\/script>' +
       '<script src="/year3-hub.js?v=12" defer><\/script>' +
       '<script src="/bmsom-study-tips.js?v=2" defer><\/script>' +
       '<script src="/usmle-hub.js?v=40" defer><\/script>' +
@@ -58,7 +58,8 @@
       '<script src="/speed.js?v=1" defer><\/script>' +
       '<script src="/ui-fixes.js?v=8" defer><\/script>' +
       '<script src="/owner-lock.js?v=1" defer><\/script>' +
-      '<style>#home .samplexTrends .samplexTrendHelp{display:none}</style>' +
+      '<style>#home .samplexTrends .samplexTrendHelp{display:none}#home .homeSubjects>h3,#bmsomRecentLessons,#bmsomFinalsOpen,#savedProgressHome,.nrCont,.bmsomYear2Guide,#home #bmsomGradeLedger,#year3 .year3Tools a.year3Guide[href$="#year-3"]{display:none!important}#homeSubjectGrid{display:block!important;height:0!important;min-height:0!important;overflow:hidden!important;margin:0!important;padding:0!important;border:0!important;opacity:0;pointer-events:none}html:not(.lnReady) #home>:not(.homeHeader){visibility:hidden}html:not(.lnReady) .brandBar{visibility:hidden}</style>' +
+      '<script>setTimeout(function(){document.documentElement.classList.add("lnReady")},6000);<\/script>' +
       '<script>window.__BMSOM_PAGE_HASH=' + JSON.stringify(hash) + ';<\/script>';
     if (checkForUpdate) {
       inject += '<script>addEventListener("load",function(){setTimeout(function(){' +

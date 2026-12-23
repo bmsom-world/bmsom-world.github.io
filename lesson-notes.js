@@ -7,7 +7,7 @@
   'use strict';
   if (window.__bmsomLessonNotes) return;
   window.__bmsomLessonNotes = true;
-  var VER = '42';
+  var VER = '43';
   var BASE = '/lesson-notes/';
   var IDX = {}, LES = {}, SRCH = {};
   /* Katzung 16e chapters for each lesson (Drive file ids) */
@@ -1219,7 +1219,14 @@
     } else if (st && st.parentNode && btn.previousElementSibling !== st) st.after(btn);
     if (old && old !== btn.parentNode && old.classList && !old.classList.contains('lnHeroBtns') && !old.textContent.trim() && !old.querySelector('button,a,img,input')) old.classList.add('lnAcctHid');
   }
-  setInterval(function () { syncHomeList(); syncHomeOrder(); syncAccount(); syncTabs(); }, 1500);
+  /* runs often while the page is drawing so the new home is in place before anything old shows, then settles to every 1.5 s */
+  function homeTick() {
+    try { syncHomeList(); syncHomeOrder(); syncAccount(); syncTabs(); } catch (e) {}
+    var h = document.getElementById('home');
+    if (document.getElementById('lnTabs') || !h || h.classList.contains('hidden')) document.documentElement.classList.add('lnReady');
+  }
+  var fastT = setInterval(homeTick, 120);
+  setTimeout(function () { clearInterval(fastT); setInterval(homeTick, 1500); }, 8000);
   /* keep side lists pinned while the page scrolls, even where a parent stops position:sticky */
   function pinSides() {
     document.querySelectorAll('#sxHub .sxSbSide').forEach(function (side) {
