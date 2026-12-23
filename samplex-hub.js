@@ -1808,7 +1808,20 @@
     [60,500,1200,2500].forEach(function(ms){liveScrollT.push(setTimeout(function(){
       var c=$('#sxCard');if(c&&!asking)c.scrollIntoView({block:'start'});},ms));});
     liveScrollT.push(setTimeout(stop,2600));
+    liveBackUntil=Date.now()+60000;
   }
+  /* Closing the sign-in box that can open over the page on a reload throws
+     the page back to the top; bring the question back into view after it. */
+  var liveBackUntil=0;
+  document.addEventListener('click',function(e){
+    var d=Date.now()<=liveBackUntil&&e.target&&e.target.closest&&e.target.closest('[role="dialog"],dialog');
+    if(!d||d.closest('#sxHub'))return;
+    setTimeout(function(){
+      var c=$('#sxCard');if(!c||asking||(d.isConnected&&d.getClientRects().length))return;
+      var r=c.getBoundingClientRect();if(r.bottom<0||r.top>innerHeight)c.scrollIntoView({block:'start'});
+      liveBackUntil=0;
+    },350);
+  },true);
   function liveMark(){
     if(liveResume||!SUBJ||!S)return;
     try{
