@@ -7,7 +7,7 @@
   'use strict';
   if (window.__bmsomLessonNotes) return;
   window.__bmsomLessonNotes = true;
-  var VER = '26';
+  var VER = '27';
   var BASE = '/lesson-notes/';
   var IDX = {}, LES = {}, SRCH = {};
   /* Katzung 16e chapters for each lesson (Drive file ids) */
@@ -413,10 +413,14 @@
   var SUBJ_LAB = { PHARMA: 'PHARMACOTHERAPEUTICS', PATHO: 'PATHOLOGY' }, SUBJ_ABBR = { PHARMA: 'PHA', PATHO: 'PTL' };
   function abbrOf(subj) { return SUBJ_ABBR[subj] || String(subj || '').slice(0, 3); }
   function labOf(subj) { return SUBJ_LAB[subj] || String(subj || ''); }
+  /* Robbins 10e chapters for each Patho lesson (own study notes only, no book file) */
+  var PBOOK = {"cell":[[2,"Cell Injury, Cell Death, and Adaptations"]],"hemo":[[4,"Hemodynamic Disorders, Thromboembolism, and Shock"]],"inflam":[[3,"Inflammation and Repair"]],"immune":[[6,"Diseases of the Immune System"]],"neo":[[7,"Neoplasia"]],"gen":[[5,"Genetic Disorders"],[10,"Diseases of Infancy and Childhood"]],"hn":[[16,"Head and Neck"]],"inf":[[8,"Infectious Diseases"]],"cns":[[28,"The Central Nervous System"],[27,"Peripheral Nerves and Skeletal Muscles"]],"pulmo":[[15,"The Lung"]],"cardio":[[12,"The Heart"],[11,"Blood Vessels"]],"env":[[9,"Environmental and Nutritional Diseases"]],"bone":[[26,"Bones, Joints, and Soft Tissue Tumors"]],"heme":[[14,"Red Blood Cell and Bleeding Disorders"],[13,"White Blood Cells, Lymph Nodes, Spleen, and Thymus"]],"gi1":[[17,"The Gastrointestinal Tract"]],"gi2":[[18,"Liver and Gallbladder"],[19,"The Pancreas"]],"breast":[[23,"The Breast"]],"fgt":[[22,"The Female Genital Tract"]],"renal":[[20,"The Kidney"]],"mgt":[[21,"The Lower Urinary Tract and Male Genital System"]],"endo":[[24,"The Endocrine System"]]};
+  var BOOKNAME = { PHARMA: 'Katzung', PATHO: 'Robbins' };
   function bookOf(L) {
-    if ((L.subject || 'PHARMA') !== 'PHARMA') return [];
+    var subj = L.subject || 'PHARMA', map = subj === 'PHARMA' ? BOOK : subj === 'PATHO' ? PBOOK : null;
+    if (!map) return [];
     var seen = {}, out = [];
-    (L.slugs || [L.slug]).forEach(function (sl) { (BOOK[sl] || []).forEach(function (c) { if (!seen[c[0]]) { seen[c[0]] = 1; out.push(c); } }); });
+    (L.slugs || [L.slug]).forEach(function (sl) { (map[sl] || []).forEach(function (c) { if (!seen[c[0]]) { seen[c[0]] = 1; out.push(c); } }); });
     return out;
   }
   function wireBook(root, L) {
@@ -424,11 +428,12 @@
     var chs = bookOf(L), box = null;
     function show(i) {
       box.querySelectorAll('.lnBookTab').forEach(function (t, k) { t.classList.toggle('on', k === i); });
-      box.querySelector('.lnBookOpen').href = 'https://drive.google.com/file/d/' + chs[i][2] + '/view';
+      var op = box.querySelector('.lnBookOpen'), bn = BOOKNAME[L.subject || 'PHARMA'] || 'book';
+      if (chs[i][2]) { op.style.display = ''; op.href = 'https://drive.google.com/file/d/' + chs[i][2] + '/view'; } else op.style.display = 'none';
       var art = box.querySelector('.lnBookArt');
       art.innerHTML = '<p class="lnBookWait">Loading\u2026</p>';
       getLesson(L.subject || 'PHARMA', 'book/ch' + chs[i][0]).then(function (B) {
-        var ctr, html = '<div class="lnBookHead">Chapter ' + chs[i][0] + ' \u00b7 ' + esc(B.title) + '<small>Study notes for this Katzung chapter. Tap Book PDF to read the book itself.</small></div>';
+        var ctr, html = '<div class="lnBookHead">Chapter ' + chs[i][0] + ' \u00b7 ' + esc(B.title) + '<small>' + (chs[i][2] ? 'Study notes for this ' + bn + ' chapter. Tap Book PDF to read the book itself.' : 'Our own study notes on what this ' + bn + ' chapter covers.') + '</small></div>';
         (B.sections || []).forEach(function (s) {
           var lvl = Math.min(4, s.l || 1), tag = lvl === 1 ? 'h3 class="lnH1"' : 'h4 class="lnH2"'; ctr = { n: 0 };
           html += '<section class="lnSec lnL' + lvl + '" id="s-' + esc(s.id) + '"><' + tag + '><span class="lnNum">' + esc(s.n) + '</span>' + esc(s.t) + '</' + tag.split(' ')[0] + '>' +
@@ -436,7 +441,7 @@
         });
         art.innerHTML = html;
       }).catch(function () {
-        art.innerHTML = '<iframe class="lnBookF" title="Katzung chapter" loading="lazy" src="https://drive.google.com/file/d/' + chs[i][2] + '/preview"></iframe>';
+        art.innerHTML = chs[i][2] ? '<iframe class="lnBookF" title="' + bn + ' chapter" loading="lazy" src="https://drive.google.com/file/d/' + chs[i][2] + '/preview"></iframe>' : '<p class="lnBookWait">Notes for this chapter are still being written.</p>';
       });
       try { box.scrollIntoView({ block: 'start' }); } catch (e) {}
     }
@@ -468,7 +473,7 @@
     var meta = [L.lecturer, L.date, L.batch ? 'Batch ' + L.batch + ' trans' : ''].filter(Boolean).join(' \u00b7 ');
     return '<div class="lnHead" data-lab="' + esc(labOf(L.subject || 'PHARMA')) + '" data-abbr="' + esc(abbrOf(L.subject || 'PHARMA')) + '"><h2 class="lnTitle" style="color:#111!important;-webkit-text-fill-color:#111!important;opacity:1!important;background:none!important;text-shadow:none!important">' + esc(L.title) + '</h2><div class="lnMeta">' + esc(meta) + '</div></div>' +
       '<div class="lnBar"><button type="button" class="lnBtn lnTocBtn">\u2630 Contents</button>' +
-      (bookOf(L).length ? '<button type="button" class="lnBtn lnBookBtn" aria-pressed="false" title="Read the matching Katzung chapter">\ud83d\udcd5 Book</button>' : '') +
+      (bookOf(L).length ? '<button type="button" class="lnBtn lnBookBtn" aria-pressed="false" title="Read study notes for the matching textbook chapter">\ud83d\udcd5 Book</button>' : '') +
       '<button type="button" class="lnBtn lnHYBtn" aria-pressed="false" title="Show only the parts asked in 2029 or 2028 or stressed in lecture">\u2605 High yield</button>' +
       '<button type="button" class="lnBtn lnFindBtn" title="Search these notes" aria-label="Search these notes">\ud83d\udd0e</button>' +
       '<label class="lnFind"><input type="search" placeholder="Find in these notes" aria-label="Find in these notes"><span class="lnCnt"></span><button type="button" class="lnFindX" aria-label="Close search">\u2715</button></label>' +
