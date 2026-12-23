@@ -1,0 +1,546 @@
+{
+ "slug": "tox",
+ "title": "Toxicology",
+ "by": "Dr. Guiang",
+ "blocks": [
+  {
+   "t": "h",
+   "x": "A. Core concepts"
+  },
+  {
+   "t": "tbl",
+   "title": "Toxicity by time and exposure",
+   "cols": [
+    "Term",
+    "Meaning / example"
+   ],
+   "rows": [
+    [
+     "Transient",
+     "Solvent narcosis, alcohol somnolence, ammonia irritation"
+    ],
+    [
+     "Persistent",
+     "Corrosive scarring, battery-acid eye injury"
+    ],
+    [
+     "Immediate",
+     "Cyanide, CO"
+    ],
+    [
+     "Delayed",
+     "★ Asbestosis (chronic only, long latency), OP neuropathy, cancer"
+    ],
+    [
+     "Cumulative",
+     "Ethanol liver fibrosis"
+    ],
+    [
+     "Acute / subacute / subchronic / chronic",
+     "< 24 h single / 1 mo / 1–3 mo / > 3 mo repeated"
+    ]
+   ]
+  },
+  {
+   "t": "tbl",
+   "title": "Factors affecting toxicity",
+   "cols": [
+    "Factor",
+    "Key points"
+   ],
+   "rows": [
+    [
+     "Host",
+     "Small size, extremes of age (neonate: ↓ glucuronyl transferase, immature BBB/kidney), female sex, diet (high fat ↑ chloroform hepatotoxicity)"
+    ],
+    [
+     "Toxicant",
+     "Lipid soluble → ↑ permeability, ↑ toxicity; water soluble → ↑ excretion; fine particles absorbed more"
+    ],
+    [
+     "Small Vd (in plasma)",
+     "Salicylate, lithium, acetaminophen, valproate, ethanol, phenytoin, phenobarbital → removable by dialysis"
+    ],
+    [
+     "Large Vd (in tissues)",
+     "Antidepressants, opioids, antipsychotics, propranolol, verapamil, antimalarials"
+    ],
+    [
+     "Environment",
+     "Heat/humidity ↑ dermal absorption; chlorophenols, nitrophenols worse in heat; α-chloralose worse in cold"
+    ]
+   ],
+   "w": 2
+  },
+  {
+   "t": "flow",
+   "title": "General approach to the poisoned patient",
+   "nodes": [
+    {
+     "x": "Emergency stabilization (ABCDEFG)",
+     "c": "amber"
+    },
+    {
+     "x": "Clinical evaluation (history, PE, toxidrome)"
+    },
+    {
+     "x": "Minimize absorption (decontaminate, charcoal)"
+    },
+    {
+     "x": "Enhance elimination"
+    },
+    {
+     "x": "Antidote",
+     "c": "green"
+    },
+    {
+     "x": "Supportive care → disposition (observe 24 h, psych referral)",
+     "c": "dark"
+    }
+   ]
+  },
+  {
+   "t": "tbl",
+   "title": "Toxidromes",
+   "cols": [
+    "Toxidrome",
+    "Signs",
+    "Agents",
+    "Treatment"
+   ],
+   "rows": [
+    [
+     "Sympathomimetic",
+     "Tachycardia, HTN, mydriasis, **diaphoresis**, agitation, hyperthermia, ↑ bowel sounds",
+     "Cocaine, methamphetamine, MDMA, alcohol/sedative withdrawal",
+     "Benzodiazepines, fluids, nitrates; **no β-blockers** (unopposed α)"
+    ],
+    [
+     "Cholinergic",
+     "Muscarinic **DUMBELLS** (diarrhea, urination, miosis, bradycardia, emesis, lacrimation, lethargy, salivation) + nicotinic **MTWHF** (muscle cramps, tachycardia, weakness, HTN, fasciculation)",
+     "★ Organophosphates, carbamates, pyridostigmine, nerve agents",
+     "Atropine, pralidoxime, diazepam (seizures)"
+    ],
+    [
+     "Anticholinergic",
+     "Red as a beet, blind as a bat, hot as a hare, dry as a bone, mad as a hatter; urinary retention, ↓ bowel sounds",
+     "Atropine, scopolamine, TCAs, antihistamines",
+     "Supportive; physostigmine"
+    ],
+    [
+     "Opioid",
+     "CNS + respiratory depression, **miosis**, ↓ bowel sounds, hypotension",
+     "Morphine, oxycodone, meperidine, tramadol",
+     "Airway; **naloxone**"
+    ]
+   ],
+   "w": 2
+  },
+  {
+   "t": "h",
+   "x": "B. Agent summary"
+  },
+  {
+   "t": "tbl",
+   "title": "Air pollutants",
+   "cols": [
+    "Agent",
+    "Features",
+    "Effects",
+    "Treatment"
+   ],
+   "rows": [
+    [
+     "Carbon monoxide",
+     "Colorless, odorless; incomplete combustion; ~200× Hb affinity; t½ 320 min; ↑ affinity for fetal Hb",
+     "COHb → **left shift** of O₂ curve → hypoxia; low: headache, N/V; moderate: syncope, dyspnea, angina; critical: seizures, coma, dysrhythmia, death",
+     "100% O₂ (t½ → 80 min); **hyperbaric O₂** (t½ → 20 min; pregnancy)"
+    ],
+    [
+     "Sulfur dioxide",
+     "Colorless, pungent; fossil fuels; 90% absorbed in URT",
+     "**Irritant asthma**, bronchospasm (5–10 ppm), mucosal irritation; delayed pulmonary edema",
+     "Remove source; treat irritation"
+    ],
+    [
+     "Nitrogen dioxide",
+     "Brownish; silage (**silo-filler's disease**), traffic",
+     "Low: type I alveolar injury, twitchy airways; high: type I + II damage → fibrosis, restrictive disease",
+     "Remove source"
+    ],
+    [
+     "Ozone",
+     "Bluish; smog; dose ↑ with tidal volume (exercise)",
+     "URT irritation; deep lung irritation, pulmonary edema, fibrosis",
+     "Remove source"
+    ]
+   ],
+   "w": 2
+  },
+  {
+   "t": "tbl",
+   "title": "Pesticides",
+   "cols": [
+    "Class",
+    "Examples",
+    "MOA",
+    "Toxicity",
+    "Treatment"
+   ],
+   "rows": [
+    [
+     "★ Organochlorines",
+     "DDT, benzene hexachloride, cyclodienes, toxaphene",
+     "★ Inactivate Na⁺ channel closure → repetitive firing",
+     "Tremor/seizures (first sign), carcinogenic, endocrine disruptor; persistent",
+     "Remove exposure, decontaminate (no antidote)"
+    ],
+    [
+     "Organophosphates",
+     "Malathion, parathion, dichlorvos",
+     "Phosphorylate AChE serine (irreversible)",
+     "Cholinergic crisis; skin, lung, GI absorption",
+     "★ **Atropine** (large doses; physiologic antagonist) + pralidoxime early"
+    ],
+    [
+     "★ Carbamates",
+     "Aldicarb, carbaryl",
+     "★ Carbamylation of AChE (reversible)",
+     "Cholinergic; less CNS effect",
+     "Atropine; lecture lists **pralidoxime** here"
+    ]
+   ],
+   "w": 2,
+   "note": "★ Exam pairing in the lecture: atropine ↔ organophosphates, pralidoxime ↔ carbamates. Pralidoxime reactivates phosphorylated AChE, so it is given early (golden period ~1 h) in organophosphate poisoning."
+  },
+  {
+   "t": "tbl",
+   "title": "Acetaminophen (APAP) toxicity",
+   "cols": [
+    "Item",
+    "Details"
+   ],
+   "rows": [
+    [
+     "Normal metabolism",
+     "~85–90% sulfation (children) + glucuronidation (adults); small fraction → **NAPQI** → detoxified by glutathione"
+    ],
+    [
+     "Overdose",
+     "Conjugation saturated → ↑ NAPQI → glutathione depleted → hepatocyte necrosis (most common cause of ALF in US)"
+    ],
+    [
+     "Course",
+     "Day 0–1 nonspecific GI; day 1–2 ↑ enzymes; day 2–3 RUQ pain; day 3–5 maximal injury (jaundice, coagulopathy, encephalopathy) → fulminant failure"
+    ],
+    [
+     "Antidote: N-acetylcysteine",
+     "★ Provides cysteine → replenishes glutathione; ↑ sulfation; reduces NAPQI\n• Best within 8–10 h; IV infusion"
+    ],
+    [
+     "Pearls",
+     "Delayed manifestation → admit and observe; activated charcoal only early"
+    ]
+   ],
+   "w": 2
+  },
+  {
+   "t": "tbl",
+   "title": "Isoniazid (INH) toxicity",
+   "cols": [
+    "Item",
+    "Details"
+   ],
+   "rows": [
+    [
+     "Toxicity",
+     "Toxic dose ~3 g (symptoms from 1.5 g); > 30 mg/kg → **seizures**; DILI (jaundice most common)"
+    ],
+    [
+     "Liver injury",
+     "Metabolites acetylhydrazine, hydrazine, acetylisoniazid (NAT2, amidase) bind covalently; mild 20% vs severe 1%"
+    ],
+    [
+     "Risk factors",
+     "Acetylator status, age extremes, CYP inducers (rifampicin), genetics, comorbidities"
+    ]
+   ],
+   "w": 2
+  },
+  {
+   "t": "flow",
+   "title": "Management of INH overdose",
+   "nodes": [
+    {
+     "x": "Secure airway (ABC)",
+     "c": "amber"
+    },
+    {
+     "x": "★ IV access + IV fluids"
+    },
+    {
+     "x": "Seizure: IV diazepam"
+    },
+    {
+     "x": "Recurrent seizure: **pyridoxine** g-for-g (5 g if unknown)",
+     "c": "green"
+    },
+    {
+     "x": "pH ≤ 7.1: NaHCO₃; lavage/charcoal if < 1 h"
+    },
+    {
+     "x": "Refractory: hemodialysis or thiopental",
+     "c": "red"
+    }
+   ]
+  },
+  {
+   "t": "tbl",
+   "title": "Heavy metals",
+   "cols": [
+    "Metal",
+    "Exposure / features",
+    "Toxicity",
+    "Chelator"
+   ],
+   "rows": [
+    [
+     "Lead",
+     "Paint, industry; children > adults; bone t½ 10–20 y; Ca/Fe interact, vitamin C ↓ absorption",
+     "Encephalopathy, wrist drop, ↓ IQ; anemia (↓ ALA dehydratase, ferrochelatase); nephropathy, gout, HTN; colic, gingival lines",
+     "DMSA (succimer), penicillamine; CaNa₂EDTA"
+    ],
+    [
+     "Mercury",
+     "Elemental (inhaled vapor), salts (oral, caustic → ATN), organic methylHg (CNS)",
+     "Metal fume fever → multiorgan, acrodynia → neurologic: intention tremor, **erethism** (mad hatter)",
+     "DMSA, DMPS, N-acetylpenicillamine, BAL (not for methylHg)"
+    ],
+    [
+     "Arsenic",
+     "Arsine gas most toxic; crosses placenta; urine t½ 10–30 h",
+     "Acute: GI, rice-water stools, garlic odor; chronic: stocking-glove neuropathy, melanosis, hyperkeratosis, Mees lines; ★ **carcinogen** (skin, lung, bladder)",
+     "Dimercaprol (BAL), DMSA, DMPS"
+    ],
+    [
+     "Iron",
+     "Accidental ingestion in children",
+     "Vomiting, GI bleed/necrosis, shock; chronic: hemosiderosis",
+     "**Deferoxamine**"
+    ]
+   ],
+   "w": 2,
+   "note": "★ Lead is not a proven human carcinogen; arsenic is."
+  },
+  {
+   "t": "tbl",
+   "title": "Decontamination and elimination",
+   "cols": [
+    "Method",
+    "Key points"
+   ],
+   "rows": [
+    [
+     "Emesis — CI",
+     "Depressed sensorium, no gag, ★ **caustics** (no emesis, no charcoal), hydrocarbons, convulsants"
+    ],
+    [
+     "Activated charcoal",
+     "Within 1 h; CI unprotected airway, non-intact GI tract, corrosives; does **not** bind cyanide, iron, alcohol, lithium, petroleum distillates"
+    ],
+    [
+     "Multiple-dose charcoal",
+     "Gut dialysis of drugs with low protein binding, small Vd, long t½; breaks enterohepatic cycle"
+    ],
+    [
+     "Forced diuresis",
+     "Mannitol: barbiturates, amphetamines, salicylates"
+    ],
+    [
+     "Urine alkalinization (pH 7.5)",
+     "Salicylates, barbiturates, INH, 2,4-D"
+    ],
+    [
+     "Urine acidification (pH < 5.5)",
+     "Amphetamines, phenytoin, theophylline, PCP"
+    ]
+   ],
+   "w": 2
+  },
+  {
+   "t": "h",
+   "x": "C. Antidotes"
+  },
+  {
+   "t": "tbl",
+   "title": "Antidote list",
+   "cols": [
+    "Poison",
+    "Antidote",
+    "Mechanism"
+   ],
+   "rows": [
+    [
+     "Acetaminophen",
+     "N-acetylcysteine",
+     "Restores glutathione"
+    ],
+    [
+     "Organophosphates (anticholinesterases)",
+     "Atropine",
+     "Muscarinic blockade"
+    ],
+    [
+     "Organophosphates (early); carbamates per lecture",
+     "Pralidoxime",
+     "Regenerates AChE"
+    ],
+    [
+     "Anticholinergics",
+     "Physostigmine (neostigmine)",
+     "AChE inhibition"
+    ],
+    [
+     "Opioids",
+     "Naloxone",
+     "Competitive antagonist"
+    ],
+    [
+     "Benzodiazepines",
+     "Flumazenil",
+     "Receptor antagonist"
+    ],
+    [
+     "INH, theophylline",
+     "Pyridoxine",
+     "Replaces B6"
+    ],
+    [
+     "Iron",
+     "Deferoxamine",
+     "Chelation"
+    ],
+    [
+     "Digoxin",
+     "Digoxin-Fab",
+     "Antibody binding"
+    ],
+    [
+     "★ Methanol, ethylene glycol",
+     "Fomepizole (or ethanol)",
+     "Blocks alcohol dehydrogenase → no toxic metabolites"
+    ],
+    [
+     "Cyanide",
+     "Hydroxocobalamin, thiosulfate; O₂",
+     "Accelerated detoxification"
+    ],
+    [
+     "CO",
+     "100% O₂ / hyperbaric",
+     "Displaces CO"
+    ],
+    [
+     "Heparin",
+     "Protamine",
+     "Neutralizes"
+    ],
+    [
+     "Warfarin",
+     "Vitamin K",
+     "Bypasses VKOR block"
+    ],
+    [
+     "β-blockers",
+     "Glucagon",
+     "↑ cAMP"
+    ],
+    [
+     "Methotrexate, TMP, pyrimethamine",
+     "Folinic acid",
+     "Bypasses DHFR block"
+    ],
+    [
+     "Methemoglobinemia (G6PD)",
+     "Vitamin C",
+     "Reduces MetHb"
+    ],
+    [
+     "Iodine",
+     "Starch",
+     "Neutralizes"
+    ],
+    [
+     "Heavy metals",
+     "Chelators (BAL, DMSA, DMPS, EDTA, penicillamine)",
+     "Inert complex"
+    ]
+   ],
+   "w": 2
+  },
+  {
+   "t": "tbl",
+   "title": "Chelators of choice",
+   "cols": [
+    "Metal",
+    "1st choice",
+    "2nd choice",
+    "Avoid"
+   ],
+   "rows": [
+    [
+     "Arsenic",
+     "DMSA, DMPS",
+     "BAL",
+     "—"
+    ],
+    [
+     "Lead",
+     "DMSA (succimer), penicillamine",
+     "EDTA",
+     "—"
+    ],
+    [
+     "Methylmercury",
+     "DMPS, DMSA",
+     "N-acetylpenicillamine",
+     "BAL"
+    ]
+   ]
+  },
+  {
+   "t": "tbl",
+   "title": "Urine detectability after acute intoxication",
+   "cols": [
+    "Drug",
+    "Duration"
+   ],
+   "rows": [
+    [
+     "Amphetamine, methamphetamine, codeine",
+     "48 h"
+    ],
+    [
+     "Cocaine metabolites",
+     "2–3 d"
+    ],
+    [
+     "Benzodiazepines, methadone",
+     "3 d"
+    ],
+    [
+     "Barbiturates",
+     "Short 24 h; intermediate 48–72 h; long > 7 d"
+    ],
+    [
+     "Cannabinoids",
+     "10 d"
+    ],
+    [
+     "Phencyclidine",
+     "> 8 d"
+    ]
+   ]
+  }
+ ]
+}

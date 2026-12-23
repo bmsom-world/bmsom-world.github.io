@@ -1,0 +1,921 @@
+{
+ "slug": "acv",
+ "title": "Anti-Epileptic, Anti-Parkinsonism and Anti-Dementia Drugs",
+ "by": "Dr. Baroque",
+ "blocks": [
+  {
+   "t": "h",
+   "x": "A. Core concepts"
+  },
+  {
+   "t": "tbl",
+   "title": "Key terms",
+   "cols": [
+    "Term",
+    "Definition"
+   ],
+   "rows": [
+    [
+     "Seizure",
+     "Transient signs/symptoms from abnormal, excessive or synchronous neuronal activity; may be provoked (↓ Na, ↓ glucose, ↓ Ca, infection, tumor)"
+    ],
+    [
+     "Convulsion",
+     "Involuntary repetitive muscle contractions (strictly motor)"
+    ],
+    [
+     "Epilepsy",
+     "Enduring predisposition to **unprovoked** seizures (≥1 unprovoked seizure + high recurrence risk)"
+    ],
+    [
+     "Status epilepticus",
+     "Seizure ≥5 min or recurrent seizures without recovery; treat at 5 min (damage surges at 30 min)"
+    ]
+   ],
+   "w": 2
+  },
+  {
+   "t": "tbl",
+   "title": "Seizure pathophysiology",
+   "cols": [
+    "",
+    "Focal",
+    "Generalized"
+   ],
+   "rows": [
+    [
+     "Driver",
+     "**Paroxysmal depolarizing shift** (PDS)",
+     "**Thalamocortical hypersynchrony**"
+    ],
+    [
+     "Mechanism",
+     "AMPA → initial depolarization; NMDA + Ca²⁺ influx → sustained bursts; Cl⁻/K⁺ → hyperpolarization",
+     "Thalamus fires abnormal signals to whole cortex; modulators: GABA-A/GABA-B balance, ★ **T-type Ca²⁺ channels** (major), HCN channels"
+    ],
+    [
+     "Awareness",
+     "Preserved (may spread → bilateral)",
+     "Lost (absence, tonic-clonic, myoclonic, atonic)"
+    ]
+   ],
+   "w": 2,
+   "note": "Seizure = too much excitation (glutamate: Na⁺, Ca²⁺ in) + too little inhibition (GABA: Cl⁻ in, K⁺ out)."
+  },
+  {
+   "t": "tbl",
+   "title": "★ AED mechanisms of action",
+   "cols": [
+    "Mechanism",
+    "Drugs"
+   ],
+   "rows": [
+    [
+     "★ Block voltage-gated Na⁺ channels",
+     "Phenytoin, carbamazepine, oxcarbazepine, lamotrigine, zonisamide, lacosamide, valproate"
+    ],
+    [
+     "★ Block Ca²⁺ channels",
+     "Ethosuximide (T-type), gabapentin, pregabalin, lamotrigine"
+    ],
+    [
+     "★ Enhance GABA",
+     "BZDs, phenobarbital, valproate, tiagabine (blocks GAT-1 reuptake), vigabatrin (blocks GABA-T)"
+    ],
+    [
+     "Block glutamate",
+     "Felbamate (NMDA); topiramate, phenobarbital, ★ lamotrigine (AMPA/kainate)"
+    ],
+    [
+     "★ SV2A inhibition (blocks vesicle exocytosis)",
+     "**Levetiracetam** (only one)"
+    ],
+    [
+     "★ CRMP-2 inhibition",
+     "**Lacosamide** (also slow Na⁺ inactivation)"
+    ],
+    [
+     "K⁺ channel opener (Kv7)",
+     "Retigabine (only one)"
+    ]
+   ],
+   "star": true,
+   "w": 2,
+   "note": "Lamotrigine has 3 MOAs (Na⁺, Ca²⁺, AMPA). If one drug fails, maximize it, then add a drug with a different MOA."
+  },
+  {
+   "t": "flow",
+   "title": "★ Boosting GABA at the synapse",
+   "nodes": [
+    {
+     "x": "GABA released"
+    },
+    {
+     "alt": [
+      {
+       "x": "Tiagabine blocks GAT-1 reuptake",
+       "c": "green"
+      },
+      {
+       "x": "Vigabatrin blocks GABA-T breakdown",
+       "c": "green"
+      }
+     ]
+    },
+    {
+     "x": "GABA-A receptor (Cl⁻ channel)"
+    },
+    {
+     "alt": [
+      {
+       "x": "BZDs: ↑ frequency of opening"
+      },
+      {
+       "x": "Barbiturates: ↑ duration of opening"
+      }
+     ]
+    },
+    {
+     "x": "Cl⁻ influx → hyperpolarization → ↓ firing",
+     "c": "dark"
+    }
+   ]
+  },
+  {
+   "t": "tbl",
+   "title": "Clinical spectrum",
+   "cols": [
+    "AED",
+    "GTC & partial",
+    "Absence",
+    "Myoclonic"
+   ],
+   "rows": [
+    [
+     "Phenytoin, carbamazepine, oxcarbazepine",
+     "+",
+     "0",
+     "0"
+    ],
+    [
+     "**Valproate**",
+     "+",
+     "+",
+     "+"
+    ],
+    [
+     "Lamotrigine",
+     "+",
+     "+",
+     "+ (may worsen some)"
+    ],
+    [
+     "Topiramate, phenobarbital",
+     "+",
+     "0",
+     "+"
+    ],
+    [
+     "Levetiracetam, zonisamide",
+     "+",
+     "?+",
+     "0"
+    ],
+    [
+     "**Ethosuximide**",
+     "0",
+     "**+**",
+     "0"
+    ],
+    [
+     "Gabapentin, pregabalin, lacosamide",
+     "+ (partial; adjunct)",
+     "0",
+     "0"
+    ],
+    [
+     "Clonazepam",
+     "+",
+     "?",
+     "+"
+    ]
+   ],
+   "w": 2,
+   "note": "? = less effective but not zero."
+  },
+  {
+   "t": "tbl",
+   "title": "★ CYP effects of AEDs",
+   "cols": [
+    "Group",
+    "Drugs"
+   ],
+   "rows": [
+    [
+     "Inducers (↓ levels of other drugs)",
+     "Phenobarbital, phenytoin, carbamazepine (incl. **autoinduction**), oxcarbazepine (3A4, UGT), lamotrigine (UGT), topiramate (3A4)"
+    ],
+    [
+     "Inhibitors (↑ levels of other drugs)",
+     "★ **Valproate**; oxcarbazepine, topiramate (CYP2C19)"
+    ],
+    [
+     "Neither",
+     "Gabapentin, pregabalin, levetiracetam, ethosuximide, zonisamide, vigabatrin, tiagabine, lacosamide"
+    ]
+   ],
+   "star": true,
+   "note": "Oxcarbazepine and topiramate are both inducer and inhibitor (different enzymes). Main AED CYPs: 2C9, 2C19, 3A."
+  },
+  {
+   "t": "tbl",
+   "title": "Dose vs kinetics",
+   "cols": [
+    "Pattern",
+    "Drugs"
+   ],
+   "rows": [
+    [
+     "Nonlinear: clearance ↓ as dose ↑ (accumulates)",
+     "**Phenytoin** (Michaelis-Menten; 1st → zero order), **valproate** (saturable protein binding)"
+    ],
+    [
+     "Linear",
+     "Felbamate, levetiracetam, oxcarbazepine, tiagabine, topiramate, zonisamide, lacosamide"
+    ],
+    [
+     "Nonlinear: clearance ↑ with dose",
+     "Lamotrigine"
+    ]
+   ]
+  },
+  {
+   "t": "h",
+   "x": "B. Drug summary"
+  },
+  {
+   "t": "tbl",
+   "title": "Older AEDs",
+   "cols": [
+    "Drug",
+    "MOA",
+    "Uses",
+    "Adverse effects",
+    "PK / notes"
+   ],
+   "rows": [
+    [
+     "★ Phenytoin",
+     "Na⁺ channel block",
+     "GTC, partial; status (fosphenytoin IV)",
+     "Dose-related: 20–30 µg/mL nystagmus, ataxia; 30–40 lethargy, dysarthria; >40 stupor. Gingival hyperplasia, hirsutism, osteomalacia, rash, **fetal hydantoin syndrome**",
+     "Oldest non-sedating; **nonlinear**; 90% albumin-bound (displaced by warfarin, valproate, sulfonamides, salicylates); inducer"
+    ],
+    [
+     "★ Carbamazepine",
+     "Na⁺ channel block; TCA-like structure",
+     "★ **DOC trigeminal neuralgia**; partial, GTC; bipolar; diabetes insipidus",
+     "Diplopia, ataxia, **hyponatremia**/water intoxication, **SJS** (most feared), aplastic anemia, agranulocytosis, hepatic",
+     "★ **Autoinduction** (CYP3A4) → dose ↑ gradually; active 10,11-epoxide; teratogen 0–2%"
+    ],
+    [
+     "★ Oxcarbazepine",
+     "Same as carbamazepine (keto-analog)",
+     "Partial, GTC",
+     "Fewer hypersensitivity reactions; hyponatremia still",
+     "Weaker inducer; dose ~50% higher than CBZ"
+    ],
+    [
+     "★ Phenobarbital",
+     "GABA-A (barbiturate), AMPA block",
+     "Neonatal seizures, status (cheap)",
+     "Sedation (tolerance), paradoxical hyperactivity in kids, osteomalacia, megaloblastic anemia, rash",
+     "t½ 40–100 h; steady state 2–3 wk; inducer"
+    ],
+    [
+     "★ Valproate",
+     "Na⁺ block + ↑ GABA (+ T-type Ca²⁺)",
+     "**Broad spectrum**: all seizure types, bipolar, migraine",
+     "GI upset (most common), tremor, weight gain, hair loss, hyperammonemia, **hepatotoxicity**, pancreatitis, thrombocytopenia, PCOS",
+     "★ **Most teratogenic**: neural tube defects (20%); nonlinear; **CYP inhibitor**"
+    ],
+    [
+     "Ethosuximide",
+     "T-type Ca²⁺ block (thalamus)",
+     "**Absence seizures only**",
+     "GI distress (most common), hiccups, Parkinson-like sx, SJS, blood dyscrasia",
+     "F 100%, not protein-bound, no CYP effect"
+    ]
+   ],
+   "star": true,
+   "w": 2
+  },
+  {
+   "t": "tbl",
+   "title": "Newer AEDs",
+   "cols": [
+    "Drug",
+    "MOA",
+    "Uses",
+    "Adverse effects",
+    "PK / notes"
+   ],
+   "rows": [
+    [
+     "Levetiracetam",
+     "**SV2A** inhibitor",
+     "Almost all seizures (not absence); 1st line; ★ safest in pregnancy",
+     "Somnolence, dizziness; **behavioral/mood changes** (aggression, depression)",
+     "Linear, renal, **no interactions**; NOT a mood stabilizer"
+    ],
+    [
+     "Lamotrigine",
+     "Na⁺ + Ca²⁺ block + AMPA",
+     "Partial, GTC, absence; bipolar; safe in pregnancy",
+     "Rash/**SJS**, diplopia, dizziness, aplastic anemia",
+     "t½ ↓ (13–15 h) with inducers, ↑ (60 h) with valproate"
+    ],
+    [
+     "Gabapentin / pregabalin",
+     "α2δ Ca²⁺ channel subunit",
+     "Adjunct partial; **neuropathic pain**, anxiety",
+     "Somnolence, dizziness, ataxia",
+     "Not metabolized, renal, no interactions; pregabalin F 90% vs gabapentin (dose-dependent)"
+    ],
+    [
+     "Topiramate",
+     "Na⁺ block, AMPA/kainate block, ↑ GABA",
+     "Lennox-Gastaut, West syndrome, **migraine**",
+     "Cognitive slowing, paresthesia, **weight loss**, kidney stones, angle-closure glaucoma",
+     "Linear, renal"
+    ],
+    [
+     "Zonisamide",
+     "Na⁺ + T-type Ca²⁺ (sulfonamide)",
+     "Partial seizures",
+     "Somnolence, word-finding difficulty, kidney stones, anorexia",
+     "No AED interactions"
+    ],
+    [
+     "★ Lacosamide",
+     "Slow Na⁺ inactivation + **CRMP-2**",
+     "Adjunct partial seizures",
+     "Dizziness, diplopia, **↑ PR interval** (esp. with CBZ, lamotrigine, pregabalin)",
+     "F 100%, t½ 13 h, steady state 2–3 days"
+    ],
+    [
+     "Felbamate / tiagabine / vigabatrin / retigabine",
+     "NMDA block / GAT-1 block / GABA-T block / K⁺ opener",
+     "Refractory epilepsy",
+     "—",
+     "Retigabine: only K⁺ channel opener"
+    ]
+   ],
+   "star": true,
+   "w": 2
+  },
+  {
+   "t": "tbl",
+   "title": "Benzodiazepines for seizures",
+   "cols": [
+    "Drug",
+    "Peak (h)",
+    "t½ (h)",
+    "Notes"
+   ],
+   "rows": [
+    [
+     "★ Diazepam",
+     "1–2",
+     "24–48 (metabolite 60)",
+     "IV first-line for status but short action (redistribution); rectal for children; not for chronic oral use"
+    ],
+    [
+     "Midazolam",
+     "1–3",
+     "1–9",
+     "IM option in PH for status"
+    ],
+    [
+     "Lorazepam",
+     "1–6",
+     "10–20",
+     "IV for status (US)"
+    ],
+    [
+     "Clonazepam",
+     "1–4",
+     "20–60",
+     "Mostly anxiolytic; myoclonic"
+    ]
+   ],
+   "star": true
+  },
+  {
+   "t": "flow",
+   "title": "★ Convulsive status epilepticus",
+   "nodes": [
+    {
+     "x": "0–5 min: ABC, vitals, O₂, ECG, glucose, labs",
+     "c": "gray"
+    },
+    {
+     "x": "5–20 min: **BZD** (IM midazolam, IV lorazepam or IV diazepam)",
+     "c": "green"
+    },
+    {
+     "x": "20–40 min: IV fosphenytoin/phenytoin, valproate or levetiracetam; phenobarbital",
+     "c": "amber"
+    },
+    {
+     "x": "40–60 min: anesthesia (thiopental, midazolam, propofol) + continuous EEG",
+     "c": "red"
+    }
+   ],
+   "note": "Most common cause: low AED levels (non-adherence, dose reduction)."
+  },
+  {
+   "t": "tbl",
+   "title": "★ AEDs in pregnancy",
+   "cols": [
+    "Drug",
+    "Major malformation risk"
+   ],
+   "rows": [
+    [
+     "Valproate",
+     "**20%**: neural tube defects (spina bifida), facial clefts, hypospadias → avoid"
+    ],
+    [
+     "Phenytoin",
+     "11%: cleft palate (fetal hydantoin syndrome)"
+    ],
+    [
+     "Carbamazepine",
+     "8%: posterior cleft palate; levels stable in pregnancy (preferred over oxcarbazepine)"
+    ],
+    [
+     "Phenobarbital",
+     "6.1%: cardiac malformations"
+    ],
+    [
+     "★ Lamotrigine / levetiracetam",
+     "~1% → the “two L's”; **levetiracetam = best**"
+    ]
+   ],
+   "star": true,
+   "w": 2,
+   "note": "Do not stop AEDs; give folate pre- and post-conception; monotherapy; monitor levels (clearance ↑ 10–55% in pregnancy)."
+  },
+  {
+   "t": "tbl",
+   "title": "★ Other uses of AEDs",
+   "cols": [
+    "Condition",
+    "Drugs"
+   ],
+   "rows": [
+    [
+     "Neuropathic pain",
+     "Gabapentin, pregabalin, carbamazepine (trigeminal neuralgia)"
+    ],
+    [
+     "Migraine",
+     "Valproate, topiramate, gabapentin, levetiracetam, phenytoin"
+    ],
+    [
+     "★ Bipolar disorder",
+     "Carbamazepine, valproate, lamotrigine (almost all AEDs **except levetiracetam**)"
+    ],
+    [
+     "Diabetes insipidus",
+     "Carbamazepine"
+    ],
+    [
+     "Anxiety",
+     "Gabapentin, pregabalin"
+    ]
+   ],
+   "star": true
+  },
+  {
+   "t": "flow",
+   "title": "Parkinson's disease: what goes wrong",
+   "nodes": [
+    {
+     "x": "α-synuclein (Lewy bodies), ROS, mitochondrial failure",
+     "c": "gray"
+    },
+    {
+     "x": "Loss of SN pars compacta DA neurons (symptoms after ~50% loss)",
+     "c": "red"
+    },
+    {
+     "alt": [
+      {
+       "x": "↓ Direct pathway (D1)"
+      },
+      {
+       "x": "↑ Indirect pathway (D2 disinhibited)"
+      }
+     ]
+    },
+    {
+     "x": "↓ thalamocortical drive + relative ACh excess",
+     "c": "amber"
+    },
+    {
+     "x": "**Bradykinesia, rigidity, resting tremor, postural instability**",
+     "c": "dark"
+    }
+   ],
+   "note": "Goal: ↑ dopamine and/or ↓ ACh in the striatum. Lewy bodies = pathologic diagnosis."
+  },
+  {
+   "t": "flow",
+   "title": "Dopamine synthesis & drug targets",
+   "nodes": [
+    {
+     "x": "Tyrosine",
+     "c": "gray"
+    },
+    {
+     "x": "**L-DOPA**",
+     "a": "tyrosine hydroxylase"
+    },
+    {
+     "x": "Dopamine (brain)",
+     "a": "DOPA decarboxylase (carbidopa blocks in periphery)"
+    },
+    {
+     "alt": [
+      {
+       "x": "MAO-B (selegiline, rasagiline, safinamide block)",
+       "c": "red"
+      },
+      {
+       "x": "COMT → 3-O-methyldopa (entacapone, tolcapone block)",
+       "c": "red"
+      }
+     ]
+    }
+   ],
+   "note": "Dopamine does not cross the BBB; levodopa does (LAT transporter). With carbidopa ~10% of levodopa reaches the brain (vs 1–3% alone)."
+  },
+  {
+   "t": "tbl",
+   "title": "Antiparkinson drugs",
+   "cols": [
+    "Drug",
+    "MOA",
+    "Uses",
+    "Adverse effects / notes"
+   ],
+   "rows": [
+    [
+     "★ Levodopa + carbidopa",
+     "Dopamine precursor + peripheral **DDC inhibitor** (carbidopa does not cross BBB)",
+     "★ 1st line if **>65 y** or comorbid; best motor benefit",
+     "N/V, orthostatic hypotension, arrhythmia, dyskinesia, hallucinations; **on-off & wearing-off**; ↓ by pyridoxine, protein meals; CI: psychosis, angle-closure glaucoma, melanoma, MAO-A inhibitors"
+    ],
+    [
+     "★ Bromocriptine (pergolide)",
+     "Ergot D2 agonist (pergolide D1+D2)",
+     "Prolactinoma; rarely PD",
+     "Erythromelalgia, pulmonary infiltrates; pergolide withdrawn (valvular disease)"
+    ],
+    [
+     "★ Pramipexole",
+     "Non-ergot agonist, **D3** affinity",
+     "1st line if **<65 y**, no comorbidity",
+     "**Impulse control/compulsive behavior**, sleep attacks, hallucinations"
+    ],
+    [
+     "Ropinirole / rotigotine",
+     "Pure D2 agonist / transdermal patch",
+     "Early PD; smooths levodopa response",
+     "Nausea, postural hypotension, dyskinesia"
+    ],
+    [
+     "Apomorphine",
+     "D2 agonist; 5-HT and α antagonist",
+     "**Rescue for “off” periods**",
+     "Profound hypotension, severe nausea, QT ↑"
+    ],
+    [
+     "★ Amantadine",
+     "↑ DA release/synthesis; **NMDA block**; antiviral (influenza A)",
+     "Adjunct; ↓ levodopa dyskinesia",
+     "**Livedo reticularis**, ankle edema, hallucinations, urinary retention"
+    ],
+    [
+     "★ Selegiline / rasagiline",
+     "**Irreversible MAO-B** inhibitors",
+     "Early PD; adjunct for wearing-off",
+     "Insomnia, dyskinesia; selegiline → amphetamine metabolites; rasagiline more potent (CYP1A2); avoid tyramine, meperidine, tramadol, SSRIs (serotonin syndrome)"
+    ],
+    [
+     "Safinamide",
+     "Reversible MAO-B + Na⁺/Ca²⁺ block, ↓ glutamate",
+     "Adjunct",
+     "t½ 20–30 h"
+    ],
+    [
+     "★ Entacapone / tolcapone",
+     "**COMT inhibitors** → ↓ levodopa → 3-O-methyldopa",
+     "Response fluctuations (with levodopa)",
+     "Orange urine, dyskinesia; **tolcapone hepatotoxic**"
+    ],
+    [
+     "Benztropine, biperiden, trihexyphenidyl",
+     "Muscarinic antagonists",
+     "Tremor + rigidity (not bradykinesia); grade B adjunct",
+     "Dry mouth, blurred vision, urinary retention, confusion"
+    ]
+   ],
+   "star": true,
+   "w": 2
+  },
+  {
+   "t": "tbl",
+   "title": "Levodopa problems",
+   "cols": [
+    "Problem",
+    "Key point"
+   ],
+   "rows": [
+    [
+     "On-off phenomenon",
+     "Fluctuations **unrelated** to dose timing"
+    ],
+    [
+     "Wearing-off",
+     "**Related** to dose timing (effect fades before next dose) → more frequent doses, add COMT/MAO-B inhibitor"
+    ],
+    [
+     "Dyskinesia",
+     "Choreoathetosis of face and distal limbs"
+    ],
+    [
+     "Mnemonic LEVODOPA",
+     "Lethargy, Euphoria, Vomiting, Orthostatic hypotension, Delusions/Dyskinesia, On-off, Priapism/Psychosis, Athetosis"
+    ],
+    [
+     "Interactions",
+     "Pyridoxine ↓ effect; MAO-A inhibitors → hypertensive crisis; protein meals compete (give 30 min before meals)"
+    ]
+   ],
+   "w": 2
+  },
+  {
+   "t": "tbl",
+   "title": "★ Entacapone vs tolcapone",
+   "cols": [
+    "",
+    "Entacapone",
+    "Tolcapone"
+   ],
+   "rows": [
+    [
+     "Site",
+     "Peripheral only",
+     "Peripheral + CNS"
+    ],
+    [
+     "Bioavailability / t½",
+     "35% / 1–2 h",
+     "65% / 2–3 h (more potent)"
+    ],
+    [
+     "Toxicity",
+     "Fewer",
+     "★ **Hepatotoxicity**"
+    ]
+   ],
+   "star": true
+  },
+  {
+   "t": "flow",
+   "title": "Cholinergic hypothesis of Alzheimer disease",
+   "nodes": [
+    {
+     "x": "Amyloid plaques + neurofibrillary tangles",
+     "c": "gray"
+    },
+    {
+     "x": "Degeneration of nucleus basalis of Meynert",
+     "c": "red"
+    },
+    {
+     "x": "↓ ChAT, ↓ ACh, ↓ nicotinic receptors"
+    },
+    {
+     "x": "★ AChE inhibitors ↑ ACh in synapse; memantine blocks excitotoxic NMDA",
+     "c": "green"
+    }
+   ],
+   "note": "Drugs give modest symptomatic benefit; none stops progression. Start at MCI (MMSE 20–25)."
+  },
+  {
+   "t": "tbl",
+   "title": "Anti-dementia drugs",
+   "cols": [
+    "Drug",
+    "MOA",
+    "Uses",
+    "Adverse effects / notes"
+   ],
+   "rows": [
+    [
+     "Donepezil",
+     "AChE inhibitor (piperidine)",
+     "Mild–severe AD; 5 → 10 mg OD",
+     "Cholinergic GI effects; t½ 60–90 h; CYP2D6/3A4"
+    ],
+    [
+     "★ Galantamine",
+     "AChE inhibitor + **allosteric nicotinic modulator**",
+     "Mild–moderate AD",
+     "GI; hepatic metabolism"
+    ],
+    [
+     "★ Rivastigmine",
+     "AChE + **butyrylcholinesterase** inhibitor (carbamate)",
+     "Mild–moderate AD; capsule or **patch** (4.6 → 9.5 mg/24 h)",
+     "Low oral F (40%) → patch smoother, less N/V; **non-hepatic** metabolism"
+    ],
+    [
+     "Tacrine",
+     "First AChE inhibitor",
+     "Historical",
+     "Hepatotoxicity → replaced"
+    ],
+    [
+     "★ Memantine",
+     "Use-dependent **noncompetitive NMDA antagonist**",
+     "Moderate–severe AD; titrate 5 mg/wk to 10 mg BID",
+     "Fewer AEs; renal (80% unchanged); adjust in moderate renal impairment"
+    ],
+    [
+     "Lecanemab / donanemab",
+     "Anti-amyloid mAbs (IV)",
+     "Early AD with amyloid",
+     "Lecanemab 10 mg/kg q2 wk"
+    ],
+    [
+     "Ginkgo biloba",
+     "Antioxidant, ↑ blood flow, anti-PAF",
+     "Cerebral insufficiency (supplement)",
+     "Bleeding with antiplatelets/warfarin; seizures (seed ginkgotoxin)"
+    ]
+   ],
+   "star": true,
+   "w": 2,
+   "note": "AChE inhibitor precautions: CYP inhibitors (ketoconazole, quinidine) ↑ levels; inducers (phenytoin, CBZ, rifampicin) ↓ donepezil and galantamine."
+  },
+  {
+   "t": "tbl",
+   "title": "★ AChE inhibitor comparison",
+   "cols": [
+    "",
+    "Donepezil",
+    "Galantamine",
+    "Rivastigmine"
+   ],
+   "rows": [
+    [
+     "★ Class",
+     "Piperidine",
+     "Alkaloid",
+     "Carbamate"
+    ],
+    [
+     "★ Bioavailability",
+     "100%",
+     "85–100%",
+     "40%"
+    ],
+    [
+     "t½",
+     "60–90 h",
+     "5–7 h",
+     "1–1.7 h"
+    ],
+    [
+     "★ Protein binding",
+     "96%",
+     "18%",
+     "40%"
+    ],
+    [
+     "★ Metabolism",
+     "CYP2D6, 3A4",
+     "Hepatic",
+     "**Non-hepatic**"
+    ]
+   ],
+   "star": true,
+   "w": 2
+  },
+  {
+   "t": "h",
+   "x": "C. Pearls & comparisons"
+  },
+  {
+   "t": "tbl",
+   "title": "Drugs of choice / quick picks",
+   "cols": [
+    "Situation",
+    "Choice"
+   ],
+   "rows": [
+    [
+     "★ Trigeminal neuralgia",
+     "Carbamazepine"
+    ],
+    [
+     "Absence seizures",
+     "Ethosuximide (or valproate)"
+    ],
+    [
+     "Status epilepticus",
+     "IV benzodiazepine first"
+    ],
+    [
+     "Neonatal seizures",
+     "Phenobarbital"
+    ],
+    [
+     "Pregnancy",
+     "Levetiracetam (or lamotrigine); avoid valproate"
+    ],
+    [
+     "PD, <65 y, healthy",
+     "Dopamine agonist, MAO-B or COMT inhibitor"
+    ],
+    [
+     "PD, >65 y or comorbid",
+     "Levodopa + carbidopa"
+    ],
+    [
+     "PD “off” rescue",
+     "Apomorphine"
+    ],
+    [
+     "Moderate–severe AD",
+     "Memantine (± AChE inhibitor)"
+    ]
+   ]
+  },
+  {
+   "t": "tbl",
+   "title": "Distinctive adverse effects",
+   "cols": [
+    "Drug",
+    "Clue"
+   ],
+   "rows": [
+    [
+     "Phenytoin",
+     "Gingival hyperplasia, hirsutism, nystagmus, fetal hydantoin syndrome"
+    ],
+    [
+     "Carbamazepine / oxcarbazepine",
+     "Hyponatremia, SJS, agranulocytosis"
+    ],
+    [
+     "Valproate",
+     "Hepatotoxicity, pancreatitis, neural tube defects, weight gain, hair loss"
+    ],
+    [
+     "Topiramate / zonisamide",
+     "Kidney stones, weight loss, glaucoma / word-finding difficulty"
+    ],
+    [
+     "Lamotrigine",
+     "SJS rash"
+    ],
+    [
+     "Levetiracetam",
+     "Mood/behavior changes"
+    ],
+    [
+     "Lacosamide",
+     "↑ PR interval"
+    ],
+    [
+     "Amantadine",
+     "Livedo reticularis"
+    ],
+    [
+     "Pramipexole",
+     "Compulsive behavior"
+    ],
+    [
+     "Tolcapone",
+     "Hepatotoxicity; COMT inhibitors → orange urine"
+    ]
+   ]
+  }
+ ]
+}

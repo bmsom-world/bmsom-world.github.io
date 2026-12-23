@@ -1,0 +1,672 @@
+{
+ "slug": "arr",
+ "title": "Anti-Arrhythmic Drugs",
+ "by": "Dr. Santos",
+ "blocks": [
+  {
+   "t": "h",
+   "x": "A. Core concepts"
+  },
+  {
+   "t": "tbl",
+   "title": "Cardiac action potential and drug targets",
+   "cols": [
+    "Phase",
+    "Event",
+    "Drug link"
+   ],
+   "rows": [
+    [
+     "0",
+     "Rapid Na⁺ influx; slope = **conduction velocity**",
+     "Class I (Na⁺ block) → less steep slope → slower conduction"
+    ],
+    [
+     "1",
+     "Early K⁺ efflux",
+     ""
+    ],
+    [
+     "2",
+     "Plateau: slow Ca²⁺ influx",
+     "Class IV (SA/AV nodes depend on Ca²⁺)"
+    ],
+    [
+     "3",
+     "Repolarization: K⁺ efflux → **refractory period**",
+     "★ Class III (K⁺ block) → wider AP → **longer refractory period**"
+    ],
+    [
+     "4",
+     "Diastolic depolarization (automaticity)",
+     "β-blockers, CCBs; correct metabolic causes"
+    ]
+   ],
+   "note": "Na⁺ channel: resting = M gate closed, H open; activated = both open; inactivated = M open, H closed. Class I drugs bind the gates and limit Na⁺ entry."
+  },
+  {
+   "t": "tbl",
+   "title": "Mechanisms of arrhythmia",
+   "w": 2,
+   "cols": [
+    "Mechanism",
+    "Key features",
+    "How to treat"
+   ],
+   "rows": [
+    [
+     "Enhanced automaticity",
+     "< 10% of tachyarrhythmias; warm-up / warm-down\n• Causes: ↓ K⁺, ↓ Na⁺, ↓ Mg²⁺, acid–base, hypoxemia, high sympathetic tone, stretch, ischemia",
+     "Correct the metabolic cause (temporary); antiarrhythmics mostly ineffective (CCBs, β-blockers may help)"
+    ],
+    [
+     "Early afterdepolarization (EAD)",
+     "Phase 2–3; long QT → torsades de pointes\n• ★ Long-QT drugs = **K⁺ blockers** (prolong refractory period → EAD)",
+     "Stop the K⁺ blocker; magnesium"
+    ],
+    [
+     "Delayed afterdepolarization (DAD)",
+     "Phase 4; **Ca²⁺ overload**: digoxin toxicity (most common), catecholamines, ischemia\n• Worse with ↓ K⁺ or ↑ Ca²⁺",
+     "Stop digoxin"
+    ],
+    [
+     "Reentry",
+     "Most clinically significant tachyarrhythmias; most VTs\n• Permanent substrate: fibrosis (MI, HCM)",
+     "Abolish the tachycardia zone: Na⁺ block (slow conduction) or K⁺ block (↑ refractory period)"
+    ]
+   ]
+  },
+  {
+   "t": "flow",
+   "title": "Reentry: the four requirements",
+   "nodes": [
+    {
+     "x": "Initiating event (premature beat)",
+     "c": "amber"
+    },
+    {
+     "x": "Two parallel pathways joined proximally and distally"
+    },
+    {
+     "alt": [
+      {
+       "x": "Pathway 1: unidirectional block / long refractory period",
+       "c": "red"
+      },
+      {
+       "x": "Pathway 2: slowed conduction",
+       "c": "amber"
+      }
+     ]
+    },
+    {
+     "x": "Impulse re-enters after refractory period ends"
+    },
+    {
+     "x": "Reentrant tachycardia",
+     "c": "dark"
+    }
+   ],
+   "note": "Tachycardia zone = end of the shorter refractory period to end of the longer one. Drugs narrow or abolish it."
+  },
+  {
+   "t": "tbl",
+   "title": "Reentry by site",
+   "cols": [
+    "Site",
+    "Arrhythmia",
+    "Features"
+   ],
+   "rows": [
+    [
+     "Atria",
+     "Atrial fibrillation",
+     "Irregularly irregular, no P waves, coarse baseline"
+    ],
+    [
+     "Atria",
+     "Atrial flutter",
+     "Regular; atria beat faster than ventricles (e.g., 4:1)"
+    ],
+    [
+     "AV node",
+     "AVNRT",
+     "Most common SVT; sudden onset and offset"
+    ],
+    [
+     "AV node + bypass tract",
+     "Circus movement tachycardia",
+     "Down AV node → narrow QRS\n• Down bypass tract → wide QRS"
+    ],
+    [
+     "Ventricles",
+     "Ventricular tachycardia",
+     "Scar from MI / HCM"
+    ]
+   ]
+  },
+  {
+   "t": "h",
+   "x": "B. Drug summary"
+  },
+  {
+   "t": "tbl",
+   "title": "Vaughan-Williams classification",
+   "star": true,
+   "w": 2,
+   "cols": [
+    "Class",
+    "Action",
+    "Effect",
+    "Drugs"
+   ],
+   "rows": [
+    [
+     "IA",
+     "Na⁺ + K⁺ block (50:50); intermediate kinetics",
+     "Moderately slows conduction; prolongs APD",
+     "Disopyramide, quinidine, procainamide"
+    ],
+    [
+     "IB",
+     "Na⁺ block only; rapid kinetics",
+     "Minimal slowing; **shortens** APD",
+     "Lidocaine, mexiletine, tocainide, phenytoin"
+    ],
+    [
+     "IC",
+     "Na⁺ (strong) + minimal K⁺; slow kinetics",
+     "**Marked** slowing; minimally prolongs APD",
+     "Moricizine, flecainide, propafenone, encainide"
+    ],
+    [
+     "II",
+     "β-adrenoceptor block",
+     "Blunts sympathetic effects; acts on SA/AV nodes",
+     "β-blockers (e.g., esmolol)"
+    ],
+    [
+     "III",
+     "K⁺ block",
+     "↑ Refractory period; prolongs QT",
+     "★ Amiodarone, bretylium, ★ sotalol, ibutilide (dronedarone, vernakalant)"
+    ],
+    [
+     "IV",
+     "Ca²⁺ channel block",
+     "Acts on SA and AV nodes",
+     "Verapamil, diltiazem"
+    ]
+   ],
+   "note": "Mnemonic: Double Quarter Pounder (IA) · Lettuce, Mayo, Tomato, Po (IB) · More Fries Please (IC). Na⁺ block sets conduction velocity; K⁺ block sets refractory period."
+  },
+  {
+   "t": "tbl",
+   "title": "Binding kinetics by class",
+   "w": 2,
+   "cols": [
+    "Class",
+    "Kinetics",
+    "Conduction slowing",
+    "AP duration",
+    "K⁺ block"
+   ],
+   "rows": [
+    [
+     "IA",
+     "Intermediate (~5 s)",
+     "Moderate",
+     "Moderately prolonged",
+     "Intermediate"
+    ],
+    [
+     "IB",
+     "Rapid (~0.3 s)",
+     "Minimal",
+     "Shortened",
+     "None"
+    ],
+    [
+     "IC",
+     "Slow (~30 s)",
+     "Marked",
+     "Minimally prolonged",
+     "Minimal"
+    ],
+    [
+     "III",
+     "—",
+     "None (no Na⁺ block)",
+     "Prolonged",
+     "Marked"
+    ]
+   ],
+   "note": "Kinetics order: B > A > C (BAC). K⁺-blocking continuum: B < C < A < T (BCAT). Class IB = \"Be fast\"."
+  },
+  {
+   "t": "tbl",
+   "title": "Proarrhythmia relative risk",
+   "cols": [
+    "Drugs",
+    "Reentry risk (Na⁺ block)",
+    "Torsades risk (K⁺ block)"
+   ],
+   "rows": [
+    [
+     "IA: quinidine, procainamide, disopyramide",
+     "++",
+     "++"
+    ],
+    [
+     "IB: lidocaine, mexiletine, phenytoin",
+     "+",
+     "0"
+    ],
+    [
+     "IC: flecainide, propafenone, moricizine",
+     "+++",
+     "0 (moricizine +)"
+    ],
+    [
+     "III: amiodarone, bretylium",
+     "+",
+     "+"
+    ],
+    [
+     "III: sotalol",
+     "+",
+     "+++"
+    ],
+    [
+     "III: ibutilide",
+     "++",
+     "+++"
+    ]
+   ],
+   "note": "Reentry = arrhythmia of Na⁺ blockers; torsades = arrhythmia of K⁺ blockers. Faster kinetics → less reentry. Risk also ↑ with structural heart disease (low EF), Class IC, older age, female sex."
+  },
+  {
+   "t": "tbl",
+   "title": "Use dependence",
+   "cols": [
+    "Type",
+    "Class",
+    "Meaning"
+   ],
+   "rows": [
+    [
+     "Direct use dependence",
+     "Class I (e.g., lidocaine)",
+     "Binds open channels; block ↑ as heart rate ↑ → good for paroxysmal tachyarrhythmias"
+    ],
+    [
+     "Reverse use dependence",
+     "Class III (e.g., sotalol)",
+     "Binds resting channels; effect amplified in bradycardia → ★ torsades risk highest at slow heart rates"
+    ]
+   ]
+  },
+  {
+   "t": "tbl",
+   "title": "Class IA drugs",
+   "w": 2,
+   "cols": [
+    "Drug",
+    "PK",
+    "Uses",
+    "Adverse effects / interactions"
+   ],
+   "rows": [
+    [
+     "Quinidine",
+     "F 60–80%; protein binding 80–90%; liver; t½ 5–8 h; level 2–5 µg/mL",
+     "Atrial and ventricular tachyarrhythmias, accessory pathways, AVNRT fast pathway, PVCs/NSVT\n• Now rarely used (proarrhythmia)",
+     "Diarrhea; ★ **cinchonism** (tinnitus, blurred vision, hearing disturbance)\n• Hypotension (α-block), vagolytic\n• Early proarrhythmia (3–5 days)\n• ↑ Digoxin levels → halve digoxin dose\n• Inhibits CYP450 (↑ propranolol, metoprolol, propafenone)"
+    ],
+    [
+     "Procainamide",
+     "F 70–80%; liver 50–65%, kidneys 40%; t½ 3–6 h (NAPA 9–12 h); level 4–12 µg/mL",
+     "Atrial and ventricular arrhythmias",
+     "★ Not the drug of choice for ventricular arrhythmias after acute MI (amiodarone or lidocaine preferred)"
+    ],
+    [
+     "Disopyramide",
+     "F 80–90%; 60% renal; t½ 2–5 h",
+     "Atrial and ventricular arrhythmias",
+     "Strong negative inotrope"
+    ]
+   ],
+   "note": "IA proarrhythmia is dose-independent: follow the QT interval and keep it < 500 ms."
+  },
+  {
+   "t": "tbl",
+   "title": "Class IB drugs",
+   "star": true,
+   "cols": [
+    "Drug",
+    "Key points"
+   ],
+   "rows": [
+    [
+     "Lidocaine",
+     "★ **Use-dependent** block of open and inactivated Na⁺ channels; works best in rapidly firing, depolarized (ischemic) tissue\n• Ventricular tachyarrhythmias; little atrial effect\n• ★ Shortens APD; little effect on normal conduction\n• Suppresses EADs and DADs\n• ★ CNS toxicity: slurred speech, dizziness, perioral numbness, paresthesias, seizures, respiratory arrest\n• Rarely proarrhythmic; propranolol, metoprolol, cimetidine ↓ its metabolism (↓ hepatic flow)"
+    ],
+    [
+     "Mexiletine",
+     "Oral IB; PVCs ++, VT +; suppresses DADs"
+    ],
+    [
+     "Phenytoin",
+     "Suppresses DADs; PVCs +, VT +"
+    ],
+    [
+     "Tocainide",
+     "Class IB agent"
+    ]
+   ]
+  },
+  {
+   "t": "tbl",
+   "title": "Class IC: flecainide",
+   "cols": [
+    "Aspect",
+    "Details"
+   ],
+   "rows": [
+    [
+     "Effect",
+     "Marked conduction slowing (slow kinetics); strong negative inotrope"
+    ],
+    [
+     "Uses",
+     "Terminate and prevent AF / flutter\n• Bypass-tract tachycardias\n• Suppresses PVCs and NSVT"
+    ],
+    [
+     "Contraindications",
+     "Structural heart disease, low EF, CHF, post-MI (↑ mortality in post-infarct study)"
+    ],
+    [
+     "Adverse effects",
+     "CNS: blurred vision, headache, ataxia\n• CHF; proarrhythmia (esp. sustained VT)\n• Use dependence → worse with exercise → stress test before discharge"
+    ]
+   ]
+  },
+  {
+   "t": "tbl",
+   "title": "Class III drugs",
+   "star": true,
+   "w": 2,
+   "cols": [
+    "Drug",
+    "Key points",
+    "Adverse effects"
+   ],
+   "rows": [
+    [
+     "Amiodarone",
+     "Broad spectrum: atria, ventricles, AV node (minimal)\n• Keeps sinus rhythm in AF; AVRT/AVNRT; very effective in VT/VF\n• F 35–65%; CYP3A4 → desethylamiodarone (active)\n• t½: 3–10 days, then weeks; effects last 1–3 months\n• Stored in heart, lung, liver, skin, tears\n• Some Na⁺ block → lower TdP risk",
+     "★ Lung: acute ARDS (pneumonitis), chronic interstitial fibrosis\n• Thyroid: ↓ T4→T3; hypo- or hyperthyroidism\n• Eyes: corneal microdeposits (almost all)\n• Skin: photosensitivity, **blue-gray** discoloration\n• GI, ↑ LFTs; ataxia, tremor, neuropathy\n• ↑ Digoxin, quinidine, procainamide, phenytoin, flecainide; potentiates β-blockers, non-DHP CCBs, warfarin"
+    ],
+    [
+     "Sotalol",
+     "Nonselective β-blocker + K⁺ blocker",
+     "Bradycardia, negative inotropy, asthma\n• ★ Torsades: long QT, reverse use dependence (worst at slow HR), worse with ↓ K⁺"
+    ],
+    [
+     "Dronedarone",
+     "Amiodarone analog **without iodine**\n• Blocks IKr, IKs, ICa, INa, adrenoceptors\n• t½ 24 h; food ↑ absorption 2–3×; 400 mg BID\n• **AF only**; first AAD to ↓ mortality/hospitalization in AF",
+     "No thyroid or lung toxicity; **liver toxicity**\n• ↑ Serum creatinine 10–20% (GFR unchanged)\n• CYP3A4 substrate + inhibitor → avoid azoles, protease inhibitors"
+    ],
+    [
+     "Vernakalant",
+     "Multichannel: IKur, IACh, Ito + rate-dependent Na⁺ block\n• ↑ Atrial refractory period, slows AV node\n• Atrial arrhythmias only (paroxysmal/persistent AF); CYP2D6; t½ 2 h",
+     "**Dysgeusia** (bitter/bland taste), sneezing, paresthesia, cough, hypotension"
+    ],
+    [
+     "Ibutilide, bretylium",
+     "K⁺ blockers",
+     "Torsades (ibutilide high risk)"
+    ]
+   ],
+   "note": "★ Amiodarone-induced thyrotoxicosis: Type 1 = excess synthesis from iodine load (thionamides); Type 2 = destructive thyroiditis (glucocorticoids)."
+  },
+  {
+   "t": "tbl",
+   "title": "Class II and IV drugs",
+   "w": 2,
+   "cols": [
+    "Drug",
+    "MOA",
+    "Uses",
+    "Adverse effects / cautions"
+   ],
+   "rows": [
+    [
+     "β-blockers",
+     "β-blockade + direct membrane effects",
+     "DOC to prevent arrhythmia **post-MI**\n• Suppress ventricular ectopy (weaker than Na⁺ blockers)",
+     "★ With verapamil → bradycardia, AV block"
+    ],
+    [
+     "Esmolol",
+     "★ Ultra-short-acting β1 blocker (t½ ~9 min; RBC esterases)",
+     "Intraoperative and perioperative arrhythmias",
+     ""
+    ],
+    [
+     "Verapamil",
+     "Blocks activated and inactivated L-type Ca²⁺ channels\n• ★ Strongest in frequently firing, less polarized, Ca²⁺-dependent tissue\n• ↑ SA and AV nodal refractory period; suppresses EADs/DADs",
+     "Rate control in AF/flutter\n• Terminates AVNRT\n• t½ 7 h; F 20% (high oral dose 120–640 mg/day); IV 5 mg over 2–5 min",
+     "**Never IV in VT** (hypotension, VF)\n• Negative inotropy; AV block; sinus arrest → CI in **sick sinus syndrome**\n• **Constipation**, lassitude, nervousness, edema"
+    ],
+    [
+     "Diltiazem",
+     "Non-DHP CCB like verapamil",
+     "Rate control",
+     "Negative inotropy"
+    ]
+   ]
+  },
+  {
+   "t": "tbl",
+   "title": "Miscellaneous antiarrhythmics",
+   "w": 2,
+   "cols": [
+    "Drug",
+    "MOA",
+    "Use",
+    "Toxicity / notes"
+   ],
+   "rows": [
+    [
+     "Adenosine",
+     "Activates inward-rectifier K⁺ current, inhibits Ca²⁺ current → hyperpolarization; ↑ AV nodal refractory period",
+     "**DOC for PSVT**: converts to sinus (90–95%)",
+     "t½ < 10 s → push fast, watch monitor\n• Transient high-grade AV block/asystole, flushing (>10%), AF, headache, hypotension\n• ↓ Effect: theophylline, caffeine; ↑ effect: dipyridamole"
+    ],
+    [
+     "Magnesium",
+     "Unknown (Na⁺/K⁺-ATPase, Na⁺, K⁺, Ca²⁺ channels)",
+     "**DOC for torsades** even if Mg is normal\n• Digitalis arrhythmias with low Mg",
+     "1 g MgSO4 IV over 20 min; repeat once"
+    ],
+    [
+     "Potassium",
+     "Stabilizes membrane, suppresses ectopic pacemakers",
+     "Correct hypokalemia",
+     "**Hypo**K = **pro**arrhythmic (↑ EAD, DAD, ectopy)\n• **Hyper**K = **anti**arrhythmic; severe → SA node suppression"
+    ]
+   ]
+  },
+  {
+   "t": "h",
+   "x": "C. Clinical pearls"
+  },
+  {
+   "t": "tbl",
+   "title": "Where the classes act",
+   "cols": [
+    "Classes",
+    "Site",
+    "Result"
+   ],
+   "rows": [
+    [
+     "IC, IA, III (\"CAT\")",
+     "Atria and ventricles",
+     "Terminate reentry → **medical cardioversion** to sinus rhythm"
+    ],
+    [
+     "II, IV, digoxin",
+     "AV node",
+     "↑ AV nodal refractory period → **rate control** (cardioversion only if the reentry is in the AV node, e.g., AVNRT)"
+    ]
+   ]
+  },
+  {
+   "t": "flow",
+   "title": "Atrial fibrillation: two endpoints",
+   "nodes": [
+    {
+     "x": "Atrial fibrillation",
+     "c": "gray"
+    },
+    {
+     "alt": [
+      {
+       "x": "< 48–72 h: check for thrombus → cardioversion (CAT, amiodarone)",
+       "c": "green"
+      },
+      {
+       "x": "> 72 h: thrombus risk → rate control first",
+       "c": "amber"
+      }
+     ]
+    },
+    {
+     "x": "Rate control: digoxin, β-blockers, non-DHP CCBs"
+    },
+    {
+     "x": "Drugs fail or toxic → catheter ablation",
+     "c": "dark"
+    }
+   ],
+   "note": "Unstable (↓ BP) with organized QRS → synchronized electrical cardioversion (sedate if conscious)."
+  },
+  {
+   "t": "tbl",
+   "title": "Electrical therapy",
+   "cols": [
+    "Procedure",
+    "When",
+    "Notes"
+   ],
+   "rows": [
+    [
+     "Defibrillation",
+     "VF, pulseless VT",
+     "Asynchronous; high current stuns the heart so the SA node takes over; biphasic or monophasic"
+    ],
+    [
+     "Synchronized cardioversion",
+     "Tachyarrhythmia with QRS but **hemodynamically unstable** (e.g., AF-RVR, BP 70)",
+     "Shock synced to the QRS peak (50–100 J); sedate conscious patients"
+    ],
+    [
+     "Medical cardioversion",
+     "Hemodynamically stable patients",
+     "Class IC, IA, III drugs"
+    ],
+    [
+     "Catheter ablation",
+     "Drugs fail, drug side effects, high risk of complications",
+     "Heat or cold destroys the reentry circuit; offered anytime the patient fits"
+    ]
+   ]
+  },
+  {
+   "t": "tbl",
+   "title": "Drug of choice and quick recall",
+   "cols": [
+    "Situation",
+    "Answer"
+   ],
+   "rows": [
+    [
+     "Torsades de pointes",
+     "Magnesium"
+    ],
+    [
+     "PSVT conversion",
+     "Adenosine"
+    ],
+    [
+     "Prevent arrhythmia after MI",
+     "β-blocker"
+    ],
+    [
+     "Ventricular arrhythmia after acute MI",
+     "★ Amiodarone or lidocaine (not procainamide)"
+    ],
+    [
+     "Intraoperative arrhythmia",
+     "★ Esmolol"
+    ],
+    [
+     "AF with WPW (pre-excitation)",
+     "★ Avoid digoxin: AV block sends impulses down the bypass tract → very fast rates"
+    ],
+    [
+     "Long QT on amiodarone: mechanism",
+     "EAD (phase 2–3)"
+    ],
+    [
+     "Most common DAD arrhythmia",
+     "Digoxin toxicity"
+    ],
+    [
+     "Corneal deposits, pneumonitis, blue-gray skin",
+     "Amiodarone"
+    ],
+    [
+     "Bitter or bland taste",
+     "Vernakalant"
+    ],
+    [
+     "Tinnitus, blurred vision",
+     "Quinidine (cinchonism)"
+    ],
+    [
+     "First AAD to ↓ mortality in AF",
+     "Dronedarone"
+    ]
+   ]
+  },
+  {
+   "t": "tbl",
+   "title": "Before and during therapy",
+   "cols": [
+    "Step",
+    "Details"
+   ],
+   "rows": [
+    [
+     "Remove precipitants",
+     "↓ K⁺, ↓ Mg²⁺, hypoxemia, acidosis, Ca²⁺ overload, ischemia, stress, hyperthyroidism, drugs"
+    ],
+    [
+     "Firm diagnosis",
+     "12-lead ECG, 24-h Holter"
+    ],
+    [
+     "Baseline",
+     "ECG/Holter to judge response"
+    ],
+    [
+     "Principles",
+     "Define benefit and endpoint; minimize risks; consider alternatives (observe benign PVCs in healthy hearts)"
+    ]
+   ]
+  }
+ ]
+}

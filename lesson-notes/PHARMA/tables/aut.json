@@ -1,0 +1,1038 @@
+{
+ "slug": "aut",
+ "title": "Autacoids",
+ "by": "Dr. Gutierrez-Gappy",
+ "blocks": [
+  {
+   "t": "h",
+   "x": "A. Core concepts"
+  },
+  {
+   "t": "tbl",
+   "title": "Autacoids vs hormones",
+   "cols": [
+    "",
+    "Autacoids",
+    "Hormones"
+   ],
+   "rows": [
+    [
+     "Meaning",
+     "“Self-remedy”: local repair agents",
+     "Systemic signals (“to set in motion”)"
+    ],
+    [
+     "Made by",
+     "Diverse, non-specialized cells",
+     "Specialized endocrine glands"
+    ],
+    [
+     "Action",
+     "Paracrine / autocrine, near site of synthesis",
+     "Endocrine, distant targets"
+    ],
+    [
+     "Half-life",
+     "Very short; inactivated locally",
+     "Longer; carried in blood"
+    ],
+    [
+     "Roles",
+     "Inflammation, allergy, pain, smooth muscle tone, permeability",
+     "Growth, metabolism, reproduction, stress"
+    ],
+    [
+     "Classes",
+     "Amines (histamine, 5-HT), eicosanoids, peptides (bradykinin, angiotensin)",
+     "Steroids, peptides, amino acid derivatives"
+    ]
+   ],
+   "w": 2
+  },
+  {
+   "t": "flow",
+   "title": "Histamine: synthesis, release, breakdown",
+   "nodes": [
+    {
+     "x": "Histidine"
+    },
+    {
+     "x": "**Histamine**\nstored in mast cells, basophils, ECL cells, brain",
+     "a": "histidine decarboxylase\n+ vitamin B6",
+     "c": "dark"
+    },
+    {
+     "x": "Allergen + IgE → cross-linking\n→ degranulation (Ca²⁺, energy)",
+     "c": "red"
+    },
+    {
+     "alt": [
+      {
+       "x": "HNMT (+ MAO-B) → N-methylimidazole acetic acid\n(brain, bronchi)"
+      },
+      {
+       "x": "DAO → imidazole acetic acid\n(gut, plasma)"
+      }
+     ]
+    }
+   ],
+   "note": "H2-mediated negative feedback on its own release (skin mast cells, basophils; not lung). Type I hypersensitivity needs prior sensitization."
+  },
+  {
+   "t": "tbl",
+   "title": "Histamine receptors",
+   "cols": [
+    "Receptor",
+    "G protein",
+    "Location",
+    "Key effects"
+   ],
+   "rows": [
+    [
+     "H1",
+     "Gq → IP3/DAG, ↑Ca²⁺",
+     "Airway, vessels, nerves, endothelium",
+     "Bronchoconstriction, ↑ permeability (wheal), itch, pain, NO vasodilation, flushing"
+    ],
+    [
+     "H2",
+     "Gs → ↑cAMP",
+     "Parietal cells, heart, vessels",
+     "↑ **gastric acid**, ↑ HR and contractility, vasodilation, ↓ BP"
+    ],
+    [
+     "H3",
+     "Gi → ↓cAMP",
+     "CNS (presynaptic)",
+     "↓ transmitter release, satiety, alertness"
+    ],
+    [
+     "H4",
+     "Gi → ↓cAMP",
+     "Bone marrow, leukocytes",
+     "Chemotaxis, inflammation, chronic itch"
+    ]
+   ],
+   "w": 2,
+   "note": "Triple response to intradermal histamine: red spot (vasodilation) → flare (axon reflex) → wheal (edema)."
+  },
+  {
+   "t": "h",
+   "x": "B. Drug summary: histamine"
+  },
+  {
+   "t": "tbl",
+   "title": "★ Histamine antagonists: 3 strategies",
+   "cols": [
+    "Strategy",
+    "Drugs",
+    "How"
+   ],
+   "rows": [
+    [
+     "★ Physiologic antagonist",
+     "★ **Epinephrine**",
+     "Acts on **different** receptors with opposite effects"
+    ],
+    [
+     "★ Release inhibitor (mast-cell stabilizer)",
+     "★ Cromolyn, nedocromil, olopatadine, ketotifen",
+     "Block Cl⁻ channels → ↓ Ca²⁺ influx → no degranulation; **prophylactic only**"
+    ],
+    [
+     "Receptor antagonist / inverse agonist",
+     "H1 and H2 blockers",
+     "Bind inactive receptor → ↓ constitutive activity"
+    ]
+   ],
+   "w": 2,
+   "star": true
+  },
+  {
+   "t": "tbl",
+   "title": "★ Epinephrine in anaphylaxis",
+   "cols": [
+    "Item",
+    "Key point"
+   ],
+   "rows": [
+    [
+     "Role",
+     "**DOC** for immediate treatment (not antihistamines or steroids)"
+    ],
+    [
+     "★ MOA",
+     "Full agonist α1, α2, β1, β2: α1 vasoconstriction ↑ BP, ↓ airway edema; β2 bronchodilation, ↓ mast-cell degranulation; β1 ↑ cardiac output"
+    ],
+    [
+     "★ Dose",
+     "1:1000; children <30 kg 0.15–0.30 mL, adults 0.3–0.5 mL"
+    ],
+    [
+     "Route",
+     "**IM, lateral thigh** (faster onset); IV only after 2–3 failed IM doses (arrhythmia risk)"
+    ]
+   ],
+   "w": 2,
+   "star": true
+  },
+  {
+   "t": "tbl",
+   "title": "★ H1 antagonists by class",
+   "cols": [
+    "Class",
+    "1st generation",
+    "2nd generation"
+   ],
+   "rows": [
+    [
+     "Alkylamines",
+     "Chlorpheniramine, brompheniramine",
+     "—"
+    ],
+    [
+     "Piperazines",
+     "Hydroxyzine, meclizine, buclizine",
+     "Cetirizine, levocetirizine"
+    ],
+    [
+     "Piperidines",
+     "Azatidine, ketotifen",
+     "Loratadine, desloratadine, fexofenadine, terfenadine (withdrawn), ★ bilastine, rupatadine, ebastine"
+    ],
+    [
+     "Ethanolamines",
+     "Diphenhydramine, dimenhydrinate, clemastine, carbinoxamine",
+     "—"
+    ],
+    [
+     "Ethylenediamines",
+     "Antazoline, tripelennamine",
+     "—"
+    ],
+    [
+     "Phenothiazines",
+     "Promethazine",
+     "—"
+    ],
+    [
+     "Topical (2nd gen)",
+     "—",
+     "Azelastine, olopatadine, levocabastine, epinastine"
+    ]
+   ],
+   "w": 2,
+   "star": true
+  },
+  {
+   "t": "tbl",
+   "title": "★ 1st vs 2nd generation H1 blockers",
+   "cols": [
+    "",
+    "1st generation",
+    "2nd generation"
+   ],
+   "rows": [
+    [
+     "★ BBB / CNS H1 occupancy",
+     "Crosses readily; >70%",
+     "Poor; <20%"
+    ],
+    [
+     "★ Sedation",
+     "Marked",
+     "Minimal; some anti-inflammatory effect"
+    ],
+    [
+     "★ P-glycoprotein efflux",
+     "No",
+     "Yes (pumped out of CNS)"
+    ],
+    [
+     "★ Distribution",
+     "Lipophilic, wide Vd",
+     "Variable Vd; >90% protein bound (cetirizine, desloratadine)"
+    ],
+    [
+     "★ Excretion",
+     "Hepatic metabolites",
+     "Cetirizine, levocetirizine, fexofenadine largely unchanged in urine"
+    ],
+    [
+     "Off-target",
+     "Muscarinic, α1, 5-HT, Na⁺ channels",
+     "Highly H1-selective"
+    ],
+    [
+     "★ Duration",
+     "Short (3–4×/day)",
+     "12–24 h, once daily"
+    ],
+    [
+     "★ Abuse",
+     "Diphenhydramine: euphoria, hallucinations",
+     "None reported"
+    ]
+   ],
+   "w": 2,
+   "star": true,
+   "note": "★ Less sedating because: ionized at body pH, less lipid soluble, larger molecule, low cerebral H1 affinity, P-gp substrate."
+  },
+  {
+   "t": "tbl",
+   "title": "Antihistamine kinetics: who is fastest or longest",
+   "cols": [
+    "Feature",
+    "Drug"
+   ],
+   "rows": [
+    [
+     "Fastest onset (45 min)",
+     "Cetirizine, levocetirizine"
+    ],
+    [
+     "Slower onset (2nd gen)",
+     "Bilastine, loratadine, rupatadine"
+    ],
+    [
+     "Longest t½",
+     "Chlorpheniramine (1st), bilastine (2nd)"
+    ],
+    [
+     "Longest Tmax",
+     "Chlorpheniramine"
+    ],
+    [
+     "Shortest duration",
+     "Diphenhydramine (~12 h, IV form; onset ~2 h → epinephrine first in anaphylaxis)"
+    ]
+   ]
+  },
+  {
+   "t": "tbl",
+   "title": "★ Uses of 1st-generation H1 blockers",
+   "cols": [
+    "Use",
+    "Drugs",
+    "Basis"
+   ],
+   "rows": [
+    [
+     "Sedation / sleep aid",
+     "Hydroxyzine, diphenhydramine, chlorpheniramine",
+     "Central H1 block (not addictive)"
+    ],
+    [
+     "★ Motion sickness, vertigo",
+     "★ **Meclizine**, dimenhydrinate, diphenhydramine, promethazine",
+     "★ Central **muscarinic** (M1) + H1 block; take 1 h before travel"
+    ],
+    [
+     "Common cold adjunct",
+     "1st-gen agents",
+     "M1 block dries nasal secretions"
+    ],
+    [
+     "Drug-induced EPS",
+     "**Diphenhydramine**, promethazine",
+     "Central antimuscarinic"
+    ],
+    [
+     "★ Appetite stimulant",
+     "★ **Cyproheptadine**, buclizine",
+     "5-HT2 block in hypothalamus"
+    ],
+    [
+     "Local anesthetic",
+     "Diphenhydramine, promethazine",
+     "Na⁺ channel block"
+    ],
+    [
+     "Allergic rhinitis, conjunctivitis, urticaria",
+     "All H1 blockers",
+     "1st line in allergy (2nd line to nasal steroids in rhinitis); not effective in asthma"
+    ]
+   ],
+   "w": 2,
+   "star": true
+  },
+  {
+   "t": "tbl",
+   "title": "★ Adverse effects of H1 blockers",
+   "cols": [
+    "Mechanism",
+    "Effects"
+   ],
+   "rows": [
+    [
+     "CNS",
+     "Sedation, poor coordination; children: paradoxical excitation, seizures"
+    ],
+    [
+     "★ Antimuscarinic",
+     "Dry mouth, urinary retention, constipation, blurred vision, tachycardia, worsens narrow-angle glaucoma"
+    ],
+    [
+     "Anti-α1",
+     "Orthostatic hypotension, reflex tachycardia (promethazine)"
+    ],
+    [
+     "Anti-5-HT",
+     "↑ appetite, weight gain (cyproheptadine)"
+    ],
+    [
+     "Cardiac",
+     "QT prolongation: terfenadine, astemizole (withdrawn); cyproheptadine, diphenhydramine, hydroxyzine, promethazine in overdose"
+    ],
+    [
+     "Topical",
+     "Contact dermatitis (no antihistamine creams)"
+    ]
+   ],
+   "w": 2,
+   "star": true,
+   "note": "2nd generation: up to 30-fold overdose without severe effects; cetirizine up to 4×/day for severe urticaria."
+  },
+  {
+   "t": "tbl",
+   "title": "★ H2 antagonists (inverse agonists)",
+   "cols": [
+    "Drug",
+    "Potency",
+    "Key notes"
+   ],
+   "rows": [
+    [
+     "★ Famotidine",
+     "20–50×",
+     "Standard of care; no CYP inhibition; 10–12 h"
+    ],
+    [
+     "Nizatidine",
+     "4–10×",
+     "Highest oral F (90%); 10–12 h"
+    ],
+    [
+     "Cimetidine",
+     "1×",
+     "**Potent CYP inhibitor** (↑ warfarin, theophylline); **anti-androgenic**; 4–8 h"
+    ],
+    [
+     "Ranitidine",
+     "—",
+     "H2 antagonist for PUD/GERD"
+    ]
+   ],
+   "star": true,
+   "note": "Uses: PUD, GERD, IV stress-ulcer prophylaxis, Zollinger-Ellison adjunct (PPIs heal faster). H3: pitolisant (inverse agonist, narcolepsy); H4: none approved."
+  },
+  {
+   "t": "h",
+   "x": "C. Drug summary: serotonin and ergots"
+  },
+  {
+   "t": "tbl",
+   "title": "★ Serotonin receptors",
+   "cols": [
+    "Receptor",
+    "Type",
+    "Main effects"
+   ],
+   "rows": [
+    [
+     "★ 5-HT1 (1A, 1B, 1D)",
+     "Gi → ↓cAMP (**inhibitory**)",
+     "1A: anxiety, mood; 1B: cranial vasoconstriction; 1D: ↓ trigeminal neuropeptide release"
+    ],
+    [
+     "5-HT2 (2A, 2B, 2C)",
+     "Gq → ↑IP3/DAG",
+     "2A: vasoconstriction, platelet aggregation, hallucination; 2B: cardiac valves; 2C: satiety"
+    ],
+    [
+     "★ 5-HT3",
+     "**Ligand-gated Na⁺/K⁺ channel** (only one)",
+     "CTZ/vagal → vomiting"
+    ],
+    [
+     "5-HT4",
+     "Gs → ↑cAMP",
+     "Enteric excitation → GI motility"
+    ],
+    [
+     "5-HT5",
+     "Gi (**inhibitory**)",
+     "CNS"
+    ],
+    [
+     "5-HT6, 5-HT7",
+     "Gs",
+     "CNS"
+    ]
+   ],
+   "w": 2,
+   "star": true,
+   "note": "5-HT: 90% in gut enterochromaffin cells; from tryptophan; platelets take it up via SERT; broken down by MAO-A → 5-HIAA; pineal → melatonin."
+  },
+  {
+   "t": "tbl",
+   "title": "★ Serotonin agonists and antagonists",
+   "cols": [
+    "Drug",
+    "Receptor",
+    "Effect",
+    "Use"
+   ],
+   "rows": [
+    [
+     "★ Buspirone",
+     "5-HT1A partial agonist",
+     "Neuronal inhibition",
+     "Non-sedating anxiolytic (GAD)"
+    ],
+    [
+     "Sumatriptan, naratriptan, rizatriptan, ★ zolmitriptan",
+     "5-HT1B/1D agonist",
+     "Cranial vasoconstriction, ↓ neuropeptide release",
+     "**DOC** acute migraine/cluster"
+    ],
+    [
+     "Lorcaserin, dexfenfluramine",
+     "5-HT2C agonist",
+     "↓ appetite",
+     "Obesity (phased out)"
+    ],
+    [
+     "Tegaserod, cisapride",
+     "5-HT4 agonist",
+     "Prokinetic",
+     "GERD (phased out)"
+    ],
+    [
+     "Fluoxetine",
+     "SERT (no receptor)",
+     "↑ synaptic 5-HT",
+     "Depression"
+    ],
+    [
+     "★ Cyproheptadine",
+     "H1 + 5-HT2 blocker",
+     "↑ appetite, ↓ peristalsis",
+     "★ Appetite stimulant, dumping syndrome, serotonin syndrome, carcinoid"
+    ],
+    [
+     "Ketanserin, ritanserin",
+     "5-HT2 + α blocker",
+     "Vasodilation, ↓ platelet aggregation",
+     "Hypertension, vasospasm"
+    ],
+    [
+     "★ Ondansetron, granisetron",
+     "★ 5-HT3 antagonist",
+     "Antiemetic",
+     "★ Chemo/radiation and post-op N/V"
+    ],
+    [
+     "Reserpine",
+     "VMAT2",
+     "Depletes 5-HT, NE, DA",
+     "Antihypertensive, antipsychotic"
+    ]
+   ],
+   "w": 2,
+   "star": true
+  },
+  {
+   "t": "tbl",
+   "title": "★ Ergot alkaloids",
+   "cols": [
+    "Drug",
+    "Receptor action",
+    "Use",
+    "Toxicity / notes"
+   ],
+   "rows": [
+    [
+     "★ Ergonovine, methylergonovine (amine)",
+     "Strong α1 + 5-HT2A partial agonist",
+     "★ **Postpartum hemorrhage**",
+     "★ Not for labor induction (tetanic contraction)"
+    ],
+    [
+     "LSD (amine)",
+     "5-HT2A agonist, dopamine",
+     "None (hallucinogen)",
+     "Hallucinations"
+    ],
+    [
+     "★ Methysergide (amine)",
+     "5-HT2 partial agonist",
+     "Migraine prophylaxis (withdrawn)",
+     "Drowsiness, hallucinations"
+    ],
+    [
+     "★ Ergotamine (peptide)",
+     "5-HT1B/1D partial agonist + α",
+     "Acute migraine",
+     "★ Given with **caffeine** (↑ absorption); CI pregnancy; ★ CYP3A4 inhibitors → ergotism"
+    ],
+    [
+     "★ Dihydroergotamine (peptide)",
+     "5-HT1B/1D agonist",
+     "★ Refractory migraine, status migrainosus",
+     "Less α1 vasoconstriction"
+    ],
+    [
+     "★ Bromocriptine (peptide)",
+     "D2 agonist",
+     "Prolactinoma, hyperprolactinemia, Parkinson’s",
+     "↓ prolactin"
+    ],
+    [
+     "★ Cabergoline (peptide)",
+     "D2 agonist (potent, long-acting)",
+     "Hyperprolactinemia",
+     "5-HT2B → valvulopathy"
+    ],
+    [
+     "Pergolide (peptide)",
+     "D2 + 5-HT2B agonist",
+     "Parkinson’s (withdrawn)",
+     "Cardiac valvulopathy"
+    ]
+   ],
+   "w": 2,
+   "star": true,
+   "note": "★ Ergotism (St. Anthony’s fire): α + 5-HT2 vasospasm → cold cyanotic digits, gangrene. CI: vascular disease, CAD, collagen disease, pregnancy."
+  },
+  {
+   "t": "h",
+   "x": "D. Drug summary: eicosanoids"
+  },
+  {
+   "t": "flow",
+   "title": "★ Arachidonic acid cascade and its blockers",
+   "nodes": [
+    {
+     "x": "Membrane phospholipids"
+    },
+    {
+     "x": "Arachidonic acid",
+     "a": "phospholipase A2",
+     "c": "dark"
+    },
+    {
+     "alt": [
+      {
+       "x": "COX-1/COX-2 → PGH2 → TXA2, PGI2, PGD2, PGE2, PGF2α"
+      },
+      {
+       "x": "5-LOX → LTA4 → LTB4 (BLT1); LTC4/D4/E4 (CysLT1)"
+      },
+      {
+       "x": "CYP450 → EETs",
+       "c": "gray"
+      }
+     ]
+    },
+    {
+     "alt": [
+      {
+       "x": "Glucocorticoids block PLA2 (lipocortin)",
+       "c": "red"
+      },
+      {
+       "x": "NSAIDs, coxibs block COX",
+       "c": "red"
+      },
+      {
+       "x": "Zileuton (5-LOX); montelukast (CysLT1)",
+       "c": "red"
+      }
+     ]
+    }
+   ],
+   "note": "★ Aspirin/NSAID-induced asthma: COX block shunts AA to LOX → ↑ cysteinyl leukotrienes → bronchospasm."
+  },
+  {
+   "t": "tbl",
+   "title": "Prostanoids and their receptors",
+   "cols": [
+    "Product",
+    "Receptor",
+    "Effects"
+   ],
+   "rows": [
+    [
+     "TXA2 (platelets)",
+     "TP",
+     "Vasoconstriction, platelet aggregation"
+    ],
+    [
+     "PGI2 (endothelium)",
+     "IP",
+     "Vasodilation, ↓ platelet aggregation"
+    ],
+    [
+     "PGD2 (mast cells, brain)",
+     "DP",
+     "Bronchoconstriction, sleep, allergy"
+    ],
+    [
+     "PGF2α (uterus, lung)",
+     "FP",
+     "Myometrial contraction, bronchoconstriction"
+    ],
+    [
+     "PGE2",
+     "EP1–4",
+     "Pain sensitization, fever (EP3), cervical ripening, gastric mucus"
+    ],
+    [
+     "LTB4 / LTC4–E4",
+     "BLT1 / CysLT1",
+     "Leukocyte chemotaxis / bronchoconstriction, airway inflammation"
+    ]
+   ],
+   "w": 2
+  },
+  {
+   "t": "tbl",
+   "title": "COX inhibitors",
+   "cols": [
+    "Drug",
+    "MOA",
+    "Key notes"
+   ],
+   "rows": [
+    [
+     "Acetaminophen",
+     "Weak COX inhibitor (not an NSAID)",
+     "Analgesic, antipyretic, little anti-inflammatory; **hepatotoxic** in overdose"
+    ],
+    [
+     "Aspirin",
+     "**Irreversible** COX-1/2",
+     "Low dose: antiplatelet (ACS, stroke); high dose: anti-inflammatory"
+    ],
+    [
+     "Propionic acids: ibuprofen, naproxen, ketorolac",
+     "Nonselective COX",
+     "Pain, fever, arthritis, dysmenorrhea"
+    ],
+    [
+     "Acetic acid: indomethacin",
+     "Nonselective COX",
+     "—"
+    ],
+    [
+     "Oxicam: piroxicam",
+     "Nonselective COX",
+     "Once-daily"
+    ],
+    [
+     "★ Fenamate: mefenamic acid",
+     "Nonselective COX",
+     "★ Short-term pain, **dysmenorrhea**"
+    ],
+    [
+     "Ketone: nabumetone",
+     "Most COX-2-selective of the group",
+     "—"
+    ],
+    [
+     "Coxibs: celecoxib, etoricoxib, rofecoxib, lumiracoxib",
+     "Selective COX-2 (etoricoxib most, celecoxib least)",
+     "Less GI injury; ↓ PGI2 → MI, stroke, thrombosis, HF"
+    ]
+   ],
+   "w": 2,
+   "note": "NSAID adverse effects: GI bleeding/ulcer, nephrotoxicity, HF, MI, stroke, tinnitus, aseptic meningitis, SJS/TEN."
+  },
+  {
+   "t": "tbl",
+   "title": "★ Leukotriene and prostanoid drugs",
+   "cols": [
+    "Drug",
+    "MOA",
+    "Use"
+   ],
+   "rows": [
+    [
+     "★ Zileuton",
+     "5-LOX inhibitor",
+     "Asthma control"
+    ],
+    [
+     "★ Montelukast, zafirlukast",
+     "CysLT1 (LTD4) antagonist",
+     "★ Asthma **controller**, allergic rhinitis, exercise-induced bronchospasm; OK in children (salbutamol = reliever)"
+    ],
+    [
+     "★ Misoprostol",
+     "PGE1 analog",
+     "★ PUD cytoprotection; misused as abortifacient"
+    ],
+    [
+     "★ Alprostadil",
+     "PGE1 analog",
+     "★ Keeps **ductus arteriosus** open; erectile dysfunction"
+    ],
+    [
+     "Dinoprostone",
+     "PGE2 (EP/FP)",
+     "Cervical ripening, labor induction, missed abortion, H-mole"
+    ],
+    [
+     "Epoprostenol, iloprost",
+     "PGI2 analog (IP)",
+     "Pulmonary arterial hypertension"
+    ],
+    [
+     "★ Latanoprost",
+     "PGF2α analog (FP)",
+     "★ Open-angle glaucoma (↑ uveoscleral outflow)"
+    ]
+   ],
+   "w": 2,
+   "star": true
+  },
+  {
+   "t": "h",
+   "x": "E. Drug summary: vasoactive peptides"
+  },
+  {
+   "t": "tbl",
+   "title": "Vasoactive peptides",
+   "cols": [
+    "Group",
+    "Members",
+    "Mnemonic"
+   ],
+   "rows": [
+    [
+     "Vasoconstrictors",
+     "Angiotensin II, vasopressin, endothelin, neuropeptide Y, urotensin",
+     "**AVENU**"
+    ],
+    [
+     "Vasodilators",
+     "Kinins, tachykinins, natriuretic peptides, VIP, CGRP (calcitonin), neurotensin",
+     "**K**ai **T**ook **N**itroglycerin **V**asodilating **C**oro**N**aries"
+    ]
+   ],
+   "w": 2
+  },
+  {
+   "t": "tbl",
+   "title": "★ Angiotensin II and RAAS drugs",
+   "cols": [
+    "Drug / target",
+    "MOA",
+    "Key notes"
+   ],
+   "rows": [
+    [
+     "★ AT1 vs AT2",
+     "AT1 (Gq): vasoconstriction, aldosterone, hypertrophy; AT2: NO vasodilation, antiproliferative",
+     "Losartan binds AT1 only"
+    ],
+    [
+     "Propranolol",
+     "↓ renin release (β block)",
+     "—"
+    ],
+    [
+     "Aliskiren",
+     "Direct renin inhibitor (first non-peptide)",
+     "Used with ACEI/ARB"
+    ],
+    [
+     "★ ACE inhibitors: captopril, enalapril",
+     "Block Ang I → Ang II; ↓ bradykinin breakdown",
+     "HTN, HF, post-MI, diabetic nephropathy; ★ **dry cough, angioedema**"
+    ],
+    [
+     "★ ARBs: losartan, valsartan",
+     "AT1 competitive blockers",
+     "Like ACEI with less cough; AT2 still activated"
+    ]
+   ],
+   "w": 2,
+   "star": true
+  },
+  {
+   "t": "tbl",
+   "title": "★ Vasopressin drugs",
+   "cols": [
+    "Drug",
+    "Receptor",
+    "Use"
+   ],
+   "rows": [
+    [
+     "Vasopressin, terlipressin, selepressin",
+     "V1a (Gq) ± V2",
+     "Vasodilatory/septic shock; terlipressin: variceal bleeding"
+    ],
+    [
+     "Desmopressin (dDAVP)",
+     "Selective V2 (Gs)",
+     "Central diabetes insipidus"
+    ],
+    [
+     "★ Tolvaptan (oral), conivaptan (IV, V1a/V2)",
+     "V2 antagonists (“vaptans”)",
+     "★ Hyponatremia (SIADH): aquaresis without Na⁺ loss"
+    ]
+   ],
+   "w": 2,
+   "star": true,
+   "note": "V1a: vasoconstriction; V1b: ↑ ACTH; V2: aquaporin-2 → water reabsorption."
+  },
+  {
+   "t": "tbl",
+   "title": "Endothelin receptor antagonists",
+   "cols": [
+    "Drug",
+    "Selectivity",
+    "Notes"
+   ],
+   "rows": [
+    [
+     "Bosentan",
+     "Dual ETA/ETB",
+     "PAH; monthly LFTs (hepatotoxic)"
+    ],
+    [
+     "Ambrisentan",
+     "Selective ETA",
+     "PAH; less hepatotoxic"
+    ],
+    [
+     "Macitentan",
+     "Tissue-targeted dual",
+     "PAH; ↓ morbidity, mortality"
+    ]
+   ]
+  },
+  {
+   "t": "tbl",
+   "title": "★ Kinin, tachykinin and natriuretic drugs",
+   "cols": [
+    "Drug",
+    "MOA",
+    "Use"
+   ],
+   "rows": [
+    [
+     "★ Icatibant",
+     "Selective **B2** antagonist (SC)",
+     "★ Hereditary angioedema attacks"
+    ],
+    [
+     "★ Aprepitant, fosaprepitant, rolapitant",
+     "NK1 (substance P) antagonist",
+     "★ Chemo-induced emesis (+ 5-HT3 blocker + dexamethasone)"
+    ],
+    [
+     "★ Sacubitril–valsartan (ARNI)",
+     "Neprilysin inhibitor + ARB → ↑ ANP, BNP",
+     "★ HFrEF first line"
+    ],
+    [
+     "Nesiritide",
+     "Recombinant BNP → NPR-A → ↑ cGMP",
+     "Acute decompensated HF"
+    ],
+    [
+     "Omapatrilat, sampatrilat, fasidotrilat",
+     "NEP + ACE inhibition (vasopeptidase)",
+     "Hypertension"
+    ]
+   ],
+   "w": 2,
+   "star": true,
+   "note": "Bradykinin: 10× more potent vasodilator than histamine; B2 constitutive, B1 inducible; causes angioedema swelling."
+  },
+  {
+   "t": "tbl",
+   "title": "★ CGRP drugs for migraine",
+   "cols": [
+    "Group",
+    "Drugs",
+    "Use / notes"
+   ],
+   "rows": [
+    [
+     "Gepants (oral)",
+     "Ubrogepant, rimegepant (acute); atogepant, rimegepant (prevention)",
+     "No vasoconstriction → safer in CAD/stroke"
+    ],
+    [
+     "Anti-CGRP mAbs",
+     "Erenumab (receptor); galcanezumab, fremanezumab, eptinezumab (ligand)",
+     "Prophylaxis only; monthly/quarterly"
+    ]
+   ],
+   "w": 2,
+   "star": true,
+   "note": "★ Trigeminal activation → CGRP release → meningeal vasodilation, pain. CGRP = most potent vasodilator peptide."
+  },
+  {
+   "t": "h",
+   "x": "F. Pearls"
+  },
+  {
+   "t": "tbl",
+   "title": "High-yield Q&A",
+   "cols": [
+    "Question",
+    "Answer"
+   ],
+   "rows": [
+    [
+     "IV antihistamine for allergy",
+     "Diphenhydramine"
+    ],
+    [
+     "Motion sickness: mechanism of meclizine",
+     "★ Muscarinic antagonist"
+    ],
+    [
+     "Prolactinoma drug",
+     "★ Cabergoline / bromocriptine"
+    ],
+    [
+     "Mast-cell stabilizer",
+     "Cromolyn sodium"
+    ],
+    [
+     "Montelukast receptor",
+     "CysLT1"
+    ],
+    [
+     "Epoprostenol receptor",
+     "IP"
+    ],
+    [
+     "Tolvaptan receptor",
+     "★ V2"
+    ],
+    [
+     "Ondansetron receptor",
+     "★ 5-HT3"
+    ],
+    [
+     "Famotidine action",
+     "★ H2 antagonist / inverse agonist"
+    ],
+    [
+     "Scombroid poisoning",
+     "Bacterial histidine decarboxylase in spoiled fish; histamine is **heat-stable**"
+    ]
+   ],
+   "w": 2
+  }
+ ]
+}

@@ -1,0 +1,845 @@
+{
+ "slug": "hf",
+ "title": "Drugs for Heart Failure",
+ "by": "Dr. Santos",
+ "blocks": [
+  {
+   "t": "h",
+   "x": "A. Core concepts"
+  },
+  {
+   "t": "tbl",
+   "title": "Types of heart failure (by ejection fraction)",
+   "cols": [
+    "Type",
+    "LVEF",
+    "Other criteria"
+   ],
+   "rows": [
+    [
+     "HF**r**EF (reduced)",
+     "< 40%",
+     "Symptoms ± signs"
+    ],
+    [
+     "HF**mr**EF (mildly reduced)",
+     "40–49%",
+     "Symptoms ± signs"
+    ],
+    [
+     "HF**p**EF (preserved)",
+     "≥ 50%",
+     "Symptoms ± signs\n• ↑ natriuretic peptides\n• + LVH and/or LAE, or diastolic dysfunction"
+    ]
+   ],
+   "note": "Systolic dysfunction = heart cannot pump; diastolic dysfunction = heart cannot fill."
+  },
+  {
+   "t": "flow",
+   "title": "Neurohumoral vicious cycle in HF",
+   "nodes": [
+    {
+     "x": "↓ Cardiac output\n↓ renal perfusion",
+     "c": "gray"
+    },
+    {
+     "alt": [
+      {
+       "x": "SNS activation\n↑ cAMP → ↑ cytosolic Ca²⁺",
+       "c": "amber"
+      },
+      {
+       "x": "RAAS activation\n↑ IP3 → vasoconstriction",
+       "c": "amber"
+      }
+     ]
+    },
+    {
+     "x": "↑ HR, ↑ afterload\n↑ myocardial energy use",
+     "c": "amber"
+    },
+    {
+     "x": "Hypertrophy, apoptosis, ischemia, arrhythmia, fibrosis",
+     "c": "red"
+    },
+    {
+     "x": "Ventricular remodeling → worsening HF",
+     "c": "dark"
+    }
+   ],
+   "note": "★ ACEi, ARBs, MRAs and β-blockers break this loop → ↓ remodeling → ↑ survival."
+  },
+  {
+   "t": "tbl",
+   "title": "Goals of therapy: deload the failing heart",
+   "cols": [
+    "Goal",
+    "Drugs"
+   ],
+   "rows": [
+    [
+     "↓ Preload",
+     "Diuretics (loop, e.g., furosemide)\n• Nitrates"
+    ],
+    [
+     "↓ Afterload",
+     "Nitrates, ACEi, ARBs, β-blockers, vasodilators"
+    ],
+    [
+     "↓ Heart rate",
+     "β-blockers (carvedilol), ivabradine\n• Longer diastole → more filling → stronger contraction (Frank-Starling)"
+    ],
+    [
+     "↑ Contractility",
+     "Inotropes / calcitropes: digitalis, β-agonists, PDE inhibitors"
+    ],
+    [
+     "Block neurohumoral overactivity",
+     "RAAS: ACEi, ARBs, MRAs\n• SNS: β-blockers"
+    ],
+    [
+     "Other",
+     "Prevent ventricular remodeling; relieve congestion"
+    ]
+   ],
+   "note": "Main determinants of ventricular function: preload, afterload, contractility, heart rate."
+  },
+  {
+   "t": "tbl",
+   "title": "Hemodynamic subsets (congestion × perfusion)",
+   "cols": [
+    "Subset",
+    "Meaning",
+    "Give"
+   ],
+   "rows": [
+    [
+     "Dry & warm",
+     "No congestion, good perfusion (goal state)",
+     "Risk factor reduction"
+    ],
+    [
+     "Wet & warm",
+     "Congested, perfused",
+     "Deload: diuretics"
+    ],
+    [
+     "Dry & cold",
+     "Hypoperfused, not congested (low CO)",
+     "β-agonist inotrope → **dobutamine**"
+    ],
+    [
+     "Wet & cold",
+     "Congested + hypoperfused (worst)",
+     "**Dobutamine** (+ deloading)"
+    ]
+   ],
+   "note": "β-agonists only for COLD patients: extra catecholamine is cardiotoxic and downregulates β-receptors."
+  },
+  {
+   "t": "tbl",
+   "title": "Signs: cold vs wet",
+   "cols": [
+    "Hypoperfusion (cold)",
+    "Congestion (wet)"
+   ],
+   "rows": [
+    [
+     "Cold, sweaty extremities",
+     "Pulmonary congestion, orthopnea, PND"
+    ],
+    [
+     "Oliguria",
+     "Bilateral peripheral edema"
+    ],
+    [
+     "Mental confusion, dizziness",
+     "JVD, hepatojugular reflex"
+    ],
+    [
+     "Narrow pulse pressure",
+     "Congested hepatomegaly, gut congestion, ascites"
+    ]
+   ]
+  },
+  {
+   "t": "tbl",
+   "title": "Inotropes (calcitropes) vs myotropes vs mitotropes",
+   "cols": [
+    "Group",
+    "How they work"
+   ],
+   "rows": [
+    [
+     "Cardiac glycosides",
+     "Inhibit Na⁺/K⁺-ATPase → ↑ Na⁺ inside → Na⁺/Ca²⁺ exchanger → ↑ Ca²⁺"
+    ],
+    [
+     "β-agonists",
+     "β1 → ↑ cAMP → ↑ Ca²⁺"
+    ],
+    [
+     "PDE3 inhibitors",
+     "Block cAMP/cGMP breakdown → ↑ Ca²⁺ (inotropy) + vasodilation"
+    ],
+    [
+     "Myotropes",
+     "Act on the sarcomere **without** raising Ca²⁺ (omecamtiv, levosimendan)"
+    ],
+    [
+     "Mitotropes",
+     "Improve mitochondrial energy use (perhexiline, trimetazidine, CoQ10, SGLT2i)"
+    ]
+   ]
+  },
+  {
+   "t": "h",
+   "x": "B. Drug summary"
+  },
+  {
+   "t": "flow",
+   "title": "Digoxin: mechanical effect",
+   "nodes": [
+    {
+     "x": "Digoxin inhibits Na⁺/K⁺-ATPase",
+     "c": "red"
+    },
+    {
+     "x": "↑ Intracellular Na⁺"
+    },
+    {
+     "x": "Na⁺/Ca²⁺ exchanger: Na⁺ out, Ca²⁺ in"
+    },
+    {
+     "x": "↑ Intracellular Ca²⁺"
+    },
+    {
+     "x": "Better actin–myosin interaction → ↑ contractility",
+     "c": "dark"
+    }
+   ],
+   "note": "The pump works only in the resting phase; K⁺ competes with digoxin for the same site."
+  },
+  {
+   "t": "tbl",
+   "title": "Digoxin: key facts",
+   "star": true,
+   "w": 2,
+   "cols": [
+    "Feature",
+    "Details"
+   ],
+   "rows": [
+    [
+     "Pharmacokinetics",
+     "Oral F 75%, protein binding 20–40%, t½ 30 h\n• <40% metabolized → mostly excreted **unchanged in urine**\n• ↓ GFR (CKD/AKI) → toxicity → lower dose or every other day\n• Lipid soluble → CNS effects"
+    ],
+    [
+     "Therapeutic level",
+     "0.5–1.5 ng/mL"
+    ],
+    [
+     "Electrical",
+     "★ **Earliest: prolongs the action potential** (↑ Ca²⁺)\n• Later: shortens it (K⁺ efflux)\n• Toxic: delayed afterdepolarizations (DADs)"
+    ],
+    [
+     "Autonomic",
+     "Low dose: parasympathomimetic → ↑ AV nodal refractory period\n• Toxic dose: ↑ sympathetic outflow → arrhythmogenic"
+    ],
+    [
+     "Effect in CHF",
+     "↑ CO, ↓ heart size & O₂ demand, ↑ renal blood flow\n• ★ **Neutral on mortality**: improves symptoms, no survival gain (↓ death from pump failure but ↑ sudden death)"
+    ],
+    [
+     "Uses",
+     "Rate control in AF / atrial flutter\n• Paroxysmal atrial and AV nodal tachycardia"
+    ],
+    [
+     "Contraindication",
+     "AF with WPW (bypass tract) → can degenerate to VF"
+    ]
+   ]
+  },
+  {
+   "t": "tbl",
+   "title": "Digitalis toxicity",
+   "star": true,
+   "cols": [
+    "Aspect",
+    "Details"
+   ],
+   "rows": [
+    [
+     "Most common site",
+     "GIT: anorexia, nausea, vomiting, diarrhea"
+    ],
+    [
+     "CNS",
+     "Disorientation, hallucinations, agitation, convulsions\n• ★ **Yellow-tinged vision** / altered color perception"
+    ],
+    [
+     "Cardiac",
+     "★ **PVCs (most common)**, bigeminy, **bidirectional VT**\n• Atrial tachycardia with AV block, slow AF with high-grade block, VF"
+    ],
+    [
+     "Risk ↑ with",
+     "★ **↓ K⁺, ↓ Mg²⁺, ↑ Ca²⁺**\n• Renal failure; drugs that ↑ levels"
+    ],
+    [
+     "Occasional PVCs",
+     "Check Ca, K, Mg; withdraw glycoside; oral K⁺"
+    ],
+    [
+     "Serious arrhythmia",
+     "Parenteral K⁺; antiarrhythmic (lidocaine)"
+    ],
+    [
+     "Severe toxicity",
+     "Often **hyperkalemia**; temporary pacemaker\n• **Digoxin immune Fab** (Digibind) IV"
+    ]
+   ]
+  },
+  {
+   "t": "tbl",
+   "title": "Drugs that change digoxin levels",
+   "cols": [
+    "Effect",
+    "Drugs"
+   ],
+   "rows": [
+    [
+     "↑ Levels (↓ renal clearance)",
+     "Quinidine (also displaces from tissue), verapamil, diltiazem, nifedipine, nitrendipine, itraconazole, alprazolam, diazepam"
+    ],
+    [
+     "↑ Levels (↑ bioavailability)",
+     "Antibiotics that alter gut flora: clarithromycin, erythromycin, tetracycline"
+    ],
+    [
+     "↓ Levels (↑ metabolism)",
+     "Enzyme inducers: barbiturates, carbamazepine"
+    ],
+    [
+     "↓ Levels (↓ absorption)",
+     "Antacids, antidiarrheal adsorbents, neomycin, sucralfate"
+    ],
+    [
+     "↑ Arrhythmia risk",
+     "Catecholamines sensitize the myocardium"
+    ]
+   ]
+  },
+  {
+   "t": "tbl",
+   "title": "β-adrenoceptor stimulants (acute decompensated HF, shock)",
+   "w": 2,
+   "cols": [
+    "Drug",
+    "Receptors / MOA",
+    "Dose effects",
+    "Use",
+    "Adverse effects / notes"
+   ],
+   "rows": [
+    [
+     "Dobutamine",
+     "β1 > β2 (≈ 3:1); partial β1 agonist (IA 0.5)\n• (+) isomer: β1 agonist + α1 antagonist\n• (−) isomer: α1/α2 agonist\n• Blocks NE reuptake; no DA receptors",
+     "2–20 µg/kg/min: ↑ contractility, ↑ CO, ↓ PCWP, ↓ PVR, mild vasodilation",
+     "**First choice** in cold patients\n• Cardiogenic shock, pulmonary congestion post-MI, low CO",
+     "Tachycardia, arrhythmias, BP swings, ischemia, headache, nausea, tremor"
+    ],
+    [
+     "Dopamine",
+     "D1, D2, β1, α1; partial β1 agonist (IA 0.2)\n• Releases NE (tyramine-like) + blocks reuptake",
+     "1–2 µg/kg/min: D1 → renal/mesenteric vasodilation, natriuresis\n• 2–10: β1 + NE release\n• >10: α1 vasoconstriction (↑ SVR)\n• >20: like NE",
+     "When unresponsive to dobutamine; hypotension (~10 µg/kg/min as vasoconstrictor)",
+     "Weak inotrope in advanced HF (depleted NE stores)"
+    ],
+    [
+     "Norepinephrine",
+     "α1, α2, full β1 agonist (IA 1.0); little β2",
+     "↑ PVR, ↑ systolic & diastolic BP\n• Baroreflex offsets the HR rise; inotropy kept",
+     "Shock",
+     ""
+    ]
+   ],
+   "note": "IA = intrinsic activity at the human β1 receptor (1 = full agonist). All have half-lives of minutes and cause desensitization with continuous use."
+  },
+  {
+   "t": "tbl",
+   "title": "Dobutamine vs dopamine",
+   "cols": [
+    "Dobutamine",
+    "Dopamine"
+   ],
+   "rows": [
+    [
+     "No dopaminergic receptors",
+     "D1, D2 present"
+    ],
+    [
+     "NE reuptake inhibition only",
+     "NE reuptake inhibition + NE release"
+    ],
+    [
+     "Greater intrinsic β1 activity",
+     "Less intrinsic β1 activity"
+    ],
+    [
+     "Given FIRST",
+     "Given if unresponsive to dobutamine"
+    ]
+   ]
+  },
+  {
+   "t": "tbl",
+   "title": "PDE3 inhibitors, sensitizers, myotropes, mitotropes",
+   "w": 2,
+   "cols": [
+    "Drug",
+    "MOA",
+    "Use",
+    "Adverse effects / notes"
+   ],
+   "rows": [
+    [
+     "Milrinone (inamrinone, amrinone)",
+     "★ Inhibits PDE3 → ↑ cAMP (↑ Ca²⁺ influx, inotropy) and ↑ cGMP (vasodilation) = **inodilator**",
+     "IV, short-term: acute HF or acute exacerbation of chronic HF\n• ↑ CO, ↓ PCWP, ↓ PVR; little change in HR/BP",
+     "N/V, thrombocytopenia, liver enzyme changes (milrinone < amrinone)\n• Fewer arrhythmias than digitalis (milrinone can be proarrhythmic)\n• Oral amrinone ↑ mortality"
+    ],
+    [
+     "Levosimendan",
+     "★ Ca²⁺ sensitizer: ↑ troponin C affinity for Ca²⁺\n• Also PDE3 inhibition; K-ATP opening → vasodilation",
+     "Acute HF (Europe); ↓ morbidity & mortality vs dobutamine",
+     "↑ Contractility without ↑ O₂ demand or arrhythmia; not in PH"
+    ],
+    [
+     "Omecamtiv mecarbil",
+     "Myotrope: activates cardiac myosin directly (Ca²⁺-independent); stabilizes the pre-powerstroke state → more heads produce force",
+     "HFrEF (investigational)",
+     "Not in PH"
+    ],
+    [
+     "Perhexiline",
+     "Blocks fatty-acid entry into mitochondria → glucose use",
+     "Mitotrope",
+     ""
+    ],
+    [
+     "Trimetazidine",
+     "Blocks fatty-acid oxidation (thiolase) → glucose use",
+     "Mitotrope",
+     ""
+    ],
+    [
+     "Coenzyme Q10",
+     "Electron transport chain component",
+     "↓ CV and all-cause mortality in a small HFrEF trial",
+     ""
+    ]
+   ],
+   "note": "★ Rationale for mitotropes: contraction is energy-dependent and the HFrEF myocardium is metabolically deranged."
+  },
+  {
+   "t": "tbl",
+   "title": "Deloaders (no positive inotropy) — the survival drugs",
+   "star": true,
+   "w": 2,
+   "cols": [
+    "Class",
+    "Drugs",
+    "MOA / effect",
+    "Key points"
+   ],
+   "rows": [
+    [
+     "Loop diuretics",
+     "Furosemide",
+     "NKCC2 inhibitor → ↓ preload\n• Venodilation (PGI2, NO) → ↓ PCWP",
+     "★ **DOC for pulmonary edema**\n• Relieves dyspnea even before diuresis"
+    ],
+    [
+     "Thiazides",
+     "—",
+     "NCC inhibitor",
+     "★ Maintenance diuretic in HF"
+    ],
+    [
+     "MRA",
+     "Spironolactone",
+     "Aldosterone antagonist (given for anti-aldosterone effect, not diuresis)",
+     "★ **RALES**: low–moderate dose ↓ morbidity & mortality in severe HF on ACEi + loop"
+    ],
+    [
+     "ACE inhibitors",
+     "-prils",
+     "↓ Angiotensin II + ↑ bradykinin → ↓ afterload, then preload\n• Prevent remodeling",
+     "↑ Exercise tolerance, ↓ morbidity & mortality\n• AE: **dry cough** (most common), angioedema\n• Asymptomatic LV systolic dysfunction without MI"
+    ],
+    [
+     "ARBs",
+     "Candesartan, irbesartan, telmisartan, eprosartan",
+     "Block AT1; no bradykinin effect; AT2 spared (vasodilation, antiproliferative)",
+     "Use: ACEi intolerance\n• More complete angiotensin blockade"
+    ],
+    [
+     "ARNI",
+     "Sacubitril + valsartan",
+     "Neprilysin inhibitor → ↑ natriuretic peptides + AT1 block",
+     "Diuresis, vasodilation, ↓ fibrosis & hypertrophy"
+    ],
+    [
+     "V2 antagonists",
+     "Tolvaptan, conivaptan",
+     "Block AVP–V2 → no aquaporin insertion → free-water excretion",
+     "Dilutional / euvolemic hyponatremia"
+    ],
+    [
+     "Natriuretic peptide",
+     "Nesiritide (recombinant BNP)",
+     "↑ cGMP → venous + arteriolar dilation; natriuresis; t½ 18 min",
+     "Not commonly used; AE: hypotension"
+    ]
+   ],
+   "note": "★ Deloader classes tested: diuretics, RAAS inhibitors (ACEi, ARBs), anti-adrenergics (β-blockers), vasodilators."
+  },
+  {
+   "t": "tbl",
+   "title": "β-blockers for HF",
+   "cols": [
+    "Drug",
+    "β1",
+    "β2",
+    "α1"
+   ],
+   "rows": [
+    [
+     "Carvedilol",
+     "+++",
+     "+++",
+     "+++"
+    ],
+    [
+     "Metoprolol",
+     "+++",
+     "—",
+     "—"
+    ],
+    [
+     "Bisoprolol",
+     "+++",
+     "—",
+     "—"
+    ]
+   ],
+   "note": "Only carvedilol vasodilates (α + β2 block); none has ISA. Nebivolol is the 4th β-blocker listed as effective in HF."
+  },
+  {
+   "t": "tbl",
+   "title": "β-blockers in HF: why and when",
+   "star": true,
+   "cols": [
+    "Aspect",
+    "Details"
+   ],
+   "rows": [
+    [
+     "Rule",
+     "\"Start low, go slow\" (were once contraindicated: ↓ inotropy)"
+    ],
+    [
+     "Benefits",
+     "★ Block cardiotoxic effects of high catecholamines\n• Up-regulate β-receptors\n• ↓ HR (↓ O₂ demand)\n• ↓ remodeling (anti-mitogenic)"
+    ],
+    [
+     "Indication",
+     "★ ↓ Mortality in **stable NYHA II–III**"
+    ],
+    [
+     "Recommended",
+     "★ Asymptomatic LV systolic dysfunction **with prior MI** (Class IB)"
+    ],
+    [
+     "Contraindication",
+     "NYHA IV or pulmonary edema → give ACEi + diuretics instead"
+    ],
+    [
+     "Outcomes",
+     "Short term: ↑ LVEF, better NYHA class, fewer admissions\n• Long term: slower progression, ↑ survival"
+    ]
+   ]
+  },
+  {
+   "t": "tbl",
+   "title": "Vasodilators: how to choose",
+   "star": true,
+   "cols": [
+    "Presentation",
+    "Choose",
+    "Example"
+   ],
+   "rows": [
+    [
+     "★ High filling pressure, dyspnea",
+     "**Venodilator** (↓ preload)",
+     "Long-acting nitrates"
+    ],
+    [
+     "Fatigue from low LV output",
+     "**Arteriolar dilator** (↓ afterload)",
+     "Hydralazine"
+    ],
+    [
+     "★ Severe chronic HF",
+     "**Both**",
+     "FDC hydralazine + ISDN (also ↓ remodeling)"
+    ]
+   ],
+   "note": "★ Venodilation ↓ preload; arteriolar dilation ↓ afterload (not the reverse). Sites: hydralazine = arterioles; nitrates = veins/venules (+ arteries); ACEi/ARBs = both."
+  },
+  {
+   "t": "tbl",
+   "title": "Other drugs and devices",
+   "cols": [
+    "Drug",
+    "MOA",
+    "Use / notes"
+   ],
+   "rows": [
+    [
+     "Ivabradine",
+     "Blocks the funny current (If, Na⁺ channel), use-dependent → ↓ SA node diastolic depolarization",
+     "Persistent tachycardia (HR > 70)\n• ↓ HR only — no effect on BP or contractility"
+    ],
+    [
+     "Bosentan",
+     "Competitive endothelin antagonist",
+     "Pulmonary hypertension\n• Teratogenic, hepatotoxic; alternative: sildenafil"
+    ],
+    [
+     "SGLT2 inhibitors",
+     "Dapagliflozin, empagliflozin, canagliflozin; shift metabolism to ketones",
+     "↓ CV death & HF admissions, with or without diabetes; HFrEF and HFpEF"
+    ],
+    [
+     "CRT",
+     "Paces both ventricles together",
+     "Wide QRS (dyssynchrony) not improving on medical therapy"
+    ]
+   ]
+  },
+  {
+   "t": "h",
+   "x": "C. Clinical pearls"
+  },
+  {
+   "t": "tbl",
+   "title": "Stepwise treatment",
+   "cols": [
+    "Presentation",
+    "Status",
+    "Management"
+   ],
+   "rows": [
+    [
+     "Dry & warm",
+     "Normal",
+     "Risk factor reduction"
+    ],
+    [
+     "Wet & warm",
+     "Asymptomatic LV dysfunction, no MI",
+     "ACEi"
+    ],
+    [
+     "Wet & warm",
+     "Symptomatic, NYHA II",
+     "Diuretics, neurohormonal inhibitors, digoxin"
+    ],
+    [
+     "Wet & warm",
+     "Symptomatic, NYHA III (dyspnea, congestion)",
+     "**Loop diuretics**"
+    ],
+    [
+     "Cold (dry or wet)",
+     "NYHA IV (symptoms at rest)",
+     "Inotropes, CRT, transplant"
+    ]
+   ]
+  },
+  {
+   "t": "tbl",
+   "title": "Subsets of MI patients",
+   "w": 2,
+   "cols": [
+    "Subset",
+    "SBP",
+    "LV filling P",
+    "CI",
+    "Therapy"
+   ],
+   "rows": [
+    [
+     "Hypovolemia",
+     "< 100",
+     "< 10",
+     "< 2.5",
+     "Volume replacement"
+    ],
+    [
+     "Pulmonary congestion",
+     "100–150",
+     "> 20",
+     "> 2.5",
+     "Diuretics"
+    ],
+    [
+     "Peripheral vasodilation",
+     "< 100",
+     "10–20",
+     "> 2.5",
+     "None or vasoactive drugs"
+    ],
+    [
+     "Power failure",
+     "< 100",
+     "> 20",
+     "< 2.5",
+     "Vasodilators + inotropes"
+    ],
+    [
+     "Severe shock",
+     "< 90",
+     "> 20",
+     "< 2.0",
+     "Vasoactive, inotropes, vasodilators, circulatory assist"
+    ],
+    [
+     "RV infarction",
+     "< 100",
+     "RVFP > 10, LVFP < 10",
+     "< 2.5",
+     "Volume, inotropes; **avoid diuretics**"
+    ],
+    [
+     "MR with VSD",
+     "< 100",
+     "> 20",
+     "< 2.5",
+     "Vasodilators, inotropes, assist device, surgery"
+    ]
+   ],
+   "note": "Normal CI > 2.5; normal LV filling pressure < 10 (max 15)."
+  },
+  {
+   "t": "tbl",
+   "title": "Drug effects on the failing-heart curve",
+   "cols": [
+    "Drug",
+    "LVEDP",
+    "LV stroke volume"
+   ],
+   "rows": [
+    [
+     "Inotrope alone",
+     "Negligible",
+     "↑"
+    ],
+    [
+     "Diuretic alone",
+     "↓",
+     "Negligible"
+    ],
+    [
+     "Vasodilator",
+     "↓",
+     "↑"
+    ],
+    [
+     "Vasodilator + inotrope",
+     "↓↓",
+     "↑↑ (near normal)"
+    ]
+   ],
+   "note": "★ HF operates at high filling pressure with low output; filling pressure > 15 = congestion. Goal: shift the curve up and to the left."
+  },
+  {
+   "t": "tbl",
+   "title": "Diastolic HF",
+   "cols": [
+    "Target",
+    "What to do"
+   ],
+   "rows": [
+    [
+     "Volume overload",
+     "Diuretics, MRAs; avoid over-diuresis"
+    ],
+    [
+     "Hypertension",
+     "Treat aggressively: diuretics, ACEi, ARBs, hydralazine"
+    ],
+    [
+     "Heart rate",
+     "β-blockers (with afterload-lowering action), ivabradine\n• Diltiazem/verapamil seldom (strongly negative inotropes)\n• AF: rate control is paramount; cardioversion ideal"
+    ],
+    [
+     "Lifestyle",
+     "Low-salt diet; aerobic exercise > 30 min, 3×/week"
+    ],
+    [
+     "Consider",
+     "Statins, sildenafil, bosentan, weight loss if BMI > 30"
+    ]
+   ]
+  },
+  {
+   "t": "tbl",
+   "title": "Quick recall",
+   "cols": [
+    "Question",
+    "Answer"
+   ],
+   "rows": [
+    [
+     "Earliest digitalis effect on the AP",
+     "★ Prolongation"
+    ],
+    [
+     "Most common site of digitalis toxicity",
+     "GIT"
+    ],
+    [
+     "Most common cardiac sign of toxicity",
+     "PVCs in bigeminy → VT → VF"
+    ],
+    [
+     "Electrolytes that raise digoxin toxicity",
+     "★ ↓ K⁺, ↓ Mg²⁺, ↑ Ca²⁺"
+    ],
+    [
+     "Itraconazole on digoxin",
+     "↑ Levels (↓ renal clearance)"
+    ],
+    [
+     "Drugs that improve survival",
+     "ACEi, ARBs, MRA (RALES), β-blockers, SGLT2i"
+    ],
+    [
+     "Angioedema after a take-home HF drug",
+     "ACE inhibitor"
+    ],
+    [
+     "ACEi lowers afterload or preload?",
+     "Both (afterload first)"
+    ],
+    [
+     "Ivabradine lowers BP?",
+     "No — heart rate only"
+    ]
+   ]
+  }
+ ]
+}

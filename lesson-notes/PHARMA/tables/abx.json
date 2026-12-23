@@ -1,0 +1,506 @@
+{
+ "slug": "abx",
+ "title": "Generalities of Antibiotic Therapy",
+ "by": "Dr. Marañon",
+ "blocks": [
+  {
+   "t": "h",
+   "x": "A. Core concepts"
+  },
+  {
+   "t": "tbl",
+   "title": "Indications for antibiotics",
+   "cols": [
+    "Type",
+    "When",
+    "Examples"
+   ],
+   "rows": [
+    [
+     "Prophylaxis",
+     "Prevent infection",
+     "Pre-surgical/dental (e.g., rhinoplasty), immunocompromised (chemo, immunosuppressants, transplant, HIV), travel to endemic areas, fractures/implants/prostheses"
+    ],
+    [
+     "Empiric",
+     "Pathogen unknown",
+     "New diagnosis without cultures → cover all likely agents"
+    ],
+    [
+     "Directed",
+     "Pathogen known (culture)",
+     "Narrow, targeted therapy"
+    ]
+   ]
+  },
+  {
+   "t": "tbl",
+   "title": "The fundamental questions",
+   "cols": [
+    "Question",
+    "Think about"
+   ],
+   "rows": [
+    [
+     "WHAT am I treating?",
+     "A diagnosis with a likely organism"
+    ],
+    [
+     "WHY give antibiotics?",
+     "Prophylaxis, empiric, or targeted"
+    ],
+    [
+     "WHO am I treating?",
+     "Age, address, resistance, comorbidities, liver/kidney function, pregnancy/lactation, genetics (e.g., G6PD)"
+    ],
+    [
+     "WHICH antibiotic?",
+     "Does it cover what I am treating?"
+    ],
+    [
+     "WHEN to give?",
+     "Mild–moderate: within **4 h** of diagnosis (IDSA)\n• Severe, life-threatening: within **1 h** (prevent sepsis, organ failure, death)"
+    ],
+    [
+     "HOW to give?",
+     "Route, dose, frequency"
+    ]
+   ]
+  },
+  {
+   "t": "tbl",
+   "title": "Choosing an antibiotic: three-way factors",
+   "cols": [
+    "Factor",
+    "Includes"
+   ],
+   "rows": [
+    [
+     "Microbiologic",
+     "Site of infection (must penetrate: joints, CNS/BBB), severity, bacterial load, virulence, susceptibility, sequestered sites\n• Prior therapy: **3-month rule** — don't repeat the same class within 3 months (promotes resistance)"
+    ],
+    [
+     "Host",
+     "Age, genetics, hepatic/renal function, pregnancy and nursing, host defenses, comorbidities, past drug reactions"
+    ],
+    [
+     "Drug",
+     "PK/PD, risk–benefit, interactions, cost, bioequivalence (generic vs innovator), ease of dosing, stability and storage"
+    ]
+   ]
+  },
+  {
+   "t": "tbl",
+   "title": "Ideal anti-infective agent",
+   "cols": [
+    "Property",
+    "Why"
+   ],
+   "rows": [
+    [
+     "★ Selective toxicity (cidal > static)",
+     "Kills the bacteria without harming host cells; static drugs risk relapse (need drainage, debridement)"
+    ],
+    [
+     "Concentration above MIC/MBC at the site",
+     "MIC = lowest level inhibiting visible growth; MBC = lowest level killing bacteria"
+    ],
+    [
+     "No resistance or inflammation",
+     "Resists inactivation by bacterial enzymes"
+    ],
+    [
+     "Orally active",
+     "Treat at home; cheaper than IV"
+    ],
+    [
+     "Long half-life",
+     "Less frequent dosing → better compliance"
+    ],
+    [
+     "No drug interactions or organ toxicity",
+     "E.g., vancomycin nephrotoxicity → dialysis"
+    ],
+    [
+     "Safe in pregnancy",
+     "Prefer pregnancy categories A and B; C only if no choice"
+    ]
+   ]
+  },
+  {
+   "t": "flow",
+   "title": "Mechanism classes at a glance",
+   "nodes": [
+    {
+     "x": "Antibiotic class by target",
+     "c": "gray"
+    },
+    {
+     "alt": [
+      {
+       "x": "Cell wall: penicillins, cephalosporins, carbapenems, monobactams, vancomycin"
+      },
+      {
+       "x": "Cell membrane: polymyxin, colistin"
+      },
+      {
+       "x": "Protein synthesis: TCN, chloramphenicol, macrolides, clindamycin, linezolid, AGs"
+      },
+      {
+       "x": "Nucleic acid: fluoroquinolones (DNA gyrase), rifampin (RNA pol)"
+      },
+      {
+       "x": "★ Metabolism: metronidazole (anaerobic redox), TMP-SMX",
+       "c": "amber"
+      }
+     ]
+    }
+   ],
+   "note": "Peptidoglycan is ideal: in Gram (+) and (−) (broad) and absent in humans (selective). Bacterial ribosome 70S (30S + 50S) vs human 80S."
+  },
+  {
+   "t": "tbl",
+   "title": "Concentration- vs time-dependent killing",
+   "star": true,
+   "w": 2,
+   "cols": [
+    "",
+    "Concentration-dependent",
+    "Time-dependent"
+   ],
+   "rows": [
+    [
+     "Goal",
+     "Maximize the peak",
+     "Maximize time above MIC"
+    ],
+    [
+     "Key parameter",
+     "Cmax/MIC or AUC/MIC",
+     "T > MIC (≥ 4× MIC)"
+    ],
+    [
+     "★ Examples",
+     "**Aminoglycosides, fluoroquinolones**",
+     "**β-lactams, linezolid, erythromycin, macrolides, tetracycline**"
+    ],
+    [
+     "Post-antibiotic effect",
+     "Significant",
+     "Minimal to modest"
+    ],
+    [
+     "Dosing",
+     "Less frequent; load high (once daily)",
+     "Continuous infusion or smaller, frequent doses"
+    ],
+    [
+     "Clinical course",
+     "Rapid drop in bacterial load",
+     "Needs 48–72 h exposure; fever lyses by day 3"
+    ]
+   ]
+  },
+  {
+   "t": "tbl",
+   "title": "Special dosing situations",
+   "cols": [
+    "Situation",
+    "Do this"
+   ],
+   "rows": [
+    [
+     "★ Sepsis with third-spacing",
+     "Larger Vd dilutes drug → **loading dose**; time-dependent drug (β-lactam): frequent dosing or extended/continuous infusion"
+    ],
+    [
+     "★ AKI + renally cleared concentration-dependent drug (aminoglycoside)",
+     "Keep the **full dose** (high peak) but **lengthen the interval**, guided by levels"
+    ]
+   ]
+  },
+  {
+   "t": "h",
+   "x": "B. Pharmacokinetics"
+  },
+  {
+   "t": "tbl",
+   "title": "Food and bioavailability",
+   "star": true,
+   "w": 2,
+   "cols": [
+    "Decreased",
+    "Increased",
+    "Unchanged"
+   ],
+   "rows": [
+    [
+     "Ampicillin, cefaclor, isoniazid, cloxacillin, norfloxacin, tetracycline, erythromycin, rifampicin",
+     "Nitrofurantoin, griseofulvin, cefuroxime, fusidic acid",
+     "Amoxicillin, co-amoxiclav, cefalexin, cefixime, chloramphenicol, ciprofloxacin, ofloxacin, levofloxacin, moxifloxacin, clarithromycin, clindamycin, cotrimoxazole, doxycycline, linezolid, metronidazole"
+    ]
+   ],
+   "note": "★ Average gastric emptying time 2 h. ★ Fluoroquinolones and tetracyclines chelate Al, Mg, Ca, Fe (antacids, dairy, iron) → separate doses by several hours."
+  },
+  {
+   "t": "tbl",
+   "title": "CSF penetration",
+   "cols": [
+    "Category",
+    "Drugs"
+   ],
+   "rows": [
+    [
+     "Excellent even without inflammation",
+     "Sulfonamides, chloramphenicol, trimethoprim, metronidazole, rifampicin, isoniazid, fluconazole, flucytosine"
+    ],
+    [
+     "Good only with inflammation",
+     "3rd/4th-gen cephalosporins, imipenem-cilastatin, meropenem, aztreonam, ciprofloxacin, vancomycin"
+    ],
+    [
+     "Minimal even with inflammation",
+     "Aminoglycosides, tetracyclines, lincosamides, macrolides"
+    ],
+    [
+     "None even with inflammation",
+     "Polymyxins, 1st/2nd-gen cephalosporins, amphotericin B"
+    ]
+   ],
+   "note": "Hard-to-reach sites: BBB, eye, prostate, bone. CSF level must be > 10× MBC. ★ Protein (albumin) binding affects distribution; ★ penetration depends on molecular size and lipid solubility."
+  },
+  {
+   "t": "tbl",
+   "title": "Route of excretion",
+   "cols": [
+    "Route",
+    "Drugs"
+   ],
+   "rows": [
+    [
+     "Hepatobiliary",
+     "Nafcillin, erythromycin, rifampicin, clindamycin, chloramphenicol, doxycycline, cefoperazone, metronidazole"
+    ],
+    [
+     "Renal + biliary",
+     "Ampicillin, oxacillin, isoniazid, ceftriaxone"
+    ],
+    [
+     "★ Renal (most drugs)",
+     "Penicillin G, methicillin, aminoglycosides, polymyxins, tetracyclines, sulfonamides, vancomycin, ciprofloxacin, most cephalosporins"
+    ]
+   ],
+   "note": "★ For renally cleared drugs: check creatinine, compute eGFR, adjust the dose."
+  },
+  {
+   "t": "tbl",
+   "title": "Dose adjustment in low eGFR",
+   "w": 2,
+   "cols": [
+    "Adjustment",
+    "Examples"
+   ],
+   "rows": [
+    [
+     "None or minor (full dose)",
+     "Amoxicillin, ampicillin, azithromycin, ceftriaxone, ciprofloxacin, clarithromycin, clindamycin, doxycycline, fluconazole, isoniazid, metronidazole, piperacillin, rifampin, cloxacillin, erythromycin\n• Mnemonic **NOT CLeARD**: nafcillin, oxacillin, tigecycline, clindamycin, linezolid, azithromycin, rifampicin, doxycycline"
+    ],
+    [
+     "Moderate (monitor electrolytes)",
+     "Cefazolin, cefepime, cefixime, cefuroxime, cefalexin, ceftazidime, imipenem, meropenem, penicillin G, TMP-SMX (watch K⁺ → hyperkalemia)"
+    ],
+    [
+     "Marked (drug levels needed)",
+     "Amikacin, gentamicin, streptomycin, tobramycin, ethambutol, flucytosine, vancomycin (trough levels)"
+    ],
+    [
+     "Contraindicated",
+     "Methenamine, nitrofurantoin, tetracyclines **except doxycycline**"
+    ]
+   ]
+  },
+  {
+   "t": "h",
+   "x": "C. Clinical pearls"
+  },
+  {
+   "t": "tbl",
+   "title": "Combination therapy",
+   "cols": [
+    "Effect",
+    "Mechanism / example"
+   ],
+   "rows": [
+    [
+     "Synergism (FIC < 0.5)",
+     "Sequential block (cotrimoxazole)\n• β-lactamase inhibitor + β-lactam (co-amoxiclav)\n• ↑ Uptake (penicillin + aminoglycoside)"
+    ],
+    [
+     "Antagonism (FIC ≥ 4)",
+     "Static drug blunts a cidal one (β-lactam + tetracycline)\n• β-lactamase induction (imipenem, cefoxitin)"
+    ],
+    [
+     "Indifference",
+     "No difference vs either drug alone"
+    ]
+   ],
+   "note": "Routine combinations just to widen coverage promote resistance and superinfection; combine only for synergy, mixed infection or resistance prevention (e.g., TB)."
+  },
+  {
+   "t": "tbl",
+   "title": "Mechanisms of acquired resistance",
+   "cols": [
+    "Mechanism",
+    "Examples"
+   ],
+   "rows": [
+    [
+     "↓ Uptake / ↑ efflux",
+     "Tetracyclines, quinolones, aminoglycosides, chloramphenicol"
+    ],
+    [
+     "Enzymatic inactivation",
+     "Penicillins (β-lactamase), chloramphenicol"
+    ],
+    [
+     "↓ Activation of prodrug",
+     "Flucytosine"
+    ],
+    [
+     "↑ Antagonist metabolite",
+     "Sulfonamides"
+    ],
+    [
+     "Altered target amount",
+     "Trimethoprim"
+    ],
+    [
+     "↓ Target affinity",
+     "Penicillins (PBP change: MRSA, PRSP, enterococci), vancomycin, macrolides, aminoglycosides, rifampicin"
+    ]
+   ]
+  },
+  {
+   "t": "tbl",
+   "title": "Why good antibiotics fail",
+   "cols": [
+    "Factor",
+    "Causes"
+   ],
+   "rows": [
+    [
+     "Microbe",
+     "Wrong diagnosis, resistance, superinfection, high load, missed mixed infection"
+    ],
+    [
+     "Host",
+     "Poor defenses, poor absorption, impaired elimination, foreign body (IV site, catheter, NGT), anatomic defect"
+    ],
+    [
+     "Drug",
+     "Wrong drug/dose/route/duration, interactions, storage damage, ★ poor penetration (abscess, CSF, bone)"
+    ]
+   ]
+  },
+  {
+   "t": "tbl",
+   "title": "Antimicrobials to avoid in pregnancy (SAFe Moms Take Really Good Care)",
+   "cols": [
+    "Drug",
+    "Risk"
+   ],
+   "rows": [
+    [
+     "Sulfonamides",
+     "Folate antagonism: neural tube defects, kernicterus, ototoxicity"
+    ],
+    [
+     "Aminoglycosides",
+     "Ototoxicity"
+    ],
+    [
+     "Fluoroquinolones",
+     "Cartilage damage"
+    ],
+    [
+     "Erythromycin",
+     "Avoid"
+    ],
+    [
+     "Metronidazole",
+     "Newer data: no teratogenic risk for BV/trichomoniasis"
+    ],
+    [
+     "Tetracyclines, ribavirin, griseofulvin, chloramphenicol",
+     "Avoid"
+    ]
+   ],
+   "note": "FDA categories: A no risk in women · B animal safe · C animal toxic, benefit may outweigh · D human risk · X contraindicated."
+  },
+  {
+   "t": "tbl",
+   "title": "General adverse reactions",
+   "cols": [
+    "Type",
+    "Example"
+   ],
+   "rows": [
+    [
+     "Idiosyncratic",
+     "Gene-mediated, rare (chloramphenicol)"
+    ],
+    [
+     "Toxic",
+     "Ototoxicity, nephrotoxicity, cardiomyopathy, blurred vision, neuropathy"
+    ],
+    [
+     "Biologic / metabolic",
+     "Loss of flora → _C. difficile_ diarrhea; ↑ glucose or triglycerides"
+    ],
+    [
+     "Treatment failure / relapse",
+     "Innate resistance; partial treatment"
+    ],
+    [
+     "Masking",
+     "Hides infection elsewhere (e.g., hepatic abscess)"
+    ]
+   ]
+  },
+  {
+   "t": "tbl",
+   "title": "Stewardship: the D's",
+   "cols": [
+    "D",
+    "Meaning"
+   ],
+   "rows": [
+    [
+     "Diagnosis",
+     "Know what you treat"
+    ],
+    [
+     "Drug",
+     "Good coverage, low toxicity"
+    ],
+    [
+     "Dose",
+     "Right dose and interval"
+    ],
+    [
+     "Duration",
+     "Has a stop date"
+    ],
+    [
+     "Debridement / drainage",
+     "Remove the source"
+    ],
+    [
+     "De-escalation",
+     "Narrow when improving or bacteremia clears"
+    ]
+   ],
+   "note": "★ Self-medication, OTC sale, recycled prescriptions, inappropriate prescribing and incomplete courses drive resistance (antibiogram)."
+  }
+ ]
+}

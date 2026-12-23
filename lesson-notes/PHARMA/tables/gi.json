@@ -1,0 +1,871 @@
+{
+ "slug": "gi",
+ "title": "GI Drugs and Pharmaconutrition",
+ "by": "Dr. Ruiz",
+ "blocks": [
+  {
+   "t": "h",
+   "x": "A. Core concepts"
+  },
+  {
+   "t": "tbl",
+   "title": "Acid peptic diseases at a glance",
+   "cols": [
+    "Condition",
+    "Key features",
+    "Drug approach"
+   ],
+   "rows": [
+    [
+     "PUD",
+     "• Burning epigastric pain, worse with hunger/NSAIDs, relieved by antacids\n• Night pain 12–3 AM\n• GU ↔ NSAIDs; DU ↔ H. pylori (≥95%)",
+     "• ★ PPI heals >90%: **DU 4–6 wk**, **GU 6–8 wk**\n• Eradicate H. pylori; stop NSAID"
+    ],
+    [
+     "GERD",
+     "• Heartburn, acid taste\n• NERD = symptoms, normal endoscopy\n• Extraesophageal: cough, asthma, arrhythmia",
+     "• PPI = most effective (erosive 2 mo; NERD 2 wk–1 mo)\n• PPI trial BID × 2 wk = clinical diagnosis"
+    ],
+    [
+     "Non-ulcer dyspepsia",
+     "• Bloating, fullness, burping\n• No ulcer on endoscopy",
+     "• Symptom relief; PPI not superior to H2RA\n• Prokinetic if dysmotility"
+    ],
+    [
+     "Stress ulcer",
+     "• ICU, multiorgan failure, head trauma/brain surgery",
+     "• PPI or IV H2RA → pH >4\n• pH >6 if bleeding"
+    ],
+    [
+     "Gastrinoma (ZES)",
+     "• Acid hypersecretion (non-HP, non-NSAID ulcer)",
+     "• Very high-dose PPI (omeprazole 60–120 mg/d) → BAO <5–10 mEq/h"
+    ]
+   ],
+   "w": 2
+  },
+  {
+   "t": "tbl",
+   "title": "Acid secretion pathways & where drugs act",
+   "cols": [
+    "Pathway",
+    "Mediator → receptor",
+    "Signal",
+    "Drug that blocks"
+   ],
+   "rows": [
+    [
+     "Neural (cephalic)",
+     "ACh → M3",
+     "↑ Ca²⁺",
+     "Muscarinic antagonists (no longer used: side effects)"
+    ],
+    [
+     "Hormonal",
+     "Gastrin (antral G cells) → CCK2",
+     "↑ Ca²⁺",
+     "—"
+    ],
+    [
+     "Paracrine",
+     "Histamine (ECL cells) → H2",
+     "↑ cAMP",
+     "**H2RAs** (reversible)"
+    ],
+    [
+     "Final common path",
+     "H+/K+ ATPase (proton pump)",
+     "H+ out, K+ in",
+     "**PPIs** (irreversible)\n**PCABs** (K+-competitive)"
+    ],
+    [
+     "Secreted acid",
+     "H+ in lumen",
+     "—",
+     "**Antacids** neutralize"
+    ]
+   ],
+   "w": 2,
+   "note": "Blocking one receptor leaves the other two; blocking the pump stops all three. Basal 1–5, maximal 6–40 mEq/h."
+  },
+  {
+   "t": "flow",
+   "title": "PPI: from capsule to blocked pump",
+   "nodes": [
+    {
+     "x": "Enteric-coated acid-labile prodrug"
+    },
+    {
+     "x": "Absorbed in small intestine (food ↓ BA ~50%)",
+     "a": "empty stomach"
+    },
+    {
+     "x": "Trapped & protonated in acidic canaliculus"
+    },
+    {
+     "x": "Converted to thiophilic sulfenamide",
+     "c": "amber"
+    },
+    {
+     "x": "Covalent, irreversible H+/K+ ATPase block",
+     "c": "dark"
+    },
+    {
+     "x": "Acid ↓ ~24 h; new pumps in ~18 h",
+     "c": "green"
+    }
+   ],
+   "note": "★ Give 30 min–1 h before breakfast: peak level meets maximally stimulated pumps. Full effect after 3–4 days."
+  },
+  {
+   "t": "h",
+   "x": "B. Drug summary"
+  },
+  {
+   "t": "tbl",
+   "title": "Proton pump inhibitors: class profile",
+   "cols": [
+    "",
+    "Details"
+   ],
+   "rows": [
+    [
+     "Drugs",
+     "Omeprazole (prototype), esomeprazole, lansoprazole, pantoprazole, rabeprazole"
+    ],
+    [
+     "MOA",
+     "• Substituted benzimidazole prodrug\n• Irreversible block of H+/K+ ATPase\n• Blocks fasting + meal-stimulated acid (90–98% of 24-h secretion)"
+    ],
+    [
+     "PK",
+     "• Short t½ (~1.5 h) but 24-h action\n• Hepatic CYP2C19/3A4; negligible renal clearance → ★ no renal dose change (elderly)"
+    ],
+    [
+     "Uses",
+     "• GERD (DOC), PUD, NSAID ulcers (lets NSAID continue)\n• H. pylori triple therapy\n• Bleeding ulcer (IV), stress ulcer, ZES"
+    ],
+    [
+     "Adverse effects",
+     "• Diarrhea (most common), headache, abdominal pain\n• Long term: ↓ B12, Fe, Ca, Mg, Zn\n• Pneumonia (CAP/HAP), _C. difficile_\n• ↑ Gastrin → ECL hyperplasia"
+    ],
+    [
+     "Interactions",
+     "↓ Acid → ↓ absorption of **ketoconazole, digoxin**"
+    ],
+    [
+     "Pregnancy",
+     "Not teratogenic in animals; may be given even in 3rd trimester"
+    ]
+   ],
+   "w": 2,
+   "star": true
+  },
+  {
+   "t": "tbl",
+   "title": "PPIs: individual drugs",
+   "cols": [
+    "Drug",
+    "pKa",
+    "Usual dose",
+    "Notes"
+   ],
+   "rows": [
+    [
+     "Omeprazole",
+     "4",
+     "40 mg OD",
+     "Prototype; 20 mg no longer used"
+    ],
+    [
+     "Esomeprazole",
+     "4",
+     "40 mg OD",
+     "BA >80%"
+    ],
+    [
+     "Lansoprazole",
+     "4",
+     "30 mg OD",
+     "BA >80%"
+    ],
+    [
+     "Pantoprazole",
+     "3.9",
+     "40 mg OD",
+     "BA 77%"
+    ],
+    [
+     "★ Rabeprazole",
+     "5 (highest)",
+     "20 mg OD",
+     "• Faster activation → faster onset\n• Not CYP-metabolized (thioether) → for fast CYP metabolizers"
+    ]
+   ],
+   "note": "All PPIs have equal efficacy at comparable doses."
+  },
+  {
+   "t": "tbl",
+   "title": "★ PCAB vs PPI",
+   "cols": [
+    "",
+    "PCAB (vonoprazan, tegoprazan)",
+    "PPI"
+   ],
+   "rows": [
+    [
+     "Binding",
+     "Reversible, K+-competitive",
+     "Irreversible, covalent"
+    ],
+    [
+     "Needs acid activation",
+     "No",
+     "Yes (prodrug)"
+    ],
+    [
+     "Max suppression",
+     "Day 1",
+     "3–5 days"
+    ],
+    [
+     "CYP2C19 / meals",
+     "No influence",
+     "Influenced (except rabeprazole for CYP)"
+    ],
+    [
+     "Night acid control",
+     "Better",
+     "Nocturnal breakthrough"
+    ],
+    [
+     "H. pylori triple therapy",
+     "92.6% eradication",
+     "75.9%"
+    ],
+    [
+     "Severe reflux esophagitis healing",
+     "88–96%",
+     "53.9–82.6%"
+    ],
+    [
+     "Long-term AEs",
+     "Hypergastrinemia, pneumonia, SIBO, _C. difficile_",
+     "Similar"
+    ]
+   ]
+  },
+  {
+   "t": "tbl",
+   "title": "H2 receptor antagonists",
+   "cols": [
+    "Drug",
+    "Potency",
+    "Usual dose (GU/DU)",
+    "Notes"
+   ],
+   "rows": [
+    [
+     "Cimetidine",
+     "1",
+     "800 mg HS or 400 mg BID",
+     "• Prototype; off the market\n• Most CYP inhibition\n• Antiandrogen: gynecomastia, impotence, galactorrhea"
+    ],
+    [
+     "Ranitidine",
+     "4–10×",
+     "300 mg HS or 150 mg BID",
+     "Most commonly given"
+    ],
+    [
+     "Nizatidine",
+     "4–10×",
+     "300 mg HS or 150 mg BID",
+     "Negligible CYP effect"
+    ],
+    [
+     "Famotidine",
+     "20–50× (highest)",
+     "40 mg HS or 20 mg BID",
+     "• Longest IV duration (10–12 h)\n• Negligible CYP effect; no ethanol interaction"
+    ]
+   ],
+   "w": 2,
+   "note": "Single dose → give at bedtime (peak histamine/nocturnal acid)."
+  },
+  {
+   "t": "tbl",
+   "title": "H2RAs: class profile",
+   "cols": [
+    "",
+    "Details"
+   ],
+   "rows": [
+    [
+     "MOA",
+     "Reversible H2 block → ↓ acid 60–70%; blocks **>90% nocturnal** acid"
+    ],
+    [
+     "PK",
+     "• Food does not affect absorption\n• Cross BBB & placenta; in breast milk\n• Renal clearance → adjust in renal disease; ↓ 50% in elderly"
+    ],
+    [
+     "Uses",
+     "• Uncontrolled nocturnal acid\n• Uncomplicated PUD (4–8 wk)\n• Stress bleeding: IV, pH >4\n• **Not** for erosive GERD; no role in H. pylori"
+    ],
+    [
+     "Interactions",
+     "• CYP: cimetidine > ranitidine > others → theophylline, phenytoin, lidocaine, quinidine, warfarin\n• Compete with procainamide (renal secretion)\n• ↑ Ethanol BA (except famotidine)"
+    ],
+    [
+     "Adverse effects",
+     "• ★ CNS confusion, delirium (elderly, ICU, renal/hepatic dz)\n• Bradycardia with rapid IV\n• Avoid in breastfeeding"
+    ]
+   ],
+   "star": true
+  },
+  {
+   "t": "tbl",
+   "title": "Antacids",
+   "cols": [
+    "Preparation",
+    "Speed / ANC",
+    "Absorbed?",
+    "Adverse effects"
+   ],
+   "rows": [
+    [
+     "Sodium bicarbonate",
+     "Fast / high",
+     "Yes",
+     "Metabolic alkalosis, fluid retention, belching (CO₂)"
+    ],
+    [
+     "Calcium carbonate",
+     "Fast / moderate",
+     "No",
+     "Hypercalcemia, nephrolithiasis, milk-alkali syndrome, belching"
+    ],
+    [
+     "Aluminum hydroxide",
+     "Slow / high",
+     "No",
+     "**Constipation**, hypophosphatemia, osteoporosis"
+    ],
+    [
+     "Magnesium hydroxide",
+     "Slow / high",
+     "No",
+     "**Osmotic diarrhea**, hypermagnesemia"
+    ]
+   ],
+   "w": 2,
+   "note": "Al + Mg combined to cancel constipation/diarrhea. ★ Antacids bind iron, tetracyclines, FQs → iron 1–2 h before or 4 h after."
+  },
+  {
+   "t": "tbl",
+   "title": "Antacid basics",
+   "cols": [
+    "",
+    "Details"
+   ],
+   "rows": [
+    [
+     "ANC",
+     "mEq of 1N HCl brought to **pH 3.5** in 15 min; minimum 5 mEq/dose"
+    ],
+    [
+     "Duration",
+     "Fasting 30 min; with meals 2–3 h"
+    ],
+    [
+     "Timing",
+     "1–3 h after meals + bedtime (7×/day → poor compliance)"
+    ],
+    [
+     "Ideal antacid",
+     "Non-absorbable, good ANC, few side effects"
+    ],
+    [
+     "Role today",
+     "Immediate symptom (pain) relief only"
+    ]
+   ]
+  },
+  {
+   "t": "tbl",
+   "title": "★ Agents that enhance mucosal defense",
+   "cols": [
+    "Drug",
+    "MOA",
+    "Use / dosing",
+    "Adverse effects"
+   ],
+   "rows": [
+    [
+     "Sucralfate",
+     "• Sulfated disaccharide; needs acid pH\n• Binds necrotic ulcer base → barrier (6 h)\n• ↑ PG, bicarbonate; binds bile salts",
+     "• 1 g QID on empty stomach\n• Good for bile reflux",
+     "Constipation (Al salt); not absorbed"
+    ],
+    [
+     "Colloidal bismuth",
+     "• Coats ulcer; inhibits pepsin; ↑ PG, mucus, HCO₃\n• Direct anti-H. pylori action",
+     "• QID × 14 days\n• First H. pylori agent (+ metronidazole/tetracycline → 98% healing)",
+     "Black stools, salicylate toxicity"
+    ],
+    [
+     "Misoprostol",
+     "PGE1 analog: ↓ acid + mucosal protection",
+     "Prevents NSAID ulcers",
+     "Uterine contractions → **contraindicated in pregnancy** (abortifacient)"
+    ],
+    [
+     "Rebamipide",
+     "↑ Mucosal PG; antioxidant (ROS scavenger)",
+     "Mucosal protection",
+     "No uterine contractions"
+    ]
+   ],
+   "w": 2
+  },
+  {
+   "t": "tbl",
+   "title": "H. pylori eradication",
+   "cols": [
+    "",
+    "Details"
+   ],
+   "rows": [
+    [
+     "Regimen",
+     "PPI- or PCAB-based **triple therapy** BID × 10–14 days"
+    ],
+    [
+     "Components",
+     "• PPI 40 mg\n• Amoxicillin 1 g\n• Clarithromycin 500 mg"
+    ],
+    [
+     "If allergic",
+     "Metronidazole 500 mg TID or tetracycline 500 mg QID"
+    ],
+    [
+     "Why add PPI",
+     "↑ pH → less antibiotic (clarithromycin) degradation, lower MIC, hostile to H. pylori, better antibiotic transport into gastric juice"
+    ],
+    [
+     "Goal",
+     "Eradication ≥80%; prevents recurrence"
+    ]
+   ]
+  },
+  {
+   "t": "tbl",
+   "title": "Prokinetic agents",
+   "cols": [
+    "Drug",
+    "MOA",
+    "Uses",
+    "Adverse effects"
+   ],
+   "rows": [
+    [
+     "Bethanechol",
+     "M3 agonist",
+     "Old GERD drug (no longer used)",
+     "—"
+    ],
+    [
+     "★ Neostigmine",
+     "AChE inhibitor → ↑ ACh; only agent acting from stomach to colon",
+     "★ Acute colonic pseudo-obstruction (**Ogilvie syndrome**)",
+     "Cholinergic effects"
+    ],
+    [
+     "Metoclopramide",
+     "D2 antagonist (crosses BBB); ↑ LES tone, gastric emptying; ★ blocks CTZ",
+     "GERD (with antisecretory), gastroparesis, NUD, vomiting",
+     "Hyperprolactinemia; **EPS**, tardive dyskinesia, restlessness"
+    ],
+    [
+     "Domperidone",
+     "D2 antagonist (does **not** cross BBB)",
+     "Same + ↑ postpartum lactation",
+     "Well tolerated; ★ **QT prolongation**, arrhythmia; hyperprolactinemia"
+    ],
+    [
+     "★ Itopride",
+     "Prokinetic",
+     "Dyspepsia",
+     "Little cardiac risk (vs domperidone)"
+    ],
+    [
+     "Erythromycin, azithromycin",
+     "Motilin receptor agonist → ↑ MMC",
+     "IV erythromycin for gastroparesis; post-op",
+     "Abdominal cramps; tolerance develops fast"
+    ]
+   ],
+   "w": 2,
+   "note": "D2 antagonists act only on upper GI (no SI/colon effect) → not for chronic constipation (use neostigmine)."
+  },
+  {
+   "t": "tbl",
+   "title": "Laxatives",
+   "cols": [
+    "Class / drugs",
+    "MOA",
+    "Onset",
+    "Adverse effects / notes"
+   ],
+   "rows": [
+    [
+     "Bulk-forming: psyllium, methylcellulose, bran",
+     "Swell with water → distension → peristalsis",
+     "1–3 days (24–48 h)",
+     "Bloating, flatus; gel bolus can obstruct"
+    ],
+    [
+     "Osmotic: Mg hydroxide (MoM), Mg citrate, Na phosphate, sorbitol, lactulose, PEG",
+     "Non-absorbable → ↑ fecal water",
+     "1–3 h (high dose)",
+     "• Volume depletion, electrolytes (↑ Mg in renal failure; ↓Ca ↓K ↑PO₄ ↑Na)\n• PEG: bowel prep, few cramps"
+    ],
+    [
+     "Softeners: docusate, glycerin, mineral oil",
+     "Surfactant lets water/lipid into stool",
+     "1–3 days",
+     "Mineral oil long term → ↓ ADEK"
+    ],
+    [
+     "★ Anthraquinones: aloe, senna, cascara",
+     "Hydrolyzed in colon → stimulate ENS + secretion",
+     "★ 6–12 h oral; 2 h rectal",
+     "**Melanosis coli**; dependence, atonic colon"
+    ],
+    [
+     "Bisacodyl (diphenylmethane)",
+     "Stimulant",
+     "6–10 h oral; 30–60 min rectal",
+     "Dependence with chronic use"
+    ],
+    [
+     "★ Castor oil",
+     "Hydrolyzed in upper SI → **ricinoleic acid** (irritant)",
+     "1–3 h",
+     "—"
+    ],
+    [
+     "5-HT4 agonists: tegaserod, prucalopride",
+     "Stimulate enteric neurons → peristaltic reflex",
+     "—",
+     "Tegaserod: QT/CV events (withdrawn)"
+    ],
+    [
+     "Opioid antagonists: methylnaltrexone (SQ), alvimopan (PO)",
+     "Block peripheral μ receptors (no loss of analgesia)",
+     "—",
+     "• Methylnaltrexone: opioid-induced constipation (palliative)\n• Alvimopan: post-op ileus\n• CV toxicity"
+    ],
+    [
+     "Cl⁻ channel activators: lubiprostone, linaclotide",
+     "Open SI Cl⁻ channels → Cl⁻-rich fluid",
+     "Lubiprostone: BM <24 h",
+     "• Chronic constipation, IBS-C\n• Lubiprostone: nausea, Cat C\n• Linaclotide: diarrhea; not in children"
+    ]
+   ],
+   "w": 2,
+   "note": "Before laxatives: fiber, fluids, exercise, toilet training (gastrocolic reflex is strongest in the morning)."
+  },
+  {
+   "t": "tbl",
+   "title": "Antidiarrheals",
+   "cols": [
+    "Drug",
+    "MOA",
+    "Uses",
+    "Notes"
+   ],
+   "rows": [
+    [
+     "★ Loperamide",
+     "Peripheral μ-opioid agonist; does not cross BBB",
+     "Mild–moderate acute diarrhea (2 mg 1–4×/d)",
+     "Very high doses: misuse, dependence, arrhythmia"
+    ],
+    [
+     "★ Diphenoxylate + atropine",
+     "Opioid; crosses BBB at high dose",
+     "Diarrhea",
+     "Atropine added to discourage abuse"
+    ],
+    [
+     "Cholestyramine, colestipol, colesevelam",
+     "Bind bile salts",
+     "Bile-acid diarrhea (post-cholecystectomy, ileal resection)",
+     "Bloating, constipation, impaction"
+    ],
+    [
+     "★ Octreotide (somatostatin analog)",
+     "↓ Intestinal & pancreatic secretion; slows motility",
+     "Carcinoid, VIPoma, pancreatic fistula, variceal bleed",
+     "Gallstones/sludge, steatorrhea, bradycardia, glucose changes, hypothyroidism"
+    ]
+   ],
+   "w": 2,
+   "note": "Opioid antidiarrheals: avoid in bloody diarrhea, high fever, toxicity → toxic megacolon."
+  },
+  {
+   "t": "tbl",
+   "title": "Antiemetics",
+   "cols": [
+    "Class",
+    "Drugs",
+    "Best for",
+    "Adverse effects"
+   ],
+   "rows": [
+    [
+     "★ 5-HT3 antagonists",
+     "**Ondansetron**, granisetron, dolasetron, palonosetron",
+     "★ Chemo, post-op, post-radiation vomiting (IV 30 min before chemo)",
+     "Headache, dizziness, constipation; QT (dolasetron)"
+    ],
+    [
+     "Phenothiazines / butyrophenones",
+     "Prochlorperazine, promethazine; droperidol, haloperidol",
+     "Chemo; droperidol for PONV",
+     "EPS, hypotension, QT, sedation"
+    ],
+    [
+     "Benzamides",
+     "Metoclopramide, trimethobenzamide",
+     "Chemo-induced; prokinetic",
+     "EPS, dystonia, restlessness"
+    ],
+    [
+     "H1 antihistamines",
+     "Diphenhydramine, meclizine, cyclizine",
+     "**Motion sickness**, vertigo (meclizine)",
+     "Sedation, anticholinergic effects"
+    ],
+    [
+     "Anticholinergic",
+     "Scopolamine (hyoscine)",
+     "**Motion sickness** (one of the best)",
+     "Dry mouth, blurred vision, retention"
+    ],
+    [
+     "★ NK1 antagonists",
+     "Aprepitant, fosaprepitant (IV)",
+     "★ Acute + delayed CINV, with 5-HT3 antagonist + steroid",
+     "CYP3A4 metabolism"
+    ],
+    [
+     "Cannabinoids",
+     "Dronabinol, nabilone",
+     "CINV; appetite stimulant",
+     "Euphoria, dysphoria, sedation"
+    ],
+    [
+     "Corticosteroids",
+     "Dexamethasone, methylprednisolone",
+     "Boost 5-HT3 antagonists in CINV",
+     "—"
+    ],
+    [
+     "Benzodiazepines",
+     "Lorazepam, diazepam",
+     "**Anticipatory** (anxiety) vomiting",
+     "Sedation"
+    ]
+   ],
+   "w": 2
+  },
+  {
+   "t": "tbl",
+   "title": "IBS, gallstone & pancreatic drugs",
+   "cols": [
+    "Drug",
+    "MOA",
+    "Uses",
+    "Notes"
+   ],
+   "rows": [
+    [
+     "★ Dicyclomine, hyoscyamine (e.g. Buscopan)",
+     "Antimuscarinic on enteric plexus & smooth muscle",
+     "Abdominal pain in IBS",
+     "High dose: dry mouth, retention, constipation (watch IBS-C)"
+    ],
+    [
+     "Ursodiol (UDCA)",
+     "Expands bile acid pool (<5% → 30–50%); ↓ biliary cholesterol",
+     "• Small (<5–10 mm) **cholesterol** stones if no surgery\n• Rapid weight loss; early biliary cirrhosis",
+     "10 mg/kg/d × 12–24 mo; ~50% success; cholecystectomy is definitive"
+    ],
+    [
+     "Pancrelipase",
+     "Enriched pancreatic enzymes",
+     "Exocrine insufficiency (<10% secretion): chronic pancreatitis, CF, resection",
+     "Acid-labile → enteric-coated or with PPI/H2RA; with meals; hyperuricosuria"
+    ],
+    [
+     "Pancreatin",
+     "Amylase + lipase + protease (low)",
+     "Same (rarely used now)",
+     "—"
+    ]
+   ],
+   "w": 2
+  },
+  {
+   "t": "flow",
+   "title": "Upper GI bleeding: which drug?",
+   "nodes": [
+    {
+     "x": "Upper GI bleeding"
+    },
+    {
+     "alt": [
+      {
+       "x": "Variceal (cirrhosis → portal HTN)",
+       "c": "amber"
+      },
+      {
+       "x": "Non-variceal (PUD)",
+       "c": "amber"
+      }
+     ]
+    },
+    {
+     "alt": [
+      {
+       "x": "★ Somatostatin/octreotide (DOC if no endoscopy) + band ligation",
+       "c": "green"
+      },
+      {
+       "x": "★ IV PPI 80 mg bolus → 8 mg/h (pH >6)",
+       "c": "green"
+      }
+     ]
+    },
+    {
+     "alt": [
+      {
+       "x": "★ Prophylaxis: propranolol, nadolol",
+       "c": "green"
+      },
+      {
+       "x": "Endoscopic therapy (epinephrine, cautery)",
+       "c": "gray"
+      }
+     ]
+    }
+   ],
+   "note": "★ Octreotide is for variceal bleeding, not bleeding ulcers. Never give β-blockers during active bleeding (worsens hypotension)."
+  },
+  {
+   "t": "tbl",
+   "title": "Drugs for variceal bleeding",
+   "cols": [
+    "Drug",
+    "MOA",
+    "Use",
+    "Notes"
+   ],
+   "rows": [
+    [
+     "★ Somatostatin, octreotide",
+     "↓ Portal & splanchnic flow (↓ glucagon, vasoconstriction)",
+     "Active bleeding; DOC if endoscopy not possible",
+     "Somatostatin 250 mcg/h, octreotide 50 mcg/h × 3–5 d; somatostatin IV only"
+    ],
+    [
+     "Vasopressin, terlipressin",
+     "Splanchnic arterial vasoconstriction → ↓ portal pressure",
+     "Active bleeding",
+     "Not first choice: MI, HTN, mesenteric infarction"
+    ],
+    [
+     "★ Propranolol, nadolol (nonselective β-blockers)",
+     "β1: ↓ CO; β2 block: unopposed α → splanchnic vasoconstriction",
+     "Primary + secondary prophylaxis",
+     "Better than β1-selective; not in active bleeding"
+    ]
+   ],
+   "w": 2
+  },
+  {
+   "t": "h",
+   "x": "C. Pearls"
+  },
+  {
+   "t": "tbl",
+   "title": "High-yield pearls",
+   "cols": [
+    "Question",
+    "Answer"
+   ],
+   "rows": [
+    [
+     "Fastest-onset PPI (highest pKa)",
+     "★ Rabeprazole"
+    ],
+    [
+     "PPI not metabolized by CYP",
+     "Rabeprazole"
+    ],
+    [
+     "When to give PPI",
+     "★ 30 min–1 h before breakfast"
+    ],
+    [
+     "Most potent H2RA",
+     "Famotidine"
+    ],
+    [
+     "H2RA with endocrine effects",
+     "Cimetidine"
+    ],
+    [
+     "PPI vs H2RA in elderly",
+     "★ PPI: no renal adjustment, no confusion"
+    ],
+    [
+     "Immediate pain relief",
+     "Antacids"
+    ],
+    [
+     "Contraindicated in pregnancy",
+     "Misoprostol"
+    ],
+    [
+     "Black stools",
+     "Bismuth"
+    ],
+    [
+     "Ogilvie syndrome",
+     "★ Neostigmine"
+    ],
+    [
+     "Melanosis coli",
+     "Anthraquinones (senna, cascara, aloe)"
+    ],
+    [
+     "Antiemetic for motion sickness",
+     "Scopolamine, H1 antihistamines"
+    ],
+    [
+     "Anticipatory vomiting",
+     "Benzodiazepines"
+    ],
+    [
+     "Pharmaconutrition",
+     "★ Nutrients given above usual dietary amounts to modulate immune/inflammatory response: glutamine (PN, burns/trauma), selenium (critically ill), fish oil (ARDS)"
+    ]
+   ],
+   "w": 2
+  }
+ ]
+}

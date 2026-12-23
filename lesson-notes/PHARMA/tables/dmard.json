@@ -1,0 +1,778 @@
+{
+ "slug": "dmard",
+ "title": "DMARDs",
+ "by": "Dr. Chiong-Manaysay",
+ "blocks": [
+  {
+   "t": "h",
+   "x": "A. Core concepts"
+  },
+  {
+   "t": "tbl",
+   "title": "★ Rheumatoid arthritis at a glance",
+   "cols": [
+    "Feature",
+    "Key point"
+   ],
+   "rows": [
+    [
+     "Nature",
+     "**Autoimmune** disease mainly of the **joints** → deformity and damage if untreated"
+    ],
+    [
+     "Joints",
+     "Small joints (**MCP, PIP**), bilateral/symmetric; swelling, tenderness; ulnar deviation"
+    ],
+    [
+     "Stiffness",
+     "**Morning stiffness > 1 hour**, improves with movement"
+    ],
+    [
+     "Systemic",
+     "Fatigue, low-grade fever, weight loss (\"B symptoms\")"
+    ],
+    [
+     "Labs",
+     "**RF (+), anti-CCP (+)**, ↑ ESR/CRP; ANA (−)"
+    ],
+    [
+     "X-ray",
+     "Periarticular osteopenia, joint space narrowing (erosions later)"
+    ]
+   ],
+   "star": true,
+   "note": "Classic case: 42-year-old woman, 3 months of hand/wrist pain, morning stiffness >1 h."
+  },
+  {
+   "t": "tbl",
+   "title": "Treatment goals",
+   "cols": [
+    "Goal",
+    "Meaning"
+   ],
+   "rows": [
+    [
+     "**Treat to target**",
+     "Early, sustained remission or low disease activity"
+    ],
+    [
+     "Lowest effective dose",
+     "Limit treatment-related toxicity"
+    ],
+    [
+     "Individualize",
+     "Age, sex, comorbidities, reproductive plans, cost"
+    ]
+   ]
+  },
+  {
+   "t": "flow",
+   "title": "Treating RA (treat-to-target)",
+   "nodes": [
+    {
+     "x": "RA diagnosed",
+     "c": "gray"
+    },
+    {
+     "x": "**Start methotrexate** once weekly + folic acid",
+     "c": "green"
+    },
+    {
+     "x": "± short **prednisone** bridge (≤7.5 mg/day, taper)",
+     "c": "amber"
+    },
+    {
+     "x": "Reassess at **3 months**: target reached?",
+     "a": "optimized MTX"
+    },
+    {
+     "alt": [
+      {
+       "x": "Yes → continue at lowest effective dose",
+       "c": "green"
+      },
+      {
+       "x": "No → screen TB, HBV, HIV → **add bDMARD or JAK inhibitor**",
+       "c": "red"
+      }
+     ]
+    }
+   ],
+   "note": "Never combine two biologics. No live vaccines on biologics/JAK inhibitors."
+  },
+  {
+   "t": "tbl",
+   "title": "★ DMARD classes",
+   "cols": [
+    "Class",
+    "How they work",
+    "Drugs"
+   ],
+   "rows": [
+    [
+     "★ **Conventional synthetic (csDMARD)**",
+     "Broad immunosuppression: ↓ cytokines, ↓ lymphocyte proliferation\n• **Foundation of RA treatment**",
+     "**Methotrexate** (anchor), leflunomide, sulfasalazine, hydroxychloroquine, azathioprine"
+    ],
+    [
+     "★ **Targeted synthetic (tsDMARD)**",
+     "Small, **oral**; inhibit **JAK** enzymes → block cytokine signaling",
+     "Tofacitinib, baricitinib, upadacitinib (also apremilast – PDE4)"
+    ],
+    [
+     "**Biologic (bDMARD)**",
+     "Large proteins (-mab / -cept), recombinant, **injected**; hit one immune target",
+     "Anti-TNF, anti-IL-6, rituximab, abatacept, anti-IL-1, anti-IL-17/23"
+    ]
+   ],
+   "star": true,
+   "w": 2
+  },
+  {
+   "t": "tbl",
+   "title": "NSAIDs & steroids vs DMARDs",
+   "cols": [
+    "Drug",
+    "Role"
+   ],
+   "rows": [
+    [
+     "NSAIDs",
+     "Fast relief of **pain and inflammation** only"
+    ],
+    [
+     "Glucocorticoids",
+     "Act **rapidly**, slow erosions, but **cumulative toxicity** → bridge only"
+    ],
+    [
+     "DMARDs",
+     "Treat the immune process → **modify disease**; slow onset (weeks–months)"
+    ]
+   ]
+  },
+  {
+   "t": "flow",
+   "title": "Where DMARDs hit the immune response",
+   "nodes": [
+    {
+     "alt": [
+      {
+       "x": "APC antigen presentation\n(HCQ ↓ TLR)",
+       "c": "gray"
+      },
+      {
+       "x": "CD80/86–CD28 co-stimulation\n✕ abatacept",
+       "c": "red"
+      }
+     ]
+    },
+    {
+     "x": "**T cell**: calcineurin → IL-2; JAK–STAT; DNA synthesis",
+     "c": "teal"
+    },
+    {
+     "alt": [
+      {
+       "x": "✕ cyclosporine, tacrolimus, voclosporin",
+       "c": "red"
+      },
+      {
+       "x": "✕ JAK inhibitors; MTX, leflunomide, azathioprine",
+       "c": "red"
+      },
+      {
+       "x": "B cells ✕ rituximab (CD20), belimumab (BLyS)",
+       "c": "red"
+      }
+     ]
+    },
+    {
+     "x": "Cytokines: TNF-α, IL-6, IL-1, IL-12/23, IL-17",
+     "a": "macrophages, T cells",
+     "c": "amber"
+    },
+    {
+     "x": "Synovitis → pannus → **joint damage**",
+     "c": "dark"
+    }
+   ],
+   "note": "Cytokine blockers: anti-TNF, tocilizumab/sarilumab (IL-6R), anakinra (IL-1), ustekinumab (IL-12/23), secukinumab/ixekizumab (IL-17A). Denosumab blocks RANKL (erosions)."
+  },
+  {
+   "t": "tbl",
+   "title": "Biologic DMARD targets (match-type)",
+   "cols": [
+    "Target",
+    "Drugs"
+   ],
+   "rows": [
+    [
+     "★ TNF-α",
+     "Adalimumab, certolizumab, golimumab, infliximab (mAbs); etanercept (decoy receptor)"
+    ],
+    [
+     "IL-6 receptor / IL-6 ligand",
+     "Tocilizumab, ★ sarilumab / sirukumab, olokizumab, clazakizumab"
+    ],
+    [
+     "★ CD20 (B-cell depletion)",
+     "Rituximab, ofatumumab"
+    ],
+    [
+     "★ CD80/86 (blocks CD28 co-stimulation)",
+     "Abatacept, belatacept"
+    ],
+    [
+     "BLyS / BAFF (B cells)",
+     "Belimumab (atacicept, tabalumab)"
+    ],
+    [
+     "IL-1",
+     "Anakinra (receptor), canakinumab (IL-1β), rilonacept (trap)"
+    ],
+    [
+     "IL-12/23 (p40) / IL-23 (p19)",
+     "Ustekinumab / guselkumab, risankizumab"
+    ],
+    [
+     "IL-17A",
+     "Secukinumab, ixekizumab (brodalumab)"
+    ],
+    [
+     "GM-CSF",
+     "Mavrilimumab, otilimab"
+    ],
+    [
+     "IFNAR1 (type I IFN)",
+     "Anifrolumab"
+    ],
+    [
+     "RANKL",
+     "Denosumab"
+    ]
+   ],
+   "w": 2
+  },
+  {
+   "t": "h",
+   "x": "B. Drug summary"
+  },
+  {
+   "t": "tbl",
+   "title": "★ Conventional synthetic DMARDs (csDMARDs)",
+   "cols": [
+    "Drug",
+    "MOA",
+    "Uses",
+    "Adverse effects",
+    "Key notes"
+   ],
+   "rows": [
+    [
+     "★ Methotrexate",
+     "★ DHFR inhibitor; low dose **inhibits AICAR → ↓ adenosine breakdown → ↑ adenosine** → ↑ anti-inflammatory, ↓ pro-inflammatory mediators",
+     "★ **First-line / backbone** for moderate–severe RA; JIA, psoriasis, some cancers (high dose), atopic dermatitis (off-label)",
+     "★ • GI: nausea, **stomatitis**, diarrhea (most common)\n• Hepatotoxicity (fibrosis/cirrhosis)\n• Marrow suppression\n• Interstitial pneumonitis\n• Nephrotoxicity\n• **Teratogenic**",
+     "• **Once weekly** PO/SC: 7.5–10 mg → up to 15–25 mg/wk\n• **+ Folic acid** 1–5 mg/day\n• Leucovorin rescue for high dose\n• **Check serum creatinine** first (renal excretion)\n• t½ 6–9 h; active polyglutamates"
+    ],
+    [
+     "★ Leflunomide",
+     "★ Prodrug → **teriflunomide (A77-1726)**; inhibits **DHODH** → ↓ pyrimidine synthesis → ↓ lymphocyte proliferation, ↓ autoantibodies",
+     "Moderate–severe RA (alternative to MTX); PsA",
+     "• Diarrhea, hepatotoxicity (monitor LFTs)\n• Alopecia, HTN, rash\n• Peripheral neuropathy (rare)\n• **Teratogenic** (men and women)",
+     "• t½ **19 days** (enterohepatic recirculation)\n• ★ **Cholestyramine** speeds elimination (toxicity, pregnancy planning)\n• 20 mg/day"
+    ],
+    [
+     "Sulfasalazine",
+     "Prodrug split by **colonic bacteria** → **sulfapyridine** (RA, systemic) + **5-ASA** (gut, IBD); suppresses NF-κB, T-cell response, cytokines",
+     "★ Mild–moderate RA (often combination), JIA, **ulcerative colitis**",
+     "• GI, rash, photosensitivity\n• Neutropenia/agranulocytosis\n• **Hemolysis in G6PD deficiency**\n• Reversible oligospermia\n• SJS/TEN, lupus-like\n• **Orange urine/skin**",
+     "• Sulfapyridine = active part in RA\n• Acetylated in liver: slow vs fast acetylators\n• 2–3 g/day divided"
+    ],
+    [
+     "★ Hydroxychloroquine",
+     "↑ lysosomal pH; ↓ antigen presentation and **TLR signaling** → ↓ T-cell activation, ↓ cytokines",
+     "Mild RA or combination; **SLE (first-line)**; malaria; Sjögren",
+     "★ • **Retinopathy** (melanin binding; dose/duration-dependent, irreversible if advanced)\n• GI, rash, hyperpigmentation\n• Hemolysis (G6PD), rare cardiomyopathy",
+     "• ★ **Baseline eye exam** before starting\n• ★ Dose **≤6 mg/kg/day**\n• t½ **40–50 days**\n• **Safe in pregnancy**; less toxic than chloroquine\n• Renal dysfunction ↑ toxicity"
+    ],
+    [
+     "Azathioprine",
+     "Prodrug → **6-mercaptopurine** → ↓ purine synthesis → ↓ T/B-cell proliferation",
+     "MTX failure/intolerance; SLE, vasculitis, IBD, transplant",
+     "• **Severe myelosuppression**\n• Cholestatic hepatitis\n• Infections, malignancy (lymphoma, skin)",
+     "• **Allopurinol/febuxostat ↑ toxicity** → dose reduction\n• 2 mg/kg/day orally"
+    ],
+    [
+     "Cyclophosphamide",
+     "Prodrug → **phosphoramide mustard** → DNA cross-links → ↓ replication; suppresses T and B cells",
+     "SLE (lupus nephritis), systemic vasculitis",
+     "• **Hemorrhagic cystitis** (acrolein)\n• Infertility\n• Secondary malignancy",
+     "• Prevent cystitis with **mesna + hydration**\n• Oral or IV"
+    ]
+   ],
+   "star": true,
+   "w": 2,
+   "note": "Summary: MTX first-line; leflunomide = pyrimidines; SSZ and HCQ less potent, often adjuncts."
+  },
+  {
+   "t": "tbl",
+   "title": "JAK inhibitors (tsDMARDs)",
+   "cols": [
+    "Drug",
+    "Target",
+    "PK",
+    "Uses / dose",
+    "Notes"
+   ],
+   "rows": [
+    [
+     "Tofacitinib",
+     "JAK 1, 2, 3 (mostly **1 & 3**)",
+     "t½ **3 h**; CYP3A4 (major), 2C19",
+     "RA, PsA, UC, alopecia areata\n• 5 mg BID (11 mg XR OD)",
+     "Caution in renal/hepatic disease"
+    ],
+    [
+     "Baricitinib",
+     "JAK **1 & 2**",
+     "t½ 12.5 h; minimal CYP; **renal**",
+     "Moderate–severe RA (**most used**, expensive); atopic dermatitis\n• 2 mg OD (↑ 4 mg)",
+     "VTE, GI perforation, zoster"
+    ],
+    [
+     "Upadacitinib",
+     "JAK **1** > 2 > 3",
+     "t½ 9–14 h; CYP3A4",
+     "RA, PsA, atopic dermatitis\n• 15 mg OD",
+     "**Not with other bDMARDs**; stop if live vaccine given"
+    ]
+   ],
+   "w": 2,
+   "note": "Class AEs: infections (TB, zoster), cytopenias, thrombosis, ↑ LFTs, ↑ lipids. Clear TB and varicella before starting."
+  },
+  {
+   "t": "tbl",
+   "title": "Calcineurin inhibitors",
+   "cols": [
+    "Drug",
+    "Binds",
+    "PK / dose",
+    "Uses",
+    "Adverse effects"
+   ],
+   "rows": [
+    [
+     "★ Cyclosporine",
+     "★ **Cyclophilin-1** → ↓ calcineurin → ↓ NFAT → ↓ **IL-2** and T-cell activation",
+     "Oral/IV, variable absorption; **CYP3A4**; biliary; **grapefruit ↑ levels**\n• 3–5 mg/kg/day in 2 doses",
+     "Severe RA, SLE/lupus nephritis, psoriasis, transplant, myopathies",
+     "**Nephrotoxicity** (dose-limiting), **HTN**, tremor, **gingival hyperplasia, hirsutism**, ↑ LFTs, infection/lymphoma"
+    ],
+    [
+     "Tacrolimus",
+     "**FKBP** (FK506-binding protein)",
+     "CYP3A4\n• 2–4 mg daily",
+     "Steroid-sparing (e.g., atopic dermatitis)",
+     "Nephro- + **neurotoxicity**, HTN, **more diabetes**, more alopecia; less gum/hair growth"
+    ],
+    [
+     "Voclosporin",
+     "Cyclophilin-1 (cyclosporine analog)",
+     "**Oral only**; CYP3A4; works at **lower doses**",
+     "**Lupus nephritis** (with mycophenolate/steroids); not an RA drug",
+     "↓ eGFR, HTN, hyperkalemia; maybe kinder to the kidney"
+    ]
+   ],
+   "w": 2,
+   "note": "Toxicity triad: nephrotoxicity + HTN/CV + neurotoxicity → monitor creatinine, BP, K⁺, Mg²⁺. IL-2 = most important cytokine blocked."
+  },
+  {
+   "t": "tbl",
+   "title": "★ TNF-α inhibitors",
+   "cols": [
+    "Drug",
+    "Type",
+    "Route / t½",
+    "Dose",
+    "Notes"
+   ],
+   "rows": [
+    [
+     "Adalimumab",
+     "Fully human IgG1 mAb",
+     "SC; 10–20 days",
+     "40 mg q2wk (↑ weekly)",
+     "Mono or with MTX; **MTX ↓ its clearance >40%**"
+    ],
+    [
+     "Certolizumab",
+     "Humanized **PEGylated Fab** (no Fc)",
+     "SC; 14 days",
+     "400 mg wk 0, 2, 4 → 200 mg q2wk or 400 mg q4wk",
+     "No complement activation/ADCC; best TNF inhibitor in pregnancy"
+    ],
+    [
+     "Etanercept",
+     "**Fusion protein**: TNFR p75 + IgG1 Fc (decoy receptor)",
+     "SC; **4 days (shortest)**",
+     "50 mg weekly or 25 mg twice weekly",
+     "Binds TNF-α **and TNF-β**; + MTX slows x-ray progression"
+    ],
+    [
+     "Golimumab",
+     "Fully human mAb",
+     "SC; 14 days",
+     "**50 mg monthly** with MTX",
+     "Long t½ allows monthly dosing"
+    ],
+    [
+     "★ Infliximab",
+     "**Chimeric** IgG1 mAb (human constant + murine variable)",
+     "**IV only**; 9–12 days",
+     "3–10 mg/kg wk 0, 2, 6 → q8wk",
+     "**Must be given with MTX** (↓ immunogenicity)"
+    ]
+   ],
+   "star": true,
+   "w": 2,
+   "note": "Class AEs: injection/infusion reactions, infections (TB reactivation, fungi, sepsis), HBV reactivation, malignancy, CHF worsening, demyelination. ★ Screen TB, HBV, HIV first; no live vaccines."
+  },
+  {
+   "t": "tbl",
+   "title": "IL-6 inhibitors",
+   "cols": [
+    "Drug",
+    "Type / target",
+    "Route / t½",
+    "Notes"
+   ],
+   "rows": [
+    [
+     "Tocilizumab",
+     "Humanized mAb – **IL-6 receptor**",
+     "IV or SC; 11–13 days",
+     "**↑ CYP450** → ↓ cyclosporine, warfarin levels; used in cytokine storm (COVID-19)"
+    ],
+    [
+     "★ Sarilumab",
+     "Fully human mAb – soluble + membrane **IL-6R**",
+     "SC; F ~80%; 8–10 days",
+     "↑ liver enzymes, TG, LDL"
+    ],
+    [
+     "Sirukumab",
+     "Human mAb – **IL-6 ligand**",
+     "SC",
+     "Neutralizes IL-6 itself"
+    ],
+    [
+     "Olokizumab",
+     "Humanized mAb – IL-6 ligand",
+     "SC; 31 days",
+     "—"
+    ],
+    [
+     "Clazakizumab",
+     "Humanized rabbit mAb – IL-6 ligand",
+     "IV",
+     "—"
+    ]
+   ],
+   "w": 2,
+   "note": "Receptor blockers may let blood IL-6 rise. Class AEs: URTI, headache, HTN; ↑ lipids, ↑ LFTs, thrombocytopenia."
+  },
+  {
+   "t": "tbl",
+   "title": "T-cell, B-cell & interferon targets",
+   "cols": [
+    "Drug",
+    "MOA",
+    "PK / dose",
+    "Uses",
+    "Adverse effects / notes"
+   ],
+   "rows": [
+    [
+     "★ Rituximab",
+     "★ **Chimeric anti-CD20** → B-cell depletion",
+     "IV 1000 mg × 2 (2 wk apart); repeat ~6 months",
+     "RA failing ≥1 TNF inhibitor",
+     "Infusion reactions → premedicate **methylprednisolone 100 mg IV** 30 min before"
+    ],
+    [
+     "★ Abatacept",
+     "★ **CTLA-4–IgG1** fusion protein; binds **CD80/86** on APCs → blocks CD28 co-stimulation",
+     "IV or SC (F 79%); t½ 14.3 days; weight-based",
+     "Early, rapidly progressive RA (+ MTX ↓ x-ray progression); PsA, JIA",
+     "URTI/UTI, headache, HTN; rare anaphylaxis\n• **Don't combine with TNF inhibitors**\n• No live vaccines until **3 months** after"
+    ],
+    [
+     "Belimumab",
+     "Human mAb vs soluble **BLyS** → ↓ B-cell survival",
+     "IV (loading) or SC weekly",
+     "**SLE**, active lupus nephritis",
+     "Infections, infusion reactions, GI"
+    ],
+    [
+     "Anifrolumab",
+     "Blocks **IFNAR1** → ↓ type I IFN (α, β)",
+     "IV/SC; t½ ~18.5 days",
+     "**Nonrenal SLE**",
+     "URTI, UTI, infusion reactions, bronchitis"
+    ],
+    [
+     "Apremilast",
+     "Oral **PDE4 inhibitor** → ↑ cAMP → ↓ cytokines",
+     "F 73%; t½ 6–9 h; CYP3A4; titrate → 30 mg BID",
+     "PsA, plaque psoriasis, Behçet oral ulcers",
+     "**GI effects (most important)**, weight loss, depression"
+    ]
+   ],
+   "w": 2
+  },
+  {
+   "t": "tbl",
+   "title": "Interleukin blockers (IL-1, IL-12/23, IL-17, IL-23)",
+   "cols": [
+    "Drug",
+    "Target",
+    "PK",
+    "Uses",
+    "Adverse effects"
+   ],
+   "rows": [
+    [
+     "Anakinra",
+     "Recombinant **IL-1 receptor antagonist** (blocks IL-1α + β)",
+     "t½ **4–6 h** → 100 mg SC **daily**",
+     "RA (rarely), CAPS",
+     "Injection site reactions"
+    ],
+    [
+     "Canakinumab",
+     "Human mAb vs **IL-1β**",
+     "t½ ~**26 days** → q4–8wk",
+     "CAPS, systemic JIA",
+     "Infection"
+    ],
+    [
+     "Rilonacept",
+     "IL-1 **trap** (decoy receptor; mainly IL-1β)",
+     "t½ 7.9 days → weekly SC",
+     "CAPS (FCAS, MWS), recurrent pericarditis, gout",
+     "Injection site, infection"
+    ],
+    [
+     "Ustekinumab",
+     "**p40** shared by IL-12 and IL-23",
+     "SC; F 57%; t½ 21 days",
+     "Psoriasis, PsA, IBD",
+     "URTI; no live vaccines"
+    ],
+    [
+     "Secukinumab",
+     "Human IgG1 vs **IL-17A**",
+     "SC; t½ 22–31 days",
+     "Psoriasis, PsA, AS",
+     "Infections, **worsens IBD**; TB screen"
+    ],
+    [
+     "Ixekizumab",
+     "**IL-17A**",
+     "SC",
+     "Psoriasis, PsA",
+     "URTI, injection site, **may worsen IBD**"
+    ],
+    [
+     "Guselkumab",
+     "**p19** subunit of IL-23",
+     "SC; F 49%",
+     "Moderate–severe plaque psoriasis, PsA",
+     "URTI, headache; screen TB"
+    ],
+    [
+     "Risankizumab",
+     "Humanized IgG1 vs **p19** of IL-23",
+     "SC/IV; t½ ~28 days; F ~89%",
+     "Psoriasis, PsA, IBD",
+     "Infections, TB reactivation, skin cancer"
+    ]
+   ],
+   "w": 2
+  },
+  {
+   "t": "h",
+   "x": "C. Pearls"
+  },
+  {
+   "t": "tbl",
+   "title": "Steroids in RA",
+   "cols": [
+    "Point",
+    "Key"
+   ],
+   "rows": [
+    [
+     "Role",
+     "**Bridge therapy** while DMARDs take effect; fast relief; slows erosions"
+    ],
+    [
+     "★ Cornerstone",
+     "**DMARDs** (conventional, biologic, targeted synthetic) – not steroids (2021 ACR)"
+    ],
+    [
+     "Dose",
+     "Long-term **≤7.5 mg/day** prednisone; taper; intra-articular option"
+    ],
+    [
+     "Why limit",
+     "Cumulative toxicity – RA is a long-term disease"
+    ]
+   ]
+  },
+  {
+   "t": "tbl",
+   "title": "Pregnancy, screening & monitoring",
+   "cols": [
+    "Topic",
+    "Drugs"
+   ],
+   "rows": [
+    [
+     "Teratogenic / avoid",
+     "Methotrexate, leflunomide (cholestyramine washout), cyclophosphamide"
+    ],
+    [
+     "Relatively safe",
+     "Hydroxychloroquine, certolizumab"
+    ],
+    [
+     "★ Screen TB / HBV (± HIV) first",
+     "TNF inhibitors, abatacept, JAK inhibitors, IL-17/IL-23 blockers"
+    ],
+    [
+     "No live vaccines",
+     "Biologics, JAK inhibitors (abatacept: until 3 months after)"
+    ],
+    [
+     "Monitoring match",
+     "HCQ → eye exam • MTX → CBC, LFTs, creatinine • calcineurin inhibitors → creatinine + BP • anti-TNF → TB screen"
+    ]
+   ],
+   "w": 2
+  },
+  {
+   "t": "tbl",
+   "title": "Half-life extremes",
+   "cols": [
+    "Shortest",
+    "Longest"
+   ],
+   "rows": [
+    [
+     "Tofacitinib 3 h",
+     "Hydroxychloroquine 40–50 days"
+    ],
+    [
+     "Anakinra 4–6 h",
+     "Olokizumab ~31 days; canakinumab ~26 days"
+    ],
+    [
+     "Methotrexate 6–9 h",
+     "Leflunomide 19 days"
+    ],
+    [
+     "Etanercept 4 days (shortest TNF inhibitor)",
+     "Abatacept, certolizumab, golimumab ~14 days"
+    ]
+   ]
+  },
+  {
+   "t": "tbl",
+   "title": "Key interactions",
+   "cols": [
+    "Combination",
+    "Effect"
+   ],
+   "rows": [
+    [
+     "Allopurinol / febuxostat + azathioprine",
+     "↓ 6-MP breakdown → marked toxicity → cut azathioprine dose"
+    ],
+    [
+     "Grapefruit / CYP3A4 inhibitor + cyclosporine",
+     "↑ cyclosporine → nephrotoxicity"
+    ],
+    [
+     "Tocilizumab + cyclosporine / warfarin",
+     "↑ CYP450 → ↓ their levels"
+    ],
+    [
+     "Cholestyramine + leflunomide",
+     "Binds it in gut → faster elimination"
+    ],
+    [
+     "MTX + folic acid / leucovorin",
+     "↓ MTX toxicity (mouth sores, GI, marrow)"
+    ],
+    [
+     "MTX + adalimumab / infliximab",
+     "MTX ↓ antibodies and clearance of the biologic"
+    ],
+    [
+     "Two biologics (e.g., anti-TNF + abatacept)",
+     "Additive serious infection → never combine"
+    ],
+    [
+     "Cyclophosphamide + mesna",
+     "Mesna neutralizes acrolein → prevents hemorrhagic cystitis"
+    ]
+   ],
+   "w": 2
+  },
+  {
+   "t": "tbl",
+   "title": "★ Most-tested DMARD concepts",
+   "cols": [
+    "Concept",
+    "Answer"
+   ],
+   "rows": [
+    [
+     "First-line DMARD",
+     "**Methotrexate** + folic acid (weekly)"
+    ],
+    [
+     "Before HCQ",
+     "**Baseline ophthalmologic exam** (retina has melanin)"
+    ],
+    [
+     "Leflunomide washout",
+     "**Cholestyramine** (bile acid sequestrant)"
+    ],
+    [
+     "Before TNF inhibitors",
+     "Screen **TB, HIV**, hepatitis B"
+    ],
+    [
+     "Rituximab target",
+     "**CD20**"
+    ],
+    [
+     "Abatacept target",
+     "**CD80/86** (blocks CD28 co-stimulation)"
+    ],
+    [
+     "No response to MTX at 3 months",
+     "Add **bDMARD or JAK inhibitor**"
+    ],
+    [
+     "Onset of all DMARDs",
+     "Slow: weeks–months → NSAIDs/steroids for symptom relief"
+    ]
+   ],
+   "star": true
+  }
+ ]
+}

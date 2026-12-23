@@ -1,0 +1,535 @@
+{
+ "slug": "derm",
+ "title": "Dermatologicals and ADRs",
+ "by": "Dr. Salas-Walinsundin",
+ "blocks": [
+  {
+   "t": "h",
+   "x": "A. Core concepts"
+  },
+  {
+   "t": "tbl",
+   "title": "Factors affecting topical drug penetration",
+   "cols": [
+    "Factor",
+    "Better penetration",
+    "Poorer penetration"
+   ],
+   "rows": [
+    [
+     "Molecular weight",
+     "100–500 Da (≤ 550); exceptions: tacrolimus 822, pimecrolimus 810",
+     "Large particles"
+    ],
+    [
+     "Lipophilicity",
+     "Moderate",
+     "Too hydrophilic or too lipophilic"
+    ],
+    [
+     "Volatility",
+     "Low (more time to absorb)",
+     "High (evaporates)"
+    ],
+    [
+     "Ionization (skin pH 4.5–6.0)",
+     "Non-ionized",
+     "Ionized"
+    ],
+    [
+     "Concentration gradient",
+     "Higher drug concentration",
+     "Lower"
+    ],
+    [
+     "★ Hydration",
+     "Occlusion, ointments, soaking → ↑ absorption (directly proportional)",
+     "Dry skin"
+    ],
+    [
+     "★ Barrier",
+     "Atopic dermatitis (disrupted barrier), inflammatory tinea",
+     "Psoriasis, thick tinea (pedis, capitis)"
+    ]
+   ],
+   "w": 2
+  },
+  {
+   "t": "flow",
+   "title": "Regional permeability (highest → lowest)",
+   "nodes": [
+    {
+     "x": "Scrotum, face (thinnest)",
+     "c": "red"
+    },
+    {
+     "x": "Scalp (follicles), axilla"
+    },
+    {
+     "x": "Trunk, buttocks"
+    },
+    {
+     "x": "Forearm"
+    },
+    {
+     "x": "Palms, soles (thickest)",
+     "c": "gray"
+    }
+   ],
+   "note": "Permeability ∝ 1/thickness. Apposed folds (axilla, groin, inframammary) → earlier atrophy from steroids."
+  },
+  {
+   "t": "tbl",
+   "title": "Fick's law and dosing",
+   "cols": [
+    "Item",
+    "Key points"
+   ],
+   "rows": [
+    [
+     "Fick's law",
+     "J = Cveh × Km × D / x (concentration, partition coefficient, diffusion coefficient, ÷ stratum corneum thickness)"
+    ],
+    [
+     "Routes",
+     "Intact stratum corneum, sweat ducts, sebaceous follicles (shunt for lipophilic drugs, nanoparticles)"
+    ],
+    [
+     "Reservoir",
+     "Skin depot → once-daily steroids often enough; pulse therapy for antifungals"
+    ],
+    [
+     "Fingertip unit",
+     "1 FTU = 0.5 g; ~30 g covers whole body; e.g., face/neck 2.5 FTU BID × 7 d = 17.5 g"
+    ],
+    [
+     "★ Children",
+     "Greater surface area : mass → dose differently; term infants have adult-like barrier"
+    ],
+    [
+     "Intralesional",
+     "Direct depot, no first pass; risk of systemic absorption"
+    ]
+   ],
+   "w": 2
+  },
+  {
+   "t": "tbl",
+   "title": "Vehicles",
+   "cols": [
+    "Vehicle",
+    "Features"
+   ],
+   "rows": [
+    [
+     "Liposomes",
+     "Phospholipid shells; lipophilic drugs; dry skin; occlusive"
+    ],
+    [
+     "Microgels",
+     "Polymer gels; ↓ irritancy; sensitive skin (e.g., retinoids)"
+    ],
+    [
+     "Transfersomes",
+     "Ultra-deformable vesicles → deep penetration"
+    ],
+    [
+     "Laser / pressure waves",
+     "Disrupt stratum corneum → transdermal delivery"
+    ]
+   ]
+  },
+  {
+   "t": "h",
+   "x": "B. Drug summary"
+  },
+  {
+   "t": "tbl",
+   "title": "★ Topical corticosteroids",
+   "cols": [
+    "Item",
+    "Details"
+   ],
+   "rows": [
+    [
+     "Structure",
+     "Hydrocortisone backbone: 21 C, 4 rings; GC activity needs C11-OH, C4–C5 double bond, C3 ketone"
+    ],
+    [
+     "★ Modifications",
+     "• Halogenation (F at C6/C9) → ↑ potency, ↑ mineralocorticoid, antiproliferative\n• C1–C2 double bond (triamcinolone, betamethasone) → ↑ GC activity, ↓ metabolism\n• Esterification C17/C21 → ↑ lipophilicity"
+    ],
+    [
+     "MOA",
+     "GC enters cell → binds cytoplasmic GR (sheds hsp90) → nucleus → GRE → transcription; with inflammation: stays in cytoplasm, blocks other transcription factors"
+    ],
+    [
+     "★ Metabolism",
+     "Intraepidermal de-esterification; halogenated (clobetasol, halobetasol) resist de-esterification → super-potent"
+    ],
+    [
+     "Potency test",
+     "Human vasoconstrictor (blanching) assay"
+    ],
+    [
+     "★ Adverse effects",
+     "Atrophy (cigarette-paper skin), telangiectasia (first sign), steroid rosacea, acne, ★ perioral dermatitis, infection, hypopigmentation, hypertrichosis, contact dermatitis (blanching is NOT an AE)"
+    ]
+   ],
+   "w": 2
+  },
+  {
+   "t": "tbl",
+   "title": "Topical steroid potency (WHO)",
+   "cols": [
+    "Potency",
+    "Examples"
+   ],
+   "rows": [
+    [
+     "Ultrahigh (I)",
+     "Clobetasol propionate 0.05%, diflorasone ointment; halobetasol"
+    ],
+    [
+     "High (II–III)",
+     "Betamethasone dipropionate 0.05% (ointment > cream), fluocinonide, halcinonide, triamcinolone 0.1% ointment"
+    ],
+    [
+     "Moderate (IV–V)",
+     "Triamcinolone 0.1% cream/lotion, betamethasone valerate 0.1% cream, hydrocortisone butyrate/valerate"
+    ],
+    [
+     "Low (VI–VII)",
+     "Betamethasone valerate 0.05% lotion, desonide, dexamethasone, hydrocortisone acetate 1% (“almost a moisturizer”)"
+    ]
+   ],
+   "w": 2
+  },
+  {
+   "t": "tbl",
+   "title": "Other anti-inflammatories",
+   "cols": [
+    "Drug",
+    "MOA",
+    "Uses",
+    "Adverse effects"
+   ],
+   "rows": [
+    [
+     "Calcipotriene, calcitriol, tacalcitol",
+     "VDR + RXR → VDRE: ↓ keratinocyte proliferation, normal differentiation; ↓ IL-2, IL-6, IFN-γ, IL-17",
+     "Psoriasis",
+     "Hypercalcemia (keep < 100 g/wk; max 200), irritation, photosensitivity"
+    ],
+    [
+     "Crisaborole 2% ointment",
+     "**PDE4 inhibitor** (benzoxaborole)",
+     "Mild–moderate atopic dermatitis ≥ 2 y",
+     "Burning/stinging"
+    ],
+    [
+     "Coal tar",
+     "Phenolic antipruritic",
+     "Psoriasis, chronic dermatitis, LSC (avoid acute oozing)",
+     "Irritant folliculitis, photo-irritation"
+    ]
+   ],
+   "w": 2
+  },
+  {
+   "t": "flow",
+   "title": "Vitamin D activation",
+   "nodes": [
+    {
+     "x": "7-dehydrocholesterol → previtamin D3"
+    },
+    {
+     "x": "Cholecalciferol (D3)",
+     "a": "UVB"
+    },
+    {
+     "x": "25-OH D3 (storage)",
+     "a": "liver 25-hydroxylase"
+    },
+    {
+     "x": "1,25-(OH)₂ D3 = calcitriol",
+     "a": "kidney 1α-hydroxylase",
+     "c": "dark"
+    }
+   ]
+  },
+  {
+   "t": "tbl",
+   "title": "Anti-acne agents",
+   "cols": [
+    "Drug",
+    "MOA",
+    "Notes",
+    "Adverse effects"
+   ],
+   "rows": [
+    [
+     "Tretinoin (all-trans RA)",
+     "RAR → normalizes follicular keratinization; comedolytic; ↑ collagen",
+     "Photolabile; fine lines, photoaging",
+     "Irritation, erythema, desquamation"
+    ],
+    [
+     "Adapalene 0.1–0.3%",
+     "RAR-β/γ selective; anti-AP-1; ↓ PMN chemotaxis, lipoxygenase",
+     "Stable, lipophilic (enters sebaceous gland); combo with BPO; hepatobiliary",
+     "Irritation; stop in pregnancy (OK in breastfeeding)"
+    ],
+    [
+     "Tazarotene",
+     "Prodrug → tazarotenic acid → RAR-γ",
+     "Psoriasis > acne; 5% absorbed",
+     "Irritation, photosensitivity; teratogen"
+    ],
+    [
+     "★ Benzoyl peroxide",
+     "Oxidizing, bactericidal; ★ ↓ triglyceride hydrolysis; keratolytic",
+     "★ Add to antibiotic therapy to prevent resistance; start 2.5% OD",
+     "Highly irritating; category C"
+    ],
+    [
+     "Azelaic acid",
+     "C9 dicarboxylic acid; bacteriostatic (protein synthesis); ↓ 5α-reductase; PPARγ",
+     "Acne, rosacea, pigmentation",
+     "Mild irritation > 15%"
+    ]
+   ],
+   "w": 2
+  },
+  {
+   "t": "tbl",
+   "title": "Immunomodulators",
+   "cols": [
+    "Drug",
+    "MOA",
+    "Uses"
+   ],
+   "rows": [
+    [
+     "Imiquimod",
+     "TLR-7 agonist → ★ IFN-α, TNF-α, ILs",
+     "Genital/perianal warts (≥ 12 y), molluscum, HSV"
+    ],
+    [
+     "★ Tacrolimus",
+     "Streptomyces tsukubaensis macrolide; binds **FKBP (rotamase)** → inhibits calcineurin → no NFAT → ↓ IL-2",
+     "Atopic dermatitis, transplant, lichen planus"
+    ],
+    [
+     "Pimecrolimus",
+     "Ascomycin derivative; same as tacrolimus",
+     "Atopic and seborrheic dermatitis"
+    ],
+    [
+     "Tofacitinib 2% ointment",
+     "Topical JAK inhibitor",
+     "Psoriasis; alopecia areata"
+    ]
+   ],
+   "w": 2
+  },
+  {
+   "t": "tbl",
+   "title": "Topical antifungals",
+   "cols": [
+    "Class",
+    "Drugs",
+    "MOA",
+    "Spectrum / uses"
+   ],
+   "rows": [
+    [
+     "Polyene",
+     "Nystatin",
+     "Binds ergosterol → pores → fungicidal",
+     "Candida only (not absorbed); swish-and-swallow"
+    ],
+    [
+     "Azoles (imidazoles)",
+     "Miconazole, clotrimazole, ketoconazole, sertaconazole",
+     "Inhibit 14α-demethylase (CYP) → fungistatic",
+     "Dermatophytes, Candida, Malassezia; sertaconazole also alters membrane, antibacterial"
+    ],
+    [
+     "Allylamines",
+     "Naftifine, terbinafine (more potent)",
+     "Inhibit **squalene epoxidase** → toxic squalene; fungicidal; CYP-independent",
+     "Dermatophytes; persist 7 d in skin"
+    ],
+    [
+     "Other",
+     "★ Ciclopirox olamine",
+     "Disrupts membrane transport + respiratory enzymes",
+     "Tinea, candidiasis, onychomycosis"
+    ],
+    [
+     "Other",
+     "★ Selenium sulfide",
+     "↓ cellular metabolism, mitosis",
+     "Pityriasis versicolor, seborrheic dermatitis"
+    ]
+   ],
+   "w": 2
+  },
+  {
+   "t": "tbl",
+   "title": "Keratolytics",
+   "cols": [
+    "Drug",
+    "MOA",
+    "Uses"
+   ],
+   "rows": [
+    [
+     "★ Urea",
+     "Hygroscopic humectant; breaks H bonds → keratolytic; ↑ drug penetration; works in humid climate",
+     "10–25%: xerosis, atopic dermatitis, ichthyosis\n40–50%: calluses, nail avulsion"
+    ],
+    [
+     "★ Salicylic acid",
+     "β-hydroxy acid; lipid soluble → enters sebaceous follicles; desmolytic",
+     "Acne, warts, molluscum, seborrheic dermatitis, scalp psoriasis"
+    ]
+   ],
+   "w": 2
+  },
+  {
+   "t": "tbl",
+   "title": "Systemic retinoids",
+   "cols": [
+    "Drug (generation)",
+    "t½",
+    "Key points"
+   ],
+   "rows": [
+    [
+     "Tretinoin, alitretinoin, all-trans retinol (1st)",
+     "—",
+     "Non-aromatic"
+    ],
+    [
+     "Acitretin (2nd)",
+     "50 h",
+     "Psoriasis; avoid pregnancy, alcohol (→ etretinate), blood donation ≥ 3 y"
+    ],
+    [
+     "Etretinate (2nd)",
+     "80–160 h",
+     "Stored in fat"
+    ],
+    [
+     "★ Isotretinoin",
+     "10–20 h",
+     "Severe acne; iPLEDGE, 2 negative pregnancy tests, 2 contraceptive methods 1 mo before → 1 mo after"
+    ],
+    [
+     "Bexarotene",
+     "7–9 h",
+     "RXR; cutaneous lymphoma"
+    ],
+    [
+     "Tazarotene, adapalene (3rd)",
+     "—",
+     "Polyaromatic, topical"
+    ]
+   ],
+   "w": 2,
+   "note": "★ Take with milk or fatty food. AE: teratogen (category X), ↑ TG/cholesterol, hepatotoxicity, depression, pseudotumor cerebri (never with doxycycline/tetracycline), myalgia, premature epiphyseal closure, night blindness."
+  },
+  {
+   "t": "h",
+   "x": "C. Adverse drug reactions"
+  },
+  {
+   "t": "tbl",
+   "title": "Classification of ADRs (Rawlins & Thompson)",
+   "cols": [
+    "",
+    "Type A (augmented)",
+    "Type B (bizarre)"
+   ],
+   "rows": [
+    [
+     "Nature",
+     "Expected pharmacologic effect",
+     "Immune / idiosyncratic"
+    ],
+    [
+     "Dose",
+     "Dose-dependent, predictable",
+     "Not dose-dependent"
+    ],
+    [
+     "Frequency",
+     "Common, low mortality",
+     "Rare, high severity"
+    ]
+   ]
+  },
+  {
+   "t": "tbl",
+   "title": "Immune models of ADRs",
+   "cols": [
+    "Model",
+    "Mechanism"
+   ],
+   "rows": [
+    [
+     "Hapten",
+     "Reactive metabolite binds protein → new antigen → APC → T cell (β-lactams)"
+    ],
+    [
+     "p-i",
+     "Drug binds HLA/TCR directly, noncovalent, no processing"
+    ],
+    [
+     "Altered peptide repertoire",
+     "Drug in HLA groove changes self-peptides → autoimmune-like (HLA-linked AEDs)"
+    ]
+   ]
+  },
+  {
+   "t": "tbl",
+   "title": "ADRs by drug class",
+   "cols": [
+    "Drug",
+    "Type A",
+    "Type B"
+   ],
+   "rows": [
+    [
+     "β-lactams",
+     "GI upset; seizures (high dose)",
+     "Penicilloyl hapten → types I–IV (anaphylaxis, hemolysis, serum sickness, SJS/TEN)"
+    ],
+    [
+     "NSAIDs",
+     "COX inhibition: GI ulcer, AKI, platelet dysfunction",
+     "Rare IgE; delayed SJS/TEN"
+    ],
+    [
+     "★ Macrolides",
+     "Motilin agonism (cramps); hERG block → QT, torsades",
+     "Rash, cholestatic hepatitis"
+    ],
+    [
+     "Sulfonamides",
+     "Crystalluria, hyperkalemia",
+     "Hydroxylamine hapten → SJS/TEN, DRESS, drug lupus"
+    ],
+    [
+     "Aromatic AEDs",
+     "CNS depression, ataxia",
+     "Arene oxides → SJS/TEN, DRESS (HLA)"
+    ]
+   ],
+   "w": 2,
+   "note": "Immediate (1–6 h, IgE): urticaria, angioedema, anaphylaxis. Delayed (weeks): morbilliform rash, DRESS, SJS/TEN (T cell)."
+  }
+ ]
+}

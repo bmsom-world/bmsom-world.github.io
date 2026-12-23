@@ -1,0 +1,671 @@
+{
+ "slug": "diu",
+ "title": "Diuretics",
+ "by": "Dr. Flores",
+ "blocks": [
+  {
+   "t": "h",
+   "x": "A. Core concepts"
+  },
+  {
+   "t": "flow",
+   "title": "Where each diuretic acts along the nephron",
+   "nodes": [
+    {
+     "x": "**Glomerulus**: filtration",
+     "c": "gray"
+    },
+    {
+     "x": "**PCT**: 65% Na⁺, 90% HCO₃⁻, all glucose\n→ CAIs, mannitol"
+    },
+    {
+     "x": "**Thin descending limb**: water out\n→ mannitol"
+    },
+    {
+     "x": "**Thick ascending limb**: 25% Na⁺ (NKCC2)\n→ LOOPS",
+     "c": "green"
+    },
+    {
+     "x": "**DCT**: 5–10% Na⁺ (NCC)\n→ THIAZIDES",
+     "c": "amber"
+    },
+    {
+     "x": "**Collecting tubule**: 2–5% Na⁺; K⁺/H⁺ out\n→ K⁺-sparing",
+     "c": "red"
+    }
+   ],
+   "note": "Strength: Loop > Thiazide > K⁺-sparing (CAIs weak). Loop & thiazide → ↓K⁺ + alkalosis • CAI → ↓K⁺ + acidosis • K⁺-sparing → ↑K⁺ + acidosis."
+  },
+  {
+   "t": "tbl",
+   "title": "Nephron segments",
+   "cols": [
+    "Segment",
+    "Reabsorbs / function",
+    "Diuretic"
+   ],
+   "rows": [
+    [
+     "Proximal convoluted tubule",
+     "100% glucose & amino acids, **90% HCO₃⁻**, **65% Na⁺/K⁺/Cl⁻** (water follows Na⁺)",
+     "Acetazolamide, mannitol"
+    ],
+    [
+     "Descending limb",
+     "Water leaves, Na⁺ stays → concentrated filtrate",
+     "Mannitol"
+    ],
+    [
+     "Thick ascending limb",
+     "**25% Na⁺** via **NKCC2** (Na⁺-K⁺-2Cl⁻); paracellular Ca²⁺, Mg²⁺; impermeable to water",
+     "Loops"
+    ],
+    [
+     "Distal convoluted tubule",
+     "Remaining **5–10% Na⁺/Cl⁻** via **NCC**; impermeable to water → dilute filtrate",
+     "Thiazides"
+    ],
+    [
+     "★ Collecting tubule",
+     "★ **Principal cells** (aldosterone: ↑ Na⁺ in, ↑ K⁺ out; ADH: ↑ water) • **Intercalated cells** (secrete H⁺)",
+     "K⁺-sparing (ENaC blockers, MRAs)"
+    ]
+   ],
+   "w": 2,
+   "note": "★ Desmopressin = V2 agonist in collecting duct → water reabsorption (central DI). ★ Heart failure: diuretics ↓ venous pressure/preload; congestion → loop (furosemide)."
+  },
+  {
+   "t": "tbl",
+   "title": "Electrolyte rule",
+   "cols": [
+    "Diuretic",
+    "K⁺",
+    "Acid–base",
+    "Urine Ca²⁺"
+   ],
+   "rows": [
+    [
+     "Acetazolamide (CAI)",
+     "↓",
+     "★ Hyperchloremic metabolic **acidosis**",
+     "↑ (stones)"
+    ],
+    [
+     "Loop",
+     "↓",
+     "Hypokalemic metabolic **alkalosis**",
+     "↑ (hypercalciuria)"
+    ],
+    [
+     "Thiazide",
+     "↓",
+     "Hypokalemic metabolic **alkalosis**",
+     "↓ (→ hypercalcemia)"
+    ],
+    [
+     "K⁺-sparing",
+     "↑",
+     "Hyperchloremic metabolic **acidosis**",
+     "—"
+    ]
+   ]
+  },
+  {
+   "t": "flow",
+   "title": "★ Why most diuretics cause hypokalemia",
+   "nodes": [
+    {
+     "x": "Na⁺ reabsorption blocked upstream (PCT, TAL, DCT)",
+     "c": "gray"
+    },
+    {
+     "x": "↑ Na⁺ **delivery** to collecting duct"
+    },
+    {
+     "x": "More Na⁺ in via ENaC (+ aldosterone from volume loss)",
+     "c": "amber"
+    },
+    {
+     "x": "↑ **K⁺ and H⁺ secretion**",
+     "c": "red"
+    },
+    {
+     "x": "**Hypokalemic metabolic alkalosis**",
+     "c": "dark"
+    }
+   ],
+   "note": "\"Where sodium goes, water follows.\" K⁺-sparing drugs act AT the collecting duct → K⁺ retained instead."
+  },
+  {
+   "t": "h",
+   "x": "B. Drug summary"
+  },
+  {
+   "t": "tbl",
+   "title": "★ Carbonic anhydrase inhibitors (CAIs) – PCT",
+   "cols": [
+    "Drug",
+    "MOA",
+    "Uses",
+    "Adverse effects",
+    "Notes"
+   ],
+   "rows": [
+    [
+     "★ Acetazolamide (prototype)",
+     "Inhibits **carbonic anhydrase** in PCT → ↓ HCO₃⁻ reabsorption (indirect effect on Na⁺/H⁺ exchanger) → HCO₃⁻, Na⁺, water stay in lumen",
+     "★ • **Glaucoma** (#1; ↓ aqueous humor)\n• **Acute mountain sickness**\n• Sleep apnea\n• Urinary alkalinization\n• Metabolic alkalosis from diuretic overuse\n• ↓ CSF formation",
+     "★ • **Hyperchloremic metabolic acidosis**\n• Renal **K⁺ wasting**\n• Ca-phosphate **stones**\n• ★ **Paresthesias, drowsiness**\n• CNS toxicity in AKI\n• Sulfa allergy",
+     "• ★ **Weak/mild diuresis** – later segments reabsorb the extra Na⁺\n• **NOT for fluid overload**\n• Alkaline (bicarbonate) diuresis\n• Crosses BBB"
+    ],
+    [
+     "Dorzolamide, brinzolamide",
+     "Same (topical)",
+     "**Glaucoma – topical form preferred**",
+     "Local",
+     "Eye drops"
+    ],
+    [
+     "Methazolamide, dichlorphenamide",
+     "Same (oral)",
+     "Glaucoma",
+     "As acetazolamide",
+     "Mnemonic **BAD Meth**"
+    ]
+   ],
+   "star": true,
+   "w": 2
+  },
+  {
+   "t": "tbl",
+   "title": "CAI effects explained",
+   "cols": [
+    "Effect",
+    "Why"
+   ],
+   "rows": [
+    [
+     "★ Mild diuresis",
+     "Acts only in PCT, very early → distal segments still reabsorb Na⁺"
+    ],
+    [
+     "★ ↑ K⁺ secretion (hypokalemia)",
+     "↑ Na⁺ delivery to distal nephron → ↑ K⁺ secretion"
+    ],
+    [
+     "↑ Urine pH",
+     "HCO₃⁻ (a base) lost in urine"
+    ],
+    [
+     "★ Metabolic acidosis",
+     "Loss of bicarbonate buffer – major acid–base effect"
+    ],
+    [
+     "★ ↓ Aqueous humor",
+     "Less HCO₃⁻ for secretion in ciliary body → ↓ IOP"
+    ],
+    [
+     "↓ CSF, ↓ CSF/brain pH",
+     "↓ HCO₃⁻ in choroid plexus → ↓ osmotic gradient"
+    ],
+    [
+     "Stones",
+     "Alkaline urine, low citrate, hypercalciuria → Ca-phosphate precipitates"
+    ],
+    [
+     "★ Mountain sickness",
+     "Metabolic acidosis offsets respiratory alkalosis of altitude → drives ventilation"
+    ]
+   ],
+   "w": 2
+  },
+  {
+   "t": "tbl",
+   "title": "★ Loop diuretics – thick ascending limb",
+   "cols": [
+    "Drug",
+    "Class / feature",
+    "Notes"
+   ],
+   "rows": [
+    [
+     "**Furosemide**",
+     "Sulfonamide; oral + IV",
+     "**Loop diuretic of choice**; works alone; cheapest/most effective"
+    ],
+    [
+     "**Bumetanide**",
+     "Sulfonamide; oral",
+     "**Add-on** for furosemide resistance; not given alone"
+    ],
+    [
+     "**Torsemide**",
+     "Sulfonamide",
+     "More potent; longer acting (once daily); infrequently used"
+    ],
+    [
+     "**Ethacrynic acid**",
+     "**Phenoxyacetic acid** derivative (**no sulfa**)",
+     "Reserved for **sulfa allergy**"
+    ]
+   ],
+   "star": true,
+   "note": "Mnemonic **Fun To BE**. MOA: block **NKCC2** → no K⁺ back-leak → no lumen-positive voltage → Na⁺, K⁺, Cl⁻, Ca²⁺, Mg²⁺ all lost. **Greatest diuretic effect** (25% Na⁺; nothing downstream can compensate)."
+  },
+  {
+   "t": "tbl",
+   "title": "Loop diuretics: uses & toxicity",
+   "cols": [
+    "",
+    "Item",
+    "Why / note"
+   ],
+   "rows": [
+    [
+     "Use",
+     "**Acute pulmonary edema, HF, volume overload** (DOC)",
+     "Greatest diuresis; ↓ preload and LV filling pressure"
+    ],
+    [
+     "Use",
+     "★ **Acute hypercalcemia**",
+     "No paracellular reabsorption → Ca²⁺ excreted; **give with saline/water** (rehydrate first)"
+    ],
+    [
+     "Use",
+     "Hyperkalemia",
+     "↑ K⁺ secretion (with NaCl + water)"
+    ],
+    [
+     "Use",
+     "Oliguric **AKI challenge**",
+     "No response → dialysis"
+    ],
+    [
+     "Use",
+     "Anion overdose (F⁻, Br⁻, I⁻)",
+     "Blocks their reabsorption in TAL"
+    ],
+    [
+     "Toxicity",
+     "★ **Hypokalemic metabolic alkalosis**",
+     "**Most important AE**; K⁺ and H⁺ secreted in tandem"
+    ],
+    [
+     "Toxicity",
+     "★ **Ototoxicity**",
+     "NKCC in inner ear; dose-related, usually reversible; worse with **aminoglycosides**, high IV doses, renal impairment"
+    ],
+    [
+     "Toxicity",
+     "Acute hypovolemia",
+     "Hypotension, shock, arrhythmia → titrate carefully"
+    ],
+    [
+     "Toxicity",
+     "★ **Hyperuricemia** (furosemide, ethacrynic acid)",
+     "Volume contraction ↑ PCT urate reabsorption + competes for secretion → can precipitate gout"
+    ],
+    [
+     "Toxicity",
+     "Hypomagnesemia; hypercalciuria (stones)",
+     "Serum Ca²⁺ often normal (vit D, PTH compensate)"
+    ],
+    [
+     "Toxicity",
+     "★ Allergy",
+     "**All are sulfonamides except ethacrynic acid**"
+    ]
+   ],
+   "w": 2
+  },
+  {
+   "t": "tbl",
+   "title": "★ Thiazides – distal convoluted tubule",
+   "cols": [
+    "Drug",
+    "Type",
+    "Notes"
+   ],
+   "rows": [
+    [
+     "**Hydrochlorothiazide**",
+     "True thiazide (ring)",
+     "**Most used**"
+    ],
+    [
+     "Chlorothiazide",
+     "True thiazide",
+     "—"
+    ],
+    [
+     "Chlorthalidone",
+     "Thiazide-like (no ring)",
+     "Remnant carbonic anhydrase inhibition"
+    ],
+    [
+     "Metolazone",
+     "Thiazide-like",
+     "Added to loops for resistance (sequential blockade)"
+    ],
+    [
+     "**Indapamide**",
+     "Thiazide-like",
+     "**No hyperlipidemia**; recurrent stroke prevention"
+    ]
+   ],
+   "star": true,
+   "note": "★ MOA: block luminal **Na⁺/Cl⁻ cotransporter (NCC)** in DCT (5–10% Na⁺) → weak diuresis. Special role in **HTN and HF** (vasodilating). ★ Sustained BP effect comes from body Na⁺ depletion."
+  },
+  {
+   "t": "tbl",
+   "title": "Thiazide uses & toxicity",
+   "cols": [
+    "",
+    "Item",
+    "Why / note"
+   ],
+   "rows": [
+    [
+     "Use",
+     "Hypertension, heart failure",
+     "Vasodilation ↓ vascular resistance"
+    ],
+    [
+     "Use",
+     "★ **Idiopathic hypercalciuria / Ca stones**",
+     "↑ Ca²⁺ reabsorption"
+    ],
+    [
+     "Use",
+     "**Nephrogenic DI** (paradox)",
+     "Mild volume loss → less Na⁺/water reaches distal nephron → ↓ urine"
+    ],
+    [
+     "Toxicity",
+     "Hypokalemic metabolic alkalosis",
+     "Volume loss → aldosterone → ↑ K⁺/H⁺ secretion; arrhythmia (quinidine torsades)"
+    ],
+    [
+     "Toxicity",
+     "★ **Hypercalcemia** (hypocalciuria)",
+     "↓ cell Na⁺ in DCT → basolateral **Na⁺/Ca²⁺ exchange** pulls Ca²⁺ in; + PTH effect"
+    ],
+    [
+     "Toxicity",
+     "★ **Hyperuricemia**",
+     "Competes with urate for secretion + volume contraction"
+    ],
+    [
+     "Toxicity",
+     "★ **Hyperglycemia, hyperlipidemia**",
+     "Dose-related; ↓ insulin release (low K⁺ → K-ATP open); TG/LDL ↑ 5–15% (not indapamide)"
+    ],
+    [
+     "Toxicity",
+     "**Hyponatremia**",
+     "↑ ADH; **most common** diuretic electrolyte problem"
+    ],
+    [
+     "Toxicity",
+     "Allergy",
+     "Sulfonamide"
+    ]
+   ],
+   "w": 2,
+   "note": "Mnemonic hyper-GLUC: Glycemia, Lipidemia, Uricemia, Calcemia."
+  },
+  {
+   "t": "tbl",
+   "title": "★ Potassium-sparing diuretics – collecting tubule",
+   "cols": [
+    "Drug",
+    "MOA",
+    "Uses",
+    "Adverse effects"
+   ],
+   "rows": [
+    [
+     "Amiloride",
+     "**ENaC blocker** → ↓ Na⁺ entry → less lumen-negative potential → ↓ K⁺ secretion",
+     "With K⁺-wasting diuretics; Liddle syndrome",
+     "Hyperkalemia, hyperchloremic acidosis"
+    ],
+    [
+     "Triamterene",
+     "ENaC blocker",
+     "With K⁺-wasting diuretics",
+     "Hyperkalemia; **insoluble → stones**; + **indomethacin → acute renal failure**"
+    ],
+    [
+     "★ Spironolactone",
+     "**MR (aldosterone) antagonist**; also blocks **androgen** (and progesterone) receptors",
+     "Hyperaldosteronism / cortisol excess, **HF**, with furosemide; hirsutism, female-pattern hair loss",
+     "Hyperkalemia; ★ **gynecomastia**, ↓ libido, menstrual irregularity"
+    ],
+    [
+     "Eplerenone",
+     "**Selective** MR antagonist",
+     "HF, HTN; ↓ albuminuria",
+     "Hyperkalemia; much less gynecomastia/menstrual problems"
+    ]
+   ],
+   "star": true,
+   "w": 2,
+   "note": "★ Contraindicated in CKD or existing hyperkalemia. ★ Hyperkalemia worse when used ALONE (loop/thiazide add K⁺ loss) and with ACEI, ARB, K⁺ supplements, NSAIDs. ★ Blunts K⁺ loss from secondary hyperaldosteronism."
+  },
+  {
+   "t": "tbl",
+   "title": "★ Osmotic diuretic – mannitol",
+   "cols": [
+    "Aspect",
+    "Key point"
+   ],
+   "rows": [
+    [
+     "MOA",
+     "Freely filtered, **NOT reabsorbed** → ↑ luminal osmolality (PCT, descending limb) → holds water; pulls water out of cells"
+    ],
+    [
+     "★ Uses",
+     "**↓ ICP (DOC)** and **↓ IOP**; maintain urine flow / prevent reabsorption of toxins"
+    ],
+    [
+     "★ Route",
+     "**IV only** – oral is poorly absorbed → osmotic diarrhea"
+    ],
+    [
+     "★ Toxicity",
+     "**ECF volume expansion first** → pulmonary edema (auscultate); then dehydration, hyperkalemia, hypernatremia; transient hyponatremia"
+    ],
+    [
+     "Avoid",
+     "Generalized edema, HF; caution even in mild renal insufficiency"
+    ]
+   ],
+   "star": true,
+   "w": 2,
+   "note": "Urea = laboratory/research osmotic agent."
+  },
+  {
+   "t": "h",
+   "x": "C. Pearls"
+  },
+  {
+   "t": "tbl",
+   "title": "★ Quantitative comparisons",
+   "cols": [
+    "Parameter",
+    "Highest → lowest / key"
+   ],
+   "rows": [
+    [
+     "Natriuresis / efficacy",
+     "Loop > thiazide > K⁺-sparing (CAI weak)"
+    ],
+    [
+     "Urine Ca²⁺",
+     "Loop ↑ (hypercalciuria; furosemide > thiazide) vs thiazide ↓ (hypercalcemia)"
+    ],
+    [
+     "Mg²⁺ loss",
+     "Loop → hypomagnesemia"
+    ],
+    [
+     "Serum K⁺",
+     "K⁺-sparing ↑; loop and thiazide ↓ (bumetanide > triamterene)"
+    ],
+    [
+     "Uric acid",
+     "Loop and thiazide ↑"
+    ],
+    [
+     "Acid–base",
+     "CAI & K⁺-sparing → acidosis; loop & thiazide → alkalosis (thiazide > eplerenone)"
+    ],
+    [
+     "Glucose / lipids",
+     "Thiazide > loop"
+    ]
+   ],
+   "star": true,
+   "w": 2
+  },
+  {
+   "t": "tbl",
+   "title": "Classic case → drug",
+   "cols": [
+    "Scenario",
+    "Drug"
+   ],
+   "rows": [
+    [
+     "Acute pulmonary edema / congestion",
+     "Furosemide"
+    ],
+    [
+     "Head injury, ↑ ICP",
+     "Mannitol"
+    ],
+    [
+     "Glaucoma, altitude sickness",
+     "Acetazolamide (topical dorzolamide/brinzolamide for eye)"
+    ],
+    [
+     "Ca stones / hypercalciuria",
+     "Hydrochlorothiazide"
+    ],
+    [
+     "Nephrogenic DI",
+     "Thiazide"
+    ],
+    [
+     "Central DI",
+     "Desmopressin (V2 agonist)"
+    ],
+    [
+     "Severe hypercalcemia",
+     "Loop + saline"
+    ],
+    [
+     "Sulfa allergy needing a loop",
+     "Ethacrynic acid"
+    ],
+    [
+     "Furosemide resistance",
+     "Add bumetanide (or metolazone)"
+    ],
+    [
+     "Hyperaldosteronism / HF",
+     "Spironolactone, eplerenone"
+    ],
+    [
+     "Gynecomastia on spironolactone",
+     "Eplerenone"
+    ],
+    [
+     "Liddle syndrome",
+     "Amiloride"
+    ]
+   ]
+  },
+  {
+   "t": "tbl",
+   "title": "Mnemonics & lists",
+   "cols": [
+    "Class",
+    "Members"
+   ],
+   "rows": [
+    [
+     "★ CAIs – **BAD Meth**",
+     "Brinzolamide, Acetazolamide (prototype), Dorzolamide, Methazolamide (+ dichlorphenamide)"
+    ],
+    [
+     "★ Loops – **Fun To BE**",
+     "Furosemide (DOC), Torsemide, Bumetanide, Ethacrynic acid (no sulfa)"
+    ],
+    [
+     "True thiazides",
+     "Chlorothiazide, hydrochlorothiazide"
+    ],
+    [
+     "Thiazide-like",
+     "Chlorthalidone, metolazone, indapamide"
+    ],
+    [
+     "ENaC blockers",
+     "Amiloride, triamterene"
+    ],
+    [
+     "MR antagonists",
+     "Spironolactone, eplerenone"
+    ],
+    [
+     "Osmotic",
+     "Mannitol"
+    ]
+   ]
+  },
+  {
+   "t": "tbl",
+   "title": "Key interactions",
+   "cols": [
+    "Combination",
+    "Effect"
+   ],
+   "rows": [
+    [
+     "Loop + aminoglycoside",
+     "Additive ototoxicity"
+    ],
+    [
+     "Loop + thiazide (metolazone)",
+     "Sequential nephron blockade → overcomes resistance"
+    ],
+    [
+     "Loop/thiazide + K⁺-sparing",
+     "K⁺ losses offset (less hypokalemia)"
+    ],
+    [
+     "K⁺-sparing + ACEI/ARB, K⁺ supplements, NSAIDs",
+     "Dangerous hyperkalemia"
+    ],
+    [
+     "Triamterene + indomethacin",
+     "Acute renal failure"
+    ],
+    [
+     "NSAID + loop/thiazide",
+     "↓ renal PGs → ↓ diuretic effect"
+    ],
+    [
+     "Loop/thiazide + gout",
+     "↑ uric acid → may precipitate attack"
+    ]
+   ],
+   "w": 2,
+   "note": "Giving K⁺: never IV push or peripheral bolus – add to IV fluid and infuse slowly."
+  }
+ ]
+}

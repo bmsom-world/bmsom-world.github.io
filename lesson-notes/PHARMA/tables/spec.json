@@ -1,0 +1,676 @@
+{
+ "slug": "spec",
+ "title": "Specific Antimicrobials",
+ "by": "Dr. Flores",
+ "blocks": [
+  {
+   "t": "h",
+   "x": "A. Core concepts"
+  },
+  {
+   "t": "tbl",
+   "title": "β-lactam basics",
+   "cols": [
+    "Concept",
+    "Key point"
+   ],
+   "rows": [
+    [
+     "Structure",
+     "β-lactam ring + thiazolidine ring = 6-aminopenicillanic acid; side chain (R) on the amino group"
+    ],
+    [
+     "β-lactamase",
+     "Hydrolyzes the β-lactam ring → **penicilloic acid** (no antibacterial activity)"
+    ],
+    [
+     "★ Resistance (4 mechanisms)",
+     "• β-lactamase production (most common)\n• Altered PBPs: MRSA, penicillin-resistant pneumococci, enterococci\n• Impaired penetration to PBPs (Gram − only)\n• Efflux pumps (Gram −)"
+    ],
+    [
+     "Sanctuary sites",
+     "Eye, prostate, CNS: poor penetration"
+    ],
+    [
+     "Meningitis dosing",
+     "Penicillin 18–24 million units/day: inflamed meninges let drug in, and the high dose keeps enough crossing as inflammation settles (14–21 days)"
+    ]
+   ]
+  },
+  {
+   "t": "flow",
+   "title": "Cephalosporin generations: the spectrum shift",
+   "nodes": [
+    {
+     "x": "1st: Gram + (MSSA, strep)\ncefazolin, cephalexin"
+    },
+    {
+     "x": "2nd: + H. influenzae, Moraxella\ncefuroxime; cefoxitin = anaerobes",
+     "a": "more Gram −"
+    },
+    {
+     "x": "3rd: Gram −, crosses BBB\nceftriaxone; ceftazidime = Pseudomonas",
+     "a": "more Gram −"
+    },
+    {
+     "x": "4th: cefepime\nPseudomonas + Enterobacter",
+     "c": "green"
+    },
+    {
+     "x": "5th: ceftaroline\nMRSA (binds PBP2a)",
+     "c": "dark"
+    }
+   ],
+   "note": "No 1st–4th generation drug covers: Enterococcus, Listeria, MRSA, C. difficile, Chlamydia, ESBL producers."
+  },
+  {
+   "t": "h",
+   "x": "B. Drug summary"
+  },
+  {
+   "t": "tbl",
+   "title": "Penicillins",
+   "w": 2,
+   "cols": [
+    "Group",
+    "Drugs",
+    "β-lactamase",
+    "Spectrum / uses",
+    "Notes"
+   ],
+   "rows": [
+    [
+     "Natural (narrow)",
+     "Penicillin G (IV, 4–6 h)\n• Procaine pen G (IM, 12–24 h)\n• Benzathine pen G (IM, 3–4 weeks)\n• Pen V (oral)",
+     "Sensitive",
+     "_T. pallidum_ (syphilis), _Actinomyces_, streptococci, pneumococci, meningococci",
+     "Benzathine: rheumatic heart disease prophylaxis\n• Pen V: only acid-resistant oral natural penicillin\n• Never apply on wounds (contact dermatitis)"
+    ],
+    [
+     "Anti-staphylococcal (very narrow)",
+     "Nafcillin, oxacillin (IV), cloxacillin (oral), dicloxacillin, flucloxacillin; methicillin (no longer used)",
+     "Resistant",
+     "★ **MSSA** (β-lactamase-producing staph)",
+     "Bulky R group → poor porin entry → very narrow"
+    ],
+    [
+     "Aminopenicillins (broad)",
+     "Amoxicillin (oral)\n• Ampicillin (IV)",
+     "Sensitive",
+     "Strep, _E. coli_, _Proteus_, _Salmonella_, _H. pylori_, _H. influenzae_\n• Ampicillin: _Listeria_, _Shigella_",
+     "Amoxicillin: no food effect, good absorption\n• Ampicillin: food ↓ absorption → more diarrhea\n• Rising Gram − resistance"
+    ],
+    [
+     "Anti-pseudomonal (extended)",
+     "Carboxy: ticarcillin, carbenicillin\n• Ureido: piperacillin, mezlocillin, azlocillin",
+     "Sensitive",
+     "_Pseudomonas_, Enterobacteriaceae, _Proteus_\n• Ureido: + _Klebsiella_, _E. faecalis_",
+     "Carboxy: no enterococcal activity\n• PH: ticarcillin, piperacillin\n• Can prolong bleeding time"
+    ]
+   ]
+  },
+  {
+   "t": "tbl",
+   "title": "Penicillins: safety and interactions",
+   "cols": [
+    "Aspect",
+    "Details"
+   ],
+   "rows": [
+    [
+     "Contraindications",
+     "Hypersensitivity (cross-allergenic class); bleeding disorders (extended-spectrum)"
+    ],
+    [
+     "Allergy",
+     "5–6%; anaphylaxis 0.05% (5–10% fatal); skin test for type I; maculopapular rash after 72 h"
+    ],
+    [
+     "Other AE",
+     "Diarrhea (ampicillin, co-amoxiclav); **seizures** with high CNS levels (all β-lactams)"
+    ],
+    [
+     "Interactions",
+     "+ Aminoglycoside = synergy\n• Probenecid ↑ half-life (blocks tubular secretion)\n• Bacteriostatic drugs (tetracycline) ↓ effect"
+    ]
+   ]
+  },
+  {
+   "t": "tbl",
+   "title": "β-lactamase inhibitors",
+   "star": true,
+   "cols": [
+    "Aspect",
+    "Details"
+   ],
+   "rows": [
+    [
+     "Drugs",
+     "Clavulanic acid, sulbactam, tazobactam"
+    ],
+    [
+     "MOA",
+     "Bind irreversibly to class A (TEM) β-lactamases; little antibacterial activity alone"
+    ],
+    [
+     "Inhibit enzymes of",
+     "Staphylococci, _H. influenzae_, _N. gonorrhoeae_, _Salmonella_, _Shigella_, _E. coli_, _K. pneumoniae_"
+    ],
+    [
+     "Do NOT inhibit",
+     "Class C (AmpC) of _Enterobacter_, _Citrobacter_, _Serratia_, _Pseudomonas_"
+    ],
+    [
+     "★ Key rule",
+     "Expands the spectrum only when the penicillin fails because of a β-lactamase the inhibitor blocks"
+    ],
+    [
+     "★ Breast abscess (lactation)",
+     "Usually _S. aureus_ → drain + amoxicillin–clavulanate (or cloxacillin / cephalexin); safe in breastfeeding"
+    ]
+   ]
+  },
+  {
+   "t": "tbl",
+   "title": "Cephalosporins by generation",
+   "star": true,
+   "w": 2,
+   "cols": [
+    "Gen",
+    "Drugs",
+    "Spectrum",
+    "Key uses / notes"
+   ],
+   "rows": [
+    [
+     "1st",
+     "Cefazolin (IV/IM), cephalexin (oral), cefadroxil, cephalothin, cephapirin, cephradine",
+     "Gram + cocci (strep, MSSA), anaerobic cocci; not _B. fragilis_",
+     "★ Cellulitis, soft-tissue abscess\n• Cefazolin: surgical prophylaxis (clean wounds, 1 h before incision)\n• Cephalexin: recurrent UTI prophylaxis (VUR)\n• Penicillin-allergic alternative; ✘ meningitis"
+    ],
+    [
+     "2nd",
+     "Cefuroxime (IV/oral), cefaclor (oral), cefprozil, loracarbef, cefamandole\n• Cephamycins: cefoxitin, cefotetan, cefmetazole",
+     "+ ★ β-lactamase _H. influenzae_, _Moraxella_, _K. pneumoniae_\n• Cephamycins: + anaerobes (_B. fragilis_)",
+     "★ Cefuroxime: CAP, sinusitis, otitis, LRTI; only 2nd gen vs penicillin-non-susceptible pneumococci\n• ★ Cefoxitin: peritonitis, diverticulitis, PID; colorectal/appendectomy prophylaxis\n• Cefaclor: β-lactamase-labile, serum sickness\n• None for meningitis"
+    ],
+    [
+     "3rd",
+     "Ceftriaxone, cefotaxime, ceftazidime, cefoperazone, cefixime, cefpodoxime, cefdinir, ceftibuten",
+     "★ Expanded Gram −; β-lactamase _Haemophilus_, _Neisseria_\n• ★ Cefixime weak vs pneumococci, _S. aureus_\n• Not _Enterobacter_",
+     "★ Ceftriaxone, cefotaxime cross the BBB (meningitis; not _Listeria_)\n• ★ Ceftriaxone 1 g daily; 2 g q12h for meningitis; biliary, no renal adjustment; DOC _Salmonella_\n• ★ Ceftazidime, cefoperazone: _Pseudomonas_"
+    ],
+    [
+     "4th",
+     "★ Cefepime",
+     "_P. aeruginosa_, Enterobacteriaceae, _S. aureus_, _S. pneumoniae_, _Haemophilus_, _Neisseria_; stable to AmpC",
+     "★ Severe Gram − infections resistant to other cephalosporins; mixed Gram +/−; empiric febrile neutropenia\n• Good CSF; renal; hydrolyzed by ESBL"
+    ],
+    [
+     "5th",
+     "Ceftaroline fosamil",
+     "★ Binds PBP2a → **MRSA**; some enterococci; Gram − like ceftriaxone",
+     "Not active vs AmpC or ESBL producers"
+    ]
+   ],
+   "note": "★ Serratia, Providencia, Citrobacter make a chromosomal cephalosporinase → use a β-lactam + β-lactamase inhibitor."
+  },
+  {
+   "t": "tbl",
+   "title": "Cephalosporins: adverse effects",
+   "cols": [
+    "Effect",
+    "Details"
+   ],
+   "rows": [
+    [
+     "Allergy",
+     "Cross-allergenicity with penicillin ~1% (5–10% in some sources)\n• Penicillin anaphylaxis → avoid 1st/2nd gen; 3rd/4th with caution"
+    ],
+    [
+     "Methylthiotetrazole group",
+     "Cefamandole, cefmetazole, cefotetan, **cefoperazone**\n• Hypoprothrombinemia, bleeding (vitamin K1 10 mg twice weekly)\n• Disulfiram-like reaction with alcohol"
+    ],
+    [
+     "Others",
+     "IV thrombophlebitis; serum sickness (cefaclor); diarrhea (cefoperazone)"
+    ]
+   ]
+  },
+  {
+   "t": "tbl",
+   "title": "Monobactam, carbapenems, polymyxin",
+   "w": 2,
+   "cols": [
+    "Drug",
+    "Spectrum",
+    "Key points",
+    "Adverse effects"
+   ],
+   "rows": [
+    [
+     "Aztreonam",
+     "Gram − aerobes only (incl. _Pseudomonas_); no Gram + or anaerobes",
+     "Stable to many β-lactamases, not AmpC/ESBL; high CSF\n• ★ **Safe in penicillin allergy** (except ceftazidime allergy)",
+     "Rash, ↑ liver enzymes, rare anaphylaxis"
+    ],
+    [
+     "Carbapenems: imipenem, meropenem, doripenem, ertapenem",
+     "★ Broadest β-lactams: Gram +, Gram − (incl. _Pseudomonas_), anaerobes\n• ✘ MRSA, VRE, _C. difficile_, _Stenotrophomonas_",
+     "★ Resist most β-lactamases; **DOC for ESBL**\n• Intra-abdominal, pelvic infections; good CSF\n• Renal → adjust dose",
+     "★ N/V (imipenem up to 20%)\n• ★ Seizures with high imipenem levels (renal failure) → meropenem if seizure-prone"
+    ],
+    [
+     "Imipenem + cilastatin",
+     "Enterobacter, penicillin-resistant pneumococci",
+     "Cilastatin blocks renal dehydropeptidase that inactivates imipenem",
+     ""
+    ],
+    [
+     "Ertapenem",
+     "★ No/less activity vs _Pseudomonas_, _Acinetobacter_",
+     "Long half-life → once daily",
+     ""
+    ],
+    [
+     "★ Colistin (polymyxin E)",
+     "Multidrug-resistant Gram −: carbapenem-resistant _Acinetobacter_, _Pseudomonas_, _Klebsiella_",
+     "Last-line; detergent action on the cell membrane",
+     "Nephrotoxicity, neurotoxicity"
+    ]
+   ]
+  },
+  {
+   "t": "tbl",
+   "title": "Glycopeptide and other cell-wall / topical agents",
+   "w": 2,
+   "cols": [
+    "Drug",
+    "MOA / spectrum",
+    "Uses",
+    "Adverse effects / notes"
+   ],
+   "rows": [
+    [
+     "Vancomycin",
+     "Gram + only, incl. MRSA, _S. epidermidis_, _C. difficile_\n• Oral not absorbed; CSF only if inflamed",
+     "**DOC for MRSA**, _S. epidermidis_\n• Oral: _C. difficile_ colitis\n• Prosthesis/catheter infections; PRSP meningitis (+ ceftriaxone); enterococcal endocarditis (+ gentamicin) if penicillin-allergic",
+     "★ **Trough levels**: 10–15 (mild), 15–20 mcg/mL (serious)\n• ★ **Red man syndrome** (histamine) → slow infusion 1–2 h, antihistamine\n• Nephrotoxic (↑ with AGs), ototoxic (high dose, elderly), phlebitis, chills, fever"
+    ],
+    [
+     "Daptomycin",
+     "Cyclic lipopeptide; like vancomycin + VRE, VRSA",
+     "Resistant Gram + infections",
+     "Myopathy (weekly CPK), thrombocytopenia, eosinophilic pneumonia\n• ✘ Pneumonia (surfactant inactivates it)"
+    ],
+    [
+     "Fosfomycin",
+     "Blocks enolpyruvate transferase (early cell-wall step); Gram + and −",
+     "Uncomplicated UTI in women: single 3 g dose",
+     "Safe in pregnancy; renal excretion"
+    ],
+    [
+     "Bacitracin",
+     "Topical, Gram +",
+     "Wounds; intraoperative meningeal irrigation",
+     "Poor at clearing nasal _S. aureus_"
+    ],
+    [
+     "Mupirocin",
+     "Topical only; ★ _S. pyogenes_, MSSA, MRSA",
+     "★ **Clears _S. aureus_ nasal carriage** (recurrent staph infections)",
+     "No systemic toxicity (→ inactive monic acid)"
+    ]
+   ]
+  },
+  {
+   "t": "tbl",
+   "title": "Protein synthesis inhibitors I: tetracyclines and aminoglycosides",
+   "w": 2,
+   "cols": [
+    "Drug",
+    "Spectrum / uses",
+    "PK",
+    "Adverse effects"
+   ],
+   "rows": [
+    [
+     "Tetracyclines (doxycycline, minocycline)",
+     "DOC: _Chlamydia_, rickettsiae (RMSF, typhus), Lyme, relapsing fever, cholera, plague, tularemia, brucellosis (+ streptomycin), malaria prophylaxis (doxy)\n• Acne; meningococcal carriers (minocycline)\n• Alternative: syphilis, CA-MRSA skin, leprosy",
+     "Crosses placenta, breast milk\n• Chelates Ca²⁺ → bones/teeth\n• Doxycycline: no accumulation in renal failure",
+     "GI upset (most common); candidiasis, _C. difficile_ (lower risk)\n• Tooth staining < 8 y, bone growth → **CI in pregnancy**, children\n• Hepatotoxicity; Fanconi (outdated drug); nephrotoxic with diuretics"
+    ],
+    [
+     "★ Aminoglycosides: gentamicin, tobramycin, amikacin, streptomycin, neomycin",
+     "Serious Gram − (often + β-lactam or vancomycin); Gram + endocarditis\n• Gentamicin: hospital UTI, neonatal sepsis, febrile neutropenia, _Pseudomonas_\n• Amikacin: resistant nosocomial infections\n• Streptomycin: 2nd-line TB, plague, tularemia, brucellosis",
+     "Not absorbed orally; no CNS/eye entry; concentrates in renal cortex\n• **Once daily**: concentration-dependent + post-antibiotic effect; levels needed",
+     "**Nephrotoxic**: nonoliguric, early polyuria; neomycin > amikacin/gentamicin > tobramycin > streptomycin\n• **Ototoxic**: cochlear (neomycin, kanamycin), vestibular (streptomycin)\n• Risk ↑ > 5 days, elderly, renal impairment, with loop diuretics, vancomycin, amphotericin"
+    ]
+   ]
+  },
+  {
+   "t": "tbl",
+   "title": "Protein synthesis inhibitors II: macrolides, clindamycin, chloramphenicol, linezolid",
+   "w": 2,
+   "cols": [
+    "Drug",
+    "Spectrum / uses",
+    "PK",
+    "Adverse effects"
+   ],
+   "rows": [
+    [
+     "Macrolides: erythromycin, clarithromycin, azithromycin",
+     "DOC atypicals (_Mycoplasma_, _Legionella_, _Chlamydia_)\n• Erythro: diphtheria, neonatal/genital chlamydia, ophthalmia neonatorum; strep/staph if penicillin-allergic\n• Clarithro: MAC, _M. leprae_, _Toxoplasma_\n• Azithro: best vs _H. influenzae_",
+     "★ Erythro QID, clarithro BID, azithro once daily (3–5 days)\n• Azithro: tissue levels 10–100× serum, t½ ~3 days; take 1 h before meals",
+     "GI upset (motilin; erythro worst)\n• Erythro, clarithro **inhibit CYP450** → ↑ warfarin, theophylline, cyclosporine, digoxin; azithro (15-membered ring) does not\n• **QT prolongation**, torsades (all)"
+    ],
+    [
+     "Clindamycin",
+     "Gram + (strep, staph, pneumococci); anaerobes incl. _B. fragilis_ (\"above the diaphragm\"); CA-MRSA skin; _Plasmodium_, _Pneumocystis_",
+     "90% protein bound; enters abscesses and phagocytes\n• ★ Not brain/CSF",
+     "Diarrhea, rash, ↑ LFTs, neutropenia\n• ★ **_C. difficile_ colitis** (treat with metronidazole)"
+    ],
+    [
+     "Chloramphenicol",
+     "Broad (static); cidal for _H. influenzae_, _N. meningitidis_, some _Bacteroides_; rickettsiae (not chlamydiae)\n• Life-threatening _H. influenzae_ infections, brain abscess, typhoid",
+     "★ **Oral F > IV** (IV succinate is a prodrug)\n• Excellent CNS penetration",
+     "Dose-related reversible marrow suppression (> 50 mg/kg/d); idiosyncratic **aplastic anemia**\n• **Gray baby syndrome**\n• Inhibits CYP (↑ warfarin, phenytoin, tolbutamide)"
+    ],
+    [
+     "Linezolid",
+     "Gram + (aerobes, anaerobes); ★ static, **cidal for streptococci**\n• VRE (_E. faecium_), MRSA pneumonia/skin, PRSP, MDR/XDR-TB (reserve)",
+     "★ **100% oral F**; t½ 4–6 h; no CYP effect",
+     "Thrombocytopenia (> 2 weeks), anemia, neutropenia\n• ★ Prolonged use: optic & peripheral neuropathy, lactic acidosis (mitochondrial)\n• Weak MAOI: hypertensive crisis (tyramine, pseudoephedrine), serotonin syndrome (SSRIs)"
+    ]
+   ]
+  },
+  {
+   "t": "tbl",
+   "title": "Antifolates: sulfonamides and TMP-SMX",
+   "star": true,
+   "cols": [
+    "Aspect",
+    "Details"
+   ],
+   "rows": [
+    [
+     "MOA",
+     "Sulfonamide + DHFR inhibitor (trimethoprim, pyrimethamine) → sequential block of folate synthesis"
+    ],
+    [
+     "★ Spectrum",
+     "Gram + (staph), Gram − enterics (_E. coli_, _Klebsiella_, _Salmonella_), _Nocardia_, _Chlamydia_, some protozoa\n• Poor vs anaerobes; _P. aeruginosa_ resistant"
+    ],
+    [
+     "★ DOC",
+     "_Pneumocystis jirovecii_ pneumonia (moderate–severe; IV or oral); nocardiosis; _Burkholderia cepacia_, _Stenotrophomonas_"
+    ],
+    [
+     "Other uses",
+     "CA-MRSA skin; prostatitis, epididymitis, recurrent UTI prophylaxis (high _E. coli_ resistance)\n• Typhoid (double dose), shigellosis\n• Toxoplasmosis (sulfadiazine + pyrimethamine); dermatitis herpetiformis (sulfapyridine); falciparum malaria 2nd line (sulfadoxine–pyrimethamine)\n• ★ RTIs (bronchitis, otitis, sinusitis, pneumonia) from _H. influenzae_, _S. pneumoniae_; chancroid (alternative)"
+    ],
+    [
+     "Adverse effects",
+     "Rash, photosensitivity, **SJS** (< 1%)\n• Crystalluria → alkalinize urine, fluids; nephrosis\n• ★ **G6PD hemolysis**, aplastic anemia, thrombocytopenia\n• ★ **Kernicterus** if given near term (displaces bilirubin)"
+    ]
+   ]
+  },
+  {
+   "t": "tbl",
+   "title": "Fluoroquinolones",
+   "star": true,
+   "w": 2,
+   "cols": [
+    "Drug",
+    "Spectrum",
+    "Uses / notes"
+   ],
+   "rows": [
+    [
+     "Nalidixic acid",
+     "Early quinolone, bacteriostatic",
+     "Lower UTI only (no systemic levels)"
+    ],
+    [
+     "Norfloxacin",
+     "Least active FQ",
+     "UTI, enteroinvasive diarrhea; ✘ systemic infection; no longer available"
+    ],
+    [
+     "★ Ciprofloxacin",
+     "Most active vs Gram −, esp. **_P. aeruginosa_**",
+     "**Only oral anti-pseudomonal**; IV→oral switch; anthrax treatment & prophylaxis; weak vs TB"
+    ],
+    [
+     "★ Levofloxacin",
+     "Better Gram + (_S. pneumoniae_); less _Pseudomonas_; ✘ _B. fragilis_",
+     "Respiratory infections; anthrax prophylaxis; chlamydial urethritis/cervicitis (also ofloxacin)"
+    ],
+    [
+     "★ Moxifloxacin",
+     "Gram +, atypicals, modest anaerobes; ✘ _Pseudomonas_",
+     "**Most active FQ vs TB** (2nd line); low urine levels → ✘ UTI"
+    ],
+    [
+     "Gemifloxacin, gatifloxacin, delafloxacin",
+     "Respiratory FQs; delafloxacin also _Pseudomonas_",
+     "Gatifloxacin: ophthalmic only in USA (dysglycemia)"
+    ]
+   ],
+   "note": "★ MOA: inhibit topoisomerase II (DNA gyrase, Gram − target) and topoisomerase IV (Gram + target). F 80–95%; cations ↓ absorption (take 2 h before or 4 h after). AE: GI, CNS, QT prolongation, **cartilage damage** (avoid < 18 y, pregnancy), peripheral neuropathy."
+  },
+  {
+   "t": "tbl",
+   "title": "Metronidazole",
+   "star": true,
+   "cols": [
+    "Aspect",
+    "Details"
+   ],
+   "rows": [
+    [
+     "MOA",
+     "Reduced by ferredoxin in anaerobes → toxic metabolites damage DNA (selective for anaerobes)"
+    ],
+    [
+     "PK",
+     "Excellent oral (also IV); CSF = serum; hepatic → adjust in liver disease"
+    ],
+    [
+     "Uses",
+     "**DOC for anaerobes**: _B. fragilis_ (intra-abdominal, pelvic), brain abscess, endocarditis\n• _C. difficile_ colitis\n• Protozoa (DOC): trichomoniasis, amebiasis, giardiasis\n• _H. pylori_ (combination), _Gardnerella_"
+    ],
+    [
+     "Adverse effects",
+     "Nausea, diarrhea, stomatitis; peripheral neuropathy (prolonged)\n• ★ **Disulfiram-like reaction** (also cefoperazone): avoid alcohol during and 48–72 h after"
+    ]
+   ]
+  },
+  {
+   "t": "h",
+   "x": "C. Clinical pearls"
+  },
+  {
+   "t": "tbl",
+   "title": "Notable cephalosporins",
+   "cols": [
+    "Question",
+    "Answer"
+   ],
+   "rows": [
+    [
+     "Oral / IV 1st gen",
+     "Cephalexin / cefazolin"
+    ],
+    [
+     "Prophylaxis: clean vs dirty (anaerobic) wounds",
+     "Cefazolin vs cefoxitin"
+    ],
+    [
+     "Oral 2nd gen",
+     "Cefaclor, cefprozil, loracarbef, cefuroxime (IV/oral)"
+    ],
+    [
+     "Only 2nd gen to cross the BBB",
+     "Cefuroxime (subtherapeutic → not for meningitis)"
+    ],
+    [
+     "Not renally cleared",
+     "Cefoperazone, ceftriaxone (biliary)"
+    ],
+    [
+     "3rd gen that cross the BBB",
+     "Ceftriaxone, cefotaxime"
+    ],
+    [
+     "★ Anti-pseudomonal (3rd gen)",
+     "Ceftazidime, cefoperazone (less preferred: bleeding)"
+    ],
+    [
+     "_Enterobacter_",
+     "Cefepime (4th gen)"
+    ],
+    [
+     "Oral 3rd gen",
+     "Cefpodoxime proxetil (poor taste), cefixime (better taste)"
+    ],
+    [
+     "MRSA",
+     "Ceftaroline (5th gen)"
+    ],
+    [
+     "First line for _Salmonella_",
+     "Ceftriaxone"
+    ]
+   ]
+  },
+  {
+   "t": "tbl",
+   "title": "Covering resistant and special organisms",
+   "w": 2,
+   "cols": [
+    "Target",
+    "Drugs"
+   ],
+   "rows": [
+    [
+     "MRSA",
+     "Vancomycin (DOC), linezolid, daptomycin, ceftaroline\n• CA-MRSA skin: TMP-SMX, clindamycin, tetracyclines\n• Nasal carriage: mupirocin"
+    ],
+    [
+     "_Pseudomonas_",
+     "Piperacillin, ticarcillin, ceftazidime, cefoperazone, cefepime, aztreonam, carbapenems (not ertapenem), ciprofloxacin (oral), aminoglycosides"
+    ],
+    [
+     "ESBL producers",
+     "Carbapenems"
+    ],
+    [
+     "Anaerobes",
+     "Metronidazole (DOC), clindamycin, cefoxitin, carbapenems, β-lactam + inhibitor"
+    ],
+    [
+     "VRE",
+     "Linezolid, daptomycin"
+    ],
+    [
+     "Atypicals",
+     "Macrolides (DOC); respiratory FQs, doxycycline"
+    ],
+    [
+     "MDR Gram −",
+     "Colistin (last line)"
+    ]
+   ]
+  },
+  {
+   "t": "tbl",
+   "title": "Avoid in pregnancy",
+   "cols": [
+    "Drug",
+    "Risk"
+   ],
+   "rows": [
+    [
+     "Chloramphenicol",
+     "Gray baby syndrome, CV collapse"
+    ],
+    [
+     "Tetracycline",
+     "Tooth discoloration, enamel/bone hypoplasia, maternal liver toxicity"
+    ],
+    [
+     "★ Aminoglycosides",
+     "**Fetal ototoxicity**"
+    ],
+    [
+     "Sulfonamides",
+     "Neonatal jaundice, hemolytic anemia near delivery"
+    ],
+    [
+     "Metronidazole",
+     "Conflicting data; avoid if possible"
+    ],
+    [
+     "Ciprofloxacin",
+     "Fetal cartilage damage (animal studies)"
+    ]
+   ]
+  },
+  {
+   "t": "tbl",
+   "title": "Quick recall",
+   "cols": [
+    "Clue",
+    "Drug"
+   ],
+   "rows": [
+    [
+     "Two antibiotics needing drug levels",
+     "Vancomycin, aminoglycosides"
+    ],
+    [
+     "100% oral bioavailability",
+     "Linezolid, chloramphenicol"
+    ],
+    [
+     "Red man syndrome",
+     "Vancomycin"
+    ],
+    [
+     "Gray baby syndrome",
+     "Chloramphenicol"
+    ],
+    [
+     "Seizures at high levels",
+     "Imipenem"
+    ],
+    [
+     "Myopathy, check CPK",
+     "Daptomycin"
+    ],
+    [
+     "Tyramine crisis, serotonin syndrome",
+     "Linezolid"
+    ],
+    [
+     "Kernicterus, G6PD hemolysis",
+     "Sulfonamides"
+    ],
+    [
+     "Cartilage damage in children",
+     "Fluoroquinolones"
+    ],
+    [
+     "Notorious for _C. difficile_",
+     "Clindamycin"
+    ],
+    [
+     "No CYP450 interactions among macrolides",
+     "Azithromycin"
+    ]
+   ]
+  }
+ ]
+}

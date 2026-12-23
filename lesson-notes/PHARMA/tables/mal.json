@@ -1,0 +1,623 @@
+{
+ "slug": "mal",
+ "title": "Antimalarials, Antiprotozoals and Antihelmintics",
+ "by": "Dr. Mesina",
+ "blocks": [
+  {
+   "t": "h",
+   "x": "A. Core concepts"
+  },
+  {
+   "t": "flow",
+   "title": "Malaria life cycle & drug targets",
+   "nodes": [
+    {
+     "x": "Sporozoites injected by female Anopheles"
+    },
+    {
+     "alt": [
+      {
+       "x": "Liver schizonts → tissue schizonticides"
+      },
+      {
+       "x": "★ Hypnozoites (vivax, ovale) → relapse",
+       "c": "amber"
+      }
+     ]
+    },
+    {
+     "x": "RBC cycle: fever, chills, hemolysis → blood schizonticides",
+     "c": "red"
+    },
+    {
+     "x": "Gametocytes → mosquito → gametocides block transmission",
+     "c": "green"
+    }
+   ],
+   "note": "★ Only primaquine and tafenoquine kill dormant liver hypnozoites (radical cure)."
+  },
+  {
+   "t": "tbl",
+   "title": "Plasmodium species",
+   "cols": [
+    "Species",
+    "Fever cycle",
+    "Key point"
+   ],
+   "rows": [
+    [
+     "P. falciparum",
+     "48 h",
+     "Most severe; widespread chloroquine resistance"
+    ],
+    [
+     "★ P. vivax, P. ovale",
+     "48 h",
+     "Hypnozoites → relapse months–years later"
+    ],
+    [
+     "P. malariae",
+     "72 h",
+     "Least common"
+    ]
+   ]
+  },
+  {
+   "t": "tbl",
+   "title": "★ Classification by stage affected",
+   "cols": [
+    "Class",
+    "Drugs"
+   ],
+   "rows": [
+    [
+     "Tissue schizonticide (active liver forms)",
+     "Primaquine, atovaquone, sulfadoxine-pyrimethamine, proguanil"
+    ],
+    [
+     "Tissue schizonticide (hypnozoites)",
+     "Primaquine, tafenoquine"
+    ],
+    [
+     "Blood schizonticide, rapid",
+     "Chloroquine, artemisinins, quinine, mefloquine, atovaquone"
+    ],
+    [
+     "Blood schizonticide, slow",
+     "Sulfadoxine-pyrimethamine, proguanil, clindamycin, doxycycline"
+    ],
+    [
+     "Gametocide",
+     "Primaquine, artemisinins (all 4 spp); chloroquine, quinine (vivax, ovale, malariae)"
+    ]
+   ],
+   "star": true
+  },
+  {
+   "t": "tbl",
+   "title": "★ Classification by clinical indication",
+   "cols": [
+    "Goal",
+    "Target",
+    "Drugs"
+   ],
+   "rows": [
+    [
+     "Causal prophylaxis",
+     "Liver stage → prevents blood infection",
+     "Primaquine (toxicity limits)"
+    ],
+    [
+     "Suppressive prophylaxis",
+     "Blood schizonts",
+     "Chloroquine, proguanil, pyrimethamine"
+    ],
+    [
+     "Clinical cure",
+     "Blood schizonts → symptom relief",
+     "Blood schizonticides"
+    ],
+    [
+     "Radical cure",
+     "Blood + liver hypnozoites (vivax/ovale)",
+     "Chloroquine + primaquine"
+    ],
+    [
+     "Transmission prevention",
+     "Gametocytes",
+     "Primaquine, artemisinins"
+    ]
+   ],
+   "star": true
+  },
+  {
+   "t": "h",
+   "x": "B. Drug summary"
+  },
+  {
+   "t": "tbl",
+   "title": "Quinoline-type antimalarials",
+   "cols": [
+    "Drug",
+    "MOA",
+    "Uses",
+    "Adverse effects"
+   ],
+   "rows": [
+    [
+     "Quinine / quinidine (cinchona alkaloids)",
+     "Heme polymerase inhibitor: toxic heme not converted to hemozoin",
+     "• IV: severe falciparum (if no artesunate)\n• ★ Uncomplicated malaria in **pregnancy**\n• ★ + doxycycline/clindamycin for MDR falciparum (shorter course)\n• Not for prophylaxis",
+     "• ★ **Cinchonism**: tinnitus, headache, visual change\n• Hypoglycemia, blackwater fever, G6PD hemolysis\n• Mild uterine contractions\n• IV quinidine: QTc ↑, hypotension"
+    ],
+    [
+     "★ Chloroquine (4-aminoquinoline)",
+     "★ Same (concentrates in food vacuole)",
+     "• DOC where no CQ resistance (treatment + prophylaxis)\n• Amebic liver abscess failing metronidazole\n• RA, SLE (hydroxychloroquine)",
+     "• ★ Bitter taste, pruritus\n• High dose/long term: retinopathy, ototoxicity, neuropathy, myopathy\n• QT ↑, G6PD hemolysis"
+    ],
+    [
+     "Mefloquine (quinoline methanol)",
+     "Same; slower than CQ & quinine",
+     "• Prophylaxis in CQ-resistant areas\n• Uncomplicated falciparum + artemisinin",
+     "Sleep & behavioral disturbance, **psychosis/seizures**, QTc ↑"
+    ],
+    [
+     "★ Primaquine (8-aminoquinoline)",
+     "O₂ free radicals disrupt parasite electron transport",
+     "• ★ **Radical cure** of vivax/ovale (+ chloroquine)\n• Terminal prophylaxis (14 days)\n• Gametocidal (all 4 spp): single dose blocks falciparum transmission",
+     "• ★ **Hemolysis / methemoglobinemia in G6PD deficiency**\n• Agranulocytosis (high dose)\n• Avoid in pregnancy"
+    ],
+    [
+     "Tafenoquine (8-aminoquinoline)",
+     "Same as primaquine",
+     "Radical cure; terminal prophylaxis as a **single dose**",
+     "G6PD hemolysis"
+    ]
+   ],
+   "w": 2
+  },
+  {
+   "t": "tbl",
+   "title": "Other antimalarials",
+   "cols": [
+    "Drug",
+    "MOA",
+    "Uses",
+    "Adverse effects"
+   ],
+   "rows": [
+    [
+     "Atovaquone (+ proguanil = Malarone)",
+     "Blocks mitochondrial complex III (mimics ubiquinone)",
+     "Treatment & prophylaxis (CQ-resistant areas)",
+     "GI upset, headache"
+    ],
+    [
+     "★ Artemisinins: artesunate (water-sol.), artemether (lipid-sol.), dihydroartemisinin",
+     "★ Heme iron cleaves endoperoxide bridge → free radicals → parasite membrane damage",
+     "• ★ Most potent, fastest; kills gametocytes\n• ACT for uncomplicated & MDR falciparum\n• IV artesunate for severe malaria\n• Never monotherapy or prophylaxis",
+     "• ★ Mild GI upset; type 1 hypersensitivity\n• Avoid 1st trimester"
+    ],
+    [
+     "Lumefantrine, halofantrine (aryl alcohols)",
+     "Toxic complexes with ferriprotoporphyrin IX",
+     "Artemether-lumefantrine (Coartem) for CQ-resistant falciparum",
+     "Halofantrine: QT ↑, ↑ LFTs; lumefantrine: mild GI"
+    ],
+    [
+     "Pyrimethamine, proguanil",
+     "Inhibit plasmodial DHFR",
+     "Proguanil-chloroquine: prophylaxis (alternative to mefloquine)",
+     "Folate deficiency (high dose)"
+    ],
+    [
+     "★ Sulfadoxine (+ pyrimethamine)",
+     "PABA analog → blocks dihydropteroate synthase",
+     "★ Uncomplicated CQ-resistant falciparum; not for prophylaxis",
+     "SJS, erythema multiforme"
+    ],
+    [
+     "★ Doxycycline, clindamycin",
+     "Protein synthesis inhibitors (slow)",
+     "★ With quinine for CQ-resistant falciparum; doxycycline prophylaxis in MDR areas",
+     "Doxycycline: tooth staining, bone growth; not <8 y, pregnancy"
+    ]
+   ],
+   "w": 2
+  },
+  {
+   "t": "tbl",
+   "title": "PK pearls",
+   "cols": [
+    "Drug",
+    "What to remember"
+   ],
+   "rows": [
+    [
+     "Quinine",
+     "Binds α1-acid glycoprotein (↑ in severe malaria) → t½ 7–12 h → 18 h; CYP3A4"
+    ],
+    [
+     "Chloroquine",
+     "Huge Vd (100–1000 L/kg); accumulates in retina; terminal t½ 1–2 months"
+    ],
+    [
+     "Mefloquine",
+     "t½ ~20 days → weekly prophylaxis"
+    ],
+    [
+     "Primaquine vs tafenoquine",
+     "3–8 h vs 2 weeks (tafenoquine slower, single dose)"
+    ],
+    [
+     "Atovaquone",
+     "Poor absorption (23% → 47% with fatty food); t½ 2–3 days (enterohepatic)"
+    ],
+    [
+     "Artemisinins",
+     "t½ 1–3 h (CYP2B6) → limits monotherapy"
+    ],
+    [
+     "Sulfadoxine",
+     "t½ 7–9 days"
+    ]
+   ]
+  },
+  {
+   "t": "tbl",
+   "title": "Malaria treatment (WHO/CDC 2025)",
+   "cols": [
+    "Setting",
+    "First line",
+    "Alternative"
+   ],
+   "rows": [
+    [
+     "Uncomplicated falciparum",
+     "Artemether-lumefantrine (Coartem) or dihydroartemisinin-piperaquine",
+     "Atovaquone-proguanil or mefloquine"
+    ],
+    [
+     "Uncomplicated vivax / ovale",
+     "ACT (CQ-resistant areas) or chloroquine → then primaquine 30 mg base × 14 d (if G6PD normal)",
+     "Atovaquone-proguanil or mefloquine → primaquine"
+    ],
+    [
+     "Severe malaria",
+     "**IV artesunate** → oral ACT once stable",
+     "IV quinine dihydrochloride → oral"
+    ]
+   ],
+   "w": 2,
+   "note": "If oral switch impossible: artesunate for 7 days + doxycycline or clindamycin IV × 7 days."
+  },
+  {
+   "t": "tbl",
+   "title": "★ Chemoprophylaxis (NMCEP)",
+   "cols": [
+    "Drug",
+    "Use",
+    "Adult dose"
+   ],
+   "rows": [
+    [
+     "Chloroquine",
+     "Areas **without** CQ-resistant falciparum",
+     "500 mg weekly; 1–2 wk before → 4 wk after"
+    ],
+    [
+     "Atovaquone-proguanil",
+     "CQ-resistant areas",
+     "1 tab daily; 2 days before → 7 days after"
+    ],
+    [
+     "Mefloquine",
+     "CQ-resistant areas",
+     "250 mg weekly; 1–2 wk before → 4 wk after"
+    ],
+    [
+     "Doxycycline",
+     "**Multidrug-resistant** areas",
+     "100 mg daily; 2 days before → 4 wk after"
+    ],
+    [
+     "Primaquine",
+     "Terminal prophylaxis (vivax/ovale)",
+     "30 mg base daily × 14 days after"
+    ],
+    [
+     "Tafenoquine",
+     "Terminal prophylaxis",
+     "Single dose"
+    ]
+   ],
+   "w": 2,
+   "star": true,
+   "note": "★ Chloroquine resistance: PfCRT transporter pumps chloroquine out of the parasite."
+  },
+  {
+   "t": "tbl",
+   "title": "Anti-amoebic drugs",
+   "cols": [
+    "Drug",
+    "MOA",
+    "Uses",
+    "Adverse effects / notes"
+   ],
+   "rows": [
+    [
+     "★ Metronidazole (nitroimidazole)",
+     "★ Prodrug; nitro group reduced → free radicals damage DNA & proteins",
+     "• DOC for **symptomatic** amebiasis (+ luminal agent)\n• Amebic liver & brain abscess (crosses BBB)\n• \"GET GAP on the METRO\": Giardia, E. histolytica, Trichomonas, Gardnerella, Anaerobes, H. pylori",
+     "• ★ Metallic taste, nausea, dark urine\n• ★ Disulfiram-like reaction with alcohol\n• ↑ Warfarin effect\n• Kills trophozoites, **not cysts**"
+    ],
+    [
+     "Tinidazole",
+     "Same",
+     "Same; 2 g daily × 3 days",
+     "Better tolerated; not in PH"
+    ],
+    [
+     "Emetine, dehydroemetine",
+     "Block protein chain elongation",
+     "Severe amebiasis if metronidazole not tolerated",
+     "Cardiotoxicity (arrhythmia, CHF), injection pain"
+    ],
+    [
+     "Chloroquine",
+     "—",
+     "Extraintestinal (liver) only",
+     "—"
+    ],
+    [
+     "Diloxanide furoate",
+     "Unknown (ribosome?)",
+     "DOC for **asymptomatic cyst passers**",
+     "Flatulence"
+    ],
+    [
+     "Iodoquinol",
+     "Unknown; 8-hydroxyquinoline",
+     "Luminal agent",
+     "Optic atrophy in children, neuropathy"
+    ],
+    [
+     "Paromomycin",
+     "Aminoglycoside; not absorbed",
+     "Luminal agent",
+     "GI upset"
+    ],
+    [
+     "Tetracycline, erythromycin",
+     "Alter bowel flora (bowel amebicides)",
+     "With luminal agent",
+     "—"
+    ]
+   ],
+   "w": 2,
+   "note": "Radical cure needs a luminal amebicide to clear cysts."
+  },
+  {
+   "t": "tbl",
+   "title": "Amebiasis: treatment by setting",
+   "cols": [
+    "Setting",
+    "DOC",
+    "Alternative"
+   ],
+   "rows": [
+    [
+     "Asymptomatic intestinal",
+     "Luminal agent: diloxanide, iodoquinol or paromomycin",
+     "—"
+    ],
+    [
+     "Mild–moderate / severe intestinal",
+     "Metronidazole 750 mg TID × 10 d (or tinidazole) **+ luminal agent**",
+     "Luminal + tetracycline/erythromycin; severe: dehydroemetine"
+    ],
+    [
+     "Liver abscess, extraintestinal",
+     "Metronidazole (or tinidazole) + luminal agent",
+     "Dehydroemetine → chloroquine (liver) + luminal agent"
+    ]
+   ],
+   "w": 2
+  },
+  {
+   "t": "tbl",
+   "title": "Anthelmintic drugs",
+   "cols": [
+    "Drug",
+    "MOA",
+    "Uses",
+    "Adverse effects"
+   ],
+   "rows": [
+    [
+     "★ Mebendazole, albendazole (benzimidazoles)",
+     "★ Bind β-tubulin → block microtubules → ↓ glucose uptake, ATP depletion",
+     "• GI nematodes (Ascaris, Trichuris, hookworm, pinworm); deworming ≥1–2 y\n• Albendazole: hydatid cyst, neurocysticercosis (+ steroids), larva migrans, capillariasis",
+     "Mild GI; ↑ LFTs (high dose)"
+    ],
+    [
+     "Pyrantel pamoate",
+     "Depolarizing NMJ block → spastic paralysis, expelled",
+     "Ascaris, pinworm, hookworm",
+     "Not for Trichuris/Strongyloides (oxantel for Trichuris)"
+    ],
+    [
+     "★ Diethylcarbamazine (DEC)",
+     "Immobilizes microfilariae, exposes them to host immunity",
+     "DOC filariasis, loiasis, tropical eosinophilia",
+     "★ **Mazzotti reaction** (fever, rash, pruritus, eosinophilia)"
+    ],
+    [
+     "★ Ivermectin",
+     "↑ GABA-mediated Cl⁻ flux → paralysis",
+     "★ DOC onchocerciasis, strongyloidiasis; + DEC for filariasis",
+     "Mazzotti; avoid GABA-enhancing drugs"
+    ],
+    [
+     "★ Praziquantel",
+     "★ ↑ Ca²⁺ permeability → spastic paralysis",
+     "DOC schistosomiasis, flukes, taeniasis, H. nana, D. latum",
+     "Headache, dizziness, Mazzotti"
+    ],
+    [
+     "Niclosamide",
+     "—",
+     "D. latum (alternative)",
+     "—"
+    ],
+    [
+     "★ Triclabendazole",
+     "—",
+     "DOC _Fasciola_ liver fluke",
+     "★ QT prolongation"
+    ],
+    [
+     "★ Oxamniquine",
+     "—",
+     "_S. mansoni_",
+     "★ Dizziness, drowsiness, seizures"
+    ],
+    [
+     "★ Metrifonate",
+     "Organophosphate AChE inhibitor",
+     "_S. haematobium_",
+     "★ Transient cholinergic effects"
+    ]
+   ],
+   "w": 2
+  },
+  {
+   "t": "tbl",
+   "title": "Nematodes: drug of choice",
+   "cols": [
+    "Infection",
+    "DOC"
+   ],
+   "rows": [
+    [
+     "Onchocerciasis, strongyloidiasis",
+     "Ivermectin"
+    ],
+    [
+     "★ Enterobiasis (pinworm)",
+     "Mebendazole / pyrantel pamoate"
+    ],
+    [
+     "Ascariasis, hookworm",
+     "Pyrantel pamoate or mebendazole"
+    ],
+    [
+     "Trichuriasis",
+     "Mebendazole (oxantel)"
+    ],
+    [
+     "Trichinosis",
+     "Albendazole or mebendazole"
+    ],
+    [
+     "Filariasis",
+     "DEC + albendazole"
+    ]
+   ]
+  },
+  {
+   "t": "tbl",
+   "title": "Flukes & tapeworms: drug of choice",
+   "cols": [
+    "Infection",
+    "DOC"
+   ],
+   "rows": [
+    [
+     "Schistosomiasis, paragonimiasis, clonorchiasis",
+     "Praziquantel"
+    ],
+    [
+     "Taeniasis (T. solium, T. saginata), H. nana",
+     "Praziquantel"
+    ],
+    [
+     "Diphyllobothriasis",
+     "Praziquantel or niclosamide"
+    ],
+    [
+     "Cysticercosis",
+     "Albendazole (+ steroids) or praziquantel ± surgery"
+    ],
+    [
+     "Hydatid disease (Echinococcus)",
+     "Albendazole + surgical excision"
+    ]
+   ]
+  },
+  {
+   "t": "h",
+   "x": "C. Pearls"
+  },
+  {
+   "t": "tbl",
+   "title": "High-yield pearls",
+   "cols": [
+    "Clue",
+    "Answer"
+   ],
+   "rows": [
+    [
+     "Cinchonism",
+     "★ Quinine/quinidine"
+    ],
+    [
+     "Hemolysis in G6PD deficiency",
+     "★ Primaquine (also quinine, chloroquine)"
+    ],
+    [
+     "Retinopathy with long-term use",
+     "Chloroquine"
+    ],
+    [
+     "Neuropsychiatric effects",
+     "Mefloquine"
+    ],
+    [
+     "Malaria in pregnancy (uncomplicated)",
+     "★ Quinine"
+    ],
+    [
+     "Kills hypnozoites",
+     "★ Primaquine, tafenoquine"
+    ],
+    [
+     "Fastest, most potent; never alone",
+     "★ Artemisinins"
+    ],
+    [
+     "Disulfiram-like reaction",
+     "★ Metronidazole"
+    ],
+    [
+     "Asymptomatic cyst passer",
+     "Diloxanide furoate"
+    ],
+    [
+     "Mazzotti reaction",
+     "★ DEC, ivermectin, praziquantel (dying worms)"
+    ],
+    [
+     "Spastic paralysis of worm",
+     "★ Praziquantel (Ca²⁺), pyrantel (depolarization)"
+    ],
+    [
+     "Flaccid paralysis of worm",
+     "Ivermectin (GABA/Cl⁻)"
+    ]
+   ],
+   "w": 2
+  }
+ ]
+}

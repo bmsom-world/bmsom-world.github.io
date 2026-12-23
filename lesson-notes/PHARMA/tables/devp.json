@@ -1,0 +1,634 @@
+{
+ "slug": "devp",
+ "title": "Developmental Pharmacology",
+ "by": "Dr. Gutierrez-Gappy",
+ "blocks": [
+  {
+   "t": "h",
+   "x": "A. Core concepts"
+  },
+  {
+   "t": "tbl",
+   "title": "Maternal PK changes in pregnancy",
+   "cols": [
+    "Process",
+    "Change",
+    "Effect on drugs"
+   ],
+   "rows": [
+    [
+     "Absorption",
+     "↓ gastric emptying + GI motility (progesterone, gravid uterus); ↑ gastric pH",
+     "↓ Cmax, ↑ Tmax; weak acids (aspirin) more ionized → ↓ absorption; weak bases (salbutamol, caffeine) ↑ absorption"
+    ],
+    [
+     "Distribution",
+     "↑ plasma volume + total body water (from 6–8 wk, peak 32 wk); ↑ fat (~4 kg)",
+     "↑ Vd → ↓ Cmax of hydrophilic drugs; lipophilic drugs stored → prolonged effect"
+    ],
+    [
+     "★ Protein binding",
+     "↓ albumin (dilutional), ↓ AAG (2nd–3rd trimester)",
+     "★ ↑ free drug → ↑ effect or toxicity → adjust dose"
+    ],
+    [
+     "Metabolism",
+     "Steroid hormones alter CYPs; ↑ hepatic blood flow, ↑ P-gp",
+     "Induction → faster clearance (↓ effect); inhibition → ↑ side effects"
+    ],
+    [
+     "Excretion",
+     "↑ renal blood flow, GFR, secretion",
+     "Renally cleared drugs: ↓ t½, lower levels → dose adjustment"
+    ]
+   ],
+   "w": 2
+  },
+  {
+   "t": "tbl",
+   "title": "Drug transfer across the placenta",
+   "cols": [
+    "Mechanism",
+    "Description",
+    "Examples"
+   ],
+   "rows": [
+    [
+     "Simple diffusion",
+     "Most common; uncharged, lipophilic, down gradient",
+     "Midazolam, O₂, CO₂"
+    ],
+    [
+     "Facilitated diffusion",
+     "Carrier protein, down gradient, selective",
+     "Glucose, water-soluble drugs"
+    ],
+    [
+     "★ Active transport",
+     "Uses ATP, against gradient",
+     "Amino acids, SSRIs, methotrexate, vinblastine, zidovudine"
+    ],
+    [
+     "Pinocytosis",
+     "Engulfs large molecules",
+     "IgG (via FcRn)"
+    ]
+   ]
+  },
+  {
+   "t": "flow",
+   "title": "What crosses the placenta easily",
+   "nodes": [
+    {
+     "x": "Low MW (< 500)",
+     "c": "green"
+    },
+    {
+     "x": "High lipid solubility",
+     "c": "green"
+    },
+    {
+     "x": "Non-ionized",
+     "c": "green"
+    },
+    {
+     "x": "Minimal protein binding",
+     "c": "green"
+    },
+    {
+     "x": "Readily reaches fetus",
+     "c": "dark"
+    }
+   ],
+   "note": "MW 500–1000 crosses with difficulty (heparin, cephalexin); > 1000 very poorly (immunoglobulins, insulin). Highly ionized drugs (succinylcholine, gentamicin, vancomycin) cross slowly."
+  },
+  {
+   "t": "tbl",
+   "title": "Placental transporters",
+   "cols": [
+    "Type",
+    "Transporter",
+    "Substrate examples"
+   ],
+   "rows": [
+    [
+     "Efflux (keep drug out)",
+     "P-glycoprotein",
+     "Digoxin, dexamethasone"
+    ],
+    [
+     "",
+     "MRPs",
+     "Methotrexate"
+    ],
+    [
+     "",
+     "BCRP",
+     "Doxorubicin, lamivudine"
+    ],
+    [
+     "Influx",
+     "OATs",
+     "Folic acid"
+    ],
+    [
+     "",
+     "OCTs",
+     "Choline, serotonin"
+    ]
+   ]
+  },
+  {
+   "t": "tbl",
+   "title": "Other factors affecting fetal exposure",
+   "cols": [
+    "Factor",
+    "Effect"
+   ],
+   "rows": [
+    [
+     "Placental maturity",
+     "↑ surface area, ↓ thickness as pregnancy progresses → more transfer"
+    ],
+    [
+     "Uterine blood flow",
+     "↑ UBF → ↑ exposure; ↓ in chronic HTN, preeclampsia (severe), contractions"
+    ],
+    [
+     "Maternal disease",
+     "DM ↑ transfer; kidney/liver disease ↑ exposure; autoimmune ↓ flow"
+    ],
+    [
+     "Placental metabolism",
+     "Aromatic oxidation (hydroxylation, N-dealkylation, demethylation): CYP3A4/1A1 act on theophylline, propranolol, warfarin"
+    ]
+   ]
+  },
+  {
+   "t": "tbl",
+   "title": "Fetal pharmacokinetics",
+   "cols": [
+    "Feature",
+    "Consequence"
+   ],
+   "rows": [
+    [
+     "Fetal first-pass",
+     "40–60% of umbilical venous blood enters fetal liver → partial metabolism"
+    ],
+    [
+     "Leaky BBB",
+     "Brain more exposed (lipophilic, small, unbound drugs)"
+    ],
+    [
+     "Expanded ECF",
+     "↑ Vd → ↑ exposure as pregnancy progresses"
+    ],
+    [
+     "↓ Plasma proteins",
+     "↑ free fraction → toxicity"
+    ],
+    [
+     "Immature enzymes",
+     "CYPs from 5–6 wk but far below maternal capacity"
+    ],
+    [
+     "Elimination",
+     "Placenta + fetal urine (GFR 2–4 mL/min at term) → amniotic fluid swallowed again"
+    ],
+    [
+     "Ion trapping",
+     "Fetal plasma more acidic → **basic drugs trapped** in fetus"
+    ]
+   ],
+   "w": 2
+  },
+  {
+   "t": "flow",
+   "title": "Critical periods of development",
+   "nodes": [
+    {
+     "x": "Pre-implantation (wk 1–2)",
+     "a": "★ all-or-none",
+     "c": "amber"
+    },
+    {
+     "x": "Death / termination of pregnancy",
+     "c": "red"
+    },
+    {
+     "x": "Embryonic / organogenesis (wk 2–8)",
+     "c": "amber"
+    },
+    {
+     "x": "Major structural malformations (greatest vulnerability)",
+     "c": "red"
+    },
+    {
+     "x": "Fetal period (mo 3–9)"
+    },
+    {
+     "x": "Functional defects, growth retardation",
+     "c": "gray"
+    }
+   ],
+   "note": "Gametes → sterility; blastocyst → death; embryo → death or malformation; fetus → functional anomalies. Baseline risk of anomaly = 3%."
+  },
+  {
+   "t": "tbl",
+   "title": "Teratogenic mechanisms",
+   "cols": [
+    "Mechanism",
+    "Drugs",
+    "Defects"
+   ],
+   "rows": [
+    [
+     "Folate antagonism",
+     "Methotrexate, aminopterin, valproic acid",
+     "NTDs, facial and limb malformations"
+    ],
+    [
+     "Neural crest disruption",
+     "Valproic acid, retinoids, carbamazepine",
+     "Facial clefts, heart and CNS defects"
+    ],
+    [
+     "Endocrine disruption",
+     "DES, OCPs, BPA, phthalates",
+     "Genital malformations, developmental delay"
+    ],
+    [
+     "Oxidative stress",
+     "Thalidomide, phenytoin, valproic acid",
+     "Limb, facial, heart defects"
+    ],
+    [
+     "Vascular disruption",
+     "Misoprostol, ergotamine, ★ cocaine",
+     "Limb defects, growth restriction"
+    ],
+    [
+     "Receptor/enzyme-mediated",
+     "ACE inhibitors, valproate, ★ warfarin (vitamin K–dependent bone proteins)",
+     "Heart, NTD, bleeding"
+    ]
+   ],
+   "w": 2
+  },
+  {
+   "t": "tbl",
+   "title": "Wilson's principles of teratology",
+   "cols": [
+    "Principle",
+    "Meaning"
+   ],
+   "rows": [
+    [
+     "Genotype × environment",
+     "Susceptibility depends on genes of conceptus + exposure"
+    ],
+    [
+     "Timing",
+     "Stage at exposure determines risk (critical periods)"
+    ],
+    [
+     "Specific mechanisms",
+     "Each teratogen acts in its own way"
+    ],
+    [
+     "Access",
+     "Nature of agent decides if it reaches the embryo"
+    ],
+    [
+     "4 outcomes",
+     "Death, malformation, growth retardation, functional defect"
+    ],
+    [
+     "Dose–response",
+     "↑ dose → ↑ frequency and severity (no-effect level exists)"
+    ]
+   ]
+  },
+  {
+   "t": "tbl",
+   "title": "FDA pregnancy categories",
+   "cols": [
+    "Category",
+    "Meaning"
+   ],
+   "rows": [
+    [
+     "A",
+     "Controlled human studies: no risk"
+    ],
+    [
+     "B",
+     "No human evidence of risk; animal studies negative"
+    ],
+    [
+     "C",
+     "Animal studies show adverse effect; no adequate human studies → weigh benefit"
+    ],
+    [
+     "D",
+     "Positive evidence of human fetal risk, but benefit may justify use"
+    ],
+    [
+     "X",
+     "Contraindicated: risk clearly outweighs benefit"
+    ]
+   ]
+  },
+  {
+   "t": "h",
+   "x": "B. Drug summary"
+  },
+  {
+   "t": "tbl",
+   "title": "Teratogenic drugs and their effects",
+   "cols": [
+    "Drug",
+    "Fetal effect"
+   ],
+   "rows": [
+    [
+     "Thalidomide",
+     "Phocomelia / amelia"
+    ],
+    [
+     "★ Valproic acid",
+     "Neural tube defects (spina bifida), cardiac and limb defects"
+    ],
+    [
+     "Phenytoin",
+     "Fetal hydantoin syndrome: growth deficiency, hypertelorism, short nose, cleft lip/palate, hypoplastic nails/phalanges"
+    ],
+    [
+     "Carbamazepine",
+     "Craniofacial defects, low IQ, growth retardation"
+    ],
+    [
+     "Lamotrigine",
+     "Facial cleft"
+    ],
+    [
+     "Phenobarbital",
+     "Impaired growth, motor development; fetal death"
+    ],
+    [
+     "★ ACE inhibitors (2nd–3rd trimester)",
+     "Fetal renal failure → oligohydramnios, pulmonary hypoplasia, anuria, skull hypoplasia, IUGR, death"
+    ],
+    [
+     "★ Warfarin",
+     "1st trim: nasal hypoplasia, chondrodysplasia (stippled epiphyses); 2nd: CNS; 3rd: bleeding"
+    ],
+    [
+     "★ Lithium",
+     "Ebstein's anomaly (tricuspid)"
+    ],
+    [
+     "Paroxetine / citalopram",
+     "Septal heart defects / craniosynostosis"
+    ],
+    [
+     "Isotretinoin, retinoids (★ vitamin A)",
+     "Retinoid embryopathy (neural crest)"
+    ],
+    [
+     "Misoprostol",
+     "Moebius sequence (CN VI, VII palsy); abortion"
+    ],
+    [
+     "Methotrexate, aminopterin",
+     "Microcephaly, craniosynostosis, TOF, limb defects, syndactyly"
+    ],
+    [
+     "Mycophenolate",
+     "Microtia/anotia, cleft lip/palate, coloboma"
+    ],
+    [
+     "DES",
+     "Daughters: vaginal adenosis, clear cell adenocarcinoma; sons: genital anomalies"
+    ],
+    [
+     "Androgens",
+     "Masculinization of female fetus (clitoromegaly, labial fusion)"
+    ],
+    [
+     "Iodides",
+     "Hypothyroidism/goiter, aplasia cutis"
+    ],
+    [
+     "Tamoxifen",
+     "Spontaneous abortion"
+    ],
+    [
+     "Cyclophosphamide, cytarabine",
+     "Various malformations"
+    ]
+   ],
+   "w": 2
+  },
+  {
+   "t": "tbl",
+   "title": "Antibiotics in pregnancy",
+   "cols": [
+    "Drug",
+    "Effect / status"
+   ],
+   "rows": [
+    [
+     "Chloramphenicol",
+     "Gray baby syndrome, marrow suppression → avoid"
+    ],
+    [
+     "Tetracycline",
+     "Tooth discoloration, bone growth → avoid"
+    ],
+    [
+     "Streptomycin (aminoglycosides)",
+     "Bilateral congenital deafness → avoid"
+    ],
+    [
+     "TMP-SMX",
+     "1st trimester malformation; kernicterus > 32 wk (still used for PJP)"
+    ],
+    [
+     "Fluoroquinolones",
+     "Cartilage damage → avoid"
+    ],
+    [
+     "Vancomycin; antipseudomonal penicillins; rifampicin",
+     "May be used when needed (rifampicin: hemorrhagic disease of newborn)"
+    ],
+    [
+     "★ Safe for asymptomatic bacteriuria",
+     "Cephalosporins (cefuroxime), amoxicillin, nitrofurantoin (not near term)"
+    ]
+   ]
+  },
+  {
+   "t": "tbl",
+   "title": "Drugs of abuse in pregnancy",
+   "cols": [
+    "Drug",
+    "Effect"
+   ],
+   "rows": [
+    [
+     "★ Alcohol",
+     "Fetal alcohol syndrome (short palpebral fissures, maxillary hypoplasia, microcephaly, MR); ★ functional impairment"
+    ],
+    [
+     "★ Cocaine",
+     "Uteroplacental vasoconstriction → IUGR, abruption, preterm labor, cerebral infarcts"
+    ],
+    [
+     "Smoking",
+     "Abortion, IUGR, LBW, prematurity, SIDS"
+    ],
+    [
+     "Heroin, methadone, barbiturates",
+     "Neonatal abstinence syndrome"
+    ],
+    [
+     "Amphetamines; phencyclidine",
+     "Functional/behavioral problems; poor suck, abnormal neuro exam"
+    ]
+   ]
+  },
+  {
+   "t": "tbl",
+   "title": "Obstetric analgesia / anesthesia effects on the neonate",
+   "cols": [
+    "Drug",
+    "Effect"
+   ],
+   "rows": [
+    [
+     "Barbiturates (thiopental)",
+     "Dose-related neonatal depression"
+    ],
+    [
+     "Benzodiazepines",
+     "Hypotonia, hypothermia"
+    ],
+    [
+     "Promethazine",
+     "Loss of beat-to-beat variability, EPS"
+    ],
+    [
+     "Pethidine (meperidine)",
+     "Respiratory depression 2–3 h after dose (normeperidine) → ★ naloxone"
+    ],
+    [
+     "Inhalational (N₂O)",
+     "Neonatal anesthesia, flaccidity"
+    ],
+    [
+     "Neuromuscular blockers",
+     "Ionized → rarely cross; succinylcholine rapidly hydrolyzed"
+    ],
+    [
+     "Local anesthetics",
+     "Esters (procaine) hydrolyzed fast, rarely cross; amides cross (mepivacaine highest, bupivacaine lowest transfer)"
+    ]
+   ],
+   "w": 2
+  },
+  {
+   "t": "h",
+   "x": "C. Neonates and lactation"
+  },
+  {
+   "t": "tbl",
+   "title": "Neonatal pharmacokinetics",
+   "cols": [
+    "Process",
+    "Neonatal feature",
+    "Consequence"
+   ],
+   "rows": [
+    [
+     "Distribution",
+     "↓ albumin, fetal albumin, ↓ AAG; bilirubin + FFA compete",
+     "↑ free drug; drugs displace bilirubin → kernicterus (leaky BBB)"
+    ],
+    [
+     "Body water",
+     "70–75% (ECF 40%) vs adult 50–60% (20%)",
+     "↓ peak levels of water-soluble drugs (gentamicin, digoxin)"
+    ],
+    [
+     "Metabolism",
+     "CYP + conjugation 50–70% of adult; fetus CYP3A7 → adult CYP3A4",
+     "Prolonged t½"
+    ],
+    [
+     "Excretion",
+     "GFR 30–40% at birth, 50% at 1 wk, adult by 6–12 mo; tubular function immature",
+     "Longer dosing intervals (e.g., ampicillin q12h → q8h → q6h)"
+    ]
+   ],
+   "w": 2
+  },
+  {
+   "t": "tbl",
+   "title": "Drugs in lactation",
+   "cols": [
+    "Drug",
+    "Effect on infant"
+   ],
+   "rows": [
+    [
+     "Cytotoxics, radioactive iodine",
+     "Immunosuppression; hypothyroidism → avoid"
+    ],
+    [
+     "Tetracycline",
+     "Tooth staining"
+    ],
+    [
+     "Nitrofurantoin, sulfonamides",
+     "Hemolysis in G6PD deficiency"
+    ],
+    [
+     "Phenobarbital, phenytoin",
+     "Sedation; methemoglobinemia"
+    ],
+    [
+     "Fluoxetine, citalopram",
+     "Irritability, colic, poor feeding"
+    ],
+    [
+     "Lithium",
+     "Thyroid and kidney changes; lethargy"
+    ],
+    [
+     "Opioids (codeine, tramadol)",
+     "Sedation, apnea, death"
+    ],
+    [
+     "Ergotamine",
+     "Vomiting, diarrhea, seizures"
+    ],
+    [
+     "Atenolol",
+     "Cyanosis, bradycardia"
+    ],
+    [
+     "Aspirin",
+     "Metabolic acidosis; hemolysis (G6PD)"
+    ],
+    [
+     "Iodides",
+     "Goiter"
+    ]
+   ],
+   "w": 2,
+   "note": "Take the drug 30–60 min after nursing and 3–4 h before the next feed. Bromocriptine, levodopa, ergocryptine, nicotine ↓ milk; metoclopramide, phenothiazines, methyldopa ↑ milk."
+  }
+ ]
+}

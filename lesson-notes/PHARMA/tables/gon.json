@@ -1,0 +1,734 @@
+{
+ "slug": "gon",
+ "title": "Gonadal Pharmacology",
+ "by": "Dr. Sangalang",
+ "blocks": [
+  {
+   "t": "h",
+   "x": "A. Core concepts"
+  },
+  {
+   "t": "flow",
+   "title": "Hypothalamic–pituitary–gonadal axis",
+   "nodes": [
+    {
+     "x": "Arcuate nucleus pulse generator (fires ~hourly)",
+     "a": "Kisspeptin, NE ↑; opioids, DA, GABA ↓"
+    },
+    {
+     "x": "Pulsatile GnRH"
+    },
+    {
+     "x": "Anterior pituitary: LH + FSH"
+    },
+    {
+     "x": "Ovary: estrogen + progesterone",
+     "c": "dark"
+    },
+    {
+     "alt": [
+      {
+       "x": "Early follicular: (−) feedback",
+       "c": "gray"
+      },
+      {
+       "x": "Mid-cycle: (+) feedback → LH surge → ovulation",
+       "c": "green"
+      }
+     ]
+    }
+   ],
+   "note": "Pulsatile GnRH stimulates; continuous GnRH (agonist) suppresses LH/FSH."
+  },
+  {
+   "t": "flow",
+   "title": "Steroid hormone synthesis",
+   "nodes": [
+    {
+     "x": "Cholesterol"
+    },
+    {
+     "x": "Pregnenolone",
+     "a": "StAR / P450scc"
+    },
+    {
+     "x": "Progesterone",
+     "a": "3β-HSD"
+    },
+    {
+     "x": "Testosterone"
+    },
+    {
+     "alt": [
+      {
+       "x": "17β-Estradiol (E2)",
+       "a": "aromatase (CYP19)",
+       "c": "dark"
+      },
+      {
+       "x": "DHT (5α-reductase)",
+       "c": "dark"
+      }
+     ]
+    },
+    {
+     "x": "Estrone (E1) → estriol (E3)",
+     "c": "gray"
+    }
+   ],
+   "note": "Steroids are lipid-soluble → intracellular receptor → hormone-response element in DNA → transcription."
+  },
+  {
+   "t": "tbl",
+   "title": "Menstrual cycle",
+   "cols": [
+    "Phase",
+    "Hormone",
+    "Events"
+   ],
+   "rows": [
+    [
+     "Follicular (proliferative)",
+     "FSH → estrogen",
+     "Dominant follicle matures; estrogen thickens endometrium"
+    ],
+    [
+     "Ovulation (~day 14)",
+     "LH surge",
+     "(+) feedback by high estrogen"
+    ],
+    [
+     "Luteal (secretory)",
+     "Corpus luteum → progesterone",
+     "Secretory endometrium for implantation; progesterone fall → menses"
+    ]
+   ]
+  },
+  {
+   "t": "h",
+   "x": "B. Drug summary"
+  },
+  {
+   "t": "tbl",
+   "title": "Estrogens",
+   "cols": [
+    "Type",
+    "Examples",
+    "Key points"
+   ],
+   "rows": [
+    [
+     "Natural",
+     "Estradiol (E2) – reproductive, most potent/abundant; estrone (E1) – postmenopause, obesity; estriol (E3) – pregnancy",
+     "★ After menopause, main source = peripheral aromatization of adrenal androstenedione → estrone (fat)"
+    ],
+    [
+     "Steroidal synthetic – esterified",
+     "★ Estradiol cypionate, valerate",
+     "Ester at C17 → not orally active → IM depot; slow sustained effect"
+    ],
+    [
+     "Steroidal synthetic – alkylated",
+     "★ Ethinyl estradiol, mestranol, quinestrol",
+     "Alkylation at C17 → ↑ oral bioavailability, ↓ first-pass, ↑ potency"
+    ],
+    [
+     "★ Nonsteroidal",
+     "Diethylstilbestrol (DES), chlorotrianisene, methallenestril",
+     "• DES formerly for threatened abortion → uterine anomalies, **clear cell adenocarcinoma of vagina** in offspring\n• Now: prostate CA, palliation of metastatic breast CA"
+    ]
+   ],
+   "w": 2
+  },
+  {
+   "t": "tbl",
+   "title": "Estrogen pharmacology",
+   "cols": [
+    "Item",
+    "Details"
+   ],
+   "rows": [
+    [
+     "MOA",
+     "E2 → nuclear ER → dimer → binds ERE → transcription\n• ERα: growth-promoting (uterus, breast)\n• ERβ: anti-growth (prostate, ovary, bone, vessels, brain) → basis of SERMs"
+    ],
+    [
+     "★ PK",
+     "Highly bound to SHBG (α2-globulin) > albumin; free fraction active; liver → estrone/estriol; bile excretion"
+    ],
+    [
+     "Effects",
+     "• Female maturation, epiphyseal closure, endometrial proliferation\n• ↓ bone resorption\n• ↑ HDL, TG; ↓ LDL, total cholesterol\n• ↑ CBG, TBG, SHBG, transferrin, renin substrate, fibrinogen\n• ★ Hypercoagulable state; edema"
+    ],
+    [
+     "Uses",
+     "• Hypogonadism (start 11–13 y; add progestin after first bleed)\n• Menopausal hormone therapy (vasomotor symptoms, atrophic vaginitis, fracture prevention)\n• Dysmenorrhea, hirsutism/acne, amenorrhea (with progestin)"
+    ],
+    [
+     "Adverse effects",
+     "Endometrial CA (unopposed), breast CA, postmenopausal bleeding, DVT, breast tenderness, migraine, cholestasis, gallbladder disease, HTN"
+    ],
+    [
+     "Contraindications",
+     "Estrogen-dependent neoplasm (endometrium, breast), undiagnosed genital bleeding, liver disease, thromboembolism, heavy smokers"
+    ]
+   ],
+   "w": 2
+  },
+  {
+   "t": "tbl",
+   "title": "SERMs, antiestrogens and aromatase inhibitors",
+   "cols": [
+    "Drug",
+    "MOA",
+    "Uses",
+    "Adverse effects / notes"
+   ],
+   "rows": [
+    [
+     "Tamoxifen",
+     "SERM prototype; competitive partial agonist: breast antagonist, endometrium/bone agonist; CYP2D6 → endoxifen",
+     "Breast CA (palliation, chemoprevention)",
+     "• ↑ endometrial CA (TVS q6 mo), DVT/PE\n• Hot flushes, cataracts, nausea"
+    ],
+    [
+     "Raloxifene",
+     "Agonist on bone + lipids; no endometrial/breast stimulation",
+     "**Postmenopausal osteoporosis**; breast CA prophylaxis",
+     "2% bioavailability; t½ > 24 h; ↑ VTE"
+    ],
+    [
+     "Bazedoxifene",
+     "Uterine antagonist",
+     "With conjugated estrogens (TSEC, Duavee) → no progestin needed",
+     "Menopause symptoms, osteoporosis"
+    ],
+    [
+     "Toremifene",
+     "SERM",
+     "Breast CA",
+     "—"
+    ],
+    [
+     "★ Clomiphene",
+     "Partial agonist; blocks estrogen (−) feedback → ↑ FSH/LH",
+     "**Ovulation induction** (PCOS, anovulation)",
+     "Hot flushes (most common), ovarian enlargement, visual afterimages; t½ 5–7 d, urine"
+    ],
+    [
+     "Fulvestrant",
+     "**Pure ER antagonist** (ERα, ERβ)",
+     "★ Tamoxifen-resistant breast CA",
+     "90% fecal elimination"
+    ],
+    [
+     "★ Aromatase inhibitors – steroidal (type 1)",
+     "Exemestane, formestane: suicide substrate → **irreversible**",
+     "Advanced breast CA",
+     "—"
+    ],
+    [
+     "★ Aromatase inhibitors – nonsteroidal (type 2)",
+     "Anastrozole, letrozole, fadrozole, vorozole: **reversible** heme binding",
+     "• Anastrozole: tamoxifen-resistant breast CA\n• Letrozole: breast CA, **ovulation induction**, precocious puberty",
+     "Letrozole: fewer multifetal gestations than clomiphene"
+    ],
+    [
+     "GnRH analog (continuous) / ICI 164,384",
+     "Block ovarian estrogen synthesis / block ER dimerization",
+     "—",
+     "—"
+    ]
+   ],
+   "w": 2
+  },
+  {
+   "t": "tbl",
+   "title": "SERM tissue profile",
+   "cols": [
+    "Agent",
+    "Breast",
+    "Bone",
+    "Uterus",
+    "VTE"
+   ],
+   "rows": [
+    [
+     "Tamoxifen",
+     "Antagonist",
+     "Agonist",
+     "Agonist",
+     "↑"
+    ],
+    [
+     "Raloxifene",
+     "Antagonist",
+     "Agonist",
+     "Neutral",
+     "↑"
+    ],
+    [
+     "Bazedoxifene",
+     "Antagonist",
+     "Agonist",
+     "Antagonist",
+     "↑"
+    ],
+    [
+     "Clomiphene",
+     "Neutral",
+     "Neutral",
+     "Antagonist",
+     "Minimal"
+    ]
+   ]
+  },
+  {
+   "t": "tbl",
+   "title": "Progestins",
+   "cols": [
+    "Type",
+    "Examples",
+    "Key points"
+   ],
+   "rows": [
+    [
+     "Natural progesterone",
+     "—",
+     "• t½ 5 min; high first-pass (use micronized oral)\n• Urine: pregnanediol glucuronide\n• ↑ body temp, fat deposition, competes with aldosterone"
+    ],
+    [
+     "21-carbon compounds",
+     "Hydroxyprogesterone, **medroxyprogesterone**, megestrol, dimethisterone",
+     "Closely related to progesterone"
+    ],
+    [
+     "19-nortestosterone (OCP progestins)",
+     "★ Levonorgestrel, norgestrel (most androgenic)",
+     "Androgenic → acne, hirsutism, ↓ HDL"
+    ],
+    [
+     "3rd generation (“impeded androgens”)",
+     "Desogestrel, gestodene, norgestimate; drospirenone",
+     "★ Low androgenic activity"
+    ],
+    [
+     "Dienogest",
+     "19-nor-progestin (like desogestrel)",
+     "★ Endometriosis, heavy menstrual bleeding, OCPs; low androgenic"
+    ]
+   ],
+   "w": 2,
+   "note": "Uses: MHT (with estrogen), contraception, endometriosis, dysmenorrhea, test of estrogen secretion (withdrawal bleed). AE: delayed return of ovulation, ↑ BP, ↓ HDL; ★ E + P MHT ↑ breast CA vs estrogen alone."
+  },
+  {
+   "t": "tbl",
+   "title": "Antiprogestins / SPRMs",
+   "cols": [
+    "Drug",
+    "MOA",
+    "Uses",
+    "Adverse effects / CI"
+   ],
+   "rows": [
+    [
+     "Mifepristone",
+     "19-norsteroid; ★ blocks **progesterone + glucocorticoid** receptors",
+     "Abortion (decidual breakdown, ↑ PGs, ★ cervical softening)",
+     "Vaginal bleeding (8–17 d); ★ CI chronic glucocorticoid therapy (adrenal insufficiency)"
+    ],
+    [
+     "Ulipristal",
+     "SPRM: partial PR agonist; weak anti-GC",
+     "★ **Uterine fibroids** (shrink before surgery, ↓ bleeding); inhibits ovulation",
+     "Headache, abdominal pain; rare liver injury"
+    ],
+    [
+     "Lilopristone, onapristone",
+     "Experimental PR antagonists",
+     "—",
+     "Onapristone = pure antagonist"
+    ]
+   ],
+   "w": 2
+  },
+  {
+   "t": "tbl",
+   "title": "Combined estrogen–progestin",
+   "cols": [
+    "Item",
+    "Details"
+   ],
+   "rows": [
+    [
+     "★ Preparations",
+     "Combination (monophasic = fixed dose; bi-/triphasic) or progestin-only"
+    ],
+    [
+     "Effects",
+     "Inhibit ovulation; cervical mucus, endometrial, tubal changes; ↑ clotting factors II, VII, IX, X; ↓ antithrombin III; ↑ gallstones; chloasma"
+    ],
+    [
+     "Interactions",
+     "↓ effect of anticoagulants; enzyme inducers ↓ OCP effect (rifampicin, carbamazepine, phenytoin, barbiturates, primidone)"
+    ],
+    [
+     "★ MHT",
+     "• Conjugated estrogen + medroxyprogesterone (no progestin needed after hysterectomy)\n• Lowest dose, shortest time (< 5 y)\n• Benefit: bone, ↓ colorectal CA; Risk: breast CA, stroke, MI, VTE (WHI: no CV benefit)"
+    ],
+    [
+     "Endometriosis",
+     "Continuous E + P, oral/depot progestin, danazol, GnRH agonist"
+    ],
+    [
+     "Tibolone",
+     "Weak estrogenic + progestogenic + androgenic; menopause symptoms; ↑ ovarian/endometrial CA"
+    ]
+   ],
+   "w": 2
+  },
+  {
+   "t": "tbl",
+   "title": "★ Ovulation-inducing agents",
+   "cols": [
+    "Drug",
+    "MOA",
+    "Notes"
+   ],
+   "rows": [
+    [
+     "Clomiphene",
+     "Blocks estrogen (−) feedback → ↑ FSH/LH",
+     "First-line oral"
+    ],
+    [
+     "Letrozole",
+     "↓ estrogen synthesis → ★ ↓ (−) feedback → ↑ FSH",
+     "Fewer multiple pregnancies"
+    ],
+    [
+     "Menotropins (hMG)",
+     "FSH 75 IU + LH 75 IU (urine of menopausal women)",
+     "Daily inj 9–12 d → then hCG; also spermatogenesis"
+    ],
+    [
+     "Follitropin α/β (rFSH)",
+     "Recombinant FSH",
+     "Purer, less batch variation than urinary"
+    ],
+    [
+     "hCG / choriogonadotropin α",
+     "α subunit shared with FSH/LH/TSH; β resembles LH → ★ mimics LH surge",
+     "Triggers ovulation after menotropins; ★ diagnostic test in cryptorchidism (treatment no longer supported)"
+    ],
+    [
+     "Pulsatile GnRH",
+     "Stimulates FSH/LH",
+     "Hypothalamic amenorrhea; diagnosis of LH responsiveness"
+    ],
+    [
+     "★ Bromocriptine",
+     "D2 agonist → ↓ prolactin",
+     "Amenorrhea–galactorrhea, ↑ clomiphene response, PCOS"
+    ]
+   ],
+   "w": 2,
+   "note": "Gonadotropin AE: ovarian hyperstimulation syndrome (most serious), multiple pregnancy (5–10%)."
+  },
+  {
+   "t": "tbl",
+   "title": "GnRH agonists vs antagonists",
+   "cols": [
+    "",
+    "Agonists (-relin)",
+    "Antagonists (-relix / -golix)"
+   ],
+   "rows": [
+    [
+     "Drugs",
+     "Leuprolide (prototype), goserelin, buserelin, histrelin, nafarelin (spray), triptorelin, gonadorelin",
+     "Ganirelix, cetrorelix (COS); degarelix, abarelix (prostate CA); oral elagolix, relugolix, linzagolix (endometriosis, fibroids)"
+    ],
+    [
+     "Pulsatile",
+     "↑ FSH/LH: infertility, ★ diagnosis",
+     "—"
+    ],
+    [
+     "Continuous",
+     "↓ FSH/LH (after initial flare): COS, endometriosis, fibroids, prostate CA, central precocious puberty",
+     "Immediate dose-dependent ↓ FSH/LH"
+    ],
+    [
+     "Advantages",
+     "—",
+     "★ No testosterone flare; immediate; shorter course; quicker reversal; more complete LH suppression"
+    ],
+    [
+     "Adverse effects",
+     "Menopausal symptoms, ↓ BMD, ovarian cysts (flare)",
+     "Hot flashes, headache, nausea"
+    ]
+   ],
+   "w": 2
+  },
+  {
+   "t": "tbl",
+   "title": "Androgens",
+   "cols": [
+    "Drug",
+    "Key points"
+   ],
+   "rows": [
+    [
+     "Testosterone",
+     "• 95% Leydig cells; 65% SHBG-bound, 2% free\n• Converted to DHT (5α-reductase) in prostate, skin\n• Oral: inactive (first-pass) → use esters IM (propionate, enanthate, undecanoate, cypionate) or 17-alkylated oral (methyltestosterone, fluoxymesterone)"
+    ],
+    [
+     "Uses",
+     "Male hypogonadism, protein anabolism (trauma, debility), refractory anemias, delayed puberty, aging"
+    ],
+    [
+     "Adverse effects",
+     "Masculinization in women/children, ↓ HDL, BPH, edema; 17-alkyl: cholestatic jaundice, liver tumors; azoospermia, erythrocytosis, sleep apnea, aggression"
+    ],
+    [
+     "CI",
+     "Pregnancy, prostate/breast CA, young children, renal/liver disease"
+    ],
+    [
+     "★ Oxandrolone",
+     "Highest anabolic:androgenic ratio → weight gain"
+    ],
+    [
+     "Danazol",
+     "Weak androgen/progestin/GC; inhibits steroidogenic enzymes; ↑ free testosterone\n• ★ Fibrocystic breast disease; endometriosis (now GnRH agonists)\n• AE: androgenic + hypoestrogenic; CI pregnancy"
+    ]
+   ],
+   "w": 2
+  },
+  {
+   "t": "tbl",
+   "title": "Androgen suppression / antiandrogens",
+   "cols": [
+    "Drug",
+    "MOA",
+    "Uses",
+    "Adverse effects"
+   ],
+   "rows": [
+    [
+     "Ketoconazole",
+     "Inhibits adrenal + gonadal steroid synthesis",
+     "★ Fungal infections",
+     "Gynecomastia"
+    ],
+    [
+     "★ Abiraterone",
+     "Inhibits 17α-hydroxylase / 17,20-lyase (CYP17)",
+     "Metastatic prostate CA",
+     "—"
+    ],
+    [
+     "★ Finasteride",
+     "5α-reductase inhibitor → ↓ DHT",
+     "BPH, hirsutism, male pattern baldness",
+     "↓ libido, ED, ejaculatory dysfunction; ? ↑ T2DM risk"
+    ],
+    [
+     "★ Dutasteride",
+     "5α-reductase inhibitor, longer t½, slow onset",
+     "BPH",
+     "Not for women/children"
+    ],
+    [
+     "Flutamide",
+     "Nonsteroidal AR antagonist",
+     "Prostate CA; androgen excess in women",
+     "Gynecomastia, reversible hepatotoxicity"
+    ],
+    [
+     "Bicalutamide, nilutamide",
+     "AR antagonists, OD oral",
+     "Metastatic prostate CA (with GnRH analog; ↓ flare)",
+     "Bicalutamide: fewer GI effects"
+    ],
+    [
+     "Enzalutamide",
+     "AR signaling inhibitor (blocks translocation, DNA binding)",
+     "Metastatic castration-resistant prostate CA",
+     "—"
+    ],
+    [
+     "Cyproterone acetate",
+     "AR antagonist + progestin (↓ LH/FSH)",
+     "PCOS/acne/hirsutism (with EE: Diane), ↓ male sex drive",
+     "—"
+    ],
+    [
+     "★ Spironolactone",
+     "Aldosterone antagonist + competes with DHT at AR",
+     "Hirsutism, acne, female-pattern hair loss",
+     "—"
+    ]
+   ],
+   "w": 2
+  },
+  {
+   "t": "tbl",
+   "title": "Uterine stimulants (oxytocics)",
+   "cols": [
+    "Drug",
+    "MOA",
+    "Uses",
+    "Adverse effects / CI"
+   ],
+   "rows": [
+    [
+     "Oxytocin",
+     "GPCR → IP3/Ca²⁺; ↑ PGs",
+     "• **First-line** labor induction/augmentation (IV), PPH/atony (IM)\n• Milk letdown, contraction stress test",
+     "Uterine rupture, fetal distress; water retention → hyponatremia; hypotension (bolus)"
+    ],
+    [
+     "Carbetocin",
+     "Long-acting oxytocin analog",
+     "Prevent atony/PPH (single IV)",
+     "Nausea, flushing, hypotension"
+    ],
+    [
+     "Dinoprostone (PGE2)",
+     "Softens cervix (collagenase)",
+     "Cervical ripening at term, missed abortion, mole",
+     "Not with viable pregnancy"
+    ],
+    [
+     "Carboprost (15-methyl-PGF2α)",
+     "Strong uterine contraction, prolonged action",
+     "PPH unresponsive to standard drugs (250 mcg IM)",
+     "Vomiting, diarrhea, bronchospasm → CI asthma"
+    ],
+    [
+     "Misoprostol (PGE1)",
+     "—",
+     "Cervical ripening (off-label)",
+     "Hyperstimulation, rupture"
+    ],
+    [
+     "Alprostadil (PGE1)",
+     "—",
+     "Erectile dysfunction (2nd line)",
+     "—"
+    ],
+    [
+     "Ergonovine, methylergonovine",
+     "α + 5-HT agonist → sustained contraction",
+     "Postpartum atony **after placenta delivery** (never during labor)",
+     "Vasoconstriction, ↑ BP, angina"
+    ]
+   ],
+   "w": 2
+  },
+  {
+   "t": "tbl",
+   "title": "Tocolytics (uterine relaxants)",
+   "cols": [
+    "Drug",
+    "MOA",
+    "Notes"
+   ],
+   "rows": [
+    [
+     "Ritodrine, terbutaline",
+     "β2 agonist → ↑ cAMP → relaxation",
+     "Tachycardia, hypotension, hyperglycemia, hypokalemia, pulmonary edema; CI cardiac disease, T1DM, hyperthyroidism"
+    ],
+    [
+     "Isoxsuprine",
+     "Direct uterine + vascular relaxation",
+     "Threatened abortion, dysmenorrhea; hypotension"
+    ],
+    [
+     "Nifedipine",
+     "Blocks L-type Ca²⁺ channels",
+     "Preferred: better fetal outcome, fewer maternal AE (flushing, headache)"
+    ],
+    [
+     "Magnesium sulfate",
+     "Competes with Ca²⁺",
+     "Preeclampsia; ★ antidote: calcium gluconate\n• 8–12 mg/dL: DTRs lost; 12–15: respiratory paralysis; 30: asystole"
+    ],
+    [
+     "Indomethacin",
+     "COX inhibitor → ↓ PGs",
+     "Only < 32 wk, 48–72 h; ductus constriction, ↓ neonatal GFR"
+    ],
+    [
+     "Atosiban",
+     "Oxytocin receptor antagonist",
+     "IV ≤ 48 h; fewer AE than β agonists"
+    ]
+   ],
+   "w": 2
+  },
+  {
+   "t": "h",
+   "x": "C. Clinical pearls"
+  },
+  {
+   "t": "tbl",
+   "title": "Drug of choice / high-yield",
+   "cols": [
+    "Scenario",
+    "Answer"
+   ],
+   "rows": [
+    [
+     "Postmenopausal osteoporosis (no breast/uterine stimulation)",
+     "Raloxifene"
+    ],
+    [
+     "Tamoxifen-resistant breast CA",
+     "Fulvestrant / aromatase inhibitors"
+    ],
+    [
+     "Ovulation induction (oral)",
+     "Clomiphene, letrozole"
+    ],
+    [
+     "Shrink myoma before surgery",
+     "Ulipristal"
+    ],
+    [
+     "Induce withdrawal bleed (amenorrhea, thick endometrium)",
+     "Progesterone"
+    ],
+    [
+     "Diagnose delayed puberty (LH responsiveness)",
+     "Pulsatile GnRH"
+    ],
+    [
+     "Prostate CA (newly diagnosed)",
+     "Bicalutamide (AR antagonist)"
+    ],
+    [
+     "BPH",
+     "Finasteride / dutasteride (DHT drives prostate growth)"
+    ],
+    [
+     "PPH refractory to oxytocin",
+     "Carboprost; methylergonovine alternative"
+    ],
+    [
+     "Preterm labor in heart disease",
+     "Nifedipine (avoid β agonists)"
+    ],
+    [
+     "Mg toxicity",
+     "Calcium gluconate"
+    ]
+   ],
+   "w": 2
+  }
+ ]
+}

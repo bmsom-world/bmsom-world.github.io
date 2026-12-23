@@ -1,0 +1,929 @@
+{
+ "slug": "dm",
+ "title": "Pancreatic Hormones and Anti-Diabetic Drugs",
+ "by": "Dr. Lopez",
+ "blocks": [
+  {
+   "t": "h",
+   "x": "A. Core concepts"
+  },
+  {
+   "t": "tbl",
+   "title": "Pancreatic islet cells",
+   "cols": [
+    "Cell",
+    "Hormone",
+    "Role"
+   ],
+   "rows": [
+    [
+     "α cells (10%)",
+     "Glucagon",
+     "↑ blood glucose; mobilizes glycogen stores"
+    ],
+    [
+     "β cells (75–80%)",
+     "Insulin, C-peptide, amylin",
+     "• Insulin: anabolic, released with hyperglycemia\n• C-peptide: no known function; marker of endogenous insulin reserve\n• Amylin: appetite + gastric emptying"
+    ],
+    [
+     "δ cells (5%)",
+     "Somatostatin",
+     "Universal inhibitor of secretion"
+    ],
+    [
+     "F cells",
+     "Pancreatic polypeptide",
+     "—"
+    ]
+   ],
+   "note": "Insulin = 51 aa (A chain 21 + B chain 30, 2 disulfide bridges); t½ 3–5 min. Endogenous insulin cleared by liver > kidney; exogenous insulin by kidney > liver."
+  },
+  {
+   "t": "flow",
+   "title": "★ Insulin release from the β cell (and where drugs act)",
+   "nodes": [
+    {
+     "x": "Hyperglycemia"
+    },
+    {
+     "x": "Glucose enters via GLUT2",
+     "a": "β cell"
+    },
+    {
+     "x": "↑ ATP"
+    },
+    {
+     "alt": [
+      {
+       "x": "K-ATP channel closes"
+      },
+      {
+       "x": "★ SU / meglitinides close it (SUR1)",
+       "c": "green"
+      },
+      {
+       "x": "Diazoxide opens it → ↓ insulin",
+       "c": "red"
+      }
+     ]
+    },
+    {
+     "x": "Depolarization → voltage-gated Ca²⁺ channels open"
+    },
+    {
+     "x": "Ca²⁺ influx → insulin exocytosis",
+     "c": "dark"
+    }
+   ]
+  },
+  {
+   "t": "tbl",
+   "title": "★ Glucose transporters",
+   "cols": [
+    "GLUT",
+    "Tissue",
+    "Function"
+   ],
+   "rows": [
+    [
+     "GLUT1",
+     "All tissues, esp. RBCs, brain",
+     "Basal glucose uptake; transport across BBB"
+    ],
+    [
+     "GLUT2",
+     "β cells, liver, kidney, gut",
+     "Glucose sensing → regulates insulin release"
+    ],
+    [
+     "GLUT3",
+     "Brain, placenta",
+     "Uptake into neurons"
+    ],
+    [
+     "★ GLUT4",
+     "Muscle, adipose",
+     "Insulin-mediated glucose uptake (translocates to cell surface with insulin; also with exercise)"
+    ],
+    [
+     "GLUT5",
+     "Gut, kidney",
+     "Fructose absorption"
+    ]
+   ],
+   "note": "Insulin resistance = failure of GLUT4 to translocate, not fewer GLUT4."
+  },
+  {
+   "t": "tbl",
+   "title": "Insulin actions by tissue (anabolic hormone)",
+   "cols": [
+    "Tissue",
+    "Insulin effects"
+   ],
+   "rows": [
+    [
+     "Muscle",
+     "• GLUT4 translocation → glucose uptake\n• ↑ protein synthesis (aa, K⁺, PO₄ entry)\n• ↑ glycogen synthesis (for muscle use only)"
+    ],
+    [
+     "Adipose",
+     "• ↑ TG storage; induces lipoprotein lipase\n• Inhibits hormone-sensitive lipase → ↓ lipolysis (why untreated T1DM is thin)"
+    ],
+    [
+     "Liver",
+     "• ↓ glycogenolysis, gluconeogenesis, ketogenesis\n• ↑ glycogen, TG and VLDL synthesis"
+    ]
+   ],
+   "note": "Phases: seconds (GLUT4 uptake) → 10–15 min (enzyme activity) → hours–days (gene transcription)."
+  },
+  {
+   "t": "tbl",
+   "title": "Type 1 vs Type 2 DM",
+   "cols": [
+    "",
+    "Type 1",
+    "Type 2"
+   ],
+   "rows": [
+    [
+     "Defect",
+     "Autoimmune/idiopathic β-cell destruction → absolute insulin deficiency",
+     "Insulin resistance (earliest) → β-cell failure"
+    ],
+    [
+     "Share",
+     "5–10%",
+     "90–95%"
+    ],
+    [
+     "Typical patient",
+     "< 30 y; (+) autoantibodies (GAD65, IAA); honeymoon period",
+     "Older, obese; polygenic; Filipinos at risk; hx GDM, PCOS"
+    ],
+    [
+     "Presentation",
+     "Often DKA",
+     "Gradual; complications"
+    ],
+    [
+     "Treatment",
+     "Insulin (basal-bolus)",
+     "Lifestyle → metformin → add-ons"
+    ]
+   ],
+   "w": 2
+  },
+  {
+   "t": "tbl",
+   "title": "Diagnosis of DM (nonpregnant) — any one test",
+   "cols": [
+    "Test",
+    "Diabetes",
+    "Normal",
+    "Prediabetes"
+   ],
+   "rows": [
+    [
+     "HbA1c",
+     "≥ 6.5%",
+     "< 5.7%",
+     "5.7–6.4%"
+    ],
+    [
+     "FPG (≥ 8 h fast)",
+     "≥ 126 mg/dL",
+     "< 100",
+     "100–125 (IFG)"
+    ],
+    [
+     "2-h PG (75 g OGTT)",
+     "≥ 200 mg/dL",
+     "< 140",
+     "140–199 (IGT)"
+    ],
+    [
+     "Random PG + classic symptoms",
+     "≥ 200 mg/dL",
+     "—",
+     "—"
+    ]
+   ]
+  },
+  {
+   "t": "tbl",
+   "title": "Glycemic targets",
+   "cols": [
+    "Target",
+    "Value"
+   ],
+   "rows": [
+    [
+     "HbA1c",
+     "< 6.5% young, no comorbids; ~8% or more in frail elderly"
+    ],
+    [
+     "Preprandial CBG",
+     "80–130 mg/dL"
+    ],
+    [
+     "Peak postprandial CBG",
+     "< 180 mg/dL"
+    ],
+    [
+     "CGM time in range",
+     "> 70% of time within 70–180 mg/dL"
+    ],
+    [
+     "★ Less stringent goal if…",
+     "Long DM duration, high hypoglycemia risk, ★ high treatment risk/burden, established CVD, severe comorbids"
+    ]
+   ]
+  },
+  {
+   "t": "h",
+   "x": "B. Drug summary"
+  },
+  {
+   "t": "tbl",
+   "title": "Insulin preparations",
+   "cols": [
+    "Type",
+    "Examples",
+    "Onset",
+    "Peak",
+    "Duration",
+    "Notes"
+   ],
+   "rows": [
+    [
+     "★ Rapid-acting analogs",
+     "Lispro, aspart, glulisine",
+     "5–15 min",
+     "1–1.5 h",
+     "3–4 h",
+     "• Clear; give just before/after meals\n• Monomers → fast; less postprandial hypoglycemia"
+    ],
+    [
+     "Short-acting (human regular)",
+     "Regular insulin",
+     "30–60 min",
+     "2 h",
+     "6–8 h",
+     "• Clear; ★ inject 15–30 min before meals\n• Zinc hexamers → slow onset\n• **IV insulin of choice** (DKA, HHS, perioperative)"
+    ],
+    [
+     "Intermediate (human)",
+     "NPH (isophane)",
+     "2–4 h",
+     "6–7 h",
+     "10–20 h",
+     "• ★ Cloudy; 1–2×/day\n• Nocturnal / between-meal hypoglycemia\n• >50% variability in absorption"
+    ],
+    [
+     "★ Long-acting analogs",
+     "Glargine",
+     "0.5–1 h",
+     "Flat",
+     "~24 h",
+     "• Soluble in acid, precipitates at neutral pH\n• **Do not mix** with other insulins"
+    ],
+    [
+     "",
+     "Detemir",
+     "0.5–1 h",
+     "Flat",
+     "~17 h",
+     "Self-aggregation + reversible albumin binding"
+    ],
+    [
+     "",
+     "Degludec",
+     "0.5–1.5 h",
+     "Flat",
+     "> 42 h",
+     "Multihexamers in SC tissue → longest-acting daily basal"
+    ],
+    [
+     "Ultra-long (weekly)",
+     "Icodec",
+     "—",
+     "—",
+     "t½ ~7 d",
+     "Binds albumin → inactive depot, slow weekly release"
+    ],
+    [
+     "Premixed",
+     "70/30 NPH/regular; lispro mix 75/25, 50/50; aspart 70/30; Ryzodeg (degludec/aspart 70/30)",
+     "5–15 min (analog) / 30–60 min (human)",
+     "Dual",
+     "10–16 h (Ryzodeg > 42 h)",
+     "~70% basal + 30% prandial; 1–2×/day"
+    ]
+   ],
+   "w": 2,
+   "star": true
+  },
+  {
+   "t": "flow",
+   "title": "Why regular insulin is slow",
+   "nodes": [
+    {
+     "x": "Hexamers around zinc (in vial)"
+    },
+    {
+     "x": "SC depot diluted by interstitial fluid"
+    },
+    {
+     "x": "Dimers"
+    },
+    {
+     "x": "Monomers absorbed",
+     "c": "dark"
+    }
+   ],
+   "note": "Rapid analogs (B28/B29 changes) skip self-aggregation → onset 5–15 min."
+  },
+  {
+   "t": "tbl",
+   "title": "Insulin therapy essentials",
+   "cols": [
+    "Topic",
+    "Key points"
+   ],
+   "rows": [
+    [
+     "Indications",
+     "Ketonemia; ★ persistent hyperglycemia despite orals; catabolic state/weight loss; perioperative; renal/hepatic disease; infection/stress/steroids; pregnancy"
+    ],
+    [
+     "★ Absorption",
+     "• Site: **abdomen > arm > buttock > thigh** (abdomen fastest, most consistent)\n• ↑ SC blood flow, muscle activity, depth, volume affect it\n• Rotate sites within one region"
+    ],
+    [
+     "★ Complications",
+     "• Hypoglycemia (most common), weight gain\n• ★ Lipohypertrophy (same spot) → erratic absorption; lipoatrophy now rare\n• Allergy; antibody-mediated insulin resistance"
+    ],
+    [
+     "Regimens",
+     "• Basal-bolus (analogs): T1DM standard\n• Split-mixed 70/30 NPH/regular (human)"
+    ],
+    [
+     "Human vs analog",
+     "Analogs: less hypoglycemia, less weight gain, less variability, more physiologic, costlier"
+    ]
+   ],
+   "w": 2
+  },
+  {
+   "t": "tbl",
+   "title": "★ Classes of glucose-lowering agents",
+   "cols": [
+    "Class",
+    "Main action"
+   ],
+   "rows": [
+    [
+     "Sulfonylureas, meglitinides",
+     "Bind SUR1 → ↑ insulin secretion (secretagogues)"
+    ],
+    [
+     "★ Biguanides, TZDs",
+     "Act on liver, muscle, adipose (↓ glucose output / ↑ sensitivity)"
+    ],
+    [
+     "α-Glucosidase inhibitors",
+     "Slow intestinal glucose absorption"
+    ],
+    [
+     "★ GLP-1 RA, DPP-4 inhibitors",
+     "Mimic or prolong incretin effect"
+    ],
+    [
+     "SGLT2 inhibitors",
+     "Block renal glucose reabsorption"
+    ]
+   ]
+  },
+  {
+   "t": "tbl",
+   "title": "Insulin secretagogues",
+   "cols": [
+    "Drug",
+    "MOA",
+    "Uses / PK",
+    "Adverse effects"
+   ],
+   "rows": [
+    [
+     "Sulfonylureas (1st gen): tolbutamide, chlorpropamide",
+     "Bind SUR1 → close K-ATP → depolarize → Ca²⁺ in → release preformed insulin",
+     "Low receptor affinity → more drug interactions",
+     "Chlorpropamide: disulfiram-like reaction, dilutional hyponatremia"
+    ],
+    [
+     "SU (2nd gen): glibenclamide (glyburide)",
+     "Same",
+     "• Active metabolite + sequestered in β cell → 16–24 h\n• Renally excreted active metabolite",
+     "**Highest hypoglycemia risk**"
+    ],
+    [
+     "Glipizide",
+     "Same",
+     "Shortest t½ (2–4 h); inactive metabolite",
+     "Less hypoglycemia"
+    ],
+    [
+     "Gliclazide",
+     "Same",
+     "IR t½ 6–14 h; MR 16 h (OD)",
+     "**Lowest hypoglycemia risk**"
+    ],
+    [
+     "Glimepiride",
+     "Same",
+     "t½ 5–9 h; OD/BID",
+     "—"
+    ],
+    [
+     "All SUs",
+     "",
+     "Liver CYP2C9; ★ CI: T1DM, DKA",
+     "Hypoglycemia, weight gain (most common); GI upset, cholestatic jaundice, agranulocytosis, aplastic/hemolytic anemia"
+    ],
+    [
+     "Meglitinides: repaglinide, nateglinide",
+     "Non-SU secretagogues; 2 shared + 1 unique binding site on SUR",
+     "• ★ Postprandial glucose excursions (early insulin release)\n• Repaglinide CYP3A4, nateglinide 2C9/3A4\n• OK in renal impairment, elderly",
+     "Hypoglycemia if meal delayed (less with nateglinide)"
+    ]
+   ],
+   "w": 2
+  },
+  {
+   "t": "tbl",
+   "title": "★ Metformin (biguanide)",
+   "cols": [
+    "Item",
+    "Details"
+   ],
+   "rows": [
+    [
+     "MOA",
+     "• Activates AMPK; inhibits mitochondrial glycerophosphate dehydrogenase\n• ★ ↓ hepatic gluconeogenesis; ↑ insulin sensitivity\n• Does **not** release insulin → no hypoglycemia alone"
+    ],
+    [
+     "Uses",
+     "• ★ First-line T2DM after lifestyle (obese, insulin resistant)\n• Combination therapy; prevention of T2DM (IGT); PCOS"
+    ],
+    [
+     "Dose",
+     "Start 500 mg/day; max 2550 mg/day (little gain > 2000)"
+    ],
+    [
+     "Adverse effects",
+     "• GI (most common, transient; take with food / XR)\n• Vitamin B12 deficiency\n• Lactic acidosis (rare; ↑ in renal failure)"
+    ],
+    [
+     "Renal / contrast",
+     "• eGFR ≤ 45: reduce, do not start; ≤ 30: stop\n• ★ Iodinated contrast: hold (AKI → accumulation → lactic acidosis); restart after 48 h"
+    ]
+   ],
+   "w": 2
+  },
+  {
+   "t": "tbl",
+   "title": "★ Thiazolidinediones (PPARγ agonists)",
+   "cols": [
+    "",
+    "Pioglitazone",
+    "Rosiglitazone"
+   ],
+   "rows": [
+    [
+     "MOA",
+     "PPAR-α + γ agonist",
+     "PPAR-γ only"
+    ],
+    [
+     "Shared action",
+     "★ PPARγ in fat → ↑ GLUT4, ↑ adiponectin, ↓ FFA → ↑ insulin sensitivity (true sensitizers)",
+     "Same"
+    ],
+    [
+     "Metabolism",
+     "CYP2C8, 3A4 → active metabolites",
+     "CYP2C8 > 2C9"
+    ],
+    [
+     "★ Lipids",
+     "↓ TG, ↑ HDL; no effect on TC/LDL",
+     "No TG effect; ↑ TC, HDL, LDL"
+    ],
+    [
+     "Dose",
+     "15–30 mg/day",
+     "2–8 mg/day"
+    ],
+    [
+     "Adverse effects (class)",
+     "Fluid retention/edema, HF, macular edema, dilutional anemia, weight gain, osteoporosis; ↑ bladder CA (> 1 y)",
+     "Same"
+    ],
+    [
+     "★ Contraindications",
+     "NYHA III–IV HF; active liver disease / SGPT > 2.5× ULN",
+     "Same"
+    ]
+   ],
+   "w": 2
+  },
+  {
+   "t": "tbl",
+   "title": "α-Glucosidase inhibitor",
+   "cols": [
+    "Drug",
+    "MOA",
+    "Uses",
+    "Adverse effects"
+   ],
+   "rows": [
+    [
+     "Acarbose",
+     "Competitive α-glucosidase inhibitor → delays carbohydrate absorption, ↓ postprandial peaks",
+     "• Give at start of meal; IGT; mono/add-on\n• Modest effect; renal excretion → avoid in renal failure",
+     "Flatulence, bloating, malabsorption (lessen with time)"
+    ]
+   ],
+   "w": 2
+  },
+  {
+   "t": "tbl",
+   "title": "★ GLP-1 receptor agonists (SC except oral semaglutide)",
+   "cols": [
+    "Drug",
+    "Structure",
+    "t½ / dosing",
+    "HbA1c ↓ / weight",
+    "Notes"
+   ],
+   "rows": [
+    [
+     "Exenatide",
+     "Exendin-4 (Gila monster), 53% homology",
+     "2–4 h; SC BID before meals",
+     "0.2–1.2%; 2–3 kg",
+     "Rare AKI; antibodies"
+    ],
+    [
+     "Liraglutide",
+     "97% homology; C16 fatty acid → albumin binding",
+     "12–14 h; OD",
+     "0.8–1.5%; ~3 kg",
+     "0.6–1.8 mg (DM), 3 mg (obesity)"
+    ],
+    [
+     "Lixisenatide",
+     "Exendin-4 analog",
+     "3 h; OD",
+     "0.4–0.6%; 1–3 kg",
+     "Fixed combo with glargine; antibodies 70%"
+    ],
+    [
+     "Dulaglutide",
+     "2 GLP-1 analogs fused to IgG4 Fc",
+     "5 d; weekly",
+     "1.3–1.6%",
+     "CV protection; PH: 1.5 mg weekly"
+    ],
+    [
+     "Semaglutide",
+     "C18 fatty diacid → albumin",
+     "7 d; weekly SC",
+     "1.5–1.8%; up to 6 kg",
+     "**Only oral GLP-1 RA** (with SNAC); weight loss up to 2.4 mg"
+    ]
+   ],
+   "w": 2,
+   "note": "★ Action: glucose-dependent ↑ insulin, ↓ glucagon, slow gastric emptying, ↓ appetite → weight loss. ★ Benefits: ↓ CV death, MI, stroke; renal. AE: nausea (most common), pancreatitis, thyroid C-cell tumors (rodents). CI: personal/family hx MTC, MEN2, eGFR < 30."
+  },
+  {
+   "t": "tbl",
+   "title": "★ DPP-4 inhibitors (gliptins, oral)",
+   "cols": [
+    "Drug",
+    "Dose",
+    "Elimination",
+    "Renal dose adjustment",
+    "Notes"
+   ],
+   "rows": [
+    [
+     "Sitagliptin",
+     "100 mg OD / 50 mg BID",
+     "Urine, unchanged",
+     "50% (eGFR 30–50), 25% (< 30)",
+     "Bioavailability > 85%"
+    ],
+    [
+     "Saxagliptin",
+     "—",
+     "Hepatic + renal; CYP3A4/5 → active metabolite",
+     "50% in RI or with strong CYP3A4 inhibitors",
+     "**↑ heart failure risk**"
+    ],
+    [
+     "★ Linagliptin",
+     "5 mg OD",
+     "**Bile**",
+     "**None** needed",
+     "Longest t½ (> 120 h)"
+    ],
+    [
+     "Vildagliptin",
+     "50 mg OD/BID",
+     "Hydrolysis; hepatic + renal",
+     "50% in moderate–severe",
+     "Rare hepatitis"
+    ],
+    [
+     "Alogliptin",
+     "—",
+     "—",
+     "50% / 25%",
+     "Not available (slight ↑ HF risk)"
+    ],
+    [
+     "Gemigliptin",
+     "—",
+     "—",
+     "—",
+     "Another gliptin"
+    ]
+   ],
+   "w": 2,
+   "note": "★ HbA1c ↓ 0.5–1.1%; weight neutral. AE: nasopharyngitis, URTI, headache, arthralgia, pancreatitis, rare SJS/angioedema."
+  },
+  {
+   "t": "tbl",
+   "title": "★ GLP-1 RA vs DPP-4 inhibitor",
+   "cols": [
+    "",
+    "GLP-1 RA",
+    "DPP-4 inhibitor"
+   ],
+   "rows": [
+    [
+     "Route",
+     "SC (oral semaglutide)",
+     "Oral"
+    ],
+    [
+     "★ Immediate effect",
+     "Supraphysiologic GLP-1",
+     "↑ endogenous GLP-1 and GIP"
+    ],
+    [
+     "β-cell mass",
+     "Robust",
+     "Probable"
+    ],
+    [
+     "HbA1c ↓",
+     "0.8–1.8%",
+     "0.5–1.1%"
+    ],
+    [
+     "★ Weight",
+     "Loss (~3 kg)",
+     "Neutral"
+    ]
+   ]
+  },
+  {
+   "t": "tbl",
+   "title": "★ SGLT2 inhibitors (-gliflozins)",
+   "cols": [
+    "Item",
+    "Details"
+   ],
+   "rows": [
+    [
+     "Drugs",
+     "Dapagliflozin 5/10 mg, empagliflozin 10/25 mg, canagliflozin 100/300 mg"
+    ],
+    [
+     "MOA",
+     "★ Block SGLT2 (proximal tubule, ~90% of glucose reabsorption) → glucosuria + natriuresis\n• Na⁺ at macula densa → afferent vasoconstriction → ↓ intraglomerular pressure (renoprotection)\n• Glucosuria threshold 180 → 70–90 mg/dL"
+    ],
+    [
+     "Efficacy",
+     "HbA1c ↓ 0.5–1%; weight loss 2–5 kg; ↓ BP"
+    ],
+    [
+     "★ Benefits",
+     "↓ MACE, ↓ HF hospitalization, ↓ albuminuria; slows CKD (on top of ACEi/ARB)"
+    ],
+    [
+     "Renal limit",
+     "Glycemic effect to eGFR 45; HF/CKD use to eGFR 30 (dapagliflozin 20)"
+    ],
+    [
+     "Adverse effects",
+     "• Genital mycotic infection, UTI, Fournier's gangrene\n• Volume depletion, hypotension\n• **Euglycemic DKA**\n• Cana: ↓ bone density; cana/empa: ↑ LDL; dapa: breast/bladder CA"
+    ]
+   ],
+   "w": 2
+  },
+  {
+   "t": "tbl",
+   "title": "Other agents",
+   "cols": [
+    "Drug",
+    "MOA",
+    "Uses",
+    "Adverse effects / CI"
+   ],
+   "rows": [
+    [
+     "Pramlintide",
+     "Amylin analog: ↓ glucagon, delays gastric emptying, satiety",
+     "Adjunct to prandial insulin (T1D/T2D); cut insulin dose 50%",
+     "Nausea, hypoglycemia; CI gastroparesis"
+    ],
+    [
+     "★ Colesevelam",
+     "Bile acid sequestrant; ↓ FXR activation, ↓ glucose absorption",
+     "Add-on T2DM (HbA1c ↓ 0.3–0.5%); mainly dyslipidemia",
+     "★ Constipation, indigestion, flatulence; ↓ fat-soluble vitamin and drug absorption; CI hypertriglyceridemia"
+    ],
+    [
+     "Bromocriptine",
+     "D2 agonist (central); no effect on insulin secretion",
+     "T2DM (FDA 2009), mild (HbA1c ↓ 0.4–0.5%)",
+     "Nausea, fatigue, orthostatic hypotension"
+    ]
+   ],
+   "w": 2
+  },
+  {
+   "t": "tbl",
+   "title": "Hyperglycemic agents",
+   "cols": [
+    "Drug",
+    "MOA",
+    "Use",
+    "Notes"
+   ],
+   "rows": [
+    [
+     "Glucagon",
+     "↑ cAMP → glycogenolysis, gluconeogenesis, ketogenesis",
+     "Severe hypoglycemia: 1 mg SC/IM if no IV",
+     "t½ 3–6 min; relaxes GI smooth muscle; N/V"
+    ],
+    [
+     "Diazoxide",
+     "**Opens** K-ATP (opposite of SU) → ↓ insulin release",
+     "Hypoglycemia from inoperable insulinoma",
+     "Oral; not in PH"
+    ],
+    [
+     "Octreotide",
+     "Somatostatin analog (SSTR1–5)",
+     "Insulinoma, glucagonoma, GH/TSH-secreting tumors",
+     "Expensive"
+    ]
+   ],
+   "w": 2
+  },
+  {
+   "t": "h",
+   "x": "C. Clinical pearls"
+  },
+  {
+   "t": "tbl",
+   "title": "Hypoglycemia",
+   "cols": [
+    "Item",
+    "Details"
+   ],
+   "rows": [
+    [
+     "Definition",
+     "Venous < 55 mg/dL; CBG < 70 mg/dL"
+    ],
+    [
+     "Causes",
+     "Insulin (most common complication), secretagogues (SU, meglitinides), elderly, missed meals"
+    ],
+    [
+     "Unawareness",
+     "Frequent episodes → no adrenergic warning (T1DM, elderly) → CGM/alarms"
+    ],
+    [
+     "Mild (conscious)",
+     "15–20 g glucose: 1 tbsp sugar/honey in water, 3 glucose tabs, ½ cup juice/soda, 6–7 hard candies"
+    ],
+    [
+     "Moderate–severe",
+     "20–50 mL D50 IV over 2–3 min; or glucagon 1 mg SC/IM"
+    ]
+   ],
+   "w": 2
+  },
+  {
+   "t": "flow",
+   "title": "Rule of 15 (conscious patient)",
+   "nodes": [
+    {
+     "x": "CBG < 70 mg/dL",
+     "c": "red"
+    },
+    {
+     "x": "15 g simple sugar",
+     "c": "green"
+    },
+    {
+     "x": "Recheck in 15 min"
+    },
+    {
+     "alt": [
+      {
+       "x": "Still < 70 → repeat",
+       "c": "amber"
+      },
+      {
+       "x": "> 70 → eat a meal",
+       "c": "green"
+      }
+     ]
+    }
+   ],
+   "note": "White sugar or honey (not brown sugar); juice without pulp."
+  },
+  {
+   "t": "tbl",
+   "title": "High-yield one-liners",
+   "cols": [
+    "Question",
+    "Answer"
+   ],
+   "rows": [
+    [
+     "IV insulin of choice (DKA/HHS)",
+     "Regular insulin"
+    ],
+    [
+     "Cloudy insulin",
+     "NPH"
+    ],
+    [
+     "Longest-acting daily basal",
+     "Degludec"
+    ],
+    [
+     "Never mix with other insulins",
+     "Glargine"
+    ],
+    [
+     "SU with most / least hypoglycemia",
+     "Glibenclamide / gliclazide"
+    ],
+    [
+     "No renal dose adjustment gliptin",
+     "Linagliptin (biliary)"
+    ],
+    [
+     "Only oral GLP-1 RA",
+     "Semaglutide"
+    ],
+    [
+     "Gliptin with ↑ HF risk",
+     "Saxagliptin (and alogliptin)"
+    ],
+    [
+     "Euglycemic DKA, Fournier's",
+     "SGLT2 inhibitors"
+    ],
+    [
+     "B12 deficiency, lactic acidosis",
+     "Metformin"
+    ],
+    [
+     "Edema/HF, bladder CA",
+     "TZDs (pioglitazone)"
+    ],
+    [
+     "Flatulence",
+     "Acarbose"
+    ],
+    [
+     "Disulfiram-like, hyponatremia",
+     "Chlorpropamide"
+    ]
+   ],
+   "w": 2
+  }
+ ]
+}

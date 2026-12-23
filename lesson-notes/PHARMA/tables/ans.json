@@ -1,0 +1,739 @@
+{
+ "slug": "ans",
+ "title": "Autonomic Nervous System",
+ "by": "Dr. Calimag",
+ "blocks": [
+  {
+   "t": "h",
+   "x": "A. Core concepts"
+  },
+  {
+   "t": "tbl",
+   "title": "Sympathetic vs parasympathetic",
+   "cols": [
+    "",
+    "Sympathetic (SNS)",
+    "Parasympathetic (PNS)"
+   ],
+   "rows": [
+    [
+     "Role",
+     "**Fight or flight**; diffuse, immediate",
+     "**Rest and digest**; discrete, conserves energy"
+    ],
+    [
+     "Origin",
+     "**Thoracolumbar**",
+     "**Craniosacral** (CN III, VII, IX, X + sacral)"
+    ],
+    [
+     "Ganglia",
+     "Near spinal cord (paravertebral chain, prevertebral: celiac, mesenteric)",
+     "Near or in the target organ"
+    ],
+    [
+     "Fibers",
+     "Short pre, **long post**; ratio 1:20 (“one is to many”)",
+     "**Long pre**, short post; more circumscribed"
+    ],
+    [
+     "Transmitters",
+     "Pre: ACh; post: **NE** (★ sweat glands: ACh); adrenal medulla: Epi + NE",
+     "Pre and post: **ACh**"
+    ],
+    [
+     "Essential for life?",
+     "No",
+     "Yes (digestion, defecation)"
+    ]
+   ],
+   "w": 2
+  },
+  {
+   "t": "tbl",
+   "title": "Organ responses",
+   "cols": [
+    "Organ",
+    "Sympathetic",
+    "Parasympathetic"
+   ],
+   "rows": [
+    [
+     "Eye",
+     "Mydriasis (radial muscle)",
+     "Miosis"
+    ],
+    [
+     "Heart",
+     "↑ rate and force (β1)",
+     "↓ rate (M2, SA/AV nodes)"
+    ],
+    [
+     "Bronchi",
+     "Bronchodilation (β2), ↓ secretions",
+     "Bronchoconstriction, ↑ mucus (M3)"
+    ],
+    [
+     "Glands",
+     "↓ secretion (except sweat ↑)",
+     "↑ secretion"
+    ],
+    [
+     "Vessels: muscle / skin",
+     "Dilate / constrict (except blush area)",
+     "Contract / dilate"
+    ],
+    [
+     "Hollow organs",
+     "Wall relaxes, sphincter contracts → **retention**",
+     "Wall contracts, sphincter relaxes → **evacuation**"
+    ],
+    [
+     "Liver",
+     "Glycogenolysis, gluconeogenesis",
+     "—"
+    ]
+   ]
+  },
+  {
+   "t": "tbl",
+   "title": "★ ANS receptors",
+   "cols": [
+    "Receptor",
+    "+/−",
+    "Location / effect"
+   ],
+   "rows": [
+    [
+     "M1",
+     "+",
+     "Autonomic ganglia, CNS"
+    ],
+    [
+     "★ M2",
+     "−",
+     "Heart (SA/AV nodes) → bradycardia"
+    ],
+    [
+     "★ M3",
+     "+",
+     "Smooth muscle (bronchi, detrusor, ciliary), glands, endothelium"
+    ],
+    [
+     "★ N1 (muscle) / Nm",
+     "+",
+     "Neuromuscular junction"
+    ],
+    [
+     "N1 (neuronal) / Nn",
+     "+",
+     "Autonomic ganglia, adrenal medulla"
+    ],
+    [
+     "★ N2",
+     "—",
+     "Postganglionic neuron (EPSPs)"
+    ],
+    [
+     "α1",
+     "+",
+     "Smooth muscle (vessels), glands → vasoconstriction, mydriasis"
+    ],
+    [
+     "α2",
+     "−",
+     "**Presynaptic**: feedback inhibition of NE/Epi release (clonidine)"
+    ],
+    [
+     "β1",
+     "+",
+     "Heart → ↑ rate, contractility"
+    ],
+    [
+     "★ β2",
+     "−",
+     "Smooth muscle relaxation: bronchi, uterus; ↓ gland secretion"
+    ],
+    [
+     "★ β3",
+     "+",
+     "Fat cells → lipolysis"
+    ]
+   ],
+   "w": 2,
+   "star": true,
+   "note": "★ Mnemonic: ODD subscript (1, 3) = excitatory (contract, constrict, secrete); EVEN (2) = inhibitory (relax, dilate, ↓ secretion)."
+  },
+  {
+   "t": "flow",
+   "title": "Catecholamine synthesis",
+   "nodes": [
+    {
+     "x": "Phenylalanine"
+    },
+    {
+     "x": "L-Tyrosine",
+     "a": "phenylalanine hydroxylase"
+    },
+    {
+     "x": "DOPA",
+     "a": "★ tyrosine hydroxylase\n(rate-limiting)"
+    },
+    {
+     "x": "Dopamine",
+     "a": "DOPA decarboxylase"
+    },
+    {
+     "x": "Norepinephrine",
+     "a": "dopamine β-hydroxylase",
+     "c": "dark"
+    },
+    {
+     "x": "Epinephrine",
+     "a": "PNMT (adds methyl)",
+     "c": "dark"
+    }
+   ],
+   "note": "Catecholamines = 3,4-OH on the benzene ring → broken down by COMT (and MAO); non-catecholamines mainly by MAO."
+  },
+  {
+   "t": "tbl",
+   "title": "★ Ways to affect autonomic transmission (SS-RR-BB)",
+   "cols": [
+    "Step",
+    "Sympathetic drug",
+    "Parasympathetic drug"
+   ],
+   "rows": [
+    [
+     "Synthesis",
+     "α-methyldopa (false transmitter), reserpine",
+     "Needs acetyl-CoA + choline acetylase"
+    ],
+    [
+     "Storage",
+     "**Reserpine**",
+     "—"
+    ],
+    [
+     "Release",
+     "**Clonidine** (α2 agonist → ↓ NE release)",
+     "Botulinum toxin"
+    ],
+    [
+     "Reuptake",
+     "Duloxetine (SNRI), cocaine, TCAs",
+     "—"
+    ],
+    [
+     "Binding",
+     "Agonists (Epi, NE); α and β blockers",
+     "Carbachol, bethanechol; atropine; NM blockers (curare)"
+    ],
+    [
+     "Breakdown",
+     "COMT and MAO inhibitors",
+     "AChE inhibitors (edrophonium, neostigmine, organophosphates)"
+    ]
+   ],
+   "w": 2,
+   "star": true
+  },
+  {
+   "t": "tbl",
+   "title": "★ Agonist, antagonist and combination concepts",
+   "cols": [
+    "Concept",
+    "Example"
+   ],
+   "rows": [
+    [
+     "Partial agonist",
+     "★ **Pindolol** (β blocker with ISA): plateaus below full agonist"
+    ],
+    [
+     "★ Neutral antagonist",
+     "**Atropine**: affinity, no efficacy → flat line alone"
+    ],
+    [
+     "★ Inverse agonist",
+     "**Levocetirizine** (H1): falls below baseline"
+    ],
+    [
+     "★ Additive",
+     "**Salbutamol + ipratropium**: β2 bronchodilation + M3 block"
+    ],
+    [
+     "Physiologic antagonism",
+     "Opposite effects through **different** receptors (SNS vs PNS)"
+    ],
+    [
+     "Pharmacologic antagonism",
+     "Opposite effects at the **same** receptor"
+    ]
+   ],
+   "star": true,
+   "note": "SNS agonist ≈ PNS antagonist in effect (epinephrine and atropine both → tachycardia)."
+  },
+  {
+   "t": "h",
+   "x": "B. Drug summary: sympathetic"
+  },
+  {
+   "t": "tbl",
+   "title": "★ Adrenergic agonists (sympathomimetics)",
+   "cols": [
+    "Drug",
+    "Receptor / MOA",
+    "Uses",
+    "Key notes"
+   ],
+   "rows": [
+    [
+     "★ Epinephrine",
+     "α1 = α2, β1 = β2; direct; catecholamine",
+     "★ **DOC anaphylaxis**, asthma, allergy",
+     "α1 ↑ BP, β2 bronchodilation; COMT/MAO → poor BBB entry"
+    ],
+    [
+     "★ Norepinephrine",
+     "α1 = α2, β1 >> β2",
+     "★ Vasopressor in **septic shock**",
+     "↑ peripheral resistance"
+    ],
+    [
+     "★ Phenylephrine",
+     "α1 > α2 >>>> β; direct",
+     "Decongestant, vasopressor, mydriatic",
+     "★ **Reflex bradycardia**; mydriasis **without cycloplegia**; no ↑ cardiac work"
+    ],
+    [
+     "★ Dobutamine",
+     "β1 > β2",
+     "↑ cardiac output",
+     "Positive inotrope"
+    ],
+    [
+     "★ Salbutamol, terbutaline, ritodrine",
+     "β2 >> β1",
+     "Bronchodilator; tocolysis",
+     "★ **Tremor**; high doses → tachycardia (β1)"
+    ],
+    [
+     "★ Clonidine, methyldopa",
+     "Central α2 agonist → ↓ sympathetic outflow",
+     "Hypertension",
+     "Sedation, bradycardia"
+    ],
+    [
+     "Pseudoephedrine",
+     "Releases NE (indirect)",
+     "Decongestant (rhinitis, colds)",
+     "—"
+    ],
+    [
+     "Ephedrine",
+     "Dual/mixed: direct + releases catecholamines",
+     "Vasopressor",
+     "—"
+    ],
+    [
+     "Amphetamine, cocaine",
+     "Indirect: ↑ NE at synapse",
+     "Amphetamine: narcolepsy, ADHD",
+     "No ring OH → CNS entry, MAO, long action"
+    ]
+   ],
+   "w": 2,
+   "star": true
+  },
+  {
+   "t": "tbl",
+   "title": "★ Structure–activity of sympathomimetics",
+   "cols": [
+    "Feature",
+    "Effect"
+   ],
+   "rows": [
+    [
+     "3,4-OH (catechol)",
+     "Max α and β; COMT → short, oral-poor (★ epinephrine)"
+    ],
+    [
+     "★ 3,5-OH (resorcinol)",
+     "β2 selectivity; no COMT → oral, longer (★ terbutaline)"
+    ],
+    [
+     "No ring OH",
+     "More CNS effect, oral, MAO (amphetamine)"
+    ],
+    [
+     "α-carbon substituted",
+     "Long action (no COMT, no MAO)"
+    ],
+    [
+     "β-carbon OH",
+     "Direct agonists; vesicle storage"
+    ],
+    [
+     "★ Bulky amine group",
+     "↑ β2, ↓ α: Epi 1 methyl → isoproterenol 2 → ★ terbutaline 3 (tert-butyl)"
+    ]
+   ],
+   "star": true
+  },
+  {
+   "t": "tbl",
+   "title": "★ Alpha blockers",
+   "cols": [
+    "Drug",
+    "MOA",
+    "Uses",
+    "Key notes"
+   ],
+   "rows": [
+    [
+     "★ Phenoxybenzamine",
+     "Nonselective, **irreversible** (non-competitive)",
+     "★ Pheochromocytoma, given **before** surgery",
+     "★ Epinephrine cannot restore BP (epinephrine reversal) → fluids + vasopressin"
+    ],
+    [
+     "Phentolamine",
+     "Nonselective, **competitive**",
+     "Pheochromocytoma, **during** surgery (drip)",
+     "α2 block → reflex tachycardia, postural hypotension"
+    ],
+    [
+     "★ Prazosin, terazosin, doxazosin",
+     "Selective α1 (reversible)",
+     "★ Hypertension + **BPH**",
+     "Spares α2 → less reflex tachycardia; ★ **first-dose orthostatic hypotension**"
+    ],
+    [
+     "Yohimbine, rauwolscine",
+     "Selective α2",
+     "—",
+     "Blocks presynaptic α2"
+    ]
+   ],
+   "w": 2,
+   "star": true
+  },
+  {
+   "t": "tbl",
+   "title": "★ Beta blockers",
+   "cols": [
+    "Group",
+    "Drugs",
+    "Key notes"
+   ],
+   "rows": [
+    [
+     "★ β1-selective (cardioselective)",
+     "★ **Metoprolol**, atenolol, esmolol, acebutolol, betaxolol, alprenolol, celiprolol, **nebivolol**",
+     "Cardiac effects; no bronchoconstriction → preferred in asthma; nebivolol most selective + NO vasodilation"
+    ],
+    [
+     "★ Nonselective",
+     "★ **Propranolol**, nadolol, timolol, carteolol, penbutolol, pindolol",
+     "Bradycardia + bronchoconstriction (avoid in asthma); ★ masks hypoglycemia; propranolol: HTN, angina, migraine, MVP; **timolol**: glaucoma"
+    ],
+    [
+     "★ Partial agonist (ISA)",
+     "Pindolol, penbutolol",
+     "Lower maximal response"
+    ],
+    [
+     "β2-selective",
+     "Butoxamine",
+     "Research only"
+    ],
+    [
+     "★ Mixed α1 + β",
+     "★ **Labetalol**, carvedilol, medroxalol, bucindolol",
+     "Labetalol: **hypertensive emergency**; avoid in acute decompensated HF"
+    ]
+   ],
+   "w": 2,
+   "star": true,
+   "note": "★ All clinical β blockers are competitive pharmacologic antagonists."
+  },
+  {
+   "t": "tbl",
+   "title": "Other sympatholytics",
+   "cols": [
+    "Drug",
+    "MOA",
+    "Use / adverse effect"
+   ],
+   "rows": [
+    [
+     "Reserpine",
+     "Blocks synthesis and **storage** of NE",
+     "Hypertension; sedation"
+    ],
+    [
+     "α-Methyldopa",
+     "False transmitter; central α2",
+     "Hypertension"
+    ],
+    [
+     "Clonidine",
+     "α2 agonist → ↓ NE release",
+     "Hypertension (antihypertensive by a different route than prazosin)"
+    ]
+   ]
+  },
+  {
+   "t": "h",
+   "x": "C. Drug summary: parasympathetic"
+  },
+  {
+   "t": "tbl",
+   "title": "★ Cholinergic agonists and AChE inhibitors",
+   "cols": [
+    "Drug",
+    "Class / MOA",
+    "Uses",
+    "Key notes"
+   ],
+   "rows": [
+    [
+     "★ Bethanechol",
+     "Direct muscarinic (M3); AChE-resistant",
+     "★ Post-op **nonobstructive urinary retention**, bladder/GI atony",
+     "★ CI: mechanical obstruction"
+    ],
+    [
+     "★ Pilocarpine",
+     "Direct muscarinic (natural alkaloid)",
+     "★ **Glaucoma**",
+     "Loss of depth perception (warn elderly)"
+    ],
+    [
+     "Carbachol",
+     "Direct muscarinic (synthetic)",
+     "—",
+     "—"
+    ],
+    [
+     "Muscarine, arecoline",
+     "Natural muscarinic alkaloids",
+     "—",
+     "—"
+    ],
+    [
+     "★ Edrophonium",
+     "AChE inhibitor, **short-acting**",
+     "★ Diagnose **myasthenia gravis**",
+     "Better = myasthenic; worse = cholinergic crisis"
+    ],
+    [
+     "★ Neostigmine",
+     "AChE inhibitor, medium",
+     "★ Reverse nondepolarizing NM block",
+     "★ M2 bradycardia → give with **glycopyrrolate**"
+    ],
+    [
+     "★ Pyridostigmine",
+     "AChE inhibitor",
+     "★ **Myasthenia gravis**",
+     "More ACh at Nm"
+    ],
+    [
+     "Physostigmine",
+     "AChE inhibitor, medium",
+     "—",
+     "—"
+    ],
+    [
+     "Organophosphates",
+     "AChE inhibitor, long (irreversible)",
+     "Insecticides; no therapeutic use",
+     "Salivation, bradycardia, dyspnea (wet miosis)"
+    ],
+    [
+     "★ Succinylcholine",
+     "Depolarizing NM blocker (2 ACh back to back)",
+     "Muscle relaxation",
+     "★ Fasciculation → sustained depolarization → flaccid paralysis"
+    ]
+   ],
+   "w": 2,
+   "star": true,
+   "note": "★ Excess AChE inhibition → salivation, lacrimation, urination, diarrhea, bronchorrhea, bradycardia, miosis."
+  },
+  {
+   "t": "tbl",
+   "title": "★ Cholinergic antagonists",
+   "cols": [
+    "Drug",
+    "MOA",
+    "Uses",
+    "Key notes"
+   ],
+   "rows": [
+    [
+     "★ Atropine",
+     "Muscarinic blocker (belladonna alkaloid)",
+     "★ **Organophosphate poisoning** (+ pralidoxime); reverses AChE-inhibitor side effects",
+     "Tachycardia, mydriasis + ★ **cycloplegia**, dry mouth, urinary retention"
+    ],
+    [
+     "★ Glycopyrrolate",
+     "Quaternary antimuscarinic (no CNS entry)",
+     "★ With neostigmine at NM-block reversal",
+     "—"
+    ],
+    [
+     "★ Scopolamine",
+     "Central antimuscarinic",
+     "★ **Motion sickness**",
+     "—"
+    ],
+    [
+     "★ Meclizine",
+     "1st-gen H1 blocker + antimuscarinic",
+     "★ Motion sickness",
+     "—"
+    ],
+    [
+     "★ Dicyclomine",
+     "Antimuscarinic antispasmodic",
+     "★ IBS cramping, bloating",
+     "Also direct smooth muscle relaxant"
+    ],
+    [
+     "★ Ipratropium / tiotropium",
+     "M3 block in airways (short / long-acting LAMA)",
+     "★ COPD",
+     "Bronchodilation, ↓ mucus"
+    ],
+    [
+     "Nondepolarizing NM blockers",
+     "Competitive Nm block: gallamine, pancuronium, atracurium, vecuronium, rocuronium, curare",
+     "Paralysis in surgery",
+     "Reverse with AChE inhibitor (+ atropine)"
+    ],
+    [
+     "Ganglionic blockers",
+     "Nn block: trimethaphan, hexamethonium",
+     "—",
+     "—"
+    ],
+    [
+     "Botulinum toxin",
+     "Blocks ACh release",
+     "Spasticity, cosmetic",
+     "—"
+    ],
+    [
+     "★ Pralidoxime",
+     "Reactivates AChE (removes organophosphate)",
+     "★ Organophosphate poisoning",
+     "Useless after “aging”"
+    ]
+   ],
+   "w": 2,
+   "star": true
+  },
+  {
+   "t": "h",
+   "x": "D. Clinical pearls"
+  },
+  {
+   "t": "tbl",
+   "title": "Wet vs dry miosis",
+   "cols": [
+    "",
+    "Wet miosis",
+    "Dry miosis"
+   ],
+   "rows": [
+    [
+     "Cause",
+     "**Organophosphate** poisoning",
+     "**Opiate** poisoning"
+    ],
+    [
+     "Features",
+     "Secretions, salivation, bradycardia",
+     "Somnolence"
+    ],
+    [
+     "Antidote",
+     "**Atropine** (+ pralidoxime)",
+     "**Naloxone**"
+    ]
+   ]
+  },
+  {
+   "t": "tbl",
+   "title": "★ Mydriatics compared",
+   "cols": [
+    "Drug",
+    "Mydriasis",
+    "Cycloplegia"
+   ],
+   "rows": [
+    [
+     "★ Phenylephrine (α1)",
+     "Yes: radial muscle contracts",
+     "**No** (accommodation spared)"
+    ],
+    [
+     "★ Atropine (M3 block)",
+     "Yes: sphincter relaxes",
+     "**Yes** (ciliary muscle)"
+    ]
+   ],
+   "star": true
+  },
+  {
+   "t": "flow",
+   "title": "★ Reversing a nondepolarizing NM block",
+   "nodes": [
+    {
+     "x": "Nondepolarizing blocker\n(competitive at Nm)",
+     "c": "gray"
+    },
+    {
+     "x": "Neostigmine\n(AChE inhibitor)",
+     "a": "give",
+     "c": "green"
+    },
+    {
+     "x": "↑ ACh at Nm\n→ strength returns",
+     "c": "green"
+    },
+    {
+     "x": "↑ ACh at M2\n→ bradycardia, salivation",
+     "c": "red"
+    },
+    {
+     "x": "Glycopyrrolate / atropine\nblocks muscarinic effects",
+     "c": "amber"
+    }
+   ]
+  },
+  {
+   "t": "tbl",
+   "title": "High-yield case",
+   "cols": [
+    "Question",
+    "Answer"
+   ],
+   "rows": [
+    [
+     "Child swallowed nasal decongestant (α agonist): sign of α activation?",
+     "**Pupillary dilatation** (bronchodilation = β2; tachycardia = β1; vasodilation = wrong)"
+    ],
+    [
+     "Antihypertensive mechanisms",
+     "Prazosin = α1 antagonist; clonidine = α2 agonist"
+    ]
+   ]
+  }
+ ]
+}

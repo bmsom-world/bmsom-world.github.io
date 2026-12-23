@@ -1,0 +1,1124 @@
+{
+ "slug": "nsaid",
+ "title": "NSAIDs, Analgesia and Anesthesia",
+ "by": "Dr. Liquete",
+ "blocks": [
+  {
+   "t": "h",
+   "x": "A. Core concepts"
+  },
+  {
+   "t": "tbl",
+   "title": "Pain pathway → drug targets",
+   "cols": [
+    "Step",
+    "Process",
+    "Mediators",
+    "Drug targets"
+   ],
+   "rows": [
+    [
+     "1 Transduction",
+     "Noxious stimulus → electrical signal in nociceptors",
+     "PGs, bradykinin, histamine, 5-HT, substance P",
+     "NSAIDs, local anesthetics"
+    ],
+    [
+     "2 Transmission",
+     "Nociceptor → dorsal horn → spinothalamic tract (2nd-order neuron crosses)",
+     "Glutamate, substance P",
+     "Local anesthetics, opioids, α2-agonists (dexmedetomidine)"
+    ],
+    [
+     "3 Perception",
+     "Conscious awareness (thalamus, cortex)",
+     "Excitatory + inhibitory NTs",
+     "General anesthetics, opioids, benzodiazepines, paracetamol"
+    ],
+    [
+     "4 Modulation",
+     "Descending inhibition from PAG, locus coeruleus, raphe → spinal cord",
+     "Endorphins, enkephalins, 5-HT, NE, GABA",
+     "Opioids, antidepressants, gabapentinoids"
+    ]
+   ],
+   "w": 2,
+   "note": "Nociceptive pain (somatic, visceral) vs neuropathic pain (nerve injury; burning)."
+  },
+  {
+   "t": "flow",
+   "title": "Arachidonic acid pathway",
+   "nodes": [
+    {
+     "x": "Membrane phospholipids",
+     "c": "gray"
+    },
+    {
+     "x": "**Arachidonic acid**",
+     "c": "dark",
+     "a": "PLA2 (steroids block)"
+    },
+    {
+     "alt": [
+      {
+       "x": "COX-1/COX-2 → PGE2, PGF2α, PGI2, TXA2 (pain, fever, inflammation, platelets)"
+      },
+      {
+       "x": "5-LOX → leukotrienes (bronchospasm, chemotaxis)",
+       "c": "amber"
+      }
+     ]
+    },
+    {
+     "x": "NSAIDs block COX → AA shunted to LOX → ↑ LTs → aspirin-exacerbated asthma",
+     "c": "red"
+    }
+   ],
+   "note": "NSAIDs act peripherally at the injury site and do NOT block the LOX pathway."
+  },
+  {
+   "t": "tbl",
+   "title": "★ COX-1 vs COX-2",
+   "cols": [
+    "",
+    "COX-1",
+    "COX-2"
+   ],
+   "rows": [
+    [
+     "★ Expression",
+     "**Constitutive** “housekeeping” (stomach, kidney, platelets)",
+     "**Inducible** in inflammation; constitutive in kidney, brain, endothelium"
+    ],
+    [
+     "Functions",
+     "Gastric mucosal protection; platelet aggregation (TXA2); renal blood flow",
+     "PGs of pain, fever, inflammation; renal salt/water; endothelial PGI2 (vasodilation, anti-platelet)"
+    ],
+    [
+     "★ Effect of inhibition",
+     "Gastric ulcers, bleeding; prolonged bleeding; renal ischemia",
+     "Analgesic, antipyretic, anti-inflammatory; ↓ PGI2 → **↑ thrombosis, MI, stroke**; salt/water retention, HTN"
+    ],
+    [
+     "Inhibitors",
+     "Nonselective NSAIDs",
+     "Coxibs"
+    ]
+   ],
+   "star": true,
+   "w": 2
+  },
+  {
+   "t": "flow",
+   "title": "★ Why NSAIDs cause acute kidney injury",
+   "nodes": [
+    {
+     "x": "Low renal perfusion (dehydration, CKD, HF, elderly, ACEi/diuretic)",
+     "c": "gray"
+    },
+    {
+     "x": "PGE2 + PGI2 dilate **afferent arteriole** → GFR kept",
+     "c": "green"
+    },
+    {
+     "x": "NSAID blocks PGs → afferent constriction",
+     "c": "red"
+    },
+    {
+     "x": "↓ intraglomerular pressure + GFR → **AKI**",
+     "c": "dark"
+    }
+   ],
+   "note": "Coxibs (celecoxib) are NOT kidney-safer; diclofenac and celecoxib both ↓ renal perfusion. ACEi + diuretic + NSAID = “triple whammy”."
+  },
+  {
+   "t": "tbl",
+   "title": "★ Opioid receptors",
+   "cols": [
+    "Receptor",
+    "Location",
+    "Effects",
+    "Endogenous ligand"
+   ],
+   "rows": [
+    [
+     "μ (mu)",
+     "Brain, spinal cord; **major receptor** for most opioids",
+     "Supraspinal + spinal analgesia, **respiratory depression**, miosis, constipation, euphoria, physical dependence",
+     "Endorphins > enkephalins > dynorphins"
+    ],
+    [
+     "κ (kappa)",
+     "Spinal cord, brainstem",
+     "Spinal analgesia, sedation, dysphoria, psychotomimetic (hallucinations)",
+     "Dynorphins"
+    ],
+    [
+     "δ (delta)",
+     "Limbic system, olfactory, cortex",
+     "Analgesia, mood modulation, tolerance",
+     "Enkephalins"
+    ]
+   ],
+   "star": true,
+   "w": 2
+  },
+  {
+   "t": "flow",
+   "title": "Opioid mechanism of action",
+   "nodes": [
+    {
+     "x": "Opioid binds μ/κ/δ (Gi-coupled)"
+    },
+    {
+     "alt": [
+      {
+       "x": "Presynaptic: close voltage-gated Ca²⁺ channels → ↓ NT release"
+      },
+      {
+       "x": "Postsynaptic: ↑ K⁺ efflux → hyperpolarization"
+      }
+     ]
+    },
+    {
+     "x": "↓ cAMP"
+    },
+    {
+     "x": "↓ neuronal excitability → ↓ nociceptive transmission",
+     "c": "dark"
+    }
+   ]
+  },
+  {
+   "t": "h",
+   "x": "B. Drug summary"
+  },
+  {
+   "t": "tbl",
+   "title": "NSAID classification",
+   "cols": [
+    "Class",
+    "Drugs"
+   ],
+   "rows": [
+    [
+     "Salicylates",
+     "**Aspirin**, diflunisal, sodium salicylate, salicylamide"
+    ],
+    [
+     "Acetates",
+     "**Diclofenac, ketorolac**, indomethacin, sulindac"
+    ],
+    [
+     "Propionates",
+     "**Ibuprofen**, ketoprofen, naproxen"
+    ],
+    [
+     "Fenamates",
+     "**Mefenamic acid**"
+    ],
+    [
+     "Oxicams / pyrazolones",
+     "Piroxicam / phenylbutazone"
+    ],
+    [
+     "Preferential COX-2",
+     "Meloxicam, nimesulide, nabumetone, etodolac"
+    ],
+    [
+     "★ Coxibs",
+     "**Celecoxib, etoricoxib**, parecoxib (rofecoxib, valdecoxib withdrawn: CV risk)"
+    ]
+   ],
+   "star": true,
+   "note": "Common properties: weak acids (except nabumetone), well absorbed, ~98% protein-bound, CYP3A/2C metabolism, renal elimination, reach synovial fluid. All reversible except aspirin; efficacy of all NSAIDs is equal."
+  },
+  {
+   "t": "tbl",
+   "title": "NSAIDs",
+   "cols": [
+    "Drug",
+    "Key features",
+    "Uses",
+    "Adverse effects / cautions"
+   ],
+   "rows": [
+    [
+     "★ Aspirin",
+     "**Irreversible** COX acetylation (only one); t½ 15 min → salicylate; antiplatelet lasts **8–10 days** (platelet lifespan)",
+     "Low dose 81–325 mg/day: MI, stroke, TIA prevention; post-heart surgery",
+     "Gastritis/ulcer (main AE); high dose: hepatotoxicity, asthma, bleeding, renal; ★ **Reye's syndrome** in children with viral illness; salicylate poisoning (tinnitus, hyperventilation)"
+    ],
+    [
+     "Diclofenac",
+     "Phenylacetic acid; IV, oral, gel, ophthalmic",
+     "Pain, inflammation (short term)",
+     "**Highest hepatotoxicity + CV risk** among nonselective; ↓ renal blood flow"
+    ],
+    [
+     "Ketorolac",
+     "Potent parenteral (IV) analgesic ≈ morphine; ↓ opioid need 25–50%",
+     "Post-op pain, ER; **≤5 days** only",
+     "**Highest renal toxicity** → AKI even in normal patients"
+    ],
+    [
+     "★ Ibuprofen",
+     "Reversible; favorable safety; OTC, IV",
+     "Pain, fever; **closure of PDA**; fever in children (instead of aspirin)",
+     "GI, renal; monitor BP"
+    ],
+    [
+     "Naproxen",
+     "Long t½ (BID)",
+     "Pain, inflammation",
+     "**Safest CV profile** among nonselective"
+    ],
+    [
+     "Indomethacin",
+     "Acetate",
+     "**Acute gout; PDA closure** in neonates",
+     "More CNS AEs (headache, dizziness)"
+    ],
+    [
+     "Mefenamic acid",
+     "Fenamate; OTC",
+     "Mild pain, dysmenorrhea (as needed)",
+     "GI"
+    ],
+    [
+     "★ Celecoxib",
+     "Coxib, 10–20× COX-2 selective; t½ 11 h; BID",
+     "Pain, arthritis with GI risk",
+     "**↑ CV risk** (black box: MI, stroke, HTN); sulfonamide rash; no antiplatelet effect; same renal toxicity"
+    ],
+    [
+     "Etoricoxib / parecoxib",
+     "Coxibs: long-acting oral / IV",
+     "Orthopedic pain / post-op",
+     "Avoid in CAD, HTN, CVD"
+    ],
+    [
+     "Meloxicam, piroxicam",
+     "Preferential COX-2",
+     "Arthritis",
+     "Intermediate GI risk"
+    ]
+   ],
+   "star": true,
+   "w": 2
+  },
+  {
+   "t": "tbl",
+   "title": "NSAID adverse effects",
+   "cols": [
+    "System",
+    "Effects"
+   ],
+   "rows": [
+    [
+     "GI (**most common**)",
+     "Dyspepsia, ulcers, bleeding (↓ protective PGs); less (not zero) with coxibs"
+    ],
+    [
+     "Renal",
+     "Na/water retention, ↓ RBF, ★ AKI, hyperkalemia"
+    ],
+    [
+     "CV",
+     "Fluid retention, HTN, edema; MI/HF (↑ with coxibs, diclofenac; ↓ with naproxen, ibuprofen)"
+    ],
+    [
+     "Pulmonary",
+     "★ Bronchospasm (LT shunting) → **cross-sensitivity** across all NSAIDs"
+    ],
+    [
+     "Blood / liver / CNS",
+     "Bleeding, rare cytopenias / ↑ LFTs / headache, tinnitus, aseptic meningitis"
+    ],
+    [
+     "Contraindications",
+     "Active PUD/GI bleed, CKD, uncontrolled HTN/HF, NSAID allergy/AERD, ★ **3rd trimester** (premature closure of ductus)"
+    ]
+   ],
+   "star": true,
+   "w": 2,
+   "note": "Lowest effective dose, shortest duration."
+  },
+  {
+   "t": "tbl",
+   "title": "★ Paracetamol (acetaminophen)",
+   "cols": [
+    "Item",
+    "Key point"
+   ],
+   "rows": [
+    [
+     "MOA",
+     "Weak COX-1/COX-2 inhibitor peripherally (acts mainly centrally); **not an NSAID**: analgesic + antipyretic, **no anti-inflammatory**, no antiplatelet, no uric acid effect"
+    ],
+    [
+     "Uses",
+     "Mild–moderate pain, fever (children, adults); when NSAIDs are contraindicated (GI bleed, asthma, bleeding disorders, viral illness in kids)"
+    ],
+    [
+     "★ PK",
+     "Rapid oral (also IV) absorption; poorly protein-bound; liver: glucuronide + sulfate conjugation; **CYP2E1 → NAPQI** (toxic) detoxified by glutathione; t½ 2–3 h"
+    ],
+    [
+     "Doses",
+     "10–20 mg/kg/dose; max 4 g/day; toxic >10–15 g (adults)"
+    ],
+    [
+     "★ Toxicity",
+     "NAPQI depletes glutathione → centrilobular hepatic necrosis; ↑ risk: alcohol, liver disease, enzyme inducers"
+    ],
+    [
+     "★ Antidote",
+     "**N-acetylcysteine** (best within 8–10 h, still helps later); activated charcoal if <2 h"
+    ]
+   ],
+   "star": true,
+   "w": 2
+  },
+  {
+   "t": "flow",
+   "title": "Paracetamol overdose",
+   "nodes": [
+    {
+     "x": "Overdose saturates glucuronidation + sulfation",
+     "c": "gray"
+    },
+    {
+     "x": "More drug → **CYP2E1 → NAPQI**",
+     "c": "amber"
+    },
+    {
+     "x": "Glutathione depleted",
+     "c": "red"
+    },
+    {
+     "x": "Centrilobular hepatic necrosis (jaundice, liver failure)",
+     "c": "dark"
+    }
+   ],
+   "note": "Early: N/V, abdominal pain. NAC restores glutathione and binds NAPQI."
+  },
+  {
+   "t": "tbl",
+   "title": "Strong full opioid agonists",
+   "cols": [
+    "Drug",
+    "Key features",
+    "Uses",
+    "Toxicity / notes"
+   ],
+   "rows": [
+    [
+     "Morphine",
+     "**Prototype**; low oral bioavailability (1st pass); → M6G (active) + M3G (neuroexcitatory), both accumulate in renal failure",
+     "Moderate–severe pain (post-op, cancer, MI, trauma); **acute pulmonary edema** (IV)",
+     "Histamine release → hypotension, pruritus; cheapest"
+    ],
+    [
+     "★ Meperidine (pethidine)",
+     "Antimuscarinic → **tachycardia**",
+     "**Anti-shivering**",
+     "**Normeperidine** → seizures; dangerous with MAOIs"
+    ],
+    [
+     "★ Fentanyl",
+     "Highly lipophilic; CYP3A4 → **inactive norfentanyl**; transdermal, buccal",
+     "Anesthesia adjunct; safe switch in renal failure/myoclonus from morphine",
+     "Truncal rigidity (rapid high-dose IV)"
+    ],
+    [
+     "Sufentanil / alfentanil",
+     "Fentanyl family; sufentanil 5–7× fentanyl",
+     "Anesthesia",
+     "Alfentanil: rapid onset, short"
+    ],
+    [
+     "Remifentanil",
+     "**Plasma esterase** metabolism → ultra-short (context-sensitive t½ 3–4 min)",
+     "Infusion; liver + kidney disease",
+     "—"
+    ],
+    [
+     "Methadone",
+     "Long, variable t½; NMDA block + monoamine reuptake inhibition; good oral",
+     "**Opioid use disorder maintenance**; detox",
+     "QT prolongation/torsades; milder, longer withdrawal"
+    ],
+    [
+     "Hydromorphone, oxymorphone",
+     "More potent than morphine",
+     "Severe pain",
+     "Like morphine"
+    ]
+   ],
+   "star": true,
+   "w": 2
+  },
+  {
+   "t": "tbl",
+   "title": "Mild–moderate agonists & others",
+   "cols": [
+    "Drug",
+    "Key features",
+    "Uses",
+    "Toxicity / notes"
+   ],
+   "rows": [
+    [
+     "Codeine",
+     "Prodrug → morphine via **CYP2D6** (genetic variation)",
+     "Mild–moderate pain; cough",
+     "Ultrarapid metabolizers → fatal respiratory depression (restricted in children)"
+    ],
+    [
+     "Hydrocodone / oxycodone",
+     "Less 1st-pass, reliable orally; often with acetaminophen",
+     "Moderate pain",
+     "Accumulate in renal failure"
+    ],
+    [
+     "★ Tramadol",
+     "Weak μ agonist + **5-HT/NE reuptake inhibitor**",
+     "Moderate pain; + paracetamol (rational combo)",
+     "**Serotonin syndrome** (with SSRIs e.g. sertraline, SNRIs, MAOIs); ↓ seizure threshold"
+    ],
+    [
+     "Tapentadol",
+     "Modest μ agonist + strong NE reuptake inhibition",
+     "Pain",
+     "Fewer GI effects than oxycodone"
+    ],
+    [
+     "★ Loperamide, diphenoxylate",
+     "Peripherally restricted μ agonists",
+     "**Diarrhea** (does not treat the cause)",
+     "Minimal CNS entry"
+    ],
+    [
+     "Codeine, dextromethorphan",
+     "Antitussives at sub-analgesic doses",
+     "★ Cough",
+     "—"
+    ]
+   ],
+   "star": true,
+   "w": 2
+  },
+  {
+   "t": "tbl",
+   "title": "★ Mixed agonist–antagonists",
+   "cols": [
+    "Drug",
+    "Receptor action",
+    "Uses",
+    "Notes"
+   ],
+   "rows": [
+    [
+     "Buprenorphine",
+     "**Partial μ agonist + κ antagonist**; high affinity, long duration",
+     "OUD maintenance, chronic pain",
+     "Precipitates withdrawal in full-agonist users"
+    ],
+    [
+     "★ Nalbuphine",
+     "**κ agonist + partial μ antagonist**",
+     "Moderate pain; low dose for neuraxial opioid pruritus",
+     "**Ceiling effect on respiratory depression**; parenteral only"
+    ],
+    [
+     "Butorphanol",
+     "Mainly κ agonist",
+     "Pain; nasal spray",
+     "More sedation"
+    ],
+    [
+     "Pentazocine",
+     "κ agonist + weak μ antagonist/partial agonist",
+     "Moderate pain",
+     "Oldest mixed agent; not SC"
+    ]
+   ],
+   "star": true,
+   "w": 2,
+   "note": "★ All can precipitate withdrawal in patients on full μ agonists, and blunt their analgesia."
+  },
+  {
+   "t": "tbl",
+   "title": "★ Opioid antagonists",
+   "cols": [
+    "Drug",
+    "Route / duration",
+    "Use"
+   ],
+   "rows": [
+    [
+     "★ Naloxone",
+     "IV (1–2 min), IM, intranasal; lasts **30–90 min**",
+     "Overdose reversal (only one in PH); dose 0.1–0.4 mg IV, titrate. Shorter than most opioids → **re-dose/infusion + observe**"
+    ],
+    [
+     "★ Naltrexone",
+     "Oral; long (t½ ~10 h, blocks heroin up to 48 h)",
+     "OUD maintenance; **alcohol / nicotine dependence**"
+    ],
+    [
+     "★ Nalmefene",
+     "Long (t½ 8–10 h)",
+     "Overdose reversal"
+    ],
+    [
+     "Methylnaltrexone, naloxegol, alvimopan",
+     "Peripheral μ antagonists",
+     "Opioid-induced constipation/ileus without reversing analgesia"
+    ]
+   ],
+   "star": true,
+   "w": 2,
+   "note": "Give just enough to reverse respiratory depression without losing analgesia; antagonists precipitate abrupt withdrawal in dependent patients."
+  },
+  {
+   "t": "tbl",
+   "title": "Opioid organ effects & tolerance",
+   "cols": [
+    "System",
+    "Effect",
+    "Tolerance?"
+   ],
+   "rows": [
+    [
+     "CNS",
+     "Analgesia, euphoria (μ)/dysphoria (κ), sedation, **respiratory depression** (↓ CO₂ response; ★ major cause of overdose death), cough suppression, N/V (CTZ)",
+     "Yes"
+    ],
+    [
+     "Eye",
+     "**Miosis** (pinpoint)",
+     "★ **Little/none** (diagnostic sign)"
+    ],
+    [
+     "GI / biliary",
+     "**Constipation**, ↑ sphincter of Oddi tone (biliary colic)",
+     "★ **None** for constipation"
+    ],
+    [
+     "★ GU",
+     "Urinary retention, ↑ ADH (antidiuresis), prolonged labor",
+     "—"
+    ],
+    [
+     "CV / skin",
+     "Bradycardia, hypotension; histamine → flushing, pruritus",
+     "—"
+    ],
+    [
+     "Endocrine (chronic)",
+     "↓ LH/testosterone (hypogonadism), ↑ prolactin, GH",
+     "—"
+    ]
+   ],
+   "star": true,
+   "w": 2,
+   "note": "Contraindications/cautions: head injury (↑ ICP from CO₂), severe COPD/asthma, hepatic/renal impairment, MAOIs, adrenal insufficiency, hypothyroidism."
+  },
+  {
+   "t": "tbl",
+   "title": "Opioid interactions",
+   "cols": [
+    "Combined with",
+    "Result"
+   ],
+   "rows": [
+    [
+     "★ Sedative-hypnotics, alcohol, antihistamines",
+     "**Most important**: additive CNS + respiratory depression"
+    ],
+    [
+     "Antipsychotics",
+     "↑ sedation; additive antimuscarinic + α-blocking CV effects"
+    ],
+    [
+     "MAOIs",
+     "Hyperpyrexic coma / serotonin syndrome (esp. meperidine, tramadol)"
+    ],
+    [
+     "SSRIs/SNRIs (+ tramadol, tapentadol, meperidine)",
+     "Serotonin syndrome"
+    ],
+    [
+     "Partial agonist + full agonist",
+     "Withdrawal or ↓ analgesia"
+    ]
+   ],
+   "star": true
+  },
+  {
+   "t": "tbl",
+   "title": "Equianalgesic comparison (≈ 10 mg morphine IM)",
+   "cols": [
+    "Drug",
+    "Dose (mg)",
+    "Oral : parenteral",
+    "Duration (h)"
+   ],
+   "rows": [
+    [
+     "Morphine",
+     "10",
+     "Low",
+     "4–5"
+    ],
+    [
+     "Hydromorphone",
+     "1.5",
+     "Low",
+     "4–5"
+    ],
+    [
+     "Methadone",
+     "10",
+     "High",
+     "4–6"
+    ],
+    [
+     "Meperidine",
+     "60–100",
+     "Medium",
+     "2–4"
+    ],
+    [
+     "Fentanyl / sufentanil",
+     "0.1 / 0.02",
+     "Low / parenteral",
+     "1–1.5"
+    ],
+    [
+     "Codeine",
+     "30–60",
+     "High",
+     "3–4 (low efficacy)"
+    ],
+    [
+     "Oxycodone",
+     "4.5",
+     "Medium",
+     "3–4"
+    ],
+    [
+     "Buprenorphine / nalbuphine / butorphanol",
+     "0.3 / 10 / 2",
+     "Low / parenteral / parenteral",
+     "4–8 / 3–6 / 3–4"
+    ]
+   ],
+   "w": 2
+  },
+  {
+   "t": "tbl",
+   "title": "★ Local anesthetics: esters vs amides",
+   "cols": [
+    "Feature",
+    "Esters (one “i”)",
+    "Amides (two “i”)"
+   ],
+   "rows": [
+    [
+     "Examples",
+     "Procaine, chloroprocaine, cocaine, tetracaine, benzocaine, proparacaine",
+     "Lidocaine, bupivacaine, ropivacaine, mepivacaine, prilocaine, articaine"
+    ],
+    [
+     "Metabolism",
+     "Plasma **pseudocholinesterase** (t½ <1 min); cocaine = liver",
+     "Liver **CYP450** (prilocaine fastest → bupivacaine slowest)"
+    ],
+    [
+     "Duration",
+     "Short (except tetracaine)",
+     "Longer; heat-stable"
+    ],
+    [
+     "Allergy",
+     "Higher (**PABA** metabolite)",
+     "Rare (methylparaben preservative)"
+    ],
+    [
+     "Use",
+     "Cocaine: ENT; tetracaine: spinal, eye drops; benzocaine: topical only",
+     "Dominant class: infiltration, nerve block, spinal, epidural"
+    ]
+   ],
+   "star": true,
+   "w": 2,
+   "note": "Structure: lipophilic aromatic ring + ester/amide chain + hydrophilic amine. Weak bases (pKa 7.5–9.0)."
+  },
+  {
+   "t": "tbl",
+   "title": "Local anesthetic principles",
+   "cols": [
+    "Property",
+    "Determined by",
+    "Pearl"
+   ],
+   "rows": [
+    [
+     "Potency",
+     "Lipid solubility",
+     "Tetracaine, bupivacaine, ropivacaine > procaine, lidocaine"
+    ],
+    [
+     "Onset",
+     "pKa (closer to body pH = faster)",
+     "**Infected/acidic tissue** → more ionized → weak block; **bicarbonate** → faster onset"
+    ],
+    [
+     "Duration",
+     "Protein binding + lipid solubility",
+     "Bupivacaine, ropivacaine, tetracaine = long"
+    ],
+    [
+     "★ MOA",
+     "Block voltage-gated Na⁺ channels from **inside**",
+     "Uncharged base crosses membrane; **cation** binds open/inactivated channels (use-dependent)"
+    ],
+    [
+     "Absorption",
+     "Site vascularity",
+     "IV > tracheal > intercostal > paracervical > epidural > brachial > sciatic > SC; **epinephrine (vasoconstrictor)** ↓ absorption, ↑ duration, ↓ toxicity"
+    ]
+   ],
+   "star": true,
+   "w": 2
+  },
+  {
+   "t": "flow",
+   "title": "★ Differential nerve block (first → last)",
+   "nodes": [
+    {
+     "x": "B fibers: sympathetic (vasodilation, hypotension)",
+     "c": "green"
+    },
+    {
+     "x": "C / Aδ: temperature, pain"
+    },
+    {
+     "x": "Aβ: touch, pressure",
+     "c": "amber"
+    },
+    {
+     "x": "Aα: motor, proprioception (last)",
+     "c": "red"
+    }
+   ],
+   "note": "Small, myelinated, rapidly firing fibers are blocked first → pain lost before movement; sympathetic + sensory recover after motor."
+  },
+  {
+   "t": "tbl",
+   "title": "Local anesthetic agents",
+   "cols": [
+    "Drug",
+    "Duration",
+    "Uses",
+    "Toxicity"
+   ],
+   "rows": [
+    [
+     "Lidocaine",
+     "Intermediate (1–2 h)",
+     "Gold standard: infiltration, nerve block, spinal, epidural, topical; IV for arrhythmias/neuropathic pain",
+     "CNS toxicity (SAMS: Slurred speech, Altered CNS, Muscle twitching, Seizures); transient neurologic symptoms (spinal)"
+    ],
+    [
+     "★ Bupivacaine",
+     "Long (3–8 h)",
+     "Nerve block, epidural, spinal, obstetric",
+     "**Most cardiotoxic** (ventricular arrhythmias, arrest)"
+    ],
+    [
+     "Ropivacaine",
+     "Long",
+     "Nerve block, epidural (obstetric, post-op)",
+     "Less cardiotoxic than bupivacaine"
+    ],
+    [
+     "Tetracaine",
+     "Long (2–3 h)",
+     "Spinal, ophthalmic",
+     "CNS/CV depression"
+    ],
+    [
+     "★ Prilocaine",
+     "Intermediate",
+     "EMLA cream (with lidocaine)",
+     "**Methemoglobinemia** (infants, high dose)"
+    ],
+    [
+     "★ Benzocaine, proparacaine",
+     "Short",
+     "Topical oral / eye",
+     "Benzocaine: methemoglobinemia"
+    ],
+    [
+     "Cocaine",
+     "Intermediate",
+     "Topical ENT",
+     "**Only vasoconstrictor** (blocks NE reuptake); HTN, arrhythmia, seizures, abuse"
+    ]
+   ],
+   "star": true,
+   "w": 2
+  },
+  {
+   "t": "flow",
+   "title": "★ LAST management (local anesthetic systemic toxicity)",
+   "nodes": [
+    {
+     "x": "Stop injecting; call for help",
+     "c": "amber"
+    },
+    {
+     "x": "Airway, breathing, circulation"
+    },
+    {
+     "x": "Seizures → IV benzodiazepine"
+    },
+    {
+     "x": "Cardiotoxicity → **20% lipid emulsion**; vasopressors",
+     "c": "red"
+    }
+   ],
+   "note": "CNS excitation → depression first; CV collapse (worst with bupivacaine) needs ~3× seizure concentration. Methemoglobinemia → methylene blue."
+  },
+  {
+   "t": "tbl",
+   "title": "IV anesthetics",
+   "cols": [
+    "Drug",
+    "MOA",
+    "Key uses",
+    "Adverse effects / pearls"
+   ],
+   "rows": [
+    [
+     "★ Propofol",
+     "Enhances GABA-A Cl⁻ conductance (site ≠ BZD; **not reversed by flumazenil**)",
+     "**1st-line** induction + maintenance, ICU sedation, day-case; antiemetic, anticonvulsant",
+     "Hypotension, apnea, injection pain; lipid emulsion (bacterial growth); propofol infusion syndrome"
+    ],
+    [
+     "Thiopental",
+     "Barbiturate: ↑ **duration** of Cl⁻ opening",
+     "Induction, seizures, barbiturate coma",
+     "Hypotension, resp. depression, hangover (accumulates in fat); porphyria; no analgesia"
+    ],
+    [
+     "★ Methohexital",
+     "Barbiturate",
+     "ECT (provokes seizures)",
+     "Faster hepatic clearance → quicker recovery"
+    ],
+    [
+     "★ Etomidate",
+     "GABA-A (R-isomer); imidazole",
+     "Induction in **hemodynamically unstable** (CV stable)",
+     "**Inhibits 11β-hydroxylase** → adrenal suppression (avoid ICU infusion); myoclonus, PONV, injection pain"
+    ],
+    [
+     "★ Midazolam (diazepam, lorazepam)",
+     "BZD: ↑ **frequency** of Cl⁻ opening",
+     "Premedication, sedation, anterograde amnesia",
+     "Resp. depression (with opioids); **reversed by flumazenil**; ↓ MAC ~30%"
+    ],
+    [
+     "★ Ketamine",
+     "**NMDA antagonist** → dissociative anesthesia",
+     "Induction in trauma, shock, pediatrics, asthma (bronchodilator)",
+     "Analgesia + amnesia + unconsciousness; ↑ HR/BP; preserves airway reflexes; emergence delirium"
+    ],
+    [
+     "★ Dexmedetomidine",
+     "Selective central **α2 agonist** (locus coeruleus)",
+     "ICU/procedural sedation, adjunct",
+     "No respiratory depression; bradycardia, hypotension, dry mouth"
+    ]
+   ],
+   "star": true,
+   "w": 2,
+   "note": "★ Redistribution: brain → muscle → fat ends the effect of a single dose (propofol, thiopental). All cause respiratory depression except ketamine and dexmedetomidine."
+  },
+  {
+   "t": "tbl",
+   "title": "★ Inhaled anesthetics",
+   "cols": [
+    "Drug",
+    "Blood:gas",
+    "MAC (%)",
+    "Key features"
+   ],
+   "rows": [
+    [
+     "★ Nitrous oxide",
+     "0.47",
+     "**104**",
+     "Weak adjunct, analgesic; fast; NMDA block; **not an MH trigger**"
+    ],
+    [
+     "Halothane",
+     "2.4 (high)",
+     "0.75",
+     "Most potent; arrhythmogenic, hepatotoxic (no longer used)"
+    ],
+    [
+     "Isoflurane",
+     "1.4",
+     "1.15",
+     "Vasodilator, pungent"
+    ],
+    [
+     "★ Desflurane",
+     "**0.42** (lowest)",
+     "6.0",
+     "**Fastest onset/recovery**; airway irritant; heated vaporizer"
+    ],
+    [
+     "★ Sevoflurane",
+     "0.65",
+     "2.0",
+     "**Most used**; smooth, non-pungent; pediatrics; bronchodilator"
+    ]
+   ],
+   "star": true,
+   "w": 2,
+   "note": "★ Low blood:gas → fast onset. ★ Potency ∝ oil:gas (Meyer–Overton); lower MAC = more potent. High cardiac output → slower induction. Eliminated unchanged via lungs."
+  },
+  {
+   "t": "flow",
+   "title": "★ Malignant hyperthermia",
+   "nodes": [
+    {
+     "x": "Volatile “-rane” + succinylcholine in RYR1 mutation",
+     "c": "red"
+    },
+    {
+     "x": "Uncontrolled SR Ca²⁺ release → sustained contraction"
+    },
+    {
+     "x": "↑ EtCO₂ (earliest), rigidity, tachycardia, acidosis, ↑K⁺; hyperthermia (late)",
+     "c": "amber"
+    },
+    {
+     "x": "Stop trigger, 100% O₂ → **dantrolene**, cool, correct",
+     "c": "green"
+    }
+   ],
+   "note": "Dantrolene blocks Ca²⁺ release via the ryanodine receptor. Nitrous oxide is safe."
+  },
+  {
+   "t": "h",
+   "x": "C. Pearls & comparisons"
+  },
+  {
+   "t": "tbl",
+   "title": "Paracetamol vs NSAIDs",
+   "cols": [
+    "",
+    "Paracetamol",
+    "NSAIDs"
+   ],
+   "rows": [
+    [
+     "Analgesic / antipyretic",
+     "Yes / yes",
+     "Yes / yes"
+    ],
+    [
+     "Anti-inflammatory",
+     "Minimal / none",
+     "Yes"
+    ],
+    [
+     "GI irritation / platelets",
+     "Minimal / none",
+     "Significant / inhibit (aspirin irreversibly)"
+    ],
+    [
+     "Hepatotoxicity",
+     "Yes (overdose)",
+     "Rare"
+    ],
+    [
+     "Nephrotoxicity",
+     "Rare",
+     "With chronic use"
+    ]
+   ]
+  },
+  {
+   "t": "tbl",
+   "title": "★ Multimodal analgesia",
+   "cols": [
+    "Combination",
+    "Verdict"
+   ],
+   "rows": [
+    [
+     "Paracetamol + ibuprofen",
+     "**Rational**: central + peripheral, additive/synergistic"
+    ],
+    [
+     "Paracetamol + tramadol",
+     "**Rational**: adds weak μ + monoamine reuptake"
+    ],
+    [
+     "Ketorolac + indomethacin; diclofenac + naproxen",
+     "**Irrational**: same mechanism → no extra analgesia, more GI/renal/bleeding toxicity"
+    ]
+   ],
+   "star": true
+  },
+  {
+   "t": "tbl",
+   "title": "Antidotes & reversal",
+   "cols": [
+    "Poison / problem",
+    "Treatment"
+   ],
+   "rows": [
+    [
+     "Paracetamol",
+     "N-acetylcysteine"
+    ],
+    [
+     "Aspirin",
+     "Activated charcoal, sodium bicarbonate (alkalinize urine), dialysis"
+    ],
+    [
+     "Opioid overdose",
+     "Naloxone (re-dose), nalmefene"
+    ],
+    [
+     "Benzodiazepine",
+     "Flumazenil"
+    ],
+    [
+     "LAST cardiotoxicity",
+     "20% lipid emulsion"
+    ],
+    [
+     "Methemoglobinemia (prilocaine, benzocaine)",
+     "Methylene blue"
+    ],
+    [
+     "Malignant hyperthermia",
+     "Dantrolene"
+    ]
+   ]
+  }
+ ]
+}

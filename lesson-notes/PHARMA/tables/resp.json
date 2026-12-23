@@ -1,0 +1,972 @@
+{
+ "slug": "resp",
+ "title": "Respiratory Drugs",
+ "by": "Dr. Guiang",
+ "blocks": [
+  {
+   "t": "h",
+   "x": "A. Core concepts"
+  },
+  {
+   "t": "tbl",
+   "title": "Asthma vs COPD",
+   "cols": [
+    "",
+    "Asthma (GINA)",
+    "COPD (GOLD)"
+   ],
+   "rows": [
+    [
+     "Onset",
+     "Childhood / young adult",
+     "**>40 years**"
+    ],
+    [
+     "Risk factors",
+     "Atopy, allergens, genetics; triggers (house dust mites, smoke, cold air, exercise, pets)",
+     "Smoking, biomass fuel, occupational, α1-antitrypsin deficiency"
+    ],
+    [
+     "Inflammation",
+     "★ **Eosinophilic** (Th2), mast cells; hypersensitivity",
+     "★ **Neutrophilic**, macrophages (some have ↑ eosinophils → steroid-responsive)"
+    ],
+    [
+     "Airflow limitation",
+     "**Variable, reversible** (key diagnostic feature)",
+     "**Persistent, progressive**; post-BD FEV1/FVC <0.70"
+    ],
+    [
+     "Symptoms",
+     "Episodic, variable, ★ **nocturnal** attacks",
+     "Persistent cough, dyspnea; chronic bronchitis (blue bloater) / emphysema (pink puffer)"
+    ],
+    [
+     "Diagnosis clue",
+     "Night/early-morning cough; rule out postnasal drip, GERD, TB, heart failure (PND)",
+     "**ABC**: Age >40, Breathlessness, Chronic cough + Cigarettes → spirometry"
+    ],
+    [
+     "First-line",
+     "**Inhaled corticosteroid** (controller)",
+     "**LAMA or LABA** (ICS only if eosinophils high)"
+    ]
+   ],
+   "w": 2,
+   "note": "“Nawawala po ba ang asthma?” No: airways stay reactive once exposed to a trigger, so controllers are needed."
+  },
+  {
+   "t": "tbl",
+   "title": "Asthma endotypes (Th1 / Th2 / Th17)",
+   "cols": [
+    "Type",
+    "Cells / cytokines",
+    "Steroid response",
+    "Likely treatment"
+   ],
+   "rows": [
+    [
+     "Eosinophilic (Th2-high)",
+     "Eosinophils, Th2, mast cells\nIL-4, IL-5, IL-13 (most common, allergic)",
+     "Good",
+     "ICS, anti-IL-5 (mepolizumab), anti-IgE (omalizumab)"
+    ],
+    [
+     "Neutrophilic (Th17)",
+     "Neutrophils, Th17\nIL-17, IL-8 (severe, persistent)",
+     "Poor",
+     "Macrolides, anti-IL-17 (trials)"
+    ],
+    [
+     "Mixed granulocytic",
+     "Eosinophils + neutrophils",
+     "Variable",
+     "Combination biologics"
+    ],
+    [
+     "Paucigranulocytic",
+     "Few inflammatory cells (airway hyperreactivity)",
+     "Not steroid-dependent",
+     "Bronchodilators; ICS (limited)"
+    ],
+    [
+     "Th1 (non-eosinophilic)",
+     "IL-2, IL-12, IFN-γ",
+     "Poor",
+     "Non-type-2 pathway"
+    ]
+   ],
+   "w": 2,
+   "note": "Memorize the cytokines: management differs per endotype. Th2 is the most common endotype."
+  },
+  {
+   "t": "flow",
+   "title": "GINA personalized asthma management",
+   "nodes": [
+    {
+     "x": "**Assess**: confirm asthma (spirometry); rule out GERD, PND, TB, HF",
+     "c": "gray"
+    },
+    {
+     "x": "Check inhaler technique + adherence; avoid β-blockers",
+     "c": "amber"
+    },
+    {
+     "alt": [
+      {
+       "x": "**Track 1 (preferred)**: ICS–formoterol = controller AND reliever",
+       "c": "green"
+      },
+      {
+       "x": "**Track 2**: SABA reliever + ICS controller"
+      }
+     ]
+    },
+    {
+     "x": "**Step 5 add-on**: LAMA (tiotropium), LTRA, biologic by biomarker",
+     "c": "red",
+     "a": "poorly controlled"
+    },
+    {
+     "x": "**Review** response; oral steroids only for acute attacks",
+     "c": "dark"
+    }
+   ],
+   "note": "Cycle: ASSESS → ADJUST → REVIEW. Never SABA alone as controller."
+  },
+  {
+   "t": "tbl",
+   "title": "★ Asthma action plan (peak flow zones)",
+   "cols": [
+    "Zone",
+    "Peak flow",
+    "Picture",
+    "Action"
+   ],
+   "rows": [
+    [
+     "Green",
+     "80–100%",
+     "Well controlled; no symptoms, no nocturnal attacks",
+     "Continue medications"
+    ],
+    [
+     "Yellow",
+     "50–80%",
+     "Symptoms at night; using short-acting meds",
+     "Adjust dose"
+    ],
+    [
+     "★ Red",
+     "<50%",
+     "**Multiple SABA doses DO NOT relieve**; dyspnea; speaks in phrases",
+     "**Go to hospital**"
+    ]
+   ],
+   "star": true,
+   "w": 2,
+   "note": "Previous intubation / status asthmaticus / respiratory failure → treat any attack as severe. Main problem in asthma: compliance."
+  },
+  {
+   "t": "tbl",
+   "title": "Measures of airflow limitation",
+   "cols": [
+    "",
+    "PEF reversibility",
+    "PEF variability"
+   ],
+   "rows": [
+    [
+     "Formula",
+     "(post-BD − pre-BD) / pre-BD × 100",
+     "(day's highest − day's lowest) / ½(highest + lowest) × 100"
+    ],
+    [
+     "How",
+     "Measure 10–15 min after 200–400 mcg SABA\n• Withhold: SABA >4 h, BID LABA >24 h, OD LABA 36 h",
+     "AM and PM readings averaged over 1–2 weeks"
+    ],
+    [
+     "Positive",
+     "FEV1 ↑ **>12% and 200 mL**, or PEF ↑ ≥20%",
+     "Diurnal variability **>10%**"
+    ],
+    [
+     "Control",
+     "—",
+     "<10% well controlled\n>20% not well controlled\n>30% poorly controlled"
+    ]
+   ],
+   "w": 2,
+   "note": "Used when spirometry is not accessible."
+  },
+  {
+   "t": "flow",
+   "title": "★ How bronchodilators work",
+   "nodes": [
+    {
+     "alt": [
+      {
+       "x": "β2 agonist → β2 (Gs) → adenylyl cyclase"
+      },
+      {
+       "x": "Theophylline: blocks PDE3/4 + adenosine A1/A2B",
+       "c": "amber"
+      },
+      {
+       "x": "SAMA/LAMA block ACh at M3 (Gq)",
+       "c": "red"
+      }
+     ]
+    },
+    {
+     "x": "↑ cAMP → PKA (ACh/M3: IP3 → ↑ Ca²⁺ blocked)"
+    },
+    {
+     "x": "↓ MLCK → no actin–myosin interaction"
+    },
+    {
+     "x": "**Bronchodilation**",
+     "c": "dark"
+    }
+   ],
+   "note": "Other β2 effects: ↑ K⁺ channel conductance (hyperpolarization), ↓ microvascular leakage. Steroids ↑ β2 receptor numbers."
+  },
+  {
+   "t": "tbl",
+   "title": "β2 receptor location → effect",
+   "cols": [
+    "Location",
+    "Effect"
+   ],
+   "rows": [
+    [
+     "Bronchioles",
+     "Bronchodilation"
+    ],
+    [
+     "Uterus",
+     "Relaxation (**terbutaline** = only β2 tocolytic)"
+    ],
+    [
+     "Skeletal muscle",
+     "Tremor; K⁺ into cells → hypokalemia"
+    ],
+    [
+     "Liver",
+     "Glycogenolysis → hyperglycemia"
+    ],
+    [
+     "Blood vessels",
+     "Vasodilation → reflex tachycardia"
+    ],
+    [
+     "Mast cells / adrenergic neurons",
+     "↓ histamine release / ↑ NE release"
+    ]
+   ]
+  },
+  {
+   "t": "tbl",
+   "title": "★ SAR of sympathomimetics (β-phenylethylamine prototype)",
+   "cols": [
+    "Change",
+    "Effect"
+   ],
+   "rows": [
+    [
+     "2 carbons between ring and amine",
+     "Greatest sympathomimetic activity"
+    ],
+    [
+     "OH at 3,4 (catechol)",
+     "Maximal α + β activity (epinephrine)"
+    ],
+    [
+     "OH at 3,5 + large amino group; longer side chain",
+     "↑ **β2 selectivity**"
+    ],
+    [
+     "Loss of one or both OH",
+     "Not metabolized by COMT → oral effective, longer action"
+    ],
+    [
+     "α-carbon substitution",
+     "Blocks MAO → longer action (non-catecholamines, amphetamines)"
+    ],
+    [
+     "OH on β-carbon",
+     "↓ CNS (less lipid-soluble); ↑ α and β agonism"
+    ],
+    [
+     "Polar groups / unsubstituted or alkyl",
+     "Cannot cross BBB / can cross BBB"
+    ],
+    [
+     "Levorotatory (R) on β-carbon",
+     "Greatest peripheral (β2) activity; dextrorotatory (S) = more potent but pro-inflammatory, more toxic"
+    ],
+    [
+     "★ Salbutamol",
+     "**Saligenin** ring + large amino substituent → β2-selective, COMT-resistant; racemic mixture"
+    ],
+    [
+     "Salmeterol",
+     "Long lipophilic N-side chain anchors in membrane → ~12 h"
+    ]
+   ],
+   "star": true,
+   "w": 2,
+   "note": "Keyhole theory: bigger side chain → more β2 specific (epinephrine α=β; isoproterenol strong β; isoetharine β2-preferential)."
+  },
+  {
+   "t": "tbl",
+   "title": "Steroid + β2 agonist synergism",
+   "cols": [
+    "Drug",
+    "Effect on the other"
+   ],
+   "rows": [
+    [
+     "β2 agonist",
+     "↑ binding/activation of glucocorticoid receptor; ↑ GR translocation to nucleus"
+    ],
+    [
+     "Steroid",
+     "↑ transcription of β2 receptor gene → **prevents downregulation (tachyphylaxis)**"
+    ],
+    [
+     "Result",
+     "Synergism; combine ICS with **LABA**, never SABA alone as controller"
+    ]
+   ]
+  },
+  {
+   "t": "h",
+   "x": "B. Drug summary"
+  },
+  {
+   "t": "tbl",
+   "title": "β2 agonists (sympathomimetics)",
+   "cols": [
+    "Drug",
+    "Class / kinetics",
+    "MOA / PK notes",
+    "Uses",
+    "Adverse effects / pearls"
+   ],
+   "rows": [
+    [
+     "★ Salbutamol (albuterol)",
+     "SABA; onset <5 min, peak 15 min, lasts 3–4 h",
+     "Purely **hydrophilic** → reaches receptor from aqueous phase (fast, short)",
+     "Reliever for acute attacks; oral, nebule (Ventolin nebules already contain saline)",
+     "Tremor, tachycardia/palpitations (β1 at high dose), ↓K⁺, ↑glucose\n• SABA 3–4× more bronchodilation than SAMA"
+    ],
+    [
+     "Terbutaline",
+     "SABA",
+     "Hydrophilic",
+     "Reliever; **tocolytic** (preterm labor); only SABA as liquid/injectable (IV)",
+     "Same β2 effects"
+    ],
+    [
+     "★ Formoterol",
+     "LABA; **fastest onset 1–3 min**, 12 h (BID)",
+     "Hydrophilic (fast) + lipophilic (long); retained in plasmalemma",
+     "**Controller AND reliever** with ICS (budesonide–formoterol, Track 1)",
+     "↑ hypokalemia with theophylline"
+    ],
+    [
+     "★ Salmeterol",
+     "LABA; onset 10–30 min, 12 h, t½ 12–15 h (BID)",
+     "Purely **lipophilic** (lipid bilayer depot)",
+     "Maintenance only; never without ICS",
+     "NOT a reliever"
+    ],
+    [
+     "★ Indacaterol",
+     "Ultra-LABA; onset ~4 min, 24 h (OD)",
+     "**Longest t½ (>30 h)**",
+     "COPD/asthma maintenance",
+     "β2 effects"
+    ],
+    [
+     "Olodaterol, vilanterol",
+     "Ultra-LABA; onset ~5 min, 24 h (OD)",
+     "t½ 7.5 h / 2.5 h",
+     "Maintenance (vilanterol in Ellipta combos)",
+     "β2 effects"
+    ],
+    [
+     "Fenoterol, procaterol",
+     "Listed with LABAs",
+     "β2-selective",
+     "Bronchodilator",
+     "β2 effects"
+    ],
+    [
+     "Epinephrine, ephedrine, isoproterenol",
+     "Non-selective",
+     "α + β (epinephrine)",
+     "Anaphylaxis; rarely asthma (old 1st line in status asthmaticus)",
+     "Tachycardia (α/β1)"
+    ]
+   ],
+   "star": true,
+   "w": 2
+  },
+  {
+   "t": "tbl",
+   "title": "★ β2 agonist adverse effects",
+   "cols": [
+    "Site",
+    "Effect",
+    "Mechanism"
+   ],
+   "rows": [
+    [
+     "Skeletal muscle",
+     "Tremor",
+     "β2 stimulation"
+    ],
+    [
+     "Heart",
+     "Tachycardia, palpitations, arrhythmia",
+     "β2 vasodilation (reflex), atrial β2, β1 at high dose"
+    ],
+    [
+     "★ Metabolic",
+     "**↓ K⁺, ↓ Mg²⁺**; ↑ glucose, ↑ FFA, ↑ insulin, lactate",
+     "K⁺ shifts into cells (used in hyperkalemia, renal failure, dialysis); glycogenolysis. No hyponatremia"
+    ],
+    [
+     "★ Receptor",
+     "**Tachyphylaxis**",
+     "Desensitization + downregulation; higher risk with frequent as-needed SABA → prevent with steroids"
+    ],
+    [
+     "CNS",
+     "Headache, restlessness, dizziness, insomnia",
+     "Lipophilicity"
+    ]
+   ],
+   "star": true,
+   "w": 2
+  },
+  {
+   "t": "tbl",
+   "title": "Antimuscarinics (block ACh at M3)",
+   "cols": [
+    "Drug",
+    "Kinetics",
+    "MOA / PK",
+    "Uses",
+    "Adverse effects"
+   ],
+   "rows": [
+    [
+     "★ Ipratropium bromide (SAMA)",
+     "Onset 15–30 min, peak 1–2 h, lasts 4–8 h",
+     "Blocks M2 + M3; **quaternary ammonium** → fully ionized, poorly absorbed, no BBB → less toxic, can inhale higher doses",
+     "Reliever; COPD exacerbation; ★ good 1st bronchodilator if arrhythmia/cardiac pt (less tachycardia); + salbutamol = additive, longer",
+     "Dry mouth, dizziness, nausea, urinary difficulty, rash"
+    ],
+    [
+     "★ Tiotropium (LAMA)",
+     "Once daily",
+     "Dissociates from **M3 100× slower**, from M2 rapidly (epoxide tropane ester)",
+     "1st-line COPD (LABA/LAMA); **only LAMA add-on for severe asthma**; Th2-low asthma",
+     "Dry mouth, constipation, ★ **urinary hesitancy/retention** (elderly males) → may need catheter"
+    ],
+    [
+     "Aclidinium, umeclidinium",
+     "LAMA",
+     "Long M3 blockade",
+     "COPD maintenance",
+     "Same anticholinergic effects"
+    ]
+   ],
+   "star": true,
+   "w": 2,
+   "note": "Bronchodilation: SABA > SAMA (3–4×); duration: LAMA > SAMA. Ask about urination (caliber, amount) every follow-up."
+  },
+  {
+   "t": "tbl",
+   "title": "Methylxanthines",
+   "cols": [
+    "Drug",
+    "MOA",
+    "Uses",
+    "Toxicity / notes"
+   ],
+   "rows": [
+    [
+     "Theophylline",
+     "• PDE3/PDE4 inhibition → ↑ cAMP, cGMP\n• Adenosine A1/A2B blockade\n• ↑ histone deacetylation (anti-inflammatory)",
+     "Status asthmaticus / rare add-on; ↑ diaphragm contraction",
+     "★ **Narrow TI 5–10 µg/mL**; >10 → toxicity: seizures, arrhythmia, N/V, GERD, insomnia, ↓K⁺"
+    ],
+    [
+     "Aminophylline",
+     "Theophylline salt",
+     "**IV only**",
+     "Same as theophylline"
+    ],
+    [
+     "Doxophylline",
+     "Methylxanthine",
+     "Oral",
+     "Less toxic than theophylline"
+    ],
+    [
+     "Theobromine",
+     "Methylxanthine",
+     "—",
+     "Listed example"
+    ]
+   ],
+   "star": true,
+   "w": 2,
+   "note": "Liver metabolism: N-demethylation (CYP1A2, 2E1, 3A4) + xanthine oxidase; 3% → caffeine. CV: +chrono/inotropic, arrhythmia; renal: mild diuresis."
+  },
+  {
+   "t": "tbl",
+   "title": "★ Theophylline interactions",
+   "cols": [
+    "↑ clearance → ↑ dose",
+    "↓ clearance → ↓ dose"
+   ],
+   "rows": [
+    [
+     "CYP inducers: rifampicin, phenobarbital, carbamazepine, ethanol, phenytoin",
+     "CYP inhibitors: cimetidine, erythromycin, ciprofloxacin, allopurinol, ketoconazole, ★ diltiazem, celecoxib"
+    ],
+    [
+     "**Smoking** (careful in COPD), bosentan",
+     "CHF, liver disease, pneumonia, viral infection"
+    ],
+    [
+     "Childhood (1–9 y, fastest clearance)",
+     "Old age"
+    ]
+   ],
+   "star": true,
+   "note": "Formoterol + theophylline → ↑ hypokalemia; theophylline ↓ benzodiazepine efficacy."
+  },
+  {
+   "t": "tbl",
+   "title": "Leukotriene modifiers & mast cell stabilizers",
+   "cols": [
+    "Drug",
+    "MOA",
+    "Uses",
+    "Adverse effects / notes"
+   ],
+   "rows": [
+    [
+     "★ Montelukast",
+     "CysLT1 (LTD4, also LTE4) receptor antagonist: blocks **effect**, not synthesis",
+     "**Add-on** to ICS; ★ aspirin-exacerbated respiratory disease, exercise-induced asthma, allergic rhinitis; PO OD, ≥2 y/o",
+     "Mood changes, hallucinations, insomnia, headache, flu-like sx, Churg-Strauss\n• **Not for acute attacks**; CYP450 → warfarin, theophylline"
+    ],
+    [
+     "Zafirlukast",
+     "CysLT1 antagonist",
+     "Add-on",
+     "—"
+    ],
+    [
+     "Zileuton",
+     "**5-lipoxygenase inhibitor** → ↓ synthesis of all LTs",
+     "Asthma control",
+     "Hepatotoxicity"
+    ],
+    [
+     "Cromolyn, nedocromil",
+     "Mast cell stabilizers",
+     "Prophylaxis, usually pediatric",
+     "Not rescue drugs"
+    ]
+   ],
+   "star": true,
+   "w": 2,
+   "note": "AERD: aspirin/NSAID blocks COX-1 → AA shunted to cysteinyl LTs → asthma + nasal polyps. Montelukast PK: F 64%, 99% protein bound, t½ 2.7–5.5 h, bile/feces."
+  },
+  {
+   "t": "tbl",
+   "title": "Corticosteroids in asthma",
+   "cols": [
+    "Form",
+    "Drugs",
+    "Notes"
+   ],
+   "rows": [
+    [
+     "Inhaled (controller)",
+     "Fluticasone, beclomethasone, budesonide (also nebulized)",
+     "Preferred: acts directly in lungs; rinse/gargle → prevents thrush, dysphonia"
+    ],
+    [
+     "Oral",
+     "Prednisone (short acting)",
+     "**Acute attacks only** (1st-pass); outpatient"
+    ],
+    [
+     "★ IV / tablet",
+     "Hydrocortisone (short acting), ★ methylprednisolone (long acting), ★ dexamethasone (long acting)",
+     "Exacerbations"
+    ]
+   ],
+   "star": true,
+   "w": 2
+  },
+  {
+   "t": "tbl",
+   "title": "Biologics (Type 2 / Th2-high asthma)",
+   "cols": [
+    "Drug",
+    "Target / isotype",
+    "Uses",
+    "Adverse effects / notes"
+   ],
+   "rows": [
+    [
+     "Omalizumab",
+     "Anti-**IgE** (IgG1): binds free IgE, does not activate bound IgE",
+     "Moderate–severe allergic asthma + chronic urticaria, nasal polyps",
+     "Injection site rxn, anaphylaxis 0.3%; SC q2–4 wk, dose by total IgE; ↓ oral steroid need"
+    ],
+    [
+     "★ Mepolizumab",
+     "Anti-**IL-5** (IgG1)",
+     "Severe eosinophilic asthma",
+     "Hypersensitivity, **herpes zoster reactivation**"
+    ],
+    [
+     "★ Reslizumab",
+     "Anti-IL-5 (IgG4)",
+     "Severe eosinophilic asthma",
+     "Anaphylaxis 0.3%"
+    ],
+    [
+     "★ Benralizumab",
+     "Anti-**IL-5 receptor** (IgG1)",
+     "Severe eosinophilic asthma",
+     "Injection reactions"
+    ],
+    [
+     "★ Dupilumab",
+     "Anti-**IL-4Rα** → blocks IL-4 + IL-13 (IgG4)",
+     "Moderate–severe eosinophilic or steroid-dependent asthma",
+     "± systemic eosinophilia; ↓ oral steroid dosing"
+    ],
+    [
+     "Tezepelumab",
+     "Anti-**TSLP** (newest; IgG2)",
+     "Severe asthma",
+     "↓ oral steroid dosing if blood eos >150/µL"
+    ],
+    [
+     "Lebrikizumab",
+     "Anti-IL-13 (IgG4)",
+     "High periostin",
+     "—"
+    ]
+   ],
+   "star": true,
+   "w": 2,
+   "note": "Responders: repeated exacerbations, high steroid requirement, poor lung function."
+  },
+  {
+   "t": "tbl",
+   "title": "Biomarkers → predicted response",
+   "cols": [
+    "Biomarker",
+    "Phenotype",
+    "Responds to"
+   ],
+   "rows": [
+    [
+     "FeNO >50 ppb (>35 children)",
+     "Th2 high",
+     "Inhaled steroids"
+    ],
+    [
+     "★ Sputum eosinophils >3%",
+     "Th2 high",
+     "Inhaled steroids"
+    ],
+    [
+     "Blood eosinophils >300/µL",
+     "Th2 high",
+     "Anti-IL-5"
+    ],
+    [
+     "Periostin",
+     "Th2 high",
+     "Anti-IL-13"
+    ],
+    [
+     "Total IgE >30 IU; + skin test",
+     "Allergic",
+     "Omalizumab; immunotherapy"
+    ],
+    [
+     "Low eosinophils + low FeNO",
+     "Th2 low",
+     "Tiotropium, macrolides (poor steroid response)"
+    ]
+   ],
+   "star": true
+  },
+  {
+   "t": "flow",
+   "title": "COPD pharmacotherapy",
+   "nodes": [
+    {
+     "x": "Start **LAMA or LABA**",
+     "c": "green"
+    },
+    {
+     "x": "Still dyspneic → switch LAMA ↔ LABA, then **LAMA + LABA**"
+    },
+    {
+     "x": "Frequent exacerbations / eos >100 → add ICS (triple: Trelegy)",
+     "c": "amber"
+    },
+    {
+     "x": "Still exacerbating → macrolide or roflumilast",
+     "c": "red"
+    }
+   ],
+   "note": "COPD inflammation is neutrophilic: ICS are not first-line; goal = relax airway smooth muscle."
+  },
+  {
+   "t": "tbl",
+   "title": "★ COPD: when to add ICS",
+   "cols": [
+    "Strong support",
+    "Consider",
+    "Against"
+   ],
+   "rows": [
+    [
+     "Hospitalization for exacerbation",
+     "1 moderate exacerbation/yr",
+     "Repeated pneumonia"
+    ],
+    [
+     "≥2 moderate exacerbations/yr",
+     "Blood eos 100–300/µL",
+     "Blood eos <100/µL"
+    ],
+    [
+     "Blood eos >300/µL; concomitant asthma",
+     "Weigh pros and cons",
+     "Mycobacterial infection; higher dose → more infections"
+    ]
+   ],
+   "star": true,
+   "w": 2
+  },
+  {
+   "t": "tbl",
+   "title": "Inhaler devices",
+   "cols": [
+    "Device",
+    "Technique",
+    "Pros / cons"
+   ],
+   "rows": [
+    [
+     "MDI",
+     "Slow, deep; needs coordination",
+     "Cheap, portable; large pharyngeal deposition. Empty canister floats in water"
+    ],
+    [
+     "MDI + spacer",
+     "Less coordination",
+     "Less pharyngeal deposition; bulkier, pricier"
+    ],
+    [
+     "DPI (Turbohaler, Diskus)",
+     "**Fast, forceful**; PIFR ≥60 L/min",
+     "Breath-actuated; needs moderate–high flow"
+    ],
+    [
+     "Soft mist",
+     "Normal breathing, no coordination",
+     "Good for COPD/elderly; expensive"
+    ],
+    [
+     "Nebulizer",
+     "Normal tidal breathing",
+     "Large particles → upper airway"
+    ]
+   ],
+   "w": 2,
+   "note": "★ Particles <2 µm reach peripheral airways (≥5 µm impact upper airway). Colors: blue = reliever; red/brown/orange = controller (ICS ± LABA)."
+  },
+  {
+   "t": "tbl",
+   "title": "Cough & cold preparations",
+   "cols": [
+    "Drug",
+    "Class / MOA",
+    "Uses",
+    "Adverse effects / pearls"
+   ],
+   "rows": [
+    [
+     "★ Codeine",
+     "Central antitussive; prodrug → morphine (CYP2D6); ↓ cough-center irritability",
+     "Dry cough",
+     "Sedation, **constipation**, confusion, respiratory depression; greatest abuse potential; no alcohol"
+    ],
+    [
+     "Dextromethorphan",
+     "Central; levorphanol/codeine analog, minimal opioid-receptor action",
+     "Dry (acute) cough",
+     "Slow onset (BBB, peak ~2 h), prolonged action; N/V, drowsiness, seizures, ataxia, dystonia"
+    ],
+    [
+     "Levodropropizine",
+     "**Peripheral** (C fibers, sensory neuropeptides)",
+     "Dry cough",
+     "Mild drowsiness, diarrhea; **least abuse potential**"
+    ],
+    [
+     "Butamirate, benzonatate",
+     "Antitussives",
+     "Dry cough",
+     "—"
+    ],
+    [
+     "★ N-acetylcysteine",
+     "**Mucolytic**: free –SH breaks mucin disulfide bonds; ↑ glutathione (antioxidant), ↓ NF-κB",
+     "Thick purulent sputum; paracetamol poisoning",
+     "Bronchospasm, sulfur odor, runny nose, mouth sores, SJS/TEN"
+    ],
+    [
+     "Bromhexine → ambroxol; carbocisteine",
+     "Mucolytic / secretolytic; ↑ mucociliary clearance",
+     "Productive cough",
+     "SJS/TEN, GI upset, angioedema; ambroxol has local anesthetic effect"
+    ],
+    [
+     "Guaifenesin",
+     "**Expectorant**: gastric irritant → vagal reflex → ↑ secretion volume",
+     "Productive cough, hard to expectorate",
+     "Headache, constipation, fatigue, rash; t½ 1 h; no effect on disulfide bonds"
+    ],
+    [
+     "Diphenhydramine, brompheniramine (+ phenylephrine, pseudoephedrine)",
+     "H1 blockers + decongestants → ↓ mucus",
+     "Allergic cough",
+     "Sedation"
+    ]
+   ],
+   "star": true,
+   "w": 2
+  },
+  {
+   "t": "h",
+   "x": "C. Pearls & comparisons"
+  },
+  {
+   "t": "tbl",
+   "title": "★ Onset vs duration (diffusion microkinetic model)",
+   "cols": [
+    "Drug",
+    "Lipophilicity",
+    "Onset / duration"
+   ],
+   "rows": [
+    [
+     "Salbutamol, terbutaline",
+     "Hydrophilic (aqueous phase)",
+     "Fast / short"
+    ],
+    [
+     "Salmeterol",
+     "Lipophilic (membrane depot)",
+     "Slow / long"
+    ],
+    [
+     "★ Formoterol",
+     "Both",
+     "**Fast / long** → controller + reliever"
+    ]
+   ],
+   "star": true,
+   "note": "Onset: formoterol (1–3 min) > olodaterol (5 min); inhaled SABA faster than SAMA."
+  },
+  {
+   "t": "tbl",
+   "title": "Ideal properties of cough preparations",
+   "cols": [
+    "Property",
+    "Action"
+   ],
+   "rows": [
+    [
+     "★ Mucolytic",
+     "Thins mucus by breaking gel phase (disulfide bonds)"
+    ],
+    [
+     "★ Secretolytic",
+     "↑ volume/hydration of secretions → easier expectoration"
+    ],
+    [
+     "Mucoregulator",
+     "↓ mucus volume in hypersecretion (like an anticholinergic; COPD)"
+    ],
+    [
+     "Secretomotoric",
+     "Restores ciliary activity (“escalator”)"
+    ],
+    [
+     "Others",
+     "Antioxidant, anti-inflammatory, local anesthetic (Na⁺ channel block), carrier effect with antibiotics"
+    ]
+   ],
+   "star": true
+  },
+  {
+   "t": "tbl",
+   "title": "Cough: match the drug + red flags",
+   "cols": [
+    "Situation",
+    "Choice / action"
+   ],
+   "rows": [
+    [
+     "Dry, no secretions",
+     "Antitussive (never expectorant)"
+    ],
+    [
+     "Thick, tenacious sputum",
+     "Mucolytic"
+    ],
+    [
+     "Productive, hard to cough out",
+     "Expectorant"
+    ],
+    [
+     "Allergic",
+     "Antihistamine"
+    ],
+    [
+     "Duration",
+     "Acute <3 wk; subacute 3–8 wk; chronic >8 wk (postnasal drip, GERD, asthma; TB in PH)"
+    ],
+    [
+     "Red flags",
+     "Cough >8 wk, hemoptysis, weight loss, night sweats, dyspnea/chest pain, smoker"
+    ]
+   ],
+   "note": "Always look for the cause before symptomatic therapy."
+  }
+ ]
+}

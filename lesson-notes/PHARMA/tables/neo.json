@@ -1,0 +1,738 @@
+{
+ "slug": "neo",
+ "title": "Antineoplastic Agents",
+ "by": "Dr. Mesina",
+ "blocks": [
+  {
+   "t": "h",
+   "x": "A. Core concepts"
+  },
+  {
+   "t": "flow",
+   "title": "Cell cycle & where drugs act",
+   "nodes": [
+    {
+     "x": "G1: cell growth (tamoxifen: mid-G1)",
+     "c": "gray"
+    },
+    {
+     "x": "S: DNA synthesis — antimetabolites, hydroxyurea, topo I/II inhibitors"
+    },
+    {
+     "x": "Late S–G2: etoposide, teniposide; bleomycin"
+    },
+    {
+     "x": "M: vinca alkaloids, taxanes",
+     "c": "red"
+    }
+   ],
+   "note": "★ Cell cycle non-specific agents (alkylators, platinum, antitumor antibiotics; enzymes & hormones) act in any phase, even resting cells."
+  },
+  {
+   "t": "tbl",
+   "title": "CCSA vs CCNSA",
+   "cols": [
+    "Group",
+    "Drugs",
+    "Phase"
+   ],
+   "rows": [
+    [
+     "Antimetabolites",
+     "Methotrexate; 5-FU, cytarabine (pyrimidine); 6-MP, fludarabine (purine)",
+     "S"
+    ],
+    [
+     "DNA synthesis enzyme inhibitor",
+     "Hydroxyurea",
+     "S"
+    ],
+    [
+     "Topoisomerase I / II inhibitors",
+     "Irinotecan, topotecan (-tecan) / etoposide, teniposide (-poside)",
+     "S / late S–G2"
+    ],
+    [
+     "Microtubule inhibitors",
+     "Vinca alkaloids, taxanes",
+     "M"
+    ],
+    [
+     "★ Alkylating agents",
+     "Cyclophosphamide, ifosfamide, melphalan, chlorambucil; dacarbazine, procarbazine; thiotepa",
+     "Non-specific"
+    ],
+    [
+     "Platinum compounds",
+     "Cisplatin, carboplatin, oxaliplatin",
+     "Non-specific"
+    ],
+    [
+     "Antitumor antibiotics",
+     "Anthracyclines, bleomycin, dactinomycin, mitomycin C",
+     "Non-specific"
+    ],
+    [
+     "★ Miscellaneous",
+     "Enzymes (L-asparaginase), estrogens, androgens, steroids",
+     "Supporting pathways"
+    ]
+   ],
+   "w": 2
+  },
+  {
+   "t": "tbl",
+   "title": "Principles of chemotherapy",
+   "cols": [
+    "Concept",
+    "Key idea"
+   ],
+   "rows": [
+    [
+     "Log cell kill",
+     "Kills a constant **fraction**, not number; greater kill in small tumors → treat early"
+    ],
+    [
+     "Gompertzian growth",
+     "Fast early growth, plateau later; detectable tumor ≈ 1 billion cells"
+    ],
+    [
+     "Goldie-Coldman",
+     "Start early; combine non-cross-resistant drugs; give often at full dose"
+    ],
+    [
+     "Combination rules",
+     "No overlapping toxicity; different (synergistic) MOA; optimal dose & schedule"
+    ],
+    [
+     "Phases",
+     "Induction (remission) → consolidation (intensify) → maintenance (low dose)"
+    ],
+    [
+     "Timing",
+     "Neoadjuvant = before surgery (shrink); adjuvant = after surgery; intrathecal for sanctuary sites (CNS, testis in ALL)"
+    ]
+   ],
+   "w": 2
+  },
+  {
+   "t": "h",
+   "x": "B. Drug summary"
+  },
+  {
+   "t": "tbl",
+   "title": "Antimetabolites (S phase)",
+   "cols": [
+    "Drug",
+    "MOA",
+    "Uses",
+    "DLT / adverse effects"
+   ],
+   "rows": [
+    [
+     "★ Methotrexate",
+     "★ Inhibits **DHFR** → no FH4 for purine/pyrimidine synthesis",
+     "ALL, lymphoma, breast, head & neck, osteosarcoma, bladder; RA, psoriasis",
+     "★ DLT: **myelosuppression** (7–10 d); mucositis (early sign), diarrhea; renal, hepatic, pulmonary toxicity"
+    ],
+    [
+     "5-Fluorouracil",
+     "→ 5-FdUMP inhibits **thymidylate synthase** (↓ dTMP)",
+     "Colon, rectal CA (FOLFOX, FOLFIRI)",
+     "DLT: myelosuppression (4–7 d); GI, diarrhea, stomatitis"
+    ],
+    [
+     "★ Capecitabine",
+     "Oral prodrug of 5-FU",
+     "Colon CA (similar efficacy)",
+     "Like 5-FU"
+    ],
+    [
+     "★ Cytarabine (Ara-C)",
+     "→ ara-CTP inhibits DNA polymerase / incorporated into DNA",
+     "★ **DOC for AML**; intrathecal for meningeal leukemia",
+     "DLT: myelosuppression; **cerebellar toxicity**, chemical conjunctivitis"
+    ],
+    [
+     "Gemcitabine",
+     "Like cytarabine",
+     "Less used",
+     "—"
+    ],
+    [
+     "6-Mercaptopurine",
+     "Via HGPRT → TIMP: false purines + ↓ de novo purine synthesis",
+     "ALL (2-yr maintenance), AML",
+     "DLT: myelosuppression; ↑ toxicity with **TPMT** mutation"
+    ],
+    [
+     "6-Thioguanine",
+     "Like 6-MP",
+     "ALL (no longer available)",
+     "Less GI toxicity"
+    ],
+    [
+     "Fludarabine",
+     "Adenosine analog → F-ara-ATP; false nucleotide, ↓ DNA polymerase",
+     "CLL (FCR regimen), lymphoma",
+     "★ DLT: myelosuppression; neurotoxicity"
+    ],
+    [
+     "Hydroxyurea",
+     "Inhibits **ribonucleotide reductase**",
+     "CML, AML blast crisis, ET, PV; radiosensitizer (head & neck)",
+     "Marrow suppression (the desired effect); not curative"
+    ]
+   ],
+   "w": 2
+  },
+  {
+   "t": "flow",
+   "title": "★ Leucovorin rescue",
+   "nodes": [
+    {
+     "x": "High-dose methotrexate"
+    },
+    {
+     "x": "DHFR blocked → no FH4 in cancer + normal cells",
+     "c": "red"
+    },
+    {
+     "x": "Wait 24–36 h: cancer cells die",
+     "c": "amber"
+    },
+    {
+     "x": "IV leucovorin (folinic acid) bypasses DHFR",
+     "c": "green"
+    },
+    {
+     "x": "Normal marrow & GI cells rescued",
+     "c": "dark"
+    }
+   ],
+   "note": "Given together, leucovorin would cancel MTX's effect. With 5-FU, leucovorin instead strengthens TS inhibition (FOLFOX, FOLFIRI)."
+  },
+  {
+   "t": "tbl",
+   "title": "Topoisomerase inhibitors",
+   "cols": [
+    "Drug",
+    "MOA",
+    "Uses",
+    "Adverse effects"
+   ],
+   "rows": [
+    [
+     "Irinotecan",
+     "Topo I: single-strand breaks left unrepaired",
+     "Advanced colorectal CA (**FOLFIRI**)",
+     "★ **Diarrhea** (\"Ere-notecan\")"
+    ],
+    [
+     "Topotecan",
+     "Topo I",
+     "Refractory ovarian CA, SCLC",
+     "★ **Myelosuppression** (DLT)"
+    ],
+    [
+     "Etoposide",
+     "Topo II: double-strand breaks not re-ligated (late S–G2); from mayapple",
+     "Testicular CA, SCLC, lymphoma, salvage leukemia",
+     "Myelosuppression; hypotension with fast IV; N/V; alopecia; **secondary AML** (11q23) in 1–3 yr"
+    ],
+    [
+     "Teniposide",
+     "Topo II",
+     "Refractory ALL, AML",
+     "Myelosuppression, hypersensitivity"
+    ]
+   ],
+   "w": 2
+  },
+  {
+   "t": "tbl",
+   "title": "Microtubule inhibitors (M phase)",
+   "cols": [
+    "Drug",
+    "MOA",
+    "Uses",
+    "DLT / adverse effects"
+   ],
+   "rows": [
+    [
+     "★ Vincristine",
+     "Binds tubulin → blocks assembly → metaphase arrest",
+     "ALL, lymphoma, Wilms tumor",
+     "★ DLT: **peripheral neuropathy**; autonomic → paralytic ileus (\"vincristine belly\"); max 2 mg/dose; vesicant"
+    ],
+    [
+     "Vinblastine",
+     "Same",
+     "Testicular, bladder CA, Hodgkin",
+     "DLT: **leukopenia** (\"blast\")"
+    ],
+    [
+     "Vinorelbine",
+     "Same; more lipophilic",
+     "NSCLC, breast CA",
+     "DLT: **neutropenia**; less neurotoxic"
+    ],
+    [
+     "Paclitaxel",
+     "**Stabilizes** microtubules (β-tubulin)",
+     "Ovarian, breast, NSCLC, head & neck, esophageal",
+     "DLT: neutropenia; **hypersensitivity** (Cremophor EL vehicle → premedicate); neuropathy, bradycardia"
+    ],
+    [
+     "Docetaxel",
+     "Same; water soluble (no Cremophor)",
+     "Anthracycline-resistant breast CA, NSCLC, ovarian",
+     "Neutropenia, neuropathy, **fluid retention**, stomatitis"
+    ]
+   ],
+   "w": 2
+  },
+  {
+   "t": "flow",
+   "title": "★ How alkylating agents work",
+   "nodes": [
+    {
+     "x": "Bifunctional alkylator (e.g. mechlorethamine)"
+    },
+    {
+     "x": "Cyclizes → ethyleneimonium → carbonium ion",
+     "c": "amber"
+    },
+    {
+     "x": "Alkylates **N7 of guanine**"
+    },
+    {
+     "x": "Miscoding, depurination, cross-links"
+    },
+    {
+     "x": "Strand breaks → apoptosis",
+     "c": "dark"
+    }
+   ],
+   "note": "★ Cytotoxic, mutagenic, carcinogenic: secondary AML 4–5 yr after treatment (like topo II inhibitors)."
+  },
+  {
+   "t": "flow",
+   "title": "Cyclophosphamide activation",
+   "nodes": [
+    {
+     "x": "Cyclophosphamide (prodrug)"
+    },
+    {
+     "x": "Liver activation"
+    },
+    {
+     "alt": [
+      {
+       "x": "Phosphoramide mustard → antitumor",
+       "c": "green"
+      },
+      {
+       "x": "Acrolein → hemorrhagic cystitis",
+       "c": "red"
+      }
+     ]
+    },
+    {
+     "x": "Prevent: hydration + **mesna**",
+     "c": "green"
+    }
+   ]
+  },
+  {
+   "t": "tbl",
+   "title": "Alkylating agents",
+   "cols": [
+    "Drug",
+    "Uses",
+    "DLT / adverse effects",
+    "Notes"
+   ],
+   "rows": [
+    [
+     "Cyclophosphamide",
+     "Wide range of cancers; autoimmune disease",
+     "• DLT: myelosuppression (leukopenia, platelet-sparing; nadir 10–14 d)\n• Hemorrhagic cystitis, delayed N/V\n• ★ Pulmonary fibrosis, cardiac toxicity, SIADH\n• Infertility, secondary cancer",
+     "Most used alkylator; mesna antidote"
+    ],
+    [
+     "★ Ifosfamide",
+     "Lymphoma, ovarian, testicular CA, sarcoma",
+     "• DLT: **bladder toxicity** (acrolein)\n• CNS toxicity (chloroacetaldehyde)\n• ★ Proximal tubule injury (Fanconi-like)",
+     "Mesna + hydration"
+    ],
+    [
+     "Melphalan, chlorambucil, thiotepa",
+     "—",
+     "Myelosuppression",
+     "Classical / alkyl-alkane alkylators"
+    ],
+    [
+     "Dacarbazine",
+     "Hodgkin (ABVD), melanoma, sarcoma",
+     "**Severe N/V (90%)**; flu-like; myelosuppression uncommon",
+     "Methylating agent (N7 guanine)"
+    ],
+    [
+     "Procarbazine",
+     "Hodgkin, NHL, brain CA",
+     "Myelosuppression; neurotoxicity",
+     "Weak **MAO inhibitor** → tyramine, alcohol, TCA interactions; enters CSF"
+    ]
+   ],
+   "w": 2
+  },
+  {
+   "t": "tbl",
+   "title": "★ Platinum compounds",
+   "cols": [
+    "Drug",
+    "Uses",
+    "DLT",
+    "Other"
+   ],
+   "rows": [
+    [
+     "Cisplatin",
+     "Ovarian, testicular, lung, bladder, head & neck CA",
+     "**Nephrotoxicity**",
+     "Hypomagnesemia, severe N/V, ototoxicity, neuropathy; amifostine protects"
+    ],
+    [
+     "Carboplatin",
+     "Similar",
+     "**Myelosuppression**",
+     "Less renal & GI toxicity; no vigorous hydration"
+    ],
+    [
+     "★ Oxaliplatin",
+     "Metastatic colorectal CA (FOLFOX)",
+     "**Peripheral neuropathy**",
+     "Less renal & GI toxicity"
+    ]
+   ],
+   "w": 2,
+   "star": true,
+   "note": "★ MOA: binds N7 of guanine → intra- and interstrand cross-links. Renally cleared → adjust dose."
+  },
+  {
+   "t": "tbl",
+   "title": "Antitumor antibiotics",
+   "cols": [
+    "Drug",
+    "MOA",
+    "Uses",
+    "DLT / adverse effects"
+   ],
+   "rows": [
+    [
+     "Anthracyclines (doxorubicin, daunorubicin, idarubicin, epirubicin; mitoxantrone)",
+     "★ DNA **intercalation**; topo II inhibition; free radicals",
+     "Acute leukemias; breast, gastric, thyroid, lung CA",
+     "★ DLT: **cardiotoxicity** (dilated cardiomyopathy); myelosuppression; vesicant; red urine"
+    ],
+    [
+     "Bleomycin",
+     "DNA-bleomycin-Fe²⁺ complex → free radicals → strand breaks",
+     "Hodgkin, germ cell, head & neck, squamous cell CA; malignant effusions",
+     "DLT: **pulmonary fibrosis** (\"BLeo = BLOW\"); skin changes, fever"
+    ],
+    [
+     "Dactinomycin",
+     "Intercalation → ↓ RNA synthesis",
+     "Wilms tumor, choriocarcinoma, rhabdomyosarcoma",
+     "DLT: myelosuppression; radiation recall; vesicant"
+    ],
+    [
+     "Mitomycin C",
+     "DNA cross-linking (quinone antibiotic)",
+     "GI adenocarcinomas, anal CA; intravesical for bladder CA",
+     "DLT: **delayed** myelosuppression (3–5 wk)"
+    ]
+   ],
+   "w": 2
+  },
+  {
+   "t": "tbl",
+   "title": "★ Anthracycline toxicities",
+   "cols": [
+    "Toxicity",
+    "Details"
+   ],
+   "rows": [
+    [
+     "Cardiotoxicity",
+     "• Acute (24–48 h): arrhythmia, conduction block, pericarditis\n• Chronic, dose-dependent: dilated cardiomyopathy (irreversible)\n• Cumulative limit 450–550 mg/m² (daunorubicin)\n• **Dexrazoxane** (iron chelator) when dose >300 mg/m²"
+    ],
+    [
+     "Myelosuppression",
+     "10 days after; reversible; G-CSF support"
+    ],
+    [
+     "Vesicant",
+     "Extravasation → necrosis; give via central line"
+    ],
+    [
+     "Adriamycin flare",
+     "Benign red streak along vein (not extravasation)"
+    ],
+    [
+     "Recall reaction",
+     "Erythema in previously irradiated skin"
+    ],
+    [
+     "Red-orange urine",
+     "Harmless; clears in 24–48 h"
+    ]
+   ],
+   "w": 2,
+   "star": true
+  },
+  {
+   "t": "tbl",
+   "title": "Enzymes & hormonal agents",
+   "cols": [
+    "Drug",
+    "MOA",
+    "Uses",
+    "Adverse effects"
+   ],
+   "rows": [
+    [
+     "L-Asparaginase (pegylated = longer t½)",
+     "Depletes asparagine (cancer cells lack asparagine synthetase)",
+     "ALL induction",
+     "**Hypersensitivity** (test dose), pancreatitis, hyperglycemia; no myelosuppression"
+    ],
+    [
+     "Diethylstilbestrol",
+     "↓ LH → ↓ testicular androgen",
+     "Prostate CA",
+     "Thromboembolism, feminization"
+    ],
+    [
+     "Tamoxifen",
+     "ER antagonist (weak agonist); mid-G1",
+     "ER/PR+ breast CA; prevention in high risk",
+     "Hot flashes, VTE, **endometrial CA**"
+    ],
+    [
+     "Testosterone",
+     "Androgen",
+     "Metastatic HR+ breast CA, marrow failure",
+     "Virilization; contraindicated in prostate CA"
+    ],
+    [
+     "Flutamide, bicalutamide",
+     "Androgen receptor antagonists",
+     "Prostate CA",
+     "Bicalutamide 4× affinity"
+    ],
+    [
+     "Leuprolide, goserelin",
+     "GnRH agonist → downregulation → ↓ sex steroids",
+     "Prostate CA (monthly depot)",
+     "—"
+    ],
+    [
+     "Aminoglutethimide",
+     "Non-selective aromatase inhibitor",
+     "Breast CA (old)",
+     "Blocks adrenal steroids → give steroid"
+    ],
+    [
+     "Exemestane",
+     "Steroidal, irreversible aromatase inhibitor",
+     "Breast CA",
+     "Hot flashes, nausea, acne"
+    ],
+    [
+     "Anastrozole, letrozole",
+     "Non-steroidal, reversible aromatase inhibitors",
+     "1st line ER+ metastatic breast CA (postmenopausal)",
+     "No hydrocortisone needed; no endometrial CA"
+    ],
+    [
+     "Prednisone, dexamethasone",
+     "Lympholytic (apoptosis); not myelosuppressive",
+     "ALL, lymphoma, myeloma; brain mets, cord compression",
+     "Hyperglycemia, fluid retention, osteoporosis"
+    ]
+   ],
+   "w": 2
+  },
+  {
+   "t": "tbl",
+   "title": "Targeted therapy",
+   "cols": [
+    "Drug",
+    "Target",
+    "Cancer / notes"
+   ],
+   "rows": [
+    [
+     "Imatinib",
+     "BCR-ABL",
+     "CML (normalizes CBC in 3 mo), GIST"
+    ],
+    [
+     "★ Dasatinib",
+     "BCR-ABL",
+     "CML, ALL"
+    ],
+    [
+     "Nilotinib",
+     "BCR-ABL",
+     "CML"
+    ],
+    [
+     "Gefitinib, erlotinib",
+     "EGFR",
+     "Lung (erlotinib also pancreas)"
+    ],
+    [
+     "★ Afatinib",
+     "Irreversible EGFR/HER2",
+     "Diarrhea, acneiform rash, stomatitis, keratitis"
+    ],
+    [
+     "Lapatinib",
+     "EGFR/HER2",
+     "Breast"
+    ],
+    [
+     "Sorafenib / sunitinib",
+     "VEGF / multiple",
+     "Kidney, liver / kidney"
+    ],
+    [
+     "Bortezomib",
+     "Proteasome → Bax accumulates → apoptosis",
+     "Multiple myeloma; peripheral neuropathy, thrombocytopenia"
+    ],
+    [
+     "★ Rituximab",
+     "CD20",
+     "B-cell NHL; CLL (FCR)"
+    ],
+    [
+     "Brentuximab",
+     "CD30",
+     "Hodgkin lymphoma"
+    ],
+    [
+     "Trastuzumab",
+     "HER2/neu",
+     "Breast CA"
+    ]
+   ],
+   "w": 2,
+   "note": "Targeted drugs: mostly oral, more selective, cytostatic + cytotoxic, few off-target effects."
+  },
+  {
+   "t": "h",
+   "x": "C. Pearls"
+  },
+  {
+   "t": "tbl",
+   "title": "Dose-limiting toxicities",
+   "cols": [
+    "Drug",
+    "DLT / signature toxicity"
+   ],
+   "rows": [
+    [
+     "MTX, 5-FU, cytarabine, 6-MP, fludarabine",
+     "Myelosuppression"
+    ],
+    [
+     "Vincristine",
+     "★ Peripheral neuropathy"
+    ],
+    [
+     "Vinblastine / vinorelbine",
+     "Leukopenia / neutropenia"
+    ],
+    [
+     "Irinotecan / topotecan",
+     "★ Diarrhea / myelosuppression"
+    ],
+    [
+     "Cisplatin / carboplatin / oxaliplatin",
+     "Nephrotoxicity / myelosuppression / neuropathy"
+    ],
+    [
+     "Cyclophosphamide / ifosfamide",
+     "Myelosuppression / bladder toxicity"
+    ],
+    [
+     "Anthracyclines",
+     "Cardiotoxicity"
+    ],
+    [
+     "Bleomycin",
+     "Pulmonary fibrosis"
+    ],
+    [
+     "Dacarbazine",
+     "Severe N/V"
+    ],
+    [
+     "L-Asparaginase",
+     "Hypersensitivity"
+    ]
+   ]
+  },
+  {
+   "t": "tbl",
+   "title": "Antidotes & regimens",
+   "cols": [
+    "Item",
+    "Answer"
+   ],
+   "rows": [
+    [
+     "Leucovorin",
+     "MTX rescue (24–36 h later)"
+    ],
+    [
+     "Mesna",
+     "Acrolein (cyclophosphamide, ifosfamide)"
+    ],
+    [
+     "Amifostine",
+     "Cisplatin (free-radical scavenger)"
+    ],
+    [
+     "Dexrazoxane",
+     "Anthracycline cardiotoxicity"
+    ],
+    [
+     "FOLFOX",
+     "Folinic acid + 5-FU + oxaliplatin (colorectal)"
+    ],
+    [
+     "FOLFIRI",
+     "Folinic acid + 5-FU + irinotecan (colorectal)"
+    ],
+    [
+     "ABVD",
+     "Hodgkin (includes dacarbazine)"
+    ],
+    [
+     "FCR",
+     "Fludarabine + cyclophosphamide + rituximab (CLL)"
+    ],
+    [
+     "Leukemogenic drugs",
+     "Alkylators (4–5 yr), topo II inhibitors (1–3 yr)"
+    ]
+   ]
+  }
+ ]
+}

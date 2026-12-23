@@ -1,0 +1,883 @@
+{
+ "slug": "psy",
+ "title": "Psychopharmacology Drugs",
+ "by": "Dr. Baroque",
+ "blocks": [
+  {
+   "t": "h",
+   "x": "A. Core concepts"
+  },
+  {
+   "t": "flow",
+   "title": "Serotonin synapse & drug targets",
+   "nodes": [
+    {
+     "x": "Tryptophan → **5-HT**",
+     "c": "gray"
+    },
+    {
+     "x": "Stored in vesicles by **VMAT2**"
+    },
+    {
+     "x": "Released → binds postsynaptic receptors"
+    },
+    {
+     "alt": [
+      {
+       "x": "Reuptake by **SERT** (blocked by SSRIs, SNRIs, TCAs)",
+       "c": "green"
+      },
+      {
+       "x": "Broken down by **MAO-A** → 5-HIAA (blocked by MAOIs)",
+       "c": "red"
+      }
+     ]
+    }
+   ],
+   "note": "Psychotropic targets: reuptake transporters 30%, G-protein receptors 30%, ligand-gated channels 20%, voltage-gated channels 10%, enzymes 10%."
+  },
+  {
+   "t": "tbl",
+   "title": "Mood disorders",
+   "cols": [
+    "Disorder",
+    "Picture"
+   ],
+   "rows": [
+    [
+     "Unipolar (MDD)",
+     "≥5 symptoms for ≥2 weeks incl. depressed mood or anhedonia"
+    ],
+    [
+     "Dysthymia",
+     "Normal ↔ mild depression over 2 years (persistent depressive disorder)"
+    ],
+    [
+     "Bipolar I",
+     "Mania (≥1 week) ± major depression; antidepressants may switch to mania"
+    ],
+    [
+     "Bipolar II",
+     "Hypomania (≥4 days) + major depression, no mania"
+    ],
+    [
+     "Cyclothymia",
+     "Mild hypomanic + mild depressive swings"
+    ]
+   ],
+   "note": "Mood = what the patient says (subjective); affect = what the patient shows (objective)."
+  },
+  {
+   "t": "tbl",
+   "title": "★ Depressive subtype → neurotransmitter → drug",
+   "cols": [
+    "Subtype",
+    "Incidence",
+    "Deficient NT",
+    "Drug class"
+   ],
+   "rows": [
+    [
+     "Non-melancholic (mood problem)",
+     "90%",
+     "Serotonin only",
+     "**SSRI** (escitalopram, fluoxetine, sertraline)"
+    ],
+    [
+     "Non-psychotic melancholia (psychomotor change)",
+     "2–10%",
+     "5-HT + NE",
+     "**SNRI / dual** (venlafaxine, duloxetine, mirtazapine)"
+    ],
+    [
+     "Psychotic melancholia (hallucinations, delusions)",
+     "1–5%",
+     "DA, 5-HT, NE",
+     "**TCA** (imipramine, clomipramine)"
+    ]
+   ],
+   "star": true,
+   "w": 2,
+   "note": "Monoamine hypothesis: reserpine (depletes monoamines) causes depression; drugs that ↑ synaptic 5-HT/NE relieve it."
+  },
+  {
+   "t": "tbl",
+   "title": "Neurochemistry of anxiety & psychosis",
+   "cols": [
+    "Condition",
+    "Neurotransmitter change",
+    "Treatment logic"
+   ],
+   "rows": [
+    [
+     "Anxiety",
+     "★ ↑ NE (locus coeruleus), ↓ GABA, ↓ 5-HT (raphe)",
+     "↓ NE, ↑ GABA (BZD), ↑ 5-HT (SSRI)"
+    ],
+    [
+     "Psychosis",
+     "↑ DA in mesolimbic (positive sx); ↓ DA in mesocortical (negative/cognitive sx); 5-HT excess; glutamate (PCP)",
+     "Block D2 ± 5-HT2A"
+    ]
+   ],
+   "w": 2,
+   "note": "Amphetamine (↑ DA release) and cocaine (↓ reuptake) can trigger psychosis."
+  },
+  {
+   "t": "tbl",
+   "title": "Dopamine pathways in schizophrenia",
+   "cols": [
+    "Pathway",
+    "In disease",
+    "Typical (D2 block)",
+    "Atypical (5-HT2A + D2)"
+   ],
+   "rows": [
+    [
+     "Mesolimbic",
+     "↑ DA → **positive** sx",
+     "↓ positive sx",
+     "↓ positive sx"
+    ],
+    [
+     "Mesocortical",
+     "↓ DA → **negative + cognitive** sx",
+     "Worsens negative sx",
+     "5-HT2A block ↑ DA → improves negative sx"
+    ],
+    [
+     "Nigrostriatal",
+     "Normal",
+     "★ **EPS**, parkinsonism, tardive dyskinesia",
+     "Less EPS"
+    ],
+    [
+     "Tuberoinfundibular",
+     "Normal",
+     "↑ prolactin: galactorrhea, gynecomastia, amenorrhea",
+     "Less (except risperidone)"
+    ]
+   ],
+   "star": true,
+   "w": 2,
+   "note": "Typicals need ~80% striatal D2 occupancy (EPS just above); atypicals work at ~60% (wider margin)."
+  },
+  {
+   "t": "h",
+   "x": "B. Drug summary"
+  },
+  {
+   "t": "tbl",
+   "title": "Antidepressants",
+   "cols": [
+    "Class",
+    "Drugs",
+    "MOA",
+    "Key points"
+   ],
+   "rows": [
+    [
+     "★ TCAs",
+     "Amitriptyline, imipramine, clomipramine, maprotiline, dothiepin",
+     "Block 5-HT + NE reuptake (poorly selective)",
+     "MDD, neuropathic pain, enuresis/panic (imipramine), **OCD (clomipramine)**; anticholinergic, sedation, orthostasis, **QT/torsades** in overdose"
+    ],
+    [
+     "SSRIs",
+     "Fluoxetine, sertraline, paroxetine, citalopram, escitalopram, fluvoxamine",
+     "Block SERT (escitalopram: primary + allosteric site)",
+     "1st line MDD + anxiety; HANDS side effects; fluoxetine → norfluoxetine (4–16 days)"
+    ],
+    [
+     "NARI",
+     "Reboxetine",
+     "NE reuptake only",
+     "Rarely used"
+    ],
+    [
+     "SNRIs",
+     "Venlafaxine, duloxetine (desvenlafaxine)",
+     "5-HT + NE reuptake",
+     "Higher remission; neuropathic pain; venlafaxine more NE-weighted, ↑ BP/HR at high dose"
+    ],
+    [
+     "NDRI",
+     "Bupropion",
+     "NE + DA reuptake",
+     "—"
+    ],
+    [
+     "MAOIs",
+     "Phenelzine, isocarboxazid (hydrazines), tranylcypromine",
+     "Irreversible non-selective MAO-A/B",
+     "Refractory/elderly depression; ★ **tyramine → hypertensive crisis**; serotonin syndrome"
+    ],
+    [
+     "RIMA",
+     "Moclobemide",
+     "Reversible MAO-A",
+     "Safer (elderly)"
+    ],
+    [
+     "★ NaSSA",
+     "Mirtazapine, mianserin",
+     "**Blocks α2 auto- + heteroreceptors** → ↑ NE + 5-HT; blocks 5-HT2, 5-HT3",
+     "Sedation, ↑ appetite/weight, dry mouth; neutropenia (rare)"
+    ],
+    [
+     "SARI",
+     "Trazodone, nefazodone",
+     "5-HT2A/2C antagonist + weak reuptake inhibitor",
+     "Sedating (insomnia)"
+    ],
+    [
+     "Multimodal",
+     "Vortioxetine",
+     "SERT block + 5-HT1A agonist, 5-HT1B partial agonist; 5-HT1D/3/7 antagonist",
+     "Improves cognition; expensive"
+    ]
+   ],
+   "star": true,
+   "w": 2
+  },
+  {
+   "t": "tbl",
+   "title": "★ TCA side effects by receptor",
+   "cols": [
+    "Blocked",
+    "Effect"
+   ],
+   "rows": [
+    [
+     "H1",
+     "Sedation, weight gain"
+    ],
+    [
+     "M1 (anticholinergic)",
+     "Dry mouth, urinary retention, constipation, blurred vision, confusion"
+    ],
+    [
+     "★ α1",
+     "**Dizziness, orthostatic hypotension**"
+    ],
+    [
+     "★ Fast Na⁺ channels (heart)",
+     "QTc prolongation → **torsades de pointes** (ECG, electrolytes; avoid class I/III antiarrhythmics; defibrillate)"
+    ],
+    [
+     "Others",
+     "Seizures (↑ NE), SIADH, serotonin syndrome"
+    ]
+   ],
+   "star": true,
+   "note": "TCA PK: lipophilic, extensive 1st pass, 90–95% protein-bound, t½ 10–80 h (longer in elderly)."
+  },
+  {
+   "t": "tbl",
+   "title": "SSRI side effects: HANDS",
+   "cols": [
+    "Letter",
+    "Effect (pathway)"
+   ],
+   "rows": [
+    [
+     "H",
+     "Headache"
+    ],
+    [
+     "A",
+     "Anxiety (limbic), agitation (basal ganglia)"
+    ],
+    [
+     "★ N",
+     "**Nausea** (chemoreceptor trigger zone)"
+    ],
+    [
+     "D",
+     "Diarrhea (gut 5-HT3, 5-HT4)"
+    ],
+    [
+     "S",
+     "Sexual dysfunction (spinal); sleep disruption or somnolence"
+    ]
+   ],
+   "star": true,
+   "note": "SSRI PK: food-independent, peak 1–8 h, CYP2D6/2C19; t½ 20–30 h; ↑ levels of TCAs, β-blockers, BZDs."
+  },
+  {
+   "t": "tbl",
+   "title": "★ Serotonin syndrome",
+   "cols": [
+    "Severity",
+    "Features",
+    "Management"
+   ],
+   "rows": [
+    [
+     "Mild",
+     "Anxiety, restlessness, tremor, sweating, tachycardia",
+     "Observe ≥6 h; **BZD**"
+    ],
+    [
+     "Moderate",
+     "Temp 38–39 °C, clonus, hyperreflexia, agitation",
+     "Admit, cardiac monitoring, cooling, IV fluids, IV BZD, **cyproheptadine**"
+    ],
+    [
+     "Severe",
+     "Temp >40 °C, rigidity, seizures, coma",
+     "ICU, aggressive cooling, sedation, intubation + paralysis, esmolol/nitroprusside; consider dantrolene"
+    ]
+   ],
+   "star": true,
+   "w": 2,
+   "note": "Triad MAN: Mental status changes, Autonomic instability, Neuromuscular abnormalities. Risk ↑ with SSRI + TCA/MAOI/tramadol/meperidine."
+  },
+  {
+   "t": "tbl",
+   "title": "MAOI vs RIMA",
+   "cols": [
+    "",
+    "MAOI",
+    "RIMA"
+   ],
+   "rows": [
+    [
+     "Drugs",
+     "Phenelzine, isocarboxazid, tranylcypromine",
+     "Moclobemide (clorgyline)"
+    ],
+    [
+     "Inhibition",
+     "Irreversible, non-selective, non-competitive",
+     "Reversible, MAO-A selective, competitive"
+    ],
+    [
+     "★ Adverse effects",
+     "Persist after stopping; postural hypotension, atropine-like effects, weight gain, insomnia",
+     "Transient"
+    ],
+    [
+     "★ Tyramine",
+     "Aged cheese, wine, cured meat → NE release → **hypertensive crisis**",
+     "Lower risk"
+    ]
+   ],
+   "star": true,
+   "w": 2
+  },
+  {
+   "t": "tbl",
+   "title": "Benzodiazepines",
+   "cols": [
+    "Group",
+    "Drugs",
+    "Key points"
+   ],
+   "rows": [
+    [
+     "MOA",
+     "All BZDs",
+     "PAM at α/γ2 interface of GABA-A → ↑ **frequency** of Cl⁻ opening; α1 = sleep, α2/α3 = anxiety; non-selective"
+    ],
+    [
+     "2-Keto (long, t½ 40–250 h)",
+     "Diazepam, clonazepam, chlordiazepoxide, clorazepate, flurazepam",
+     "Hepatic **oxidation** (slow); ★ diazepam → desmethyldiazepam (long t½)"
+    ],
+    [
+     "★ 3-Hydroxy (intermediate, 12–40 h)",
+     "**Lorazepam, oxazepam, temazepam**",
+     "Direct **glucuronide conjugation** (faster), no active metabolites → **safe in liver failure** (“Out The Liver”)"
+    ],
+    [
+     "Triazolo (short, 1–12 h)",
+     "Alprazolam (shortest), triazolam, estazolam",
+     "Oxidized; few active metabolites"
+    ],
+    [
+     "Mnemonics",
+     "Short: **ATOM**; intermediate: **TLC**; long: **CDeF**",
+     "Alprazolam, Triazolam, Oxazepam, Midazolam / Temazepam, Lorazepam, Clonazepam / Clorazepate, chlorDiazepoxide, Diazepam, Flurazepam"
+    ],
+    [
+     "Uses / problems",
+     "Anxiety (rapid relief), insomnia, seizures, sedation, alcohol withdrawal, muscle spasm",
+     "Rebound + withdrawal, dependence (>3 months), falls in elderly; potentiate alcohol"
+    ]
+   ],
+   "star": true,
+   "w": 2
+  },
+  {
+   "t": "tbl",
+   "title": "★ BZD onset & duration",
+   "cols": [
+    "Drug",
+    "Onset",
+    "Duration"
+   ],
+   "rows": [
+    [
+     "Diazepam",
+     "Rapid",
+     "Long"
+    ],
+    [
+     "Midazolam",
+     "Rapid",
+     "Very short"
+    ],
+    [
+     "Lorazepam",
+     "Intermediate",
+     "Intermediate"
+    ],
+    [
+     "Clonazepam",
+     "Intermediate",
+     "Intermediate–short"
+    ],
+    [
+     "Alprazolam",
+     "Intermediate",
+     "Short"
+    ]
+   ],
+   "star": true
+  },
+  {
+   "t": "tbl",
+   "title": "Other anxiolytics & hypnotics",
+   "cols": [
+    "Drug",
+    "MOA",
+    "Key points"
+   ],
+   "rows": [
+    [
+     "Buspirone",
+     "5-HT1A partial agonist (some D2)",
+     "Anxiolytic only (**no hypnotic** effect); 2–4 (up to 8) wk onset; initial worsening; no withdrawal"
+    ],
+    [
+     "Zolpidem (eszopiclone, zaleplon)",
+     "BZD site, **α1-selective**",
+     "Hypnotic > anxiolytic"
+    ],
+    [
+     "Ramelteon (tasimelteon)",
+     "Melatonin MT1/MT2 agonist",
+     "Insomnia, circadian rhythm"
+    ],
+    [
+     "Suvorexant, lemborexant",
+     "Orexin OX1R/OX2R antagonists",
+     "Insomnia; less dependence; needs 7 h sleep (else dizziness)"
+    ],
+    [
+     "Barbiturates",
+     "GABA-A (↑ duration)",
+     "Phenobarbital (anticonvulsant), pentobarbital, secobarbital"
+    ],
+    [
+     "Propranolol / hydroxyzine",
+     "β-blocker / H1 antihistamine",
+     "Performance anxiety, tremor / calming"
+    ]
+   ],
+   "w": 2
+  },
+  {
+   "t": "tbl",
+   "title": "★ Anxiety: drug choices",
+   "cols": [
+    "Disorder",
+    "Use",
+    "Avoid"
+   ],
+   "rows": [
+    [
+     "Panic disorder",
+     "SSRI (long-term) + BZD (short-term)",
+     "Buspirone, propranolol, carbamazepine"
+    ],
+    [
+     "GAD",
+     "SSRI (paroxetine grade I), SNRI venlafaxine, buspirone ± BZD",
+     "Propranolol"
+    ],
+    [
+     "OCD",
+     "SSRI (fluvoxamine); clomipramine",
+     "Buspirone, clonazepam, lithium, bupropion"
+    ],
+    [
+     "★ PTSD",
+     "SSRI **except escitalopram, citalopram** (grade IV)",
+     "Alprazolam, olanzapine, clonazepam"
+    ],
+    [
+     "Social anxiety / phobias",
+     "SSRI (BZD short-term)",
+     "Propranolol, atenolol, buspirone"
+    ]
+   ],
+   "star": true,
+   "w": 2,
+   "note": "★ SSRIs are first line (evidence + tolerability; no abuse). Fluvoxamine and sertraline are safest (children)."
+  },
+  {
+   "t": "tbl",
+   "title": "Special populations",
+   "cols": [
+    "Group",
+    "Prefer",
+    "Avoid"
+   ],
+   "rows": [
+    [
+     "Lactation",
+     "Escitalopram, fluvoxamine, paroxetine, sertraline (low infant dose)",
+     "Fluoxetine, doxepin, BZDs (infant lethargy)"
+    ],
+    [
+     "Pregnancy",
+     "Low-dose BZD if needed; venlafaxine, mirtazapine, some TCAs",
+     "MAOIs, **paroxetine** (cardiac septal defects), high-dose BZD, anticonvulsants"
+    ],
+    [
+     "Children",
+     "Psychotherapy first (play therapy); fluvoxamine, sertraline",
+     "Most drugs"
+    ],
+    [
+     "Elderly",
+     "SSRI at low dose",
+     "Fluoxetine, TCAs (torsades), MAOIs, BZDs (falls)"
+    ]
+   ],
+   "w": 2
+  },
+  {
+   "t": "tbl",
+   "title": "Lithium",
+   "cols": [
+    "Item",
+    "Key point"
+   ],
+   "rows": [
+    [
+     "MOA",
+     "Inhibits IMPase (inositol recycling), modulates PKC, ↓ intracellular Na⁺; inhibits **GSK-3β** (pro-apoptotic); ↑ BDNF, Bcl-2 (neuroprotection)"
+    ],
+    [
+     "PK",
+     "Complete absorption, **no protein binding, no metabolism**, renal only; t½ 18–36 h; level ∝ Na⁺ + hydration"
+    ],
+    [
+     "Adverse effects",
+     "GI upset, tremor, weight gain, **polyuria/polydipsia** (nephrogenic DI), **hypothyroidism**/goiter, T-wave flattening, acne/psoriasis; **Ebstein anomaly** (pregnancy)"
+    ],
+    [
+     "Toxicity",
+     "Early: GI, tremor, slurred speech, confusion; late: ataxia, hyperreflexia, seizures, oliguria. ★ Amdisen 1 (mild): N/V, tremor, hyperreflexia, ataxia"
+    ],
+    [
+     "↑ Li levels",
+     "Thiazides, spironolactone, triamterene, ACEi (enalapril), **NSAIDs**, metronidazole; low Na⁺, dehydration"
+    ],
+    [
+     "↓ Li levels",
+     "Acetazolamide, theophylline, aminophylline"
+    ]
+   ],
+   "star": true,
+   "w": 2,
+   "note": "Narrow therapeutic index; toxicity = psychiatric emergency. Limited in mixed states, rapid cycling, substance use."
+  },
+  {
+   "t": "tbl",
+   "title": "Other mood stabilizers",
+   "cols": [
+    "Drug",
+    "Role",
+    "Caution"
+   ],
+   "rows": [
+    [
+     "Carbamazepine, valproate, lamotrigine",
+     "Prophylaxis/maintenance; lamotrigine for bipolar depression; not acute antimanic",
+     "Valproate teratogenic; carbamazepine SJS"
+    ],
+    [
+     "Atypical antipsychotics",
+     "All antipsychotics treat mania; asenapine, olanzapine, quetiapine for bipolar depression; now 1st line",
+     "Typicals ineffective for bipolar depression"
+    ],
+    [
+     "Antidepressants",
+     "Often more harm than benefit in bipolar",
+     "Switch to mania, rapid cycling, mixed states"
+    ]
+   ],
+   "w": 2
+  },
+  {
+   "t": "tbl",
+   "title": "Typical antipsychotics (D2 antagonists)",
+   "cols": [
+    "Drug",
+    "Class / potency",
+    "Key points"
+   ],
+   "rows": [
+    [
+     "★ Haloperidol",
+     "Butyrophenone; **high potency**",
+     "Most EPS, least sedation; acute agitation; depot monthly IM"
+    ],
+    [
+     "Fluphenazine",
+     "Phenothiazine (piperazine); high",
+     "Long-acting IM monthly"
+    ],
+    [
+     "Perphenazine, loxapine, trifluoperazine, thiothixene",
+     "Mid potency",
+     "—"
+    ],
+    [
+     "★ Chlorpromazine",
+     "Phenothiazine (aliphatic); **low potency**",
+     "Most sedating (H1), anticholinergic, **α1 → orthostatic hypotension**; intractable hiccups; least EPS"
+    ],
+    [
+     "Thioridazine",
+     "Phenothiazine (piperidine); low",
+     "Strong anticholinergic + α1"
+    ]
+   ],
+   "star": true,
+   "w": 2,
+   "note": "Potency (high → low): haloperidol → fluphenazine → pimozide → thiothixene → trifluoperazine → perphenazine → loxapine → thioridazine → chlorpromazine. PK: erratic oral absorption, 92–99% protein-bound, Vd >7 L/kg."
+  },
+  {
+   "t": "tbl",
+   "title": "★ Receptor blockade → side effects",
+   "cols": [
+    "Receptor",
+    "Side effects"
+   ],
+   "rows": [
+    [
+     "D2 (nigrostriatal)",
+     "EPS: dystonia, akathisia, parkinsonism, tardive dyskinesia"
+    ],
+    [
+     "D2 (tuberoinfundibular)",
+     "↑ prolactin: galactorrhea, gynecomastia, amenorrhea, sexual dysfunction"
+    ],
+    [
+     "D2 (mesocortical)",
+     "Negative + cognitive symptoms worse"
+    ],
+    [
+     "M1",
+     "Dry mouth, constipation, blurred vision, confusion"
+    ],
+    [
+     "H1",
+     "Sedation, weight gain"
+    ],
+    [
+     "α1",
+     "Dizziness, orthostatic hypotension"
+    ]
+   ],
+   "star": true,
+   "note": "★ High-potency typicals → more parkinsonism; low-potency → more non-dopaminergic (M1, H1, α1) effects."
+  },
+  {
+   "t": "tbl",
+   "title": "Atypical antipsychotics (5-HT2A + D2)",
+   "cols": [
+    "Drug",
+    "Class",
+    "Key points"
+   ],
+   "rows": [
+    [
+     "★ Clozapine",
+     "Dibenzodiazepine; first atypical",
+     "**Resistant schizophrenia**; **agranulocytosis**, strongest α1 block, sedation, weight gain; negligible EPS"
+    ],
+    [
+     "★ Olanzapine",
+     "Thienobenzodiazepine (from clozapine)",
+     "Strong H1 → sedation, **weight gain, metabolic**"
+    ],
+    [
+     "★ Quetiapine",
+     "Dibenzothiazepine; **readily dissociates** (fast-off)",
+     "Weak D2 binding → little EPS; sedating; bipolar depression"
+    ],
+    [
+     "Risperidone, paliperidone",
+     "Benzisoxazole (from haloperidol)",
+     "More D2 → **EPS + hyperprolactinemia**"
+    ],
+    [
+     "Ziprasidone",
+     "Dihydroindolone (from haloperidol)",
+     "Low metabolic risk"
+    ],
+    [
+     "Sertindole, sulpiride/amisulpride",
+     "Arylpiperidylindole / benzamide",
+     "—"
+    ],
+    [
+     "★ Aripiprazole (brexpiprazole)",
+     "Dihydrocarbostyril; **D2 partial agonist**",
+     "Stabilizes DA (never zero) → ↓ positive + negative sx; very low EPS/prolactin/metabolic; most favorable profile"
+    ]
+   ],
+   "star": true,
+   "w": 2,
+   "note": "★ Atypicality = high 5-HT2A : D2 blockade ratio → ↑ DA in nigrostriatal (less EPS) and prefrontal cortex (better negative/cognitive sx)."
+  },
+  {
+   "t": "tbl",
+   "title": "Metabolic risk of atypicals",
+   "cols": [
+    "Risk",
+    "Drugs"
+   ],
+   "rows": [
+    [
+     "High",
+     "Clozapine, olanzapine"
+    ],
+    [
+     "Moderate",
+     "Risperidone, paliperidone, quetiapine, iloperidone"
+    ],
+    [
+     "Low",
+     "Ziprasidone, aripiprazole, lurasidone, asenapine, brexpiprazole, cariprazine"
+    ]
+   ],
+   "star": true
+  },
+  {
+   "t": "tbl",
+   "title": "Drugs for EPS",
+   "cols": [
+    "Drug",
+    "Targets"
+   ],
+   "rows": [
+    [
+     "Benztropine, trihexyphenidyl, biperiden",
+     "Akathisia, dystonia, parkinsonism"
+    ],
+    [
+     "Diphenhydramine",
+     "Akathisia, dystonia, parkinsonism"
+    ],
+    [
+     "Amantadine",
+     "Akathisia, parkinsonism"
+    ],
+    [
+     "Propranolol, lorazepam",
+     "Akathisia"
+    ]
+   ]
+  },
+  {
+   "t": "h",
+   "x": "C. Pearls & comparisons"
+  },
+  {
+   "t": "tbl",
+   "title": "★ Typical vs atypical antipsychotics",
+   "cols": [
+    "",
+    "Typical (1st gen)",
+    "Atypical (2nd gen)"
+   ],
+   "rows": [
+    [
+     "MOA",
+     "D2 antagonist (all 4 pathways)",
+     "5-HT2A > D2 antagonist (or D2 partial agonist)"
+    ],
+    [
+     "Positive / negative sx",
+     "Improve / worsen",
+     "Improve / improve"
+    ],
+    [
+     "★ Main AEs",
+     "EPS, tardive dyskinesia, ↑ prolactin",
+     "**Weight gain, metabolic syndrome, DM, dyslipidemia**; agranulocytosis (clozapine)"
+    ],
+    [
+     "D2 occupancy needed",
+     "~80%",
+     "~60%"
+    ]
+   ],
+   "star": true,
+   "w": 2
+  },
+  {
+   "t": "tbl",
+   "title": "Quick picks",
+   "cols": [
+    "Situation",
+    "Choice"
+   ],
+   "rows": [
+    [
+     "OCD",
+     "SSRI (fluvoxamine) or clomipramine"
+    ],
+    [
+     "Enuresis / panic (TCA)",
+     "Imipramine"
+    ],
+    [
+     "Neuropathic pain",
+     "Duloxetine, venlafaxine, TCAs"
+    ],
+    [
+     "Insomnia with depression",
+     "Mirtazapine, trazodone"
+    ],
+    [
+     "Liver failure + need BZD",
+     "Lorazepam, oxazepam, temazepam"
+    ],
+    [
+     "Treatment-resistant schizophrenia",
+     "Clozapine (monitor WBC)"
+    ],
+    [
+     "Acute violent psychosis",
+     "Haloperidol (± biperiden)"
+    ],
+    [
+     "Serotonin syndrome",
+     "Stop drugs, BZD, cyproheptadine, cooling"
+    ],
+    [
+     "Narcolepsy",
+     "Modafinil (low dependence)"
+    ]
+   ]
+  }
+ ]
+}

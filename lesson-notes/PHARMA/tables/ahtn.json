@@ -1,0 +1,1036 @@
+{
+ "slug": "ahtn",
+ "title": "Antihypertensives",
+ "by": "Dr. Santos",
+ "blocks": [
+  {
+   "t": "h",
+   "x": "A. Core concepts"
+  },
+  {
+   "t": "tbl",
+   "title": "BP classification",
+   "cols": [
+    "Category",
+    "Systolic",
+    "Diastolic"
+   ],
+   "rows": [
+    [
+     "**JNC7** Prehypertension",
+     "120–139",
+     "80–89"
+    ],
+    [
+     "JNC7 Stage 1 HTN",
+     "140–159",
+     "90–99"
+    ],
+    [
+     "JNC7 Stage 2 HTN",
+     "≥ 160",
+     "≥ 100"
+    ],
+    [
+     "**ESC 2024** Non-elevated",
+     "< 120",
+     "< 70"
+    ],
+    [
+     "ESC 2024 Elevated",
+     "120–139",
+     "70–89"
+    ],
+    [
+     "ESC 2024 **Hypertension**",
+     "**≥ 140**",
+     "**≥ 90**"
+    ]
+   ],
+   "note": "Just remember 140/90. Elevated BP + low CV risk → lifestyle; higher risk or confirmed HTN → drugs."
+  },
+  {
+   "t": "tbl",
+   "title": "Why treat hypertension",
+   "cols": [
+    "Point",
+    "Key"
+   ],
+   "rows": [
+    [
+     "Risk",
+     "Each **20/10 mmHg** rise **doubles CVD risk** (from 115/75)"
+    ],
+    [
+     "Stroke ↓",
+     "35–40%"
+    ],
+    [
+     "★ MI ↓",
+     "★ **20–25%**"
+    ],
+    [
+     "Heart failure ↓",
+     "**50%**"
+    ],
+    [
+     "Target organs",
+     "Eye (retinopathy), brain (stroke, dementia), heart (LVH, AF, CAD, HF), arteries (atherosclerosis), kidney (↓ GFR, albuminuria)"
+    ]
+   ],
+   "note": "Stage 1 HTN + ≥1 risk factor: sustained 12 mmHg SBP drop for 10 years saves 1 death per 11 treated."
+  },
+  {
+   "t": "flow",
+   "title": "★ BP = CO × PR: where drugs act",
+   "nodes": [
+    {
+     "alt": [
+      {
+       "x": "**Preload** ← kidneys/RAAS\n✕ diuretics, ACEI/ARB",
+       "c": "teal"
+      },
+      {
+       "x": "**Contractility** ← CNS, heart\n✕ β-blockers, non-DHP CCB, central α2",
+       "c": "teal"
+      },
+      {
+       "x": "**Heart rate** ← heart\n✕ β-blockers, non-DHP CCB",
+       "c": "teal"
+      }
+     ]
+    },
+    {
+     "x": "**Cardiac output**",
+     "a": "SV × HR"
+    },
+    {
+     "x": "× **Peripheral resistance**\n✕ CCB, α1 blockers, vasodilators, ACEI/ARB",
+     "c": "amber"
+    },
+    {
+     "x": "**Blood pressure**",
+     "c": "dark"
+    }
+   ],
+   "note": "BP = Preload × Contractility × HR × PR. HTN = ↑ CO and/or ↑ PR (sustained vasoconstriction)."
+  },
+  {
+   "t": "flow",
+   "title": "Baroreflex control of BP",
+   "nodes": [
+    {
+     "x": "↑ BP stretches carotid sinus baroreceptors",
+     "c": "gray"
+    },
+    {
+     "x": "Inhibitory signal to **nucleus tractus solitarius**"
+    },
+    {
+     "x": "Vasomotor center (**RVLM**): **α2** + **imidazoline** receptors",
+     "c": "amber"
+    },
+    {
+     "x": "↓ sympathetic outflow to α (arteries) and β (heart)",
+     "c": "green"
+    },
+    {
+     "x": "Vasodilation, ↓ contractility → **↓ BP**",
+     "c": "dark"
+    }
+   ],
+   "note": "Long-term control = kidneys (pressure natriuresis, RAAS); renin release is via β1. In HTN the pressure-natriuresis curve is reset upward."
+  },
+  {
+   "t": "tbl",
+   "title": "Mechanisms of hypertension",
+   "cols": [
+    "Mechanism",
+    "Key point"
+   ],
+   "rows": [
+    [
+     "Net Na⁺ retention",
+     "**Initial event** in all hypertensive states → ↑ volume → ↑ CO → autoregulatory **vasoconstriction**"
+    ],
+    [
+     "Endogenous ouabain-like compounds",
+     "Made by kidney with salt retention → inhibit VSM Na⁺/K⁺-ATPase → Na⁺/Ca²⁺ exchange → ↑ Ca²⁺ → vasoconstriction"
+    ],
+    [
+     "Pressure natriuresis reset",
+     "Higher BP needed to excrete Na⁺; salt-sensitive HTN → low-salt diet"
+    ],
+    [
+     "Sympathetic overactivity",
+     "↑ contractility, HR, renin (early HTN, obesity, sleep apnea, DM, CKD, HF, calcineurin inhibitors)"
+    ],
+    [
+     "Vasoactive substances",
+     "↑ endothelin, endothelial dysfunction (↓ NO effect)"
+    ],
+    [
+     "Kidney",
+     "Both **victim and culprit**: can't excrete Na⁺ load; HTN → nephrosclerosis"
+    ]
+   ],
+   "w": 2
+  },
+  {
+   "t": "tbl",
+   "title": "Antihypertensives by site of action",
+   "cols": [
+    "Site",
+    "Drugs",
+    "Typical side effects"
+   ],
+   "rows": [
+    [
+     "★ Vasomotor center",
+     "**Methyldopa, clonidine**, guanabenz, guanfacine; moxonidine, rilmenidine (imidazoline)",
+     "★ Sedation, dry mouth, depression, nightmares, inhibited ejaculation, postural hypotension"
+    ],
+    [
+     "Sympathetic nerve terminals",
+     "Reserpine, guanethidine, guanadrel",
+     "Profound sympathetic blockade → postural hypotension"
+    ],
+    [
+     "Sympathetic ganglia",
+     "Trimethaphan (rarely used)",
+     "Sympathetic + parasympathetic block: constipation, blurred vision, dry mouth"
+    ],
+    [
+     "β receptors (heart, JG cells)",
+     "β-blockers (-olol)",
+     "Bradycardia, bad lipid effects; ↓ renin"
+    ],
+    [
+     "α1 receptors",
+     "Prazosin, terazosin, doxazosin (-zosin)",
+     "First-dose postural hypotension"
+    ],
+    [
+     "Vascular smooth muscle",
+     "CCBs (-dipine), hydralazine, minoxidil, nitroprusside, diazoxide, fenoldopam",
+     "Reflex tachycardia, Na⁺/water retention, flushing, edema"
+    ],
+    [
+     "Kidney tubules",
+     "Thiazides (HCTZ, indapamide)",
+     "↓ K⁺, ↓ Na⁺, ↑ uric acid, ↑ glucose, alkalosis"
+    ],
+    [
+     "RAAS",
+     "ACEI (-pril), ARB (-sartan), aliskiren, MRAs",
+     "Cough/angioedema (ACEI), hyperkalemia, renal impairment"
+    ]
+   ],
+   "w": 2
+  },
+  {
+   "t": "tbl",
+   "title": "Compensatory responses to lowering BP",
+   "cols": [
+    "Drug class",
+    "Compensation",
+    "Fix"
+   ],
+   "rows": [
+    [
+     "Thiazides, loops",
+     "Minimal",
+     "—"
+    ],
+    [
+     "Central sympathoplegics",
+     "Salt and water retention",
+     "Add diuretic"
+    ],
+    [
+     "α1 blockers",
+     "Salt/water retention, slight tachycardia",
+     "Add diuretic"
+    ],
+    [
+     "β-blockers",
+     "Minimal",
+     "—"
+    ],
+    [
+     "Hydralazine",
+     "Salt/water retention, **moderate tachycardia**",
+     "Add β-blocker + diuretic"
+    ],
+    [
+     "Minoxidil",
+     "**Marked** salt/water retention + **marked** tachycardia",
+     "Add β-blocker + loop"
+    ],
+    [
+     "Nifedipine, other CCBs",
+     "Minor salt/water retention",
+     "—"
+    ],
+    [
+     "Nitroprusside",
+     "Minor",
+     "—"
+    ],
+    [
+     "Fenoldopam",
+     "Salt/water retention, tachycardia",
+     "—"
+    ],
+    [
+     "ACEI, ARB, aliskiren",
+     "**Very minimal**",
+     "—"
+    ]
+   ],
+   "w": 2,
+   "note": "↓ BP → ↑ sympathetic outflow (tachycardia → add β-blocker) and ↑ renin (salt/water retention → add diuretic or ACEI). Non-DHP CCBs vasodilate without palpitations (they slow the SA node)."
+  },
+  {
+   "t": "h",
+   "x": "B. Drug summary"
+  },
+  {
+   "t": "tbl",
+   "title": "Diuretics in hypertension",
+   "cols": [
+    "Drug",
+    "MOA",
+    "Uses",
+    "Adverse effects"
+   ],
+   "rows": [
+    [
+     "Hydrochlorothiazide",
+     "Diuresis → ↓ preload, SV, CO; later ↓ PVR (**vasodilation**) keeps BP down after volume returns",
+     "**Monotherapy for uncomplicated HTN**; combinations; HF",
+     "★ ↓ K⁺, ↓ Na⁺, ↓ Mg²⁺, ↑ uric acid, ↑ Ca²⁺\n• Glucose intolerance, ↑ cholesterol/LDL/TG\n• Sexual dysfunction, photosensitivity, leukopenia, rash"
+    ],
+    [
+     "Indapamide",
+     "Thiazide-like",
+     "HTN; **recurrent stroke** prevention",
+     "As thiazides (lipid-neutral)"
+    ]
+   ],
+   "w": 2
+  },
+  {
+   "t": "flow",
+   "title": "How thiazides vasodilate",
+   "nodes": [
+    {
+     "x": "Inhibit **vascular carbonic anhydrase**",
+     "c": "red"
+    },
+    {
+     "x": "Alter smooth muscle cytosolic pH"
+    },
+    {
+     "x": "Open **Ca²⁺-activated K⁺ channels**",
+     "c": "green"
+    },
+    {
+     "x": "Hyperpolarization → **L-type Ca²⁺ channels close**"
+    },
+    {
+     "x": "**Vasodilation**",
+     "c": "dark"
+    }
+   ],
+   "note": "K⁺ channels → think hyperpolarization."
+  },
+  {
+   "t": "tbl",
+   "title": "Centrally acting & peripheral sympatholytics",
+   "cols": [
+    "Drug",
+    "MOA",
+    "Uses",
+    "Adverse effects / notes"
+   ],
+   "rows": [
+    [
+     "★ α-Methyldopa",
+     "★ Converted to **α-methylnorepinephrine** → **α2 agonist** in brainstem → ↓ NE release, ↓ sympathetic outflow; ↓ renal vascular resistance",
+     "**HTN in pregnancy** (not teratogenic)",
+     "★ Sedation, depression, ↓ libido, bradycardia (avoid with β-blockers/non-DHP CCBs), dry mouth, parkinsonism, hyperprolactinemia, hepatitis, **hemolytic anemia / (+) Coombs**, lupus-like, drug fever"
+    ],
+    [
+     "Clonidine",
+     "α2 + **imidazoline** agonist (brainstem) → ↓ HR, ↓ CO, ↓ NE → ↓ PVR",
+     "HTN; ADHD, Tourette tics, cancer pain adjunct, neonatal opioid withdrawal",
+     "★ **Rebound HTN** on abrupt stop (taper); sedation, nightmares, ED, **xerostomia**, contact dermatitis (patch)\n• TCAs block its effect; avoid with β-blockers"
+    ],
+    [
+     "Guanfacine, guanabenz",
+     "α2 agonists (clonidine-like)",
+     "HTN",
+     "Sedation, dry mouth"
+    ],
+    [
+     "Moxonidine, rilmenidine",
+     "**Selective imidazoline** receptor agonists (RVLM) – vasoselective",
+     "HTN with **metabolic syndrome** (↓ insulin resistance)",
+     "Fewer central α2 effects"
+    ],
+    [
+     "Reserpine",
+     "★ Binds storage vesicles irreversibly → blocks vesicular transporter → **depletes NE and dopamine** (\"pharmacologic sympathectomy\")",
+     "HTN (old)",
+     "Sedation, **psychotic depression/suicide**, EPS, nasal stuffiness, peptic ulcer"
+    ],
+    [
+     "Guanethidine, guanadrel",
+     "**False neurotransmitter** → depletes and blocks NE release",
+     "No longer available",
+     "Postural hypotension, diarrhea, sexual dysfunction, retrograde ejaculation"
+    ]
+   ],
+   "w": 2,
+   "note": "Imidazoline agonists are the exception: almost all other antihypertensives are antagonists."
+  },
+  {
+   "t": "tbl",
+   "title": "α1 blockers (-zosin)",
+   "cols": [
+    "Drug",
+    "MOA",
+    "Uses",
+    "Adverse effects / notes"
+   ],
+   "rows": [
+    [
+     "Prazosin, terazosin, doxazosin",
+     "Block **post-synaptic α1** on VSM → arteriolar + venous relaxation → ↓ TPR; CO unchanged",
+     "★ **HTN with BPH** (secondary indication); with a diuretic",
+     "**First-dose postural hypotension** (take at bedtime), reflex tachycardia, ↑ renin, salt/water retention\n• Good lipids: ↓ cholesterol, LDL, TG"
+    ]
+   ],
+   "w": 2,
+   "note": "★ ALLHAT: doxazosin arm stopped – 25% more CV events, 2× HF hospitalization vs chlorthalidone → **not for monotherapy**."
+  },
+  {
+   "t": "tbl",
+   "title": "★ β-blockers by generation",
+   "cols": [
+    "Generation",
+    "Drugs",
+    "Receptor",
+    "Key point"
+   ],
+   "rows": [
+    [
+     "1st – non-selective",
+     "Propranolol, carteolol, nadolol, sotalol, timolol",
+     "β1 + β2",
+     "β2 block → bronchospasm, vasoconstriction"
+    ],
+    [
+     "2nd – cardioselective (**BBMEAN**)",
+     "Bisoprolol, betaxolol, metoprolol, esmolol, atenolol, nebivolol",
+     "β1",
+     "Preferred in HTN (fewer β2 effects)"
+    ],
+    [
+     "3rd – vasodilatory, non-selective",
+     "Labetalol, carvedilol, pindolol",
+     "α1 + β1 + β2 (pindolol: β)",
+     "Extra vasodilation ↓ TPR"
+    ],
+    [
+     "3rd – vasodilatory, selective",
+     "Celiprolol, **nebivolol**",
+     "β1",
+     "★ Nebivolol = cardioselective vasodilatory (NO)"
+    ]
+   ],
+   "star": true,
+   "w": 2
+  },
+  {
+   "t": "tbl",
+   "title": "Key β-blockers",
+   "cols": [
+    "Drug",
+    "Receptors",
+    "Key use",
+    "Notes"
+   ],
+   "rows": [
+    [
+     "Esmolol",
+     "β1",
+     "Intra-/post-operative HTN, hypertensive emergency",
+     "IV; RBC esterases; t½ **9–10 min** – effect gone when infusion stops"
+    ],
+    [
+     "Labetalol",
+     "α1, β1, β2",
+     "**IV for emergencies**: post-op HTN, **aortic dissection**; pregnancy (1st line, not available PH)",
+     "Hepatotoxicity (most serious), scalp itching, ejaculatory failure"
+    ],
+    [
+     "Carvedilol",
+     "α1, β1, β2",
+     "**HTN in CHF** – ↓ mortality",
+     "Vasodilates via α1 block + **NO** release"
+    ],
+    [
+     "Pindolol",
+     "β1, β2",
+     "HTN",
+     "Vasodilation via **β2 stimulation**"
+    ],
+    [
+     "★ Nebivolol",
+     "β1",
+     "HTN",
+     "Selective + vasodilatory (**NO**)"
+    ],
+    [
+     "Timolol",
+     "β1, β2",
+     "**Glaucoma** (↓ IOP)",
+     "Water-soluble"
+    ]
+   ],
+   "w": 2,
+   "note": "Compelling indications: HF, post-MI (anti-arrhythmic), high CAD risk, DM."
+  },
+  {
+   "t": "tbl",
+   "title": "β-blocker adverse effects",
+   "cols": [
+    "System",
+    "Effect",
+    "Why"
+   ],
+   "rows": [
+    [
+     "Cardiac",
+     "Bradycardia, heart block, fatigue, hypotension, HF (overdose)",
+     "↓ SA/AV conduction; ↓ HR response to exercise; negative inotropy"
+    ],
+    [
+     "★ Pulmonary",
+     "**Bronchospasm**",
+     "Non-selective β2 block"
+    ],
+    [
+     "CNS",
+     "Insomnia, depression, suicidal thoughts",
+     "**Lipid-soluble** drugs cross BBB"
+    ],
+    [
+     "Peripheral",
+     "Intermittent claudication",
+     "Vasoconstriction in atherosclerotic arteries"
+    ],
+    [
+     "Metabolic",
+     "↑ TG, weight gain, ↓ HDL, glucose intolerance",
+     "Bad lipid profile"
+    ]
+   ],
+   "w": 2
+  },
+  {
+   "t": "tbl",
+   "title": "Lipid- vs water-soluble β-blockers",
+   "cols": [
+    "",
+    "Lipid-soluble",
+    "Water-soluble (**LANT**)"
+   ],
+   "rows": [
+    [
+     "Examples",
+     "Propranolol, metoprolol, bisoprolol, carvedilol",
+     "Labetalol, Atenolol, Nadolol, Timolol"
+    ],
+    [
+     "Absorption / bioavailability",
+     "Almost complete; highly variable",
+     "Incomplete; less variable"
+    ],
+    [
+     "★ BBB / CNS effects",
+     "Yes",
+     "Less / none"
+    ],
+    [
+     "Metabolism",
+     "Hepatic, high first-pass",
+     "Little; excreted unchanged by kidney"
+    ],
+    [
+     "Half-life / dosing",
+     "Short → **twice daily**",
+     "Long → **once daily** (\"WAter = WAns\")"
+    ]
+   ],
+   "w": 2
+  },
+  {
+   "t": "tbl",
+   "title": "Direct vasodilators",
+   "cols": [
+    "Drug",
+    "MOA",
+    "Uses",
+    "Adverse effects",
+    "Notes"
+   ],
+   "rows": [
+    [
+     "Hydralazine",
+     "★ Direct **arteriolar** relaxation (↓ intracellular Ca²⁺; NO release); **not venular**",
+     "★ Hypertensive urgency/**emergency in pregnancy** (non-teratogenic); HF with nitrates if ACEI/ARB not tolerated",
+     "Reflex tachycardia, headache, flushing, myocardial ischemia\n• ★ **Drug-induced lupus** (slow acetylators, >400 mg/day)\n• Pyridoxine-responsive neuropathy",
+     "Liver acetylation; t½ 1.5–3 h but long vascular effect; tachyphylaxis"
+    ],
+    [
+     "Minoxidil",
+     "★ Opens **ATP-sensitive K⁺ channels** → hyperpolarization → relaxation (active: minoxidil N-O sulfate)",
+     "Severe HTN (rarely now)",
+     "Marked tachycardia + fluid retention; **hypertrichosis**",
+     "Now used for hair growth"
+    ],
+    [
+     "Diazoxide",
+     "Opens K-ATP channels",
+     "Hypertensive emergencies (★ no longer available)",
+     "—",
+     "—"
+    ],
+    [
+     "★ Sodium nitroprusside",
+     "Prodrug → **NO** → ↑ cGMP → arteriolar + venular dilation",
+     "**Hypertensive emergency**, **acute aortic dissection**, acute HF/MI with high BP, controlled hypotension in surgery",
+     "★ **Cyanide toxicity** (long use) → lactic acidosis; thiocyanate; hypothyroidism, psychosis",
+     "IV; onset 30 s, gone in 3 min (titratable); **light-sensitive** (cover with foil); antidote ★ **Na thiosulfate**"
+    ]
+   ],
+   "w": 2
+  },
+  {
+   "t": "tbl",
+   "title": "Calcium channel blockers",
+   "cols": [
+    "Drug",
+    "Class",
+    "Effects",
+    "Uses / notes"
+   ],
+   "rows": [
+    [
+     "Amlodipine",
+     "DHP (3rd gen)",
+     "Vasoselective",
+     "t½ **30–50 h** (once daily); ★ **HTN with bradycardia**"
+    ],
+    [
+     "Felodipine",
+     "DHP",
+     "Vasoselective",
+     "t½ 11–16 h"
+    ],
+    [
+     "Nifedipine",
+     "DHP (1st gen)",
+     "↓↓↓ SVR; **reflex tachycardia**",
+     "★ **Avoid short-acting** in ischemic heart disease; most edema, flushing, dizziness"
+    ],
+    [
+     "Nicardipine, isradipine, lacidipine, lercanidipine",
+     "DHP",
+     "Vasoselective",
+     "—"
+    ],
+    [
+     "Clevidipine",
+     "DHP, **IV only**",
+     "Metabolized by **plasma esterases**",
+     "Acute/peri-operative HTN; OK in renal/hepatic failure"
+    ],
+    [
+     "Verapamil",
+     "Phenylalkylamine (cardiac > artery)",
+     "**Most negative inotropy**; ↓↓ AV node",
+     "Avoid in **HF**; constipation; SVT"
+    ],
+    [
+     "Diltiazem",
+     "Benzothiazepine (artery = cardiac)",
+     "↓↓ HR (SA node); intermediate",
+     "Bradycardia; less edema"
+    ]
+   ],
+   "w": 2,
+   "note": "MOA: block **L-type Ca²⁺ channels** → vasodilation, ↓ TPR (DHP); non-DHP also ↓ SA/AV node and contractility (like β-blockers). PK: high first-pass, CYP3A4, highly protein-bound. Uses: uncomplicated HTN; high CHD risk; DM."
+  },
+  {
+   "t": "tbl",
+   "title": "DHP vs non-DHP CCBs",
+   "cols": [
+    "",
+    "Dihydropyridine (-dipine)",
+    "Non-dihydropyridine (verapamil, diltiazem)"
+   ],
+   "rows": [
+    [
+     "Selectivity",
+     "**High vascular** (VSM > heart)",
+     "Low vascular (heart > VSM)"
+    ],
+    [
+     "Effect",
+     "Peripheral + coronary vasodilation",
+     "↓ chronotropy & inotropy; SA/AV node → SVT"
+    ],
+    [
+     "★ Side effects",
+     "Headache, flushing, **peripheral edema**, reflex tachycardia",
+     "LV depression, **bradycardia**, AV block; constipation"
+    ],
+    [
+     "Resembles β-blockers?",
+     "No",
+     "Yes"
+    ]
+   ],
+   "w": 2
+  },
+  {
+   "t": "tbl",
+   "title": "RAAS blockers",
+   "cols": [
+    "Drug / class",
+    "MOA",
+    "Uses",
+    "Adverse effects / notes"
+   ],
+   "rows": [
+    [
+     "ACE inhibitors (-pril)\n• Active: captopril, lisinopril\n• Prodrugs: enalapril, ramipril, perindopril, quinapril, imidapril",
+     "Block ACE (kininase II) → ↓ angiotensin II & aldosterone; ↑ **bradykinin** → ↑ PGs → vasodilation",
+     "Uncomplicated HTN; **HF, post-MI** (↓ remodeling), high CAD risk, **DM and CKD** (↓ proteinuria), recurrent stroke (perindopril)",
+     "**Dry cough**, angioedema, hyperkalemia, 1st-dose hypotension, renal failure (bilateral RAS), **teratogenic**; ineffective in primary aldosteronism"
+    ],
+    [
+     "ARBs (-sartan)\nlosartan, irbesartan, candesartan, valsartan, telmisartan",
+     "★ **Block AT1 receptors** (complete block, incl. non-ACE Ang II)",
+     "HTN; HF, DM, CKD; ACEI cough",
+     "Like ACEI but **little cough**; hyperkalemia, renal failure (bilateral RAS), teratogenic\n• Telmisartan: partial PPARγ agonist"
+    ],
+    [
+     "Aliskiren",
+     "Only **oral direct renin inhibitor**; once daily",
+     "HTN",
+     "Nausea, diarrhea, headache, edema, ↑ creatinine; **no cough**"
+    ],
+    [
+     "Spironolactone",
+     "MR antagonist (+ androgen receptor)",
+     "Add-on HTN; mostly **HF**",
+     "Hyperkalemia, **gynecomastia**, mastodynia, menstrual irregularity"
+    ],
+    [
+     "Eplerenone",
+     "**Selective** MR antagonist",
+     "Systolic HTN in elderly (= amlodipine); HF; ↓ microalbuminuria",
+     "Hyperkalemia; much less gynecomastia"
+    ]
+   ],
+   "w": 2
+  },
+  {
+   "t": "tbl",
+   "title": "★ ACE inhibitor side effects",
+   "cols": [
+    "Effect",
+    "Key point"
+   ],
+   "rows": [
+    [
+     "★ **Dry cough** (most common, 3–15%)",
+     "**Bradykinin & substance P** not broken down → switch to ARB (resolves in ~4 days)"
+    ],
+    [
+     "★ **Angioedema**",
+     "Rare, potentially fatal; most with captopril (-SH) → **epinephrine**, protect airway"
+    ],
+    [
+     "Hypotension",
+     "1st-dose (1st-gen ACEIs); caution in severe HF"
+    ],
+    [
+     "Renal failure",
+     "**Bilateral renal artery stenosis** (efferent dilation → ↓ GFR); volume depletion"
+    ],
+    [
+     "Hyperkalemia",
+     "↓ aldosterone; worse with K⁺-sparing diuretics, CKD"
+    ],
+    [
+     "★ Fetal toxicity",
+     "Contraindicated in pregnancy (2nd–3rd trimester fetopathy, oligohydramnios)"
+    ],
+    [
+     "★ Diabetes benefit",
+     "Protect kidney (↓ proteinuria), may ↑ insulin sensitivity"
+    ],
+    [
+     "Rare",
+     "Rash (captopril), dysgeusia, neutropenia, hepatotoxicity"
+    ]
+   ],
+   "star": true,
+   "w": 2
+  },
+  {
+   "t": "tbl",
+   "title": "ACEI vs ARB",
+   "cols": [
+    "",
+    "ACEI",
+    "ARB"
+   ],
+   "rows": [
+    [
+     "Bradykinin",
+     "↑ (potentiated)",
+     "No effect"
+    ],
+    [
+     "Dry cough",
+     "++",
+     "+/−"
+    ],
+    [
+     "Non-ACE angiotensin II",
+     "Not blocked (ACEI 'escape')",
+     "Blocked at AT1"
+    ],
+    [
+     "Angiotensin II level",
+     "↓",
+     "↑ (acts on AT2 – 'good' receptor)"
+    ],
+    [
+     "AT1 block",
+     "Indirect",
+     "Strong"
+    ]
+   ],
+   "note": "AT1 = vasoconstriction, Na⁺ retention, growth (bad) • AT2 = vasodilation, antiproliferation (good)."
+  },
+  {
+   "t": "h",
+   "x": "C. Pearls"
+  },
+  {
+   "t": "tbl",
+   "title": "Compelling indications (JNC7)",
+   "cols": [
+    "Condition",
+    "Recommended drugs"
+   ],
+   "rows": [
+    [
+     "Heart failure",
+     "Diuretic, β-blocker, ACEI, ARB, MRA"
+    ],
+    [
+     "Post-MI (↓ remodeling)",
+     "β-blocker, ACEI, MRA"
+    ],
+    [
+     "High CAD risk",
+     "Diuretic, β-blocker, ACEI, CCB"
+    ],
+    [
+     "Diabetes",
+     "Diuretic, β-blocker, ACEI, ARB, CCB"
+    ],
+    [
+     "Chronic kidney disease",
+     "ACEI, ARB"
+    ],
+    [
+     "Recurrent stroke prevention",
+     "Diuretic (indapamide), ACEI (perindopril)"
+    ],
+    [
+     "Pregnancy",
+     "Methyldopa, hydralazine (labetalol, nifedipine)"
+    ]
+   ],
+   "w": 2,
+   "note": "No compelling indication: stage 1 → thiazide for most (or ACEI/ARB/BB/CCB); stage 2 → 2-drug combination. Combine drugs because higher doses = more side effects."
+  },
+  {
+   "t": "tbl",
+   "title": "JNC8 (2014)",
+   "cols": [
+    "Group",
+    "Goal / drugs"
+   ],
+   "rows": [
+    [
+     "Age ≥ 60",
+     "**< 150/90**"
+    ],
+    [
+     "Age < 60, DM, or CKD",
+     "< 140/90"
+    ],
+    [
+     "Non-black, no CKD",
+     "Thiazide, ACEI, ARB or CCB"
+    ],
+    [
+     "Black, no CKD",
+     "Thiazide or CCB (not ACEI/ARB first)"
+    ],
+    [
+     "CKD",
+     "ACEI or ARB (watch hyperkalemia)"
+    ]
+   ]
+  },
+  {
+   "t": "tbl",
+   "title": "Situation → drug",
+   "cols": [
+    "Situation",
+    "Drug"
+   ],
+   "rows": [
+    [
+     "HTN in pregnancy",
+     "**Methyldopa**; emergency → **hydralazine**"
+    ],
+    [
+     "Hypertensive emergency / aortic dissection",
+     "Nitroprusside, IV labetalol, esmolol, clevidipine"
+    ],
+    [
+     "★ HTN + bradycardia",
+     "**Amlodipine** (DHP) – not verapamil/diltiazem"
+    ],
+    [
+     "★ Ischemic heart disease",
+     "Avoid **short-acting nifedipine**"
+    ],
+    [
+     "HTN + BPH",
+     "α1 blocker (doxazosin)"
+    ],
+    [
+     "HTN + CHF",
+     "Carvedilol, ACEI/ARB, MRA"
+    ],
+    [
+     "HTN + metabolic syndrome",
+     "Moxonidine, rilmenidine"
+    ],
+    [
+     "ACEI cough",
+     "Switch to ARB"
+    ],
+    [
+     "Spironolactone gynecomastia",
+     "Switch to eplerenone"
+    ],
+    [
+     "Estrogen OCP raising BP",
+     "Stop the OCP (↑ angiotensinogen)"
+    ]
+   ],
+   "w": 2
+  },
+  {
+   "t": "tbl",
+   "title": "Classic toxicities & antidotes",
+   "cols": [
+    "Drug",
+    "Classic problem"
+   ],
+   "rows": [
+    [
+     "Nitroprusside",
+     "Cyanide → **sodium thiosulfate**"
+    ],
+    [
+     "Hydralazine",
+     "Drug-induced lupus (slow acetylators); reflex tachycardia"
+    ],
+    [
+     "Methyldopa",
+     "(+) Coombs, hemolytic anemia, sedation"
+    ],
+    [
+     "Clonidine",
+     "Rebound HTN on abrupt withdrawal"
+    ],
+    [
+     "Minoxidil",
+     "Hypertrichosis, marked fluid retention"
+    ],
+    [
+     "Reserpine",
+     "Severe depression"
+    ],
+    [
+     "Prazosin",
+     "First-dose hypotension"
+    ],
+    [
+     "ACEI",
+     "Cough, angioedema (epinephrine)"
+    ],
+    [
+     "Verapamil",
+     "HF, constipation"
+    ],
+    [
+     "Nifedipine",
+     "Peripheral edema"
+    ]
+   ]
+  },
+  {
+   "t": "tbl",
+   "title": "Sample questions",
+   "cols": [
+    "Question",
+    "Answer"
+   ],
+   "rows": [
+    [
+     "★ Cardioselective vasodilatory β-blocker",
+     "**Nebivolol** (carvedilol is non-selective)"
+    ],
+    [
+     "Non-DHP CCB",
+     "**Verapamil** (and diltiazem)"
+    ],
+    [
+     "★ Blocks the AT1 receptor",
+     "**Losartan** (-sartan)"
+    ],
+    [
+     "Decreases CO by decreasing preload",
+     "**Diuretics**"
+    ]
+   ]
+  }
+ ]
+}

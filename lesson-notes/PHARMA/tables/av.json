@@ -1,0 +1,713 @@
+{
+ "slug": "av",
+ "title": "Antivirals",
+ "by": "Dr. Chiong-Manaysay",
+ "blocks": [
+  {
+   "t": "h",
+   "x": "A. Core concepts"
+  },
+  {
+   "t": "flow",
+   "title": "Viral life cycle & where antivirals act",
+   "nodes": [
+    {
+     "x": "Attachment & entry: maraviroc, fostemsavir, ibalizumab, enfuvirtide"
+    },
+    {
+     "x": "Uncoating: amantadine, rimantadine (M2)"
+    },
+    {
+     "x": "Nucleic acid synthesis: acyclovir, NRTIs, NNRTIs, sofosbuvir, remdesivir",
+     "c": "dark"
+    },
+    {
+     "x": "Integration (HIV): INSTIs"
+    },
+    {
+     "x": "Protein cleavage: HIV PIs, nirmatrelvir, -previrs",
+     "c": "amber"
+    },
+    {
+     "x": "Assembly & release: neuraminidase inhibitors, letermovir, tecovirimat",
+     "c": "green"
+    }
+   ],
+   "note": "Antivirals stop active replication only; latent virus survives and host immunity is still needed."
+  },
+  {
+   "t": "tbl",
+   "title": "Who activates the drug? (HSV/CMV agents)",
+   "cols": [
+    "Drug",
+    "Activation",
+    "Resistance / consequence"
+   ],
+   "rows": [
+    [
+     "Acyclovir, valacyclovir, famciclovir",
+     "Viral **thymidine kinase** (1st phosphate) → host kinases",
+     "TK or DNA polymerase mutation; cross-resistance within group & with ganciclovir"
+    ],
+    [
+     "Ganciclovir, valganciclovir",
+     "CMV **UL97** kinase → host kinases",
+     "UL97 (common) or UL54 polymerase mutation (cross-resistant to cidofovir/foscarnet)"
+    ],
+    [
+     "★ Cidofovir",
+     "Host kinases only (nucleotide analog)",
+     "Works on TK-deficient/UL97-mutant virus; resistant isolates still respond to foscarnet"
+    ],
+    [
+     "Foscarnet",
+     "None: pyrophosphate analog binds polymerase directly",
+     "Works when kinases are mutated; resistance via UL54"
+    ]
+   ],
+   "w": 2
+  },
+  {
+   "t": "tbl",
+   "title": "Human herpesviruses",
+   "cols": [
+    "Virus",
+    "Disease",
+    "Drug"
+   ],
+   "rows": [
+    [
+     "HHV-1 (HSV-1)",
+     "Oral herpes, herpes labialis, encephalitis",
+     "Acyclovir"
+    ],
+    [
+     "HHV-2 (HSV-2)",
+     "Genital, neonatal herpes, aseptic meningitis",
+     "Acyclovir, valacyclovir"
+    ],
+    [
+     "HHV-3 (VZV)",
+     "Chickenpox, shingles, postherpetic neuralgia",
+     "Acyclovir, valacyclovir, famciclovir"
+    ],
+    [
+     "HHV-4 (EBV)",
+     "Mononucleosis, Burkitt, nasopharyngeal CA",
+     "Supportive"
+    ],
+    [
+     "HHV-5 (CMV)",
+     "Congenital; retinitis, colitis, pneumonitis (immunocompromised)",
+     "Ganciclovir, valganciclovir"
+    ],
+    [
+     "HHV-6, 7",
+     "Roseola",
+     "Supportive"
+    ],
+    [
+     "HHV-8 (KSHV)",
+     "Kaposi sarcoma, primary effusion lymphoma",
+     "Interferon alfa-2b"
+    ]
+   ]
+  },
+  {
+   "t": "h",
+   "x": "B. Drug summary"
+  },
+  {
+   "t": "tbl",
+   "title": "Anti-HSV / VZV drugs",
+   "cols": [
+    "Drug",
+    "MOA / PK",
+    "Uses",
+    "Adverse effects"
+   ],
+   "rows": [
+    [
+     "Acyclovir",
+     "• Guanosine analog → viral DNA pol inhibition, chain termination\n• Low oral BA (15–30%), t½ 2.5–3 h → 5×/day",
+     "• IV: HSV encephalitis, neonatal HSV, severe HSV/VZV\n• Suppression from 36 wk AOG",
+     "• Nausea, headache\n• IV: **crystalline nephropathy** (hydrate, slow infusion), neurotoxicity"
+    ],
+    [
+     "★ Valacyclovir",
+     "★ L-valyl ester prodrug of acyclovir; BA 54–70% → 3–5× acyclovir levels (≈ IV)",
+     "HSV, VZV (preferred for zoster, less frequent dosing)",
+     "High dose: confusion, seizures; 8 g/d in AIDS → TTP/HUS"
+    ],
+    [
+     "Famciclovir",
+     "Prodrug of penciclovir; BA ~77%; higher intracellular levels; **no chain termination**",
+     "HSV, VZV",
+     "Headache, nausea"
+    ],
+    [
+     "Topicals",
+     "Acyclovir 5%, penciclovir 1%, docosanol 10% cream; acyclovir buccal tablet",
+     "Herpes labialis",
+     "—"
+    ]
+   ],
+   "w": 2,
+   "note": "All three are pregnancy category B and need renal dose adjustment."
+  },
+  {
+   "t": "tbl",
+   "title": "Anti-CMV drugs",
+   "cols": [
+    "Drug",
+    "MOA",
+    "Uses",
+    "Adverse effects / notes"
+   ],
+   "rows": [
+    [
+     "Ganciclovir (IV)",
+     "Guanosine analog activated by UL97 → inhibits CMV DNA pol",
+     "CMV retinitis; ★ preferred over acyclovir for CMV",
+     "**Myelosuppression** (leukopenia, dose-limiting); ↑ with probenecid, TMP, nephrotoxins"
+    ],
+    [
+     "★ Valganciclovir (PO)",
+     "Oral prodrug of ganciclovir (BA 60%); 900 mg ≈ 5 mg/kg IV",
+     "★ **DOC for CMV**; retinitis, transplant prophylaxis",
+     "Myelosuppression, neurotoxicity"
+    ],
+    [
+     "Foscarnet (IV)",
+     "Pyrophosphate analog; inhibits DNA/RNA pol & HIV RT; no activation",
+     "Resistant CMV/HSV/VZV (2nd line)",
+     "Nephrotoxicity; ★ **electrolyte imbalance** (most common: Ca, PO4, ↓K, ↓Mg); seizures, genital ulcers"
+    ],
+    [
+     "★ Cidofovir (IV)",
+     "Cytosine nucleotide analog; host kinases; long intracellular t½",
+     "CMV retinitis; TK-deficient HSV",
+     "**Nephrotoxicity** (proximal tubule, Fanconi) → probenecid + hydration; uveitis, neutropenia"
+    ],
+    [
+     "Letermovir",
+     "Blocks CMV **terminase** (UL56/UL89) → empty virions",
+     "Transplant prophylaxis",
+     "No cross-resistance"
+    ],
+    [
+     "Maribavir",
+     "Inhibits **UL97 kinase** → no virion maturation",
+     "Refractory CMV (transplant)",
+     "Dysgeusia; antagonizes ganciclovir (don't combine); CYP3A4"
+    ]
+   ],
+   "w": 2
+  },
+  {
+   "t": "tbl",
+   "title": "Mpox drugs",
+   "cols": [
+    "Drug",
+    "MOA",
+    "Use",
+    "Adverse effects / notes"
+   ],
+   "rows": [
+    [
+     "Tecovirimat (PO, IV)",
+     "Inhibits **p37** envelope protein → blocks extracellular spread",
+     "Smallpox (approved), mpox (14 days)",
+     "GI upset, QT ↑; ★ CYP2C8 inhibitor → ↑ repaglinide (hypoglycemia); induces CYP3A4"
+    ],
+    [
+     "★ Brincidofovir (PO)",
+     "Lipid prodrug of cidofovir → DNA pol inhibition",
+     "Smallpox; mpox (once weekly × 2)",
+     "★ **Hepatotoxicity > nephrotoxicity**"
+    ]
+   ],
+   "w": 2
+  },
+  {
+   "t": "tbl",
+   "title": "Anti-influenza drugs",
+   "cols": [
+    "Drug",
+    "MOA",
+    "Use / dosing",
+    "Adverse effects / notes"
+   ],
+   "rows": [
+    [
+     "Oseltamivir (PO)",
+     "Neuraminidase inhibitor → virions can't be released (flu A & B)",
+     "75 mg BID × 5 d; prophylaxis OD × 7 d; ★ start within 48 h",
+     "Nausea, vomiting (take with food); rare neuropsychiatric"
+    ],
+    [
+     "★ Zanamivir (inhaled)",
+     "Neuraminidase inhibitor",
+     "10 mg BID × 5 d",
+     "Bronchospasm → ★ **avoid in asthma/COPD**"
+    ],
+    [
+     "Peramivir (IV)",
+     "Neuraminidase inhibitor",
+     "Single 600 mg dose",
+     "Diarrhea, SJS; not for prophylaxis"
+    ],
+    [
+     "Baloxavir marboxil (PO)",
+     "Cap-dependent endonuclease inhibitor → no viral mRNA",
+     "Single 40–80 mg dose (treatment or prophylaxis)",
+     "Avoid antacids/dairy; not in immunocompromised or pregnancy; resistance risk"
+    ],
+    [
+     "Amantadine",
+     "★ Blocks **M2** → no uncoating (flu A only)",
+     "Not recommended (high resistance); Parkinson disease",
+     "CNS effects, livedo reticularis"
+    ],
+    [
+     "Rimantadine",
+     "Same",
+     "Flu A",
+     "Less CNS toxicity"
+    ]
+   ],
+   "w": 2
+  },
+  {
+   "t": "tbl",
+   "title": "Anti-hepatitis B drugs",
+   "cols": [
+    "Drug",
+    "MOA / class",
+    "Key points",
+    "Adverse effects"
+   ],
+   "rows": [
+    [
+     "★ Entecavir",
+     "Guanosine nucleoside; ★ inhibits all 3 HBV polymerase functions",
+     "• First line; 0.5–1 mg daily, empty stomach\n• Resistance <1% at 5 yr (50% if lamivudine-refractory)\n• Not alone in HIV co-infection (M184V)",
+     "Headache, fatigue, lactic acidosis"
+    ],
+    [
+     "★ Lamivudine",
+     "Cytosine nucleoside (HIV + HBV)",
+     "• ★ Resistance 15–30% at 1 yr, ~65% at 5 yr (M204I/V); cross-resistance with entecavir, emtricitabine\n• Safe in pregnancy (blocks vertical transmission)",
+     "Pancreatitis (co-infection), headache"
+    ],
+    [
+     "★ Adefovir dipivoxil",
+     "Nucleotide; chain termination",
+     "★ No cross-resistance with lamivudine/entecavir; slow suppression",
+     "Nephrotoxicity, Fanconi; ↓ carnitine (pivalic acid)"
+    ],
+    [
+     "★ Tenofovir (TDF, TAF)",
+     "Adenosine nucleotide",
+     "• First line; no resistance documented\n• TAF: less renal & bone toxicity (preferred); TDF in pregnancy",
+     "TDF: renal tubulopathy, ↓ bone density"
+    ],
+    [
+     "Interferon alfa-2b, peginterferon alfa-2a",
+     "Immunomodulator (injectable)",
+     "Finite treatment option",
+     "Flu-like, cytopenias, depression"
+    ]
+   ],
+   "w": 2,
+   "note": "★ Nucleosides = low genetic barrier (single mutation → resistance); nucleotides = high barrier."
+  },
+  {
+   "t": "tbl",
+   "title": "Anti-hepatitis C drugs",
+   "cols": [
+    "Class / drug",
+    "MOA",
+    "Key points"
+   ],
+   "rows": [
+    [
+     "NS5A inhibitors (-asvir): ledipasvir, velpatasvir, pibrentasvir, elbasvir",
+     "Block RNA replication & virion assembly",
+     "• Ledipasvir + sofosbuvir: GT 1,4,5,6; antacids ↓\n• Velpatasvir + sofosbuvir: first pangenotypic single tablet; PPIs ↓ absorption\n• Elbasvir + grazoprevir: GT 1a, 1b, 4; ↑ ALT"
+    ],
+    [
+     "★ Sofosbuvir (NS5B nucleotide inhibitor)",
+     "Prodrug → uridine triphosphate analog → RNA chain termination",
+     "• Backbone of HCV regimens; always combined\n• ★ Symptomatic **bradycardia with amiodarone**\n• Caution with TDF if CrCl <60"
+    ],
+    [
+     "NS3/4A protease inhibitors (-previr): glecaprevir, grazoprevir, voxilaprevir",
+     "Block polyprotein cleavage",
+     "• Glecaprevir + pibrentasvir: pangenotypic, biliary excretion (OK in CKD)\n• Sofosbuvir + velpatasvir + voxilaprevir: 3 targets\n• Avoid in moderate–severe hepatic impairment"
+    ],
+    [
+     "Ribavirin",
+     "GTP depletion, ↓ mRNA capping, lethal mutagenesis",
+     "• Hemolytic anemia\n• Teratogenic: avoid pregnancy 9 mo (women), 6 mo (partners of treated men)"
+    ]
+   ],
+   "w": 2,
+   "note": "Goal = SVR (cure) in 8–12 weeks, unlike lifelong HBV suppression. Rifampin, St. John's wort, carbamazepine → treatment failure."
+  },
+  {
+   "t": "tbl",
+   "title": "COVID-19 drugs",
+   "cols": [
+    "Drug",
+    "MOA",
+    "Use",
+    "Adverse effects / notes"
+   ],
+   "rows": [
+    [
+     "Nirmatrelvir/ritonavir (Paxlovid)",
+     "Mpro (3CL) protease inhibitor + ritonavir booster (CYP3A4 inhibitor)",
+     "Mild–moderate, high-risk, non-hospitalized; within 5 days; ≥12 y; q12h × 5 d (~89% ↓ hospitalization/death)",
+     "Dysgeusia, ↑ LFTs; many CYP3A interactions (amiodarone, statins, midazolam); renal adjustment; rebound"
+    ],
+    [
+     "Molnupiravir",
+     "Prodrug → NHC → **lethal mutagenesis** by RdRp",
+     "Alternative if Paxlovid contraindicated; 800 mg q12h × 5 d",
+     "Contraindicated in pregnancy, <18 y; few interactions"
+    ],
+    [
+     "Remdesivir (IV)",
+     "Adenosine nucleotide prodrug → RdRp chain termination",
+     "Outpatient 3 days; inpatient 5–10 days",
+     "↑ LFTs, bradycardia, hypersensitivity; SBECD vehicle (avoid eGFR <30); not with chloroquine/HCQ"
+    ],
+    [
+     "Baricitinib",
+     "JAK1/2 inhibitor (oral)",
+     "Severe COVID with hyperinflammation",
+     "Infection, thrombosis"
+    ],
+    [
+     "Tocilizumab",
+     "Anti-IL-6 receptor mAb",
+     "Severe/critical COVID",
+     "Infection, GI perforation"
+    ],
+    [
+     "Anakinra / vilobelimab",
+     "IL-1 receptor antagonist / anti-C5a mAb",
+     "Selected severe cases",
+     "Infection"
+    ]
+   ],
+   "w": 2
+  },
+  {
+   "t": "flow",
+   "title": "HIV life cycle & ARV classes",
+   "nodes": [
+    {
+     "x": "gp120 binds CD4 + CCR5/CXCR4",
+     "a": "fostemsavir, ibalizumab, maraviroc"
+    },
+    {
+     "x": "gp41 fusion",
+     "a": "enfuvirtide"
+    },
+    {
+     "x": "Reverse transcription RNA → DNA",
+     "c": "dark",
+     "a": "NRTIs, NNRTIs"
+    },
+    {
+     "x": "Integration into host DNA",
+     "c": "dark",
+     "a": "INSTIs"
+    },
+    {
+     "x": "Protease cleaves Gag-Pol → mature virion",
+     "c": "amber",
+     "a": "PIs"
+    }
+   ],
+   "note": "Lenacapavir blocks the capsid. First-line = 1 INSTI + 2 NRTIs."
+  },
+  {
+   "t": "tbl",
+   "title": "HIV entry, fusion & attachment inhibitors",
+   "cols": [
+    "Drug",
+    "Target",
+    "Notes"
+   ],
+   "rows": [
+    [
+     "Fostemsavir (→ temsavir)",
+     "gp120 attachment",
+     "MDR HIV; nausea, QT ↑"
+    ],
+    [
+     "Ibalizumab",
+     "CD4 (post-attachment mAb)",
+     "IV every 2 weeks; MDR HIV"
+    ],
+    [
+     "★ Maraviroc",
+     "Host **CCR5** co-receptor",
+     "Tropism test first (CCR5-only virus); CYP3A4 substrate; hepatotoxicity"
+    ],
+    [
+     "Enfuvirtide",
+     "**gp41** fusion",
+     "SC BID; injection-site nodules, bacterial pneumonia, eosinophilia"
+    ],
+    [
+     "Lenacapavir",
+     "Capsid",
+     "—"
+    ]
+   ]
+  },
+  {
+   "t": "tbl",
+   "title": "★ NRTIs",
+   "cols": [
+    "Drug",
+    "Key points",
+    "Adverse effects"
+   ],
+   "rows": [
+    [
+     "Abacavir",
+     "Guanosine analog; no renal adjustment",
+     "**HLA-B*5701 hypersensitivity** (test first); ↑ MI risk"
+    ],
+    [
+     "Emtricitabine",
+     "Fluorinated lamivudine; HIV + HBV",
+     "Hyperpigmentation of palms/soles"
+    ],
+    [
+     "Lamivudine",
+     "Cytosine analog; HIV + HBV",
+     "Minimal; don't combine with emtricitabine (M184V/I)"
+    ],
+    [
+     "Tenofovir (TDF / TAF)",
+     "Adenosine nucleotide; HIV + HBV",
+     "TDF: nephrotoxicity, Fanconi, bone loss; TAF less"
+    ],
+    [
+     "★ Zidovudine",
+     "First ARV; pregnancy alternative, PEP",
+     "**Bone marrow suppression** (macrocytic anemia, neutropenia), myopathy, lipoatrophy"
+    ]
+   ],
+   "w": 2,
+   "note": "★ MOA: competitive RT inhibition → chain termination. Class: mitochondrial toxicity (neuropathy, pancreatitis, lactic acidosis, steatosis)."
+  },
+  {
+   "t": "tbl",
+   "title": "NNRTIs",
+   "cols": [
+    "Drug",
+    "Key points",
+    "Adverse effects"
+   ],
+   "rows": [
+    [
+     "Doravirine",
+     "Best tolerated; CYP3A; good if CNS or lipid concerns",
+     "Headache, nausea"
+    ],
+    [
+     "Efavirenz",
+     "Take on empty stomach; induces/inhibits CYP3A4; alternative in pregnancy",
+     "**CNS**: vivid dreams, dizziness, depression, psychosis"
+    ],
+    [
+     "Etravirine",
+     "Active vs K103N, Y181C; take with food",
+     "Rash; ↑ lipids, glucose, LFTs"
+    ],
+    [
+     "Rilpivirine",
+     "Needs acid (**no PPIs**), with meal; LA injection with cabotegravir",
+     "Depression, rash, **QT ↑**"
+    ]
+   ],
+   "w": 2,
+   "note": "Bind RT allosterically; no activation needed; inactive against HIV-2."
+  },
+  {
+   "t": "tbl",
+   "title": "★ Protease inhibitors",
+   "cols": [
+    "Drug",
+    "Key points",
+    "Adverse effects"
+   ],
+   "rows": [
+    [
+     "Class",
+     "Block Gag-Pol cleavage → immature virions; boosted by ritonavir or cobicistat (CYP3A4 inhibition); high barrier",
+     "GI upset, hyperglycemia, dyslipidemia, fat redistribution, PR/QT ↑, bleeding in hemophilia"
+    ],
+    [
+     "Atazanavir",
+     "Once daily; needs acid (no PPIs); preferred in pregnancy (boosted)",
+     "**Indirect hyperbilirubinemia** (UGT1A1), kidney stones"
+    ],
+    [
+     "Darunavir",
+     "Highest resistance barrier; preferred in pregnancy (boosted)",
+     "Sulfonamide → caution in sulfa allergy; hepatotoxicity"
+    ],
+    [
+     "Lopinavir/ritonavir",
+     "No longer preferred",
+     "GI, ↑ lipids, PR/QT ↑"
+    ]
+   ],
+   "w": 2
+  },
+  {
+   "t": "tbl",
+   "title": "★ Integrase inhibitors (INSTIs)",
+   "cols": [
+    "Drug",
+    "Key points",
+    "Adverse effects / interactions"
+   ],
+   "rows": [
+    [
+     "Class",
+     "★ Block integration of HIV DNA; high barrier; backbone of first-line therapy",
+     "Headache, GI; minimal lipid effects"
+    ],
+    [
+     "Bictegravir",
+     "Only as BIC/TAF/FTC; first line; no booster",
+     "↑ Metformin; ↑ creatinine (OCT2, GFR unchanged); antacids 2 h apart"
+    ],
+    [
+     "★ Dolutegravir",
+     "HIV-1 & 2; pregnancy; nPEP; most important INSTI",
+     "Weight gain, insomnia; chelates cations; ↑ metformin; dofetilide contraindicated"
+    ],
+    [
+     "Cabotegravir",
+     "Long-acting IM (with rilpivirine q4–8 wk); PrEP",
+     "Injection-site reactions; long drug tail"
+    ],
+    [
+     "Elvitegravir",
+     "Needs cobicistat; not preferred (lower barrier)",
+     "Many CYP3A interactions"
+    ],
+    [
+     "Raltegravir",
+     "Twice daily; lower barrier; pregnancy",
+     "SJS/TEN (rare)"
+    ]
+   ],
+   "w": 2
+  },
+  {
+   "t": "h",
+   "x": "C. Pearls"
+  },
+  {
+   "t": "tbl",
+   "title": "HIV treatment pearls",
+   "cols": [
+    "Topic",
+    "Answer"
+   ],
+   "rows": [
+    [
+     "Start ART",
+     "Test early, treat all, regardless of CD4"
+    ],
+    [
+     "Initial regimen",
+     "1 INSTI (bictegravir or dolutegravir) + 2 NRTIs"
+    ],
+    [
+     "PH preferred first line",
+     "TDF + lamivudine + dolutegravir (alternative: TDF + 3TC + efavirenz)"
+    ],
+    [
+     "Pregnancy",
+     "NRTI: abacavir, FTC, 3TC, TAF, TDF · PI: atazanavir, darunavir · INSTI: dolutegravir, raltegravir"
+    ],
+    [
+     "IRIS timing",
+     "TB ~2 wk, cryptococcal ~5–6 wk, CMV retinitis ≥14–21 d after starting treatment"
+    ],
+    [
+     "Monitor toxicity",
+     "CBC, creatinine, lipids, FBS"
+    ]
+   ],
+   "w": 2
+  },
+  {
+   "t": "tbl",
+   "title": "High-yield pearls",
+   "cols": [
+    "Clue",
+    "Drug"
+   ],
+   "rows": [
+    [
+     "DOC for CMV",
+     "★ Valganciclovir"
+    ],
+    [
+     "Pyrophosphate analog, electrolyte problems",
+     "Foscarnet"
+    ],
+    [
+     "Needs probenecid + hydration",
+     "Cidofovir"
+    ],
+    [
+     "Empty, noninfectious CMV virions",
+     "Letermovir"
+    ],
+    [
+     "Avoid in asthma",
+     "★ Zanamivir"
+    ],
+    [
+     "Single-dose flu treatment",
+     "Baloxavir (PO), peramivir (IV)"
+    ],
+    [
+     "Bradycardia with amiodarone",
+     "★ Sofosbuvir (ledipasvir)"
+    ],
+    [
+     "HLA-B*5701",
+     "Abacavir"
+    ],
+    [
+     "Vivid dreams",
+     "Efavirenz"
+    ],
+    [
+     "Jaundice without liver injury",
+     "Atazanavir"
+    ],
+    [
+     "Repaglinide hypoglycemia",
+     "★ Tecovirimat"
+    ]
+   ],
+   "w": 2
+  }
+ ]
+}

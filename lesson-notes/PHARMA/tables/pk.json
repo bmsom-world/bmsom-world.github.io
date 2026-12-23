@@ -1,0 +1,830 @@
+{
+ "slug": "pk",
+ "title": "Pharmacokinetics",
+ "by": "Dr. Llamas",
+ "blocks": [
+  {
+   "t": "h",
+   "x": "A. Core concepts"
+  },
+  {
+   "t": "flow",
+   "title": "ADME: what the body does to the drug",
+   "nodes": [
+    {
+     "x": "Dose given\n(route, dosage form)"
+    },
+    {
+     "x": "**Absorption**\nquantified by F (bioavailability)",
+     "a": "dissolve"
+    },
+    {
+     "x": "**Central compartment**\nonly FREE drug is active",
+     "c": "dark"
+    },
+    {
+     "alt": [
+      {
+       "x": "**Distribution** to tissues\nquantified by Vd"
+      },
+      {
+       "x": "Site of action →\ntherapeutic or toxic effect",
+       "c": "amber"
+      }
+     ]
+    },
+    {
+     "x": "**Metabolism** (liver, CYP450)\nPhase I → Phase II"
+    },
+    {
+     "x": "**Excretion** (kidney)\nquantified by Cl",
+     "c": "green"
+    }
+   ],
+   "note": "Purpose of PK: design a dosage regimen (dose, form, frequency, route) that keeps the drug between the minimum effective and toxic levels."
+  },
+  {
+   "t": "tbl",
+   "title": "PK processes and their parameters",
+   "cols": [
+    "Process",
+    "Definition",
+    "Quantified by"
+   ],
+   "rows": [
+    [
+     "Absorption",
+     "Unchanged drug moves from site of administration → blood (plasma)",
+     "Bioavailability (F): Cmax, Tmax, **AUC**"
+    ],
+    [
+     "Distribution",
+     "**Reversible** transfer of drug between compartments; depends on perfusion + permeability",
+     "Volume of distribution (Vd)"
+    ],
+    [
+     "Metabolism",
+     "Lipophilic drug → more polar (hydrophilic) metabolite; liver = main site",
+     "Extraction ratio, CYP activity"
+    ],
+    [
+     "Excretion",
+     "**Irreversible** loss of chemically unchanged drug; mostly kidneys",
+     "Clearance (Cl), half-life"
+    ]
+   ]
+  },
+  {
+   "t": "tbl",
+   "title": "Compartment models",
+   "cols": [
+    "",
+    "One-compartment",
+    "Two-compartment"
+   ],
+   "rows": [
+    [
+     "Body seen as",
+     "Single well-stirred compartment",
+     "Central (heart, brain, kidney) + peripheral (muscle, fat)"
+    ],
+    [
+     "Distribution",
+     "**Instantaneous**; plasma level = level everywhere",
+     "**Not** instantaneous; equilibrium reached later"
+    ],
+    [
+     "Volumes",
+     "Vc = Vβ = Vss",
+     "Vβ > Vss > Vc"
+    ],
+    [
+     "Curve (semi-log)",
+     "One straight slope",
+     "Biphasic: α (distribution) then β (elimination)"
+    ],
+    [
+     "Equation",
+     "C = C0·e^(−kt)",
+     "C = A·e^(−αt) + B·e^(−βt)"
+    ],
+    [
+     "Use",
+     "**Rule of parsimony**: use the simplest model",
+     "More realistic, more complex, data-driven"
+    ]
+   ],
+   "w": 2
+  },
+  {
+   "t": "tbl",
+   "title": "★ Ionization: LUNA vs HIPE",
+   "cols": [
+    "Drug",
+    "Gastric juice (pH 3)",
+    "Urine (pH 8)",
+    "To hasten elimination"
+   ],
+   "rows": [
+    [
+     "★ Aspirin\n(weak acid, pKa 3.5)",
+     "Unionized → **easily absorbed**",
+     "Ionized → **easily excreted**",
+     "**Alkalinize** the urine"
+    ],
+    [
+     "★ Amphetamine\n(weak base, pKa 8.5)",
+     "Ionized → poorly absorbed",
+     "Unionized → poorly excreted (reabsorbed)",
+     "**Acidify** the urine (e.g., vitamin C)"
+    ]
+   ],
+   "w": 2,
+   "star": true,
+   "note": "LUNA = Lipophilic Unionized Nonpolar → Absorbed; HIPE = Hydrophilic Ionized Polar → Excreted. pKa = pH where ionized = unionized (Henderson-Hasselbalch)."
+  },
+  {
+   "t": "h",
+   "x": "B. Absorption and bioavailability"
+  },
+  {
+   "t": "tbl",
+   "title": "Factors that influence absorption",
+   "cols": [
+    "Factor",
+    "Effect on absorption"
+   ],
+   "rows": [
+    [
+     "Physical state",
+     "Must **dissolve** first; liquids absorbed best; ↑ surface area, stirring (GI motility) → faster dissolution"
+    ],
+    [
+     "Ionization / lipid solubility",
+     "Unionized + lipid-soluble → ↑ absorption\n• Aminoglycosides: highly polar → parenteral only"
+    ],
+    [
+     "Concentration",
+     "↑ concentration in solution → ↑ absorbed"
+    ],
+    [
+     "Circulation at site",
+     "Shock/hypotension → ↓ (splanchnic and skin flow sacrificed); IM: use bulky muscle"
+    ],
+    [
+     "Absorbing surface",
+     "↑ area → ↑ absorption; jejunum (most villi); spread topicals thinly in children"
+    ],
+    [
+     "★ Gastric emptying / transit",
+     "Faster emptying + slower intestinal transit → ↑ absorption\n• ★ Diabetic gastroparesis, fat, cold food → delay"
+    ],
+    [
+     "Membrane passage",
+     "↑ size or thickness → ↓; ↑ lipid solubility, unionized → ↑ (e.g., heparin too big → parenteral)"
+    ]
+   ]
+  },
+  {
+   "t": "tbl",
+   "title": "Routes of administration",
+   "cols": [
+    "Route",
+    "Key points",
+    "Bypasses first pass?"
+   ],
+   "rows": [
+    [
+     "Topical",
+     "Surface (skin, mucosa, eye, nose); local effect",
+     "—"
+    ],
+    [
+     "Transdermal",
+     "Patch reaching dermis → systemic effect (nitroglycerin, anti-motion sickness)",
+     "Yes"
+    ],
+    [
+     "Sublingual / buccal",
+     "Sublingual vein → jugular → SVC → heart",
+     "Yes"
+    ],
+    [
+     "Oral",
+     "Easiest, most common; absorbed mainly in small intestine",
+     "No"
+    ],
+    [
+     "Rectal",
+     "Only the inferior hemorrhoidal vein bypasses the liver",
+     "Partly"
+    ],
+    [
+     "Inhalation",
+     "Bronchodilators, inhaled steroids, inhaled anesthetics",
+     "Yes"
+    ],
+    [
+     "Intraosseous",
+     "Large needle into bone; emergency venous access",
+     "Yes"
+    ],
+    [
+     "Transvaginal",
+     "Suppository: estrogen, metronidazole, antifungals",
+     "—"
+    ],
+    [
+     "Parenteral",
+     "SC (fat; abdomen for insulin, 45°), IM (deltoid, vastus lateralis), IV (100% F)",
+     "Yes"
+    ]
+   ],
+   "w": 2
+  },
+  {
+   "t": "tbl",
+   "title": "★ Bioavailability parameters",
+   "cols": [
+    "Parameter",
+    "Meaning",
+    "Measures"
+   ],
+   "rows": [
+    [
+     "Cmax",
+     "Peak plasma concentration",
+     "**Rate** of absorption"
+    ],
+    [
+     "Tmax",
+     "Time to reach Cmax",
+     "**Rate** (↑ Cmax or ↓ Tmax = faster)"
+    ],
+    [
+     "★ AUC",
+     "Area under curve over ≥ 3 half-lives; ∝ dose and F",
+     "**Extent** of absorption; preferred, often the only one used"
+    ]
+   ],
+   "star": true,
+   "note": "Upward slope = absorption phase; downward slope = elimination phase."
+  },
+  {
+   "t": "tbl",
+   "title": "Absolute vs relative bioavailability",
+   "cols": [
+    "",
+    "Absolute",
+    "Relative"
+   ],
+   "rows": [
+    [
+     "Compares",
+     "Extravascular route vs **IV** (IV = 100%)",
+     "Two forms/routes/conditions when no IV data"
+    ],
+    [
+     "Formula",
+     "F = (AUC_EV × Dose_IV) / (AUC_IV × Dose_EV)",
+     "Fr = (AUC_A × Dose_B) / (AUC_B × Dose_A)"
+    ],
+    [
+     "Example",
+     "IV vs oral ampicillin (oral F poor → not used)",
+     "Generic vs innovator amoxicillin (no IV form)"
+    ]
+   ]
+  },
+  {
+   "t": "tbl",
+   "title": "★ Causes of low oral bioavailability",
+   "cols": [
+    "Cause",
+    "Example"
+   ],
+   "rows": [
+    [
+     "Poor intestinal permeability",
+     "Highly polar aminoglycosides → no oral form (except **neomycin** for gut bacteria)"
+    ],
+    [
+     "Competing reactions",
+     "Food competes for hydrolysis; acid hydrolysis of penicillin → take on empty stomach"
+    ],
+    [
+     "Poor dosage form",
+     "Tablet that does not disintegrate is not absorbed"
+    ],
+    [
+     "Drug interactions",
+     "Tetracycline/doxycycline + **calcium** → chelation"
+    ],
+    [
+     "Gut-wall metabolism",
+     "Enzymes in GI mucosa"
+    ],
+    [
+     "★ Hepatic extraction",
+     "★ **First-pass effect**: ↑ first pass or ↑ ER → ↓ F"
+    ]
+   ],
+   "star": true,
+   "note": "★ Routes that bypass first pass: IV, sublingual, nasal, (lower) rectal, inhalational, transdermal. F_oral = f × (1 − ER); ER = Cl_intrinsic / Q."
+  },
+  {
+   "t": "tbl",
+   "title": "Bioequivalence",
+   "cols": [
+    "Item",
+    "Key point"
+   ],
+   "rows": [
+    [
+     "Definition",
+     "90% CI of test/reference ratios of **AUC, Cmax, Tmax** within **80–125%**"
+    ],
+    [
+     "★ Therapeutic evidence",
+     "Comparable clinical effectiveness and safety between related products"
+    ],
+    [
+     "Generics Act 1988 (RA 6675)",
+     "Generic name required on every Rx; bioequivalent generics let the patient choose what they can afford"
+    ],
+    [
+     "Tighter F limits needed",
+     "Narrow margin of safety, serious dose-related toxicity, steep dose-response, non-linear PK"
+    ]
+   ]
+  },
+  {
+   "t": "h",
+   "x": "C. Distribution"
+  },
+  {
+   "t": "tbl",
+   "title": "★ Volume of distribution and protein binding",
+   "cols": [
+    "Factor",
+    "Effect on Vd",
+    "Why"
+   ],
+   "rows": [
+    [
+     "★ Vd meaning",
+     "Volume needed to hold the dose at the plasma concentration",
+     "Vd = amount in body (dose) / C; constant for each drug"
+    ],
+    [
+     "★ ↑ Plasma protein binding",
+     "↓ Vd",
+     "Bound drug stays in plasma (inverse)"
+    ],
+    [
+     "★ ↑ Tissue binding",
+     "↑ Vd",
+     "Drug leaves the blood (direct)"
+    ],
+    [
+     "↑ Unbound fraction in tissue",
+     "↓ Vd",
+     "Vd = Vplasma + Vtissue × (fu ÷ fu,tissue)"
+    ]
+   ],
+   "w": 2,
+   "star": true
+  },
+  {
+   "t": "tbl",
+   "title": "★ Protein-binding displacement",
+   "cols": [
+    "Point",
+    "Detail"
+   ],
+   "rows": [
+    [
+     "Active form",
+     "Only **free (unbound)** drug is active, distributed, filtered, metabolized"
+    ],
+    [
+     "★ Risk drugs",
+     ">90% protein bound or low Vd (<6 L): aspirin, phenytoin, **warfarin (99%)**"
+    ],
+    [
+     "★ Displacement",
+     "99.9% → 90% bound = **100-fold** ↑ free drug → toxicity"
+    ],
+    [
+     "Causes",
+     "Displacing drug, hypoalbuminemia, nephrotic syndrome, malnutrition"
+    ]
+   ],
+   "star": true
+  },
+  {
+   "t": "h",
+   "x": "D. Metabolism"
+  },
+  {
+   "t": "tbl",
+   "title": "Phases of metabolism",
+   "cols": [
+    "Phase",
+    "Reaction",
+    "Examples"
+   ],
+   "rows": [
+    [
+     "Phase I",
+     "Oxidation: introduces/unmasks –OH, –NH2, –SH (mostly CYP450)",
+     "Hydroxylation, dealkylation, deamination; non-CYP: hydrolysis, reduction, MAO, ADH/ALDH"
+    ],
+    [
+     "Phase II",
+     "**Conjugation** with endogenous group → ↑ polarity",
+     "Glucuronidation (UGT), sulfation, acetylation (NAT)"
+    ],
+    [
+     "Order",
+     "I → II, II → I, one phase only, or none",
+     "**Lithium**: excreted unchanged"
+    ]
+   ],
+   "w": 2
+  },
+  {
+   "t": "tbl",
+   "title": "★ Possible fates after metabolism",
+   "cols": [
+    "Fate",
+    "Example"
+   ],
+   "rows": [
+    [
+     "Inactive metabolite (usual)",
+     "Most drugs"
+    ],
+    [
+     "★ Prodrug → active",
+     "Enalapril → enalaprilat; prednisone → prednisolone (avoid in liver failure)"
+    ],
+    [
+     "★ More active metabolite",
+     "**Diazepam**: active metabolites → long action"
+    ],
+    [
+     "Toxic metabolite",
+     "**Paracetamol** → NAPQI (hepatotoxic)"
+    ],
+    [
+     "Not metabolized",
+     "Lithium, inert ions"
+    ]
+   ],
+   "star": true
+  },
+  {
+   "t": "tbl",
+   "title": "★ CYP450 inducers vs inhibitors",
+   "cols": [
+    "",
+    "Inducers",
+    "Inhibitors"
+   ],
+   "rows": [
+    [
+     "Drugs",
+     "**Phenobarbital** (potent), rifampicin, omeprazole, ★ **smoking**",
+     "**Ketoconazole** (potent), erythromycin (potent), fluconazole, isoniazid"
+    ],
+    [
+     "Active drug",
+     "↑ metabolism → ↓ effect",
+     "Prolonged effect → toxicity"
+    ],
+    [
+     "Prodrug",
+     "↑ activation",
+     "Delayed activation"
+    ],
+    [
+     "Example",
+     "★ Smoker on theophylline → no response; stop smoking (do not raise dose)\nPhenobarbital for neonatal jaundice",
+     "Fluconazole + diazepam → prolonged sedation, respiratory depression"
+    ]
+   ],
+   "w": 2,
+   "star": true,
+   "note": "★ Review polypharmacy patients (elderly) for drug–drug and food–drug interactions."
+  },
+  {
+   "t": "tbl",
+   "title": "Pharmacogenomics",
+   "cols": [
+    "Enzyme",
+    "Drug / note"
+   ],
+   "rows": [
+    [
+     "CYP2D6",
+     "Antipsychotics"
+    ],
+    [
+     "CYP2C9",
+     "Warfarin"
+    ],
+    [
+     "CYP2C19",
+     "Phenytoin"
+    ],
+    [
+     "NAT2",
+     "Isoniazid: Filipinos = rapid acetylators → higher dose (7.5–10 vs 5 mg/kg/day)"
+    ],
+    [
+     "ALDH",
+     "Japanese: fast acetaldehyde metabolizers"
+    ],
+    [
+     "TPMT",
+     "Used in anticancer drug dosing"
+    ],
+    [
+     "G6PD",
+     "Deficiency → hemolysis with some antimicrobials (newborn screening)"
+    ]
+   ]
+  },
+  {
+   "t": "h",
+   "x": "E. Excretion and clearance"
+  },
+  {
+   "t": "tbl",
+   "title": "★ Renal elimination of drugs",
+   "cols": [
+    "Process",
+    "Key points"
+   ],
+   "rows": [
+    [
+     "Glomerular filtration",
+     "Only **unbound** drug, by molecular size; filtration rate = GFR × fu × C (only measurable process)"
+    ],
+    [
+     "Tubular secretion",
+     "**Not** affected by protein binding; competition: probenecid ↓ penicillin secretion; cilastatin blocks dehydropeptidase for imipenem"
+    ],
+    [
+     "★ Nonionic reabsorption",
+     "★ Weak **acid** → **alkalinize** urine (phenobarbital); weak **base** → **acidify** urine (amphetamine, quinidine)"
+    ],
+    [
+     "Active reabsorption",
+     "Ions, e.g., lithium"
+    ]
+   ],
+   "w": 2,
+   "star": true,
+   "note": "Cl > GFR → filtered + secreted; Cl < GFR → reabsorbed. Excretion rate = (1 − Fr)(filtration + secretion)."
+  },
+  {
+   "t": "tbl",
+   "title": "★ Clearance",
+   "cols": [
+    "Item",
+    "Key point"
+   ],
+   "rows": [
+    [
+     "★ Definition",
+     "Volume of body fluid cleared of drug per unit time (not the drug itself)"
+    ],
+    [
+     "Formula",
+     "Cl = rate of elimination / C; usually constant"
+    ],
+    [
+     "Lower clearance",
+     "↑ plasma protein binding, kidney disease"
+    ],
+    [
+     "Higher clearance",
+     "↑ urine flow/GFR; urine pH that ionizes the drug"
+    ]
+   ],
+   "star": true
+  },
+  {
+   "t": "h",
+   "x": "F. Half-life, steady state and dosing"
+  },
+  {
+   "t": "tbl",
+   "title": "★ Percent of plateau (constant infusion)",
+   "cols": [
+    "No. of t½",
+    "% plateau reached",
+    "% remaining after stopping"
+   ],
+   "rows": [
+    [
+     "1",
+     "50",
+     "50"
+    ],
+    [
+     "2",
+     "75",
+     "25"
+    ],
+    [
+     "3",
+     "87.5",
+     "12.5"
+    ],
+    [
+     "★ 4",
+     "93.75",
+     "6.25"
+    ],
+    [
+     "★ 5",
+     "97",
+     "3"
+    ]
+   ],
+   "star": true,
+   "note": "t½ = 0.693 × Vd / Cl → ↑ with Vd, ↓ with Cl. Example: 24 h post-infusion with t½ 6 h = 4 t½ → 6.25% remains."
+  },
+  {
+   "t": "tbl",
+   "title": "★ Time to steady state vs Css",
+   "cols": [
+    "",
+    "Time to steady state",
+    "Steady-state concentration (Css)"
+   ],
+   "rows": [
+    [
+     "Depends on",
+     "**Half-life only** (4–5 t½)",
+     "Dose, F (direct); dosing interval, Cl (inverse)"
+    ],
+    [
+     "↑ Dose / infusion rate",
+     "No change",
+     "↑ Css"
+    ],
+    [
+     "More frequent dosing",
+     "No change",
+     "↑ Css"
+    ],
+    [
+     "Short vs long t½",
+     "Short → fast; long → days–weeks",
+     "Not determined by t½ itself"
+    ]
+   ],
+   "w": 2,
+   "star": true,
+   "note": "Steady state = rate in equals rate out; also ~4–5 t½ to eliminate a drug after stopping."
+  },
+  {
+   "t": "tbl",
+   "title": "★ Dosing formulas",
+   "cols": [
+    "Dose",
+    "Formula",
+    "Key points"
+   ],
+   "rows": [
+    [
+     "★ Maintenance dose",
+     "Dosing rate = (Css × Cl) / F (× interval T)",
+     "Keeps Css; Cl is the main parameter\n• ★ IV theophylline: 10 mg/L × 2.8 L/h = **28 mg/h**"
+    ],
+    [
+     "★ Loading dose",
+     "LD = Vd × C (÷ F)",
+     "Reach target at once, esp. **long t½**; Vd is the main parameter; same LD even with organ dysfunction\n• Theophylline: 35 L × 10 mg/L = **350 mg**"
+    ],
+    [
+     "★ No loading dose",
+     "—",
+     "Short t½ drugs titrated to effect (e.g., IV nicardipine)"
+    ]
+   ],
+   "w": 2,
+   "star": true
+  },
+  {
+   "t": "tbl",
+   "title": "Zero vs first order kinetics",
+   "cols": [
+    "",
+    "First order (linear)",
+    "Zero order (non-linear)"
+   ],
+   "rows": [
+    [
+     "Eliminated",
+     "Constant **fraction** per time",
+     "Constant **amount** per time"
+    ],
+    [
+     "Dose ↑",
+     "Proportional ↑ in level",
+     "Saturation → disproportionate ↑"
+    ],
+    [
+     "Cartesian graph",
+     "Curved (exponential)",
+     "Straight line"
+    ],
+    [
+     "Semi-log graph",
+     "Straight line",
+     "Curved"
+    ],
+    [
+     "★ Michaelis-Menten",
+     "Linear at therapeutic levels",
+     "Zero order at toxic levels: **phenytoin, aspirin**"
+    ]
+   ],
+   "w": 2
+  },
+  {
+   "t": "h",
+   "x": "G. Pearls"
+  },
+  {
+   "t": "flow",
+   "title": "★ Warfarin in hypoalbuminemia",
+   "nodes": [
+    {
+     "x": "Warfarin\n99% protein bound"
+    },
+    {
+     "x": "Hypoalbuminemia\n(nephrotic, malnutrition)",
+     "c": "amber",
+     "a": "↓ albumin"
+    },
+    {
+     "x": "Free warfarin ↑ up to 100-fold",
+     "c": "red"
+    },
+    {
+     "x": "↑ INR → bleeding risk",
+     "c": "red"
+    }
+   ]
+  },
+  {
+   "t": "tbl",
+   "title": "How parameters move together",
+   "cols": [
+    "If this goes up",
+    "Effect"
+   ],
+   "rows": [
+    [
+     "Dosing rate",
+     "↑ Css"
+    ],
+    [
+     "F",
+     "↑ Css, ↑ AUC; lower oral maintenance dose"
+    ],
+    [
+     "Cl",
+     "↓ t½, ↓ Css"
+    ],
+    [
+     "Vd",
+     "↑ t½, ↑ loading dose; Css unchanged"
+    ],
+    [
+     "t½",
+     "Longer time to Css; Css level unchanged"
+    ],
+    [
+     "★ fu (unbound fraction)",
+     "↑ Cl of a low-extraction drug"
+    ],
+    [
+     "★ Hepatic ER",
+     "↑ first pass, ↓ oral F"
+    ],
+    [
+     "★ Urine pH (weak base)",
+     "↓ urinary clearance → acidify to clear"
+    ]
+   ],
+   "note": "★ To raise F of a high-extraction drug, use a route that avoids first pass; a slow-release oral tablet still passes the liver."
+  }
+ ]
+}

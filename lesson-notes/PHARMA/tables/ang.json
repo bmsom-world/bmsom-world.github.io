@@ -1,0 +1,1220 @@
+{
+ "slug": "ang",
+ "title": "Antianginals, Antiplatelets, Fibrinolytics, Anticoagulants and Antihyperlipidemic Drugs",
+ "by": "Dr. Marayag",
+ "blocks": [
+  {
+   "t": "h",
+   "x": "A. Core concepts"
+  },
+  {
+   "t": "flow",
+   "title": "The story of ischemic heart disease",
+   "nodes": [
+    {
+     "x": "Risk factors: smoking, dyslipidemia, DM, HTN",
+     "c": "gray"
+    },
+    {
+     "x": "Plaque forms → ↓ luminal area"
+    },
+    {
+     "alt": [
+      {
+       "x": "**Thick** fibrous cap → pain on exertion, relieved by rest → **chronic stable angina**",
+       "c": "amber"
+      },
+      {
+       "x": "**Thin** cap ruptures → platelets + coagulation → thrombus → **ACS**",
+       "c": "red"
+      }
+     ]
+    },
+    {
+     "x": "ACS: unstable angina, NSTEMI (partial), STEMI (complete occlusion)",
+     "c": "dark"
+    }
+   ]
+  },
+  {
+   "t": "tbl",
+   "title": "Goals of therapy",
+   "cols": [
+    "",
+    "Chronic stable angina",
+    "Acute coronary syndrome"
+   ],
+   "rows": [
+    [
+     "Main aim",
+     "Stabilize plaque (**statins**); ↓ O₂ demand (↓ preload, afterload, contractility); shift FFA → glucose metabolism; prevent MI (antiplatelets)",
+     "UA/NSTEMI: prevent thrombus (antiplatelets, anticoagulants) + ↓ demand\nSTEMI: **open the artery** (PCI or thrombolysis) + prevent re-occlusion"
+    ]
+   ],
+   "w": 2
+  },
+  {
+   "t": "tbl",
+   "title": "Classic vs variant angina",
+   "cols": [
+    "",
+    "Classic (effort)",
+    "Prinzmetal / variant"
+   ],
+   "rows": [
+    [
+     "Cause",
+     "Fixed plaque → ↓ O₂ supply on exertion",
+     "**Coronary vasospasm** (hyperactive smooth muscle)"
+    ],
+    [
+     "Pain",
+     "Substernal, on effort, relieved by rest",
+     "At rest; not related to O₂ demand"
+    ],
+    [
+     "Treat",
+     "↓ demand (β-blockers first), nitrates, CCB; PCI/CABG",
+     "**Vasodilators**: nitrates, CCBs (all CCBs work); no PCI"
+    ]
+   ]
+  },
+  {
+   "t": "tbl",
+   "title": "★ Supply vs demand: drug targets",
+   "cols": [
+    "Determinant",
+    "How",
+    "Drugs"
+   ],
+   "rows": [
+    [
+     "Coronary flow (supply)",
+     "Perfusion occurs in **diastole** → slower HR = longer diastole",
+     "β-blockers, non-DHP CCBs"
+    ],
+    [
+     "Coronary resistance (supply)",
+     "Dilate epicardial coronaries, relieve spasm",
+     "Nitrates, CCBs"
+    ],
+    [
+     "★ Wall stress (demand)",
+     "★ **Laplace: ↑ pressure or radius → ↑ wall stress → ↑ O₂ demand**\n• Pressure = systolic (afterload)\n• Radius = diastolic (preload/LVEDV)",
+     "**Nitrates** (↓ preload + afterload)"
+    ],
+    [
+     "Contractility (demand)",
+     "↓ inotropy",
+     "β-blockers, non-DHP CCBs"
+    ],
+    [
+     "Heart rate (demand)",
+     "↓ chronotropy",
+     "β-blockers, non-DHP CCBs, **ivabradine** (no BP effect)"
+    ],
+    [
+     "★ Metabolism",
+     "★ Shift **fatty-acid oxidation → glucose oxidation** (less O₂ per ATP)",
+     "**Trimetazidine** (ranolazine)"
+    ]
+   ],
+   "star": true,
+   "w": 2
+  },
+  {
+   "t": "flow",
+   "title": "Nitrates: mechanism",
+   "nodes": [
+    {
+     "x": "Nitrate (NTG, ISDN, ISMN)",
+     "c": "gray"
+    },
+    {
+     "x": "Denitration (glutathione S-transferase, ALDH2) → **NO**"
+    },
+    {
+     "x": "NO activates guanylyl cyclase → ↑ **cGMP**",
+     "c": "green"
+    },
+    {
+     "x": "Smooth muscle relaxation (+ ↓ platelet aggregation)"
+    },
+    {
+     "alt": [
+      {
+       "x": "Veins: ↓ preload → ↓ diastolic wall stress",
+       "c": "green"
+      },
+      {
+       "x": "Arteries: ↓ afterload → ↓ systolic wall stress",
+       "c": "green"
+      },
+      {
+       "x": "Coronaries: relieve spasm → ↑ supply",
+       "c": "green"
+      }
+     ]
+    }
+   ],
+   "note": "Two main actions: ↓ demand and ↑ supply. PDE5 inhibitors (sildenafil) also ↑ cGMP → never combine (severe hypotension)."
+  },
+  {
+   "t": "flow",
+   "title": "Thrombus formation & antiplatelet targets",
+   "nodes": [
+    {
+     "x": "Plaque rupture / endothelial injury",
+     "c": "gray"
+    },
+    {
+     "x": "**Adhesion**: platelet monolayer"
+    },
+    {
+     "x": "**Activation**: ADP, TXA₂, thrombin, epinephrine recruit platelets",
+     "c": "amber"
+    },
+    {
+     "alt": [
+      {
+       "x": "✕ Aspirin (TXA₂)",
+       "c": "red"
+      },
+      {
+       "x": "✕ Clopidogrel, prasugrel, ticagrelor (P2Y12/ADP)",
+       "c": "red"
+      }
+     ]
+    },
+    {
+     "x": "**Aggregation**: GP IIb/IIIa binds fibrinogen\n✕ abciximab, eptifibatide, tirofiban",
+     "c": "red"
+    },
+    {
+     "x": "Platelet plug + coagulation → **thrombus**",
+     "c": "dark"
+    }
+   ],
+   "note": "GP IIb/IIIa = final common pathway. Antiplatelets work when VASP stays phosphorylated (↑ cAMP)."
+  },
+  {
+   "t": "tbl",
+   "title": "★ Where anticoagulants act",
+   "cols": [
+    "Drug",
+    "Target"
+   ],
+   "rows": [
+    [
+     "Heparin (UFH, LMWH)",
+     "Indirect: via **antithrombin** → ↓ activated IIa, IXa, Xa (right side of cascade)"
+    ],
+    [
+     "Fondaparinux",
+     "Indirect (antithrombin) → Xa"
+    ],
+    [
+     "★ Rivaroxaban, apixaban, edoxaban (-xaban)",
+     "★ **Direct factor Xa** inhibitors (oral)"
+    ],
+    [
+     "Dabigatran (oral); bivalirudin, argatroban (IV)",
+     "**Direct thrombin (IIa)** inhibitors"
+    ],
+    [
+     "Warfarin",
+     "Blocks **VKORC1** → ↓ synthesis of II, VII, IX, X, protein C & S (left side)"
+    ]
+   ],
+   "star": true,
+   "w": 2
+  },
+  {
+   "t": "flow",
+   "title": "Fibrinolysis",
+   "nodes": [
+    {
+     "x": "Fibrinolytic (tPA, streptokinase)",
+     "c": "gray"
+    },
+    {
+     "x": "Activates **plasminogen**",
+     "c": "green"
+    },
+    {
+     "x": "**Plasmin** (proteolytic enzyme)"
+    },
+    {
+     "x": "Cleaves **fibrin** cross-links"
+    },
+    {
+     "x": "Clot loses integrity → **lysis**",
+     "c": "dark"
+    }
+   ],
+   "note": "Works best on fresh clots: within 3 h for stroke, <12 h of chest pain for MI. Older clots have more cross-linking."
+  },
+  {
+   "t": "flow",
+   "title": "Cholesterol pathway & where antilipids act",
+   "nodes": [
+    {
+     "x": "Acetyl-CoA",
+     "c": "gray"
+    },
+    {
+     "x": "Mevalonate (rate-limiting)",
+     "a": "HMG-CoA reductase ✕ statins"
+    },
+    {
+     "x": "Cholesterol → VLDL"
+    },
+    {
+     "x": "VLDL → LDL",
+     "a": "✕ niacin (VLDL secretion)"
+    },
+    {
+     "x": "LDL cleared by liver **LDL receptors**",
+     "c": "green",
+     "a": "↑ receptors: statins, resins, PCSK9 inhibitors"
+    }
+   ],
+   "note": "Ezetimibe blocks gut cholesterol absorption (NPC1L1); resins block bile acid reabsorption; fibrates activate PPAR-α (↓ TG)."
+  },
+  {
+   "t": "h",
+   "x": "B. Drug summary"
+  },
+  {
+   "t": "tbl",
+   "title": "Nitrate preparations",
+   "cols": [
+    "Drug / form",
+    "Dose",
+    "Duration",
+    "Use"
+   ],
+   "rows": [
+    [
+     "Nitroglycerin **sublingual**",
+     "0.15–1.2 mg",
+     "10–30 min (shortest)",
+     "**Immediate relief** of angina (avoids first pass)"
+    ],
+    [
+     "Isosorbide dinitrate sublingual",
+     "2.5–5 mg",
+     "1.5–2 h",
+     "Acute chest pain, as needed"
+    ],
+    [
+     "Nitroglycerin slow-release",
+     "10–25 mg/24 h",
+     "8–10 h",
+     "Prophylaxis"
+    ],
+    [
+     "Isosorbide dinitrate oral",
+     "10–60 mg q4–6 h",
+     "4–6 h",
+     "Prophylaxis"
+    ],
+    [
+     "★ Isosorbide mononitrate oral",
+     "30 mg q12 h",
+     "6–10 h",
+     "★ **Maintenance**; prevents recurrent attacks (beyond 48 h); 100% F"
+    ],
+    [
+     "IV nitroglycerin / IV ISDN",
+     "1–2 mg/h (max 8–10)",
+     "Stops when infusion stops",
+     "**Acute MI, HF** in ER (first 24–48 h); severe rest angina"
+    ]
+   ],
+   "w": 2,
+   "note": "Oral nitrates: low F (~20%) – high first pass (hepatic organic nitrate reductase); excreted by kidney as glucuronides."
+  },
+  {
+   "t": "tbl",
+   "title": "Nitrates: pharmacology",
+   "cols": [
+    "Aspect",
+    "Key point"
+   ],
+   "rows": [
+    [
+     "Effects",
+     "Venodilation (low dose) + arteriolar dilation (high dose) → ↓ preload & afterload; coronary dilation; ↓ platelet aggregation; relaxes bronchi, GIT"
+    ],
+    [
+     "Uses",
+     "Effort angina (↓ demand – main), variant angina (relieve spasm), unstable angina, acute MI, CHF"
+    ],
+    [
+     "Adverse effects",
+     "**Throbbing headache** (most common; meningeal/temporal dilation), lightheadedness, orthostatic hypotension, reflex tachycardia"
+    ],
+    [
+     "★ Tolerance",
+     "★ Develops after a few hours of continuous use → thiol (SH) depletion, ↑ free radicals, ↓ CGRP → **remove patches** (nitrate-free interval)"
+    ],
+    [
+     "★ NO (bonus effects)",
+     "Second messenger; anti-thrombotic, anti-atherogenic (↓ SMC proliferation, ↓ monocyte adhesion, antioxidant)"
+    ],
+    [
+     "Contraindications",
+     "**SBP < 90**, severe brady-/tachycardia, **RV infarction** (inferior MI with right-lead ST↑), **sildenafil within 24 h**"
+    ],
+    [
+     "Mortality benefit",
+     "**None** – symptom relief only"
+    ]
+   ],
+   "w": 2
+  },
+  {
+   "t": "tbl",
+   "title": "β-blockers & CCBs in angina",
+   "cols": [
+    "Drug",
+    "MOA",
+    "Use",
+    "Cautions"
+   ],
+   "rows": [
+    [
+     "Metoprolol, atenolol, bisoprolol, betaxolol (**MABB**)",
+     "Cardioselective, **no ISA** → ↓ HR, BP, contractility",
+     "**First-line antianginal**; ↓ re-infarction and **↓ MI mortality**",
+     "Fatigue, insomnia, dreams, ED; avoid with hypotension"
+    ],
+    [
+     "Esmolol",
+     "IV β1 blocker",
+     "Acute settings",
+     "—"
+    ],
+    [
+     "Propranolol",
+     "Non-selective β",
+     "Angina prophylaxis",
+     "Asthma, AV block, HF"
+    ],
+    [
+     "★ Verapamil",
+     "Non-DHP CCB; ★ ↓ contractility, SA rate, AV conduction",
+     "Angina, **AF/flutter rate** (greatest AV suppression), SVT",
+     "**Avoid in HF / low EF** (most negative inotropy); constipation"
+    ],
+    [
+     "★ Diltiazem",
+     "Non-DHP CCB; ★ ↓ chest pain",
+     "Angina; **sinus tachycardia** when β-blocker contraindicated (greatest SA suppression)",
+     "Bradycardia; avoid in HF"
+    ],
+    [
+     "Nifedipine (DHP)",
+     "Vascular > cardiac",
+     "Variant angina (greatest coronary dilation)",
+     "Short-acting form ↑ events in unstable angina; reflex tachycardia"
+    ],
+    [
+     "Amlodipine, felodipine",
+     "Long-acting DHP",
+     "Prophylaxis of angina, HTN",
+     "Edema"
+    ],
+    [
+     "Nimodipine",
+     "Cerebral vasodilation",
+     "Cerebral vasospasm",
+     "—"
+    ]
+   ],
+   "w": 2,
+   "note": "Combine nitrates with a β-blocker or non-DHP CCB: they cancel the nitrate's reflex tachycardia, while nitrates offset the ↑ end-diastolic volume. NDHP CCB + β-blocker → bradycardia, AV block."
+  },
+  {
+   "t": "tbl",
+   "title": "CCB cardiac profile",
+   "cols": [
+    "CCB",
+    "Coronary dilation",
+    "↓ Contractility",
+    "↓ SA node",
+    "↓ AV node"
+   ],
+   "rows": [
+    [
+     "Verapamil",
+     "++++",
+     "**++++**",
+     "++++",
+     "**+++++**"
+    ],
+    [
+     "Diltiazem",
+     "+++",
+     "++",
+     "**+++++**",
+     "++++"
+    ],
+    [
+     "Nifedipine",
+     "**+++++**",
+     "+",
+     "+",
+     "0"
+    ]
+   ],
+   "note": "All dilate coronaries → all treat Prinzmetal angina."
+  },
+  {
+   "t": "tbl",
+   "title": "Newer anti-anginals & ACEI/ARB",
+   "cols": [
+    "Drug",
+    "MOA",
+    "Use",
+    "Notes"
+   ],
+   "rows": [
+    [
+     "★ Trimetazidine",
+     "★ **pFOX inhibitor**: blocks LC-3KAT (last enzyme of FFA β-oxidation) → shifts to **glucose oxidation**; ↑ PDH",
+     "Stable angina add-on",
+     "↓ O₂ per ATP, ↓ lactate/H⁺, ↓ Ca²⁺ overload; anti-radical, anti-apoptotic; improves EF"
+    ],
+    [
+     "★ Ranolazine",
+     "★ Blocks **late Na⁺ current** → no Na⁺ overload → ↓ Na⁺/Ca²⁺ exchange → no Ca²⁺ overload",
+     "Chronic stable angina (2nd line)",
+     "↑ pain-free exercise; **QT prolongation** (no torsades); CYP3A4 inhibitors ↑ levels"
+    ],
+    [
+     "Ivabradine",
+     "Selective **If (funny) Na⁺ channel** blocker in SA node → ↓ HR",
+     "Angina when β-blocker unsuitable (asthma, low BP); sinus tachycardia",
+     "**No BP/hemodynamic effect**"
+    ],
+    [
+     "Nicorandil",
+     "NO release + **K⁺ channel opener**",
+     "Angina (Europe, Japan)",
+     "Seldom used"
+    ],
+    [
+     "ACEIs / ARBs",
+     "↓ ventricular **remodeling**, ↓ PAI-1, ↓ sympathetic",
+     "Post-MI, LVEF <40%, DM, HTN, CKD",
+     "Not antianginal; **not in first 6 h of MI** (hypotension); titrate over 24–48 h"
+    ]
+   ],
+   "w": 2
+  },
+  {
+   "t": "tbl",
+   "title": "★ Antiplatelet drugs",
+   "cols": [
+    "Drug",
+    "MOA",
+    "Key use",
+    "Adverse effects / notes"
+   ],
+   "rows": [
+    [
+     "★ Aspirin",
+     "**Irreversibly acetylates COX** → ↓ TXA₂",
+     "ACS, secondary prevention; 160–325 mg **chewed** in acute MI",
+     "★ GI bleeding/ulcer, other bleeding, bronchospasm (aspirin-sensitive asthma)\n• Resistance: poor compliance, high platelet turnover"
+    ],
+    [
+     "Clopidogrel",
+     "Prodrug (**CYP2C19**) → **irreversible P2Y12** (ADP) block",
+     "ACS with aspirin (DAPT); NSTEMI 300 mg load → 75 mg/day",
+     "Least side effects; ★ stop 5 days before surgery; grapefruit, CYP polymorphism ↓ effect"
+    ],
+    [
+     "Ticlopidine",
+     "Prodrug; irreversible P2Y12",
+     "Stroke prevention if aspirin fails",
+     "**TTP, leukopenia**, bleeding → rarely used"
+    ],
+    [
+     "★ Prasugrel",
+     "Prodrug (CYP3A4, one step); irreversible P2Y12",
+     "ACS/PCI",
+     "Major bleeding → ★ **contraindicated with prior TIA/stroke**"
+    ],
+    [
+     "★ Ticagrelor",
+     "**Active**, **reversible** allosteric P2Y12 antagonist; ↑ adenosine",
+     "ACS (oral) with aspirin",
+     "Non-lethal bleeding; stop 3–5 days pre-op; may ↑ bleeding in CKD"
+    ],
+    [
+     "Cangrelor",
+     "Active, reversible P2Y12; **IV**",
+     "PCI",
+     "Offset 30–60 min"
+    ],
+    [
+     "★ Abciximab",
+     "★ **Humanized mAb vs whole GP IIb/IIIa** (+ vitronectin receptor)",
+     "**PCI**, ACS",
+     "Bleeding, thrombocytopenia"
+    ],
+    [
+     "Eptifibatide",
+     "Fibrinogen-chain analog → competitive GP IIb/IIIa block",
+     "Non-Q MI, UA, PCI",
+     "Short t½ → infusion"
+    ],
+    [
+     "Tirofiban",
+     "**RGD** sequence → GP IIb/IIIa block (most used in PH)",
+     "Non-Q MI, UA (medical)",
+     "Short t½ → infusion"
+    ],
+    [
+     "★ Dipyridamole",
+     "★ **PDE inhibitor** + ↓ adenosine uptake → ↑ cAMP (antiplatelet), ↑ cGMP (vasodilation)",
+     "**Stress thallium test**; + aspirin (stroke), + warfarin (prosthetic valves)",
+     "**Coronary steal** → not for angina"
+    ],
+    [
+     "★ Cilostazol",
+     "★ **PDE3 inhibitor** → antiplatelet + vasodilator",
+     "**DOC for intermittent claudication (PAOD)**",
+     "—"
+    ]
+   ],
+   "star": true,
+   "w": 2,
+   "note": "GP IIb/IIIa inhibitors: contraindicated in any bleeding disorder, recent bleeding/stroke/surgery (<30 days), platelets <150,000."
+  },
+  {
+   "t": "tbl",
+   "title": "★ P2Y12 (ADP receptor) inhibitors compared",
+   "cols": [
+    "Drug",
+    "Form",
+    "Inhibition",
+    "Offset",
+    "Stop before surgery",
+    "Side effect"
+   ],
+   "rows": [
+    [
+     "Clopidogrel",
+     "Prodrug (CYP2C19)",
+     "Irreversible",
+     "3–10 days",
+     "5 days",
+     "Least"
+    ],
+    [
+     "Ticlopidine",
+     "Prodrug",
+     "Irreversible",
+     "7–14 days",
+     "7 days",
+     "TTP, leukopenia, hemorrhage"
+    ],
+    [
+     "Prasugrel",
+     "Prodrug (CYP3A4)",
+     "Irreversible",
+     "5–10 days",
+     "5 days",
+     "Major + minor bleeding"
+    ],
+    [
+     "Ticagrelor",
+     "Active (oral)",
+     "**Reversible**",
+     "3–4 days",
+     "3–5 days",
+     "Non-lethal bleeding"
+    ],
+    [
+     "Cangrelor",
+     "Active (IV)",
+     "**Reversible**",
+     "30–60 min",
+     "No delay",
+     "—"
+    ]
+   ],
+   "star": true,
+   "w": 2,
+   "note": "No dose adjustment in kidney failure (limited data if dialysis/CrCl <15). Unlike aspirin, no effect on prostaglandins."
+  },
+  {
+   "t": "tbl",
+   "title": "★ Anticoagulants",
+   "cols": [
+    "Drug",
+    "MOA",
+    "Route / monitoring",
+    "Key use",
+    "Toxicity / reversal"
+   ],
+   "rows": [
+    [
+     "★ Unfractionated heparin",
+     "★ Binds **antithrombin** → inhibits **IIa and Xa** (long chain reaches both)",
+     "IV/SC; **aPTT**",
+     "ACS, VTE, PCI; **pregnancy**; bridging to warfarin",
+     "Bleeding, **HIT** (paradoxical thrombosis), osteoporosis, alopecia → **protamine** 1 mg/100 U"
+    ],
+    [
+     "★ LMWH (enoxaparin, dalteparin, tinzaparin)",
+     "★ Mainly **Xa** (short chain), less thrombin",
+     "SC; usually none (anti-Xa)",
+     "UA/NSTEMI, VTE, pregnancy",
+     "Protamine only partial"
+    ],
+    [
+     "Fondaparinux",
+     "Synthetic pentasaccharide; antithrombin → Xa",
+     "SC",
+     "UA/NSTEMI, VTE",
+     "No specific reversal"
+    ],
+    [
+     "Bivalirudin",
+     "Bivalent **direct thrombin** inhibitor",
+     "IV; rapid, short",
+     "Adjunct in PCI",
+     "Not available in PH"
+    ],
+    [
+     "Argatroban",
+     "Small-molecule direct thrombin inhibitor",
+     "IV; aPTT; liver clearance",
+     "**HIT**",
+     "Bleeding"
+    ],
+    [
+     "Dabigatran",
+     "★ Prodrug (etexilate) → **direct thrombin** inhibitor (oral)",
+     "Fixed BID; no monitoring",
+     "Non-valvular AF, VTE",
+     "**Idarucizumab**; avoid in severe renal impairment (80% renal)"
+    ],
+    [
+     "★ Rivaroxaban",
+     "★ Direct **Xa** inhibitor (oral)",
+     "Fixed OD; F 80% with food",
+     "AF stroke prevention, VTE, ★ post hip/knee surgery",
+     "**Andexanet alfa**"
+    ],
+    [
+     "★ Apixaban",
+     "★ Direct **Xa** inhibitor (oral)",
+     "Fixed BID",
+     "AF, VTE; good in **CKD** (25% renal)",
+     "Andexanet alfa"
+    ],
+    [
+     "★ Warfarin",
+     "Blocks **VKORC1** → ↓ II, VII, IX, X, C, S",
+     "Oral; **PT/INR** (target 2–2.5)",
+     "**Valvular AF** (mitral stenosis, mechanical valve), AF",
+     "★ **Teratogenic** (use heparin in pregnancy), bleeding, skin necrosis, renal calcification → **vitamin K**, FFP, PCC, rFVIIa"
+    ]
+   ],
+   "star": true,
+   "w": 2
+  },
+  {
+   "t": "tbl",
+   "title": "UFH vs LMWH",
+   "cols": [
+    "",
+    "Unfractionated heparin",
+    "LMWH"
+   ],
+   "rows": [
+    [
+     "Target",
+     "IIa + Xa",
+     "Mostly Xa"
+    ],
+    [
+     "SC bioavailability",
+     "Less",
+     "More"
+    ],
+    [
+     "Route",
+     "IV, SC",
+     "SC"
+    ],
+    [
+     "Monitoring",
+     "aPTT",
+     "None (anti-Xa if needed)"
+    ],
+    [
+     "Reversal",
+     "Protamine sulfate",
+     "Partial with protamine"
+    ]
+   ]
+  },
+  {
+   "t": "tbl",
+   "title": "★ Warfarin vs NOACs",
+   "cols": [
+    "",
+    "Warfarin",
+    "Dabigatran",
+    "Rivaroxaban",
+    "Apixaban"
+   ],
+   "rows": [
+    [
+     "Target",
+     "VKORC1",
+     "Thrombin",
+     "Factor Xa",
+     "Factor Xa"
+    ],
+    [
+     "Prodrug",
+     "No",
+     "**Yes** (only prodrug NOAC)",
+     "No",
+     "No"
+    ],
+    [
+     "Bioavailability",
+     ">95%",
+     "6.5%",
+     "80%",
+     "66%"
+    ],
+    [
+     "t½",
+     "**~40 h** (36–40)",
+     "12–14 h",
+     "7–13 h",
+     "8–13 h"
+    ],
+    [
+     "Monitoring / dosing",
+     "PT/INR; variable OD",
+     "Fixed BID",
+     "Fixed OD",
+     "Fixed BID"
+    ],
+    [
+     "★ Elimination",
+     "★ **Hepatic**",
+     "★ **80% renal**",
+     "★ **67% renal, 33% fecal**",
+     "★ **25% renal, 75% fecal**"
+    ],
+    [
+     "Food / drug interactions",
+     "Vit K foods; CYP2C9, 3A4, 1A2",
+     "P-gp",
+     "CYP3A4 + P-gp",
+     "CYP3A4 + P-gp"
+    ],
+    [
+     "Bleeding risk",
+     "High",
+     "Lower (110 mg) / same (150 mg)",
+     "Lower",
+     "Lower"
+    ],
+    [
+     "★ Antidote",
+     "**Vitamin K**",
+     "**Idarucizumab**",
+     "**Andexanet alfa**",
+     "**Andexanet alfa**"
+    ]
+   ],
+   "star": true,
+   "w": 2,
+   "note": "NOACs: rapid on/offset (no bridging), short t½ (stop 24 h before surgery), fixed dose. Warfarin needs heparin bridging (factor half-lives: VII 6 h, IX 24 h, X 40 h, II 60 h)."
+  },
+  {
+   "t": "tbl",
+   "title": "★ Fibrinolytics",
+   "cols": [
+    "Drug",
+    "Generation / source",
+    "Fibrin specific",
+    "Antigenic / hypotension",
+    "Notes"
+   ],
+   "rows": [
+    [
+     "★ Streptokinase",
+     "1st; streptococci",
+     "**No** (severe fibrinogen depletion)",
+     "**Yes / yes** (most antigenic)",
+     "Cheapest; fever, allergy, more bleeding; longest t½ (23 min); prior exposure/strep infection → antibodies"
+    ],
+    [
+     "Urokinase",
+     "1st; human enzyme (kidney), E. coli culture",
+     "No",
+     "No / no",
+     "Massive PE with unstable hemodynamics"
+    ],
+    [
+     "★ Anistreplase (APSAC)",
+     "2nd; plasminogen + bacterial streptokinase (acylated)",
+     "No",
+     "**Yes** / no",
+     "Acyl group hydrolyzes to free the active complex"
+    ],
+    [
+     "★ Alteplase (tPA)",
+     "2nd; recombinant human t-PA",
+     "++",
+     "No / no",
+     "Bolus + infusion; t½ <5 min"
+    ],
+    [
+     "★ Reteplase",
+     "3rd; recombinant t-PA",
+     "+",
+     "No / no",
+     "t½ 13–16 min; patency 84%"
+    ],
+    [
+     "★ Tenecteplase (TNK-tPA)",
+     "3rd; recombinant (CHO cells)",
+     "**+++ (most)**",
+     "No / no",
+     "**Single bolus**; fewer bleeds, same ICH rate; patency 85%"
+    ]
+   ],
+   "star": true,
+   "w": 2,
+   "note": "Indications: STEMI if PCI unavailable (<12 h of pain), PE with hemodynamic instability, ischemic stroke <3 h, severe DVT. Bleeding = most important hazard; rule out cerebral hemorrhage first."
+  },
+  {
+   "t": "tbl",
+   "title": "Antihyperlipidemic drugs",
+   "cols": [
+    "Drug",
+    "MOA",
+    "Lipid effect",
+    "Uses",
+    "Adverse effects / notes"
+   ],
+   "rows": [
+    [
+     "★ Statins",
+     "★ HMG-CoA analogs → **inhibit HMG-CoA reductase** (rate-limiting) → ↑ **LDL receptors**",
+     "↓↓ LDL, ↓ VLDL, ↑ HDL",
+     "LDL lowering, ACS (atorvastatin 80 mg), plaque stabilization",
+     "**Myopathy** (most common; ↑ with verapamil, amiodarone, gemfibrozil), ↑ transaminases; avoid in liver failure; **give at night**\n• ★ Pleiotropic: plaque stability, ↓ CRP, better endothelium"
+    ],
+    [
+     "Niacin (B3)",
+     "↓ VLDL secretion; ↓ HDL catabolism; ↑ tPA, ↓ fibrinogen",
+     "↓ LDL, ↓ VLDL/TG, **↑ HDL (most)**",
+     "Familial hypercholesterolemia (with resin/statin), mixed lipemia",
+     "**Flushing** (cutaneous vasodilation), pruritus, acanthosis nigricans, hyperglycemia, **hyperuricemia**, hepatotoxicity, amblyopia"
+    ],
+    [
+     "★ Fibrates (fenofibrate, gemfibrozil, bezafibrate, clofibrate)",
+     "Activate **PPAR-α** → ↑ LPL, ↓ apo C-III, ↑ apo A-I/A-II",
+     "**↓↓ TG**, ↑ HDL; little LDL effect",
+     "**Hypertriglyceridemia** (>400 → pancreatitis risk), low HDL, metabolic syndrome",
+     "Nausea (most common), rash (gemfibrozil), myopathy, **gallstones**; ★ statin + gemfibrozil → **rhabdomyolysis** (use fenofibrate)"
+    ],
+    [
+     "★ Bile acid resins (cholestyramine, colestipol, colesevelam)",
+     "★ **Bind bile acids** in gut → ↑ bile acid synthesis from cholesterol → ↑ LDL receptors",
+     "↓ LDL; may ↑ TG; no HDL effect",
+     "Isolated ↑ LDL; pruritus of cholestasis; digitalis toxicity; colesevelam ↓ HbA1c",
+     "**Constipation**, ↓ absorption of many drugs (warfarin, digoxin, thiazides, thyroxine) and vit K/folate; not absorbed (safe in children)"
+    ],
+    [
+     "★ Ezetimibe",
+     "★ Blocks **NPC1L1** → ↓ intestinal cholesterol absorption",
+     "↓ LDL",
+     "2nd line; **+ statin** → further ↓ LDL and ↓ CV events",
+     "10 mg/day; t½ 22 h; not CYP450; LFTs with statins"
+    ],
+    [
+     "★ PCSK9 inhibitors (evolocumab, alirocumab)",
+     "★ mAbs bind PCSK9 → **LDL receptors not degraded**, recycled",
+     "↓ LDL up to 70%, ↓ Lp(a)",
+     "3rd line / last resort: FH, ASCVD despite statin + ezetimibe",
+     "URTI/flu-like, injection site, neurocognitive; SC q2–4 wk; expensive"
+    ]
+   ],
+   "w": 2
+  },
+  {
+   "t": "tbl",
+   "title": "Statins compared",
+   "cols": [
+    "Statin",
+    "Form",
+    "Metabolism",
+    "Notes"
+   ],
+   "rows": [
+    [
+     "Lovastatin, simvastatin",
+     "Inactive lactone **prodrugs**",
+     "CYP3A4",
+     "Grapefruit ↑ levels"
+    ],
+    [
+     "Pravastatin",
+     "Active (open ring)",
+     "Sulfation",
+     "—"
+    ],
+    [
+     "Fluvastatin",
+     "Active",
+     "CYP2C9",
+     "Completely absorbed"
+    ],
+    [
+     "Atorvastatin",
+     "Active (fluorinated)",
+     "CYP3A4",
+     "★ t½ **14 h**; grapefruit ↑ levels"
+    ],
+    [
+     "Rosuvastatin",
+     "Active (fluorinated)",
+     "CYP2C9",
+     "★ t½ **19 h**; **most efficacious**"
+    ]
+   ],
+   "note": "Others: t½ 1–3 h. CYP3A4 inhibitors (macrolides, azoles, cyclosporine, tacrolimus, protease inhibitors, grapefruit) ↑ statin toxicity."
+  },
+  {
+   "t": "h",
+   "x": "C. Pearls"
+  },
+  {
+   "t": "tbl",
+   "title": "★ ACS management summary",
+   "cols": [
+    "UA / NSTEMI",
+    "STEMI"
+   ],
+   "rows": [
+    [
+     "**Antiplatelets** (aspirin + clopidogrel)",
+     "**Open the artery**: PCI (first choice) or fibrinolysis (streptokinase) if PCI not available"
+    ],
+    [
+     "**Anticoagulant** (LMWH – enoxaparin, fondaparinux)",
+     "Prevent re-occlusion: heparin + dual antiplatelets"
+    ],
+    [
+     "Statin (atorvastatin 80 mg)",
+     "Statin (atorvastatin 80 mg)"
+    ],
+    [
+     "Anti-anginals ↓ O₂ demand",
+     "Anti-anginals ↓ O₂ demand"
+    ]
+   ],
+   "star": true,
+   "w": 2,
+   "note": "PCI: door-to-balloon ≤60 min. Fibrinolysis only when PCI can't be done in time (door-to-needle <10 min)."
+  },
+  {
+   "t": "tbl",
+   "title": "Antidotes & reversal",
+   "cols": [
+    "Drug",
+    "Reversal"
+   ],
+   "rows": [
+    [
+     "Heparin (UFH)",
+     "Protamine sulfate"
+    ],
+    [
+     "LMWH",
+     "Protamine (partial)"
+    ],
+    [
+     "★ Warfarin",
+     "**Vitamin K1 (phytonadione)**, FFP, PCC, rFVIIa"
+    ],
+    [
+     "★ Dabigatran",
+     "**Idarucizumab**"
+    ],
+    [
+     "★ Rivaroxaban, apixaban",
+     "**Andexanet alfa**"
+    ]
+   ],
+   "note": "Mnemonic: Calvin Klein = Coumadin → vitamin K."
+  },
+  {
+   "t": "tbl",
+   "title": "Contraindications to remember",
+   "cols": [
+    "Drug",
+    "Avoid when"
+   ],
+   "rows": [
+    [
+     "Nitrates",
+     "SBP <90, RV/inferior MI, sildenafil within 24 h"
+    ],
+    [
+     "★ Prasugrel",
+     "History of **TIA or stroke**"
+    ],
+    [
+     "Verapamil, diltiazem",
+     "Heart failure / low EF; with β-blocker in sick sinus"
+    ],
+    [
+     "GP IIb/IIIa inhibitors",
+     "Any bleeding disorder; stroke/surgery/bleeding in last 30 days; platelets <150,000"
+    ],
+    [
+     "★ Fibrinolytics (absolute)",
+     "★ **Any prior hemorrhagic stroke**, other stroke <1 year, active bleeding, aortic dissection"
+    ],
+    [
+     "Fibrinolytics (caution)",
+     "BP >180/110, INR >2.5, recent trauma/surgery, pregnancy, prior streptokinase (5 days–2 years)"
+    ],
+    [
+     "★ Warfarin",
+     "**Pregnancy** (crosses placenta → bleeding, bone defects)"
+    ],
+    [
+     "NOACs",
+     "Mitral stenosis or mechanical valves (use warfarin)"
+    ],
+    [
+     "Statins",
+     "Liver failure, pregnancy"
+    ],
+    [
+     "Niacin",
+     "Diabetes, gout"
+    ],
+    [
+     "ACEI/ARB post-MI",
+     "First 6 hours (hypotension)"
+    ]
+   ],
+   "w": 2
+  },
+  {
+   "t": "tbl",
+   "title": "Drug of choice / classic pairs",
+   "cols": [
+    "Situation",
+    "Drug"
+   ],
+   "rows": [
+    [
+     "Immediate relief of angina",
+     "Sublingual nitroglycerin"
+    ],
+    [
+     "Maintenance nitrate",
+     "Isosorbide mononitrate"
+    ],
+    [
+     "First-line antianginal (mortality benefit)",
+     "β-blocker (MABB)"
+    ],
+    [
+     "Angina + asthma + low BP",
+     "Ivabradine"
+    ],
+    [
+     "Claudication (PAOD)",
+     "Cilostazol"
+    ],
+    [
+     "Stress thallium test",
+     "Dipyridamole"
+    ],
+    [
+     "Anticoagulant in pregnancy",
+     "UFH or LMWH"
+    ],
+    [
+     "HIT",
+     "Argatroban"
+    ],
+    [
+     "Valvular AF / mechanical valve",
+     "Warfarin"
+    ],
+    [
+     "Non-valvular AF",
+     "NOAC (preferred) or warfarin"
+    ],
+    [
+     "AF anticoagulation in CKD",
+     "Apixaban (or warfarin)"
+    ],
+    [
+     "Very high TG (pancreatitis risk)",
+     "Fenofibrate"
+    ],
+    [
+     "Fibrate to combine with a statin",
+     "Fenofibrate (not gemfibrozil)"
+    ],
+    [
+     "Most efficacious statin",
+     "Rosuvastatin"
+    ],
+    [
+     "Most fibrin-specific lytic",
+     "Tenecteplase"
+    ]
+   ],
+   "w": 2
+  },
+  {
+   "t": "tbl",
+   "title": "★ Effects of antilipid drugs",
+   "cols": [
+    "Effect",
+    "Drugs"
+   ],
+   "rows": [
+    [
+     "↓ LDL",
+     "Statins, niacin, resins, ezetimibe, PCSK9 inhibitors"
+    ],
+    [
+     "↓ TG",
+     "Fibrates, omega-3 fatty acids (fish oil)"
+    ],
+    [
+     "↑ HDL",
+     "Niacin, fibrates, statins"
+    ]
+   ],
+   "star": true,
+   "note": "All antilipid drugs ↓ LDL EXCEPT fibrates. LDL targets: very high risk <55, high <70, moderate <100, low <116 mg/dL."
+  }
+ ]
+}

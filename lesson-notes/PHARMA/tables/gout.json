@@ -1,0 +1,477 @@
+{
+ "slug": "gout",
+ "title": "Anti-Gout Drugs",
+ "by": "Dr. Chiong-Manaysay",
+ "blocks": [
+  {
+   "t": "h",
+   "x": "A. Core concepts"
+  },
+  {
+   "t": "tbl",
+   "title": "Gout basics",
+   "cols": [
+    "Concept",
+    "Key point"
+   ],
+   "rows": [
+    [
+     "Definition",
+     "Recurrent acute arthritis from **monosodium urate (MSU)** deposits in joints/cartilage; usually with hyperuricemia"
+    ],
+    [
+     "Risk factors",
+     "Alcohol, purine-rich diet, **thiazide diuretics**, family history"
+    ],
+    [
+     "Diagnosis",
+     "↑ serum uric acid + joint aspirate: needle-shaped, **negatively birefringent** MSU crystals"
+    ],
+    [
+     "Saturation",
+     "Urate precipitates above ~**6.8 mg/dL** (quoted as 6–7)"
+    ],
+    [
+     "Target serum urate",
+     "**< 6 mg/dL**; **< 5 mg/dL** with tophi"
+    ],
+    [
+     "Goals",
+     "Acute: relieve pain/inflammation • Chronic: prevent recurrence, lower uric acid"
+    ]
+   ]
+  },
+  {
+   "t": "tbl",
+   "title": "Acute vs chronic gout",
+   "cols": [
+    "",
+    "Acute attack",
+    "Chronic gout"
+   ],
+   "rows": [
+    [
+     "★ Onset",
+     "★ **Sudden, often at night**",
+     "Develops over years (repeated attacks)"
+    ],
+    [
+     "Site",
+     "**1st MTP (podagra)**; ankle, knee, wrist",
+     "Polyarticular; **tophi** in joints, tendons, ear"
+    ],
+    [
+     "Inflammation",
+     "Intense **neutrophilic** infiltrate",
+     "Chronic granulomatous (giant cells around tophi)"
+    ],
+    [
+     "Course",
+     "Self-limiting 3–10 days",
+     "Progressive: deformity, erosive arthritis, urate stones, CKD"
+    ],
+    [
+     "Treatment focus",
+     "**Relieve inflammation**: NSAIDs, colchicine, steroids",
+     "**Lower uric acid**: XO inhibitors, uricosurics, pegloticase"
+    ]
+   ],
+   "w": 2
+  },
+  {
+   "t": "flow",
+   "title": "Uric acid pathway & where drugs act",
+   "nodes": [
+    {
+     "x": "Purines (diet + cell turnover)",
+     "c": "gray"
+    },
+    {
+     "x": "Hypoxanthine"
+    },
+    {
+     "x": "Xanthine",
+     "a": "XO ✕"
+    },
+    {
+     "x": "**URIC ACID**",
+     "c": "dark",
+     "a": "XO ✕"
+    },
+    {
+     "alt": [
+      {
+       "x": "→ **Allantoin** (soluble) via pegloticase",
+       "c": "green"
+      },
+      {
+       "x": "Kidney: probenecid ✕ urate reabsorption → ↑ excretion",
+       "c": "green"
+      },
+      {
+       "x": ">6.8 mg/dL → MSU crystals → flare",
+       "c": "red"
+      }
+     ]
+    }
+   ],
+   "note": "✕ XO = xanthine oxidase, blocked by allopurinol and febuxostat. Colchicine and steroids do NOT lower uric acid; urate-lowering drugs do NOT treat the flare."
+  },
+  {
+   "t": "flow",
+   "title": "How a gout flare happens",
+   "nodes": [
+    {
+     "x": "Hyperuricemia → supersaturation",
+     "c": "gray"
+    },
+    {
+     "x": "MSU crystals deposit in joint"
+    },
+    {
+     "x": "Macrophages engulf crystals → **NLRP3 inflammasome**",
+     "c": "amber"
+    },
+    {
+     "x": "**IL-1β** (and IL-18) released",
+     "c": "red"
+    },
+    {
+     "x": "Neutrophils recruited → **acute flare** (→ tophi)",
+     "c": "dark"
+    }
+   ],
+   "note": "Colchicine blocks neutrophil migration + NLRP3; IL-1 inhibitors block IL-1; NSAIDs and steroids treat inflammation."
+  },
+  {
+   "t": "tbl",
+   "title": "Drugs by mechanism",
+   "cols": [
+    "Mechanism",
+    "Drugs"
+   ],
+   "rows": [
+    [
+     "↓ Uric acid **synthesis** (XO inhibitors)",
+     "**Allopurinol** (main prophylactic drug), **febuxostat**"
+    ],
+    [
+     "↑ Uric acid **excretion** (uricosurics)",
+     "**Probenecid**, sulfinpyrazone, lesinurad"
+    ],
+    [
+     "**Breaks down** uric acid (uricase)",
+     "**Pegloticase** (IV)"
+    ],
+    [
+     "↓ **Leukocyte migration** into joint",
+     "**Colchicine**"
+    ],
+    [
+     "General anti-inflammatory / analgesic",
+     "**NSAIDs**, occasionally **glucocorticoids**; IL-1 inhibitors"
+    ]
+   ]
+  },
+  {
+   "t": "flow",
+   "title": "Treating gout – acute flare",
+   "nodes": [
+    {
+     "x": "**Acute flare**",
+     "c": "red"
+    },
+    {
+     "alt": [
+      {
+       "x": "1st line: **NSAID** (not aspirin)",
+       "c": "green"
+      },
+      {
+       "x": "or **colchicine** (best within 12–24 h)",
+       "c": "green"
+      }
+     ]
+    },
+    {
+     "x": "NSAID/colchicine unsuitable (CKD, ulcer, CV) → **steroid** (oral/intra-articular)",
+     "c": "amber"
+    },
+    {
+     "x": "Refractory → **IL-1 inhibitor** (anakinra, canakinumab)",
+     "c": "gray"
+    }
+   ]
+  },
+  {
+   "t": "flow",
+   "title": "Treating gout – long-term urate lowering",
+   "nodes": [
+    {
+     "x": "Recurrent / chronic gout; start after flare settles",
+     "c": "gray"
+    },
+    {
+     "x": "**Allopurinol** (1st line): 100 mg/day (CKD: 50) → titrate to urate < 6",
+     "c": "green"
+    },
+    {
+     "alt": [
+      {
+       "x": "Allergic/intolerant → **febuxostat**",
+       "c": "amber"
+      },
+      {
+       "x": "Under-excreter, good kidneys → **probenecid**",
+       "c": "amber"
+      }
+     ]
+    },
+    {
+     "x": "Severe refractory tophaceous → **pegloticase IV** (stop oral ULT; check G6PD)",
+     "c": "red"
+    }
+   ],
+   "note": "Always cover with colchicine/NSAID for 3–6 months when starting ULT; never start ULT during a flare."
+  },
+  {
+   "t": "h",
+   "x": "B. Drug summary"
+  },
+  {
+   "t": "tbl",
+   "title": "Acute gout: anti-inflammatory drugs",
+   "cols": [
+    "Drug",
+    "MOA",
+    "Uses",
+    "Adverse effects",
+    "Key notes / dose"
+   ],
+   "rows": [
+    [
+     "Colchicine",
+     "Binds **tubulin** → ↓ microtubule polymerization → ↓ neutrophil chemotaxis, motility, phagocytosis\n• Inhibits **NLRP3** → ↓ IL-1β, IL-18",
+     "**Acute flare – first-line** (best within 12–24 h; up to 36 h)\n• **Prophylaxis** when starting ULT\n• Pseudogout (CPPD)",
+     "• **Diarrhea** (classic), N/V, abdominal pain\n• Serious: marrow suppression, hepatotoxicity, myopathy/rhabdomyolysis, renal toxicity, multiorgan failure",
+     "• **Does NOT affect uric acid**\n• **1.2 mg, then 0.6 mg 1 h later** (max 1.8 mg/1 h); PH tablet 0.5 mg → 2 tabs then 1 tab\n• Prophylaxis 0.6 mg OD–BID; max 2.4 mg/day\n• t½ 9 h; not removed by dialysis\n• Avoid strong **CYP3A4 / P-gp inhibitors**"
+    ],
+    [
+     "★ NSAIDs\n(indomethacin, ibuprofen, naproxen)",
+     "COX-1/COX-2 inhibition → ↓ prostaglandins",
+     "★ **First-line for acute attacks**; relief within hours",
+     "GI, renal, CV toxicity; fluid retention; hypersensitivity",
+     "• **Selective COX-2 preferred** (fewer AEs)\n• ★ **Aspirin is the exception**: raises serum uric acid → avoid\n• Avoid in CKD, PUD/GI bleed, CV disease"
+    ],
+    [
+     "Glucocorticoids\n(prednisone; IA triamcinolone, methylprednisolone)",
+     "↓ inflammatory cells, ↓ neutrophil migration, ↓ PGs, ↓ IL-1β",
+     "Flare when NSAIDs/colchicine contraindicated (**CKD**, ulcer, CV); severe/polyarticular attacks",
+     "↑ glucose, ↑ BP, fluid retention, ↑ appetite, mood changes, infection",
+     "• Prednisone **30–50 mg/day × 1–2 days**, taper over 7–10 days\n• IA: small joint 10 mg; wrist/ankle/elbow 30 mg; knee 40 mg\n• **Rule out septic joint** first\n• Do NOT lower uric acid"
+    ],
+    [
+     "IL-1 inhibitors\n(anakinra, canakinumab, rilonacept)",
+     "Block IL-1 (major mediator of MSU inflammation)",
+     "Flares when standard drugs contraindicated or ineffective (**off-label**; not FDA-approved for gout)",
+     "Infection, injection-site reactions",
+     "• Anakinra 100 mg SC daily × 3 days\n• Canakinumab 150 mg SC once\n• Rilonacept = IL-1 trap"
+    ]
+   ],
+   "w": 2
+  },
+  {
+   "t": "tbl",
+   "title": "★ Urate-lowering therapy (chronic gout)",
+   "cols": [
+    "Drug",
+    "MOA",
+    "PK",
+    "Uses",
+    "Adverse effects / notes"
+   ],
+   "rows": [
+    [
+     "★ Allopurinol",
+     "★ **Purine analog** (hypoxanthine) → **inhibits xanthine oxidase** → ↓ serum and urine uric acid; ↑ hypoxanthine/xanthine (soluble)",
+     "F ~80%; t½ 1–2 h but active **oxypurinol 18–30 h** → once daily; **renal** → adjust in CKD",
+     "**First-line ULT**: chronic and tophaceous gout, frequent flares, urate stones",
+     "★ • GI; **rash ~3%**\n• Rare: hepatotoxicity, interstitial nephritis, marrow suppression\n• **Allopurinol hypersensitivity syndrome (AHS)** – risk: high starting dose, renal dysfunction, diuretics, **HLA-B*58:01**\n• 100 mg/day → titrate q2–5 wk; max 800 mg/day; CKD ≥3 start 50 mg"
+    ],
+    [
+     "★ Febuxostat",
+     "★ **Non-purine**, selective **non-competitive XO inhibitor**; **more potent** than allopurinol",
+     "F >80%; t½ 4–8 h; **hepatic**; <5% unchanged in urine",
+     "**Allopurinol intolerance/allergy**; good in renal impairment (no adjustment mild–moderate)",
+     "• Flares at start, ↑ LFTs, diarrhea, headache, rash\n• **CV safety (black box warning)**\n• 40 mg/day → 80 mg if urate still >6"
+    ],
+    [
+     "Probenecid",
+     "**Uricosuric**: blocks urate **reabsorption** in proximal tubule → ↑ urinary excretion; also ↓ secretion of weak acids",
+     "t½ 5–8 h; hepatic; **needs good renal function**",
+     "**Under-excreters**; when XOIs contraindicated/inadequate (alone or + XOI)",
+     "• **Uric acid stones** → hydrate, keep **urine pH > 6**\n• GI, rash, flares at start\n• ↓ secretion of **penicillin, methotrexate**\n• Not for over-producers; start after the attack settles\n• 500 mg/day → 1 g/day"
+    ],
+    [
+     "Lesinurad",
+     "Selective **URAT1** inhibitor (proximal tubule)",
+     "—",
+     "Adjunct **only with an XO inhibitor**",
+     "Withdrawn from US market (2019); not for asymptomatic hyperuricemia"
+    ],
+    [
+     "★ Pegloticase",
+     "★ **Recombinant PEGylated uricase**: uric acid → **allantoin** (very soluble); PEG ↑ t½, ↓ immunogenicity",
+     "**IV only**; t½ 6–14 days; protein degradation (not renal) → urate falls in 24–72 h",
+     "**Severe, refractory** tophaceous gout (shrinks tophi)",
+     "• **Anaphylaxis**/infusion reactions (black box), anti-drug antibodies\n• Gout flares (first 3–6 months)\n• **G6PD deficiency** → hemolysis, methemoglobinemia\n• 8 mg IV q2wk over 120 min; premedicate steroid + antihistamine\n• Don't give with oral ULT; + MTX ↓ antibodies; very expensive"
+    ]
+   ],
+   "star": true,
+   "w": 2,
+   "note": "Humans lack functional uricase. None of these is for asymptomatic hyperuricemia."
+  },
+  {
+   "t": "h",
+   "x": "C. Pearls"
+  },
+  {
+   "t": "tbl",
+   "title": "Allopurinol vs febuxostat",
+   "cols": [
+    "",
+    "Allopurinol",
+    "Febuxostat"
+   ],
+   "rows": [
+    [
+     "Structure",
+     "**Purine** analog (hypoxanthine)",
+     "**Non-purine**"
+    ],
+    [
+     "XO inhibition",
+     "Active metabolite oxypurinol",
+     "Selective, non-competitive; **more potent**"
+    ],
+    [
+     "Elimination",
+     "**Renal** → dose-adjust in CKD",
+     "**Hepatic** → fine in mild–moderate CKD"
+    ],
+    [
+     "Role",
+     "**1st-line** ULT",
+     "Allopurinol intolerance/allergy"
+    ],
+    [
+     "Big warning",
+     "AHS (HLA-B*58:01); azathioprine interaction",
+     "**CV risk** (black box)"
+    ]
+   ],
+   "star": true
+  },
+  {
+   "t": "tbl",
+   "title": "Rules for urate-lowering drugs",
+   "cols": [
+    "Rule",
+    "Why"
+   ],
+   "rows": [
+    [
+     "Do NOT start during an acute attack",
+     "Worsens/prolongs the flare"
+    ],
+    [
+     "Cover with colchicine/NSAID 3–6 months (≥6 mo for allopurinol)",
+     "Starting ULT can trigger flares"
+    ],
+    [
+     "Not for asymptomatic hyperuricemia",
+     "No indication"
+    ],
+    [
+     "Probenecid: hydrate, urine pH > 6",
+     "Prevents uric acid stones"
+    ],
+    [
+     "Pegloticase: stop oral ULT; check G6PD",
+     "Do not combine; H₂O₂ → hemolysis"
+    ]
+   ],
+   "w": 2
+  },
+  {
+   "t": "tbl",
+   "title": "Key interactions",
+   "cols": [
+    "Combination",
+    "Effect"
+   ],
+   "rows": [
+    [
+     "Allopurinol / febuxostat + azathioprine / 6-MP",
+     "XO blocks 6-MP breakdown → marked toxicity → big dose reduction"
+    ],
+    [
+     "Allopurinol + cyclophosphamide",
+     "↑ cyclophosphamide effect/toxicity"
+    ],
+    [
+     "Probenecid + penicillin / methotrexate",
+     "↓ their renal secretion → ↑ levels"
+    ],
+    [
+     "Low-dose aspirin (< 2.6 g/day) + gout",
+     "Urate retention → avoid for analgesia"
+    ],
+    [
+     "Thiazide / loop diuretic",
+     "↑ uric acid; ↑ AHS risk with allopurinol"
+    ],
+    [
+     "Colchicine + CYP3A4 / P-gp inhibitors",
+     "↑ colchicine → toxicity"
+    ],
+    [
+     "Pegloticase + methotrexate",
+     "↓ antibodies → fewer infusion reactions, longer effect"
+    ]
+   ],
+   "w": 2
+  },
+  {
+   "t": "tbl",
+   "title": "Review: gout drug levels",
+   "cols": [
+    "Level",
+    "Drug → key point"
+   ],
+   "rows": [
+    [
+     "1 – Stop production",
+     "Allopurinol, febuxostat → inhibit **xanthine oxidase**"
+    ],
+    [
+     "2 – Help uric acid exit",
+     "Probenecid → ↑ renal excretion; risk of **kidney stones**"
+    ],
+    [
+     "3 – Break it down",
+     "Pegloticase → uric acid to **allantoin**; avoid in **G6PD** deficiency"
+    ],
+    [
+     "4 – Stop the flare",
+     "Colchicine → binds **tubulin**; classic AE **diarrhea** • Steroids → ↓ inflammatory cells, PGs, IL-1β"
+    ],
+    [
+     "5 – Block IL-1",
+     "Anakinra (IL-1 receptor), canakinumab (IL-1β), rilonacept (decoy)"
+    ]
+   ],
+   "w": 2
+  }
+ ]
+}

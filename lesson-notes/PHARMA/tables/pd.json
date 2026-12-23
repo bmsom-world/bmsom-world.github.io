@@ -1,0 +1,719 @@
+{
+ "slug": "pd",
+ "title": "Pharmacodynamics",
+ "by": "Dr. Llamas",
+ "blocks": [
+  {
+   "t": "h",
+   "x": "A. Core concepts"
+  },
+  {
+   "t": "flow",
+   "title": "Pharmacodynamics: what the drug does to the body",
+   "nodes": [
+    {
+     "x": "Drug (D) at site of action"
+    },
+    {
+     "x": "Binds target\n★ receptor = major target",
+     "a": "affinity (Kd)"
+    },
+    {
+     "x": "D–R complex activates\nsignal transduction",
+     "a": "efficacy"
+    },
+    {
+     "x": "Second messengers\namplify, integrate"
+    },
+    {
+     "alt": [
+      {
+       "x": "Therapeutic effect",
+       "c": "green"
+      },
+      {
+       "x": "Toxic / adverse effect",
+       "c": "red"
+      }
+     ]
+    }
+   ],
+   "note": "PD covers mechanism of action, efficacy (Emax), potency (EC50), safety (TI, margin of safety), agonism/antagonism."
+  },
+  {
+   "t": "tbl",
+   "title": "Mechanisms of drug action: physical and chemical",
+   "cols": [
+    "Action",
+    "Examples",
+    "How it works"
+   ],
+   "rows": [
+    [
+     "Mass",
+     "Bulk laxatives",
+     "↑ mass → ↑ GI motility"
+    ],
+    [
+     "Adsorption",
+     "Activated charcoal, kaolin",
+     "Binds drug/toxin → ↓ GI absorption (poisoning)"
+    ],
+    [
+     "Osmotic",
+     "**Mannitol**",
+     "↑ plasma osmolarity → fluid into vessels; ↓ ICP"
+    ],
+    [
+     "Radioactivity",
+     "Radioactive iodine (I-131)",
+     "Toxic goiter, Graves’ disease"
+    ],
+    [
+     "Radiopacity",
+     "Barium sulfate, urografin",
+     "Contrast for imaging (diagnostic)"
+    ],
+    [
+     "Neutralization",
+     "Antacids: Al(OH)3, Mg(OH)2, CaCO3",
+     "Neutralize gastric acid"
+    ],
+    [
+     "★ Acidifying / alkalinizing",
+     "★ NH4Cl / NaHCO3",
+     "Alter urine pH → ↑ or ↓ drug clearance"
+    ],
+    [
+     "Oxidizing",
+     "KMnO4, iodine",
+     "Germicidal; inactivate ingested alkaloids"
+    ],
+    [
+     "Chelation",
+     "EDTA, succimer",
+     "Sequester heavy metals"
+    ]
+   ],
+   "w": 2
+  },
+  {
+   "t": "tbl",
+   "title": "Protein targets of drug action",
+   "cols": [
+    "Target",
+    "Drug action",
+    "Examples"
+   ],
+   "rows": [
+    [
+     "Ion channels",
+     "Block or modulate",
+     "CCBs (block L-type Ca²⁺); benzodiazepines, barbiturates (modulate GABA-A)"
+    ],
+    [
+     "★ Enzymes",
+     "Mostly **inhibit**; also induce or act as false substrate",
+     "★ Statins (HMG-CoA reductase), NSAIDs (COX), PPIs (irreversible H⁺/K⁺ ATPase)"
+    ],
+    [
+     "★ Receptors",
+     "★ **Major target**: agonist or antagonist",
+     "Adrenergic, muscarinic, histamine"
+    ],
+    [
+     "Transporters",
+     "Mostly inhibit",
+     "Omeprazole, cardiac glycosides (Na⁺/K⁺ ATPase), loop diuretics, TCAs, SGLT2 inhibitors"
+    ]
+   ],
+   "w": 2,
+   "star": true
+  },
+  {
+   "t": "tbl",
+   "title": "Enzyme inhibition types",
+   "cols": [
+    "Type",
+    "Key point",
+    "Examples"
+   ],
+   "rows": [
+    [
+     "Non-specific",
+     "Denature any protein",
+     "Heavy metals, strong acids/bases, alcohol, formaldehyde, phenol"
+    ],
+    [
+     "Competitive, equilibrium",
+     "Competes with substrate → new equilibrium",
+     "—"
+    ],
+    [
+     "Competitive, non-equilibrium",
+     "Same catalytic site, cannot be displaced (covalent, high affinity)",
+     "Organophosphates, methotrexate"
+    ],
+    [
+     "Non-competitive",
+     "Binds adjacent (non-catalytic) site → enzyme loses activity",
+     "Acetazolamide, aspirin, indomethacin, theophylline, PTU, disulfiram"
+    ]
+   ],
+   "w": 2
+  },
+  {
+   "t": "tbl",
+   "title": "Receptor families and signal transduction",
+   "cols": [
+    "Receptor",
+    "Speed",
+    "Hallmark",
+    "Examples"
+   ],
+   "rows": [
+    [
+     "Ligand-gated ion channel (ionotropic)",
+     "Milliseconds",
+     "**SPEEDY**: rapid de/hyperpolarization",
+     "Nicotinic ACh receptor"
+    ],
+    [
+     "GPCR (metabotropic)",
+     "Seconds",
+     "**AMPLIFIER**: second messengers, cascade",
+     "Adrenergic (α1–2, β1–3), muscarinic, dopamine, histamine"
+    ],
+    [
+     "Kinase-linked (enzyme-linked)",
+     "Hours",
+     "**MULTIPLE ACTIONS**: phosphorylation cascade → transcription",
+     "Insulin (tyrosine kinase), cytokine receptors"
+    ],
+    [
+     "Nuclear (intracellular)",
+     "Hours",
+     "**LONG LASTING**: alters gene transcription; lipid-soluble ligands",
+     "Steroids (estrogen, androgen), vitamin D"
+    ]
+   ],
+   "w": 2,
+   "note": "All receptor types are transmembrane except nuclear receptors. Second messengers give specificity, diversity, amplification and integration."
+  },
+  {
+   "t": "tbl",
+   "title": "★ Selectivity",
+   "cols": [
+    "Type",
+    "Meaning",
+    "Example"
+   ],
+   "rows": [
+    [
+     "★ Receptor selectivity",
+     "Prefers a receptor subtype",
+     "NE binds α > β; epinephrine binds α and β equally"
+    ],
+    [
+     "Functional selectivity (biased agonism)",
+     "Prefers one signaling pathway of the same receptor",
+     "Some β-adrenoceptor ligands"
+    ]
+   ],
+   "star": true
+  },
+  {
+   "t": "tbl",
+   "title": "★ Receptor regulation: tolerance vs tachyphylaxis",
+   "cols": [
+    "",
+    "Tolerance",
+    "Tachyphylaxis"
+   ],
+   "rows": [
+    [
+     "Onset",
+     "**Chronic, slow**",
+     "**Acute, rapid**"
+    ],
+    [
+     "Exposure",
+     "Repeated exposure",
+     "Even at initial/early doses"
+    ],
+    [
+     "Mechanisms",
+     "Desensitization, downregulation (common), upregulation (less common)",
+     "Phosphorylation, internalization, proteolysis of receptors"
+    ],
+    [
+     "Management",
+     "↑ dose or **drug holiday**",
+     "Drug holiday, then resume"
+    ]
+   ],
+   "w": 2,
+   "star": true
+  },
+  {
+   "t": "h",
+   "x": "B. Dose-response relationships"
+  },
+  {
+   "t": "tbl",
+   "title": "★ Key PD parameters",
+   "cols": [
+    "Parameter",
+    "Measured by",
+    "Relation"
+   ],
+   "rows": [
+    [
+     "★ Efficacy",
+     "Emax (maximal effect)",
+     "↑ Emax = ↑ efficacy (direct); clinically prioritized"
+    ],
+    [
+     "★ Potency",
+     "EC50 (graded) / ED50 (quantal)",
+     "↑ EC50 = ↓ potency (inverse)"
+    ],
+    [
+     "Affinity",
+     "Kd = k−1/k1 (50% receptors occupied)",
+     "↑ Kd = ↓ affinity; affinity = 1/Kd"
+    ],
+    [
+     "Intrinsic activity",
+     "Ability to activate after binding",
+     "Antagonist: affinity, **no** efficacy"
+    ],
+    [
+     "Slope of curve",
+     "Steepness",
+     "Steep = small dose change → big effect → ↓ safety"
+    ]
+   ],
+   "w": 2,
+   "star": true
+  },
+  {
+   "t": "tbl",
+   "title": "★ Graded vs quantal dose-response",
+   "cols": [
+    "",
+    "Graded",
+    "Quantal"
+   ],
+   "rows": [
+    [
+     "Response",
+     "Continuous, in one patient/tissue",
+     "All-or-none in a population"
+    ],
+    [
+     "Shows",
+     "**Intensity** and maximal efficacy",
+     "**% of population** responding"
+    ],
+    [
+     "Potency index",
+     "EC50",
+     "ED50 (also TD50, LD50)"
+    ],
+    [
+     "Curve",
+     "Sigmoid (log dose)",
+     "Bell-shaped → cumulative sigmoid"
+    ],
+    [
+     "Both give",
+     "Potency and selectivity",
+     "Potency and selectivity"
+    ]
+   ],
+   "w": 2,
+   "star": true
+  },
+  {
+   "t": "tbl",
+   "title": "★ Quantifying safety",
+   "cols": [
+    "Measure",
+    "Definition",
+    "Interpretation"
+   ],
+   "rows": [
+    [
+     "ED50",
+     "Dose effective in 50% of subjects",
+     "Animals, quantal"
+    ],
+    [
+     "TD50",
+     "Dose toxic in 50%",
+     "—"
+    ],
+    [
+     "★ LD50",
+     "Dose lethal in 50% of animals",
+     "★ Pre-clinical safety test"
+    ],
+    [
+     "★ Therapeutic index",
+     "TD50 (or LD50) / ED50",
+     "↑ TI = safer; >4 accepted, <2 not used\n• e.g., 270/100 = 2.7"
+    ],
+    [
+     "★ Margin of safety",
+     "Gap between ED50 and LD50 (therapeutic window)",
+     "Wider = safer"
+    ]
+   ],
+   "w": 2,
+   "star": true
+  },
+  {
+   "t": "tbl",
+   "title": "Potency vs efficacy example (Fig 13)",
+   "cols": [
+    "Parameter",
+    "Lowest",
+    "Highest"
+   ],
+   "rows": [
+    [
+     "Potency",
+     "Drug D (highest EC50)",
+     "Drug B (lowest EC50)"
+    ],
+    [
+     "Efficacy",
+     "Drug B (half Emax)",
+     "Drugs A, C, D"
+    ],
+    [
+     "Safety",
+     "Drug D (steep slope)",
+     "—"
+    ],
+    [
+     "Ideal",
+     "Drug A or C (efficacy first)",
+     "—"
+    ]
+   ]
+  },
+  {
+   "t": "h",
+   "x": "C. Drug–receptor binding"
+  },
+  {
+   "t": "tbl",
+   "title": "★ Agonists and antagonists (two-state model)",
+   "cols": [
+    "Ligand",
+    "Preferred state",
+    "Effect",
+    "★ Example"
+   ],
+   "rows": [
+    [
+     "Full agonist",
+     "Active (Ra)",
+     "Positive, maximal",
+     "Isoprenaline (β), norepinephrine (α1)"
+    ],
+    [
+     "★ Partial agonist",
+     "Both, mostly Ra",
+     "Submaximal even at 100% occupancy; antagonizes a full agonist",
+     "★ **Pindolol** (β blocker with ISA)"
+    ],
+    [
+     "★ Neutral antagonist",
+     "Ra = Ri (no preference)",
+     "None alone; restores constitutive level",
+     "★ Atropine, prazosin, propranolol"
+    ],
+    [
+     "★ Inverse agonist",
+     "Inactive (Ri)",
+     "Negative: ↓ constitutive activity",
+     "★ **Levocetirizine** (H1), **ranitidine** (H2); some antipsychotics"
+    ]
+   ],
+   "w": 2,
+   "star": true
+  },
+  {
+   "t": "tbl",
+   "title": "★ Competitive vs non-competitive antagonism",
+   "cols": [
+    "",
+    "Competitive (reversible)",
+    "Non-competitive (irreversible)"
+   ],
+   "rows": [
+    [
+     "Surmountable?",
+     "Yes, ↑ agonist dose",
+     "No"
+    ],
+    [
+     "Emax / Bmax",
+     "Achieved (unchanged)",
+     "↓ (flattened curve)"
+    ],
+    [
+     "Kd / EC50",
+     "↑ (shift **right**)",
+     "No change"
+    ],
+    [
+     "Binding",
+     "Same site as agonist",
+     "Allosteric site or covalent bond"
+    ],
+    [
+     "★ Examples",
+     "★ Atropine (M), prazosin (α1), propranolol vs isoprenaline, tolazoline",
+     "★ **Phenoxybenzamine** (covalent α block)"
+    ]
+   ],
+   "w": 2,
+   "star": true
+  },
+  {
+   "t": "tbl",
+   "title": "Allosteric modulators and curve shifts",
+   "cols": [
+    "Combination",
+    "Curve",
+    "Note"
+   ],
+   "rows": [
+    [
+     "Agonist alone",
+     "Normal",
+     "—"
+    ],
+    [
+     "★ + Competitive antagonist",
+     "Shift **right**",
+     "Surmountable; ↑ EC50"
+    ],
+    [
+     "+ Allosteric activator",
+     "Shift **left**",
+     "Effect at lower agonist dose"
+    ],
+    [
+     "+ Allosteric inhibitor",
+     "↓ max",
+     "Not overcome by more agonist"
+    ]
+   ],
+   "star": true
+  },
+  {
+   "t": "tbl",
+   "title": "★ Exceptions to receptor occupancy theory",
+   "cols": [
+    "Exception",
+    "Key point"
+   ],
+   "rows": [
+    [
+     "Occupancy theory",
+     "Response ∝ fraction occupied; if Emax = Bmax → **EC50 = Kd**"
+    ],
+    [
+     "★ Partial agonist",
+     "100% occupancy (Bmax) but submaximal Emax"
+    ],
+    [
+     "★ Spare receptors",
+     "Full Emax with < full occupancy → **EC50 < Kd** (Kd > EC50); due to signal amplification"
+    ],
+    [
+     "★ Spare receptors + irreversible antagonist",
+     "Low dose: curve shifts right, Emax kept; once spares are used up → ↓ Emax"
+    ]
+   ],
+   "w": 2,
+   "star": true
+  },
+  {
+   "t": "h",
+   "x": "D. Drug interactions"
+  },
+  {
+   "t": "tbl",
+   "title": "★ Types of drug interaction",
+   "cols": [
+    "Type",
+    "Where / how",
+    "Example"
+   ],
+   "rows": [
+    [
+     "Pharmaceutical",
+     "In vitro, **before** administration (physical/chemical incompatibility)",
+     "Phenytoin precipitates in glucose-containing IV fluid"
+    ],
+    [
+     "Pharmacokinetic",
+     "Precipitant alters ADME of object drug",
+     "Protein-binding displacement, CYP induction/inhibition"
+    ],
+    [
+     "★ PD, pharmacologic",
+     "Same receptor",
+     "Diphenhydramine blocks histamine at H1"
+    ],
+    [
+     "★ PD, physiologic",
+     "Different mechanisms, same or opposing end result",
+     "★ Epinephrine vs histamine in anaphylaxis; ethanol + CNS depressants; MAOIs + antidiabetics → hypoglycemia"
+    ],
+    [
+     "★ PD, indirect",
+     "Unrelated effect alters object drug",
+     "★ Furosemide → ↓ K⁺ → **digoxin toxicity**"
+    ]
+   ],
+   "w": 2,
+   "star": true
+  },
+  {
+   "t": "tbl",
+   "title": "★ Precipitant vs object drug",
+   "cols": [
+    "",
+    "Precipitant (interactant)",
+    "Object drug"
+   ],
+   "rows": [
+    [
+     "Role",
+     "Initiates the interaction (usually PK)",
+     "Its action is affected (usually PD)"
+    ],
+    [
+     "★ Traits",
+     "★ Highly protein bound, induces/inhibits metabolism, alters renal clearance or urine pH",
+     "Steep dose-response curve, low toxic:therapeutic ratio"
+    ]
+   ],
+   "w": 2,
+   "star": true
+  },
+  {
+   "t": "tbl",
+   "title": "★ Combined effects",
+   "cols": [
+    "Effect",
+    "Formula",
+    "Example"
+   ],
+   "rows": [
+    [
+     "Addition",
+     "1 + 1 = 2",
+     "Antihistamine + benzodiazepine (sedation); salbutamol + ipratropium"
+    ],
+    [
+     "★ Synergism",
+     "1 + 1 > 2",
+     "★ Sulfamethoxazole + trimethoprim → bactericidal"
+    ],
+    [
+     "★ Potentiation",
+     "0 + 1 > 1",
+     "★ Probenecid + penicillin; carbidopa + levodopa; clavulanate + amoxicillin"
+    ],
+    [
+     "Antagonism",
+     "1 + 1 < 2",
+     "Naloxone + opioid"
+    ]
+   ],
+   "w": 2,
+   "star": true
+  },
+  {
+   "t": "tbl",
+   "title": "★ Principles of drug interaction",
+   "cols": [
+    "Principle",
+    "Key point"
+   ],
+   "rows": [
+    [
+     "Response modification",
+     "Adverse (↑ toxicity, ↓ efficacy) or beneficial"
+    ],
+    [
+     "★ Predictable",
+     "Predicted from PK and PD properties"
+    ],
+    [
+     "Patient variability",
+     "Not all patients; animal/in vitro data may not apply"
+    ],
+    [
+     "No extrapolation",
+     "Drug-specific, not class-wide"
+    ],
+    [
+     "Cumulative risk",
+     "↑ with polypharmacy (elderly, chronic illness)"
+    ],
+    [
+     "★ Low-margin drugs",
+     "Oral anticoagulants, hypoglycemics, cardiac glycosides, anticonvulsants, anticancer, antihypertensives"
+    ]
+   ],
+   "w": 2,
+   "star": true
+  },
+  {
+   "t": "h",
+   "x": "E. Adverse drug reactions"
+  },
+  {
+   "t": "tbl",
+   "title": "Types of ADR",
+   "cols": [
+    "Type",
+    "Mechanism",
+    "Examples"
+   ],
+   "rows": [
+    [
+     "Type A (predictable)",
+     "Known pharmacology; dose-related",
+     "Warfarin overdose → bleeding; diclofenac → gastric injury (↓ PG); drug interactions"
+    ],
+    [
+     "Type B hypersensitivity",
+     "Immune (Gell–Coombs I–IV)",
+     "I: β-lactams (IgE); II: hemolytic anemia (PCN, cephalosporins); III: serum sickness; IV: SJS, DRESS; drug lupus (hydralazine, phenytoin)"
+    ],
+    [
+     "Type B idiosyncratic",
+     "Genetic, non-immune",
+     "Sulfa hemolysis in G6PD deficiency"
+    ],
+    [
+     "Type B pseudoallergic",
+     "Non-immune histamine release",
+     "**Vancomycin** red man syndrome"
+    ]
+   ],
+   "w": 2,
+   "note": "ADR = noxious, unintended response at normal doses with a causal link to the drug; monitor through pharmacovigilance."
+  }
+ ]
+}

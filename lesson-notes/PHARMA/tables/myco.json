@@ -1,0 +1,923 @@
+{
+ "slug": "myco",
+ "title": "Anti-Mycobacterials and Anti-Fungals",
+ "by": "Dr. Marañon",
+ "blocks": [
+  {
+   "t": "h",
+   "x": "A. Core concepts: tuberculosis"
+  },
+  {
+   "t": "tbl",
+   "title": "Why mycobacteria are hard to treat",
+   "cols": [
+    "Problem",
+    "Why"
+   ],
+   "rows": [
+    [
+     "Impermeable cell wall",
+     "Lipid-rich, waxy mycolic acid → few drugs get in"
+    ],
+    [
+     "Resistance",
+     "Long reproductive cycles; resistant to drugs acting on specific growth phases"
+    ],
+    [
+     "Varying metabolism",
+     "Slow-growing and dormant populations; many live **inside macrophages**"
+    ],
+    [
+     "Caseation, fibrosis",
+     "Block the blood supply → poor drug penetration"
+    ]
+   ],
+   "note": "No single drug hits every wall component → a multidrug cocktail, for a long enough time."
+  },
+  {
+   "t": "tbl",
+   "title": "Cell wall components and the drugs that hit them",
+   "cols": [
+    "Component",
+    "Role",
+    "Drug"
+   ],
+   "rows": [
+    [
+     "Outer lipid (wax D, cord factor)",
+     "Virulence; first barrier to drugs and immunity",
+     "Rifampicin / rifapentine"
+    ],
+    [
+     "Mycolic acid",
+     "Thickest, hydrophobic layer; virulence",
+     "Isoniazid"
+    ],
+    [
+     "Arabinogalactan",
+     "Arabinose + galactose polysaccharide",
+     "Ethambutol"
+    ],
+    [
+     "Lipoarabinomannan",
+     "Evades T cells, suppresses B cells → granulomas",
+     "Ethambutol"
+    ],
+    [
+     "Phosphatidylinositol mannoside",
+     "Like lipoarabinomannan",
+     "Isoniazid"
+    ],
+    [
+     "Peptidoglycan",
+     "Extra layer; enzymes that inactivate drugs",
+     ""
+    ]
+   ]
+  },
+  {
+   "t": "tbl",
+   "title": "Bactericidal vs sterilizing activity",
+   "star": true,
+   "cols": [
+    "",
+    "Bactericidal",
+    "Sterilizing"
+   ],
+   "rows": [
+    [
+     "Meaning",
+     "Rapid kill of actively multiplying bacilli → ↓ bacterial load",
+     "Kills the remaining slow / intracellular bacilli → prevents relapse"
+    ],
+    [
+     "★ Ranking",
+     "**H = M > R > E > Z**",
+     "**R > Z > M = H > E**"
+    ],
+    [
+     "Most potent",
+     "Isoniazid",
+     "Rifampicin (all organisms); pyrazinamide (intracellular)"
+    ]
+   ],
+   "note": "This is why H and R are given for the whole 6 months."
+  },
+  {
+   "t": "tbl",
+   "title": "Subpopulations and the drug that kills them",
+   "star": true,
+   "cols": [
+    "Population",
+    "Setting",
+    "Best drugs"
+   ],
+   "rows": [
+    [
+     "A: extracellular, rapidly growing",
+     "Cavity walls; alkaline; highest activity",
+     "**Isoniazid** > R > E"
+    ],
+    [
+     "B: extracellular, slow (bursts)",
+     "Caseous material; alkaline",
+     "**Rifampicin** >> H"
+    ],
+    [
+     "C: intracellular, slow",
+     "★ Inside macrophages; **acidic pH**",
+     "★ **Pyrazinamide** >>> H = R > E"
+    ],
+    [
+     "D: dormant",
+     "Alkaline",
+     "R = H"
+    ]
+   ],
+   "note": "★ Pyrazinamide is the only drug for slow-growing bacilli in the acidic pH inside macrophages."
+  },
+  {
+   "t": "flow",
+   "title": "How HRZE clears TB over time",
+   "nodes": [
+    {
+     "x": "Days 1–3: fast extracellular bacilli\nH, M, R, E → ↓ > 90%",
+     "c": "amber"
+    },
+    {
+     "x": "Weeks 4–8: slow extra- and intracellular\nR, Z → ↓ > 99%"
+    },
+    {
+     "x": "Months 4–6: persisters\nR, H, M",
+     "c": "green"
+    },
+    {
+     "x": "Cure: intensive 2HRZE + maintenance 4HR",
+     "c": "dark"
+    }
+   ]
+  },
+  {
+   "t": "h",
+   "x": "B. Drug summary: anti-TB"
+  },
+  {
+   "t": "tbl",
+   "title": "First-line anti-TB drugs",
+   "star": true,
+   "w": 2,
+   "cols": [
+    "Drug",
+    "MOA and resistance",
+    "Activity and PK",
+    "Adverse effects"
+   ],
+   "rows": [
+    [
+     "Isoniazid (H)",
+     "Prodrug activated by **katG** → blocks **mycolic acid** synthesis (+ reactive radicals)\n• Resistance: katG mutation (high-level, no ethionamide cross-resistance); inhA overexpression (low-level, cross with ethionamide); kasA, ahpC",
+     "★ **Bactericidal vs rapidly dividing bacilli; concentration-dependent**; cornerstone drug\n• Liver acetylation (NAT2); no renal adjustment; safe in pregnancy/lactation\n• Inhibits CYP450 (↑ phenytoin, carbamazepine, benzodiazepines, theophylline); antacids ↓ levels\n• 5 mg/kg/day (5–15)",
+     "★ **Peripheral neuropathy** (pyridoxine deficiency) → B6, not B12\n• Seizures, psychosis, ataxia\n• Hepatitis (ALT ↑ in 10–20%)\n• Rash, fever, hemolysis in G6PD"
+    ],
+    [
+     "Rifampicin (R)",
+     "Binds β subunit of DNA-dependent RNA polymerase → ↓ RNA synthesis\n• Resistance: **rpoB** point mutation",
+     "Bactericidal and the most potent sterilizer\n• Liver, enterohepatic circulation; bile; no renal adjustment\n• **Strong CYP450 inducer**: ↓ contraceptives, warfarin, cyclosporine, protease inhibitors, NNRTIs, methadone, anticonvulsants, β-blockers, CCBs\n• 10 mg/kg/day",
+     "**Red-orange urine, tears, sweat** (reassure)\n• Rash, flu-like syndrome, thrombocytopenia, anemia\n• Cholestatic hepatitis; light-chain proteinuria, ATN"
+    ],
+    [
+     "Pyrazinamide (Z)",
+     "Prodrug → pyrazinoic acid (pncA PZase) → leaky, acidified membrane\n• Resistance: pncA mutation",
+     "★ Intracellular only; **sterilizing**\n• Liver (xanthine oxidase); urine 70% → renal adjustment\n• 25 mg/kg/day",
+     "**Hyperuricemia** (40%, most common): treat only if symptomatic (NSAIDs; no uricosurics)\n• Hepatotoxicity (10%): stop; never reintroduce after overt hepatotoxicity"
+    ],
+    [
+     "Ethambutol (E)",
+     "Inhibits arabinosyl transferase (embCAB) → no arabinogalactan\n• ★ Resistance: **emb gene overexpression, embB mutation**",
+     "Bacteriostatic (cidal at 25 mg/kg)\n• Urine unchanged → **renal adjustment**; antacids ↓ absorption\n• 15–25 mg/kg/day",
+     "★ **Optic (retrobulbar) neuritis**: ↓ acuity, red–green color loss; dose-related\n• Baseline eye exam (acuity, Ishihara); stop at once and refer"
+    ],
+    [
+     "Rifapentine (P), rifabutin",
+     "Rifamycins; cross-resistant with rifampicin",
+     "Inducer potency: rifapentine > rifabutin\n• Rifapentine: now **1st line**; long t½ → weekly dosing\n• Rifabutin: DOC with ART, MAC, LTBI (not in PH)",
+     "Leukopenia, thrombocytopenia, rash, skin discoloration, anterior uveitis, arthralgia, hepatotoxicity"
+    ],
+    [
+     "Moxifloxacin (M)",
+     "★ DNA gyrase (main target in MTb) + topoisomerase IV\n• Resistance: gyrA mutation (class-wide)",
+     "Now 1st line (4-month regimen); more potent vs MTb than levofloxacin\n• 400 mg/day",
+     "★ **QT prolongation**: ↓ K⁺/↓ Mg²⁺ raise risk → correct, get an ECG\n• GI upset"
+    ]
+   ],
+   "note": "★ INH mnemonic: Interferes with B6 · Neuropathy · Hepatotoxicity. ★ First line: H, R, Z, E + rifapentine (P) and moxifloxacin (M), formerly 2nd line."
+  },
+  {
+   "t": "tbl",
+   "title": "Adult and child doses",
+   "w": 2,
+   "cols": [
+    "Drug",
+    "Katzung (adult)",
+    "Guidelines (adult)",
+    "Guidelines (child)"
+   ],
+   "rows": [
+    [
+     "Isoniazid",
+     "5 mg/kg",
+     "4–6 mg/kg, max 300 mg/day",
+     "10–15 mg/kg, max 300 mg/day"
+    ],
+    [
+     "Rifampicin",
+     "10 mg/kg",
+     "8–12 mg/kg, max 600 mg/day",
+     "10–20 mg/kg, max 600 mg/day"
+    ],
+    [
+     "Pyrazinamide",
+     "25 mg/kg",
+     "20–30 mg/kg, max 2 g/day",
+     "20–40 mg/kg, max 2 g/day"
+    ],
+    [
+     "Ethambutol",
+     "15–25 mg/kg",
+     "15–20 mg/kg, max 1.6 g/day",
+     "15–25 mg/kg, max 1.2 g/day"
+    ],
+    [
+     "Moxifloxacin",
+     "400 mg/day",
+     "400 mg/day",
+     "Not recommended"
+    ]
+   ],
+   "note": "FDC weight bands (HRZE 150/75/400/275 mg): 25–37 kg = 2 tabs, 38–54 = 3, 55–70 = 4, > 70 = 5. Always weigh the patient."
+  },
+  {
+   "t": "tbl",
+   "title": "Treatment regimens (drug-susceptible TB)",
+   "cols": [
+    "Regimen",
+    "For",
+    "Examples"
+   ],
+   "rows": [
+    [
+     "Regimen I: 2HRZE / 4HR",
+     "PTB or EPTB **except** CNS, bones, joints",
+     "TB lymphadenitis, TB effusion, GI TB"
+    ],
+    [
+     "★ Regimen II: 2HRZE / 10HR",
+     "EPTB of **CNS, bones, joints** (longer maintenance)",
+     "Pott's disease, TB meningitis"
+    ],
+    [
+     "4-month: 2HPMZ / 2HPM",
+     "Drug-susceptible PTB, age ≥ 12, ≥ 40 kg (WHO/CDC 2024)",
+     "Daily H, rifapentine, moxifloxacin (+ Z first 8 weeks)"
+    ]
+   ],
+   "note": "★ FDCs: fewer pills → adherence; no accidental monotherapy → less resistance; they do NOT improve absorption."
+  },
+  {
+   "t": "tbl",
+   "title": "Adverse reactions: what to do",
+   "w": 2,
+   "cols": [
+    "Reaction",
+    "Drug",
+    "Action"
+   ],
+   "rows": [
+    [
+     "GI intolerance",
+     "R, H, Z",
+     "Give at bedtime or with small meals"
+    ],
+    [
+     "Mild skin reaction",
+     "Any",
+     "Antihistamine"
+    ],
+    [
+     "Orange-red urine",
+     "Rifampicin",
+     "Reassure"
+    ],
+    [
+     "Peripheral neuropathy",
+     "Isoniazid",
+     "Pyridoxine"
+    ],
+    [
+     "Arthralgia (hyperuricemia)",
+     "Pyrazinamide",
+     "NSAID"
+    ],
+    [
+     "Flu-like symptoms",
+     "Rifampicin",
+     "Antipyretic"
+    ],
+    [
+     "Severe hypersensitivity, jaundice",
+     "Any (jaundice: H, R, Z)",
+     "**Stop**, observe / refer"
+    ],
+    [
+     "★ Optic neuritis",
+     "Ethambutol",
+     "**Stop**, refer"
+    ],
+    [
+     "Hearing loss; oliguria/albuminuria",
+     "Streptomycin (± R)",
+     "**Stop**, refer"
+    ],
+    [
+     "Psychosis, seizure",
+     "Isoniazid",
+     "**Stop**, refer"
+    ],
+    [
+     "Thrombocytopenia, anemia, shock",
+     "Rifampicin",
+     "**Stop**, refer"
+    ]
+   ],
+   "note": "Minor reactions (top six): treat symptoms, keep treating. Major ones: stop and refer."
+  },
+  {
+   "t": "tbl",
+   "title": "Special populations",
+   "w": 2,
+   "cols": [
+    "Situation",
+    "Management"
+   ],
+   "rows": [
+    [
+     "Pregnancy",
+     "No streptomycin; B6 25 mg/day"
+    ],
+    [
+     "Breastfeeding",
+     "Take drugs after feeding; B6 25 mg/day"
+    ],
+    [
+     "Liver disease",
+     "Stop if ALT > 3× ULN with symptoms or > 5× without; reintroduce when ALT < 2×"
+    ],
+    [
+     "TB meningitis / pericarditis",
+     "Dexamethasone or prednisone taper 6–8 weeks / trial of steroids"
+    ],
+    [
+     "★ TB + HIV",
+     "ART within 2 weeks; cotrimoxazole prophylaxis\n• Rifampicin induces CYP3A4, UGT, P-gp → ↓ PIs, NNRTIs, integrase inhibitors → double dolutegravir or switch to **rifabutin**\n• IRIS (unmasking / paradoxical) → steroids"
+    ],
+    [
+     "★ Children",
+     "Dose by weight band and re-weigh; underdosing → failure and drug-resistant TB"
+    ]
+   ]
+  },
+  {
+   "t": "tbl",
+   "title": "Reintroduction after a drug reaction",
+   "cols": [
+    "Situation",
+    "Order"
+   ],
+   "rows": [
+    [
+     "★ Non-hepatitis reaction",
+     "One drug at a time, low → higher → full dose over 3 days each:\n• H days 1–3 → R days 4–6 → E days 7–9 → Z days 10–12"
+    ],
+    [
+     "After drug-induced liver injury",
+     "R → E → H only; **never Z**\n• Then HRE for 9 months, or HRE + moxifloxacin"
+    ]
+   ]
+  },
+  {
+   "t": "tbl",
+   "title": "Latent TB infection (LTBI)",
+   "cols": [
+    "Regimen",
+    "Notes"
+   ],
+   "rows": [
+    [
+     "6H (isoniazid daily)",
+     "Gold standard; available in the program"
+    ],
+    [
+     "3HP (isoniazid + rifapentine weekly × 3 months)",
+     "CI in pregnancy and < 2 years"
+    ],
+    [
+     "3HR (daily)",
+     "Children if 3HP unavailable"
+    ],
+    [
+     "4R (rifampicin daily)",
+     "Adults if 3HP unavailable"
+    ]
+   ],
+   "note": "Diagnosis: (+) TST or IGRA, no symptoms. Give to HIV patients and household contacts, before anti-TNF, CKD on dialysis/transplant. For exams: 6H > 4R > 3HR."
+  },
+  {
+   "t": "tbl",
+   "title": "Drug-resistant TB",
+   "cols": [
+    "Term",
+    "Meaning"
+   ],
+   "rows": [
+    [
+     "Primary resistance",
+     "Resistant strain in a patient never treated > 1 month (spontaneous mutation, infected with MDR strain)"
+    ],
+    [
+     "Secondary resistance",
+     "Develops during treatment, mainly from non-adherence"
+    ],
+    [
+     "MDR-TB",
+     "Resistant to isoniazid + rifampicin"
+    ],
+    [
+     "XDR-TB",
+     "+ fluoroquinolone + injectable (amikacin, kanamycin, capreomycin)"
+    ],
+    [
+     "In the Philippines",
+     "Most common: isoniazid; most important: rifampicin"
+    ]
+   ]
+  },
+  {
+   "t": "tbl",
+   "title": "MDR/XDR-TB drug groups",
+   "star": true,
+   "cols": [
+    "Group",
+    "Drugs",
+    "Role"
+   ],
+   "rows": [
+    [
+     "A",
+     "Levofloxacin or moxifloxacin, bedaquiline, linezolid (+ pretomanid)",
+     "★ Most effective; **BPaLM** = bedaquiline, pretomanid, linezolid, moxifloxacin"
+    ],
+    [
+     "B",
+     "Clofazimine, cycloserine or terizidone",
+     "Add if Group A drugs can't be used"
+    ],
+    [
+     "C",
+     "Ethambutol, pyrazinamide, delamanid, imipenem-cilastatin or meropenem (+ clavulanate), amikacin or streptomycin, ethionamide or prothionamide, PAS, high-dose isoniazid",
+     "Adjuncts; injectables only for extensive cavitary disease"
+    ]
+   ],
+   "note": "Principles: ≥ 4 effective drugs; intensive 6 months, maintenance 12–18 months. BPaLM: ~78% culture conversion at 1 month, 96% by month 4."
+  },
+  {
+   "t": "tbl",
+   "title": "Second-line anti-TB drugs",
+   "w": 2,
+   "cols": [
+    "Drug",
+    "MOA",
+    "Key points",
+    "Adverse effects"
+   ],
+   "rows": [
+    [
+     "Bedaquiline",
+     "Inhibits mycobacterial **ATP synthase** (subunit c); cidal + sterilizing",
+     "Fatty food ↑ absorption; CYP3A4\n• 400 mg OD × 2 weeks → 200 mg 3×/week × 22 weeks\n• Cross-resistance with clofazimine; ✘ with rifampin, rifapentine",
+     "**Hepatotoxicity, QT prolongation** (baseline ECG); nausea, arthralgia, headache"
+    ],
+    [
+     "Pretomanid",
+     "Nitroimidazole: blocks mycolic acid synthesis (aerobic) + releases reactive species (anaerobic)",
+     "200 mg OD with fatty food; t½ 16–17 h\n• ★ Not for pregnancy, breastfeeding, young children (safety not established)\n• Interactions: rifampicin, efavirenz",
+     "Peripheral neuropathy, acne, anemia, liver dysfunction, QT prolongation (reversible); testicular toxicity in animals"
+    ],
+    [
+     "Linezolid",
+     "Binds 50S (P site) → blocks protein synthesis",
+     "600 mg OD; synergistic with bedaquiline",
+     "Marrow suppression (thrombocytopenia), irreversible peripheral and optic neuropathy, lactic acidosis, pancreatitis, serotonin syndrome"
+    ],
+    [
+     "Streptomycin",
+     "Binds 30S → mRNA misreading",
+     "IM; reserved for cavitary disease; renal adjustment; Category D",
+     "**Vestibular** ototoxicity (audiogram), nephrotoxicity"
+    ],
+    [
+     "Amikacin, kanamycin",
+     "Bind 30S",
+     "No cross-resistance with streptomycin; kanamycin no longer available",
+     "**Auditory** ototoxicity (irreversible)"
+    ],
+    [
+     "Capreomycin",
+     "Peptide protein-synthesis inhibitor",
+     "Cross-resistance with amikacin, kanamycin",
+     "Nephrotoxic; auditory + vestibular ototoxicity"
+    ],
+    [
+     "Ethionamide, cycloserine, PAS",
+     "INH-like / D-alanine analog / PABA analog",
+     "Ethionamide shares INH's AE profile",
+     "Cycloserine: neurotoxicity"
+    ]
+   ],
+   "note": "★ Monitoring on long regimens: ECG for QT (bedaquiline, delamanid, moxifloxacin, clofazimine) with K⁺ and Mg²⁺; CBC and vision (linezolid); liver, kidney, hearing (injectables) — not uric acid."
+  },
+  {
+   "t": "tbl",
+   "title": "Atypical mycobacteria and leprosy drugs",
+   "w": 2,
+   "cols": [
+    "Drug",
+    "MOA",
+    "Uses",
+    "Adverse effects / notes"
+   ],
+   "rows": [
+    [
+     "Clarithromycin, azithromycin",
+     "Bind 50S",
+     "MAC (clarithromycin most potent), _M. kansasii_; synergy with INH/RIF/EMB",
+     "Azithro: high intracellular levels, once daily"
+    ],
+    [
+     "Minocycline, doxycycline",
+     "Bind 30S",
+     "MAC regimen",
+     "IV = oral; Category D (tooth staining); GI, vestibular"
+    ],
+    [
+     "TMP-SMX",
+     "Sequential folate block",
+     "PCP; _M. kansasii_, _M. marinum_, _M. fortuitum_",
+     "Hyperkalemia, crystalluria, hemolysis, hypersensitivity"
+    ],
+    [
+     "Dapsone",
+     "Inhibits folate synthesis; inhibits neutrophil myeloperoxidase",
+     "All leprosy; dermatitis herpetiformis; PCP",
+     "**Hemolysis**, methemoglobinemia, GI upset, rash"
+    ],
+    [
+     "Clofazimine",
+     "Binds mycobacterial DNA; lipophilic, stored in skin",
+     "Multibacillary leprosy, erythema nodosum leprosum, MAC",
+     "Irreversible **brown-black** skin/conjunctival discoloration; GI"
+    ]
+   ],
+   "note": "MAC regimen: macrolide + ethambutol + rifamycin + minocycline/doxycycline (± amikacin)."
+  },
+  {
+   "t": "tbl",
+   "title": "Leprosy regimens (adult)",
+   "cols": [
+    "",
+    "Paucibacillary",
+    "Multibacillary"
+   ],
+   "rows": [
+    [
+     "Criteria",
+     "< 5 lesions, AFB smear (−)",
+     "> 5 lesions, AFB smear (+)"
+    ],
+    [
+     "Duration",
+     "6 months",
+     "12–24 months"
+    ],
+    [
+     "Rifampin",
+     "600 mg once a month",
+     "600 mg once a month"
+    ],
+    [
+     "Dapsone",
+     "100 mg daily",
+     "100 mg daily"
+    ],
+    [
+     "Clofazimine",
+     "None",
+     "300 mg once a month + 50 mg daily"
+    ]
+   ],
+   "note": "Children: rifampin 450 mg monthly, dapsone 50 mg daily, clofazimine 150 mg monthly + 50 mg daily (MB 12 months)."
+  },
+  {
+   "t": "h",
+   "x": "C. Antifungals"
+  },
+  {
+   "t": "flow",
+   "title": "Ergosterol pathway: where antifungals hit",
+   "nodes": [
+    {
+     "x": "Squalene",
+     "c": "gray"
+    },
+    {
+     "x": "Squalene epoxide",
+     "c": "gray",
+     "a": "✕ terbinafine (squalene epoxidase)"
+    },
+    {
+     "x": "Lanosterol",
+     "c": "gray"
+    },
+    {
+     "x": "Ergosterol",
+     "c": "dark",
+     "a": "✕ azoles (14α-demethylase)"
+    },
+    {
+     "x": "Polyenes bind ergosterol → pores → leaky membrane",
+     "c": "red"
+    }
+   ],
+   "note": "Cell wall: echinocandins and ibrexafungerp block β(1,3)-glucan synthase. Nucleic acids: flucytosine."
+  },
+  {
+   "t": "tbl",
+   "title": "Polyenes",
+   "w": 2,
+   "cols": [
+    "Drug",
+    "Key points",
+    "Adverse effects"
+   ],
+   "rows": [
+    [
+     "Amphotericin B",
+     "Binds ergosterol → pores; **fungicidal**; broadest spectrum, gold standard\n• IV only (intrathecal for CNS); insoluble — dedicated line, no electrolytes\n• **DOC**: invasive mucormycosis, cryptococcal meningitis (+ flucytosine, esp. HIV), severe fungal pneumonia; salvage for invasive aspergillosis\n• Intrinsic resistance: _Pseudallescheria boydii_, _Candida lusitaniae_, _Aspergillus terreus_\n• Synergy: flucytosine; antagonism: triazoles",
+     "Infusion (\"shake and bake\"): chills, fever → slow infusion, premedicate antihistamine + paracetamol\n• ★ **Nephrotoxicity**: afferent vasoconstriction (↓ GFR) + tubular injury (K⁺/Mg²⁺ wasting, RTA) → continue drug, replace K⁺ and Mg²⁺ (Mg first), saline loading\n• Worse with vancomycin, aminoglycosides, foscarnet, pentamidine\n• AMPHO NET: anemia, muscle spasm, phlebitis, headache/hypotension, ototoxicity, neuro-/nephrotoxicity, emesis, thrombocytopenia"
+    ],
+    [
+     "★ Liposomal amphotericin B",
+     "Less free drug reaches the kidney; binds fungal ergosterol more than human cholesterol; concentrates in liver and spleen",
+     "**Less nephrotoxicity and fewer infusion reactions**; expensive"
+    ],
+    [
+     "Nystatin",
+     "Binds ergosterol; not absorbed (too toxic systemically)\n• Oral thrush (swish and spit/swallow), vaginal, cutaneous, intestinal candidiasis; 100,000 U/mL QID",
+     "★ Option for mild oral candidiasis when fluconazole must stop (QT prolongation, alopecia)\n• CI: paraben hypersensitivity"
+    ]
+   ]
+  },
+  {
+   "t": "tbl",
+   "title": "Azoles: class facts",
+   "star": true,
+   "cols": [
+    "Aspect",
+    "Details"
+   ],
+   "rows": [
+    [
+     "Types",
+     "Imidazoles (ketoconazole, miconazole, clotrimazole): topical, less selective, more AE\n• Triazoles (fluconazole, itraconazole, voriconazole, posaconazole, isavuconazole, oteseconazole): systemic"
+    ],
+    [
+     "MOA",
+     "Inhibit fungal CYP **lanosterol 14α-demethylase** → ↓ ergosterol; fungistatic; resistance: ERG11"
+    ],
+    [
+     "★ Aspergillus coverage",
+     "Itraconazole, posaconazole, isavuconazole, voriconazole — **not fluconazole**"
+    ],
+    [
+     "★ High CSF levels",
+     "Fluconazole, voriconazole (the azole options for CNS infection)"
+    ],
+    [
+     "PK",
+     "High absorption except itraconazole (variable)\n• Hepatic elimination except fluconazole (renal → least hepatotoxic)"
+    ],
+    [
+     "Interactions",
+     "CYP3A4 (inhibit, induce or substrate)"
+    ],
+    [
+     "Pregnancy",
+     "Category C; ketoconazole, fluconazole, voriconazole (KFV) D/contraindicated"
+    ]
+   ]
+  },
+  {
+   "t": "tbl",
+   "title": "Individual azoles",
+   "w": 2,
+   "cols": [
+    "Drug",
+    "Key PK",
+    "Uses",
+    "Adverse effects / interactions"
+   ],
+   "rows": [
+    [
+     "Ketoconazole",
+     "Topical/shampoo now; needs gastric acid; negligible CSF",
+     "Seborrheic dermatitis, dermatophytes, scalp/beard infections",
+     "Strong CYP3A4 inhibitor; ↓ testosterone, adrenal suppression\n• ★ CI: pregnancy, lactation, hepatic dysfunction (cirrhosis)"
+    ],
+    [
+     "Miconazole, clotrimazole",
+     "Topical / vaginal / oral troche",
+     "VVC, tinea; oral candidiasis (clotrimazole)",
+     "Local irritation"
+    ],
+    [
+     "Fluconazole",
+     "Oral = IV; ★ **CSF 50–90%** even orally; renal",
+     "DOC: mucocutaneous candidiasis, cryptococcosis\n• ★ Cryptococcal meningitis maintenance and HIV prophylaxis; BMT prophylaxis\n• ✘ Aspergillus",
+     "★ **Least hepatotoxic**, fewest interactions\n• Alopecia, rash, teratogenic, QT prolongation"
+    ],
+    [
+     "Itraconazole",
+     "Food and acid ↑ absorption (variable); no CSF",
+     "DOC: indolent aspergillosis outside the CNS; histoplasmosis, blastomycosis, sporotrichosis; onychomycosis",
+     "★ **Negative inotrope → avoid in HF**\n• Hypertriglyceridemia, hypokalemia"
+    ],
+    [
+     "Voriconazole",
+     "Crosses BBB; CYP2C19 (non-linear); trough 1–5 mg/L",
+     "★ **DOC: invasive aspergillosis** (esp. neutropenic)",
+     "★ **Visual disturbances** (reversible); hallucinations at high levels\n• Photosensitivity, QT; CI with sirolimus"
+    ],
+    [
+     "Posaconazole",
+     "—",
+     "★ Broader than itraconazole incl. **Mucorales**; salvage aspergillosis",
+     ""
+    ],
+    [
+     "Isavuconazole",
+     "F 90%",
+     "Aspergillosis, mucormycosis, candidemia",
+     "★ **Shortens QT** → choice if QTc is long; avoid in familial short QT"
+    ],
+    [
+     "Oteseconazole",
+     "t½ 138 days",
+     "Recurrent VVC; azole-resistant _C. glabrata_, _C. krusei_",
+     "Highly fungal-selective (less visual blurring than voriconazole)"
+    ]
+   ]
+  },
+  {
+   "t": "tbl",
+   "title": "Flucytosine, terbinafine, echinocandins, triterpenoids",
+   "w": 2,
+   "cols": [
+    "Drug",
+    "MOA",
+    "Uses",
+    "Adverse effects / notes"
+   ],
+   "rows": [
+    [
+     "Flucytosine (5-FC)",
+     "★ Fungal cytosine deaminase → 5-FU → FdUMP inhibits thymidylate synthase; FUTP disrupts RNA",
+     "★ **Never alone** (rapid resistance): + amphotericin B for cryptococcal meningitis (HIV); + itraconazole for chromoblastomycosis",
+     "★ **Dose-related marrow suppression**; ↑ when amphotericin ↓ GFR → monitor counts and levels, reduce dose\n• Not in PH"
+    ],
+    [
+     "Terbinafine",
+     "Inhibits squalene epoxidase; keratophilic, fungicidal",
+     "Dermatophytes, onychomycosis (250 mg/day: fingernails 6 months, toenails 9–12 months); alternative to griseofulvin",
+     "GI, headache, rash; rare hepatotoxicity, neutropenia, SJS\n• Rifampicin ↓, cimetidine ↑ levels"
+    ],
+    [
+     "Echinocandins: caspofungin, micafungin, anidulafungin",
+     "Inhibit β(1,3)-glucan synthesis; **cidal vs Candida, static vs Aspergillus**",
+     "IV only, no CSF\n• Candidemia, invasive/esophageal candidiasis, febrile neutropenia, salvage aspergillosis",
+     "Phlebitis, histamine-like flushing, ↑ LFTs\n• Caspofungin: hepatic adjustment\n• ★ **Anidulafungin**: degraded in plasma → no hepatic/renal adjustment, no interactions, longest t½ (preferred in PH)"
+    ],
+    [
+     "Ibrexafungerp (triterpenoid)",
+     "Inhibits β(1,3)-glucan synthase",
+     "Azole-resistant VVC (300 mg BID × 2 doses)",
+     "GI upset, dizziness; not in PH"
+    ]
+   ]
+  },
+  {
+   "t": "tbl",
+   "title": "Antifungal: drug of choice",
+   "cols": [
+    "Infection",
+    "Drug"
+   ],
+   "rows": [
+    [
+     "Cryptococcal meningitis",
+     "Amphotericin B + flucytosine → fluconazole maintenance"
+    ],
+    [
+     "Invasive aspergillosis",
+     "Voriconazole (also with CNS involvement); indolent outside CNS: itraconazole"
+    ],
+    [
+     "Mucormycosis",
+     "Amphotericin B (posaconazole, isavuconazole)"
+    ],
+    [
+     "Oral thrush",
+     "Nystatin or clotrimazole; refractory → fluconazole"
+    ],
+    [
+     "Candidemia",
+     "Echinocandins"
+    ],
+    [
+     "Recurrent VVC",
+     "Azoles → oteseconazole → ibrexafungerp"
+    ],
+    [
+     "Onychomycosis",
+     "Terbinafine"
+    ],
+    [
+     "Prolonged QTc needing an azole",
+     "Isavuconazole"
+    ],
+    [
+     "PCP / microsporidia",
+     "TMP-SMX or pentamidine / albendazole"
+    ]
+   ]
+  },
+  {
+   "t": "tbl",
+   "title": "TB quick recall",
+   "cols": [
+    "Clue",
+    "Answer"
+   ],
+   "rows": [
+    [
+     "Most potent bactericidal",
+     "Isoniazid"
+    ],
+    [
+     "Best sterilizer / intracellular killer",
+     "Rifampicin / pyrazinamide"
+    ],
+    [
+     "Red-orange urine",
+     "Rifampicin"
+    ],
+    [
+     "Red–green color loss",
+     "Ethambutol"
+    ],
+    [
+     "Gout flare",
+     "Pyrazinamide"
+    ],
+    [
+     "Neuropathy prevented by B6",
+     "Isoniazid"
+    ],
+    [
+     "Pott's disease, TB meningitis",
+     "Regimen II (2HRZE/10HR)"
+    ],
+    [
+     "TB with HIV on ART",
+     "Rifabutin or adjust ART"
+    ],
+    [
+     "Never reintroduce after DILI",
+     "Pyrazinamide"
+    ],
+    [
+     "MDR-TB short regimen",
+     "BPaLM"
+    ]
+   ]
+  }
+ ]
+}

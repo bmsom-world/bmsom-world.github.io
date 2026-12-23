@@ -1,0 +1,510 @@
+{
+ "slug": "rx",
+ "title": "Prescription Writing",
+ "by": "Dr. Flores",
+ "blocks": [
+  {
+   "t": "h",
+   "x": "A. Core concepts"
+  },
+  {
+   "t": "flow",
+   "title": "WHO 6-step good prescribing process",
+   "nodes": [
+    {
+     "x": "1. Define the patient’s problem"
+    },
+    {
+     "x": "2. Specify the therapeutic objective (SMART)"
+    },
+    {
+     "x": "3. Choose the P-drug (ESSC)",
+     "c": "dark"
+    },
+    {
+     "x": "4. Write the prescription"
+    },
+    {
+     "x": "5. Give information, instructions, warnings"
+    },
+    {
+     "x": "6. Monitor (and terminate) treatment",
+     "c": "green"
+    }
+   ],
+   "note": "Core philosophy: patient-centered, rational prescribing (right drug, patient, dose, duration, information, cost)."
+  },
+  {
+   "t": "tbl",
+   "title": "Steps 1–2 at a glance",
+   "cols": [
+    "Step",
+    "What to do",
+    "Example"
+   ],
+   "rows": [
+    [
+     "1. Define the problem",
+     "Chief complaint, duration/nature, PE findings → diagnosis",
+     "Dry cough 3 days, red throat, clear lungs → acute viral URTI → **no drug needed**"
+    ],
+    [
+     "2. Therapeutic objective",
+     "**SMART**: Specific, Measurable, Achievable, Relevant, Time-bound",
+     "Essential HTN 160/95 → BP < 140/90 within 3 months (lower gradually; avoid < 120/80)"
+    ]
+   ],
+   "w": 2
+  },
+  {
+   "t": "tbl",
+   "title": "P-drug (personal drug)",
+   "cols": [
+    "Item",
+    "Key point"
+   ],
+   "rows": [
+    [
+     "Definition",
+     "**Your** drug of choice for an indication: one you know well, trust and use regularly (not the textbook DOC)"
+    ],
+    [
+     "Why",
+     "Deep understanding, fewer errors, consistent care"
+    ],
+    [
+     "How to choose",
+     "Evidence-based (PNF, guidelines), local availability and cost, regular review"
+    ],
+    [
+     "Avoid",
+     "Drugs chosen because famous, handed down, or marketed"
+    ]
+   ]
+  },
+  {
+   "t": "flow",
+   "title": "Decision tree for choosing a drug",
+   "nodes": [
+    {
+     "x": "Is a drug necessary?\n(revisit step 1)",
+     "c": "amber"
+    },
+    {
+     "x": "Which drug class is indicated?",
+     "a": "yes"
+    },
+    {
+     "x": "Which drug is my P-drug?\n(ESSC)"
+    },
+    {
+     "x": "Any reason not to use it?\n(CI, interactions)",
+     "c": "amber"
+    },
+    {
+     "alt": [
+      {
+       "x": "Prescribe P-drug",
+       "c": "green"
+      },
+      {
+       "x": "Next-best alternative",
+       "c": "gray"
+      }
+     ]
+    }
+   ]
+  },
+  {
+   "t": "h",
+   "x": "B. ESSC scoring (4A: Agad bisa, Alang panganib, Angkop, Abot-kaya)"
+  },
+  {
+   "t": "tbl",
+   "title": "Efficacy scoring",
+   "cols": [
+    "Score",
+    "Meaning"
+   ],
+   "rows": [
+    [
+     "++++",
+     "**First-line**, strong evidence, high effect, extra benefit"
+    ],
+    [
+     "+++",
+     "Effective 1st- or 2nd-line; meets primary criteria"
+    ],
+    [
+     "++",
+     "2nd/3rd line, smaller effect, back-up or combination"
+    ],
+    [
+     "+",
+     "Limited efficacy; very specific cases"
+    ],
+    [
+     "0",
+     "Not effective / inferior (only criterion that can score 0)"
+    ]
+   ],
+   "note": "2nd-line drug: max +++; combination/back-up drug: max ++ (e.g., spironolactone needs furosemide)."
+  },
+  {
+   "t": "tbl",
+   "title": "Efficacy criteria",
+   "cols": [
+    "Criterion",
+    "Ask"
+   ],
+   "rows": [
+    [
+     "MOA",
+     "Does it target the cause? (volume-overload HTN → diuretic)"
+    ],
+    [
+     "Clinical evidence",
+     "First-line in guidelines (JNC, ADA)?"
+    ],
+    [
+     "Magnitude",
+     "How much effect? (HbA1c drop)"
+    ],
+    [
+     "Onset / duration",
+     "Fast enough (anaphylaxis)? Lasts all day (HTN)?"
+    ],
+    [
+     "Dose-response",
+     "Predictable across doses?"
+    ],
+    [
+     "Secondary",
+     "Pleiotropic benefits; effect on comorbidities"
+    ]
+   ]
+  },
+  {
+   "t": "tbl",
+   "title": "Safety scoring",
+   "cols": [
+    "Score",
+    "Meaning"
+   ],
+   "rows": [
+    [
+     "++++",
+     "Minor, tolerable side effects"
+    ],
+    [
+     "+++",
+     "Significant; needs intervention, not hospitalization"
+    ],
+    [
+     "++",
+     "May need hospitalization"
+    ],
+    [
+     "+",
+     "Potentially life-threatening"
+    ]
+   ],
+   "note": "No drug scores 0 (all have side effects). Weigh severity × probability. Allergies, CI and interactions go under suitability (no double entry)."
+  },
+  {
+   "t": "tbl",
+   "title": "Suitability scoring",
+   "cols": [
+    "Score",
+    "Meaning"
+   ],
+   "rows": [
+    [
+     "++++",
+     "Highly suitable; helps comorbidities"
+    ],
+    [
+     "+++",
+     "Suitable; no harm to comorbidities"
+    ],
+    [
+     "++",
+     "Minimally suitable; needs monitoring"
+    ],
+    [
+     "+",
+     "Unsuitable or **contraindicated**"
+    ]
+   ],
+   "note": "Consider CI/allergies, pregnancy, age/formulation, organ function, adherence (dosing frequency), drug interactions."
+  },
+  {
+   "t": "tbl",
+   "title": "Cost scoring",
+   "cols": [
+    "Score",
+    "Meaning"
+   ],
+   "rows": [
+    [
+     "++++",
+     "Least expensive"
+    ],
+    [
+     "+++",
+     "More expensive but affordable"
+    ],
+    [
+     "++",
+     "Significant financial burden"
+    ],
+    [
+     "+",
+     "Most expensive, possibly prohibitive"
+    ]
+   ],
+   "note": "Count drug, ancillary (labs, follow-ups), direct and indirect costs = total cost of therapy; value, not just price."
+  },
+  {
+   "t": "tbl",
+   "title": "ESSC sample cases",
+   "cols": [
+    "Case",
+    "Choice",
+    "Why"
+   ],
+   "rows": [
+    [
+     "New HTN, goal < 140/90",
+     "Lisinopril / amlodipine over atenolol",
+     "Atenolol not preferred first line, rebound HTN → ++"
+    ],
+    [
+     "T2DM, HbA1c < 7%",
+     "**Metformin ++++**",
+     "1st line, ↓ HbA1c 1–2%, weight benefit; glipizide ++ (hypoglycemia), sitagliptin ++ (0.5–0.8%)"
+    ],
+    [
+     "Gout flare + CHF, AF",
+     "**Colchicine (+++)** over ibuprofen (+)",
+     "NSAID worsens HF, GI bleeding"
+    ],
+    [
+     "UTI, 70 y/o with dementia",
+     "**TMP-SMX (+++)** over nitrofurantoin (+)",
+     "Twice daily fits caregiver visits; 4×/day not feasible"
+    ],
+    [
+     "Strep throat",
+     "**Generic amoxicillin**",
+     "Equally effective, cheapest"
+    ],
+    [
+     "Lisinopril cough (step 6)",
+     "Switch to **losartan**",
+     "Goal met but adverse effect → terminate and replace"
+    ]
+   ],
+   "w": 2
+  },
+  {
+   "t": "h",
+   "x": "C. Writing the prescription"
+  },
+  {
+   "t": "tbl",
+   "title": "Parts of a prescription",
+   "cols": [
+    "Part",
+    "Content"
+   ],
+   "rows": [
+    [
+     "Prescriber",
+     "Name, degree, address, phone, **PRC license no., PTR**, S2 license (dangerous drugs), signature"
+    ],
+    [
+     "Patient",
+     "Name, age, address (weight for children)"
+    ],
+    [
+     "Date",
+     "Date written"
+    ],
+    [
+     "Superscription",
+     "**Rx** = “take thou” (in-patient chart: “give”)"
+    ],
+    [
+     "Inscription",
+     "**Generic name** (brand in parentheses below), strength, dosage form"
+    ],
+    [
+     "Subscription",
+     "To the pharmacist: quantity to dispense (#)"
+    ],
+    [
+     "Signa / transcription",
+     "To the patient: dose, route, frequency, duration, purpose; in lay terms (no q4, BID, TID)"
+    ],
+    [
+     "Special instructions",
+     "Refill information (chronic drugs)"
+    ]
+   ],
+   "w": 2
+  },
+  {
+   "t": "tbl",
+   "title": "Quantity to dispense: factors",
+   "cols": [
+    "Factor",
+    "Example"
+   ],
+   "rows": [
+    [
+     "Length of therapy",
+     "Antibiotics 7–10 days"
+    ],
+    [
+     "Need for follow-up",
+     "Continued contact with physician"
+    ],
+    [
+     "Stability",
+     "Of the preparation"
+    ],
+    [
+     "Abuse / overdose potential",
+     "Max set by DDB, PDEA, DOH (no minimum)"
+    ],
+    [
+     "Mental state, cost",
+     "Of the patient"
+    ]
+   ]
+  },
+  {
+   "t": "tbl",
+   "title": "Dose calculation examples",
+   "cols": [
+    "Case",
+    "Computation",
+    "Dispense"
+   ],
+   "rows": [
+    [
+     "Amoxicillin 40 mg/kg/day, 13 kg, 250 mg/5 mL, 10 days",
+     "520 mg/day = 10.4 mL/day",
+     "**104 mL**"
+    ],
+    [
+     "Amoxicillin 40 mg/kg/day q8, 28 kg, 250 mg/5 mL, 7 days",
+     "1120 mg/day = 22.4 mL/day (7.47 mL/dose)",
+     "156.8 mL → **3 × 60 mL bottles**"
+    ],
+    [
+     "Paracetamol 10 mg/kg/dose q4, 28 kg, 250 mg/5 mL, 7 days",
+     "280 mg = 5.6 mL/dose × 6/day",
+     "**235.2 mL**"
+    ],
+    [
+     "Isoniazid 4–6 mg/kg/day, 55 kg, 300 mg tab, 6 months",
+     "1 tab once daily",
+     "**180 tablets**"
+    ]
+   ],
+   "w": 2,
+   "note": "Check per DAY (mg/kg/d) vs per DOSE (mg/kg/dose); q4 = 6 doses/day; 2.2 lb = 1 kg; use 15 mg/kg/dose for more severe cases."
+  },
+  {
+   "t": "h",
+   "x": "D. Laws on prescribing"
+  },
+  {
+   "t": "tbl",
+   "title": "Philippine laws on prescribing",
+   "cols": [
+    "Law",
+    "Key provisions"
+   ],
+   "rows": [
+    [
+     "Generics Act 1988 (RA 6675)",
+     "**Generic name mandatory**; brand optional in parentheses; pharmacies must show all same-generic products and prices → patient chooses"
+    ],
+    [
+     "Pharmacy Act (RA 10918)",
+     "Pharmacist physically present; no Rx in ciphers/codes; no substitution without prescriber consent (only same generic)"
+    ],
+    [
+     "Dangerous Drugs Act 2002 (RA 9165)",
+     "Controlled drugs on serially numbered **S-2** forms (PDEA/DOH); strict records"
+    ],
+    [
+     "FDA Act 2009 (RA 9711)",
+     "FDA regulates drugs, establishments for safety, efficacy, quality"
+    ],
+    [
+     "Consumer Act (RA 7394)",
+     "Accurate information on generic alternatives"
+    ],
+    [
+     "Cheaper Medicines Act",
+     "Brand may be written in parentheses"
+    ]
+   ],
+   "w": 2,
+   "note": "Non-compliance: reprimand, fines, suspension or revocation of license."
+  },
+  {
+   "t": "tbl",
+   "title": "Generic vs brand",
+   "cols": [
+    "Term",
+    "Meaning"
+   ],
+   "rows": [
+    [
+     "Generic name",
+     "INN / official active-ingredient name"
+    ],
+    [
+     "Innovator",
+     "First developed; patent ~20 years"
+    ],
+    [
+     "Branded generic",
+     "Copy after patent expiry sold under a brand (atorvastatin: Lipitor vs Santor)"
+    ],
+    [
+     "Essential Medicines List (PNF)",
+     "Core list (most needs) + complementary list (alternatives); HTA Council reviews by ESSC"
+    ]
+   ]
+  },
+  {
+   "t": "tbl",
+   "title": "Dangerous drug preparations (DDB)",
+   "cols": [
+    "Rule",
+    "Examples"
+   ],
+   "rows": [
+    [
+     "DOH official Rx form, 1 DDP/Rx, partial filling, no refill (A1)",
+     "Morphine, fentanyl, pethidine, oxycodone, hydromorphone, buprenorphine, codeine, methylphenidate, injectable diazepam, midazolam, phenobarbital, ephedrine"
+    ],
+    [
+     "Personalized Rx + S2 license",
+     "Ketamine; oral pseudoephedrine; benzodiazepines (alprazolam, clonazepam, diazepam, bromazepam, nitrazepam), zolpidem, phentermine"
+    ],
+    [
+     "Controlled chemicals (A2), S2",
+     "Ergotamine, methylergometrine"
+    ]
+   ],
+   "w": 2
+  }
+ ]
+}

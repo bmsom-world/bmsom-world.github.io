@@ -1,0 +1,864 @@
+{
+ "slug": "ster",
+ "title": "Adrenocorticosteroids and Adrenocortical Antagonists",
+ "by": "Dr. Chiong-Manaysay",
+ "blocks": [
+  {
+   "t": "h",
+   "x": "A. Core concepts"
+  },
+  {
+   "t": "tbl",
+   "title": "Adrenal cortex zones (outer → inner)",
+   "cols": [
+    "Zone",
+    "Memory aid",
+    "Hormone"
+   ],
+   "rows": [
+    [
+     "Glomerulosa",
+     "**Salt** (mineralocorticoids)",
+     "Aldosterone"
+    ],
+    [
+     "Fasciculata",
+     "**Sugar** (glucocorticoids)",
+     "★ **Cortisol** (main job: gluconeogenesis); corticosterone"
+    ],
+    [
+     "Reticularis",
+     "**Sex** (androgens)",
+     "DHEA, androstenedione, testosterone"
+    ],
+    [
+     "Medulla",
+     "—",
+     "Catecholamines"
+    ]
+   ],
+   "star": true,
+   "note": "All adrenal steroids come from cholesterol → pregnenolone (mitochondria/ER). Glucocorticoids + mineralocorticoids = 21-carbon steroids."
+  },
+  {
+   "t": "flow",
+   "title": "HPA axis and steroid suppression",
+   "nodes": [
+    {
+     "x": "Stress, hypoglycemia, circadian rhythm",
+     "c": "gray"
+    },
+    {
+     "x": "Hypothalamus → **CRH**"
+    },
+    {
+     "x": "Anterior pituitary → **ACTH**"
+    },
+    {
+     "x": "Adrenal cortex → **cortisol** (peaks early morning)",
+     "c": "dark"
+    },
+    {
+     "x": "Negative feedback on CRH + ACTH; exogenous steroids do the same",
+     "c": "red",
+     "a": "(−)"
+    },
+    {
+     "x": "Long use → adrenal atrophy; abrupt stop → adrenal crisis → **TAPER**",
+     "c": "amber"
+    }
+   ],
+   "note": "Cortisol highest shortly after waking, lowest at night; tissue sensitivity is the opposite (CLOCK protein)."
+  },
+  {
+   "t": "tbl",
+   "title": "Adrenal steroid synthesis & where inhibitors act",
+   "cols": [
+    "Zone",
+    "Pathway",
+    "Blocked by"
+   ],
+   "rows": [
+    [
+     "All zones",
+     "Cholesterol → pregnenolone (desmolase / side-chain cleavage, rate-limiting)",
+     "Aminoglutethimide, ketoconazole"
+    ],
+    [
+     "Glomerulosa",
+     "Pregnenolone →(3β-HSD) progesterone →(21-OH) 11-DOC →(11β-OH) corticosterone → **aldosterone**",
+     "Trilostane (3β-HSD)"
+    ],
+    [
+     "Fasciculata",
+     "17-OH-pregnenolone → 17-OH-progesterone →(21-OH) 11-deoxycortisol →(11β-OH) **cortisol**",
+     "Metyrapone, etomidate, ketoconazole, mitotane (11β-OH)"
+    ],
+    [
+     "Reticularis",
+     "DHEA → androstenedione → testosterone → estradiol",
+     "Abiraterone, ketoconazole (17α-OH / 17,20-lyase)"
+    ]
+   ],
+   "w": 2,
+   "note": "Mnemonics: PREGnancy needs PROGESTERONE before the DOCtor delivers ALDOsterone. SEX may occur after a DATE (DHEA, Androstenedione, Testosterone, Estradiol)."
+  },
+  {
+   "t": "tbl",
+   "title": "Cortisol transport (CBG)",
+   "cols": [
+    "Item",
+    "Key point"
+   ],
+   "rows": [
+    [
+     "Protein-bound",
+     "~90%, mostly **CBG (transcortin**, α2-globulin from liver; high affinity); rest loosely on albumin (high capacity, low affinity)"
+    ],
+    [
+     "Free (active)",
+     "~5%; only free hormone enters cells"
+    ],
+    [
+     "Half-life",
+     "60–90 min (receptor effects last longer)"
+    ],
+    [
+     "★ ↑ CBG",
+     "Pregnancy, estrogen/OCP, SERMs, hyperthyroidism, mitotane, DM → ↓ free cortisol → ↑ ACTH"
+    ],
+    [
+     "↓ CBG",
+     "Cirrhosis, nephrotic syndrome, hypothyroidism, Cushing, IL-6, stress, obesity, neutrophil elastase (inflammation)"
+    ]
+   ],
+   "star": true
+  },
+  {
+   "t": "tbl",
+   "title": "11β-HSD enzymes",
+   "cols": [
+    "Enzyme",
+    "Action"
+   ],
+   "rows": [
+    [
+     "Type 1 (liver, fat)",
+     "Inactive cortisone → **active cortisol**"
+    ],
+    [
+     "Type 2 (kidney)",
+     "Cortisol → inactive cortisone → protects mineralocorticoid receptor so aldosterone can bind"
+    ],
+    [
+     "Type 2 impaired",
+     "Cortisol activates MR → HTN, hypokalemia, Na retention"
+    ]
+   ]
+  },
+  {
+   "t": "flow",
+   "title": "How glucocorticoids work",
+   "nodes": [
+    {
+     "x": "Free steroid enters cell (CBG-bound one cannot)"
+    },
+    {
+     "x": "Binds cytosolic GR; **Hsp90 released**"
+    },
+    {
+     "x": "Steroid–receptor dimer → nucleus → **GRE**"
+    },
+    {
+     "alt": [
+      {
+       "x": "↑ lipocortin (blocks PLA2), ↑ IL-10",
+       "c": "green"
+      },
+      {
+       "x": "↓ NF-κB, ↓ COX-2, ↓ cytokines",
+       "c": "red"
+      },
+      {
+       "x": "Metabolic genes: gluconeogenesis, lipolysis",
+       "c": "amber"
+      }
+     ]
+    },
+    {
+     "x": "Anti-inflammatory + immunosuppressive effects (and side effects)",
+     "c": "dark"
+    }
+   ],
+   "note": "Same receptor gives both the therapeutic effects and the toxicity."
+  },
+  {
+   "t": "tbl",
+   "title": "Physiologic actions of cortisol",
+   "cols": [
+    "Organ",
+    "Effect"
+   ],
+   "rows": [
+    [
+     "Liver",
+     "★ ↑ **gluconeogenesis**, ↑ glycogen storage; potentiates glucagon, epinephrine"
+    ],
+    [
+     "Pancreas / muscle / fat",
+     "↓ insulin secretion; ↑ proteolysis; ↑ lipolysis, ↑ FFA; ↓ glucose transport (GLUT4 internalization)"
+    ],
+    [
+     "Bone",
+     "↑ resorption (↓ gut + renal Ca²⁺ → ↑ PTH)"
+    ],
+    [
+     "Blood cells",
+     "↑ neutrophils; ↓ lymphocytes, monocytes, eosinophils, basophils; ↑ EPO; lymphoid atrophy"
+    ],
+    [
+     "Kidney / CV",
+     "Na⁺ retention, K⁺ loss; ↑ vascular reactivity, maintains BP"
+    ],
+    [
+     "Skin / fibroblasts",
+     "↓ collagen → thin skin, poor wound healing"
+    ],
+    [
+     "CNS",
+     "Euphoria/mania → psychosis (excess); apathy, depression (deficiency)"
+    ],
+    [
+     "Growth / fetus",
+     "Inhibits growth in children; fetal lung maturation"
+    ]
+   ],
+   "w": 2
+  },
+  {
+   "t": "tbl",
+   "title": "★ Structure–activity of corticosteroids",
+   "cols": [
+    "Modification",
+    "Effect",
+    "Example"
+   ],
+   "rows": [
+    [
+     "★ Keto C3 + double bond C4–5",
+     "Absolute requirement for corticosteroid activity",
+     "All"
+    ],
+    [
+     "★ Double bond C1–2",
+     "↑ glucocorticoid; slower metabolism; no MC change",
+     "Prednisone, prednisolone"
+    ],
+    [
+     "★ 9α-fluorination",
+     "↑↑ mineralocorticoid (> glucocorticoid)",
+     "Fludrocortisone"
+    ],
+    [
+     "–OH at C11",
+     "Absolute requirement for glucocorticoid activity",
+     "—"
+    ],
+    [
+     "★ –OH or methyl at C16",
+     "**Greatest ↑ glucocorticoid**; abolishes mineralocorticoid",
+     "Dexamethasone, betamethasone, triamcinolone"
+    ],
+    [
+     "–OH at C17",
+     "Optional; esterified → lipophilic topical",
+     "Betamethasone valerate"
+    ],
+    [
+     "–OH at C21",
+     "Absolute requirement for mineralocorticoid activity",
+     "—"
+    ]
+   ],
+   "star": true,
+   "w": 2,
+   "note": "Steroid nucleus: 4 fused rings (17 C); cholesterol = 27 C. Halogenation, Δ1-2, methylation → resist hepatic breakdown, longer action."
+  },
+  {
+   "t": "h",
+   "x": "B. Drug summary"
+  },
+  {
+   "t": "tbl",
+   "title": "Glucocorticoid comparison",
+   "cols": [
+    "Agent",
+    "Anti-inflammatory",
+    "Salt-retaining",
+    "Equivalent oral dose",
+    "Notes"
+   ],
+   "rows": [
+    [
+     "Hydrocortisone (cortisol)",
+     "1",
+     "1",
+     "20 mg",
+     "Standard of comparison; short–medium; Addison's, adrenal crisis; more salt-retaining"
+    ],
+    [
+     "Cortisone",
+     "0.8",
+     "0.8",
+     "25 mg",
+     "Prodrug (→ cortisol)"
+    ],
+    [
+     "Prednisone",
+     "4",
+     "0.3",
+     "5 mg",
+     "**Prodrug → prednisolone** (liver); oral"
+    ],
+    [
+     "Prednisolone",
+     "5",
+     "0.3",
+     "5 mg",
+     "Active form; IV for status asthmaticus"
+    ],
+    [
+     "Methylprednisolone",
+     "5",
+     "0.25",
+     "4 mg",
+     "Short–medium"
+    ],
+    [
+     "Meprednisone",
+     "5",
+     "0",
+     "4 mg",
+     "Short–medium"
+    ],
+    [
+     "Triamcinolone",
+     "5",
+     "0",
+     "4 mg",
+     "Intermediate"
+    ],
+    [
+     "Paramethasone, fluprednisolone",
+     "10, 15",
+     "0",
+     "2, 1.5 mg",
+     "Intermediate"
+    ],
+    [
+     "Betamethasone",
+     "25–40",
+     "0",
+     "0.6 mg",
+     "Long-acting; antenatal (epimer of dexamethasone)"
+    ],
+    [
+     "★ Dexamethasone",
+     "30",
+     "0",
+     "0.75 mg",
+     "Long-acting, **most potent**, no MC activity; binds albumin; cerebral edema, DST, antenatal"
+    ],
+    [
+     "Fludrocortisone",
+     "10",
+     "**250**",
+     "—",
+     "Mineralocorticoid"
+    ],
+    [
+     "Desoxycorticosterone acetate",
+     "0",
+     "20",
+     "—",
+     "Mineralocorticoid (injectable, pellets)"
+    ]
+   ],
+   "star": true,
+   "w": 2,
+   "note": "Dose equivalence ≠ duration equivalence; potency ≠ safety. Equivalents apply to oral/IV only (not topical or depot)."
+  },
+  {
+   "t": "tbl",
+   "title": "★ Steroid conversion (memorize these 4)",
+   "cols": [
+    "Steroid",
+    "Equivalent dose"
+   ],
+   "rows": [
+    [
+     "Hydrocortisone",
+     "20 mg"
+    ],
+    [
+     "Prednisone",
+     "5 mg"
+    ],
+    [
+     "Methylprednisolone",
+     "4 mg"
+    ],
+    [
+     "Dexamethasone",
+     "0.75 mg"
+    ],
+    [
+     "★ Sample",
+     "Prednisone 1 mg/kg × 20 kg = 20 mg → 20 × (4 ÷ 5) = **16 mg methylprednisolone**"
+    ]
+   ],
+   "star": true,
+   "note": "Used when the prescribed steroid is unavailable or when shifting routes (e.g., IV hydrocortisone → oral prednisone at discharge)."
+  },
+  {
+   "t": "tbl",
+   "title": "Topical steroid potency",
+   "cols": [
+    "Potency (class)",
+    "Agent"
+   ],
+   "rows": [
+    [
+     "★ Super high (I)",
+     "**Clobetasol 0.05%**"
+    ],
+    [
+     "High (II)",
+     "Fluocinonide 0.05%"
+    ],
+    [
+     "Medium (III–IV)",
+     "Triamcinolone 0.1%: ointment > cream/lotion"
+    ],
+    [
+     "Low (VI–VII)",
+     "Fluocinolone 0.01%, desonide 0.05%, hydrocortisone 1%"
+    ]
+   ],
+   "star": true,
+   "note": "Look at the class, not the %. Ointment = most occlusive (keratotic lesions); cream = intertriginous. Children: low–medium (class 7–3) → high potency causes hypopigmentation, thin skin."
+  },
+  {
+   "t": "tbl",
+   "title": "Inhaled corticosteroids",
+   "cols": [
+    "Drug",
+    "Key point"
+   ],
+   "rows": [
+    [
+     "Fluticasone furoate",
+     "**Most effective**: highest GR affinity (2989), lipophilicity, long t½"
+    ],
+    [
+     "Mometasone, fluticasone propionate",
+     "High GR affinity (2100, 1775)"
+    ],
+    [
+     "Beclomethasone dipropionate",
+     "**Prodrug** activated in lung by esterases"
+    ],
+    [
+     "Budesonide",
+     "Greater first-pass than beclomethasone → fewer systemic effects; nebulized form"
+    ],
+    [
+     "Triamcinolone",
+     "Lowest affinity (233)"
+    ]
+   ],
+   "note": "Efficacy = GR affinity + lipophilicity + half-life. Local AE: dysphonia, thrush, hoarseness → rinse/gargle. No direct effect on airway smooth muscle; does not cure asthma."
+  },
+  {
+   "t": "tbl",
+   "title": "Mineralocorticoids",
+   "cols": [
+    "Drug",
+    "MOA",
+    "Uses",
+    "Adverse effects / notes"
+   ],
+   "rows": [
+    [
+     "Aldosterone",
+     "MR in principal cells (DCT, CCD) → Na⁺ reabsorption, K⁺ + H⁺ excretion",
+     "Endogenous; regulated mainly by angiotensin II and K⁺ (ACTH weaker)",
+     "Excess → HTN, hypokalemia, metabolic alkalosis"
+    ],
+    [
+     "Fludrocortisone",
+     "Synthetic MR agonist (minimal GC effect); oral or IM",
+     "Primary adrenal insufficiency (+ hydrocortisone), salt-wasting CAH, orthostatic hypotension, POTS; 0.1 mg PO 2–7×/wk",
+     "HTN, CHF, headache, ↑ ICP, hypokalemia, cataract, osteoporosis"
+    ],
+    [
+     "11-DOC / DOCA",
+     "Mineralocorticoid",
+     "DOCA test for 1° aldosteronism",
+     "Na retention, K diuresis"
+    ]
+   ],
+   "w": 2
+  },
+  {
+   "t": "tbl",
+   "title": "Adrenocortical synthesis inhibitors",
+   "cols": [
+    "Drug",
+    "Enzyme blocked",
+    "Uses",
+    "Adverse effects / notes"
+   ],
+   "rows": [
+    [
+     "★ Ketoconazole",
+     "Non-selective: side-chain cleavage, 17α- and 11β-hydroxylase; also ↓ ACTH",
+     "Low dose: antifungal; **high dose: Cushing**; prostate CA",
+     "Hepatotoxicity, gynecomastia, ↓ libido, impotence; + cisapride → arrhythmia, + domperidone → ↑ QT"
+    ],
+    [
+     "Metyrapone",
+     "**Selective 11β-hydroxylase**",
+     "Cushing (dx: metyrapone test, and tx)",
+     "Hirsutism, HTN, salt/water retention (↑ DOC, androgens); **safe in pregnancy** (not risk-free)"
+    ],
+    [
+     "★ Etomidate",
+     "11β-hydroxylase (IV anesthetic)",
+     "**Severe Cushing** in critically ill, rapid control (only parenteral option)",
+     "Fatigue, adrenal suppression"
+    ],
+    [
+     "Aminoglutethimide",
+     "Cholesterol → pregnenolone (desmolase) → all steroids",
+     "Formerly breast CA, Cushing",
+     "Drowsiness, rash, nausea, adrenal insufficiency; replaced by aromatase inhibitors"
+    ],
+    [
+     "Trilostane",
+     "3β-HSD",
+     "Veterinary medicine only",
+     "—"
+    ],
+    [
+     "Abiraterone",
+     "17α-hydroxylase/17,20-lyase (CYP17) → ↓ cortisol + androgens",
+     "Metastatic castration-resistant prostate CA (**with prednisone**)",
+     "Mineralocorticoid excess: HTN, ↓ K⁺, edema"
+    ]
+   ],
+   "star": true,
+   "w": 2
+  },
+  {
+   "t": "tbl",
+   "title": "Receptor antagonists & adrenolytics",
+   "cols": [
+    "Drug",
+    "MOA",
+    "Uses",
+    "Adverse effects / notes"
+   ],
+   "rows": [
+    [
+     "Mifepristone (RU-486)",
+     "Competitive **GR + progesterone receptor** antagonist (blocks action, not synthesis)",
+     "Inoperable ectopic ACTH / adrenal carcinoma hypercortisolism; abortifacient",
+     "Fatigue, nausea, adrenal insufficiency; ↑ ACTH and cortisol"
+    ],
+    [
+     "Mitotane",
+     "Adrenolytic (DDT derivative) → selective adrenal cortex necrosis; ↓ 11β-OH",
+     "Adrenal carcinoma (palliative)",
+     "Diarrhea, N/V, depression, somnolence, rash"
+    ],
+    [
+     "Spironolactone",
+     "**Non-selective** competitive MR antagonist; blocks androgen + progesterone receptors",
+     "1° aldosteronism, resistant HTN, HFrEF, cirrhosis/ascites, hirsutism/PCOS",
+     "Hyperkalemia, metabolic acidosis, **gynecomastia**, menstrual irregularity, impotence"
+    ],
+    [
+     "Eplerenone",
+     "**Selective** MR antagonist",
+     "HTN, HF post-MI, 1° aldosteronism",
+     "Hyperkalemia; less gynecomastia"
+    ],
+    [
+     "Drospirenone",
+     "Progestin with anti-MR activity",
+     "Combined OCP, PMDD, acne",
+     "Hyperkalemia; VTE (estrogen in pill)"
+    ],
+    [
+     "Finerenone",
+     "**Nonsteroidal**, highly selective MRA",
+     "CKD in T2DM, HFrEF",
+     "Hyperkalemia, hypotension; fewest endocrine effects; CV + renal protection"
+    ]
+   ],
+   "w": 2
+  },
+  {
+   "t": "h",
+   "x": "C. Pearls & comparisons"
+  },
+  {
+   "t": "tbl",
+   "title": "Adverse effects: GLUCOCORTICOIDS (+ E)",
+   "cols": [
+    "Letter",
+    "Effect"
+   ],
+   "rows": [
+    [
+     "G",
+     "Glaucoma (topical)"
+    ],
+    [
+     "L",
+     "★ **Limb myopathy** (proximal; esp. long-acting)"
+    ],
+    [
+     "U",
+     "Peptic ulcer (bleeding, perforation)"
+    ],
+    [
+     "C",
+     "Cushingoid: moon face, central fat, striae"
+    ],
+    [
+     "O",
+     "Osteoporosis (ribs, vertebrae)"
+    ],
+    [
+     "C",
+     "Cataract (posterior subcapsular) + glaucoma, benign intracranial HTN (systemic use)"
+    ],
+    [
+     "O",
+     "Osteonecrosis (femoral head)"
+    ],
+    [
+     "R",
+     "Retarded growth in children"
+    ],
+    [
+     "T",
+     "Thin skin, bruising"
+    ],
+    [
+     "I",
+     "Infections masked (TB, fungal, HSV, VZV); avoid live vaccines"
+    ],
+    [
+     "C",
+     "Changes in mood: hypomania, psychosis (high dose), depression (chronic)"
+    ],
+    [
+     "O",
+     "Oedema (mineralocorticoid effect)"
+    ],
+    [
+     "I",
+     "Impaired wound healing"
+    ],
+    [
+     "D",
+     "Diabetes (hyperglycemia)"
+    ],
+    [
+     "S",
+     "★ **Suppression of HPA axis** (>2 weeks)"
+    ],
+    [
+     "E",
+     "Electrolytes: Na retention, hypokalemic alkalosis, HTN"
+    ]
+   ],
+   "star": true,
+   "note": "Long-term/high dose = ≥100 mg hydrocortisone daily >2 weeks. Prevention: high-protein, K⁺-rich diet, vitamin D; non-salt-retaining steroids."
+  },
+  {
+   "t": "tbl",
+   "title": "★ Rules of steroid therapy",
+   "cols": [
+    "Rule",
+    "Key point"
+   ],
+   "rows": [
+    [
+     "Dose",
+     "Lowest effective dose, shortest time; high doses <1–2 weeks relatively safe"
+    ],
+    [
+     "Risk ↑",
+     "Long duration, long-acting agents, frequent daily dosing"
+    ],
+    [
+     "★ Taper",
+     "If >2 weeks, high dose or AEs appear; ★ **abrupt stop → adrenal insufficiency** (e.g., 20 → 18 → 15 → 10 → 5 mg)"
+    ],
+    [
+     "★ Stress dosing",
+     "Illness, trauma, surgery → 2–10× usual dose"
+    ],
+    [
+     "Recovery",
+     "HPA axis 2–12 months; cortisol normal by 6–9 months"
+    ],
+    [
+     "Too-fast taper",
+     "Withdrawal: anorexia, N/V, weight loss, lethargy, fever, myalgia, hypotension (even with normal cortisol)"
+    ],
+    [
+     "Nature",
+     "Palliative, not curative"
+    ],
+    [
+     "Steroid-sparing",
+     "Methotrexate, cyclosporine (atopic dermatitis)"
+    ]
+   ],
+   "star": true,
+   "w": 2
+  },
+  {
+   "t": "tbl",
+   "title": "Clinical uses",
+   "cols": [
+    "Use",
+    "Drug / regimen"
+   ],
+   "rows": [
+    [
+     "Replacement",
+     "Adrenal insufficiency, CAH: hydrocortisone ± fludrocortisone"
+    ],
+    [
+     "★ Antenatal (preterm)",
+     "**Dexamethasone 6 mg IM × 4 doses q12h** or **betamethasone 12 mg IM × 2 doses q24h** → ↑ surfactant; ↓ mortality from RDS, NEC, IVH (cross placenta)"
+    ],
+    [
+     "★ Cerebral edema",
+     "Large-dose dexamethasone after brain surgery"
+    ],
+    [
+     "★ Status asthmaticus",
+     "IV prednisolone, hydrocortisone"
+    ],
+    [
+     "Diagnostic",
+     "Dexamethasone suppression test (most potent, no MC activity)"
+    ],
+    [
+     "Other",
+     "Allergy, asthma/COPD, RA/SLE, IBD, nephrotic syndrome, transplant, hematologic (ITP, AIHA, leukemia, lymphoma), skin (atopic dermatitis, pemphigus), uveitis, hypercalcemia, mountain sickness"
+    ]
+   ],
+   "star": true,
+   "w": 2
+  },
+  {
+   "t": "tbl",
+   "title": "Adrenal disorders",
+   "cols": [
+    "Disorder",
+    "Key features",
+    "Treatment"
+   ],
+   "rows": [
+    [
+     "★ Addison's (1° insufficiency)",
+     "↓ cortisol + aldosterone, ↑ ACTH → **hyperpigmentation**; weakness, fatigue, weight loss, hypotension, fasting hypoglycemia, ↓ Na, ↑ K",
+     "Hydrocortisone 20–30 mg/day (↑ in stress) + fludrocortisone; **not** dexa/betamethasone for chronic replacement"
+    ],
+    [
+     "Adrenal crisis",
+     "Shock with minor stress",
+     "**Hydrocortisone 100 mg IV q8h** + fluids → taper to maintenance within 5 days; restart fludrocortisone when hydrocortisone <50 mg/day"
+    ],
+    [
+     "CAH (21α-OH def.)",
+     "↓ cortisol → ↑ ACTH → hyperplasia; precursors → androgens (virilization); ↑ 17-OH-progesterone",
+     "Hydrocortisone 12–18 mg/m²/day (⅔ AM, ⅓ PM) + fludrocortisone ± salt; maternal dexamethasone prevents virilization"
+    ],
+    [
+     "Cushing syndrome",
+     "Iatrogenic = most common; endogenous: pituitary adenoma (Cushing disease), adrenal tumor, ectopic ACTH. Moon face, striae, HTN, DM",
+     "Surgery + perioperative IV hydrocortisone (up to 300 mg/day) then taper; ketoconazole, metyrapone, etomidate (IV), mifepristone"
+    ],
+    [
+     "1° aldosteronism (Conn)",
+     "HTN, hypokalemia, metabolic alkalosis, low renin; ↑ aldosterone:renin ratio, fails to suppress with fludrocortisone/DOCA",
+     "Spironolactone, eplerenone, finerenone; or surgery"
+    ]
+   ],
+   "w": 2,
+   "note": "Secondary (pituitary, ↓ ACTH) and tertiary (hypothalamus, ↓ CRH) insufficiency: no hyperpigmentation. Addison mnemonic STEROID: Salt low/cravings, Tired, Electrolytes (↑K), Reproductive problems, lOw BP, ↑ pigmentation, Diarrhea/depression."
+  },
+  {
+   "t": "tbl",
+   "title": "CAH: which enzyme?",
+   "cols": [
+    "Deficiency",
+    "Aldosterone / BP",
+    "Androgens",
+    "Note"
+   ],
+   "rows": [
+    [
+     "21α-hydroxylase",
+     "↓ → hypotension, salt wasting",
+     "↑",
+     "**Most common**; ambiguous genitalia in females"
+    ],
+    [
+     "11β-hydroxylase",
+     "HTN via ↑ DOC (not aldosterone)",
+     "↑",
+     "HTN ± hypokalemia"
+    ],
+    [
+     "17α-hydroxylase",
+     "↑ mineralocorticoid → HTN, ↓ K⁺",
+     "↓",
+     "Hypogonadism"
+    ]
+   ]
+  },
+  {
+   "t": "tbl",
+   "title": "Diagnostic cut-offs",
+   "cols": [
+    "Test",
+    "Interpretation"
+   ],
+   "rows": [
+    [
+     "Dexamethasone suppression (1 mg PO at 11 PM → AM cortisol)",
+     "<2 µg/dL normal; >5 µg/dL Cushing. Unreliable in depression, anxiety, alcoholism, illness, enzyme inducers"
+    ],
+    [
+     "Morning cortisol (Addison)",
+     ">18 µg/dL normal (excludes); <3 µg/dL diagnostic of adrenal insufficiency"
+    ],
+    [
+     "1° aldosteronism",
+     "↑ aldosterone:renin ratio; no suppression with fludrocortisone/DOCA"
+    ]
+   ],
+   "w": 2
+  }
+ ]
+}

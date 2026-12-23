@@ -1,0 +1,762 @@
+{
+ "slug": "thy",
+ "title": "Thyroid Hormones, Anti-Thyroid and Anti-Osteoporosis Agents",
+ "by": "Dr. Dumago",
+ "blocks": [
+  {
+   "t": "h",
+   "x": "A. Core concepts"
+  },
+  {
+   "t": "flow",
+   "title": "Thyroid hormone synthesis",
+   "nodes": [
+    {
+     "x": "Iodide trapping via NIS (basolateral)"
+    },
+    {
+     "x": "Oxidation of iodide by TPO"
+    },
+    {
+     "x": "Organification: iodine + tyrosine → MIT, DIT"
+    },
+    {
+     "x": "Coupling: DIT+DIT → T4; MIT+DIT → T3"
+    },
+    {
+     "x": "Pinocytosis + proteolysis of thyroglobulin → release"
+    },
+    {
+     "x": "Peripheral T4 → T3 by 5’-deiodinase",
+     "c": "dark"
+    }
+   ],
+   "note": "Thyroid secretes mostly T4 (T4:T3 = 5:1); ~80% of circulating T3 comes from peripheral T4. Inner-ring (5-) deiodination gives inactive reverse T3."
+  },
+  {
+   "t": "tbl",
+   "title": "Sites of action of antithyroid drugs",
+   "cols": [
+    "Step",
+    "Blocked by"
+   ],
+   "rows": [
+    [
+     "1. Iodide uptake (NIS)",
+     "★ Anion inhibitors: thiocyanate (SCN⁻), perchlorate (ClO4⁻); surmountable by high iodide"
+    ],
+    [
+     "2. Oxidation, organification, coupling (TPO)",
+     "Thioamides (MMI, PTU); high-dose iodides (Wolff-Chaikoff)"
+    ],
+    [
+     "3. Proteolysis & release",
+     "Iodides"
+    ],
+    [
+     "4. Peripheral T4 → T3",
+     "PTU, propranolol, corticosteroids, amiodarone, radiocontrast media"
+    ]
+   ]
+  },
+  {
+   "t": "tbl",
+   "title": "Hypothyroidism vs hyperthyroidism",
+   "cols": [
+    "",
+    "Hypothyroidism",
+    "Hyperthyroidism"
+   ],
+   "rows": [
+    [
+     "Total & free T3/T4",
+     "Low",
+     "High"
+    ],
+    [
+     "TSH",
+     "High",
+     "Low"
+    ],
+    [
+     "Causes",
+     "• Iodine deficiency\n• Hashimoto (anti-TPO)\n• Amiodarone (Wolff-Chaikoff)\n• RAI, radiation, thyroidectomy\n• Congenital (cretinism), secondary",
+     "• ★ **Graves** (most common; TSH-receptor antibody)\n• Thyroiditis (release of stored hormone)\n• Toxic nodule / MNG\n• Amiodarone"
+    ],
+    [
+     "Features",
+     "Slow everything: ↓ HR & CO, constipation, lethargy, cold intolerance, ↓ libido, ↑ cholesterol",
+     "SNS-like: tachycardia, tremor, sweating, heat intolerance, weight loss with ↑ appetite, lid lag"
+    ]
+   ],
+   "w": 2
+  },
+  {
+   "t": "tbl",
+   "title": "★ T4 vs T3",
+   "cols": [
+    "",
+    "T4 (levothyroxine)",
+    "T3 (liothyronine)"
+   ],
+   "rows": [
+    [
+     "Protein bound",
+     "99.96%",
+     "99.6% (free fraction 10× higher)"
+    ],
+    [
+     "Vd",
+     "10 L",
+     "40 L"
+    ],
+    [
+     "★ Potency",
+     "1",
+     "3–4×"
+    ],
+    [
+     "t½",
+     "7 days",
+     "1 day"
+    ],
+    [
+     "Oral absorption",
+     "70%",
+     "95%"
+    ],
+    [
+     "Dosing / cost",
+     "Once daily / low",
+     "Several times daily / high"
+    ],
+    [
+     "★ Cardiac risk",
+     "Lower (must be converted)",
+     "Higher: acts fast → abrupt ↑ β-receptors & HR"
+    ]
+   ],
+   "star": true
+  },
+  {
+   "t": "tbl",
+   "title": "Factors affecting thyroid hormone levels",
+   "cols": [
+    "Factor",
+    "Examples",
+    "Effect / action"
+   ],
+   "rows": [
+    [
+     "↓ Gut absorption",
+     "Bran/fiber, soy, coffee; bisphosphonates, resins, PPI, sucralfate, raloxifene, Al(OH)3, FeSO4, CaCO3, orlistat",
+     "Give LT4 on empty stomach: 1 h before / 2 h after meals, or at bedtime"
+    ],
+    [
+     "★ ↑ Metabolism (CYP inducers)",
+     "Rifampicin, phenobarbital, carbamazepine, TKIs, sertraline, quetiapine",
+     "Normal thyroid compensates; post-thyroidectomy → ↑ LT4 dose"
+    ],
+    [
+     "↑ TBG",
+     "Estrogen, OCPs, SERMs, 5-FU, **pregnancy**",
+     "↑ Total T4, free T4 normal (not hyperthyroid)"
+    ],
+    [
+     "↓ TBG",
+     "Androgens, anabolic steroids, glucocorticoids; nephrotic syndrome, CKD, malnutrition",
+     "↓ Total T4"
+    ]
+   ],
+   "w": 2
+  },
+  {
+   "t": "h",
+   "x": "B. Drug summary"
+  },
+  {
+   "t": "tbl",
+   "title": "Thyroid hormone preparations",
+   "cols": [
+    "Drug",
+    "What it is",
+    "Use",
+    "Notes"
+   ],
+   "rows": [
+    [
+     "Levothyroxine (T4)",
+     "Synthetic L-thyroxine",
+     "★ Preparation of choice for replacement & TSH suppression",
+     "Once daily; empty stomach"
+    ],
+    [
+     "Liothyronine (T3)",
+     "Synthetic T3",
+     "★ Short-term TSH suppression before RAI; add-on if poor response (deiodinase deficiency)",
+     "Potentially cardiotoxic"
+    ],
+    [
+     "Liotrix",
+     "Fixed T4 + T3",
+     "—",
+     "Not available in PH; combo not superior to T4 alone"
+    ],
+    [
+     "Desiccated thyroid",
+     "Porcine/bovine gland",
+     "—",
+     "Cheap but antigenic, unstable, variable T3 content"
+    ]
+   ],
+   "w": 2
+  },
+  {
+   "t": "tbl",
+   "title": "Managing hypothyroidism (levothyroxine)",
+   "cols": [
+    "",
+    "Details"
+   ],
+   "rows": [
+    [
+     "Goal",
+     "Replace hormone, relieve symptoms, normalize TFTs, avoid overcorrection"
+    ],
+    [
+     "Starting dose",
+     "• Adult <60 y, no heart disease: 50–100 mcg/d\n• ★ Weight-based 1.7 mcg/kg/d (~125 mcg)\n• ★ Infants 10–15 mcg/kg/d (need more for growth)\n• Post-thyroidectomy 2.2 mcg/kg/d\n• Higher: bariatric surgery, malabsorption"
+    ],
+    [
+     "Monitoring",
+     "TSH 6–8 wk after start or any change (5 half-lives); adjust by 12.5–25 mcg"
+    ],
+    [
+     "★ Over-replacement",
+     "• Bone: ↑ turnover → osteoporosis (postmenopausal women)\n• Heart: atrial fibrillation, angina (elderly)"
+    ],
+    [
+     "Avoid misuse",
+     "Not for obesity, abnormal uterine bleeding, depression unless truly hypothyroid"
+    ],
+    [
+     "RAI preparation",
+     "Stop T4 → ↑ TSH; give T3 meanwhile, stop shortly before RAI → shorter hypothyroid phase"
+    ]
+   ],
+   "w": 2
+  },
+  {
+   "t": "tbl",
+   "title": "★ Methimazole vs PTU",
+   "cols": [
+    "",
+    "Methimazole (MMI)",
+    "Propylthiouracil (PTU)"
+   ],
+   "rows": [
+    [
+     "MOA",
+     "Inhibits TPO (oxidation, organification, coupling)",
+     "Inhibits TPO **+** ★ peripheral T4 → T3"
+    ],
+    [
+     "t½ / dosing",
+     "6 h / ★ once daily",
+     "1.5 h / ★ every 6–8 h"
+    ],
+    [
+     "Potency",
+     "10×",
+     "1×"
+    ],
+    [
+     "★ Major AE",
+     "**Agranulocytosis** (>40 mg/d)",
+     "**Severe hepatitis** (can be fatal)"
+    ],
+    [
+     "Pregnancy",
+     "Cat D: aplasia cutis, omphalocele, esophageal atresia",
+     "Cat D; ★ more protein-bound → less placental transfer"
+    ],
+    [
+     "Use",
+     "★ DOC for hyperthyroidism",
+     "★ 1st trimester pregnancy, **thyroid storm**"
+    ],
+    [
+     "Other AEs",
+     "Cholestatic jaundice, altered taste/smell (MMI > PTU)",
+     "Rash, arthralgia, vasculitis, lupus-like reaction, ↑ LFTs"
+    ]
+   ],
+   "w": 2,
+   "star": true,
+   "note": "★ Fever or sore throat on a thioamide → stop drug, CBC with differential. ~50% cross-reactivity: do not switch drugs after a severe reaction."
+  },
+  {
+   "t": "tbl",
+   "title": "Anion inhibitors & iodides",
+   "cols": [
+    "Drug",
+    "MOA",
+    "Uses",
+    "Adverse effects / cautions"
+   ],
+   "rows": [
+    [
+     "★ Potassium perchlorate (ClO4⁻)",
+     "Competitive NIS block (displaced by high iodide)",
+     "★ Iodide-induced hyperthyroidism",
+     "★ Aplastic anemia → rarely used"
+    ],
+    [
+     "Pertechnetate (TcO4⁻)",
+     "Taken up by NIS",
+     "Thyroid imaging",
+     "—"
+    ],
+    [
+     "Thiocyanate (SCN⁻)",
+     "NIS block",
+     "In goitrogenic foods (cabbage, broccoli, cassava, corn)",
+     "—"
+    ],
+    [
+     "★ KI, Lugol’s solution (high-dose iodide)",
+     "Wolff-Chaikoff: ↓ organification + ↓ proteolysis/release",
+     "• ★ Rapid improvement in 2–7 days\n• Pre-op: ↓ gland vascularity, size, fragility\n• Thyroid storm (after thioamide)\n• Radiation emergency: blocks radioiodine uptake",
+     "• Escape after ~2 wk → worse thyrotoxicosis (Jod-Basedow)\n• ★ Avoid with RAI/thioamides (delays onset, ↓ RAI uptake) and in pregnancy (fetal goiter)\n• Acneiform rash, salivary gland swelling, metallic taste"
+    ]
+   ],
+   "w": 2
+  },
+  {
+   "t": "tbl",
+   "title": "Adjunct drugs in hyperthyroidism",
+   "cols": [
+    "Drug",
+    "Role",
+    "Notes"
+   ],
+   "rows": [
+    [
+     "Propranolol (also metoprolol, atenolol)",
+     "Controls SNS symptoms; propranolol also blocks T4 → T3",
+     "Use β-blockers **without** ISA; thyroid storm"
+    ],
+    [
+     "Diltiazem",
+     "Rate control",
+     "If β-blocker contraindicated (asthma)"
+    ],
+    [
+     "Corticosteroids (prednisone, hydrocortisone, dexamethasone)",
+     "Block T4 → T3; anti-inflammatory",
+     "Thyroid storm, Graves ophthalmopathy"
+    ],
+    [
+     "Barbiturates",
+     "Sedation; enzyme inducer → ↑ T4 breakdown",
+     "Agitation, delirium"
+    ],
+    [
+     "Cholestyramine, colestipol",
+     "↑ Fecal T4 excretion",
+     "Adjunct"
+    ]
+   ]
+  },
+  {
+   "t": "tbl",
+   "title": "Radioactive iodine (I-131)",
+   "cols": [
+    "",
+    "Details"
+   ],
+   "rows": [
+    [
+     "Action",
+     "Concentrated by thyroid; β-rays (400–2000 μm) destroy cells; effective t½ 5 days"
+    ],
+    [
+     "Uses",
+     "Graves, toxic MNG, well-differentiated thyroid cancer (not anaplastic/medullary)"
+    ],
+    [
+     "Preparation",
+     "Low-iodine diet; ↑ TSH (stop hormone or thyrotropin alfa)"
+    ],
+    [
+     "Pros",
+     "Easy, effective, cheap, painless"
+    ],
+    [
+     "Cons / AEs",
+     "Hypothyroidism, worsens ophthalmopathy; sialadenitis, xerostomia, altered taste"
+    ],
+    [
+     "Contraindications",
+     "Pregnancy, breastfeeding; avoid conception 6–12 mo"
+    ]
+   ],
+   "note": "I-123 is used for diagnosis."
+  },
+  {
+   "t": "tbl",
+   "title": "Graves disease: treatment options",
+   "cols": [
+    "Option",
+    "Best for",
+    "Key points"
+   ],
+   "rows": [
+    [
+     "Antithyroid drugs",
+     "Young, small gland, mild disease",
+     "• MMI 20–40 mg OD × 4–8 wk → 5–15 mg OD\n• 12–18 mo; TFT (free T4) after 4–6 wk\n• Relapse: young, male, smoker, large goiter, high TRAb"
+    ],
+    [
+     "★ Thyroidectomy",
+     "Very large gland, multinodular goiter",
+     "• Make euthyroid × 6 wk first (prevents storm)\n• SSKI 10–14 days before (↓ vascularity)\n• 80–90% need hormone replacement"
+    ],
+    [
+     "RAI",
+     "Graves, MNG",
+     "Not in pregnancy; may worsen eye disease"
+    ]
+   ],
+   "w": 2
+  },
+  {
+   "t": "flow",
+   "title": "★ Thyroid storm: the 5 Bs",
+   "nodes": [
+    {
+     "x": "Block synthesis: PTU > MMI"
+    },
+    {
+     "x": "Block release: iodide (give after thioamide)",
+     "c": "amber"
+    },
+    {
+     "x": "β-blocker: propranolol",
+     "c": "green"
+    },
+    {
+     "x": "Block T4 → T3: PTU, steroids, propranolol",
+     "c": "green"
+    },
+    {
+     "x": "Supportive: cooling, IV fluids, O₂, treat trigger",
+     "c": "gray"
+    }
+   ]
+  },
+  {
+   "t": "tbl",
+   "title": "★ Thyroid status changes other drugs",
+   "cols": [
+    "Drug",
+    "In hyperthyroidism",
+    "When made euthyroid"
+   ],
+   "rows": [
+    [
+     "Warfarin",
+     "Faster breakdown of clotting factors → more sensitive → **lower** dose",
+     "Effect falls → **higher** dose; recheck INR"
+    ],
+    [
+     "Digoxin",
+     "↑ Renal clearance & Vd, less cardiac response → **more** digoxin",
+     "Need falls gradually over weeks (dose by levels, renal function); hypothyroid → toxicity risk"
+    ]
+   ],
+   "w": 2
+  },
+  {
+   "t": "tbl",
+   "title": "Hormones regulating Ca & PO4",
+   "cols": [
+    "Hormone",
+    "Gut",
+    "Bone",
+    "Kidney",
+    "Net"
+   ],
+   "rows": [
+    [
+     "Calcitriol (1,25-(OH)2D)",
+     "★ ↑ Ca & PO4 absorption",
+     "↑ Formation & resorption",
+     "↓ Ca & PO4 excretion",
+     "↑ Ca, ↑ PO4"
+    ],
+    [
+     "PTH",
+     "↑ (via calcitriol)",
+     "↑ Resorption (excess); intermittent low dose → formation",
+     "↓ Ca excretion, ↑ PO4 excretion",
+     "↑ Ca, ↓ PO4"
+    ],
+    [
+     "★ FGF23",
+     "↓ (↓ calcitriol)",
+     "↓ Mineralization",
+     "↑ PO4 excretion, ↓ calcitriol",
+     "↓ PO4"
+    ],
+    [
+     "Calcitonin",
+     "No ↑ absorption",
+     "↓ Osteoclast resorption",
+     "↑ Ca & PO4 excretion",
+     "↓ Ca, ↓ PO4"
+    ]
+   ],
+   "w": 2
+  },
+  {
+   "t": "flow",
+   "title": "Bone remodeling & where drugs act",
+   "nodes": [
+    {
+     "x": "PTH / vitamin D"
+    },
+    {
+     "x": "Osteoblasts ↑ RANKL, ↓ OPG"
+    },
+    {
+     "x": "RANKL binds RANK on osteoclasts",
+     "a": "denosumab blocks"
+    },
+    {
+     "x": "Osteoclast activation → bone resorption",
+     "c": "red"
+    },
+    {
+     "x": "Osteoblasts refill with osteoid → mineralized",
+     "c": "green",
+     "a": "sclerostin inhibits"
+    }
+   ],
+   "note": "Anti-resorptives block the red step; anabolics (teriparatide, romosozumab) boost the green step."
+  },
+  {
+   "t": "tbl",
+   "title": "Calcium & vitamin D preparations",
+   "cols": [
+    "Preparation",
+    "Details"
+   ],
+   "rows": [
+    [
+     "★ Calcium carbonate",
+     "40% elemental Ca (highest); take **with meals**; most used"
+    ],
+    [
+     "★ Calcium citrate",
+     "21% Ca; with or without food (no acid needed) → PPI users, achlorhydria"
+    ],
+    [
+     "Calcium gluconate",
+     "IV; 9% Ca"
+    ],
+    [
+     "★ Vitamin D2 (ergocalciferol)",
+     "Plants/fungi; binds DBP less → shorter t½"
+    ],
+    [
+     "Vitamin D3 (cholecalciferol)",
+     "Skin (UVB) + diet; liver → 25-OH-D, kidney → 1,25-(OH)2D"
+    ],
+    [
+     "Calcitriol",
+     "Active form; ★ for intestinal malabsorption/osteomalacia"
+    ]
+   ],
+   "note": "Ca reduces absorption of iron, tetracyclines, quinolones, bisphosphonates, phenytoin."
+  },
+  {
+   "t": "tbl",
+   "title": "Drugs for osteoporosis",
+   "cols": [
+    "Drug",
+    "MOA",
+    "Fractures ↓",
+    "Key adverse effects / notes"
+   ],
+   "rows": [
+    [
+     "★ Bisphosphonates (alendronate, risedronate, ibandronate PO; zoledronate, pamidronate IV)",
+     "Pyrophosphate analogs; ★ amino-BPs inhibit farnesyl pyrophosphate synthase → osteoclast apoptosis",
+     "Spine + hip",
+     "Esophagitis (PO); ★ ONJ (high IV cancer doses), atypical femur fracture; eGFR ≥30"
+    ],
+    [
+     "★ Denosumab",
+     "Anti-RANKL mAb; SC q6 mo",
+     "Spine + hip",
+     "★ Hypocalcemia (CKD, low vit D), infection, ONJ; rebound fractures on stopping; OK in renal disease"
+    ],
+    [
+     "Calcitonin (salmon)",
+     "↓ Osteoclast resorption; intranasal/SC",
+     "Spine only",
+     "2nd line; analgesic for bone pain; nasal irritation"
+    ],
+    [
+     "Estrogen",
+     "↓ PTH resorbing action",
+     "Spine only",
+     "Breast/endometrial cancer, VTE"
+    ],
+    [
+     "★ Raloxifene (SERM)",
+     "Agonist at bone; antagonist at breast/uterus",
+     "Spine only",
+     "↓ Breast cancer; ★ hot flashes persist, ↑ VTE"
+    ],
+    [
+     "★ Teriparatide (PTH), abaloparatide (PTHrP)",
+     "Intermittent PTH → ↑ bone formation; daily SC",
+     "Spine + hip",
+     "Max 2 yr (osteosarcoma in rats); follow with anti-resorptive"
+    ],
+    [
+     "★ Romosozumab",
+     "Anti-sclerostin: ↑ formation + ↓ resorption; monthly SC × 12",
+     "Spine + hip",
+     "★ MI, stroke → avoid in CV disease; no osteosarcoma warning"
+    ],
+    [
+     "★ Strontium ranelate",
+     "↓ Osteoclasts + ↑ formation",
+     "Spine + hip",
+     "★ MI, VTE, SJS → avoid in heart disease"
+    ],
+    [
+     "Thiazides",
+     "↓ Urinary Ca",
+     "—",
+     "★ Idiopathic hypercalciuria / stones"
+    ]
+   ],
+   "w": 2,
+   "star": true
+  },
+  {
+   "t": "tbl",
+   "title": "★ Bisphosphonates: details",
+   "cols": [
+    "",
+    "Details"
+   ],
+   "rows": [
+    [
+     "Structure",
+     "P–C–P (non-hydrolyzable) instead of pyrophosphate P–O–P"
+    ],
+    [
+     "★ Potency (FPP synthase)",
+     "Zoledronate > risedronate > ibandronate > alendronate"
+    ],
+    [
+     "PK",
+     "<10% oral absorption; food ↓; ½ to bone, ½ urine"
+    ],
+    [
+     "Frequency",
+     "Daily: alendronate, ibandronate, risedronate · Weekly: alendronate, risedronate · Monthly: ibandronate · Yearly: zoledronate"
+    ],
+    [
+     "★ How to take alendronate",
+     "70 mg weekly (or 10 mg daily); empty stomach AM, full glass of water, upright 30 min, wait 30 min before food"
+    ],
+    [
+     "Uses",
+     "1st line osteoporosis (postmenopausal, glucocorticoid); Paget disease; hypercalcemia of malignancy"
+    ],
+    [
+     "AEs",
+     "Esophageal/gastric irritation (use IV if upper GI disease); flu-like with first infusion; ONJ (dental clearance before zoledronate); reassess after 5 yr"
+    ]
+   ],
+   "w": 2
+  },
+  {
+   "t": "h",
+   "x": "C. Pearls"
+  },
+  {
+   "t": "tbl",
+   "title": "DOC & high-yield pearls",
+   "cols": [
+    "Question",
+    "Answer"
+   ],
+   "rows": [
+    [
+     "Hypothyroidism replacement",
+     "Levothyroxine"
+    ],
+    [
+     "Hyperthyroidism (general)",
+     "Methimazole"
+    ],
+    [
+     "1st trimester / thyroid storm",
+     "★ PTU (switch to MMI after 1st trimester)"
+    ],
+    [
+     "Iodide-induced hyperthyroidism",
+     "★ Potassium perchlorate"
+    ],
+    [
+     "Radiation (nuclear) emergency",
+     "Potassium iodide"
+    ],
+    [
+     "Pre-op for thyroidectomy",
+     "★ Thioamide to euthyroid + SSKI 10–14 days"
+    ],
+    [
+     "Malabsorption / osteomalacia",
+     "★ Calcitriol"
+    ],
+    [
+     "Idiopathic hypercalciuria",
+     "★ Hydrochlorothiazide"
+    ],
+    [
+     "Hyperphosphatemia in renal failure",
+     "★ Sevelamer (with meals)"
+    ],
+    [
+     "Postmenopausal osteoporosis",
+     "★ Alendronate"
+    ],
+    [
+     "Osteoporosis + advanced CKD",
+     "Denosumab"
+    ],
+    [
+     "Reduces breast cancer risk",
+     "Raloxifene"
+    ],
+    [
+     "Spine fractures only",
+     "Calcitonin, estrogen, raloxifene"
+    ],
+    [
+     "★ Anti-resorptive BMD curve",
+     "Early transient ↑ BMD, then plateau as formation and resorption both fall"
+    ]
+   ],
+   "w": 2
+  }
+ ]
+}
