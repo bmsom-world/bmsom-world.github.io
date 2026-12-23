@@ -3832,13 +3832,13 @@ function comparisonBoxes(parts, neutralFace) {
     html += '</div>';
     if (x) {
       var selfGraded = idOpen && x.selfGrade === true;
-      var showFeedbackBox = !selfGraded && !qcs && (x.ok || q.open);
+      var showFeedbackBox = !selfGraded && !qcs && q.open;
       if (selfGraded) {
         html += '<span class="sxSrOnly">Self-graded ' + (x.ok ? 'correct' : 'wrong') + '.</span>';
       } else if (showFeedbackBox) {
         html += '<div class="sxFb ' + (x.ok ? 's-ok' : 's-bad') + '"><div class="sxVd">' + (x.ok ? '✔ Correct' : '✘ Not quite.') + '</div>';
       } else if (!qcs) {
-        html += '<span class="sxSrOnly">Incorrect. You picked ' + esc(L(x.p)) + '. Correct answer: ' + esc(L(q.key)) + '. ' +
+        html += '<span class="sxSrOnly">' + (x.ok ? 'Correct. ' : 'Incorrect. You picked ' + esc(L(x.p)) + '. ') + 'Correct answer: ' + esc(L(q.key)) + '. ' +
           esc(plain(r.choices[q.key] || r.correctAnswerText || '')) + '</span>';
       }
       if (q.open) {
@@ -3852,10 +3852,6 @@ function comparisonBoxes(parts, neutralFace) {
             (!x.ok ? '<div style="margin-top:8px"><button class="sxBtn" id="sxCountOk">I was right — count it</button></div>' : '');
           if (plain(r.rationale)) html += '<div class="sxXp rBlocks">' + rationaleRich(r.rationale) + '</div>';
         }
-      } else if (showFeedbackBox && simpleTF) {
-        html += '<span class="sxSrOnly">Correct answer: '+esc(plain(r.choices[q.key]))+'</span>';
-      } else if (showFeedbackBox) {
-        html += '<div class="sxAns">Answer: ' + esc(L(q.key)) + '. ' + rich(r.choices[q.key] || r.correctAnswerText || '') + '</div>';
       }
       if (showFeedbackBox) html += '</div>';
       var kc = !q.open && !qcs && !tf && !tfl ? sxKeyConflict(r, q.letters, q.key) : '';
