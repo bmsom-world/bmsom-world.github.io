@@ -1415,49 +1415,77 @@
     return String(v==null?'':v).replace(/\r\n?/g,'\n').replace(/^(?:[ \t]*\n)+|(?:\n[ \t]*)+$/g,'');
   }
   function usRatioSourceLabel(v) {
-    var same=usRatioExact(v), m=/^\(Choice ([A-J])\)[ \t]+/.exec(same);
-    return m ? {letter:m[1],text:same.slice(m[0].length)} : {letter:'',text:same};
+    var same = usRatioExact(v), m = /^\((Choices?) ([A-J](?:[ \t]*(?:,[ \t]*(?:and[ \t]+)?|and[ \t]+|&[ \t]*)[A-J])*)\)[ \t]+/i.exec(same);
+    if (!m) return {letters:[], text:same};
+    var labels = m[2].replace(/,[ \t]*and[ \t]+/gi, ',').split(/[ \t]*(?:,|and|&)[ \t]*/i).map(function(v){return v.toUpperCase();});
+    if ((m[1].toLowerCase()==='choice' && labels.length!==1) || (m[1].toLowerCase()==='choices' && labels.length<2) ||
+        new Set(labels).size!==labels.length) return {letters:[],text:same};
+    return {letters:labels,text:same.slice(m[0].length)};
+  }
+  // Match only equivalent display text, not similar vocabulary. Keep structured,
+  // educational, figure, and citation blocks in the original explanation.
+  function usRatioProtected(text) {
+    return /(?:educational\s+objective|^\s*(?:[-*+•◦▪‣]\s|\d+[.)]\s|#{1,6}\s|```|~~~)|[|<]|!?\[[^\]]+\]\(|https?:\/\/)/im.test(text);
+  }
+  function usRatioDisplayKey(v) {
+    var t = usRatioExact(v);
+    if (!t.trim() || usRatioProtected(t)) return '';
+    if (/[>*_`]/.test(t)) return 'exact:'+t;
+    return 'plain:'+t.normalize('NFC').replace(/\s+/g,' ').trim();
   }
   function usChoiceRatioPlan(q) {
     var r=q.raw, authored=r.authoredChoiceRationale||{}, texts=Object.create(null),
-      labels=Object.create(null), groups=new Map(), main=r.rationale;
+      labels=Object.create(null), groups=new Map(), visible=new Map(), main=r.rationale;
     var eligible=!q.open&&q.ty!=='True or False';
     q.letters.forEach(function(l){
-      var rt=r.choiceRationales&&r.choiceRationales[l], tagged=usRatioSourceLabel(rt), exact=tagged.text;
+      var rt=r.choiceRationales&&r.choiceRationales[l], tagged=usRatioSourceLabel(rt);
       texts[l]=rt;
-      if(eligible&&authored[l]===true&&(!tagged.letter||tagged.letter===l)&&plain(exact).trim()){
-        var group=groups.get(exact);
-        if(!group){group=[];groups.set(exact,group);}
-        group.push(l);
-      } else if(eligible&&l===q.key&&plain(main).trim()&&String(rt||'').replace(/\r\n?/g,'\n').trim()===String(main).replace(/\r\n?/g,'\n').trim()) {
-        // Preserve the existing behavior for legacy/non-source placeholder projections.
-        texts[l]='';
+      if(!eligible || !plain(tagged.text).trim())return;
+      // A legacy full explanation projection belongs once in the main section,
+      // including its objective or figures. Do not alter the stored source.
+      if(!authored[l]&&l===q.key&&plain(main).trim()&&usRatioExact(rt).trim()===usRatioExact(main).trim()){
+        texts[l]='';return;
       }
+      if(tagged.letters.length && (tagged.letters.indexOf(l)<0 || !tagged.letters.every(function(k){return q.letters.indexOf(k)>=0;})))return;
+      if(tagged.letters.length===1)texts[l]=tagged.text;
+      var key=usRatioDisplayKey(tagged.text);
+      if(!key)return;
+      var group=groups.get(key)||[];
+      group.push({letter:l,tagged:tagged});groups.set(key,group);
     });
-    groups.forEach(function(ls){
+    groups.forEach(function(entries,key){
+      // A plural choice label is redundant only when all named options actually
+      // share the same explanation. Otherwise retain its original attribution.
+      var keep=entries.slice(), last=-1;
+      while(keep.length!==last){
+        last=keep.length;var owns=keep.map(function(e){return e.letter;});
+        keep=keep.filter(function(e){return e.tagged.letters.every(function(l){return owns.indexOf(l)>=0;});});
+      }
+      if(!keep.length)return;
+      var ls=keep.map(function(e){return e.letter;}), head=ls.indexOf(q.key)>=0?q.key:ls[0];
+      visible.set(key,ls);
       if(ls.length<2)return;
-      labels[ls[0]]=ls.slice();
-      ls.slice(1).forEach(function(l){texts[l]='';});
+      labels[head]=ls.slice();
+      keep.forEach(function(e){
+        texts[e.letter]=e.letter===head?e.tagged.text:'';
+      });
     });
-    if(groups.size&&typeof main==='string'){
+    if(visible.size&&typeof main==='string'){
       var raw=main.replace(/\r\n?/g,'\n');
-      // Only unstructured prose can be removed from a mixed document.
-      // Structured, educational, citation and image blocks stay byte-preserved.
       var pieces=raw.split(/(\n[ \t]*\n(?:[ \t]*\n)*)/);
-      var longest=0;
-      groups.forEach(function(ls,text){longest=Math.max(longest,text.length);});
-      var protectedText=function(text){return /(?:educational\s+objective|^\s*(?:[-*+•◦▪‣]\s|\d+[.)]\s|#{1,6}\s|```|~~~)|[|<]|!?\[[^\]]+\]\(|https?:\/\/)/im.test(text);};
+      var longest=0, changed=false;
+      visible.forEach(function(ls,key){longest=Math.max(longest,key.length);});
       for(var at=0;at<pieces.length;at+=2) {
         var ended=0;
         for(var stop=at;stop<pieces.length;stop+=2){
           var block=pieces.slice(at,stop+1).join('');
-          if(!block||block.length>longest+64||protectedText(block))break;
-          var mark=usRatioSourceLabel(block), owners=groups.get(mark.text);
-          if(owners&&(!mark.letter||owners.indexOf(mark.letter)>=0))ended=stop+1;
+          if(!block||block.length>longest+128||usRatioProtected(block))break;
+          var mark=usRatioSourceLabel(block), owners=visible.get(usRatioDisplayKey(mark.text));
+          if(owners&&mark.letters.every(function(l){return owners.indexOf(l)>=0;}))ended=stop+1;
         }
-        if(ended>at){for(var i=at;i<ended;i++)pieces[i]='';at=ended-1;}
+        if(ended>at){for(var i=at;i<ended;i++)pieces[i]='';at=ended-1;changed=true;}
       }
-      main=pieces.join('');
+      if(changed)main=pieces.join('');
     }
     return {texts:texts,labels:labels,main:main};
   }
