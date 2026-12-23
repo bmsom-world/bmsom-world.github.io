@@ -3031,7 +3031,7 @@
     var mates = sxgMates(key), at = mates.indexOf(view[idx]);
     if (mates.length < 2 || at < 0) return null;
     var from = Math.max(0, Math.min(at - 7, mates.length - SXG_MAX)), part = sxgParts(mates.slice(from, from + SXG_MAX));
-    return { a: a, b: b, rows: rows, ls: rows[0].letters, solo: true, parts: { prompt: part.prompt, items: [part.items[at - from]] } };
+    return { a: a, b: b, rows: rows, ls: rows[0].letters, solo: true, parts: { prompt: part.prompt, items: [part.items[at - from]], exactInstruction: part.exactInstruction } };
   }
   var sxgMateIx = null;
   function sxgMates(key) {
@@ -3073,10 +3073,20 @@
   }
   function sxgParts(rows) {
     var out = sxgParts0(rows), r0 = rows[0] && rows[0].raw, ls = rows[0] && rows[0].letters;
+    if (out.exactInstruction) return out;
     return { prompt: sxgLegend(out.prompt, r0, ls).replace(/^[\s.:;,—–-]+/, ''), items: out.items.map(function (x) { return sxgItemClean(sxgLegend(x, r0, ls)); }) };
   }
   function sxgParts0(rows) {
-    /* Stems written as "instruction, blank line, item" split at the line break. */
+    /* A true blank-line delimiter separates an entire printed instruction from each item.
+       Require an identical nonempty prefix and distinct nonempty items across set members. */
+    var blocks = rows.map(function (v) {
+      var t = String(v.raw.stem || '').replace(/\r\n?/g, '\n'), m = /\n[ \t]*\n/.exec(t);
+      return m && [t.slice(0, m.index).trim(), t.slice(m.index + m[0].length).trim()];
+    });
+    if (blocks.length > 1 && blocks.every(function (b) { return b && b[0] && b[1] && b[0] === blocks[0][0]; }) &&
+        blocks.some(function (b) { return b[1] !== blocks[0][1]; }))
+      return { prompt: blocks[0][0], items: blocks.map(function (b) { return b[1]; }), exactInstruction: true };
+    /* Older stems may use a single newline instead. Keep their existing fallback. */
     var lines = rows.map(function (v) { var t = String(v.raw.stem || '').replace(/\r/g, ''), at = t.indexOf('\n'); return at < 0 ? null : [t.slice(0, at).trim(), t.slice(at + 1).trim()]; });
     if (lines.every(function (l) { return l && l[1] && sxBare(l[0]).toLowerCase() === sxBare(lines[0][0]).toLowerCase(); }) && sxBare(lines[0][0]).split(' ').filter(Boolean).length >= 3)
       return { prompt: lines[0][0], items: lines.map(function (l) { return sxgItemClean(reflow(l[1]).replace(/\s+/g, ' ').trim()); }) };
@@ -3126,7 +3136,7 @@
       (!q0.gen && q0.sf && q0.sf !== 'Source not recorded' ? '<span class="sxTag s-sf" title="Source file: ' + esc(String(r0.sourceTitle || q0.sf)) + '">\uD83D\uDCC4 ' + esc(q0.sf.length > 38 ? q0.sf.slice(0, 36) + '…' : q0.sf) + '</span>' : '') +
       (g.solo ? '' : '<span class="sxGScore">' + done + ' of ' + g.rows.length + ' answered' + (done ? ' · ' + right + ' correct' : '') + '</span>') + '</div>';
     html += '<section class="sxGroup" aria-label="Matching set">';
-    var gp = sxgPromptClean(g.parts.prompt);
+    var gp = g.parts.exactInstruction ? g.parts.prompt : sxgPromptClean(g.parts.prompt);
     html += '<div class="sxQcHead"><span class="sxQcK">Matching</span><span class="sxQcP">' + (gp ? questionFace(gp, done === g.rows.length) : 'Match each item to a choice') + '</span>' +
       (g.solo ? '' : '<span class="sxNote" style="margin:0">' + g.rows.length + ' items</span>') + '</div>';
     html += '<ol class="sxGBank" aria-label="Shared choices">' + g.ls.map(function (l) {
