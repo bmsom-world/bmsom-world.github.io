@@ -7,7 +7,7 @@
   'use strict';
   if (window.__bmsomLessonNotes) return;
   window.__bmsomLessonNotes = true;
-  var VER = '38';
+  var VER = '39';
   var BASE = '/lesson-notes/';
   var IDX = {}, LES = {}, SRCH = {};
   /* Katzung 16e chapters for each lesson (Drive file ids) */
@@ -804,11 +804,11 @@
       var hasBook = !y3 && list.some(function (v) { return (BOOK[v.slug] || []).length; });
       var stats = list.length ? [list.length + ' lessons', nOld ? nOld + ' with older trans' : '', hasBook ? 'book study notes' : ''].filter(Boolean).join(' \u00b7 ') : 'No notes yet';
       var opts = { now: 'Year 2', sem1: 'Sem 1 \u00b7 done', y3: 'Year 3' }, sel = '';
-      ['now', 'sem1', 'y3'].forEach(function (g) {
+      ['now', 'sem1'].forEach(function (g) {
         var xs = HOME.filter(function (h) { return h.grp === g; }); if (!xs.length) return;
         sel += '<optgroup label="' + opts[g] + '">' + xs.map(function (h) { return '<option value="' + esc(h.code) + '"' + (h.code === subj ? ' selected' : '') + '>' + esc(h.name) + '</option>'; }).join('') + '</optgroup>';
       });
-      var fOpen = true; try { fOpen = localStorage.getItem('bmsomTHFilt') !== '0'; } catch (e) {}
+      var fOpen = true; try { fOpen = sessionStorage.getItem('bmsomTHFilt') !== '0'; } catch (e) {}
       var rows = '';
       Object.keys(by).sort().forEach(function (sh) {
         rows += '<div class="lnxRow"><span class="lnxLab">' + (ord[sh] || sh) + ' shift</span><div class="lnxChips">' + by[sh].map(function (v) {
@@ -847,7 +847,7 @@
         var og = pg.querySelector('.lnNoneGo'); if (og) og.onclick = function () { x.card.click(); };
         return;
       }
-      pg.querySelector('.lnxFT').onclick = function () { try { localStorage.setItem('bmsomTHFilt', fOpen ? '0' : '1'); } catch (e) {} homeOpen(subj, slug, unit, pg); };
+      pg.querySelector('.lnxFT').onclick = function () { try { sessionStorage.setItem('bmsomTHFilt', fOpen ? '0' : '1'); } catch (e) {} homeOpen(subj, slug, unit, pg); };
       pg.querySelector('.lnxFilters').onclick = function (e) {
         var c = e.target.closest('.lnxChip'); if (!c) return;
         if (c.hasAttribute('data-v')) { if (c.getAttribute('data-v') !== slug) go(c.getAttribute('data-v')); return; }
@@ -1089,7 +1089,17 @@
       list.push({ code: 'Y3:' + sl, name: (card.querySelector('.studySubjectCode') || card).textContent.trim(), u: 0, card: card, grp: 'y3', tip: sl ? 'y3-' + sl : '' });
     });
     HOME = list;
-    g2.classList.add('lnGone'); if (g3) g3.classList.add('lnGone');
+    g2.classList.add('lnGone');
+    if (g3) {
+      g3.classList.remove('lnGone'); g3.classList.add('lnSubjList');
+      [].forEach.call(g3.querySelectorAll('.year3Card'), function (card) {
+        if (card.querySelector('.lnTipBtn')) return;
+        var sl = card.getAttribute('data-year3-subject') || '', nm = (card.querySelector('.studySubjectCode') || card).textContent.trim();
+        var b = document.createElement('button'); b.type = 'button'; b.className = 'lnTipBtn'; b.textContent = '\ud83d\udca1'; b.setAttribute('aria-label', 'Study tips for ' + nm);
+        b.onclick = function (e) { e.preventDefault(); e.stopPropagation(); openTips('y3-' + sl); };
+        card.appendChild(b);
+      });
+    }
     document.querySelectorAll('#year3 .lnHomeTH').forEach(function (h) { h.classList.add('lnGone'); });
     var hd = [].filter.call(g2.parentNode.children, function (e) { return e.classList.contains('lnHomeTH'); })[0];
     if (!hd) { hd = document.createElement('div'); hd.className = 'lnHomeTH'; hd.innerHTML = '<span>\ud83d\udcda Transes</span>'; g2.parentNode.insertBefore(hd, g2); }
@@ -1099,7 +1109,7 @@
       hd.after(homeBox);
       var cur = '';
       try { cur = localStorage.getItem('bmsomHomeSubj') || ''; if (!cur) { var g = localStorage.getItem('bmsomNotesLast') || ''; cur = g.split('/')[0]; } } catch (e) {}
-      if (!list.some(function (x) { return x.code === cur; })) cur = list.some(function (x) { return x.code === 'PHARMA'; }) ? 'PHARMA' : list[0].code;
+      if (/^Y3:/.test(cur) || !list.some(function (x) { return x.code === cur; })) cur = list.some(function (x) { return x.code === 'PHARMA'; }) ? 'PHARMA' : list[0].code;
       homeShow(cur);
     } else if (homeBox.previousElementSibling !== hd) hd.after(homeBox);
   }

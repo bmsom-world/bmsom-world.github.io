@@ -52,6 +52,11 @@
     return out;
   }
 
+  /* units shown on the home subject card, when the record has none */
+  function cardUnits(code) {
+    var c = document.querySelector('#homeSubjectGrid .studySubjectCard[data-subject="' + String(code).replace(/"/g, '') + '"]'); if (!c) return null;
+    var m = (c.textContent || '').match(/([\d.]+)\s*units?\b/i); return m ? parseFloat(m[1]) || null : null;
+  }
   function subjects() {
     if (S.subjects && S.subjects.length) return S.subjects;
     var sch = schemes(), list = [], seen = {};
@@ -61,7 +66,7 @@
       var code = String(s.code || '').toUpperCase();
       if (!code || !sch[code] || seen[code]) return;
       seen[code] = 1;
-      var units = s.studyProfile && Number(s.studyProfile.units) > 0 ? Number(s.studyProfile.units) : (FALLBACK[code] ? FALLBACK[code][1] : null);
+      var units = s.studyProfile && Number(s.studyProfile.units) > 0 ? Number(s.studyProfile.units) : (FALLBACK[code] && FALLBACK[code][1] ? FALLBACK[code][1] : cardUnits(code));
       list.push({ code: code, name: s.displayName || (FALLBACK[code] || [code])[0], units: units });
     });
     Object.keys(sch).forEach(function (code) {
@@ -326,7 +331,7 @@
     '@media(max-width:760px){#bmsomGradeHub .ghWrap{grid-template-columns:1fr}#bmsomGradeHub .ghSide{border-right:0;border-bottom:1px solid var(--gh-line);max-height:none}' +
     '#bmsomGradeHub .ghSide ol{display:grid;grid-template-columns:1fr 1fr;gap:4px}#bmsomGradeHub .ghSide li{margin:0}' +
     '#bmsomGradeHub .ghSide button{grid-template-columns:22px minmax(0,1fr);padding:7px 6px!important;font-size:12px!important}#bmsomGradeHub .ghSide button::before{width:20px;height:20px;font-size:10px}' +
-    '#bmsomGradeHub .ghSVal{grid-column:2;font-size:11.5px}#bmsomGradeHub .ghSName small{display:none}' +
+    '#bmsomGradeHub .ghSVal{grid-column:2;font-size:11.5px}#bmsomGradeHub .ghSName small{font-size:10.5px}' +
     '#bmsomGradeHub .ghMain{padding:14px 12px 18px}#bmsomGradeHub .ghHead{padding:16px 14px}' +
     '#bmsomGradeHub .ghMetric{padding:9px 4px}#bmsomGradeHub .ghMetric strong{font-size:20px}#bmsomGradeHub .ghMetric span{font-size:9.5px;letter-spacing:.02em}' +
     '#bmsomGradeHub .ghRow{grid-template-columns:minmax(70px,1fr) 58px 10px 58px 26px;gap:4px}#bmsomGradeHub .ghPart{padding:10px}' +
