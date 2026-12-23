@@ -7,7 +7,7 @@
   'use strict';
   if (window.__bmsomLessonNotes) return;
   window.__bmsomLessonNotes = true;
-  var VER = '7';
+  var VER = '8';
   var BASE = '/lesson-notes/';
   var IDX = {}, LES = {}, SRCH = {};
 
@@ -34,7 +34,9 @@
     '.lnBtn:hover{border-color:var(--ln-gold)!important}',
     '.lnFind{flex:1 1 200px;display:flex;align-items:center;gap:6px;background:var(--ln-card);border:1px solid var(--ln-line);border-radius:9px;padding:0 6px 0 10px;min-width:0}',
     '.lnFind input{flex:1 1 auto;min-width:0;border:0!important;background:transparent!important;color:var(--ln-ink)!important;font:400 14px system-ui,sans-serif!important;padding:8px 0!important;margin:0!important;outline:0!important;box-shadow:none!important;width:auto!important;height:auto!important}',
-    '.lnFind .lnCnt{font-size:12px;color:var(--ln-mute);white-space:nowrap}','.lnBar:not(.lnHas) .lnPrev,.lnBar:not(.lnHas) .lnNext{display:none!important}',
+    '.lnFind .lnCnt{font-size:12px;color:var(--ln-mute);white-space:nowrap}',
+    '.lnBar:not(.lnFindOn) .lnFind{display:none}.lnBar.lnFindOn .lnFindBtn{background:#e0f2f2!important}.lnBar.lnFindOn .lnFind{order:9;flex:1 1 calc(100% - 110px)}.lnBar .lnPrev,.lnBar .lnNext{order:10}.lnFind input::-webkit-search-cancel-button{display:none}',
+    '.lnFindX{appearance:none;border:0;background:none;color:inherit;font-size:14px;padding:4px 6px;cursor:pointer;opacity:.7}','.lnBar:not(.lnHas) .lnPrev,.lnBar:not(.lnHas) .lnNext{display:none!important}',
     '.lnBody{display:block}',
     '@media(min-width:980px){.lnBody{display:grid;grid-template-columns:260px minmax(0,1fr);gap:18px;align-items:start}.lnToc{position:sticky;top:64px;max-height:calc(100vh - 80px);overflow:auto}.lnTocBtn{display:none!important}.lnToc[hidden]{display:block!important}}',
     '.lnToc{background:var(--ln-card);border:1px solid var(--ln-line);border-radius:12px;padding:8px;margin:0 0 12px;font-size:13px}',
@@ -173,12 +175,12 @@
     '.lnRoot .lnTbl td.lnC0{background:#e6f3f3;color:#000;text-align:center;font-weight:700;vertical-align:middle}',
     '.lnRoot .lnTbl td[rowspan]{background:#e6f3f3}',
     '.lnRoot .lnTbl td.lnRowH{background:#80c5c5;color:#000;text-align:center}',
-    '.lnRoot .lnFig img{background:#fff;border-radius:2px}',
+    '.lnRoot .lnFig img{background:#fff;border-radius:2px}','.lnRoot .lnFig img[src*="/d-"]{max-width:min(100%,760px)}',
     '.lnRoot .lnFig figcaption,.lnRoot .lnCap{color:#222;font-size:12.5px}',
     '.lnRoot .lnEq{background:#fff}',
 
     '.lnRoot .lnArt li.lnT29,.lnRoot .lnArt p.lnT29,.lnRoot .lnArt ul.lnT29{background:rgba(232,89,12,.07)}.lnRoot .lnArt li.lnT28,.lnRoot .lnArt p.lnT28,.lnRoot .lnArt ul.lnT28{background:rgba(16,152,173,.08)}.lnRoot .lnArt li.lnTE:not(.lnT29):not(.lnT28){background:rgba(229,189,115,.14)}',
-    '#lnPage{background:#e4eaea}#lnPage .lnTop{background:#e4eaea}#lnPage .lnTop .lnTT{color:#006d6d}',
+    '#lnPage{background:#00575b}#lnPage .lnTop{background:#00575b}#lnPage .lnTop .lnTT{color:#fff}',
     '#lnPage .lnTop .lnBack{background:#fff!important;color:#006d6d!important;border:1px solid #80c5c5!important}',
     '.lnRoot.lnEx{background:#fff;color:#111;border:1px solid #80c5c5;border-left:4px solid #008b8b;border-radius:6px}',
     '.lnRoot.lnEx .lnExH{color:#006d6d;font-family:Poppins,Arial,sans-serif}',
@@ -326,7 +328,8 @@
     var meta = [L.lecturer, L.date, L.batch ? 'Batch ' + L.batch + ' trans' : ''].filter(Boolean).join(' \u00b7 ');
     return '<div class="lnHead"><h2>' + esc(L.title) + '</h2><div class="lnMeta">' + esc(meta) + '</div></div>' +
       '<div class="lnBar"><button type="button" class="lnBtn lnTocBtn">\u2630 Contents</button>' +
-      '<label class="lnFind"><span aria-hidden="true">\ud83d\udd0e</span><input type="search" placeholder="Find in these notes" aria-label="Find in these notes"><span class="lnCnt"></span></label>' +
+      '<button type="button" class="lnBtn lnFindBtn" title="Search these notes" aria-label="Search these notes">\ud83d\udd0e</button>' +
+      '<label class="lnFind"><input type="search" placeholder="Find in these notes" aria-label="Find in these notes"><span class="lnCnt"></span><button type="button" class="lnFindX" aria-label="Close search">\u2715</button></label>' +
       '<button type="button" class="lnBtn lnPrev" title="Previous match">\u2191</button><button type="button" class="lnBtn lnNext" title="Next match">\u2193</button>' +
       '<button type="button" class="lnBtn lnTopBtn" title="Back to the top">\u2912 Top</button></div>' +
       '<div class="lnBody"><nav class="lnToc" hidden aria-label="Contents">' + toc + '</nav><article class="lnArt">' + art + '</article></div>';
@@ -387,7 +390,7 @@
         var t = n.nodeValue.toLowerCase(), i = t.indexOf(q);
         while (i >= 0) { var r = document.createRange(); r.setStart(n, i); r.setEnd(n, i + q.length); ranges.push(r); i = t.indexOf(q, i + q.length); if (ranges.length > 2000) break; }
       }
-      if (HL && ranges.length) CSS.highlights.set('lnFind', new Highlight(ranges));
+      if (HL && ranges.length) CSS.highlights.set('lnFind', new (Function.prototype.bind.apply(Highlight, [null].concat(ranges)))());
       cnt.textContent = ranges.length ? ranges.length + ' found' : 'No match';
       root.querySelector('.lnBar').classList.toggle('lnHas', ranges.length > 1);
       if (ranges.length) step(1);
@@ -401,7 +404,14 @@
       cnt.textContent = (cur + 1) + ' of ' + ranges.length;
     }
     input.addEventListener('input', function () { clearTimeout(tmr); tmr = setTimeout(run, 220); });
-    input.addEventListener('keydown', function (e) { if (e.key === 'Enter') { e.preventDefault(); step(e.shiftKey ? -1 : 1); } });
+    input.addEventListener('keydown', function (e) { if (e.key === 'Enter') { e.preventDefault(); step(e.shiftKey ? -1 : 1); } else if (e.key === 'Escape') closeFind(); });
+    var bar = root.querySelector('.lnBar');
+    function closeFind() { bar.classList.remove('lnFindOn'); input.value = ''; run(); }
+    root.querySelector('.lnFindBtn').onclick = function () {
+      if (bar.classList.contains('lnFindOn')) { closeFind(); return; }
+      bar.classList.add('lnFindOn'); setTimeout(function () { input.focus(); }, 30);
+    };
+    root.querySelector('.lnFindX').onclick = function (e) { e.preventDefault(); closeFind(); };
     root.querySelector('.lnNext').onclick = function () { step(1); };
     root.querySelector('.lnPrev').onclick = function () { step(-1); };
   }
