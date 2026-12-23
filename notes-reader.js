@@ -108,42 +108,7 @@
   }
   function isDet(sec) { return sec.tagName === 'DETAILS'; }
 
-  function enhance(group) {
-    if (group.dataset.nr) return;
-    var secs = Array.prototype.filter.call(group.children, function (c) { return c.classList && c.classList.contains('ce6Sec'); });
-    if (secs.length < 3) return;
-    group.dataset.nr = '1';
-    var root = group.closest('.ce6') || group;
-    var scope = group;
-    scope.classList.add('nrOn');
-    if (group.parentNode) group.parentNode.classList.add('nrHost');
-    var key = hash(secs.map(title).join('|')).slice(0, 10);
-    var own = get('read.' + key, {});
-    var size = get('size', 14.5);
-
-    /* toolbar */
-    var bar = h('div', 'nrBar');
-    bar.innerHTML =
-      '<div class="nrRow">' +
-        '<div class="nrFind" title="Find in notes (press /)"><span aria-hidden="true">&#128269;</span>' +
-          '<input type="search" placeholder="Find in these notes" aria-label="Find in notes" enterkeyhint="search">' +
-          '<span class="nrCnt"></span>' +
-          '<button type="button" class="nrB ic nrUp" title="Previous match (Shift+Enter)" aria-label="Previous match">&#8593;</button>' +
-          '<button type="button" class="nrB ic nrDn" title="Next match (Enter)" aria-label="Next match">&#8595;</button></div>' +
-        '<button type="button" class="nrB nrSecs" title="Sections"><span>&#9776;</span><span class="lb">Sections</span></button>' +
-        (secs.some(isDet) ? '<button type="button" class="nrB nrAll" title="Open or close every section"><span>&#8597;</span><span class="lb">Open all</span></button>' : '') +
-        '<span class="nrSize" role="group" aria-label="Text size"><button type="button" class="nrB ic nrSm" title="Smaller text">A&#8722;</button><button type="button" class="nrB ic nrLg" title="Larger text">A+</button></span>' +
-        '<button type="button" class="nrB ic nrPr" title="Print or save these notes as PDF" aria-label="Print notes">&#128424;</button>' +
-      '</div>' +
-      '<div class="nrMeta"><span><b class="nrN">0</b> / ' + secs.length + ' read</span><div class="nrTrack" aria-hidden="true"><i></i></div><span class="nrPct">0%</span></div>' +
-      '<div class="nrCont" hidden></div>';
-    var lay = h('div', 'nrLay toc');
-    var toc = h('nav', 'nrToc'); toc.setAttribute('aria-label', 'Note sections');
-    var main = h('div', 'nrMain');
-    while (group.firstChild) main.appendChild(group.firstChild);
-    lay.appendChild(toc); lay.appendChild(main);
-    group.appendChild(bar); group.appendChild(lay);
-
+  function wrapNoteTables(secs) {
     // Keep wide direct-child tables readable without widening the whole page.
     // Leave nested tables and any existing responsive wrapper alone.
     var tables = [];
@@ -179,6 +144,45 @@
         secs.forEach(function (sec) { if (isDet(sec)) sec.addEventListener('toggle', tableFocus); });
       }
     }
+  }
+
+  function enhance(group) {
+    if (group.dataset.nr) return;
+    var secs = Array.prototype.filter.call(group.children, function (c) { return c.classList && c.classList.contains('ce6Sec'); });
+    // Short notes retain their native UI, but tables still need mobile scrolling.
+    wrapNoteTables(secs);
+    if (secs.length < 3) return;
+    group.dataset.nr = '1';
+    var root = group.closest('.ce6') || group;
+    var scope = group;
+    scope.classList.add('nrOn');
+    if (group.parentNode) group.parentNode.classList.add('nrHost');
+    var key = hash(secs.map(title).join('|')).slice(0, 10);
+    var own = get('read.' + key, {});
+    var size = get('size', 14.5);
+
+    /* toolbar */
+    var bar = h('div', 'nrBar');
+    bar.innerHTML =
+      '<div class="nrRow">' +
+        '<div class="nrFind" title="Find in notes (press /)"><span aria-hidden="true">&#128269;</span>' +
+          '<input type="search" placeholder="Find in these notes" aria-label="Find in notes" enterkeyhint="search">' +
+          '<span class="nrCnt"></span>' +
+          '<button type="button" class="nrB ic nrUp" title="Previous match (Shift+Enter)" aria-label="Previous match">&#8593;</button>' +
+          '<button type="button" class="nrB ic nrDn" title="Next match (Enter)" aria-label="Next match">&#8595;</button></div>' +
+        '<button type="button" class="nrB nrSecs" title="Sections"><span>&#9776;</span><span class="lb">Sections</span></button>' +
+        (secs.some(isDet) ? '<button type="button" class="nrB nrAll" title="Open or close every section"><span>&#8597;</span><span class="lb">Open all</span></button>' : '') +
+        '<span class="nrSize" role="group" aria-label="Text size"><button type="button" class="nrB ic nrSm" title="Smaller text">A&#8722;</button><button type="button" class="nrB ic nrLg" title="Larger text">A+</button></span>' +
+        '<button type="button" class="nrB ic nrPr" title="Print or save these notes as PDF" aria-label="Print notes">&#128424;</button>' +
+      '</div>' +
+      '<div class="nrMeta"><span><b class="nrN">0</b> / ' + secs.length + ' read</span><div class="nrTrack" aria-hidden="true"><i></i></div><span class="nrPct">0%</span></div>' +
+      '<div class="nrCont" hidden></div>';
+    var lay = h('div', 'nrLay toc');
+    var toc = h('nav', 'nrToc'); toc.setAttribute('aria-label', 'Note sections');
+    var main = h('div', 'nrMain');
+    while (group.firstChild) main.appendChild(group.firstChild);
+    lay.appendChild(toc); lay.appendChild(main);
+    group.appendChild(bar); group.appendChild(lay);
 
     var inp = bar.querySelector('input'), cnt = bar.querySelector('.nrCnt');
     function applySize() { scope.style.setProperty('--nrFs', size + 'px'); }
