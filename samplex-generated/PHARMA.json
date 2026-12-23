@@ -6029,6 +6029,35 @@
 "bookTitle": "Katzung's Basic & Clinical Pharmacology",
 "bookEdition": "16e",
 "bookChapter": "Ch. 16 Histamine, Serotonin, & the Ergot Alkaloids"
+},
+{
+"id": "GEN-PHARMA-AUT-D025",
+"subject": "PHARMA",
+"topic": "Autacoids",
+"lectureLabel": "Autacoids",
+"questionType": "MCQ",
+"stem": "Histamine increases **<u>gastric acid</u>** secretion through which receptor?",
+"choices": {
+"A": "H2",
+"B": "H4",
+"C": "H3",
+"D": "H1"
+},
+"correctAnswer": "A",
+"correctAnswerText": "H2",
+"rationale": "Parietal cell H2 receptors are Gs-coupled; raised cAMP activates the proton pump.",
+"choiceRationales": {
+"A": "Correct. **<u>H2 receptors</u>** on parietal cells raise acid secretion.",
+"B": "**<u>H4</u>** is on immune cells.",
+"C": "**<u>H3</u>** is a presynaptic autoreceptor.",
+"D": "**<u>H1</u>** mediates bronchoconstriction and itch."
+},
+"questionBankCategory": "GENERATED",
+"origin": "GENERATED",
+"generationSource": "Written by Claude, patterned on this concept's samplex questions",
+"bookTitle": "Katzung's Basic & Clinical Pharmacology",
+"bookEdition": "16e",
+"bookChapter": "Ch. 16 Histamine, Serotonin & the Ergot Alkaloids"
 }
 ],
 "Triptans and migraine": [
@@ -6118,6 +6147,35 @@
 "bookTitle": "Katzung's Basic & Clinical Pharmacology",
 "bookEdition": "16e",
 "bookChapter": "Ch. 16 Histamine, Serotonin, & the Ergot Alkaloids"
+},
+{
+"id": "GEN-PHARMA-AUT-D026",
+"subject": "PHARMA",
+"topic": "Autacoids",
+"lectureLabel": "Autacoids",
+"questionType": "MCQ",
+"stem": "Which drug is used to **<u>prevent</u>** migraine rather than abort an attack?",
+"choices": {
+"A": "Sumatriptan",
+"B": "Propranolol",
+"C": "Ergotamine",
+"D": "Rizatriptan"
+},
+"correctAnswer": "B",
+"correctAnswerText": "Propranolol",
+"rationale": "Beta blockers (propranolol), topiramate, amitriptyline and CGRP antibodies are prophylactic; triptans and ergots abort attacks.",
+"choiceRationales": {
+"A": "**<u>Sumatriptan</u>** aborts an attack.",
+"B": "Correct. **<u>Propranolol</u>** prevents migraine.",
+"C": "**<u>Ergotamine</u>** aborts an attack.",
+"D": "**<u>Rizatriptan</u>** aborts an attack."
+},
+"questionBankCategory": "GENERATED",
+"origin": "GENERATED",
+"generationSource": "Written by Claude, patterned on this concept's samplex questions",
+"bookTitle": "Katzung's Basic & Clinical Pharmacology",
+"bookEdition": "16e",
+"bookChapter": "Ch. 16 Histamine, Serotonin & the Ergot Alkaloids"
 }
 ],
 "Ergot alkaloids: migraine, postpartum bleeding and toxicity": [
@@ -7036,6 +7094,35 @@
 "bookTitle": "Katzung's Basic & Clinical Pharmacology",
 "bookEdition": "16e",
 "bookChapter": "Ch. 18 The Eicosanoids: Prostaglandins, Thromboxanes, Leukotrienes, & Related Compounds"
+},
+{
+"id": "GEN-PHARMA-AUT-D027",
+"subject": "PHARMA",
+"topic": "Autacoids",
+"lectureLabel": "Autacoids",
+"questionType": "MCQ",
+"stem": "Platelets make **<u>thromboxane A2</u>** using which enzyme?",
+"choices": {
+"A": "COX-1",
+"B": "Phospholipase C",
+"C": "COX-2",
+"D": "5-lipoxygenase"
+},
+"correctAnswer": "A",
+"correctAnswerText": "COX-1",
+"rationale": "Platelets have only COX-1, which aspirin acetylates irreversibly; they cannot make new enzyme, so the effect lasts the platelet's life.",
+"choiceRationales": {
+"A": "Correct. Platelets use **<u>COX-1</u>**.",
+"B": "**<u>Phospholipase C</u>** is a signaling enzyme.",
+"C": "**<u>COX-2</u>** is induced in inflammation and makes vascular prostacyclin.",
+"D": "**<u>5-lipoxygenase</u>** makes leukotrienes."
+},
+"questionBankCategory": "GENERATED",
+"origin": "GENERATED",
+"generationSource": "Written by Claude, patterned on this concept's samplex questions",
+"bookTitle": "Katzung's Basic & Clinical Pharmacology",
+"bookEdition": "16e",
+"bookChapter": "Ch. 18 The Eicosanoids"
 }
 ],
 "Leukotrienes, aspirin-exacerbated asthma and montelukast": [
@@ -7394,6 +7481,35 @@
 "bookEdition": "16e",
 "bookChapter": "Ch. 17 Vasoactive Peptides",
 "variantOf": "YL2-PHARMA-B2029-LE1-020"
+},
+{
+"id": "GEN-PHARMA-AUT-D029",
+"subject": "PHARMA",
+"topic": "Autacoids",
+"lectureLabel": "Autacoids",
+"questionType": "MCQ",
+"stem": "**<u>Sacubitril</u>** can increase the risk of angioedema because it:",
+"choices": {
+"A": "Inhibits renin",
+"B": "Blocks AT1 receptors",
+"C": "Releases histamine",
+"D": "Slows bradykinin breakdown"
+},
+"correctAnswer": "D",
+"correctAnswerText": "Slows bradykinin breakdown",
+"rationale": "Neprilysin breaks down natriuretic peptides and bradykinin; inhibiting it raises bradykinin, so it must not be combined with an ACE inhibitor.",
+"choiceRationales": {
+"A": "**<u>Renin</u>** is inhibited by aliskiren.",
+"B": "**<u>AT1 blockade</u>** is valsartan's action.",
+"C": "It does not **<u>release histamine</u>**.",
+"D": "Correct. Neprilysin inhibition raises **<u>bradykinin</u>**."
+},
+"questionBankCategory": "GENERATED",
+"origin": "GENERATED",
+"generationSource": "Written by Claude, patterned on this concept's samplex questions",
+"bookTitle": "Katzung's Basic & Clinical Pharmacology",
+"bookEdition": "16e",
+"bookChapter": "Ch. 17 Vasoactive Peptides"
 }
 ],
 "Vasopressin, desmopressin and V2 drugs": [
@@ -7484,6 +7600,35 @@
 "bookEdition": "16e",
 "bookChapter": "Ch. 17 Vasoactive Peptides",
 "variantOf": "PHA-B2029-QZ3-D-Q03"
+},
+{
+"id": "GEN-PHARMA-AUT-D028",
+"subject": "PHARMA",
+"topic": "Autacoids",
+"lectureLabel": "Autacoids",
+"questionType": "MCQ",
+"stem": "**<u>Vasopressin</u>** causes vasoconstriction through which receptor?",
+"choices": {
+"A": "V2",
+"B": "Alpha-2",
+"C": "V1",
+"D": "AT1"
+},
+"correctAnswer": "C",
+"correctAnswerText": "V1",
+"rationale": "V1 receptors on vascular smooth muscle are Gq-coupled and cause vasoconstriction; V2 receptors in the collecting duct insert aquaporin-2.",
+"choiceRationales": {
+"A": "**<u>V2</u>** mediates water reabsorption.",
+"B": "**<u>Alpha-2</u>** receptors are adrenergic.",
+"C": "Correct. **<u>V1 receptors</u>** mediate vasoconstriction.",
+"D": "**<u>AT1</u>** is the angiotensin II receptor."
+},
+"questionBankCategory": "GENERATED",
+"origin": "GENERATED",
+"generationSource": "Written by Claude, patterned on this concept's samplex questions",
+"bookTitle": "Katzung's Basic & Clinical Pharmacology",
+"bookEdition": "16e",
+"bookChapter": "Ch. 17 Vasoactive Peptides"
 }
 ],
 "Vasoactive peptides: endothelin, VIP, NPY, CGRP": [
@@ -15680,6 +15825,35 @@
 "bookTitle": "Katzung's Basic & Clinical Pharmacology",
 "bookEdition": "16e",
 "bookChapter": "Ch. 15 Diuretic Agents"
+},
+{
+"id": "GEN-PHARMA-DIU-D016",
+"subject": "PHARMA",
+"topic": "Diuretics",
+"lectureLabel": "Diuretics",
+"questionType": "MCQ",
+"stem": "**<u>Amiloride</u>** acts on which part of the nephron?",
+"choices": {
+"A": "Proximal convoluted tubule",
+"B": "Thick ascending limb",
+"C": "Collecting duct principal cells",
+"D": "Distal convoluted tubule"
+},
+"correctAnswer": "C",
+"correctAnswerText": "Collecting duct principal cells",
+"rationale": "Amiloride and triamterene block ENaC sodium channels in the principal cells of the collecting duct.",
+"choiceRationales": {
+"A": "The **<u>proximal tubule</u>** is where acetazolamide acts.",
+"B": "The **<u>thick ascending limb</u>** is where loop diuretics act.",
+"C": "Correct. Amiloride blocks **<u>ENaC</u>** in collecting duct principal cells.",
+"D": "The **<u>distal convoluted tubule</u>** is where thiazides act."
+},
+"questionBankCategory": "GENERATED",
+"origin": "GENERATED",
+"generationSource": "Written by Claude, patterned on this concept's samplex questions",
+"bookTitle": "Katzung's Basic & Clinical Pharmacology",
+"bookEdition": "16e",
+"bookChapter": "Ch. 15 Diuretic Agents"
 }
 ],
 "Loop diuretics: NKCC2 block, TAL and why they are high-ceiling": [
@@ -15949,6 +16123,35 @@
 "bookTitle": "Katzung's Basic & Clinical Pharmacology",
 "bookEdition": "16e",
 "bookChapter": "Ch. 15 Diuretic Agents"
+},
+{
+"id": "GEN-PHARMA-DIU-D017",
+"subject": "PHARMA",
+"topic": "Diuretics",
+"lectureLabel": "Diuretics",
+"questionType": "MCQ",
+"stem": "**<u>Ethacrynic acid</u>** is more likely than furosemide to cause:",
+"choices": {
+"A": "Hyperkalemia",
+"B": "Hypercalciuria reduction",
+"C": "Ototoxicity",
+"D": "Sulfonamide allergy"
+},
+"correctAnswer": "C",
+"correctAnswerText": "Ototoxicity",
+"rationale": "Ethacrynic acid is the loop diuretic without a sulfonamide group, so it suits sulfa-allergic patients, but it is the most ototoxic loop diuretic.",
+"choiceRationales": {
+"A": "Loop diuretics cause **<u>hypokalemia</u>**, not hyperkalemia.",
+"B": "Loop diuretics increase **<u>urinary calcium</u>**.",
+"C": "Correct. Ethacrynic acid is the most **<u>ototoxic</u>** loop diuretic.",
+"D": "It has no sulfonamide group, so it is used in **<u>sulfa allergy</u>**."
+},
+"questionBankCategory": "GENERATED",
+"origin": "GENERATED",
+"generationSource": "Written by Claude, patterned on this concept's samplex questions",
+"bookTitle": "Katzung's Basic & Clinical Pharmacology",
+"bookEdition": "16e",
+"bookChapter": "Ch. 15 Diuretic Agents"
 }
 ],
 "Calcium and magnesium handling: loop vs thiazide": [
@@ -16000,6 +16203,35 @@
 "A": "Correct. Loops increase **<u>calcium</u>** loss.",
 "B": "**<u>Thiazides</u>** reduce calcium loss.",
 "C": "Their effects are **<u>opposite</u>**."
+},
+"questionBankCategory": "GENERATED",
+"origin": "GENERATED",
+"generationSource": "Written by Claude, patterned on this concept's samplex questions",
+"bookTitle": "Katzung's Basic & Clinical Pharmacology",
+"bookEdition": "16e",
+"bookChapter": "Ch. 15 Diuretic Agents"
+},
+{
+"id": "GEN-PHARMA-DIU-D018",
+"subject": "PHARMA",
+"topic": "Diuretics",
+"lectureLabel": "Diuretics",
+"questionType": "MCQ",
+"stem": "Long-term **<u>loop diuretic</u>** use commonly causes:",
+"choices": {
+"A": "Hypernatremia only",
+"B": "Hyperkalemia",
+"C": "Hypercalcemia",
+"D": "Hypomagnesemia"
+},
+"correctAnswer": "D",
+"correctAnswerText": "Hypomagnesemia",
+"rationale": "Blocking NKCC2 abolishes the lumen-positive potential that drives paracellular Mg and Ca reabsorption in the thick ascending limb, so both are lost.",
+"choiceRationales": {
+"A": "**<u>Hyponatremia</u>** is more typical, especially with thiazides.",
+"B": "They cause **<u>hypokalemia</u>**.",
+"C": "Loop diuretics lower serum calcium; **<u>thiazides</u>** can raise it.",
+"D": "Correct. Loop diuretics cause **<u>magnesium wasting</u>**."
 },
 "questionBankCategory": "GENERATED",
 "origin": "GENERATED",
@@ -16091,6 +16323,35 @@
 "B": "Correct. Low potassium reduces **<u>insulin release</u>**.",
 "C": "They do not block **<u>insulin</u>** receptors.",
 "D": "That is not the mechanism."
+},
+"questionBankCategory": "GENERATED",
+"origin": "GENERATED",
+"generationSource": "Written by Claude, patterned on this concept's samplex questions",
+"bookTitle": "Katzung's Basic & Clinical Pharmacology",
+"bookEdition": "16e",
+"bookChapter": "Ch. 15 Diuretic Agents"
+},
+{
+"id": "GEN-PHARMA-DIU-D019",
+"subject": "PHARMA",
+"topic": "Diuretics",
+"lectureLabel": "Diuretics",
+"questionType": "MCQ",
+"stem": "Which metabolic effect is caused by **<u>thiazides</u>**?",
+"choices": {
+"A": "Low uric acid",
+"B": "Raised LDL and triglycerides",
+"C": "High serum magnesium",
+"D": "Low blood glucose"
+},
+"correctAnswer": "B",
+"correctAnswerText": "Raised LDL and triglycerides",
+"rationale": "Thiazides can raise LDL cholesterol and triglycerides, blood glucose and uric acid, and they cause hypomagnesemia.",
+"choiceRationales": {
+"A": "They raise **<u>uric acid</u>**.",
+"B": "Correct. Thiazides can raise **<u>LDL and triglycerides</u>**.",
+"C": "They cause **<u>hypomagnesemia</u>**.",
+"D": "They raise, not lower, **<u>blood glucose</u>**."
 },
 "questionBankCategory": "GENERATED",
 "origin": "GENERATED",
@@ -16518,6 +16779,35 @@
 "bookTitle": "Katzung's Basic & Clinical Pharmacology",
 "bookEdition": "16e",
 "bookChapter": "Ch. 15 Diuretic Agents"
+},
+{
+"id": "GEN-PHARMA-DIU-D022",
+"subject": "PHARMA",
+"topic": "Diuretics",
+"lectureLabel": "Diuretics",
+"questionType": "MCQ",
+"stem": "**<u>Mannitol</u>** acts mainly by:",
+"choices": {
+"A": "Holding water in the tubule osmotically",
+"B": "Blocking ENaC",
+"C": "Inhibiting carbonic anhydrase",
+"D": "Blocking NKCC2"
+},
+"correctAnswer": "A",
+"correctAnswerText": "Holding water in the tubule osmotically",
+"rationale": "Mannitol is filtered but not reabsorbed, so it keeps water in the tubule (mainly proximal tubule and descending limb) and draws water out of cells.",
+"choiceRationales": {
+"A": "Correct. Mannitol is an **<u>osmotic diuretic</u>**.",
+"B": "**<u>ENaC</u>** is blocked by amiloride.",
+"C": "**<u>Carbonic anhydrase</u>** is inhibited by acetazolamide.",
+"D": "**<u>NKCC2</u>** is blocked by loop diuretics."
+},
+"questionBankCategory": "GENERATED",
+"origin": "GENERATED",
+"generationSource": "Written by Claude, patterned on this concept's samplex questions",
+"bookTitle": "Katzung's Basic & Clinical Pharmacology",
+"bookEdition": "16e",
+"bookChapter": "Ch. 15 Diuretic Agents"
 }
 ],
 "Acetazolamide: mechanism, uses and toxicity": [
@@ -16600,6 +16890,35 @@
 "B": "It does not prevent **<u>gout</u>**.",
 "C": "Correct. It prevents **<u>mountain sickness</u>**.",
 "D": "It is a weak diuretic for **<u>edema</u>**."
+},
+"questionBankCategory": "GENERATED",
+"origin": "GENERATED",
+"generationSource": "Written by Claude, patterned on this concept's samplex questions",
+"bookTitle": "Katzung's Basic & Clinical Pharmacology",
+"bookEdition": "16e",
+"bookChapter": "Ch. 15 Diuretic Agents"
+},
+{
+"id": "GEN-PHARMA-DIU-D020",
+"subject": "PHARMA",
+"topic": "Diuretics",
+"lectureLabel": "Diuretics",
+"questionType": "MCQ",
+"stem": "A recognized adverse effect of **<u>acetazolamide</u>** is:",
+"choices": {
+"A": "Metabolic alkalosis",
+"B": "Calcium phosphate kidney stones",
+"C": "Gynecomastia",
+"D": "Hyperkalemia"
+},
+"correctAnswer": "B",
+"correctAnswerText": "Calcium phosphate kidney stones",
+"rationale": "Acetazolamide alkalinizes the urine and lowers citrate excretion, favoring calcium phosphate stones; it also causes hypokalemia, paresthesias and metabolic acidosis.",
+"choiceRationales": {
+"A": "It causes **<u>metabolic acidosis</u>**.",
+"B": "Correct. Alkaline urine favors **<u>calcium phosphate stones</u>**.",
+"C": "**<u>Gynecomastia</u>** follows spironolactone.",
+"D": "It causes **<u>hypokalemia</u>**."
 },
 "questionBankCategory": "GENERATED",
 "origin": "GENERATED",
@@ -16782,6 +17101,35 @@
 "B": "**<u>Statins</u>** do not interact this way.",
 "C": "**<u>ACE inhibitors</u>** are often combined with loops.",
 "D": "Correct. NSAIDs blunt **<u>diuresis</u>**."
+},
+"questionBankCategory": "GENERATED",
+"origin": "GENERATED",
+"generationSource": "Written by Claude, patterned on this concept's samplex questions",
+"bookTitle": "Katzung's Basic & Clinical Pharmacology",
+"bookEdition": "16e",
+"bookChapter": "Ch. 15 Diuretic Agents"
+},
+{
+"id": "GEN-PHARMA-DIU-D021",
+"subject": "PHARMA",
+"topic": "Diuretics",
+"lectureLabel": "Diuretics",
+"questionType": "MCQ",
+"stem": "Combining a loop diuretic with an **<u>aminoglycoside</u>** increases the risk of:",
+"choices": {
+"A": "Ototoxicity",
+"B": "Hypoglycemia",
+"C": "Bradycardia",
+"D": "Hyperkalemia"
+},
+"correctAnswer": "A",
+"correctAnswerText": "Ototoxicity",
+"rationale": "Both drugs damage the inner ear, so together they raise the risk of hearing loss.",
+"choiceRationales": {
+"A": "Correct. Both are **<u>ototoxic</u>**.",
+"B": "**<u>Hypoglycemia</u>** is not an expected effect.",
+"C": "**<u>Bradycardia</u>** is not an expected effect.",
+"D": "Loop diuretics cause **<u>hypokalemia</u>**."
 },
 "questionBankCategory": "GENERATED",
 "origin": "GENERATED",
