@@ -7,7 +7,7 @@
   'use strict';
   if (window.__bmsomLessonNotes) return;
   window.__bmsomLessonNotes = true;
-  var VER = '14';
+  var VER = '15';
   var BASE = '/lesson-notes/';
   var IDX = {}, LES = {}, SRCH = {};
   /* Katzung 16e chapters for each lesson (Drive file ids) */
@@ -214,6 +214,11 @@
     '#lnPage .lnHead{padding:10px 110px 8px 14px}#lnPage .lnHead h2{font-size:clamp(18px,2.4vw,22px)!important}#lnPage .lnHead::after{width:100px;font-size:26px}',
     '.lnTopTabs{display:flex;gap:6px;margin-left:auto}#lnPage .lnTopTabs .lnBtn{background:transparent!important;color:#fff!important;border:1px solid rgba(255,255,255,.45)!important}#lnPage .lnTopTabs .lnBtn.on{background:#fff!important;color:#006d6d!important;border-color:#fff!important}',
     '@media(max-width:640px){.lnTopTabs{order:5;width:100%;margin-left:0}.lnTopTabs .lnBtn{flex:1}}',
+    '#topicListStep.lnTH:not(.lnTHsx) #sxHub,#topicListStep.lnTH:not(.lnTHlist) #topicList{display:none!important}',
+    '.lnHubPage{margin:10px 0 14px}.lnHubTools{display:flex;gap:6px;flex-wrap:wrap}.lnHubTools .lnBtn{background:#fff!important;color:#006d6d!important;border:1px solid #80c5c5!important}.lnHubTools .lnBtn[aria-pressed="true"]{background:#008b8b!important;color:#fff!important}',
+    '.lnHubMain{flex:1;min-width:0;display:flex;flex-direction:column}.lnHubV{display:flex;flex-wrap:wrap;gap:5px;padding:0 12px 9px 42px}.lnVer{appearance:none;border:1px solid #80c5c5;background:#fff;color:#006d6d;border-radius:12px;padding:2px 9px;font:600 11.5px/1.5 Arial,sans-serif;cursor:pointer}.lnVer.on{background:#008b8b;color:#fff;border-color:#008b8b}',
+    '.lnHubCk{position:relative;flex-direction:column;justify-content:center}.lnHubOrd{font:700 11px Arial,sans-serif;color:#008b8b;font-style:normal;height:13px;margin-top:2px}.lnHubR.lnPicked{background:#eef8f8}',
+    '@media(min-width:900px){.lnHubPage .lnHubL{display:grid;grid-template-columns:1fr 1fr}.lnHubPage .lnHubR{border-top:1px solid #e3eeee}}',
     '.lnOpenCard{display:flex;align-items:center;justify-content:space-between;gap:12px;background:#fff;color:#111;border:1px solid #80c5c5;border-left:5px solid #008b8b;border-radius:10px;padding:12px 14px}.lnOpenCard b{display:block;font:700 16px/1.3 Poppins,Arial,sans-serif;color:#006d6d}.lnOpenCard span{font-size:13px;color:#555}',
     '.lnOpenCard .lnOpenNotes{background:#008b8b!important;color:#fff!important;border-color:#008b8b!important}',
     '.lnRoot .lnHead h2{-webkit-text-fill-color:#111!important;background:none!important;opacity:1!important}',
@@ -641,36 +646,49 @@
       return { subject: subj, slug: list[0], slugs: list, title: Ls.map(function (L) { return L.title; }).join(' + '), lecturer: '', date: '', batch: '', sections: secs, combined: 1 };
     });
   }
+  function versionsOf(x) { return (x.versions && x.versions.length) ? x.versions : [{ k: x.batch ? x.batch + ' trans' : 'Trans', s: x.slug }]; }
   function hubBody(subj, idx, marks, inline) {
     var les = idx.lessons || {}, by = {};
     Object.keys(les).forEach(function (id) { var x = les[id]; (by[x.shifting || '?'] = by[x.shifting || '?'] || []).push(x); });
     var ord = { 1: '1st', 2: '2nd', 3: '3rd', 4: '4th' }, n = 0;
     var h = '<div class="lnHubGroups">';
     Object.keys(by).sort().forEach(function (sh) {
-      h += '<details class="lnHubG"' + (inline ? '' : ' open') + '><summary>' + (ord[sh] || sh) + ' shifting <small>' + by[sh].length + ' lessons</small></summary><div class="lnHubL">';
+      h += '<details class="lnHubG" open><summary>' + (ord[sh] || sh) + ' shifting <small>' + by[sh].length + ' lessons</small></summary><div class="lnHubL">';
       by[sh].forEach(function (x) {
         n++;
         var m = marks[x.slug] || {}, c = [0, 0, 0]; Object.keys(m).forEach(function (u) { c[0] += m[u][0] ? 1 : 0; c[1] += m[u][1] ? 1 : 0; c[2] += m[u][2] ? 1 : 0; });
-        h += '<div class="lnHubR"><label class="lnHubCk"><input type="checkbox" value="' + esc(x.slug) + '" aria-label="Select ' + esc(x.title) + '"></label>' +
-          '<a class="lnHubA" href="#notes/' + subj + '/' + esc(x.slug) + '" data-ln-href="#notes/' + subj + '/' + esc(x.slug) + '"><span class="lnHubN">' + n + '</span><span class="lnHubT">' + esc(x.title) +
-          '<small>' + esc([x.lecturer, 'Batch ' + x.batch + ' trans'].filter(Boolean).join(' \u00b7 ')) + '</small></span>' +
-          '<span class="lnHubM">' + (c[0] ? '<b class="lnMk lnMk29">29</b>' : '') + (c[1] ? '<b class="lnMk lnMk28">28</b>' : '') + (c[2] ? '<b class="lnMk lnMkE">\ud83d\udccc</b>' : '') + '</span></a></div>';
+        var vs = versionsOf(x);
+        h += '<div class="lnHubR" data-slug="' + esc(vs[0].s) + '"><label class="lnHubCk"><input type="checkbox" aria-label="Select ' + esc(x.title) + '"><i class="lnHubOrd"></i></label>' +
+          '<div class="lnHubMain"><a class="lnHubA" href="#notes/' + subj + '/' + esc(vs[0].s) + '"><span class="lnHubN">' + n + '</span><span class="lnHubT">' + esc(x.title) +
+          '<small>' + esc(x.lecturer || '') + '</small></span>' +
+          '<span class="lnHubM">' + (c[0] ? '<b class="lnMk lnMk29">29</b>' : '') + (c[1] ? '<b class="lnMk lnMk28">28</b>' : '') + (c[2] ? '<b class="lnMk lnMkE">\ud83d\udccc</b>' : '') + '</span></a>' +
+          '<div class="lnHubV">' + vs.map(function (v, i) { return '<button type="button" class="lnVer' + (i ? '' : ' on') + '" data-s="' + esc(v.s) + '">' + esc(v.k) + '</button>'; }).join('') + '</div></div></div>';
       });
       h += '</div></details>';
     });
-    return h + '</div><div class="lnHubBar"><span class="lnHubSel">Tick lessons to read them together</span><button type="button" class="lnBtn lnHubGo" disabled>Open together</button><button type="button" class="lnBtn lnHubClr" hidden>Clear</button></div>';
+    return h + '</div><div class="lnHubBar"><span class="lnHubSel">Tick lessons to read them one after the other</span><button type="button" class="lnBtn lnHubGo" disabled>Read together</button><button type="button" class="lnBtn lnHubClr" hidden>Clear</button></div>';
   }
   function wireHub(box, subj) {
-    var sel = box.querySelector('.lnHubSel'), go = box.querySelector('.lnHubGo'), clr = box.querySelector('.lnHubClr');
+    var sel = box.querySelector('.lnHubSel'), go = box.querySelector('.lnHubGo'), clr = box.querySelector('.lnHubClr'), order = [];
+    function rowSlug(r) { return r.getAttribute('data-slug'); }
     function upd() {
-      var on = [].slice.call(box.querySelectorAll('.lnHubCk input:checked')).map(function (i) { return i.value; });
-      go.disabled = on.length < 2; clr.hidden = !on.length;
-      sel.textContent = on.length ? on.length + ' selected' + (on.length < 2 ? ', tick one more' : '') : 'Tick lessons to read them together';
-      return on;
+      box.querySelectorAll('.lnHubR').forEach(function (r) { var i = order.indexOf(r); r.querySelector('.lnHubOrd').textContent = i >= 0 ? i + 1 : ''; r.classList.toggle('lnPicked', i >= 0); });
+      go.disabled = order.length < 2; clr.hidden = !order.length;
+      sel.textContent = order.length ? order.length + ' selected, read in this order' + (order.length < 2 ? ' (tick one more)' : '') : 'Tick lessons to read them one after the other';
     }
-    box.addEventListener('change', upd);
-    go.onclick = function () { var on = upd(); if (on.length > 1) openPage(subj, on.join('+'), '', true); };
-    clr.onclick = function () { box.querySelectorAll('.lnHubCk input').forEach(function (i) { i.checked = false; }); upd(); };
+    box.addEventListener('change', function (e) {
+      var r = e.target.closest('.lnHubR'); if (!r) return;
+      var i = order.indexOf(r); if (e.target.checked && i < 0) order.push(r); else if (!e.target.checked && i >= 0) order.splice(i, 1);
+      upd();
+    });
+    box.addEventListener('click', function (e) {
+      var v = e.target.closest('.lnVer'); if (!v) return;
+      var r = v.closest('.lnHubR'); r.querySelectorAll('.lnVer').forEach(function (b) { b.classList.toggle('on', b === v); });
+      r.setAttribute('data-slug', v.getAttribute('data-s'));
+      r.querySelector('.lnHubA').setAttribute('href', '#notes/' + subj + '/' + v.getAttribute('data-s'));
+    });
+    go.onclick = function () { if (order.length > 1) openPage(subj, order.map(rowSlug).join('+'), '', true); };
+    clr.onclick = function () { order = []; box.querySelectorAll('.lnHubCk input').forEach(function (i) { i.checked = false; }); upd(); };
   }
   function renderHubPage(pg, subj) {
     pg.querySelector('.lnTT').textContent = 'Trans Hub';
@@ -687,6 +705,7 @@
     var subj = String(window.currentTopicSubject || '').trim().toUpperCase();
     var old = document.getElementById('lnTransHub');
     if (!panel || !panel.offsetParent || !subj) { if (old && (!panel || !panel.contains(old))) old.remove(); return; }
+    if (!old) panel.classList.remove('lnTH');
     if (old && old.getAttribute('data-subj') === subj && panel.contains(old)) return;
     if (old) old.remove();
     getIdx(subj).then(function (idx) {
@@ -694,11 +713,15 @@
       getMarks(subj).then(function (marks) {
         if (document.getElementById('lnTransHub')) return;
         addCss();
-        var sec = document.createElement('section'); sec.id = 'lnTransHub'; sec.className = 'lnRoot lnHub lnHubInline'; sec.setAttribute('data-subj', subj);
-        sec.innerHTML = '<div class="lnHubTop"><div><div class="lnHubTitle">\ud83d\udcda Trans Hub</div><div class="lnMeta">Full lecture notes for every lesson</div></div><button type="button" class="lnBtn lnHubAll">Open Trans Hub</button></div>' + hubBody(subj, idx, marks, true);
-        sec.querySelector('.lnHubAll').onclick = function () { openPage(subj, '', '', true); };
-        var list = document.getElementById('topicList'), hub = document.getElementById('sxHub');
-        if (hub && hub.parentNode === panel) hub.after(sec); else if (list && list.parentNode) list.parentNode.insertBefore(sec, list); else panel.appendChild(sec);
+        var sec = document.createElement('section'); sec.id = 'lnTransHub'; sec.className = 'lnRoot lnHub lnHubInline lnHubPage'; sec.setAttribute('data-subj', subj);
+        sec.innerHTML = '<div class="lnHubTop"><div><div class="lnHubTitle">\ud83d\udcda Trans Hub</div><div class="lnMeta">' + Object.keys(idx.lessons).length + ' lessons \u00b7 tap a lesson to read it, pick a version under it, or tick several to read them one after the other</div></div>' +
+          '<div class="lnHubTools"><button type="button" class="lnBtn lnShowSx" aria-pressed="false">\ud83c\udfaf Samplex Hub</button><button type="button" class="lnBtn lnShowList" aria-pressed="false">\ud83d\udccb Lesson list</button></div></div>' + hubBody(subj, idx, marks, true);
+        panel.classList.add('lnTH');
+        function tog(btn, cls) { var on = !panel.classList.contains(cls); panel.classList.toggle(cls, on); btn.setAttribute('aria-pressed', String(on)); }
+        sec.querySelector('.lnShowSx').onclick = function () { tog(this, 'lnTHsx'); };
+        sec.querySelector('.lnShowList').onclick = function () { tog(this, 'lnTHlist'); };
+        var head = panel.querySelector('.studyPanelHeader');
+        if (head && head.parentNode === panel) head.after(sec); else panel.insertBefore(sec, panel.firstChild);
         wireHub(sec, subj);
       });
     });
