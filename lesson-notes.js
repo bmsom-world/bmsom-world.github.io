@@ -7,7 +7,7 @@
   'use strict';
   if (window.__bmsomLessonNotes) return;
   window.__bmsomLessonNotes = true;
-  var VER = '21';
+  var VER = '22';
   var BASE = '/lesson-notes/';
   var IDX = {}, LES = {}, SRCH = {};
   /* Katzung 16e chapters for each lesson (Drive file ids) */
@@ -219,7 +219,7 @@
     '.lnHubMain{flex:1;min-width:0;display:flex;flex-direction:column}.lnHubV{display:flex;flex-wrap:wrap;gap:5px;padding:0 12px 9px 42px}.lnVer{appearance:none;border:1px solid #80c5c5;background:#fff;color:#006d6d;border-radius:12px;padding:2px 9px;font:600 11.5px/1.5 Arial,sans-serif;cursor:pointer}.lnVer.on{background:#008b8b;color:#fff;border-color:#008b8b}',
     '.lnHubCk{position:relative;flex-direction:column;justify-content:center}.lnHubOrd{font:700 11px Arial,sans-serif;color:#008b8b;font-style:normal;height:13px;margin-top:2px}.lnHubR.lnPicked{background:#eef8f8}',
     '@media(min-width:900px){.lnHubPage .lnHubL{display:grid;grid-template-columns:1fr 1fr}.lnHubPage .lnHubR{border-top:1px solid #e3eeee}}',
-    '#status.lnAcctHid,.lnAcctHid{display:none!important}#bmsomAccountButton.lnAcctTop{margin:0 0 0 auto!important;width:auto!important;min-height:0!important;padding:8px 14px!important;font-size:14px!important;white-space:nowrap}#bmsomFinalsOpen{display:none!important}.bmsomYear2Guide,#year3 .year3Tools a.year3Guide[href$="#year-3"]{display:none!important}#year3 .year3Grid.lnSubjList .year3Card{min-height:84px}',
+    '#bmsomRecentLessons,#status.lnAcctHid,.lnAcctHid{display:none!important}#bmsomAccountButton.lnAcctTop{margin:0 0 0 auto!important;width:auto!important;min-height:0!important;padding:8px 14px!important;font-size:14px!important;white-space:nowrap}#bmsomFinalsOpen{display:none!important}.bmsomYear2Guide,#year3 .year3Tools a.year3Guide[href$="#year-3"]{display:none!important}#year3 .year3Grid.lnSubjList .year3Card{min-height:84px}',
     '#home .studySubjectGrid.lnSubjList,#year3 .studySubjectGrid.lnSubjList{display:grid!important;grid-template-columns:minmax(0,1fr) 34px!important;gap:5px 0!important;align-items:stretch}@media(min-width:640px){#home .studySubjectGrid.lnSubjList,#year3 .studySubjectGrid.lnSubjList{grid-template-columns:repeat(2,minmax(0,1fr) 34px)!important}}@media(min-width:1000px){#home .studySubjectGrid.lnSubjList,#year3 .studySubjectGrid.lnSubjList{grid-template-columns:repeat(3,minmax(0,1fr) 34px)!important}}#home .lnSubjList .studySubjectCard,#year3 .lnSubjList .studySubjectCard{margin-left:4px!important}#home .lnSubjList .lnTipBtn,#year3 .lnSubjList .lnTipBtn{margin-right:4px}',
     '#home .lnSubjList .studySubjectCard,#year3 .lnSubjList .studySubjectCard{min-height:40px!important;height:auto!important;display:flex!important;flex-direction:row!important;align-items:center!important;gap:9px!important;padding:4px 8px 4px 5px!important;border-radius:7px 0 0 7px!important;transform:none!important;box-shadow:none!important}#home .lnSubjList .studySubjectCard::after,#year3 .lnSubjList .studySubjectCard::after{display:none!important}#home .lnSubjList .studySubjectArrow,#year3 .lnSubjList .studySubjectArrow{font-size:13px!important;opacity:.6}',
     '#home .lnSubjList .studySubjectCard .subjectSigilWrap,#year3 .lnSubjList .subjectSigilWrap{width:30px!important;height:30px!important;flex:0 0 30px!important;border-radius:5px!important;box-shadow:none!important}',
@@ -227,6 +227,7 @@
     '#home .lnSubjList .studySubjectCard .studySubjectCode,#year3 .lnSubjList .studySubjectCode{font-size:13.5px!important;line-height:1.2!important;overflow-wrap:normal!important;word-break:normal!important;margin:0!important}',
     '#home .lnSubjList .studySubjectCard .studySubjectArrow{position:static!important}',
     '.lnTipBtn{display:flex;align-items:center;justify-content:center;width:34px;border:1px solid rgba(231,192,120,.4);border-left:0;background:linear-gradient(155deg,#2a2430,#17151f);color:#f2e5d0;border-radius:0 7px 7px 0;font:15px/1 system-ui;cursor:pointer;padding:0}.lnTipBtn span{display:none}.lnTipBtn:hover{background:#3a2f22}.lnTipBtn[disabled]{opacity:.35;cursor:default}',
+    '.lnTopVer{display:flex;gap:4px;flex-wrap:wrap}#lnPage .lnTopVer .lnVer{background:transparent;color:#fff;border-color:rgba(255,255,255,.5)}#lnPage .lnTopVer .lnVer.on{background:#fff;color:#006d6d;border-color:#fff}',
     '.lnSemHd{grid-column:1/-1;margin:8px 4px 0;font:600 12px/1.3 "DM Sans",Arial,sans-serif;letter-spacing:.14em;text-transform:uppercase;color:#a9a698;border-top:1px solid rgba(231,192,120,.25);padding-top:10px}',
     '.lnHomeTH{display:flex;align-items:baseline;gap:12px;margin:18px 0 8px;padding-bottom:8px;border-bottom:1px solid rgba(231,192,120,.35)}.lnHomeTH span{font:500 clamp(22px,2.4vw,30px)/1.2 "Cinzel",Georgia,serif;color:#f5e8cf}.lnHomeTH small{font:600 12px "DM Sans",Arial,sans-serif;color:#a9a698;letter-spacing:.06em}',
     '.lnOpenCard{display:flex;align-items:center;justify-content:space-between;gap:12px;background:#fff;color:#111;border:1px solid #80c5c5;border-left:5px solid #008b8b;border-radius:10px;padding:12px 14px}.lnOpenCard b{display:block;font:700 16px/1.3 Poppins,Arial,sans-serif;color:#006d6d}.lnOpenCard span{font-size:13px;color:#555}',
@@ -641,6 +642,14 @@
     loadLessons(subj, slug).then(function (L) {
       if (!pageOpen) return;
       pg.querySelector('.lnTT').textContent = (L.combined ? L.slugs.length + ' lessons together' : L.title) + ' \u00b7 Lecture notes';
+      if (!L.combined) getIdx(subj).then(function (idx) {
+        var info = idx.lessons && idx.lessons[String(L.lessonId || '').split('@')[0]], vs = info ? versionsOf(info) : [];
+        if (vs.length < 2 || !pageOpen) return;
+        var vb = document.createElement('div'); vb.className = 'lnTopVer';
+        vb.innerHTML = vs.map(function (v) { return '<button type="button" class="lnVer' + (v.s === slug ? ' on' : '') + '" data-s="' + esc(v.s) + '">' + esc(v.k) + '</button>'; }).join('');
+        vb.onclick = function (e) { var b = e.target.closest('.lnVer'); if (b && b.getAttribute('data-s') !== slug) openPage(subj, b.getAttribute('data-s'), '', false); };
+        var tt = pg.querySelector('.lnTT'); if (tt) tt.after(vb);
+      });
       var host = pg.querySelector('.lnHost');
       renderInto(host, L, pg);
       host.classList.remove('lnRoot');

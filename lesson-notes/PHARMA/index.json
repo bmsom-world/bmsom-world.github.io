@@ -9,7 +9,17 @@
    "lecturer": "Dr. Agnes Cecille Llamas",
    "date": "August 20, 2026",
    "n": 52,
-   "figs": 68
+   "figs": 68,
+   "versions": [
+    {
+     "k": "2029 trans",
+     "s": "pk"
+    },
+    {
+     "k": "2028 trans",
+     "s": "pk_2028"
+    }
+   ]
   },
   "PHARMA::PHARMACODYNAMICS": {
    "slug": "pd",
@@ -19,7 +29,17 @@
    "lecturer": "Dr. Agnes Cecille Llamas",
    "date": "August 28, 2026",
    "n": 54,
-   "figs": 37
+   "figs": 37,
+   "versions": [
+    {
+     "k": "2029 trans",
+     "s": "pd"
+    },
+    {
+     "k": "2028 trans",
+     "s": "pd_2028"
+    }
+   ]
   },
   "PHARMA::AUTONOMICNERVOUSSYSTEM": {
    "slug": "ans",
@@ -29,7 +49,21 @@
    "lecturer": "Dr. Maria Minerva P. Calimag",
    "date": "August 30, 2026",
    "n": 39,
-   "figs": 9
+   "figs": 9,
+   "versions": [
+    {
+     "k": "2029 trans",
+     "s": "ans"
+    },
+    {
+     "k": "2028 trans",
+     "s": "ans_2028"
+    },
+    {
+     "k": "2027 trans",
+     "s": "ans_2027"
+    }
+   ]
   },
   "PHARMA::AUTACOIDS": {
    "slug": "aut",
@@ -39,7 +73,21 @@
    "lecturer": "Dr. Kristine Marie F. Gutierrez-Gappy, MD",
    "date": "September 05, 2026",
    "n": 60,
-   "figs": 22
+   "figs": 22,
+   "versions": [
+    {
+     "k": "2029 trans",
+     "s": "aut"
+    },
+    {
+     "k": "2028 trans",
+     "s": "aut_2028"
+    },
+    {
+     "k": "2027 trans",
+     "s": "aut_2027"
+    }
+   ]
   },
   "PHARMA::PRESCRIPTIONWRITING": {
    "slug": "rx",
@@ -49,7 +97,17 @@
    "lecturer": "Dennis S. Flores, MD",
    "date": "August 28, 2026",
    "n": 34,
-   "figs": 15
+   "figs": 15,
+   "versions": [
+    {
+     "k": "2029 trans",
+     "s": "rx"
+    },
+    {
+     "k": "2028 trans",
+     "s": "rx_2028"
+    }
+   ]
   },
   "PHARMA::NSAIDSANALGESIAANDANESTHESIA": {
    "slug": "nsaid",
@@ -59,7 +117,17 @@
    "lecturer": "Dr. Sheri Ann Liquete",
    "date": "September 25, 2026",
    "n": 59,
-   "figs": 24
+   "figs": 24,
+   "versions": [
+    {
+     "k": "2029 trans",
+     "s": "nsaid"
+    },
+    {
+     "k": "2028 trans",
+     "s": "nsaid_2028"
+    }
+   ]
   },
   "PHARMA::ANTISEIZUREANTIPARKINSONDEMENTIA": {
    "slug": "acv",
@@ -69,7 +137,17 @@
    "lecturer": "Dr. Alejandro Baroque",
    "date": "September 11, 2026",
    "n": 81,
-   "figs": 73
+   "figs": 73,
+   "versions": [
+    {
+     "k": "2029 trans",
+     "s": "acv"
+    },
+    {
+     "k": "2028 trans",
+     "s": "acv_2028"
+    }
+   ]
   },
   "PHARMA::PSYCHOPHARMACOLOGYDRUGS": {
    "slug": "psy",
@@ -79,7 +157,13 @@
    "lecturer": "Dr. Alejandro Baroque",
    "date": "September 29, 2026",
    "n": 95,
-   "figs": 84
+   "figs": 84,
+   "versions": [
+    {
+     "k": "2029 trans",
+     "s": "psy"
+    }
+   ]
   },
   "PHARMA::RESPIRATORYDRUGS": {
    "slug": "resp",
@@ -89,7 +173,13 @@
    "lecturer": "Dr. Jude P. Guiang",
    "date": "October 22, 2025",
    "n": 66,
-   "figs": 44
+   "figs": 44,
+   "versions": [
+    {
+     "k": "2028 trans",
+     "s": "resp"
+    }
+   ]
   },
   "PHARMA::ADRENOCORTICOSTEROIDS": {
    "slug": "ster",
@@ -99,7 +189,17 @@
    "lecturer": "Dr. Katherine Chiong-Manaysay",
    "date": "October 23, 2026",
    "n": 54,
-   "figs": 27
+   "figs": 27,
+   "versions": [
+    {
+     "k": "2029 trans",
+     "s": "ster"
+    },
+    {
+     "k": "2028 trans",
+     "s": "ster_2028"
+    }
+   ]
   },
   "PHARMA::DMARDS": {
    "slug": "dmard",
@@ -109,7 +209,17 @@
    "lecturer": "Dr. Chiong-Manaysay",
    "date": "October 23, 2026",
    "n": 43,
-   "figs": 4
+   "figs": 4,
+   "versions": [
+    {
+     "k": "2029 trans",
+     "s": "dmard"
+    },
+    {
+     "k": "2028 trans",
+     "s": "dmard_2028"
+    }
+   ]
   },
   "PHARMA::ANTIGOUT": {
    "slug": "gout",
@@ -119,7 +229,17 @@
    "lecturer": "Dr. Katherine Chiong-Manaysay",
    "date": "October 23, 2026",
    "n": 18,
-   "figs": 5
+   "figs": 5,
+   "versions": [
+    {
+     "k": "2029 trans",
+     "s": "gout"
+    },
+    {
+     "k": "2028 trans",
+     "s": "gout_2028"
+    }
+   ]
   },
   "PHARMA::DIURETICS": {
    "slug": "diu",
@@ -129,7 +249,17 @@
    "lecturer": "Dr. Dennis S. Flores",
    "date": "November 05, 2026",
    "n": 19,
-   "figs": 10
+   "figs": 10,
+   "versions": [
+    {
+     "k": "2029 trans",
+     "s": "diu"
+    },
+    {
+     "k": "2028 trans",
+     "s": "diu_2028"
+    }
+   ]
   },
   "PHARMA::ANTIHYPERTENSIVES": {
    "slug": "ahtn",
@@ -139,7 +269,13 @@
    "lecturer": "Jason S. Santos",
    "date": "November 11, 2025",
    "n": 133,
-   "figs": 45
+   "figs": 45,
+   "versions": [
+    {
+     "k": "2028 trans",
+     "s": "ahtn"
+    }
+   ]
   },
   "PHARMA::ANTIANGINALSANTIPLATELETSFIBRINOLYTICSANTICOAGULANTSANDANTIHYPERLIPIDEMICDRUGS": {
    "slug": "ang",
@@ -149,7 +285,13 @@
    "lecturer": "Eric John A. Marayag, MD",
    "date": "November 18, 2025",
    "n": 136,
-   "figs": 66
+   "figs": 66,
+   "versions": [
+    {
+     "k": "2028 trans",
+     "s": "ang"
+    }
+   ]
   },
   "PHARMA::DRUGSFORHEARTFAILURE": {
    "slug": "hf",
@@ -159,7 +301,13 @@
    "lecturer": "Jason S. Santos, MD, FPCP, FPCC, FPSE",
    "date": "November 25, 2025",
    "n": 80,
-   "figs": 22
+   "figs": 22,
+   "versions": [
+    {
+     "k": "2028 trans",
+     "s": "hf"
+    }
+   ]
   },
   "PHARMA::ANTIARRYTHMICDRUGS": {
    "slug": "arr",
@@ -169,7 +317,13 @@
    "lecturer": "Jason S. Santos, MD, FPCP, FPCC, FPSE",
    "date": "November 25, 2025",
    "n": 84,
-   "figs": 29
+   "figs": 29,
+   "versions": [
+    {
+     "k": "2028 trans",
+     "s": "arr"
+    }
+   ]
   },
   "PHARMA::GENERALITIESOFANTIBIOTICTHERAPY": {
    "slug": "abx",
@@ -179,7 +333,13 @@
    "lecturer": "Asst. Prof. Maria Cristina A. Marañon",
    "date": "January 23, 2026",
    "n": 24,
-   "figs": 6
+   "figs": 6,
+   "versions": [
+    {
+     "k": "2028 trans",
+     "s": "abx"
+    }
+   ]
   },
   "PHARMA::SPECIFICANTIMICROBIALS": {
    "slug": "spec",
@@ -189,7 +349,13 @@
    "lecturer": "Dr. Dennis Flores",
    "date": "January 23, 2026",
    "n": 91,
-   "figs": 2
+   "figs": 2,
+   "versions": [
+    {
+     "k": "2028 trans",
+     "s": "spec"
+    }
+   ]
   },
   "PHARMA::ANTIMYCOBACTERIALSANTIFUNGALS": {
    "slug": "myco",
@@ -199,7 +365,13 @@
    "lecturer": "Asst. Prof. Maria Cristina Maranion",
    "date": "February 06, 2026",
    "n": 42,
-   "figs": 16
+   "figs": 16,
+   "versions": [
+    {
+     "k": "2028 trans",
+     "s": "myco"
+    }
+   ]
   },
   "PHARMA::ANTIVIRALS": {
    "slug": "av",
@@ -209,7 +381,13 @@
    "lecturer": "Dr. Katherine T. Chiong-Manaysay",
    "date": "February 13, 2026",
    "n": 93,
-   "figs": 21
+   "figs": 21,
+   "versions": [
+    {
+     "k": "2028 trans",
+     "s": "av"
+    }
+   ]
   },
   "PHARMA::ANTIMALARIALSANTIPROTOZOALSANTIHELMINTICS": {
    "slug": "mal",
@@ -219,7 +397,13 @@
    "lecturer": "Flordeluna Z. Mesina, MD",
    "date": "February 20, 2026",
    "n": 33,
-   "figs": 14
+   "figs": 14,
+   "versions": [
+    {
+     "k": "2028 trans",
+     "s": "mal"
+    }
+   ]
   },
   "PHARMA::ANTINEOPLASTICAGENTS": {
    "slug": "neo",
@@ -229,7 +413,13 @@
    "lecturer": "Flordeluna Z. Mesina, M.D.",
    "date": "February 20, 2026",
    "n": 53,
-   "figs": 4
+   "figs": 4,
+   "versions": [
+    {
+     "k": "2028 trans",
+     "s": "neo"
+    }
+   ]
   },
   "PHARMA::GIDRUGSANDPHARMACONUTRITION": {
    "slug": "gi",
@@ -239,7 +429,13 @@
    "lecturer": "Dr. Estrellita Ruiz",
    "date": "February 27, 2026",
    "n": 70,
-   "figs": 19
+   "figs": 19,
+   "versions": [
+    {
+     "k": "2028 trans",
+     "s": "gi"
+    }
+   ]
   },
   "PHARMA::THYROIDHORMONESANTITHYROIDANDANTIOSTEOPOROSISAGENTS": {
    "slug": "thy",
@@ -249,7 +445,13 @@
    "lecturer": "Mark P. Dumago, M.D.",
    "date": "March 6, 2026",
    "n": 45,
-   "figs": 14
+   "figs": 14,
+   "versions": [
+    {
+     "k": "2028 trans",
+     "s": "thy"
+    }
+   ]
   },
   "PHARMA::PANCREATICHORMONESANDANTIDIABETICDRUGS": {
    "slug": "dm",
@@ -259,7 +461,13 @@
    "lecturer": "Dr. Lizette Kristine F. Lopez, MD",
    "date": "March 27, 2026",
    "n": 104,
-   "figs": 44
+   "figs": 44,
+   "versions": [
+    {
+     "k": "2028 trans",
+     "s": "dm"
+    }
+   ]
   },
   "PHARMA::GONADALPHARMACOLOGY": {
    "slug": "gon",
@@ -269,7 +477,13 @@
    "lecturer": "Dr. Anita Q. Sangalang, M.D.",
    "date": "April 10, 2026",
    "n": 77,
-   "figs": 11
+   "figs": 11,
+   "versions": [
+    {
+     "k": "2028 trans",
+     "s": "gon"
+    }
+   ]
   },
   "PHARMA::DEVELOPMENTALPHARMACOLOGY": {
    "slug": "devp",
@@ -279,7 +493,13 @@
    "lecturer": "Kristine Marie F. Gutierrez-Gappy, MD",
    "date": "April 10, 2026",
    "n": 55,
-   "figs": 6
+   "figs": 6,
+   "versions": [
+    {
+     "k": "2028 trans",
+     "s": "devp"
+    }
+   ]
   },
   "PHARMA::TOXICOLOGY": {
    "slug": "tox",
@@ -289,7 +509,13 @@
    "lecturer": "Jude P. Guiang, M.D.",
    "date": "April 17, 2026",
    "n": 47,
-   "figs": 11
+   "figs": 11,
+   "versions": [
+    {
+     "k": "2028 trans",
+     "s": "tox"
+    }
+   ]
   },
   "PHARMA::DERMATOLOGICALSANDARDS": {
    "slug": "derm",
@@ -299,7 +525,13 @@
    "lecturer": "Dr. Wilsie M. Salas-Walinsundin, M.D.",
    "date": "April 17, 2026",
    "n": 82,
-   "figs": 46
+   "figs": 46,
+   "versions": [
+    {
+     "k": "2028 trans",
+     "s": "derm"
+    }
+   ]
   }
  }
 }
