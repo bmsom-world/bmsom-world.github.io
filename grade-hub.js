@@ -699,6 +699,7 @@
       mount();
       if (S.open) { if (code) { S.cur = code; S.edit = false; ensureRec(code); renderSide(); renderSubject(); if (token() && !S.fetched[code]) fetchOne(code); } }
       else openHub(code);
+      try { if (window.bmsomHomeTab) window.bmsomHomeTab('gr'); } catch (e) {}
       var sec = $('bmsomGradeHub'); if (sec && sec.scrollIntoView) sec.scrollIntoView({ block: 'start', behavior: 'smooth' });
     }, 60);
   }

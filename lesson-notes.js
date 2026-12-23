@@ -7,7 +7,7 @@
   'use strict';
   if (window.__bmsomLessonNotes) return;
   window.__bmsomLessonNotes = true;
-  var VER = '30';
+  var VER = '32';
   var BASE = '/lesson-notes/';
   var IDX = {}, LES = {}, SRCH = {};
   /* Katzung 16e chapters for each lesson (Drive file ids) */
@@ -237,11 +237,16 @@
     '.lnTipBtn{position:absolute;right:4px;top:50%;transform:translateY(-50%);width:28px;height:28px;display:flex;align-items:center;justify-content:center;border:0;background:transparent;color:inherit;border-radius:50%;font:15px/1 system-ui;cursor:pointer;padding:0;opacity:.85}.lnTipBtn span{display:none}.lnTipBtn:hover{background:rgba(255,255,255,.1);opacity:1}.lnTipBtn[disabled]{opacity:.3}',
     '#home .sxLegend{display:none!important}',
     '.lnSemHd{grid-column:1/-1;margin:8px 4px 0;font:600 12px/1.3 "DM Sans",Arial,sans-serif;letter-spacing:.14em;text-transform:uppercase;color:#a9a698;border-top:1px solid rgba(231,192,120,.25);padding-top:10px}',
-    '#homeSubjectGrid.lnGone,#year3 .year3Grid.lnGone,.lnHomeTH.lnGone{display:none!important}',
-    '#lnHome{position:relative!important;inset:auto!important;z-index:1!important;height:calc(100vh - 14px);height:calc(100dvh - 14px);min-height:460px;border-radius:12px;margin:0 0 18px;overscroll-behavior:contain}',
+    '#homeSubjectGrid.lnGone{display:block!important;height:0!important;min-height:0!important;overflow:hidden!important;margin:0!important;padding:0!important;border:0!important;opacity:0;pointer-events:none}#year3 .year3Grid.lnGone,.lnHomeTH.lnGone{display:none!important}',
+    '#lnHome{position:relative!important;inset:auto!important;z-index:1!important;height:calc(100vh - 70px);height:calc(100dvh - 70px);min-height:460px;border-radius:12px;margin:0 0 18px;overscroll-behavior:contain}',
     '#lnHome .lnTop .lnTT{flex:1 1 160px}#lnHome .lnHomeTip{font-size:16px!important;padding:4px 9px!important;background:transparent!important;color:#fff!important;border:1px solid rgba(255,255,255,.45)!important}',
     '.lnFSub{display:flex;flex-wrap:wrap;gap:5px;align-items:center;margin:0 0 6px}.lnFSub .lnFGL{flex-basis:100%}.lnSChip{border:1px solid rgba(255,255,255,.4);background:transparent;color:#fff;border-radius:16px;padding:4px 10px;font:600 12.5px/1.25 system-ui,sans-serif;cursor:pointer}.lnSChip small{opacity:.7;font-weight:500;margin-left:4px}.lnSChip.has::before{content:"";display:inline-block;width:6px;height:6px;border-radius:50%;background:#ffd27a;margin-right:5px;vertical-align:1px}.lnSChip.on{background:#fff;color:#006d6d;border-color:#fff}',
     '.lnNone{max-width:520px;margin:40px auto;text-align:center;color:#fff;font:15px/1.5 system-ui,sans-serif}.lnNone p{margin:0 0 14px}.lnNone .lnBtn{margin:0 4px}',
+    '.lnTabOff,#home .lnTabOff{display:none!important}#year3.lnSxOnly>:not(#sxHub):not(.sxYearBar){display:none!important}',
+    '#lnTabs{position:sticky;top:0;z-index:50;display:flex;align-items:center;gap:6px;margin:10px 0 12px;padding:7px 6px;background:rgba(15,21,29,.94);-webkit-backdrop-filter:blur(8px);backdrop-filter:blur(8px);border:1px solid rgba(231,192,120,.3);border-radius:14px}',
+    '#lnTabs .lnTabArr{flex:0 0 auto;width:38px;height:38px;border-radius:50%;border:1px solid rgba(231,192,120,.45);background:transparent;color:#f5e8cf;font:700 20px/1 system-ui,sans-serif;cursor:pointer;padding:0}#lnTabs .lnTabArr:disabled{opacity:.3;cursor:default}',
+    '#lnTabs .lnTabList{flex:1;display:flex;gap:6px;overflow-x:auto;scrollbar-width:none;justify-content:center}#lnTabs .lnTabList::-webkit-scrollbar{display:none}',
+    '#lnTabs .lnTabB{flex:0 0 auto;border:1px solid transparent;background:transparent;color:#d9d2c3;border-radius:19px;padding:8px 14px;font:600 14px/1.2 system-ui,sans-serif;cursor:pointer;white-space:nowrap}#lnTabs .lnTabB.on{background:#f5e8cf;color:#1b2330;border-color:#f5e8cf}',
     '.lnHomeTH{display:flex;align-items:baseline;gap:12px;margin:18px 0 8px;padding-bottom:8px;border-bottom:1px solid rgba(231,192,120,.35)}.lnHomeTH span{font:500 clamp(22px,2.4vw,30px)/1.2 "Cinzel",Georgia,serif;color:#f5e8cf}.lnHomeTH small{font:600 12px "DM Sans",Arial,sans-serif;color:#a9a698;letter-spacing:.06em}',
     '.lnOpenCard{display:flex;align-items:center;justify-content:space-between;gap:12px;background:#fff;color:#111;border:1px solid #80c5c5;border-left:5px solid #008b8b;border-radius:10px;padding:12px 14px}.lnOpenCard b{display:block;font:700 16px/1.3 Poppins,Arial,sans-serif;color:#006d6d}.lnOpenCard span{font-size:13px;color:#555}',
     '.lnOpenCard .lnOpenNotes{background:#008b8b!important;color:#fff!important;border-color:#008b8b!important}',
@@ -950,6 +955,61 @@
       homeShow(cur);
     } else if (homeBox.previousElementSibling !== hd) hd.after(homeBox);
   }
+  /* home page split into screens: one section shows at a time, picked from the tab bar or its arrows */
+  var TABS = [
+    { k: 'tr', l: '\ud83d\udcda Trans Hub', q: ['#lnHome'] },
+    { k: 'sx', l: '\ud83e\uddea Samplex Hub', q: ['#sxHub.sxHubHome', '.sxYearBar'] },
+    { k: 'gr', l: '\ud83d\udcca Grade Hub', q: ['#bmsomGradeHub'] },
+    { k: 'us', l: '\ud83e\ude7a USMLE', q: ['#usmleHeader', '#home .usHubHome', '.usHubHome'] },
+    { k: 'y3', l: '\ud83c\udf93 Year 3', q: ['#year3'] },
+    { k: 'kr', l: '\u2728 Krillion', q: ['#home .krLaunchWrap', '.krLaunchWrap'] }
+  ];
+  function tabEls(t) { var out = []; t.q.forEach(function (q) { document.querySelectorAll(q).forEach(function (e) { if (out.indexOf(e) < 0) out.push(e); }); }); return out; }
+  function curTab() { var k = ''; try { k = localStorage.getItem('bmsomHomeTab') || ''; } catch (e) {} return k || 'tr'; }
+  function syncTabs(go) {
+    var g2 = document.getElementById('homeSubjectGrid'), box = document.getElementById('lnHome');
+    if (!g2 || !g2.parentNode || !box) return;
+    var y2h = [].filter.call(g2.parentNode.children, function (e) { return e.tagName === 'H3' && /year\s*2/i.test(e.textContent); })[0];
+    var bar = document.getElementById('lnTabs');
+    var avail = TABS.filter(function (t) { return tabEls(t).length; });
+    var k = go || curTab(); if (!avail.some(function (t) { return t.k === k; })) k = avail[0].k;
+    if (go) { try { localStorage.setItem('bmsomHomeTab', k); } catch (e) {} }
+    if (!bar) {
+      bar = document.createElement('nav'); bar.id = 'lnTabs'; bar.setAttribute('aria-label', 'Home sections');
+      bar.innerHTML = '<button type="button" class="lnTabArr" data-d="-1" aria-label="Previous section">\u2039</button><div class="lnTabList"></div><button type="button" class="lnTabArr" data-d="1" aria-label="Next section">\u203a</button>';
+      bar.onclick = function (e) {
+        var b = e.target.closest('button'); if (!b) return;
+        var av = TABS.filter(function (t) { return tabEls(t).length; }), i = av.map(function (t) { return t.k; }).indexOf(curTab());
+        var nk = b.hasAttribute('data-k') ? b.getAttribute('data-k') : (av[i + (+b.getAttribute('data-d'))] || {}).k;
+        if (!nk) return;
+        syncTabs(nk);
+        var r = bar.getBoundingClientRect(); if (r.top < 0 || r.top > 80) window.scrollTo(0, window.scrollY + r.top - 4);
+      };
+    }
+    var anchor = y2h || g2.parentNode.querySelector('.lnHomeTH') || box;
+    if (bar.nextElementSibling !== anchor) anchor.parentNode.insertBefore(bar, anchor);
+    var keyNow = avail.map(function (t) { return t.k; }).join(',') + '|' + k;
+    if (bar.dataset.key !== keyNow) {
+      bar.dataset.key = keyNow;
+      bar.querySelector('.lnTabList').innerHTML = avail.map(function (t) { return '<button type="button" class="lnTabB' + (t.k === k ? ' on' : '') + '" data-k="' + t.k + '" aria-pressed="' + (t.k === k) + '">' + t.l + '</button>'; }).join('');
+      var ai = avail.map(function (t) { return t.k; }).indexOf(k);
+      bar.querySelectorAll('.lnTabArr')[0].disabled = ai <= 0; bar.querySelectorAll('.lnTabArr')[1].disabled = ai >= avail.length - 1;
+      var on = bar.querySelector('.lnTabB.on'); if (on && on.scrollIntoView) { var L = bar.querySelector('.lnTabList'); L.scrollLeft = on.offsetLeft - (L.clientWidth - on.offsetWidth) / 2; }
+    }
+    var show = [];
+    TABS.forEach(function (t) { if (t.k === k) show = tabEls(t); });
+    var at = bar;
+    show.forEach(function (e) { if (e.compareDocumentPosition(bar) & Node.DOCUMENT_POSITION_FOLLOWING && !e.contains(bar)) { at.after(e); at = e; } });
+    var y3 = document.getElementById('year3');
+    TABS.forEach(function (t) { tabEls(t).forEach(function (e) {
+      var vis = show.indexOf(e) >= 0 || (k === 'sx' && e === y3 && show.some(function (x) { return y3.contains(x); }));
+      e.classList.toggle('lnTabOff', !vis);
+    }); });
+    if (y3) y3.classList.toggle('lnSxOnly', k === 'sx' && !y3.classList.contains('lnTabOff'));
+    if (k === 'y3' && y3) { y3.classList.remove('lnTabOff'); y3.classList.remove('lnSxOnly'); }
+    [y2h, g2.parentNode.querySelector('.lnHomeTH')].forEach(function (e) { if (e) e.classList.add('lnTabOff'); });
+  }
+  window.bmsomHomeTab = function (k) { syncTabs(k); };
   /* home order: Year 2 Trans Hub, USMLE, then Year 3 and Krillion */
   function syncHomeOrder() {
     var us = document.querySelector('#home .usHubHome') || document.getElementById('usmleHeader');
@@ -970,7 +1030,7 @@
     addCss(); st.after(btn); btn.classList.add('lnAcctTop'); st.classList.add('lnAcctHid');
     if (old && old !== st.parentNode && !old.textContent.trim() && !old.querySelector('button,a,img,input')) old.classList.add('lnAcctHid');
   }
-  setInterval(function () { syncHomeList(); syncHomeOrder(); syncAccount(); }, 1500);
+  setInterval(function () { syncHomeList(); syncHomeOrder(); syncAccount(); syncTabs(); }, 1500);
   /* keep side lists pinned while the page scrolls, even where a parent stops position:sticky */
   function pinSides() {
     document.querySelectorAll('#sxHub .sxSbSide').forEach(function (side) {
