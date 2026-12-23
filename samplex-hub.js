@@ -133,6 +133,7 @@
     'body.darkMode #sxHub .sxStar.s-on{background:#3a2f12;border-color:#6d5a24;color:#f0cd6a}',
     '#sxHub .sxQ{font:500 17px/1.55 Arial,Helvetica,sans-serif;margin:0 0 14px;color:var(--ink);overflow-wrap:anywhere}',
     '#sxHub .sxN,#sxHub .sxcN{display:none}',
+    '#sxHub .sxRefPair{display:grid;grid-template-columns:1fr 1fr;gap:10px;margin:10px 0 4px;align-items:start}#sxHub .sxRefPair.s-one{grid-template-columns:1fr}#sxHub .sxRefPair figure,#sxHub .sxRefRx{margin:0}#sxHub .sxRefRx{margin:10px 0 4px}#sxHub .sxRefPair figcaption,#sxHub .sxRefRx figcaption{font-size:12px;font-weight:700;color:var(--mut,#8a8fa3);margin:0 0 4px}#sxHub .sxRefPair img,#sxHub .sxRefRx img{width:100%;height:auto;border-radius:4px;border:1px solid var(--line);background:#fff;display:block}@media (max-width:520px){#sxHub .sxRefPair{grid-template-columns:1fr}}',
     '#sxHub .sxFig{margin:6px 0 13px}#sxHub .sxFig img,#sxHub .sxCut img{max-width:100%;height:auto;border-radius:4px;border:1px solid var(--line);background:#fff;display:block;margin-left:auto;margin-right:auto}',
     '#sxHub .sxTeachFig{margin:12px 0 0}#sxHub .sxTeachFig img{display:block;width:100%;max-width:760px;height:auto;border:1px solid var(--line);border-radius:6px}#sxHub .sxTeachFig figcaption{font-size:12px;color:var(--mute);margin-top:5px}',
     '#sxHub .sxOpts{display:block}',
@@ -1765,6 +1766,8 @@
     if(pending.length)result.push(fallback(pending.join('\n')));
     return result.join('');
   }
+  /* Typed questions whose scanned picture only repeats the text. */
+  var SX_NO_QFIG = {"SF26-P0059-N63-b80f60": 1, "SF26-P0059-N60-e699ce": 1, "SF26-P0059-N61-862e74": 1, "SF26-P0059-N62-34b7f9": 1, "SF26-P0056-N54-938e61": 1, "SF26-P0057-N55-186551": 1, "SF26-P0057-N56-1a35d6": 1, "SF26-P0037-N56-60-GROUP": 1, "SF26-P0065-N77-bf098d": 1, "SF26-P0065-N78-3341ac": 1, "SF26-P0066-N79-7d69ae": 1, "SF26-P0067-N80-f406a7": 1, "SF26-P0105-N30-6088a9": 1, "SF26-P0105-N32-41865b": 1, "SF26-P0154-SETA2015-Q49-VISUAL": 1, "SF26-P0154-SETA2015-Q50-VISUAL": 1, "SF26-P0154-SETA2015-Q51-VISUAL": 1, "SF26-P0155-SETA2015-Q52-VISUAL": 1, "SF26-P0155-SETA2015-Q53-VISUAL": 1, "SF26-P0155-SETA2015-Q54-VISUAL": 1, "SF26-P0155-SETA2015-Q55-VISUAL": 1, "SF26-P0032-N37-b8af86": 1};
   function prep(raw, i, subj) {
     var q = raw;
     if (q && typeof q.rationale === 'string') q.rationale = sxNoDisclaimer(q.rationale);
@@ -1782,7 +1785,13 @@
     imgs.forEach(function (im) {
       if (!im || !im.fileId) return;
       var t = String(im.imageType || ''), L = String(im.choiceLetter || '').toUpperCase();
-      if (/QUESTION_FIGURE/.test(t)) figure.push(im.fileId);
+      if (/QUESTION_FIGURE/.test(t)) {
+        /* A question shows only its own figure: one borrowed from another item
+           on the same exam page, or a scan that repeats the typed question,
+           is left out. */
+        var own = !im.questionId || String(im.questionId).toUpperCase() === String(q.id).toUpperCase();
+        if (own && !SX_NO_QFIG[String(q.id)]) figure.push(im.fileId);
+      }
       else if (L && !choiceCut[L] && /CUTOUT|RATIONALE/.test(t)) choiceCut[L] = im.fileId;
     });
     if (!open && key && !choiceCut[key]) {
@@ -3226,6 +3235,35 @@
     if (/^(\/|https?:)/.test(String(id))) return '<img loading="lazy" decoding="async" alt="' + esc(alt) + '" src="' + esc(id) + '">';
     return '<img loading="lazy" decoding="async" alt="' + esc(alt) + '" src="https://lh3.googleusercontent.com/d/' + encodeURIComponent(id) + '=w1200">';
   }
+  /* Reference pictures under the full rationale: the prescription answer key
+     from the original exam (full width), then the trans page on the left and
+     the book page on the right. Question figures and per-choice cutouts are
+     shown elsewhere and are left out here. */
+  var SX_REF_ORDER = {
+    trans: ['TRANS_RATIO_HIGHLIGHTED_CUTOUT', 'TRANS_RATIO_SOURCE_CUTOUT', 'TRANS_RATIO_SOURCE', 'TRANS_RATIO_SOURCE_PAGE'],
+    book: ['BOOK_RATIO_HIGHLIGHTED_CUTOUT', 'BOOK_RATIO_SOURCE_CUTOUT', 'BOOK_RATIO_SOURCE_PAGE']
+  };
+  function sxRefPick(list, order) {
+    for (var i = 0; i < order.length; i++) {
+      var hit = list.filter(function (im) { return String(im.imageType || '') === order[i]; })[0];
+      if (hit) return hit.fileId;
+    }
+    return '';
+  }
+  function sxRefPair(q) {
+    var r = q && q.raw; if (!r) return '';
+    var list = (r.referenceImages || []).filter(function (im) { return im && im.fileId && !im.choiceLetter; });
+    if (!list.length) return '';
+    var rx = list.filter(function (im) { return String(im.imageType || '') === 'RX_ANSWER_KEY'; }).map(function (im) { return im.fileId; });
+    var t = sxRefPick(list, SX_REF_ORDER.trans), b = sxRefPick(list, SX_REF_ORDER.book);
+    if (b === t) b = '';
+    var h = '';
+    if (rx.length) h += '<figure class="sxRefRx"><figcaption>Original answer key</figcaption>' + rx.slice(0, 2).map(function (f) { return img(f, 'Original prescription answer key'); }).join('') + '</figure>';
+    if (t || b) h += '<div class="sxRefPair' + (t && b ? '' : ' s-one') + '">' +
+      (t ? '<figure><figcaption>Trans</figcaption>' + img(t, 'Trans page for this question') + '</figure>' : '') +
+      (b ? '<figure><figcaption>Book</figcaption>' + img(b, 'Book page for this question') + '</figure>' : '') + '</div>';
+    return h;
+  }
   function eliminated(q) {
     var wrong = q.letters.filter(function (l) { return l !== q.key; });
     return wrong.length > 1 ? wrong[(q.o % wrong.length)] : '';
@@ -4299,7 +4337,8 @@ function comparisonBoxes(parts, neutralFace) {
         if (selfGraded) {
           html += '<div class="sxXp"><div class="sxAns">Answer: '+esc(idKey)+'</div><p class="sxNote">Self-graded</p></div>';
           var idFigures=(r.rationaleImages||[]).filter(Boolean);
-          if(plain(r.rationale)||idFigures.length) html+='<div class="sxXp rBlocks">'+rationaleRich(r.rationale||'')+idFigures.map(function(f){return img(f,'Rationale figure');}).join('')+'</div>';
+          var idRef=sxRefPair(q);
+          if(plain(r.rationale)||idFigures.length||idRef) html+='<div class="sxXp rBlocks">'+rationaleRich(r.rationale||'')+idFigures.map(function(f){return img(f,'Rationale figure');}).join('')+idRef+'</div>';
         } else {
           html += '<div class="sxAns">Answer: ' + rich(r.correctAnswer || r.correctAnswerText) + '</div>' +
             (x.p ? '<div class="sxRat"><span class="s-h">You wrote:</span>' + esc(x.p) + '</div>' : '') +
@@ -4314,6 +4353,7 @@ function comparisonBoxes(parts, neutralFace) {
       var ratioDisplay = RM(ratioPlan ? ratioPlan.main : mainRatio);
       var diag = !q.open && (worked || plain(mainRatio) || (tf && rImgs.length)) ? teachingDiagram(q) : '';
       var showRImgs = rImgs.length && (tf || tfl || plain(mainRatio).length > 40);
+      var refPair = !q.open ? sxRefPair(q) : '';
       var tfFig = tfl && typeof tfCuts !== 'undefined' && tfCuts.length ? '<div class="sxFig">' + tfCuts.map(function (c) { return img(c, 'Reference from the trans'); }).join('') + '</div>' : '';
       if (qcs && qcs.kind === 'vr' && vrPend) {
         /* one smooth panel: answer, then a single rationale (the choice note
@@ -4324,11 +4364,11 @@ function comparisonBoxes(parts, neutralFace) {
              otherwise the answer's own note */
           (vm ? '<div class="sxVrT">' + sxOptInEquationLines(ratioDisplay, q, x, function (value) { return sxWorkedRationale(value, worked); }) + '</div>'
             : vw ? '<div class="sxVrT">' + rationaleRich(vrPend.why) + '</div>' : '') +
-          (showRImgs ? '<div class="sxFig">' + rImgs.map(function (f) { return img(f, 'Rationale figure'); }).join('') + '</div>' : '') + diag + '</section>';
+          (showRImgs ? '<div class="sxFig">' + rImgs.map(function (f) { return img(f, 'Rationale figure'); }).join('') + '</div>' : '') + diag + refPair + '</section>';
         vrPend = null;
-      } else if (!q.open && (worked || plain(ratioDisplay) || showRImgs || diag || tfFig)) {
+      } else if (!q.open && (worked || plain(ratioDisplay) || showRImgs || diag || tfFig || refPair)) {
         var ratioLabel = worked ? 'Worked solution' : tf || tfl ? 'Explanation' : 'Full rationale';
-        html += '<section class="sxXp rBlocks" aria-label="' + ratioLabel + '">' + (worked || tf || tfl ? '<div class="s-h"><strong>' + ratioLabel + '</strong></div>' : '') + sxOptInEquationLines(ratioDisplay, q, x, function(value){return sxWorkedRationale(value, worked);}) + (showRImgs ? '<div class="sxFig">' + rImgs.map(function (f) { return img(f, 'Rationale figure'); }).join('') + '</div>' : '') + tfFig + diag + '</section>';
+        html += '<section class="sxXp rBlocks" aria-label="' + ratioLabel + '">' + (worked || tf || tfl ? '<div class="s-h"><strong>' + ratioLabel + '</strong></div>' : '') + sxOptInEquationLines(ratioDisplay, q, x, function(value){return sxWorkedRationale(value, worked);}) + (showRImgs ? '<div class="sxFig">' + rImgs.map(function (f) { return img(f, 'Rationale figure'); }).join('') + '</div>' : '') + tfFig + diag + refPair + '</section>';
       }
     }
     if (x) html += sxEmpNote(q, SUBJ);
