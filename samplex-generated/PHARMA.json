@@ -15340,6 +15340,35 @@
 "bookTitle": "Katzung's Basic & Clinical Pharmacology",
 "bookEdition": "16e",
 "bookChapter": "Ch. 39 Adrenocorticosteroids & Adrenocortical Antagonists"
+},
+{
+"id": "GEN-PHARMA-STE-D001",
+"subject": "PHARMA",
+"topic": "Adrenocorticosteroids",
+"lectureLabel": "Adrenocorticosteroids",
+"questionType": "MCQ",
+"stem": "Which steroid has the GREATEST salt-retaining (mineralocorticoid) potency?",
+"choices": {
+"A": "Fludrocortisone",
+"B": "Triamcinolone",
+"C": "Prednisone",
+"D": "Dexamethasone"
+},
+"correctAnswer": "A",
+"correctAnswerText": "Fludrocortisone",
+"rationale": "Fludrocortisone's 9-alpha-fluoro group gives very high mineralocorticoid activity (about 250 times cortisol), so it is used for mineralocorticoid replacement.",
+"choiceRationales": {
+"A": "Correct. **<u>Fludrocortisone</u>** is the strongest salt-retainer.",
+"B": "Triamcinolone has negligible salt retention.",
+"C": "Prednisone has modest salt retention.",
+"D": "Dexamethasone has negligible mineralocorticoid effect."
+},
+"questionBankCategory": "GENERATED",
+"origin": "GENERATED",
+"generationSource": "Written by Claude, patterned on this concept's samplex questions",
+"bookTitle": "Katzung's Basic & Clinical Pharmacology",
+"bookEdition": "16e",
+"bookChapter": "Ch. 39 Adrenocorticosteroids & Adrenocortical Antagonists"
 }
 ],
 "Steroids with negligible mineralocorticoid effect": [
@@ -15371,6 +15400,35 @@
 "bookTitle": "Katzung's Basic & Clinical Pharmacology",
 "bookEdition": "16e",
 "bookChapter": "Ch. 39 Adrenocorticosteroids & Adrenocortical Antagonists"
+},
+{
+"id": "GEN-PHARMA-STE-D002",
+"subject": "PHARMA",
+"topic": "Adrenocorticosteroids",
+"lectureLabel": "Adrenocorticosteroids",
+"questionType": "MCQ",
+"stem": "For cerebral edema, which steroid is preferred because it has no salt-retaining effect?",
+"choices": {
+"A": "Fludrocortisone",
+"B": "Cortisone",
+"C": "Dexamethasone",
+"D": "Hydrocortisone"
+},
+"correctAnswer": "C",
+"correctAnswerText": "Dexamethasone",
+"rationale": "Dexamethasone is a potent, long-acting glucocorticoid with negligible mineralocorticoid activity, avoiding fluid retention.",
+"choiceRationales": {
+"A": "Fludrocortisone is mainly a mineralocorticoid.",
+"B": "Cortisone retains salt.",
+"C": "Correct. **<u>Dexamethasone</u>** has negligible mineralocorticoid action.",
+"D": "Hydrocortisone retains salt."
+},
+"questionBankCategory": "GENERATED",
+"origin": "GENERATED",
+"generationSource": "Written by Claude, patterned on this concept's samplex questions",
+"bookTitle": "Katzung's Basic & Clinical Pharmacology",
+"bookEdition": "16e",
+"bookChapter": "Ch. 39 Adrenocorticosteroids & Adrenocortical Antagonists"
 }
 ],
 "Fludrocortisone and mineralocorticoid replacement": [
@@ -15395,6 +15453,35 @@
 "B": "Suppressing ACTH completely is not the goal in Addison disease replacement.",
 "C": "Hydrocortisone, not fludrocortisone, addresses glucose and hypoglycemia.",
 "D": "Hydrocortisone covers glucocorticoid needs; fludrocortisone adds little anti-inflammatory effect."
+},
+"questionBankCategory": "GENERATED",
+"origin": "GENERATED",
+"generationSource": "Written by Claude, patterned on this concept's samplex questions",
+"bookTitle": "Katzung's Basic & Clinical Pharmacology",
+"bookEdition": "16e",
+"bookChapter": "Ch. 39 Adrenocorticosteroids & Adrenocortical Antagonists"
+},
+{
+"id": "GEN-PHARMA-STE-D003",
+"subject": "PHARMA",
+"topic": "Adrenocorticosteroids",
+"lectureLabel": "Adrenocorticosteroids",
+"questionType": "MCQ",
+"stem": "In primary adrenal insufficiency (Addison disease), which drug is added to hydrocortisone?",
+"choices": {
+"A": "Fludrocortisone",
+"B": "Spironolactone",
+"C": "Dexamethasone",
+"D": "Ketoconazole"
+},
+"correctAnswer": "A",
+"correctAnswerText": "Fludrocortisone",
+"rationale": "Addison disease destroys both glucocorticoid and mineralocorticoid production, so fludrocortisone replaces aldosterone alongside hydrocortisone.",
+"choiceRationales": {
+"A": "Correct. **<u>Fludrocortisone</u>** replaces aldosterone.",
+"B": "Spironolactone blocks aldosterone.",
+"C": "Dexamethasone lacks mineralocorticoid effect.",
+"D": "Ketoconazole blocks steroid synthesis."
 },
 "questionBankCategory": "GENERATED",
 "origin": "GENERATED",
@@ -15493,6 +15580,35 @@
 "bookTitle": "Katzung's Basic & Clinical Pharmacology",
 "bookEdition": "16e",
 "bookChapter": "Ch. 39 Adrenocorticosteroids & Adrenocortical Antagonists"
+},
+{
+"id": "GEN-PHARMA-STE-D004",
+"subject": "PHARMA",
+"topic": "Adrenocorticosteroids",
+"lectureLabel": "Adrenocorticosteroids",
+"questionType": "MCQ",
+"stem": "About how much hydrocortisone equals 5 mg of prednisone in anti-inflammatory effect?",
+"choices": {
+"A": "20 mg",
+"B": "0.75 mg",
+"C": "5 mg",
+"D": "50 mg"
+},
+"correctAnswer": "A",
+"correctAnswerText": "20 mg",
+"rationale": "Equivalent doses: hydrocortisone 20 mg = prednisone 5 mg = methylprednisolone 4 mg = dexamethasone 0.75 mg.",
+"choiceRationales": {
+"A": "Correct. **<u>Hydrocortisone 20 mg</u>** equals prednisone 5 mg.",
+"B": "0.75 mg is the dexamethasone equivalent.",
+"C": "5 mg hydrocortisone is a quarter of the effect.",
+"D": "50 mg is too much."
+},
+"questionBankCategory": "GENERATED",
+"origin": "GENERATED",
+"generationSource": "Written by Claude, patterned on this concept's samplex questions",
+"bookTitle": "Katzung's Basic & Clinical Pharmacology",
+"bookEdition": "16e",
+"bookChapter": "Ch. 39 Adrenocorticosteroids & Adrenocortical Antagonists"
 }
 ],
 "Dosing time, alternate-day dosing and HPA suppression": [
@@ -15553,6 +15669,35 @@
 "bookTitle": "Katzung's Basic & Clinical Pharmacology",
 "bookEdition": "16e",
 "bookChapter": "Ch. 39 Adrenocorticosteroids & Adrenocortical Antagonists"
+},
+{
+"id": "GEN-PHARMA-STE-D005",
+"subject": "PHARMA",
+"topic": "Adrenocorticosteroids",
+"lectureLabel": "Adrenocorticosteroids",
+"questionType": "MCQ",
+"stem": "Giving a daily steroid dose in the early morning helps to:",
+"choices": {
+"A": "Increase anti-inflammatory effect",
+"B": "Speed absorption",
+"C": "Limit HPA axis suppression",
+"D": "Avoid hyperglycemia entirely"
+},
+"correctAnswer": "C",
+"correctAnswerText": "Limit HPA axis suppression",
+"rationale": "A morning dose matches the natural cortisol peak and causes less suppression of ACTH; alternate-day dosing of intermediate-acting steroids reduces suppression further.",
+"choiceRationales": {
+"A": "Timing does not boost the anti-inflammatory effect.",
+"B": "Absorption is not the reason.",
+"C": "Correct. Morning dosing limits **<u>HPA suppression</u>**.",
+"D": "Hyperglycemia can still occur."
+},
+"questionBankCategory": "GENERATED",
+"origin": "GENERATED",
+"generationSource": "Written by Claude, patterned on this concept's samplex questions",
+"bookTitle": "Katzung's Basic & Clinical Pharmacology",
+"bookEdition": "16e",
+"bookChapter": "Ch. 39 Adrenocorticosteroids & Adrenocortical Antagonists"
 }
 ],
 "Tapering and adrenal suppression": [
@@ -15577,6 +15722,35 @@
 "B": "Correct. Six weeks of prednisone suppresses the HPA axis, so stopping abruptly can cause adrenal crisis.",
 "C": "Blood glucose tends to fall rather than rise when steroids are stopped.",
 "D": "Cushing features come from taking steroids, not from stopping them."
+},
+"questionBankCategory": "GENERATED",
+"origin": "GENERATED",
+"generationSource": "Written by Claude, patterned on this concept's samplex questions",
+"bookTitle": "Katzung's Basic & Clinical Pharmacology",
+"bookEdition": "16e",
+"bookChapter": "Ch. 39 Adrenocorticosteroids & Adrenocortical Antagonists"
+},
+{
+"id": "GEN-PHARMA-STE-D006",
+"subject": "PHARMA",
+"topic": "Adrenocorticosteroids",
+"lectureLabel": "Adrenocorticosteroids",
+"questionType": "MCQ",
+"stem": "Stopping long-term prednisone abruptly risks:",
+"choices": {
+"A": "Cushing syndrome",
+"B": "Acute adrenal insufficiency",
+"C": "Hypertension",
+"D": "Hyperglycemia"
+},
+"correctAnswer": "B",
+"correctAnswerText": "Acute adrenal insufficiency",
+"rationale": "Chronic steroids suppress ACTH and atrophy the adrenal cortex; sudden withdrawal leaves the body unable to make cortisol, so doses are tapered.",
+"choiceRationales": {
+"A": "Cushing syndrome occurs during use.",
+"B": "Correct. Abrupt withdrawal risks **<u>adrenal crisis</u>**.",
+"C": "Hypotension, not hypertension, occurs in crisis.",
+"D": "Hypoglycemia is more typical in crisis."
 },
 "questionBankCategory": "GENERATED",
 "origin": "GENERATED",
@@ -15637,6 +15811,35 @@
 "B": "Cortisol acts on many tissues, not only the kidney.",
 "C": "Correct. Cortisol allows catecholamines and glucagon to have their full effects, as in maintaining vascular tone.",
 "D": "Cortisol supports vasoconstriction by letting catecholamines act; it does not cause vasodilation."
+},
+"questionBankCategory": "GENERATED",
+"origin": "GENERATED",
+"generationSource": "Written by Claude, patterned on this concept's samplex questions",
+"bookTitle": "Katzung's Basic & Clinical Pharmacology",
+"bookEdition": "16e",
+"bookChapter": "Ch. 39 Adrenocorticosteroids & Adrenocortical Antagonists"
+},
+{
+"id": "GEN-PHARMA-STE-D007",
+"subject": "PHARMA",
+"topic": "Adrenocorticosteroids",
+"lectureLabel": "Adrenocorticosteroids",
+"questionType": "MCQ",
+"stem": "Normal cortisol secretion peaks:",
+"choices": {
+"A": "At midnight",
+"B": "In the early morning",
+"C": "Evenly through the day",
+"D": "In the late afternoon"
+},
+"correctAnswer": "B",
+"correctAnswerText": "In the early morning",
+"rationale": "ACTH and cortisol follow a circadian rhythm with a peak around waking (about 8 AM) and a low near midnight.",
+"choiceRationales": {
+"A": "Cortisol is lowest near midnight.",
+"B": "Correct. Cortisol peaks in the **<u>early morning</u>**.",
+"C": "Secretion is not constant.",
+"D": "Levels are falling by late afternoon."
 },
 "questionBankCategory": "GENERATED",
 "origin": "GENERATED",
@@ -15855,6 +16058,35 @@
 "bookTitle": "Katzung's Basic & Clinical Pharmacology",
 "bookEdition": "16e",
 "bookChapter": "Ch. 39 Adrenocorticosteroids & Adrenocortical Antagonists"
+},
+{
+"id": "GEN-PHARMA-STE-D008",
+"subject": "PHARMA",
+"topic": "Adrenocorticosteroids",
+"lectureLabel": "Adrenocorticosteroids",
+"questionType": "MCQ",
+"stem": "Glucocorticoids cause which change in white blood cells?",
+"choices": {
+"A": "No change",
+"B": "Neutrophilia with lymphopenia",
+"C": "Neutropenia with lymphocytosis",
+"D": "Eosinophilia"
+},
+"correctAnswer": "B",
+"correctAnswerText": "Neutrophilia with lymphopenia",
+"rationale": "Steroids release neutrophils from the marginated pool (neutrophilia) and redistribute lymphocytes, eosinophils and monocytes out of the blood.",
+"choiceRationales": {
+"A": "White cell changes are typical.",
+"B": "Correct. Steroids cause **<u>neutrophilia and lymphopenia</u>**.",
+"C": "The changes are the opposite.",
+"D": "Eosinophils fall."
+},
+"questionBankCategory": "GENERATED",
+"origin": "GENERATED",
+"generationSource": "Written by Claude, patterned on this concept's samplex questions",
+"bookTitle": "Katzung's Basic & Clinical Pharmacology",
+"bookEdition": "16e",
+"bookChapter": "Ch. 39 Adrenocorticosteroids & Adrenocortical Antagonists"
 }
 ],
 "Metabolic adverse effects: hyperglycemia, hypertension, electrolytes": [
@@ -15886,6 +16118,35 @@
 "bookTitle": "Katzung's Basic & Clinical Pharmacology",
 "bookEdition": "16e",
 "bookChapter": "Ch. 39 Adrenocorticosteroids & Adrenocortical Antagonists"
+},
+{
+"id": "GEN-PHARMA-STE-D009",
+"subject": "PHARMA",
+"topic": "Adrenocorticosteroids",
+"lectureLabel": "Adrenocorticosteroids",
+"questionType": "MCQ",
+"stem": "Long-term glucocorticoids commonly cause:",
+"choices": {
+"A": "Hyperkalemia",
+"B": "Weight loss",
+"C": "Hypoglycemia",
+"D": "Hyperglycemia"
+},
+"correctAnswer": "D",
+"correctAnswerText": "Hyperglycemia",
+"rationale": "Steroids increase gluconeogenesis and reduce peripheral glucose uptake, causing hyperglycemia or steroid-induced diabetes; they also cause hypokalemia, hypertension and central obesity.",
+"choiceRationales": {
+"A": "Salt-retaining steroids cause hypokalemia.",
+"B": "They cause weight gain.",
+"C": "They raise, not lower, glucose.",
+"D": "Correct. They cause **<u>hyperglycemia</u>**."
+},
+"questionBankCategory": "GENERATED",
+"origin": "GENERATED",
+"generationSource": "Written by Claude, patterned on this concept's samplex questions",
+"bookTitle": "Katzung's Basic & Clinical Pharmacology",
+"bookEdition": "16e",
+"bookChapter": "Ch. 39 Adrenocorticosteroids & Adrenocortical Antagonists"
 }
 ],
 "Bone, calcium and growth adverse effects": [
@@ -15910,6 +16171,35 @@
 "B": "Glucocorticoids antagonize vitamin D effects rather than raising its activation.",
 "C": "Osteoblasts are inhibited, not stimulated, by glucocorticoids.",
 "D": "Correct. Glucocorticoids suppress osteoblasts and reduce gut calcium absorption, so bone is lost."
+},
+"questionBankCategory": "GENERATED",
+"origin": "GENERATED",
+"generationSource": "Written by Claude, patterned on this concept's samplex questions",
+"bookTitle": "Katzung's Basic & Clinical Pharmacology",
+"bookEdition": "16e",
+"bookChapter": "Ch. 39 Adrenocorticosteroids & Adrenocortical Antagonists"
+},
+{
+"id": "GEN-PHARMA-STE-D010",
+"subject": "PHARMA",
+"topic": "Adrenocorticosteroids",
+"lectureLabel": "Adrenocorticosteroids",
+"questionType": "MCQ",
+"stem": "Chronic steroid use causes bone loss mainly by:",
+"choices": {
+"A": "Raising vitamin D",
+"B": "Inhibiting osteoblasts",
+"C": "Stimulating osteoblasts",
+"D": "Increasing calcium absorption"
+},
+"correctAnswer": "B",
+"correctAnswerText": "Inhibiting osteoblasts",
+"rationale": "Glucocorticoids suppress osteoblast function, increase osteoclast activity, reduce gut calcium absorption and increase renal calcium loss, leading to osteoporosis.",
+"choiceRationales": {
+"A": "They antagonize vitamin D effects.",
+"B": "Correct. They **<u>inhibit osteoblasts</u>**.",
+"C": "Osteoblasts are suppressed.",
+"D": "Calcium absorption falls."
 },
 "questionBankCategory": "GENERATED",
 "origin": "GENERATED",
@@ -16010,6 +16300,35 @@
 "bookTitle": "Katzung's Basic & Clinical Pharmacology",
 "bookEdition": "16e",
 "bookChapter": "Ch. 39 Adrenocorticosteroids & Adrenocortical Antagonists"
+},
+{
+"id": "GEN-PHARMA-STE-D011",
+"subject": "PHARMA",
+"topic": "Adrenocorticosteroids",
+"lectureLabel": "Adrenocorticosteroids",
+"questionType": "MCQ",
+"stem": "Congenital adrenal hyperplasia is treated with glucocorticoids to:",
+"choices": {
+"A": "Suppress excess ACTH",
+"B": "Raise ACTH",
+"C": "Increase androgen output",
+"D": "Block aldosterone"
+},
+"correctAnswer": "A",
+"correctAnswerText": "Suppress excess ACTH",
+"rationale": "In 21-hydroxylase deficiency, low cortisol raises ACTH, driving adrenal androgen excess; glucocorticoid replacement suppresses ACTH and the androgens.",
+"choiceRationales": {
+"A": "Correct. Glucocorticoids **<u>suppress ACTH</u>**.",
+"B": "ACTH is already high.",
+"C": "Androgens are already high.",
+"D": "Aldosterone is often deficient."
+},
+"questionBankCategory": "GENERATED",
+"origin": "GENERATED",
+"generationSource": "Written by Claude, patterned on this concept's samplex questions",
+"bookTitle": "Katzung's Basic & Clinical Pharmacology",
+"bookEdition": "16e",
+"bookChapter": "Ch. 39 Adrenocorticosteroids & Adrenocortical Antagonists"
 }
 ],
 "Antenatal steroids for fetal lung maturity": [
@@ -16034,6 +16353,35 @@
 "B": "Betamethasone does not increase fetal growth.",
 "C": "Betamethasone does not treat infection; antibiotics do.",
 "D": "Betamethasone does not stop labor; tocolytics such as nifedipine are used for that."
+},
+"questionBankCategory": "GENERATED",
+"origin": "GENERATED",
+"generationSource": "Written by Claude, patterned on this concept's samplex questions",
+"bookTitle": "Katzung's Basic & Clinical Pharmacology",
+"bookEdition": "16e",
+"bookChapter": "Ch. 39 Adrenocorticosteroids & Adrenocortical Antagonists"
+},
+{
+"id": "GEN-PHARMA-STE-D014",
+"subject": "PHARMA",
+"topic": "Adrenocorticosteroids",
+"lectureLabel": "Adrenocorticosteroids",
+"questionType": "MCQ",
+"stem": "Which steroid is given to mothers before preterm birth to mature fetal lungs?",
+"choices": {
+"A": "Fludrocortisone",
+"B": "Hydrocortisone",
+"C": "Betamethasone",
+"D": "Prednisone"
+},
+"correctAnswer": "C",
+"correctAnswerText": "Betamethasone",
+"rationale": "Betamethasone or dexamethasone cross the placenta well and are not inactivated by placental 11-beta-HSD2, unlike hydrocortisone and prednisolone.",
+"choiceRationales": {
+"A": "Fludrocortisone is a mineralocorticoid.",
+"B": "Hydrocortisone is inactivated by the placenta.",
+"C": "Correct. **<u>Betamethasone</u>** crosses the placenta.",
+"D": "Prednisone reaches the fetus poorly."
 },
 "questionBankCategory": "GENERATED",
 "origin": "GENERATED",
@@ -16101,6 +16449,35 @@
 "bookTitle": "Katzung's Basic & Clinical Pharmacology",
 "bookEdition": "16e",
 "bookChapter": "Ch. 39 Adrenocorticosteroids & Adrenocortical Antagonists"
+},
+{
+"id": "GEN-PHARMA-STE-D012",
+"subject": "PHARMA",
+"topic": "Adrenocorticosteroids",
+"lectureLabel": "Adrenocorticosteroids",
+"questionType": "MCQ",
+"stem": "Which drug blocks cortisol synthesis and is used for Cushing syndrome?",
+"choices": {
+"A": "Dexamethasone",
+"B": "Fludrocortisone",
+"C": "Eplerenone",
+"D": "Ketoconazole"
+},
+"correctAnswer": "D",
+"correctAnswerText": "Ketoconazole",
+"rationale": "Ketoconazole and metyrapone inhibit adrenal steroid synthesis enzymes; mifepristone blocks glucocorticoid receptors.",
+"choiceRationales": {
+"A": "Dexamethasone is a glucocorticoid.",
+"B": "Fludrocortisone is a mineralocorticoid.",
+"C": "Eplerenone blocks aldosterone receptors.",
+"D": "Correct. **<u>Ketoconazole</u>** inhibits steroid synthesis."
+},
+"questionBankCategory": "GENERATED",
+"origin": "GENERATED",
+"generationSource": "Written by Claude, patterned on this concept's samplex questions",
+"bookTitle": "Katzung's Basic & Clinical Pharmacology",
+"bookEdition": "16e",
+"bookChapter": "Ch. 39 Adrenocorticosteroids & Adrenocortical Antagonists"
 }
 ],
 "Topical steroid potency": [
@@ -16125,6 +16502,35 @@
 "B": "High potency risks atrophy.",
 "C": "Oral steroids are not needed.",
 "D": "Clobetasol is too strong."
+},
+"questionBankCategory": "GENERATED",
+"origin": "GENERATED",
+"generationSource": "Written by Claude, patterned on this concept's samplex questions",
+"bookTitle": "Katzung's Basic & Clinical Pharmacology",
+"bookEdition": "16e",
+"bookChapter": "Ch. 39 Adrenocorticosteroids & Adrenocortical Antagonists"
+},
+{
+"id": "GEN-PHARMA-STE-D013",
+"subject": "PHARMA",
+"topic": "Adrenocorticosteroids",
+"lectureLabel": "Adrenocorticosteroids",
+"questionType": "MCQ",
+"stem": "Which topical steroid is the most potent?",
+"choices": {
+"A": "Desonide",
+"B": "Hydrocortisone 1%",
+"C": "Clobetasol propionate",
+"D": "Triamcinolone 0.025%"
+},
+"correctAnswer": "C",
+"correctAnswerText": "Clobetasol propionate",
+"rationale": "Clobetasol is a superpotent class I topical steroid for severe psoriasis or eczema; hydrocortisone 1% and desonide are low-potency and safer for the face.",
+"choiceRationales": {
+"A": "Desonide is low-potency.",
+"B": "Hydrocortisone 1% is low-potency.",
+"C": "Correct. **<u>Clobetasol</u>** is superpotent.",
+"D": "Low-strength triamcinolone is medium-low potency."
 },
 "questionBankCategory": "GENERATED",
 "origin": "GENERATED",
@@ -16194,6 +16600,35 @@
 "bookTitle": "Katzung's Basic & Clinical Pharmacology",
 "bookEdition": "16e",
 "bookChapter": "Ch. 36 Nonsteroidal Anti-Inflammatory Drugs, Disease-Modifying Antirheumatic Drugs, Nonopioid Analgesics, & Drugs Used in Gout"
+},
+{
+"id": "GEN-PHARMA-DMA-D001",
+"subject": "PHARMA",
+"topic": "DMARDS",
+"lectureLabel": "DMARDS",
+"questionType": "MCQ",
+"stem": "Low-dose weekly methotrexate is the anchor DMARD in rheumatoid arthritis because it:",
+"choices": {
+"A": "Has no toxicity",
+"B": "Gives instant pain relief",
+"C": "Cures the disease",
+"D": "Slows joint damage and is well tolerated"
+},
+"correctAnswer": "D",
+"correctAnswerText": "Slows joint damage and is well tolerated",
+"rationale": "Methotrexate reduces inflammation and radiographic progression, partly by raising adenosine; it is the first-line DMARD and the base for combinations.",
+"choiceRationales": {
+"A": "It needs blood and liver monitoring.",
+"B": "DMARDs take weeks to work.",
+"C": "It controls, not cures, RA.",
+"D": "Correct. It **<u>slows joint damage</u>**."
+},
+"questionBankCategory": "GENERATED",
+"origin": "GENERATED",
+"generationSource": "Written by Claude, patterned on this concept's samplex questions",
+"bookTitle": "Katzung's Basic & Clinical Pharmacology",
+"bookEdition": "16e",
+"bookChapter": "Ch. 36 Nonsteroidal Anti-Inflammatory Drugs, DMARDs, Nonopioid Analgesics, & Drugs Used in Gout"
 }
 ],
 "Methotrexate toxicity and folate rescue": [
@@ -16254,6 +16689,35 @@
 "bookTitle": "Katzung's Basic & Clinical Pharmacology",
 "bookEdition": "16e",
 "bookChapter": "Ch. 36 Nonsteroidal Anti-Inflammatory Drugs, Disease-Modifying Antirheumatic Drugs, Nonopioid Analgesics, & Drugs Used in Gout"
+},
+{
+"id": "GEN-PHARMA-DMA-D002",
+"subject": "PHARMA",
+"topic": "DMARDS",
+"lectureLabel": "DMARDS",
+"questionType": "MCQ",
+"stem": "Folic acid is given with weekly methotrexate to:",
+"choices": {
+"A": "Increase its efficacy",
+"B": "Speed its excretion",
+"C": "Reduce mouth ulcers and GI toxicity",
+"D": "Prevent hepatitis B"
+},
+"correctAnswer": "C",
+"correctAnswerText": "Reduce mouth ulcers and GI toxicity",
+"rationale": "Folic acid or folinic acid reduces stomatitis, nausea and liver enzyme rises without losing the anti-arthritis effect.",
+"choiceRationales": {
+"A": "It does not increase efficacy.",
+"B": "It does not change excretion.",
+"C": "Correct. **<u>Folic acid</u>** reduces toxicity.",
+"D": "It has no effect on hepatitis B."
+},
+"questionBankCategory": "GENERATED",
+"origin": "GENERATED",
+"generationSource": "Written by Claude, patterned on this concept's samplex questions",
+"bookTitle": "Katzung's Basic & Clinical Pharmacology",
+"bookEdition": "16e",
+"bookChapter": "Ch. 36 Nonsteroidal Anti-Inflammatory Drugs, DMARDs, Nonopioid Analgesics, & Drugs Used in Gout"
 }
 ],
 "TNF-alpha inhibitors and infection risk": [
@@ -16374,6 +16838,35 @@
 "bookTitle": "Katzung's Basic & Clinical Pharmacology",
 "bookEdition": "16e",
 "bookChapter": "Ch. 36 Nonsteroidal Anti-Inflammatory Drugs, Disease-Modifying Antirheumatic Drugs, Nonopioid Analgesics, & Drugs Used in Gout"
+},
+{
+"id": "GEN-PHARMA-DMA-D003",
+"subject": "PHARMA",
+"topic": "DMARDS",
+"lectureLabel": "DMARDS",
+"questionType": "MCQ",
+"stem": "Tofacitinib treats rheumatoid arthritis by inhibiting:",
+"choices": {
+"A": "CD20 B cells",
+"B": "Janus kinases (JAK)",
+"C": "TNF-alpha",
+"D": "IL-6 receptor"
+},
+"correctAnswer": "B",
+"correctAnswerText": "Janus kinases (JAK)",
+"rationale": "Tofacitinib and baricitinib are oral JAK inhibitors that block cytokine signaling; they raise infection, herpes zoster and thrombosis risk.",
+"choiceRationales": {
+"A": "Rituximab targets CD20.",
+"B": "Correct. Tofacitinib inhibits **<u>JAK</u>**.",
+"C": "Infliximab and etanercept block TNF.",
+"D": "Tocilizumab blocks IL-6 receptor."
+},
+"questionBankCategory": "GENERATED",
+"origin": "GENERATED",
+"generationSource": "Written by Claude, patterned on this concept's samplex questions",
+"bookTitle": "Katzung's Basic & Clinical Pharmacology",
+"bookEdition": "16e",
+"bookChapter": "Ch. 36 Nonsteroidal Anti-Inflammatory Drugs, DMARDs, Nonopioid Analgesics, & Drugs Used in Gout"
 }
 ],
 "Antimalarials: hydroxychloroquine and chloroquine": [
@@ -16405,6 +16898,35 @@
 "bookTitle": "Katzung's Basic & Clinical Pharmacology",
 "bookEdition": "16e",
 "bookChapter": "Ch. 36 Nonsteroidal Anti-Inflammatory Drugs, Disease-Modifying Antirheumatic Drugs, Nonopioid Analgesics, & Drugs Used in Gout"
+},
+{
+"id": "GEN-PHARMA-DMA-D004",
+"subject": "PHARMA",
+"topic": "DMARDS",
+"lectureLabel": "DMARDS",
+"questionType": "MCQ",
+"stem": "Long-term hydroxychloroquine requires regular:",
+"choices": {
+"A": "Hearing tests",
+"B": "Bone marrow tests",
+"C": "Eye examinations",
+"D": "Kidney biopsies"
+},
+"correctAnswer": "C",
+"correctAnswerText": "Eye examinations",
+"rationale": "Hydroxychloroquine can cause irreversible retinopathy, so baseline and periodic eye screening is needed.",
+"choiceRationales": {
+"A": "Hearing loss is not typical.",
+"B": "Marrow toxicity is rare.",
+"C": "Correct. It can cause **<u>retinal toxicity</u>**.",
+"D": "Kidney biopsy is not needed."
+},
+"questionBankCategory": "GENERATED",
+"origin": "GENERATED",
+"generationSource": "Written by Claude, patterned on this concept's samplex questions",
+"bookTitle": "Katzung's Basic & Clinical Pharmacology",
+"bookEdition": "16e",
+"bookChapter": "Ch. 36 Nonsteroidal Anti-Inflammatory Drugs, DMARDs, Nonopioid Analgesics, & Drugs Used in Gout"
 }
 ],
 "Other DMARDs: leflunomide, azathioprine, cyclosporine, cyclophosphamide": [
@@ -16465,6 +16987,64 @@
 "bookTitle": "Katzung's Basic & Clinical Pharmacology",
 "bookEdition": "16e",
 "bookChapter": "Ch. 36 Nonsteroidal Anti-Inflammatory Drugs, Disease-Modifying Antirheumatic Drugs, Nonopioid Analgesics, & Drugs Used in Gout"
+},
+{
+"id": "GEN-PHARMA-DMA-D005",
+"subject": "PHARMA",
+"topic": "DMARDS",
+"lectureLabel": "DMARDS",
+"questionType": "MCQ",
+"stem": "Leflunomide is contraindicated in pregnancy and may need washout with:",
+"choices": {
+"A": "Cholestyramine",
+"B": "Allopurinol",
+"C": "Folic acid",
+"D": "Vitamin K"
+},
+"correctAnswer": "A",
+"correctAnswerText": "Cholestyramine",
+"rationale": "Leflunomide's active metabolite inhibits dihydroorotate dehydrogenase, is teratogenic and persists for months; cholestyramine speeds its removal.",
+"choiceRationales": {
+"A": "Correct. **<u>Cholestyramine</u>** speeds leflunomide removal.",
+"B": "Allopurinol interacts with azathioprine.",
+"C": "Folic acid does not remove it.",
+"D": "Vitamin K has no role."
+},
+"questionBankCategory": "GENERATED",
+"origin": "GENERATED",
+"generationSource": "Written by Claude, patterned on this concept's samplex questions",
+"bookTitle": "Katzung's Basic & Clinical Pharmacology",
+"bookEdition": "16e",
+"bookChapter": "Ch. 36 Nonsteroidal Anti-Inflammatory Drugs, DMARDs, Nonopioid Analgesics, & Drugs Used in Gout"
+},
+{
+"id": "GEN-PHARMA-DMA-D006",
+"subject": "PHARMA",
+"topic": "DMARDS",
+"lectureLabel": "DMARDS",
+"questionType": "MCQ",
+"stem": "Azathioprine dose must be cut when given with allopurinol because allopurinol:",
+"choices": {
+"A": "Blocks xanthine oxidase breakdown of 6-MP",
+"B": "Induces azathioprine metabolism",
+"C": "Increases renal excretion",
+"D": "Blocks azathioprine absorption"
+},
+"correctAnswer": "A",
+"correctAnswerText": "Blocks xanthine oxidase breakdown of 6-MP",
+"rationale": "Azathioprine becomes 6-mercaptopurine, which is inactivated by xanthine oxidase; allopurinol raises 6-MP levels and marrow toxicity.",
+"choiceRationales": {
+"A": "Correct. Allopurinol blocks **<u>xanthine oxidase</u>** breakdown.",
+"B": "It inhibits, not induces, metabolism.",
+"C": "Excretion is not increased.",
+"D": "Absorption is not affected."
+},
+"questionBankCategory": "GENERATED",
+"origin": "GENERATED",
+"generationSource": "Written by Claude, patterned on this concept's samplex questions",
+"bookTitle": "Katzung's Basic & Clinical Pharmacology",
+"bookEdition": "16e",
+"bookChapter": "Ch. 36 Nonsteroidal Anti-Inflammatory Drugs, DMARDs, Nonopioid Analgesics, & Drugs Used in Gout"
 }
 ],
 "Biologic vs conventional DMARDs": [
@@ -16496,6 +17076,35 @@
 "bookTitle": "Katzung's Basic & Clinical Pharmacology",
 "bookEdition": "16e",
 "bookChapter": "Ch. 36 Nonsteroidal Anti-Inflammatory Drugs, Disease-Modifying Antirheumatic Drugs, Nonopioid Analgesics, & Drugs Used in Gout"
+},
+{
+"id": "GEN-PHARMA-DMA-D007",
+"subject": "PHARMA",
+"topic": "DMARDS",
+"lectureLabel": "DMARDS",
+"questionType": "MCQ",
+"stem": "Which is a biologic DMARD?",
+"choices": {
+"A": "Sulfasalazine",
+"B": "Methotrexate",
+"C": "Leflunomide",
+"D": "Adalimumab"
+},
+"correctAnswer": "D",
+"correctAnswerText": "Adalimumab",
+"rationale": "Biologic DMARDs are proteins such as monoclonal antibodies; adalimumab is a TNF-alpha antibody. The others are conventional synthetic DMARDs.",
+"choiceRationales": {
+"A": "Sulfasalazine is conventional synthetic.",
+"B": "Methotrexate is conventional synthetic.",
+"C": "Leflunomide is conventional synthetic.",
+"D": "Correct. **<u>Adalimumab</u>** is a biologic."
+},
+"questionBankCategory": "GENERATED",
+"origin": "GENERATED",
+"generationSource": "Written by Claude, patterned on this concept's samplex questions",
+"bookTitle": "Katzung's Basic & Clinical Pharmacology",
+"bookEdition": "16e",
+"bookChapter": "Ch. 36 Nonsteroidal Anti-Inflammatory Drugs, DMARDs, Nonopioid Analgesics, & Drugs Used in Gout"
 }
 ],
 "DMARD overview for rheumatoid arthritis": [
@@ -16618,6 +17227,35 @@
 "bookTitle": "Katzung's Basic & Clinical Pharmacology",
 "bookEdition": "16e",
 "bookChapter": "Ch. 36 Nonsteroidal Anti-Inflammatory Drugs, Disease-Modifying Antirheumatic Drugs, Nonopioid Analgesics, & Drugs Used in Gout"
+},
+{
+"id": "GEN-PHARMA-GOU-D001",
+"subject": "PHARMA",
+"topic": "Anti-Gout",
+"lectureLabel": "Anti-Gout",
+"questionType": "MCQ",
+"stem": "Which drug relieves an acute gout attack?",
+"choices": {
+"A": "Naproxen",
+"B": "Probenecid",
+"C": "Allopurinol",
+"D": "Febuxostat"
+},
+"correctAnswer": "A",
+"correctAnswerText": "Naproxen",
+"rationale": "Acute flares are treated with NSAIDs (such as naproxen or indomethacin), colchicine or corticosteroids. Urate-lowering drugs do not relieve an attack.",
+"choiceRationales": {
+"A": "Correct. NSAIDs like **<u>naproxen</u>** relieve flares.",
+"B": "Probenecid is for long-term urate lowering.",
+"C": "Allopurinol is for long-term urate lowering.",
+"D": "Febuxostat is for long-term urate lowering."
+},
+"questionBankCategory": "GENERATED",
+"origin": "GENERATED",
+"generationSource": "Written by Claude, patterned on this concept's samplex questions",
+"bookTitle": "Katzung's Basic & Clinical Pharmacology",
+"bookEdition": "16e",
+"bookChapter": "Ch. 36 Nonsteroidal Anti-Inflammatory Drugs, DMARDs, Nonopioid Analgesics, & Drugs Used in Gout"
 }
 ],
 "Colchicine: mechanism and toxicity": [
@@ -16678,6 +17316,35 @@
 "bookTitle": "Katzung's Basic & Clinical Pharmacology",
 "bookEdition": "16e",
 "bookChapter": "Ch. 36 Nonsteroidal Anti-Inflammatory Drugs, Disease-Modifying Antirheumatic Drugs, Nonopioid Analgesics, & Drugs Used in Gout"
+},
+{
+"id": "GEN-PHARMA-GOU-D002",
+"subject": "PHARMA",
+"topic": "Anti-Gout",
+"lectureLabel": "Anti-Gout",
+"questionType": "MCQ",
+"stem": "The dose-limiting adverse effect of colchicine is:",
+"choices": {
+"A": "Diarrhea",
+"B": "Hyperkalemia",
+"C": "Hypertension",
+"D": "Constipation"
+},
+"correctAnswer": "A",
+"correctAnswerText": "Diarrhea",
+"rationale": "Colchicine commonly causes diarrhea, nausea and abdominal pain; overdose causes multiorgan failure and marrow suppression.",
+"choiceRationales": {
+"A": "Correct. **<u>Diarrhea</u>** limits its dose.",
+"B": "Hyperkalemia is not typical.",
+"C": "Hypertension is not typical.",
+"D": "It causes diarrhea, not constipation."
+},
+"questionBankCategory": "GENERATED",
+"origin": "GENERATED",
+"generationSource": "Written by Claude, patterned on this concept's samplex questions",
+"bookTitle": "Katzung's Basic & Clinical Pharmacology",
+"bookEdition": "16e",
+"bookChapter": "Ch. 36 Nonsteroidal Anti-Inflammatory Drugs, DMARDs, Nonopioid Analgesics, & Drugs Used in Gout"
 }
 ],
 "Xanthine oxidase inhibitors: allopurinol and febuxostat": [
@@ -16738,6 +17405,35 @@
 "bookTitle": "Katzung's Basic & Clinical Pharmacology",
 "bookEdition": "16e",
 "bookChapter": "Ch. 36 Nonsteroidal Anti-Inflammatory Drugs, Disease-Modifying Antirheumatic Drugs, Nonopioid Analgesics, & Drugs Used in Gout"
+},
+{
+"id": "GEN-PHARMA-GOU-D003",
+"subject": "PHARMA",
+"topic": "Anti-Gout",
+"lectureLabel": "Anti-Gout",
+"questionType": "MCQ",
+"stem": "Febuxostat differs from allopurinol because it is:",
+"choices": {
+"A": "Renally contraindicated",
+"B": "A non-purine xanthine oxidase inhibitor",
+"C": "A urate oxidase enzyme",
+"D": "A uricosuric"
+},
+"correctAnswer": "B",
+"correctAnswerText": "A non-purine xanthine oxidase inhibitor",
+"rationale": "Febuxostat is a non-purine selective xanthine oxidase inhibitor that needs less dose change in kidney disease but may carry cardiovascular risk.",
+"choiceRationales": {
+"A": "It needs less renal adjustment.",
+"B": "Correct. Febuxostat is a **<u>non-purine</u>** inhibitor.",
+"C": "Rasburicase is a urate oxidase.",
+"D": "Uricosurics increase urate excretion."
+},
+"questionBankCategory": "GENERATED",
+"origin": "GENERATED",
+"generationSource": "Written by Claude, patterned on this concept's samplex questions",
+"bookTitle": "Katzung's Basic & Clinical Pharmacology",
+"bookEdition": "16e",
+"bookChapter": "Ch. 36 Nonsteroidal Anti-Inflammatory Drugs, DMARDs, Nonopioid Analgesics, & Drugs Used in Gout"
 }
 ],
 "Allopurinol hypersensitivity and drug interactions": [
@@ -16769,6 +17465,35 @@
 "bookTitle": "Katzung's Basic & Clinical Pharmacology",
 "bookEdition": "16e",
 "bookChapter": "Ch. 36 Nonsteroidal Anti-Inflammatory Drugs, Disease-Modifying Antirheumatic Drugs, Nonopioid Analgesics, & Drugs Used in Gout"
+},
+{
+"id": "GEN-PHARMA-GOU-D004",
+"subject": "PHARMA",
+"topic": "Anti-Gout",
+"lectureLabel": "Anti-Gout",
+"questionType": "MCQ",
+"stem": "Before starting allopurinol in high-risk Asian patients, testing is recommended for:",
+"choices": {
+"A": "TPMT",
+"B": "HLA-B*1502",
+"C": "HLA-B*5801",
+"D": "G6PD"
+},
+"correctAnswer": "C",
+"correctAnswerText": "HLA-B*5801",
+"rationale": "HLA-B*5801 carriers have a high risk of allopurinol-induced Stevens-Johnson syndrome and DRESS. HLA-B*1502 is linked to carbamazepine reactions.",
+"choiceRationales": {
+"A": "TPMT is relevant to azathioprine.",
+"B": "HLA-B*1502 is linked to carbamazepine.",
+"C": "Correct. Test for **<u>HLA-B*5801</u>**.",
+"D": "G6PD is relevant to primaquine."
+},
+"questionBankCategory": "GENERATED",
+"origin": "GENERATED",
+"generationSource": "Written by Claude, patterned on this concept's samplex questions",
+"bookTitle": "Katzung's Basic & Clinical Pharmacology",
+"bookEdition": "16e",
+"bookChapter": "Ch. 36 Nonsteroidal Anti-Inflammatory Drugs, DMARDs, Nonopioid Analgesics, & Drugs Used in Gout"
 }
 ],
 "Don't start urate-lowering drugs during an acute attack": [
@@ -16800,6 +17525,35 @@
 "bookTitle": "Katzung's Basic & Clinical Pharmacology",
 "bookEdition": "16e",
 "bookChapter": "Ch. 36 Nonsteroidal Anti-Inflammatory Drugs, Disease-Modifying Antirheumatic Drugs, Nonopioid Analgesics, & Drugs Used in Gout"
+},
+{
+"id": "GEN-PHARMA-GOU-D005",
+"subject": "PHARMA",
+"topic": "Anti-Gout",
+"lectureLabel": "Anti-Gout",
+"questionType": "MCQ",
+"stem": "Starting allopurinol in the middle of an acute gout flare can:",
+"choices": {
+"A": "Stop the attack at once",
+"B": "Cause hypouricemia only",
+"C": "Prolong or worsen the attack",
+"D": "Prevent future tophi immediately"
+},
+"correctAnswer": "C",
+"correctAnswerText": "Prolong or worsen the attack",
+"rationale": "A sudden fall in urate mobilizes crystals and can prolong the flare, so urate-lowering therapy is usually started after the attack with prophylactic colchicine or NSAID.",
+"choiceRationales": {
+"A": "It does not relieve inflammation.",
+"B": "The main concern is crystal mobilization.",
+"C": "Correct. It can **<u>prolong the flare</u>**.",
+"D": "Tophi dissolve over months."
+},
+"questionBankCategory": "GENERATED",
+"origin": "GENERATED",
+"generationSource": "Written by Claude, patterned on this concept's samplex questions",
+"bookTitle": "Katzung's Basic & Clinical Pharmacology",
+"bookEdition": "16e",
+"bookChapter": "Ch. 36 Nonsteroidal Anti-Inflammatory Drugs, DMARDs, Nonopioid Analgesics, & Drugs Used in Gout"
 }
 ],
 "Uricosurics: probenecid": [
@@ -16891,6 +17645,35 @@
 "bookTitle": "Katzung's Basic & Clinical Pharmacology",
 "bookEdition": "16e",
 "bookChapter": "Ch. 36 Nonsteroidal Anti-Inflammatory Drugs, Disease-Modifying Antirheumatic Drugs, Nonopioid Analgesics, & Drugs Used in Gout"
+},
+{
+"id": "GEN-PHARMA-GOU-D006",
+"subject": "PHARMA",
+"topic": "Anti-Gout",
+"lectureLabel": "Anti-Gout",
+"questionType": "MCQ",
+"stem": "Probenecid raises penicillin blood levels because it:",
+"choices": {
+"A": "Increases penicillin absorption",
+"B": "Inhibits penicillin metabolism",
+"C": "Displaces it from albumin",
+"D": "Blocks penicillin tubular secretion"
+},
+"correctAnswer": "D",
+"correctAnswerText": "Blocks penicillin tubular secretion",
+"rationale": "Probenecid inhibits organic anion transporters in the proximal tubule, slowing renal secretion of penicillins and cephalosporins.",
+"choiceRationales": {
+"A": "Absorption is not changed.",
+"B": "Penicillin is not mainly metabolized.",
+"C": "Protein displacement is not the mechanism.",
+"D": "Correct. It blocks **<u>tubular secretion</u>**."
+},
+"questionBankCategory": "GENERATED",
+"origin": "GENERATED",
+"generationSource": "Written by Claude, patterned on this concept's samplex questions",
+"bookTitle": "Katzung's Basic & Clinical Pharmacology",
+"bookEdition": "16e",
+"bookChapter": "Ch. 36 Nonsteroidal Anti-Inflammatory Drugs, DMARDs, Nonopioid Analgesics, & Drugs Used in Gout"
 }
 ],
 "Aspirin, NSAIDs and urate": [
@@ -16951,6 +17734,35 @@
 "bookTitle": "Katzung's Basic & Clinical Pharmacology",
 "bookEdition": "16e",
 "bookChapter": "Ch. 36 Nonsteroidal Anti-Inflammatory Drugs, Disease-Modifying Antirheumatic Drugs, Nonopioid Analgesics, & Drugs Used in Gout"
+},
+{
+"id": "GEN-PHARMA-GOU-D007",
+"subject": "PHARMA",
+"topic": "Anti-Gout",
+"lectureLabel": "Anti-Gout",
+"questionType": "MCQ",
+"stem": "Low-dose aspirin affects urate by:",
+"choices": {
+"A": "Inhibiting xanthine oxidase",
+"B": "Reducing urate excretion",
+"C": "Having no effect",
+"D": "Increasing urate excretion"
+},
+"correctAnswer": "B",
+"correctAnswerText": "Reducing urate excretion",
+"rationale": "Low-dose salicylate competes with urate secretion and raises serum urate; it also blocks the uricosuric effect of probenecid.",
+"choiceRationales": {
+"A": "Aspirin does not inhibit xanthine oxidase.",
+"B": "Correct. Low-dose aspirin **<u>reduces urate excretion</u>**.",
+"C": "It raises serum urate.",
+"D": "Only very high doses are uricosuric."
+},
+"questionBankCategory": "GENERATED",
+"origin": "GENERATED",
+"generationSource": "Written by Claude, patterned on this concept's samplex questions",
+"bookTitle": "Katzung's Basic & Clinical Pharmacology",
+"bookEdition": "16e",
+"bookChapter": "Ch. 36 Nonsteroidal Anti-Inflammatory Drugs, DMARDs, Nonopioid Analgesics, & Drugs Used in Gout"
 }
 ],
 "Gout drug overview: comparing colchicine, allopurinol, febuxostat, uricosurics": [
