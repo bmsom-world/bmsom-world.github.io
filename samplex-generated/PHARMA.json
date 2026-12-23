@@ -11694,6 +11694,70 @@
 "bookTitle": "Katzung's Basic & Clinical Pharmacology",
 "bookEdition": "16e",
 "bookChapter": "Ch. 30 Antidepressant Agents"
+},
+{
+"id": "GEN-PHARMA-EMP-PS03",
+"subject": "PHARMA",
+"topic": "Psychopharmacology Drugs",
+"lectureLabel": "Psychopharmacology Drugs",
+"questionType": "MCQ",
+"stem": "Which SSRI binds both the **<u>primary (orthosteric)</u>** site and an **<u>allosteric site</u>** on the serotonin transporter?",
+"choices": {
+"A": "Escitalopram",
+"B": "Fluoxetine",
+"C": "Sertraline",
+"D": "Paroxetine"
+},
+"correctAnswer": "A",
+"correctAnswerText": "Escitalopram",
+"rationale": "Escitalopram's allosteric binding prolongs its hold on SERT, as Doc Baroque emphasized.",
+"choiceRationales": {
+"A": "**<u>Escitalopram</u>** binds both sites of SERT.",
+"B": "Fluoxetine, sertraline and paroxetine block SERT at the **<u>primary site</u>** only.",
+"C": "Fluoxetine, sertraline and paroxetine block SERT at the **<u>primary site</u>** only.",
+"D": "Fluoxetine, sertraline and paroxetine block SERT at the **<u>primary site</u>** only."
+},
+"questionBankCategory": "GENERATED",
+"origin": "GENERATED",
+"generationSource": "Written by Claude for a lecture-emphasis point with no batch 2029 samplex question yet",
+"bookTitle": "Katzung's Basic & Clinical Pharmacology",
+"bookEdition": "16e",
+"bookChapter": "Ch. 29–30 Antipsychotic Agents & Lithium; Antidepressant Agents",
+"emphasis": [
+"PS03"
+]
+},
+{
+"id": "GEN-PHARMA-EMP-PS04",
+"subject": "PHARMA",
+"topic": "Psychopharmacology Drugs",
+"lectureLabel": "Psychopharmacology Drugs",
+"questionType": "MCQ",
+"stem": "Which antidepressant is called **<u>multimodal</u>** because it inhibits serotonin reuptake and also acts on several serotonin receptors?",
+"choices": {
+"A": "Vortioxetine",
+"B": "Venlafaxine",
+"C": "Phenelzine",
+"D": "Bupropion"
+},
+"correctAnswer": "A",
+"correctAnswerText": "Vortioxetine",
+"rationale": "Vortioxetine blocks SERT and modulates 5-HT receptors (5-HT1A agonist, 5-HT3 and 5-HT7 antagonist).",
+"choiceRationales": {
+"A": "**<u>Vortioxetine</u>** is the multimodal agent.",
+"B": "Venlafaxine is an **<u>SNRI</u>**.",
+"C": "Phenelzine is an **<u>MAO inhibitor</u>**.",
+"D": "Bupropion inhibits **<u>dopamine and norepinephrine</u>** reuptake."
+},
+"questionBankCategory": "GENERATED",
+"origin": "GENERATED",
+"generationSource": "Written by Claude for a lecture-emphasis point with no batch 2029 samplex question yet",
+"bookTitle": "Katzung's Basic & Clinical Pharmacology",
+"bookEdition": "16e",
+"bookChapter": "Ch. 29–30 Antipsychotic Agents & Lithium; Antidepressant Agents",
+"emphasis": [
+"PS04"
+]
 }
 ],
 "Choosing antidepressants and their other uses": [
@@ -11901,6 +11965,38 @@
 "bookTitle": "Katzung's Basic & Clinical Pharmacology",
 "bookEdition": "16e",
 "bookChapter": "Ch. 30 Antidepressant Agents"
+},
+{
+"id": "GEN-PHARMA-EMP-PS09",
+"subject": "PHARMA",
+"topic": "Psychopharmacology Drugs",
+"lectureLabel": "Psychopharmacology Drugs",
+"questionType": "MCQ",
+"stem": "Which MAO inhibitor is a **<u>reversible MAO-A inhibitor</u>** (RIMA), with a lower risk of tyramine-induced hypertensive crisis?",
+"choices": {
+"A": "Moclobemide",
+"B": "Phenelzine",
+"C": "Isocarboxazid",
+"D": "Tranylcypromine"
+},
+"correctAnswer": "A",
+"correctAnswerText": "Moclobemide",
+"rationale": "Irreversible nonselective MAOIs (phenelzine, isocarboxazid, tranylcypromine) allow dietary tyramine to cause hypertensive crisis; moclobemide is reversible, so tyramine can displace it.",
+"choiceRationales": {
+"A": "**<u>Moclobemide</u>** is the RIMA.",
+"B": "Phenelzine, isocarboxazid and tranylcypromine are **<u>irreversible</u>** MAOIs with the classic hypertensive-crisis risk.",
+"C": "Phenelzine, isocarboxazid and tranylcypromine are **<u>irreversible</u>** MAOIs with the classic hypertensive-crisis risk.",
+"D": "Phenelzine, isocarboxazid and tranylcypromine are **<u>irreversible</u>** MAOIs with the classic hypertensive-crisis risk."
+},
+"questionBankCategory": "GENERATED",
+"origin": "GENERATED",
+"generationSource": "Written by Claude for a lecture-emphasis point with no batch 2029 samplex question yet",
+"bookTitle": "Katzung's Basic & Clinical Pharmacology",
+"bookEdition": "16e",
+"bookChapter": "Ch. 29–30 Antipsychotic Agents & Lithium; Antidepressant Agents",
+"emphasis": [
+"PS09"
+]
 }
 ],
 "Lithium and mood stabilizers for bipolar disorder": [
@@ -12019,6 +12115,38 @@
 "bookTitle": "Katzung's Basic & Clinical Pharmacology",
 "bookEdition": "16e",
 "bookChapter": "Ch. 29 Antipsychotic Agents & Lithium"
+},
+{
+"id": "GEN-PHARMA-EMP-PS12",
+"subject": "PHARMA",
+"topic": "Psychopharmacology Drugs",
+"lectureLabel": "Psychopharmacology Drugs",
+"questionType": "MCQ",
+"stem": "Which drug is NOT used as a **<u>mood stabilizer</u>**?",
+"choices": {
+"A": "Ethosuximide",
+"B": "Lithium",
+"C": "Valproic acid",
+"D": "Lamotrigine"
+},
+"correctAnswer": "A",
+"correctAnswerText": "Ethosuximide",
+"rationale": "Mood stabilizers are lithium, valproate, carbamazepine and lamotrigine.",
+"choiceRationales": {
+"A": "**<u>Ethosuximide</u>** treats absence seizures and has no mood-stabilizing role.",
+"B": "Lithium, valproic acid and lamotrigine are all **<u>mood stabilizers</u>**.",
+"C": "Lithium, valproic acid and lamotrigine are all **<u>mood stabilizers</u>**.",
+"D": "Lithium, valproic acid and lamotrigine are all **<u>mood stabilizers</u>**."
+},
+"questionBankCategory": "GENERATED",
+"origin": "GENERATED",
+"generationSource": "Written by Claude for a lecture-emphasis point with no batch 2029 samplex question yet",
+"bookTitle": "Katzung's Basic & Clinical Pharmacology",
+"bookEdition": "16e",
+"bookChapter": "Ch. 29–30 Antipsychotic Agents & Lithium; Antidepressant Agents",
+"emphasis": [
+"PS12"
+]
 }
 ],
 "Benzodiazepines: choice, duration and anxiety use": [
@@ -13401,6 +13529,38 @@
 "bookTitle": "Katzung's Basic & Clinical Pharmacology",
 "bookEdition": "16e",
 "bookChapter": "Ch. 20 Drugs Used in Asthma"
+},
+{
+"id": "GEN-PHARMA-EMP-RD02",
+"subject": "PHARMA",
+"topic": "Respiratory Drugs",
+"lectureLabel": "Respiratory Drugs",
+"questionType": "MCQ",
+"stem": "Which inhaled antimuscarinic is approved as an **<u>add-on</u>** maintenance drug for **<u>severe asthma</u>** not controlled on ICS-LABA?",
+"choices": {
+"A": "Tiotropium",
+"B": "Ipratropium",
+"C": "Atropine",
+"D": "Glycopyrrolate IV"
+},
+"correctAnswer": "A",
+"correctAnswerText": "Tiotropium",
+"rationale": "Tiotropium, a once-daily LAMA, is the approved add-on for severe asthma; ipratropium is a short-acting reliever.",
+"choiceRationales": {
+"A": "**<u>Tiotropium</u>** is the long-acting antimuscarinic added in severe asthma.",
+"B": "Ipratropium is a **<u>short-acting</u>** antimuscarinic for acute bronchospasm.",
+"C": "Atropine is a systemic drug with too many **<u>systemic antimuscarinic</u>** effects.",
+"D": "IV glycopyrrolate is used to dry secretions in **<u>anesthesia</u>**, not as asthma maintenance."
+},
+"questionBankCategory": "GENERATED",
+"origin": "GENERATED",
+"generationSource": "Written by Claude for a lecture-emphasis point with no batch 2029 samplex question yet",
+"bookTitle": "Katzung's Basic & Clinical Pharmacology",
+"bookEdition": "16e",
+"bookChapter": "Ch. 20 Drugs Used in Asthma",
+"emphasis": [
+"RD02"
+]
 }
 ],
 "SABA + ipratropium: additive bronchodilation": [
@@ -13616,6 +13776,38 @@
 "bookTitle": "Katzung's Basic & Clinical Pharmacology",
 "bookEdition": "16e",
 "bookChapter": "Ch. 20 Drugs Used in Asthma"
+},
+{
+"id": "GEN-PHARMA-EMP-RD03",
+"subject": "PHARMA",
+"topic": "Respiratory Drugs",
+"lectureLabel": "Respiratory Drugs",
+"questionType": "MCQ",
+"stem": "Which biologic is an approved **<u>add-on for COPD</u>** with type 2 (eosinophilic) inflammation?",
+"choices": {
+"A": "Dupilumab",
+"B": "Omalizumab",
+"C": "Reslizumab",
+"D": "Tezepelumab"
+},
+"correctAnswer": "A",
+"correctAnswerText": "Dupilumab",
+"rationale": "Dupilumab (anti-IL-4Rα, blocking IL-4 and IL-13) is approved as add-on maintenance for COPD with raised eosinophils, besides asthma.",
+"choiceRationales": {
+"A": "**<u>Dupilumab</u>** carries the COPD approval among these choices.",
+"B": "Omalizumab is **<u>anti-IgE</u>** for allergic asthma.",
+"C": "Reslizumab is **<u>anti-IL-5</u>** for eosinophilic asthma.",
+"D": "Tezepelumab is **<u>anti-TSLP</u>** for severe asthma."
+},
+"questionBankCategory": "GENERATED",
+"origin": "GENERATED",
+"generationSource": "Written by Claude for a lecture-emphasis point with no batch 2029 samplex question yet",
+"bookTitle": "Katzung's Basic & Clinical Pharmacology",
+"bookEdition": "16e",
+"bookChapter": "Ch. 20 Drugs Used in Asthma",
+"emphasis": [
+"RD03"
+]
 }
 ],
 "Inhaler devices, technique and particle size": [
@@ -13765,6 +13957,38 @@
 "bookTitle": "Katzung's Basic & Clinical Pharmacology",
 "bookEdition": "16e",
 "bookChapter": "Ch. 31 Opioid Agonists & Antagonists"
+},
+{
+"id": "GEN-PHARMA-EMP-RD18",
+"subject": "PHARMA",
+"topic": "Respiratory Drugs",
+"lectureLabel": "Respiratory Drugs",
+"questionType": "MCQ",
+"stem": "QUANTITATIVE COMPARISON: **<u>Drowsiness</u>** as a side effect: (1) dextromethorphan; (2) levodropropizine.",
+"choices": {
+"A": "Item 1 > Item 2",
+"B": "Item 1 < Item 2",
+"C": "Item 1 = Item 2",
+"D": "Relationship cannot be determined"
+},
+"correctAnswer": "C",
+"correctAnswerText": "Item 1 = Item 2",
+"rationale": "Per the lecture, both antitussives cause drowsiness, so they are equal; codeine is the one with abuse potential.",
+"choiceRationales": {
+"A": "Neither drug stands out; both list **<u>drowsiness</u>** as a side effect.",
+"B": "Neither drug stands out; both list **<u>drowsiness</u>** as a side effect.",
+"C": "**<u>Both cause drowsiness</u>**, so the items are equal.",
+"D": "The data are enough: drowsiness is a known side effect of **<u>both</u>**."
+},
+"questionBankCategory": "GENERATED",
+"origin": "GENERATED",
+"generationSource": "Written by Claude for a lecture-emphasis point with no batch 2029 samplex question yet",
+"bookTitle": "Katzung's Basic & Clinical Pharmacology",
+"bookEdition": "16e",
+"bookChapter": "Ch. 20 Drugs Used in Asthma",
+"emphasis": [
+"RD18"
+]
 }
 ],
 "Side effects of cough preparations": [
@@ -13918,6 +14142,38 @@
 "bookTitle": "Katzung's Basic & Clinical Pharmacology",
 "bookEdition": "16e",
 "bookChapter": "Ch. 20 Drugs Used in Asthma"
+},
+{
+"id": "GEN-PHARMA-EMP-RD05",
+"subject": "PHARMA",
+"topic": "Respiratory Drugs",
+"lectureLabel": "Respiratory Drugs",
+"questionType": "MCQ",
+"stem": "Which β2 agonist can be **<u>injected</u>** subcutaneously and is used as a **<u>tocolytic</u>** for preterm labor?",
+"choices": {
+"A": "Terbutaline",
+"B": "Salmeterol",
+"C": "Ipratropium",
+"D": "Formoterol"
+},
+"correctAnswer": "A",
+"correctAnswerText": "Terbutaline",
+"rationale": "Terbutaline is available for injection; β2 relaxation of uterine smooth muscle is the basis of tocolysis.",
+"choiceRationales": {
+"A": "**<u>Terbutaline</u>** is the injectable β2 agonist used for tocolysis.",
+"B": "Salmeterol and formoterol are inhaled **<u>LABAs</u>**, not injectable tocolytics.",
+"D": "Salmeterol and formoterol are inhaled **<u>LABAs</u>**, not injectable tocolytics.",
+"C": "Ipratropium is an inhaled **<u>antimuscarinic</u>** with no uterine effect."
+},
+"questionBankCategory": "GENERATED",
+"origin": "GENERATED",
+"generationSource": "Written by Claude for a lecture-emphasis point with no batch 2029 samplex question yet",
+"bookTitle": "Katzung's Basic & Clinical Pharmacology",
+"bookEdition": "16e",
+"bookChapter": "Ch. 20 Drugs Used in Asthma",
+"emphasis": [
+"RD05"
+]
 }
 ]
 },
@@ -17638,6 +17894,38 @@
 "bookTitle": "Katzung's Basic & Clinical Pharmacology",
 "bookEdition": "16e",
 "bookChapter": "Ch. 11 Antihypertensive Agents"
+},
+{
+"id": "GEN-PHARMA-EMP-AH25",
+"subject": "PHARMA",
+"topic": "Antihypertensives",
+"lectureLabel": "Antihypertensives",
+"questionType": "MCQ",
+"stem": "Which ACE inhibitor is **<u>active as given</u>** and does not need hepatic conversion from a prodrug?",
+"choices": {
+"A": "Lisinopril",
+"B": "Enalapril",
+"C": "Ramipril",
+"D": "Fosinopril"
+},
+"correctAnswer": "A",
+"correctAnswerText": "Lisinopril",
+"rationale": "Captopril and lisinopril are active drugs; most others are ester prodrugs (enalapril → enalaprilat). The lecture also stresses that ACE inhibitors lower the recurrence of stroke.",
+"choiceRationales": {
+"A": "**<u>Lisinopril</u>**, like captopril, is active without metabolic conversion.",
+"B": "Enalapril is a **<u>prodrug</u>** activated to enalaprilat in the liver.",
+"C": "Ramipril is a **<u>prodrug</u>** activated to ramiprilat.",
+"D": "Fosinopril is a **<u>prodrug</u>** activated to fosinoprilat."
+},
+"questionBankCategory": "GENERATED",
+"origin": "GENERATED",
+"generationSource": "Written by Claude for a lecture-emphasis point with no batch 2029 samplex question yet",
+"bookTitle": "Katzung's Basic & Clinical Pharmacology",
+"bookEdition": "16e",
+"bookChapter": "Ch. 11 Antihypertensive Agents",
+"emphasis": [
+"AH25"
+]
 }
 ],
 "ACE inhibitors vs ARBs: bradykinin, chymase and complete blockade": [
@@ -17698,6 +17986,38 @@
 "bookTitle": "Katzung's Basic & Clinical Pharmacology",
 "bookEdition": "16e",
 "bookChapter": "Ch. 11 Antihypertensive Agents"
+},
+{
+"id": "GEN-PHARMA-EMP-AH23",
+"subject": "PHARMA",
+"topic": "Antihypertensives",
+"lectureLabel": "Antihypertensives",
+"questionType": "MCQ",
+"stem": "During long-term ACE inhibitor therapy, angiotensin II levels drift back up. Which explains this **<u>incomplete blockade</u>**?",
+"choices": {
+"A": "Non-ACE enzymes such as chymase, CAGE and cathepsin G form angiotensin II in tissues",
+"B": "Bradykinin converts angiotensin I to angiotensin II",
+"C": "Aminopeptidase A forms angiotensin II from angiotensin III",
+"D": "AT2 receptors are upregulated"
+},
+"correctAnswer": "A",
+"correctAnswerText": "Non-ACE enzymes such as chymase, CAGE and cathepsin G form angiotensin II in tissues",
+"rationale": "Tissue (local) RAS enzymes bypass ACE, so ACE inhibitors cannot fully suppress angiotensin II; ARBs block the receptor regardless of how angiotensin II is made.",
+"choiceRationales": {
+"A": "**<u>Chymase</u>**, CAGE and cathepsin G make angiotensin II without ACE, so it escapes ACE inhibition.",
+"B": "Bradykinin is a vasodilator peptide that ACE breaks down; it does not **<u>make angiotensin II</u>**.",
+"C": "Aminopeptidase A acts the other way: it converts angiotensin II to **<u>angiotensin III</u>**.",
+"D": "AT2 receptor numbers do not create **<u>angiotensin II</u>**; they only respond to it."
+},
+"questionBankCategory": "GENERATED",
+"origin": "GENERATED",
+"generationSource": "Written by Claude for a lecture-emphasis point with no batch 2029 samplex question yet",
+"bookTitle": "Katzung's Basic & Clinical Pharmacology",
+"bookEdition": "16e",
+"bookChapter": "Ch. 11 Antihypertensive Agents",
+"emphasis": [
+"AH23"
+]
 }
 ],
 "ARBs: AT1 blockade": [
@@ -17789,6 +18109,38 @@
 "bookTitle": "Katzung's Basic & Clinical Pharmacology",
 "bookEdition": "16e",
 "bookChapter": "Ch. 11 Antihypertensive Agents"
+},
+{
+"id": "GEN-PHARMA-EMP-AH26",
+"subject": "PHARMA",
+"topic": "Antihypertensives",
+"lectureLabel": "Antihypertensives",
+"questionType": "MCQ",
+"stem": "A woman at 24 weeks' gestation has been taking **<u>enalapril</u>**. Which fetal effect is expected from this exposure?",
+"choices": {
+"A": "Oligohydramnios from fetal renal failure",
+"B": "Neural tube defect",
+"C": "Gray baby syndrome",
+"D": "Fetal tachycardia"
+},
+"correctAnswer": "A",
+"correctAnswerText": "Oligohydramnios from fetal renal failure",
+"rationale": "ACE inhibitors are teratogenic in the second and third trimesters: fetal hypotension, renal failure, oligohydramnios, skull hypoplasia and death.",
+"choiceRationales": {
+"A": "Fetal **<u>renal failure</u>** cuts fetal urine output, which is the source of amniotic fluid, hence **<u>oligohydramnios</u>**.",
+"B": "Neural tube defects follow first-trimester **<u>valproate</u>** or folate antagonists.",
+"C": "Gray baby syndrome is from **<u>chloramphenicol</u>** in neonates.",
+"D": "ACE inhibitor exposure brings **<u>fetal hypotension</u>**, not tachycardia."
+},
+"questionBankCategory": "GENERATED",
+"origin": "GENERATED",
+"generationSource": "Written by Claude for a lecture-emphasis point with no batch 2029 samplex question yet",
+"bookTitle": "Katzung's Basic & Clinical Pharmacology",
+"bookEdition": "16e",
+"bookChapter": "Ch. 11 Antihypertensive Agents",
+"emphasis": [
+"AH26"
+]
 }
 ],
 "RAS blockers in diabetic kidney disease and proteinuria": [
@@ -17940,6 +18292,38 @@
 "bookTitle": "Katzung's Basic & Clinical Pharmacology",
 "bookEdition": "16e",
 "bookChapter": "Ch. 11 Antihypertensive Agents"
+},
+{
+"id": "GEN-PHARMA-EMP-AH11",
+"subject": "PHARMA",
+"topic": "Antihypertensives",
+"lectureLabel": "Antihypertensives",
+"questionType": "MCQ",
+"stem": "Which β-blocker is applied as eye drops for **<u>open-angle glaucoma</u>**?",
+"choices": {
+"A": "Timolol",
+"B": "Esmolol",
+"C": "Labetalol",
+"D": "Atenolol"
+},
+"correctAnswer": "A",
+"correctAnswerText": "Timolol",
+"rationale": "Topical timolol blocks β receptors on the ciliary epithelium, lowering aqueous humor production and intraocular pressure. It is nonselective, so systemic absorption can still cause bronchospasm or bradycardia.",
+"choiceRationales": {
+"A": "**<u>Timolol</u>** lowers aqueous humor production; it is the classic ophthalmic β-blocker.",
+"B": "Esmolol is an IV ultra-short-acting **<u>β1 blocker</u>** for perioperative and emergency use.",
+"C": "Labetalol is an α1/β blocker given orally or IV for **<u>hypertensive emergency</u>** and pregnancy.",
+"D": "Atenolol is an oral water-soluble **<u>β1-selective</u>** blocker, not an eye drop."
+},
+"questionBankCategory": "GENERATED",
+"origin": "GENERATED",
+"generationSource": "Written by Claude for a lecture-emphasis point with no batch 2029 samplex question yet",
+"bookTitle": "Katzung's Basic & Clinical Pharmacology",
+"bookEdition": "16e",
+"bookChapter": "Ch. 11 Antihypertensive Agents",
+"emphasis": [
+"AH11"
+]
 }
 ],
 "Beta-blocker or non-DHP CCB: bradycardia and AV block": [
@@ -17971,6 +18355,38 @@
 "bookTitle": "Katzung's Basic & Clinical Pharmacology",
 "bookEdition": "16e",
 "bookChapter": "Ch. 11 Antihypertensive Agents"
+},
+{
+"id": "GEN-PHARMA-EMP-AH12",
+"subject": "PHARMA",
+"topic": "Antihypertensives",
+"lectureLabel": "Antihypertensives",
+"questionType": "MCQ",
+"stem": "A patient on metoprolol is scheduled for an **<u>exercise stress test</u>**. Why is the β-blocker usually withheld beforehand?",
+"choices": {
+"A": "It blunts the heart-rate and BP rise, so the target heart rate may not be reached",
+"B": "It causes coronary vasospasm during exercise",
+"C": "It falsely raises troponin levels",
+"D": "It shortens the QT interval and hides ischemia"
+},
+"correctAnswer": "A",
+"correctAnswerText": "It blunts the heart-rate and BP rise, so the target heart rate may not be reached",
+"rationale": "β blockade caps the chronotropic response; the test may then miss ischemia (false negative). Stopping it beforehand avoids this.",
+"choiceRationales": {
+"A": "**<u>β1 blockade</u>** limits the exercise rise in heart rate and contractility, so the stress is too small to provoke ischemia.",
+"B": "Coronary spasm is not the reason; the concern is a blunted **<u>heart-rate response</u>**.",
+"C": "β-blockers do not change **<u>troponin</u>**, which is a marker of myocardial injury.",
+"D": "β-blockers do not shorten the **<u>QT interval</u>** in a way that hides ischemia."
+},
+"questionBankCategory": "GENERATED",
+"origin": "GENERATED",
+"generationSource": "Written by Claude for a lecture-emphasis point with no batch 2029 samplex question yet",
+"bookTitle": "Katzung's Basic & Clinical Pharmacology",
+"bookEdition": "16e",
+"bookChapter": "Ch. 11 Antihypertensive Agents",
+"emphasis": [
+"AH12"
+]
 }
 ],
 "Calcium channel blockers: DHP vs non-DHP, edema and constipation": [
@@ -18151,6 +18567,38 @@
 "bookTitle": "Katzung's Basic & Clinical Pharmacology",
 "bookEdition": "16e",
 "bookChapter": "Ch. 11 Antihypertensive Agents"
+},
+{
+"id": "GEN-PHARMA-EMP-AH18",
+"subject": "PHARMA",
+"topic": "Antihypertensives",
+"lectureLabel": "Antihypertensives",
+"questionType": "MCQ",
+"stem": "A man on an oral vasodilator for refractory hypertension develops **<u>hirsutism</u>**. The drug lowers BP by:",
+"choices": {
+"A": "Opening K⁺ channels and hyperpolarizing arteriolar smooth muscle",
+"B": "Releasing nitric oxide in arterioles and veins",
+"C": "Blocking L-type calcium channels",
+"D": "Blocking α1 receptors"
+},
+"correctAnswer": "A",
+"correctAnswerText": "Opening K⁺ channels and hyperpolarizing arteriolar smooth muscle",
+"rationale": "Minoxidil (as minoxidil sulfate) opens ATP-sensitive K⁺ channels; the hyperpolarized cell stays relaxed. It stimulates hair follicles, the basis of its topical use for baldness.",
+"choiceRationales": {
+"A": "**<u>Minoxidil</u>** opens K⁺ channels; hyperpolarization keeps calcium channels closed and the arteriole dilated.",
+"B": "Direct **<u>nitric oxide</u>** release in both arterioles and veins describes nitroprusside.",
+"C": "L-type **<u>calcium channel</u>** blockade is the mechanism of the -dipines, verapamil and diltiazem.",
+"D": "**<u>α1 blockade</u>** is the mechanism of the -zosin drugs, which do not cause hirsutism."
+},
+"questionBankCategory": "GENERATED",
+"origin": "GENERATED",
+"generationSource": "Written by Claude for a lecture-emphasis point with no batch 2029 samplex question yet",
+"bookTitle": "Katzung's Basic & Clinical Pharmacology",
+"bookEdition": "16e",
+"bookChapter": "Ch. 11 Antihypertensive Agents",
+"emphasis": [
+"AH18"
+]
 }
 ],
 "Hypertensive emergencies, aortic dissection and nitroprusside": [
@@ -18211,6 +18659,102 @@
 "bookTitle": "Katzung's Basic & Clinical Pharmacology",
 "bookEdition": "16e",
 "bookChapter": "Ch. 11 Antihypertensive Agents"
+},
+{
+"id": "GEN-PHARMA-EMP-AH03",
+"subject": "PHARMA",
+"topic": "Antihypertensives",
+"lectureLabel": "Antihypertensives",
+"questionType": "MCQ",
+"stem": "Which IV antihypertensive lowers BP by stimulating peripheral **<u>D1 dopamine receptors</u>**, dilating arterioles and raising renal blood flow?",
+"choices": {
+"A": "Fenoldopam",
+"B": "Clonidine",
+"C": "Esmolol",
+"D": "Nicardipine"
+},
+"correctAnswer": "A",
+"correctAnswerText": "Fenoldopam",
+"rationale": "Fenoldopam is a peripheral D1 agonist used IV for hypertensive emergencies; D1 stimulation dilates arterioles, especially in the kidney.",
+"choiceRationales": {
+"A": "**<u>Fenoldopam</u>** is the D1 agonist; arteriolar dilation lowers resistance while renal blood flow and sodium excretion rise.",
+"B": "Clonidine acts on central **<u>α2 receptors</u>** to cut sympathetic outflow, not on dopamine receptors.",
+"C": "Esmolol is a short-acting **<u>β1 blocker</u>**; it lowers heart rate and output, not resistance through D1 receptors.",
+"D": "Nicardipine is a **<u>dihydropyridine</u>** calcium channel blocker; it dilates arterioles by blocking L-type channels."
+},
+"questionBankCategory": "GENERATED",
+"origin": "GENERATED",
+"generationSource": "Written by Claude for a lecture-emphasis point with no batch 2029 samplex question yet",
+"bookTitle": "Katzung's Basic & Clinical Pharmacology",
+"bookEdition": "16e",
+"bookChapter": "Ch. 11 Antihypertensive Agents",
+"emphasis": [
+"AH03"
+]
+},
+{
+"id": "GEN-PHARMA-EMP-AH16",
+"subject": "PHARMA",
+"topic": "Antihypertensives",
+"lectureLabel": "Antihypertensives",
+"questionType": "MCQ",
+"stem": "Which IV drug, a **<u>β-blocker with α1-blocking</u>** (vasodilating) action, is commonly used in hypertensive emergency, including in pregnancy?",
+"choices": {
+"A": "Labetalol",
+"B": "Propranolol",
+"C": "Hydrochlorothiazide",
+"D": "Captopril"
+},
+"correctAnswer": "A",
+"correctAnswerText": "Labetalol",
+"rationale": "Labetalol blocks β and α1 receptors, lowering resistance without reflex tachycardia; it is a first-line IV drug for hypertensive emergencies and severe hypertension in pregnancy.",
+"choiceRationales": {
+"A": "**<u>Labetalol</u>** combines β blockade with α1-mediated vasodilation and can be given IV.",
+"B": "Propranolol is a pure nonselective **<u>β-blocker</u>** with no α1 blockade.",
+"C": "A thiazide acts slowly and is not used for **<u>emergency</u>** BP lowering.",
+"D": "Captopril is an oral ACE inhibitor and is **<u>contraindicated in pregnancy</u>**."
+},
+"questionBankCategory": "GENERATED",
+"origin": "GENERATED",
+"generationSource": "Written by Claude for a lecture-emphasis point with no batch 2029 samplex question yet",
+"bookTitle": "Katzung's Basic & Clinical Pharmacology",
+"bookEdition": "16e",
+"bookChapter": "Ch. 11 Antihypertensive Agents",
+"emphasis": [
+"AH16"
+]
+},
+{
+"id": "GEN-PHARMA-EMP-AH19",
+"subject": "PHARMA",
+"topic": "Antihypertensives",
+"lectureLabel": "Antihypertensives",
+"questionType": "MCQ",
+"stem": "After a prolonged high-dose **<u>nitroprusside</u>** infusion, a patient becomes confused with metabolic acidosis. Which agent treats the toxic metabolite?",
+"choices": {
+"A": "Sodium thiosulfate",
+"B": "Naloxone",
+"C": "Flumazenil",
+"D": "Protamine"
+},
+"correctAnswer": "A",
+"correctAnswerText": "Sodium thiosulfate",
+"rationale": "Nitroprusside releases cyanide; sulfur from thiosulfate lets rhodanese convert cyanide to thiocyanate. Hydroxocobalamin is another option.",
+"choiceRationales": {
+"A": "**<u>Sodium thiosulfate</u>** donates sulfur to detoxify **<u>cyanide</u>** to thiocyanate.",
+"B": "Naloxone reverses **<u>opioids</u>**.",
+"C": "Flumazenil reverses **<u>benzodiazepines</u>**.",
+"D": "Protamine reverses **<u>heparin</u>**."
+},
+"questionBankCategory": "GENERATED",
+"origin": "GENERATED",
+"generationSource": "Written by Claude for a lecture-emphasis point with no batch 2029 samplex question yet",
+"bookTitle": "Katzung's Basic & Clinical Pharmacology",
+"bookEdition": "16e",
+"bookChapter": "Ch. 11 Antihypertensive Agents",
+"emphasis": [
+"AH19"
+]
 }
 ],
 "Hypertension in pregnancy": [
@@ -18273,6 +18817,70 @@
 "bookTitle": "Katzung's Basic & Clinical Pharmacology",
 "bookEdition": "16e",
 "bookChapter": "Ch. 11 Antihypertensive Agents"
+},
+{
+"id": "GEN-PHARMA-EMP-AH06",
+"subject": "PHARMA",
+"topic": "Antihypertensives",
+"lectureLabel": "Antihypertensives",
+"questionType": "MCQ",
+"stem": "A hypertensive patient runs out of his antihypertensive and stops it abruptly. Within a day he has severe **<u>rebound hypertension</u>**, tachycardia and sweating. Which drug was he most likely taking?",
+"choices": {
+"A": "Clonidine",
+"B": "Losartan",
+"C": "Amlodipine",
+"D": "Hydrochlorothiazide"
+},
+"correctAnswer": "A",
+"correctAnswerText": "Clonidine",
+"rationale": "Abrupt clonidine withdrawal releases suppressed sympathetic outflow, causing a possibly life-threatening hypertensive crisis. The lecture adds: avoid it in depressed patients; dry mouth is common.",
+"choiceRationales": {
+"A": "**<u>Clonidine</u>** suppresses central sympathetic outflow; stopping it suddenly unleashes a catecholamine surge, so it is tapered.",
+"B": "Losartan blocks **<u>AT1 receptors</u>**; stopping it lets BP drift back up without a catecholamine surge.",
+"C": "Amlodipine has a very long half-life, so stopping it gives a slow return of BP, not an abrupt **<u>rebound</u>**.",
+"D": "Stopping a thiazide lets volume and BP rise gradually; there is no sympathetic **<u>rebound</u>**."
+},
+"questionBankCategory": "GENERATED",
+"origin": "GENERATED",
+"generationSource": "Written by Claude for a lecture-emphasis point with no batch 2029 samplex question yet",
+"bookTitle": "Katzung's Basic & Clinical Pharmacology",
+"bookEdition": "16e",
+"bookChapter": "Ch. 11 Antihypertensive Agents",
+"emphasis": [
+"AH06"
+]
+},
+{
+"id": "GEN-PHARMA-EMP-AH07",
+"subject": "PHARMA",
+"topic": "Antihypertensives",
+"lectureLabel": "Antihypertensives",
+"questionType": "MCQ",
+"stem": "Which antihypertensive produces a \"**<u>pharmacologic sympathectomy</u>**\" by blocking vesicular uptake (VMAT) and depleting norepinephrine from nerve endings?",
+"choices": {
+"A": "Reserpine",
+"B": "Guanfacine",
+"C": "Prazosin",
+"D": "Propranolol"
+},
+"correctAnswer": "A",
+"correctAnswerText": "Reserpine",
+"rationale": "Reserpine blocks VMAT, so amines leak out and are destroyed by MAO; sympathetic nerves run empty. The lecture also links it to depression and increased gastric acid (peptic ulcer).",
+"choiceRationales": {
+"A": "**<u>Reserpine</u>** empties the storage vesicles of norepinephrine, dopamine and serotonin, which is why depression is its feared effect.",
+"B": "Guanfacine is a central **<u>α2 agonist</u>**; it lowers outflow but does not deplete transmitter stores.",
+"C": "Prazosin blocks postsynaptic **<u>α1 receptors</u>**; nerve-ending stores stay intact.",
+"D": "Propranolol blocks **<u>β receptors</u>**; norepinephrine is still stored and released."
+},
+"questionBankCategory": "GENERATED",
+"origin": "GENERATED",
+"generationSource": "Written by Claude for a lecture-emphasis point with no batch 2029 samplex question yet",
+"bookTitle": "Katzung's Basic & Clinical Pharmacology",
+"bookEdition": "16e",
+"bookChapter": "Ch. 11 Antihypertensive Agents",
+"emphasis": [
+"AH07"
+]
 }
 ],
 "Alpha-1 blockers: BPH, first-dose hypotension and lipids": [
@@ -18333,6 +18941,70 @@
 "bookTitle": "Katzung's Basic & Clinical Pharmacology",
 "bookEdition": "16e",
 "bookChapter": "Ch. 11 Antihypertensive Agents"
+},
+{
+"id": "GEN-PHARMA-EMP-AH08",
+"subject": "PHARMA",
+"topic": "Antihypertensives",
+"lectureLabel": "Antihypertensives",
+"questionType": "MCQ",
+"stem": "According to the lecture, **<u>α1-receptor stimulation</u>** in blood vessels causes vasoconstriction and which other effect that -zosin drugs prevent?",
+"choices": {
+"A": "Vascular remodeling (smooth muscle growth)",
+"B": "Breakdown of bradykinin",
+"C": "Renin release from juxtaglomerular cells",
+"D": "Sodium reabsorption in the distal tubule"
+},
+"correctAnswer": "A",
+"correctAnswerText": "Vascular remodeling (smooth muscle growth)",
+"rationale": "α1 receptors on vascular smooth muscle mediate constriction and trophic growth (remodeling); prazosin, terazosin and doxazosin block both.",
+"choiceRationales": {
+"A": "**<u>Vascular remodeling</u>** is the growth effect of α1 stimulation that the α1 blockers counter, besides vasodilation.",
+"B": "Bradykinin is broken down by **<u>ACE (kininase II)</u>**, not by α1 receptors.",
+"C": "Renin release is driven by **<u>β1 receptors</u>** on juxtaglomerular cells.",
+"D": "Distal sodium reabsorption is the target of **<u>thiazides</u>**, not an α1 effect."
+},
+"questionBankCategory": "GENERATED",
+"origin": "GENERATED",
+"generationSource": "Written by Claude for a lecture-emphasis point with no batch 2029 samplex question yet",
+"bookTitle": "Katzung's Basic & Clinical Pharmacology",
+"bookEdition": "16e",
+"bookChapter": "Ch. 11 Antihypertensive Agents",
+"emphasis": [
+"AH08"
+]
+},
+{
+"id": "GEN-PHARMA-EMP-AH09",
+"subject": "PHARMA",
+"topic": "Antihypertensives",
+"lectureLabel": "Antihypertensives",
+"questionType": "MCQ",
+"stem": "A 64-year-old man has hypertension and urinary hesitancy from **<u>benign prostatic hyperplasia</u>**. Which single drug best treats both problems?",
+"choices": {
+"A": "Terazosin",
+"B": "Finasteride",
+"C": "Hydrochlorothiazide",
+"D": "Propranolol"
+},
+"correctAnswer": "A",
+"correctAnswerText": "Terazosin",
+"rationale": "Nonselective α1 blockers (terazosin, doxazosin) relax both arterioles and prostate/bladder-neck smooth muscle. Tamsulosin is the uroselective α1A blocker, chosen when the BP effect is not wanted.",
+"choiceRationales": {
+"A": "**<u>Terazosin</u>** blocks α1 receptors in vessels and the prostate, so it lowers BP and eases outflow.",
+"B": "Finasteride shrinks the prostate by blocking **<u>5α-reductase</u>**, but it does not lower BP.",
+"C": "A thiazide lowers BP but increases urine volume, which can worsen **<u>urinary symptoms</u>**.",
+"D": "Propranolol lowers BP but has no effect on **<u>prostatic smooth muscle</u>**."
+},
+"questionBankCategory": "GENERATED",
+"origin": "GENERATED",
+"generationSource": "Written by Claude for a lecture-emphasis point with no batch 2029 samplex question yet",
+"bookTitle": "Katzung's Basic & Clinical Pharmacology",
+"bookEdition": "16e",
+"bookChapter": "Ch. 11 Antihypertensive Agents",
+"emphasis": [
+"AH09"
+]
 }
 ],
 "Metabolic adverse effects: diabetes, gout and lipids": [
@@ -18395,6 +19067,70 @@
 "bookTitle": "Katzung's Basic & Clinical Pharmacology",
 "bookEdition": "16e",
 "bookChapter": "Ch. 11 Antihypertensive Agents"
+},
+{
+"id": "GEN-PHARMA-EMP-AH24",
+"subject": "PHARMA",
+"topic": "Antihypertensives",
+"lectureLabel": "Antihypertensives",
+"questionType": "MCQ",
+"stem": "Which drug lowers BP by **<u>directly inhibiting renin</u>**, so less angiotensin I is formed?",
+"choices": {
+"A": "Aliskiren",
+"B": "Losartan",
+"C": "Enalapril",
+"D": "Eplerenone"
+},
+"correctAnswer": "A",
+"correctAnswerText": "Aliskiren",
+"rationale": "Aliskiren is the direct renin inhibitor; like other RAS blockers it is contraindicated in pregnancy.",
+"choiceRationales": {
+"A": "**<u>Aliskiren</u>** binds renin and blocks the first, rate-limiting step of the cascade.",
+"B": "Losartan blocks the **<u>AT1 receptor</u>**; renin activity actually rises.",
+"C": "Enalapril blocks **<u>ACE</u>**, the step after renin.",
+"D": "Eplerenone blocks the **<u>aldosterone receptor</u>** at the end of the cascade."
+},
+"questionBankCategory": "GENERATED",
+"origin": "GENERATED",
+"generationSource": "Written by Claude for a lecture-emphasis point with no batch 2029 samplex question yet",
+"bookTitle": "Katzung's Basic & Clinical Pharmacology",
+"bookEdition": "16e",
+"bookChapter": "Ch. 11 Antihypertensive Agents",
+"emphasis": [
+"AH24"
+]
+},
+{
+"id": "GEN-PHARMA-EMP-AH27",
+"subject": "PHARMA",
+"topic": "Antihypertensives",
+"lectureLabel": "Antihypertensives",
+"questionType": "MCQ",
+"stem": "A patient's BP stays above goal on full doses of an ACE inhibitor, amlodipine and a thiazide. Which drug is the preferred fourth agent for this **<u>resistant hypertension</u>**?",
+"choices": {
+"A": "Spironolactone",
+"B": "Aliskiren",
+"C": "Minoxidil",
+"D": "Losartan"
+},
+"correctAnswer": "A",
+"correctAnswerText": "Spironolactone",
+"rationale": "The lecture reserves spironolactone for resistant hypertension; much of it is driven by aldosterone excess and volume.",
+"choiceRationales": {
+"A": "**<u>Spironolactone</u>** blocks aldosterone and is the add-on of choice when three drugs including a diuretic fail.",
+"B": "Adding aliskiren to an ACE inhibitor is **<u>dual RAS blockade</u>**, which raises hyperkalemia and renal risk.",
+"C": "Minoxidil is a last-line vasodilator with **<u>reflex tachycardia</u>** and fluid retention.",
+"D": "Adding losartan to an ACE inhibitor is also **<u>dual RAS blockade</u>** and is avoided."
+},
+"questionBankCategory": "GENERATED",
+"origin": "GENERATED",
+"generationSource": "Written by Claude for a lecture-emphasis point with no batch 2029 samplex question yet",
+"bookTitle": "Katzung's Basic & Clinical Pharmacology",
+"bookEdition": "16e",
+"bookChapter": "Ch. 11 Antihypertensive Agents",
+"emphasis": [
+"AH27"
+]
 }
 ],
 "Thiazides as antihypertensives": [
@@ -19512,6 +20248,130 @@
 "bookTitle": "Katzung's Basic & Clinical Pharmacology",
 "bookEdition": "16e",
 "bookChapter": "Ch. 13 Drugs Used in Heart Failure"
+},
+{
+"id": "GEN-PHARMA-EMP-HF02",
+"subject": "PHARMA",
+"topic": "Drugs for Heart Failure",
+"lectureLabel": "Drugs for Heart Failure",
+"questionType": "MCQ",
+"stem": "Why must the **<u>digoxin</u>** dose be reduced in renal failure?",
+"choices": {
+"A": "Most of it is excreted unchanged by glomerular filtration and tubular secretion",
+"B": "It is cleared mainly by hepatic CYP3A4",
+"C": "It is excreted mostly in bile",
+"D": "Renal failure displaces it from plasma albumin"
+},
+"correctAnswer": "A",
+"correctAnswerText": "Most of it is excreted unchanged by glomerular filtration and tubular secretion",
+"rationale": "Only a minority of digoxin is metabolized; about two-thirds leaves unchanged in urine, so clearance falls with GFR.",
+"choiceRationales": {
+"A": "**<u>Renal excretion</u>** of unchanged drug is the main route, so kidney failure raises levels.",
+"B": "Hepatic metabolism is minor for digoxin; that describes **<u>digitoxin</u>** better.",
+"C": "Biliary excretion is a small route and is not why **<u>renal failure</u>** matters.",
+"D": "Digoxin is little **<u>protein bound</u>**; displacement is not the issue."
+},
+"questionBankCategory": "GENERATED",
+"origin": "GENERATED",
+"generationSource": "Written by Claude for a lecture-emphasis point with no batch 2029 samplex question yet",
+"bookTitle": "Katzung's Basic & Clinical Pharmacology",
+"bookEdition": "16e",
+"bookChapter": "Ch. 13 Drugs Used in Heart Failure",
+"emphasis": [
+"HF02"
+]
+},
+{
+"id": "GEN-PHARMA-EMP-HF03",
+"subject": "PHARMA",
+"topic": "Drugs for Heart Failure",
+"lectureLabel": "Drugs for Heart Failure",
+"questionType": "MCQ",
+"stem": "Digoxin increases contractility primarily by:",
+"choices": {
+"A": "Inhibiting the Na⁺/K⁺-ATPase",
+"B": "Stimulating β1 receptors",
+"C": "Inhibiting phosphodiesterase 3",
+"D": "Sensitizing troponin C to calcium"
+},
+"correctAnswer": "A",
+"correctAnswerText": "Inhibiting the Na⁺/K⁺-ATPase",
+"rationale": "Pump inhibition raises intracellular Na⁺, slowing Ca²⁺ extrusion by the Na⁺/Ca²⁺ exchanger; more Ca²⁺ is stored and released by the SR.",
+"choiceRationales": {
+"A": "**<u>Na⁺/K⁺-ATPase</u>** inhibition is digoxin's mechanism; the inotropy follows from the rise in cell calcium.",
+"B": "β1 stimulation is the mechanism of **<u>dobutamine</u>**.",
+"C": "PDE3 inhibition is the mechanism of **<u>milrinone</u>** and inamrinone.",
+"D": "Troponin C sensitization is the mechanism of **<u>levosimendan</u>**."
+},
+"questionBankCategory": "GENERATED",
+"origin": "GENERATED",
+"generationSource": "Written by Claude for a lecture-emphasis point with no batch 2029 samplex question yet",
+"bookTitle": "Katzung's Basic & Clinical Pharmacology",
+"bookEdition": "16e",
+"bookChapter": "Ch. 13 Drugs Used in Heart Failure",
+"emphasis": [
+"HF03"
+]
+},
+{
+"id": "GEN-PHARMA-EMP-HF04",
+"subject": "PHARMA",
+"topic": "Drugs for Heart Failure",
+"lectureLabel": "Drugs for Heart Failure",
+"questionType": "TRUE_FALSE",
+"stem": "TRUE OR FALSE: The **<u>earliest effect</u>** of digitalis on the cardiac action potential is shortening of the action potential.",
+"choices": {
+"A": "True",
+"B": "False"
+},
+"correctAnswer": "B",
+"correctAnswerText": "False",
+"rationale": "The earliest effect is a brief prolongation of the action potential; shortening (especially of the plateau) follows later.",
+"choiceRationales": {
+"A": "The statement is false, so \"True\" does not fit; the reason is under \"False\".",
+"B": "Digitalis first **<u>prolongs</u>** the action potential and only afterwards shortens it."
+},
+"questionBankCategory": "GENERATED",
+"origin": "GENERATED",
+"generationSource": "Written by Claude for a lecture-emphasis point with no batch 2029 samplex question yet",
+"bookTitle": "Katzung's Basic & Clinical Pharmacology",
+"bookEdition": "16e",
+"bookChapter": "Ch. 13 Drugs Used in Heart Failure",
+"emphasis": [
+"HF04"
+]
+},
+{
+"id": "GEN-PHARMA-EMP-HF10",
+"subject": "PHARMA",
+"topic": "Drugs for Heart Failure",
+"lectureLabel": "Drugs for Heart Failure",
+"questionType": "MCQ",
+"stem": "Which drug lowers serum digoxin by **<u>reducing its absorption</u>**?",
+"choices": {
+"A": "Aluminum-magnesium antacid",
+"B": "Verapamil",
+"C": "Amiodarone",
+"D": "Quinidine"
+},
+"correctAnswer": "A",
+"correctAnswerText": "Aluminum-magnesium antacid",
+"rationale": "Antacids, antidiarrheal adsorbents (kaolin-pectin), neomycin and sucralfate reduce digoxin absorption.",
+"choiceRationales": {
+"A": "**<u>Antacids</u>** bind digoxin in the gut and lower its levels.",
+"B": "Verapamil, amiodarone and quinidine **<u>raise</u>** digoxin levels by reducing its clearance (P-glycoprotein), the opposite direction.",
+"C": "Verapamil, amiodarone and quinidine **<u>raise</u>** digoxin levels by reducing its clearance (P-glycoprotein), the opposite direction.",
+"D": "Verapamil, amiodarone and quinidine **<u>raise</u>** digoxin levels by reducing its clearance (P-glycoprotein), the opposite direction."
+},
+"questionBankCategory": "GENERATED",
+"origin": "GENERATED",
+"generationSource": "Written by Claude for a lecture-emphasis point with no batch 2029 samplex question yet",
+"bookTitle": "Katzung's Basic & Clinical Pharmacology",
+"bookEdition": "16e",
+"bookChapter": "Ch. 13 Drugs Used in Heart Failure",
+"emphasis": [
+"HF10"
+]
 }
 ],
 "Digoxin for rate control in atrial fibrillation": [
@@ -19543,6 +20403,34 @@
 "bookTitle": "Katzung's Basic & Clinical Pharmacology",
 "bookEdition": "16e",
 "bookChapter": "Ch. 13 Drugs Used in Heart Failure"
+},
+{
+"id": "GEN-PHARMA-EMP-HF07",
+"subject": "PHARMA",
+"topic": "Drugs for Heart Failure",
+"lectureLabel": "Drugs for Heart Failure",
+"questionType": "TRUE_FALSE",
+"stem": "TRUE OR FALSE: Digoxin is used in atrial fibrillation to **<u>convert the rhythm</u>** back to sinus rhythm.",
+"choices": {
+"A": "True",
+"B": "False"
+},
+"correctAnswer": "B",
+"correctAnswerText": "False",
+"rationale": "Digoxin's vagal (parasympathomimetic) effect lengthens AV-node refractoriness and slows conduction, controlling the ventricular rate; it does not convert AF.",
+"choiceRationales": {
+"A": "The statement is false, so \"True\" does not fit; the reason is under \"False\".",
+"B": "Digoxin is for **<u>rate control</u>**, not rhythm control."
+},
+"questionBankCategory": "GENERATED",
+"origin": "GENERATED",
+"generationSource": "Written by Claude for a lecture-emphasis point with no batch 2029 samplex question yet",
+"bookTitle": "Katzung's Basic & Clinical Pharmacology",
+"bookEdition": "16e",
+"bookChapter": "Ch. 13 Drugs Used in Heart Failure",
+"emphasis": [
+"HF07"
+]
 }
 ],
 "Digitalis toxicity: electrolytes, symptoms and antidote": [
@@ -19603,6 +20491,134 @@
 "bookTitle": "Katzung's Basic & Clinical Pharmacology",
 "bookEdition": "16e",
 "bookChapter": "Ch. 13 Drugs Used in Heart Failure"
+},
+{
+"id": "GEN-PHARMA-EMP-HF05",
+"subject": "PHARMA",
+"topic": "Drugs for Heart Failure",
+"lectureLabel": "Drugs for Heart Failure",
+"questionType": "MCQ",
+"stem": "Digitalis-induced arrhythmias arise mainly from:",
+"choices": {
+"A": "Delayed afterdepolarizations from intracellular Ca²⁺ overload",
+"B": "Early afterdepolarizations from a prolonged QT",
+"C": "Reentry over an accessory pathway",
+"D": "Sodium-channel blockade that widens the QRS"
+},
+"correctAnswer": "A",
+"correctAnswerText": "Delayed afterdepolarizations from intracellular Ca²⁺ overload",
+"rationale": "Toxic pump inhibition overloads the cell with Ca²⁺; oscillating SR release after full repolarization causes DADs and triggered beats.",
+"choiceRationales": {
+"A": "**<u>Ca²⁺ overload</u>** produces delayed afterdepolarizations, the trigger in digitalis toxicity.",
+"B": "EADs from QT prolongation describe **<u>torsades</u>** with K⁺ blockers such as sotalol.",
+"C": "An accessory pathway is the substrate of **<u>WPW</u>**, not of digitalis toxicity.",
+"D": "QRS widening from Na⁺-channel block describes class I drugs and **<u>TCA overdose</u>**."
+},
+"questionBankCategory": "GENERATED",
+"origin": "GENERATED",
+"generationSource": "Written by Claude for a lecture-emphasis point with no batch 2029 samplex question yet",
+"bookTitle": "Katzung's Basic & Clinical Pharmacology",
+"bookEdition": "16e",
+"bookChapter": "Ch. 13 Drugs Used in Heart Failure",
+"emphasis": [
+"HF05"
+]
+},
+{
+"id": "GEN-PHARMA-EMP-HF06",
+"subject": "PHARMA",
+"topic": "Drugs for Heart Failure",
+"lectureLabel": "Drugs for Heart Failure",
+"questionType": "MCQ",
+"stem": "Which ECG finding is a classic **<u>cardiac sign of digitalis toxicity</u>**?",
+"choices": {
+"A": "Ventricular bigeminy",
+"B": "Short PR interval with a delta wave",
+"C": "Prolonged QT with torsades de pointes",
+"D": "Wide QRS from sodium-channel block"
+},
+"correctAnswer": "A",
+"correctAnswerText": "Ventricular bigeminy",
+"rationale": "Cardiac toxicity shows as PVCs in bigeminy, AV junctional rhythm, second-degree AV block, ventricular tachycardia and fibrillation.",
+"choiceRationales": {
+"A": "**<u>Bigeminy</u>** (each normal beat coupled with a PVC) is the classic toxic rhythm.",
+"B": "A delta wave with short PR is **<u>WPW</u>**.",
+"C": "QT prolongation with torsades follows **<u>class IA/III</u>** drugs.",
+"D": "A wide QRS from Na⁺ block points to **<u>TCA</u>** or class I toxicity."
+},
+"questionBankCategory": "GENERATED",
+"origin": "GENERATED",
+"generationSource": "Written by Claude for a lecture-emphasis point with no batch 2029 samplex question yet",
+"bookTitle": "Katzung's Basic & Clinical Pharmacology",
+"bookEdition": "16e",
+"bookChapter": "Ch. 13 Drugs Used in Heart Failure",
+"emphasis": [
+"HF06"
+]
+},
+{
+"id": "GEN-PHARMA-EMP-HF08",
+"subject": "PHARMA",
+"topic": "Drugs for Heart Failure",
+"lectureLabel": "Drugs for Heart Failure",
+"questionType": "MCQ",
+"stem": "The most common site, and often the earliest sign, of **<u>digitalis toxicity</u>** is the:",
+"choices": {
+"A": "Gastrointestinal tract (anorexia, nausea, vomiting)",
+"B": "Retina (yellow vision)",
+"C": "Central nervous system (confusion)",
+"D": "Skin (rash)"
+},
+"correctAnswer": "A",
+"correctAnswerText": "Gastrointestinal tract (anorexia, nausea, vomiting)",
+"rationale": "GI symptoms are the most frequent and earliest; visual and CNS effects occur but less often.",
+"choiceRationales": {
+"A": "**<u>Anorexia, nausea and vomiting</u>** are the commonest and earliest toxic effects.",
+"B": "Yellow-green vision (**<u>xanthopsia</u>**) is classic but less common than GI upset.",
+"C": "Confusion occurs, especially in the elderly, but is not the most **<u>common</u>** site.",
+"D": "Rash is rare with **<u>digoxin</u>**."
+},
+"questionBankCategory": "GENERATED",
+"origin": "GENERATED",
+"generationSource": "Written by Claude for a lecture-emphasis point with no batch 2029 samplex question yet",
+"bookTitle": "Katzung's Basic & Clinical Pharmacology",
+"bookEdition": "16e",
+"bookChapter": "Ch. 13 Drugs Used in Heart Failure",
+"emphasis": [
+"HF08"
+]
+},
+{
+"id": "GEN-PHARMA-EMP-HF12",
+"subject": "PHARMA",
+"topic": "Drugs for Heart Failure",
+"lectureLabel": "Drugs for Heart Failure",
+"questionType": "MCQ",
+"stem": "A patient with severe digoxin overdose has life-threatening ventricular arrhythmias and high-grade AV block. Besides a temporary pacemaker, the specific treatment is:",
+"choices": {
+"A": "Digoxin immune Fab",
+"B": "IV calcium gluconate",
+"C": "Hemodialysis",
+"D": "IV atropine alone"
+},
+"correctAnswer": "A",
+"correctAnswerText": "Digoxin immune Fab",
+"rationale": "Digoxin-specific antibody fragments bind free digoxin; a temporary pacemaker supports the heart through severe block.",
+"choiceRationales": {
+"A": "**<u>Digoxin immune Fab</u>** neutralizes the drug and reverses toxicity.",
+"B": "Extra calcium adds to the cell's **<u>Ca²⁺ overload</u>** and can worsen arrhythmias.",
+"C": "Digoxin's large **<u>volume of distribution</u>** makes dialysis ineffective.",
+"D": "Atropine may help bradycardia but does not remove the drug or stop **<u>ventricular arrhythmias</u>**."
+},
+"questionBankCategory": "GENERATED",
+"origin": "GENERATED",
+"generationSource": "Written by Claude for a lecture-emphasis point with no batch 2029 samplex question yet",
+"bookTitle": "Katzung's Basic & Clinical Pharmacology",
+"bookEdition": "16e",
+"bookChapter": "Ch. 13 Drugs Used in Heart Failure",
+"emphasis": [
+"HF12"
+]
 }
 ],
 "Inotropes: dobutamine, dopamine and PDE3 inhibitors": [
@@ -19634,6 +20650,162 @@
 "bookTitle": "Katzung's Basic & Clinical Pharmacology",
 "bookEdition": "16e",
 "bookChapter": "Ch. 13 Drugs Used in Heart Failure"
+},
+{
+"id": "GEN-PHARMA-EMP-HF13",
+"subject": "PHARMA",
+"topic": "Drugs for Heart Failure",
+"lectureLabel": "Drugs for Heart Failure",
+"questionType": "TRUE_FALSE",
+"stem": "TRUE OR FALSE: **<u>Dobutamine</u>** raises renal blood flow by stimulating dopamine receptors.",
+"choices": {
+"A": "True",
+"B": "False"
+},
+"correctAnswer": "B",
+"correctAnswerText": "False",
+"rationale": "Dobutamine does not act on dopamine receptors. Its (+) isomer is a β1 agonist and α1 antagonist; its (−) isomer is an α1 agonist. It is used for cardiogenic shock.",
+"choiceRationales": {
+"A": "The statement is false, so \"True\" does not fit; the reason is under \"False\".",
+"B": "Dobutamine has **<u>no dopaminergic action</u>**; renal vasodilation via D1 is a property of low-dose **<u>dopamine</u>**."
+},
+"questionBankCategory": "GENERATED",
+"origin": "GENERATED",
+"generationSource": "Written by Claude for a lecture-emphasis point with no batch 2029 samplex question yet",
+"bookTitle": "Katzung's Basic & Clinical Pharmacology",
+"bookEdition": "16e",
+"bookChapter": "Ch. 13 Drugs Used in Heart Failure",
+"emphasis": [
+"HF13"
+]
+},
+{
+"id": "GEN-PHARMA-EMP-HF14",
+"subject": "PHARMA",
+"topic": "Drugs for Heart Failure",
+"lectureLabel": "Drugs for Heart Failure",
+"questionType": "MCQ",
+"stem": "At **<u>low doses</u>** (1–2 µg/kg/min), dopamine mainly:",
+"choices": {
+"A": "Stimulates D1 receptors, dilating renal and mesenteric vessels and promoting natriuresis",
+"B": "Stimulates α1 receptors, causing vasoconstriction",
+"C": "Blocks β1 receptors, slowing the heart",
+"D": "Inhibits phosphodiesterase 3"
+},
+"correctAnswer": "A",
+"correctAnswerText": "Stimulates D1 receptors, dilating renal and mesenteric vessels and promoting natriuresis",
+"rationale": "Dopamine effects are dose-dependent: low dose D1 (renal perfusion), intermediate β1 (inotropy), high dose α1 (vasoconstriction, like norepinephrine).",
+"choiceRationales": {
+"A": "**<u>D1 stimulation</u>** at low doses dilates renal, mesenteric and cerebral vessels.",
+"B": "α1 vasoconstriction appears only at **<u>high doses</u>**.",
+"C": "Dopamine stimulates rather than blocks **<u>β1 receptors</u>**.",
+"D": "PDE3 inhibition belongs to **<u>milrinone</u>**."
+},
+"questionBankCategory": "GENERATED",
+"origin": "GENERATED",
+"generationSource": "Written by Claude for a lecture-emphasis point with no batch 2029 samplex question yet",
+"bookTitle": "Katzung's Basic & Clinical Pharmacology",
+"bookEdition": "16e",
+"bookChapter": "Ch. 13 Drugs Used in Heart Failure",
+"emphasis": [
+"HF14"
+]
+},
+{
+"id": "GEN-PHARMA-EMP-HF15",
+"subject": "PHARMA",
+"topic": "Drugs for Heart Failure",
+"lectureLabel": "Drugs for Heart Failure",
+"questionType": "MCQ",
+"stem": "A norepinephrine infusion raises SBP, DBP and peripheral resistance, yet the heart rate does not rise. Why?",
+"choices": {
+"A": "The rise in BP triggers a baroreceptor reflex that slows the heart",
+"B": "Norepinephrine has no β1 activity",
+"C": "Norepinephrine directly blocks the SA node",
+"D": "Norepinephrine acts only on β2 receptors"
+},
+"correctAnswer": "A",
+"correctAnswerText": "The rise in BP triggers a baroreceptor reflex that slows the heart",
+"rationale": "Norepinephrine is a β1 agonist, but its strong α1 vasoconstriction raises BP, and the baroreflex (vagal) cancels the direct chronotropic effect.",
+"choiceRationales": {
+"A": "The **<u>baroreflex</u>** offsets the direct β1 effect on heart rate.",
+"B": "Norepinephrine is a full **<u>β1 agonist</u>**; the rate stays flat because of reflex slowing.",
+"C": "It has no direct **<u>SA-node blocking</u>** action.",
+"D": "Norepinephrine has little **<u>β2 activity</u>**."
+},
+"questionBankCategory": "GENERATED",
+"origin": "GENERATED",
+"generationSource": "Written by Claude for a lecture-emphasis point with no batch 2029 samplex question yet",
+"bookTitle": "Katzung's Basic & Clinical Pharmacology",
+"bookEdition": "16e",
+"bookChapter": "Ch. 13 Drugs Used in Heart Failure",
+"emphasis": [
+"HF15"
+]
+},
+{
+"id": "GEN-PHARMA-EMP-HF16",
+"subject": "PHARMA",
+"topic": "Drugs for Heart Failure",
+"lectureLabel": "Drugs for Heart Failure",
+"questionType": "MCQ",
+"stem": "Which statement about **<u>PDE3 inhibitors</u>** (inamrinone, milrinone) is accurate?",
+"choices": {
+"A": "They are used only short-term in acute heart failure because toxicity prevents long-term use",
+"B": "They are first-line oral drugs that lower mortality in chronic HFrEF",
+"C": "They raise cAMP by stimulating adenylyl cyclase",
+"D": "They increase contractility with no vasodilating effect"
+},
+"correctAnswer": "A",
+"correctAnswerText": "They are used only short-term in acute heart failure because toxicity prevents long-term use",
+"rationale": "These \"inodilators\" raise cAMP (and cGMP), giving inotropy plus vasodilation. Amrinone causes more liver enzyme and bone marrow (thrombocytopenia) changes; milrinone causes arrhythmias; long-term use raises mortality.",
+"choiceRationales": {
+"A": "Toxicity limits them to **<u>acute heart failure</u>**.",
+"B": "Long-term use **<u>increased mortality</u>**, so they are not chronic therapy.",
+"C": "They block cAMP **<u>breakdown</u>** by phosphodiesterase; they do not stimulate adenylyl cyclase.",
+"D": "They are **<u>inotropic dilators</u>**; vasodilation is a main effect."
+},
+"questionBankCategory": "GENERATED",
+"origin": "GENERATED",
+"generationSource": "Written by Claude for a lecture-emphasis point with no batch 2029 samplex question yet",
+"bookTitle": "Katzung's Basic & Clinical Pharmacology",
+"bookEdition": "16e",
+"bookChapter": "Ch. 13 Drugs Used in Heart Failure",
+"emphasis": [
+"HF16"
+]
+},
+{
+"id": "GEN-PHARMA-EMP-HF25",
+"subject": "PHARMA",
+"topic": "Drugs for Heart Failure",
+"lectureLabel": "Drugs for Heart Failure",
+"questionType": "MCQ",
+"stem": "**<u>Levosimendan</u>** increases contractility by:",
+"choices": {
+"A": "Sensitizing troponin C to calcium, without raising intracellular Ca²⁺",
+"B": "Inhibiting the Na⁺/K⁺-ATPase",
+"C": "Stimulating β1 receptors",
+"D": "Opening L-type calcium channels"
+},
+"correctAnswer": "A",
+"correctAnswerText": "Sensitizing troponin C to calcium, without raising intracellular Ca²⁺",
+"rationale": "As a calcium sensitizer, levosimendan strengthens contraction without the arrhythmia risk of raising cell calcium; it also opens K⁺ channels to vasodilate.",
+"choiceRationales": {
+"A": "**<u>Troponin C sensitization</u>** improves the response to existing calcium.",
+"B": "Na⁺/K⁺-ATPase inhibition is **<u>digoxin</u>** and raises cell calcium.",
+"C": "β1 stimulation is **<u>dobutamine</u>** and raises cAMP and calcium.",
+"D": "Opening calcium channels would increase **<u>intracellular Ca²⁺</u>**, which levosimendan avoids."
+},
+"questionBankCategory": "GENERATED",
+"origin": "GENERATED",
+"generationSource": "Written by Claude for a lecture-emphasis point with no batch 2029 samplex question yet",
+"bookTitle": "Katzung's Basic & Clinical Pharmacology",
+"bookEdition": "16e",
+"bookChapter": "Ch. 13 Drugs Used in Heart Failure",
+"emphasis": [
+"HF25"
+]
 }
 ],
 "Beta-blockers in heart failure with reduced EF": [
@@ -19725,6 +20897,102 @@
 "bookTitle": "Katzung's Basic & Clinical Pharmacology",
 "bookEdition": "16e",
 "bookChapter": "Ch. 13 Drugs Used in Heart Failure"
+},
+{
+"id": "GEN-PHARMA-EMP-HF18",
+"subject": "PHARMA",
+"topic": "Drugs for Heart Failure",
+"lectureLabel": "Drugs for Heart Failure",
+"questionType": "MCQ",
+"stem": "A patient has **<u>asymptomatic LV systolic dysfunction</u>** and no history of myocardial infarction. Per the lecture, which drug is started?",
+"choices": {
+"A": "ACE inhibitor",
+"B": "Digoxin",
+"C": "Loop diuretic",
+"D": "Ivabradine"
+},
+"correctAnswer": "A",
+"correctAnswerText": "ACE inhibitor",
+"rationale": "Lecture rule: asymptomatic LV systolic dysfunction without MI → ACE inhibitor; with a history of MI → β-blocker.",
+"choiceRationales": {
+"A": "An **<u>ACE inhibitor</u>** slows progression and remodeling in asymptomatic dysfunction.",
+"B": "Digoxin relieves symptoms; it is not started in **<u>asymptomatic</u>** patients.",
+"C": "A loop diuretic treats **<u>congestion</u>**, which this patient does not have.",
+"D": "Ivabradine is for symptomatic HFrEF with a persistently **<u>high heart rate</u>**."
+},
+"questionBankCategory": "GENERATED",
+"origin": "GENERATED",
+"generationSource": "Written by Claude for a lecture-emphasis point with no batch 2029 samplex question yet",
+"bookTitle": "Katzung's Basic & Clinical Pharmacology",
+"bookEdition": "16e",
+"bookChapter": "Ch. 13 Drugs Used in Heart Failure",
+"emphasis": [
+"HF18"
+]
+},
+{
+"id": "GEN-PHARMA-EMP-HF19",
+"subject": "PHARMA",
+"topic": "Drugs for Heart Failure",
+"lectureLabel": "Drugs for Heart Failure",
+"questionType": "MCQ",
+"stem": "A heart failure patient on enalapril develops a persistent dry cough. Which drug gives similar hemodynamic benefit and blocks **<u>AT1 receptors</u>** while sparing AT2?",
+"choices": {
+"A": "Losartan",
+"B": "Hydralazine alone",
+"C": "Aliskiren",
+"D": "Spironolactone"
+},
+"correctAnswer": "A",
+"correctAnswerText": "Losartan",
+"rationale": "ARBs block AT1 (the harmful receptor) and leave AT2 alone; they are reserved for patients who cannot tolerate ACE inhibitors.",
+"choiceRationales": {
+"A": "**<u>Losartan</u>** avoids bradykinin build-up, so cough is rare.",
+"B": "Hydralazine is a direct arteriolar dilator and does not **<u>block the RAS</u>**.",
+"C": "Aliskiren blocks **<u>renin</u>**, not the AT1 receptor, and is not an HF drug.",
+"D": "Spironolactone blocks **<u>aldosterone</u>** and is added to, not substituted for, RAS blockade."
+},
+"questionBankCategory": "GENERATED",
+"origin": "GENERATED",
+"generationSource": "Written by Claude for a lecture-emphasis point with no batch 2029 samplex question yet",
+"bookTitle": "Katzung's Basic & Clinical Pharmacology",
+"bookEdition": "16e",
+"bookChapter": "Ch. 13 Drugs Used in Heart Failure",
+"emphasis": [
+"HF19"
+]
+},
+{
+"id": "GEN-PHARMA-EMP-HF20",
+"subject": "PHARMA",
+"topic": "Drugs for Heart Failure",
+"lectureLabel": "Drugs for Heart Failure",
+"questionType": "MCQ",
+"stem": "**<u>Sacubitril</u>** helps in HFrEF by:",
+"choices": {
+"A": "Inhibiting neprilysin, so natriuretic peptides are broken down less",
+"B": "Blocking AT1 receptors",
+"C": "Inhibiting the funny current",
+"D": "Blocking aldosterone receptors"
+},
+"correctAnswer": "A",
+"correctAnswerText": "Inhibiting neprilysin, so natriuretic peptides are broken down less",
+"rationale": "Sacubitril inhibits neprilysin, raising natriuretic peptide levels (natriuresis, vasodilation). Because neprilysin also breaks down angiotensin II, it is paired with valsartan (ARNI).",
+"choiceRationales": {
+"A": "**<u>Neprilysin inhibition</u>** keeps BNP and ANP active.",
+"B": "AT1 blockade is the role of **<u>valsartan</u>** in the combination.",
+"C": "Funny-current blockade is **<u>ivabradine</u>**.",
+"D": "Aldosterone blockade is **<u>spironolactone</u>**."
+},
+"questionBankCategory": "GENERATED",
+"origin": "GENERATED",
+"generationSource": "Written by Claude for a lecture-emphasis point with no batch 2029 samplex question yet",
+"bookTitle": "Katzung's Basic & Clinical Pharmacology",
+"bookEdition": "16e",
+"bookChapter": "Ch. 13 Drugs Used in Heart Failure",
+"emphasis": [
+"HF20"
+]
 }
 ],
 "Aldosterone antagonists in heart failure": [
@@ -19787,6 +21055,34 @@
 "bookTitle": "Katzung's Basic & Clinical Pharmacology",
 "bookEdition": "16e",
 "bookChapter": "Ch. 13 Drugs Used in Heart Failure"
+},
+{
+"id": "GEN-PHARMA-EMP-HF27",
+"subject": "PHARMA",
+"topic": "Drugs for Heart Failure",
+"lectureLabel": "Drugs for Heart Failure",
+"questionType": "TRUE_FALSE",
+"stem": "TRUE OR FALSE: **<u>SGLT2 inhibitors</u>** benefit heart failure patients only if they also have diabetes.",
+"choices": {
+"A": "True",
+"B": "False"
+},
+"correctAnswer": "B",
+"correctAnswerText": "False",
+"rationale": "Dapagliflozin and empagliflozin help HF patients with or without diabetes; per the lecture, empagliflozin covers both reduced and preserved EF. They are one of the four pillars (ACEi/ARB/ARNI, β-blocker, MRA, SGLT2 inhibitor).",
+"choiceRationales": {
+"A": "The statement is false, so \"True\" does not fit; the reason is under \"False\".",
+"B": "The HF benefit is seen **<u>with or without diabetes</u>**."
+},
+"questionBankCategory": "GENERATED",
+"origin": "GENERATED",
+"generationSource": "Written by Claude for a lecture-emphasis point with no batch 2029 samplex question yet",
+"bookTitle": "Katzung's Basic & Clinical Pharmacology",
+"bookEdition": "16e",
+"bookChapter": "Ch. 13 Drugs Used in Heart Failure",
+"emphasis": [
+"HF27"
+]
 }
 ],
 "Diuretics and vasodilators for congestion: preload and afterload": [
@@ -19818,6 +21114,134 @@
 "bookTitle": "Katzung's Basic & Clinical Pharmacology",
 "bookEdition": "16e",
 "bookChapter": "Ch. 13 Drugs Used in Heart Failure"
+},
+{
+"id": "GEN-PHARMA-EMP-HF17",
+"subject": "PHARMA",
+"topic": "Drugs for Heart Failure",
+"lectureLabel": "Drugs for Heart Failure",
+"questionType": "MCQ",
+"stem": "IV **<u>furosemide</u>** relieves dyspnea in acute pulmonary edema even before diuresis begins. This early effect is due to:",
+"choices": {
+"A": "Increased venous capacitance, which lowers preload",
+"B": "A positive inotropic effect",
+"C": "Bronchodilation",
+"D": "Inhibition of aldosterone"
+},
+"correctAnswer": "A",
+"correctAnswerText": "Increased venous capacitance, which lowers preload",
+"rationale": "Loop diuretics quickly increase venous and pulmonary venous compliance; reduced preload eases congestion before urine output rises. Spironolactone's mortality benefit came from the RALES trial.",
+"choiceRationales": {
+"A": "**<u>Venodilation</u>** pools blood and lowers preload ahead of the diuretic effect.",
+"B": "Furosemide has no **<u>inotropic</u>** action.",
+"C": "Furosemide does not relax **<u>bronchial smooth muscle</u>**.",
+"D": "Aldosterone blockade is the mechanism of **<u>spironolactone</u>**."
+},
+"questionBankCategory": "GENERATED",
+"origin": "GENERATED",
+"generationSource": "Written by Claude for a lecture-emphasis point with no batch 2029 samplex question yet",
+"bookTitle": "Katzung's Basic & Clinical Pharmacology",
+"bookEdition": "16e",
+"bookChapter": "Ch. 13 Drugs Used in Heart Failure",
+"emphasis": [
+"HF17"
+]
+},
+{
+"id": "GEN-PHARMA-EMP-HF22",
+"subject": "PHARMA",
+"topic": "Drugs for Heart Failure",
+"lectureLabel": "Drugs for Heart Failure",
+"questionType": "MCQ",
+"stem": "An HF patient's main complaint is **<u>fatigue from low LV output</u>**, without much congestion. Which vasodilator best addresses this?",
+"choices": {
+"A": "Hydralazine, an arteriolar dilator",
+"B": "Long-acting nitrate, a venodilator",
+"C": "Furosemide",
+"D": "Ivabradine"
+},
+"correctAnswer": "A",
+"correctAnswerText": "Hydralazine, an arteriolar dilator",
+"rationale": "Lecture rule: dyspnea from high filling pressure → long-acting nitrates (veins, preload); fatigue from low output → hydralazine (arterioles, afterload).",
+"choiceRationales": {
+"A": "**<u>Hydralazine</u>** lowers afterload, so stroke volume and output rise.",
+"B": "Nitrates lower **<u>preload</u>**; they suit dyspnea from high filling pressure.",
+"C": "Furosemide relieves **<u>congestion</u>**, not low output.",
+"D": "Ivabradine lowers **<u>heart rate</u>**; it is not a vasodilator."
+},
+"questionBankCategory": "GENERATED",
+"origin": "GENERATED",
+"generationSource": "Written by Claude for a lecture-emphasis point with no batch 2029 samplex question yet",
+"bookTitle": "Katzung's Basic & Clinical Pharmacology",
+"bookEdition": "16e",
+"bookChapter": "Ch. 13 Drugs Used in Heart Failure",
+"emphasis": [
+"HF22"
+]
+},
+{
+"id": "GEN-PHARMA-EMP-HF23",
+"subject": "PHARMA",
+"topic": "Drugs for Heart Failure",
+"lectureLabel": "Drugs for Heart Failure",
+"questionType": "MCQ",
+"stem": "**<u>Bosentan</u>** is used for pulmonary arterial hypertension because it:",
+"choices": {
+"A": "Competitively blocks endothelin receptors",
+"B": "Inhibits PDE5",
+"C": "Opens K⁺ channels",
+"D": "Activates β2 receptors"
+},
+"correctAnswer": "A",
+"correctAnswerText": "Competitively blocks endothelin receptors",
+"rationale": "Bosentan is an endothelin-receptor antagonist that dilates pulmonary vessels; sildenafil (PDE5 inhibitor) is another option for pulmonary hypertension.",
+"choiceRationales": {
+"A": "**<u>Endothelin</u>** antagonism removes a strong pulmonary vasoconstrictor.",
+"B": "PDE5 inhibition is **<u>sildenafil</u>**.",
+"C": "K⁺-channel opening is **<u>minoxidil</u>** and diazoxide.",
+"D": "β2 activation is the bronchodilator mechanism of **<u>salbutamol</u>**."
+},
+"questionBankCategory": "GENERATED",
+"origin": "GENERATED",
+"generationSource": "Written by Claude for a lecture-emphasis point with no batch 2029 samplex question yet",
+"bookTitle": "Katzung's Basic & Clinical Pharmacology",
+"bookEdition": "16e",
+"bookChapter": "Ch. 13 Drugs Used in Heart Failure",
+"emphasis": [
+"HF23"
+]
+},
+{
+"id": "GEN-PHARMA-EMP-HF26",
+"subject": "PHARMA",
+"topic": "Drugs for Heart Failure",
+"lectureLabel": "Drugs for Heart Failure",
+"questionType": "MCQ",
+"stem": "**<u>Nesiritide</u>**, given IV in acute decompensated HF, works by:",
+"choices": {
+"A": "Acting as recombinant BNP and raising cGMP",
+"B": "Inhibiting neprilysin",
+"C": "Blocking AT1 receptors",
+"D": "Inhibiting PDE3"
+},
+"correctAnswer": "A",
+"correctAnswerText": "Acting as recombinant BNP and raising cGMP",
+"rationale": "Nesiritide is recombinant BNP; receptor guanylyl cyclase raises cGMP, causing vasodilation and natriuresis.",
+"choiceRationales": {
+"A": "**<u>Recombinant BNP</u>** raises cGMP in smooth muscle.",
+"B": "Neprilysin inhibition is **<u>sacubitril</u>**.",
+"C": "AT1 blockade is the **<u>ARBs</u>**.",
+"D": "PDE3 inhibition is **<u>milrinone</u>**."
+},
+"questionBankCategory": "GENERATED",
+"origin": "GENERATED",
+"generationSource": "Written by Claude for a lecture-emphasis point with no batch 2029 samplex question yet",
+"bookTitle": "Katzung's Basic & Clinical Pharmacology",
+"bookEdition": "16e",
+"bookChapter": "Ch. 13 Drugs Used in Heart Failure",
+"emphasis": [
+"HF26"
+]
 }
 ],
 "Choosing or avoiding HF drugs in a given patient": [
@@ -19849,6 +21273,70 @@
 "bookTitle": "Katzung's Basic & Clinical Pharmacology",
 "bookEdition": "16e",
 "bookChapter": "Ch. 13 Drugs Used in Heart Failure"
+},
+{
+"id": "GEN-PHARMA-EMP-HF24",
+"subject": "PHARMA",
+"topic": "Drugs for Heart Failure",
+"lectureLabel": "Drugs for Heart Failure",
+"questionType": "MCQ",
+"stem": "A patient with HFrEF still has a resting sinus heart rate of 82/min on the maximum tolerated β-blocker. Which drug lowers heart rate **<u>without affecting BP</u>** or contractility?",
+"choices": {
+"A": "Ivabradine",
+"B": "Verapamil",
+"C": "Digoxin",
+"D": "Milrinone"
+},
+"correctAnswer": "A",
+"correctAnswerText": "Ivabradine",
+"rationale": "Ivabradine blocks the SA-node funny (If) current, slowing the heart with no effect on BP or inotropy.",
+"choiceRationales": {
+"A": "**<u>Ivabradine</u>** blocks If in the SA node only.",
+"B": "Verapamil depresses **<u>contractility</u>** and is avoided in HFrEF.",
+"C": "Digoxin slows AV conduction but is not chosen to lower **<u>sinus rate</u>**.",
+"D": "Milrinone raises contractility and can cause **<u>tachyarrhythmias</u>**."
+},
+"questionBankCategory": "GENERATED",
+"origin": "GENERATED",
+"generationSource": "Written by Claude for a lecture-emphasis point with no batch 2029 samplex question yet",
+"bookTitle": "Katzung's Basic & Clinical Pharmacology",
+"bookEdition": "16e",
+"bookChapter": "Ch. 13 Drugs Used in Heart Failure",
+"emphasis": [
+"HF24"
+]
+},
+{
+"id": "GEN-PHARMA-EMP-HF28",
+"subject": "PHARMA",
+"topic": "Drugs for Heart Failure",
+"lectureLabel": "Drugs for Heart Failure",
+"questionType": "MCQ",
+"stem": "**<u>Cardiac resynchronization therapy</u>** (biventricular pacing) is indicated in HFrEF with:",
+"choices": {
+"A": "A wide QRS from ventricular dyssynchrony",
+"B": "Sinus bradycardia from β-blockers",
+"C": "Atrial flutter with fast ventricular rate",
+"D": "Preserved ejection fraction"
+},
+"correctAnswer": "A",
+"correctAnswerText": "A wide QRS from ventricular dyssynchrony",
+"rationale": "CRT re-times left and right ventricular contraction when a wide QRS (often LBBB) shows dyssynchrony.",
+"choiceRationales": {
+"A": "A **<u>wide QRS</u>** marks the dyssynchrony that CRT corrects.",
+"B": "Drug-induced bradycardia needs dose change or a **<u>standard pacemaker</u>**.",
+"C": "Atrial flutter needs **<u>rate or rhythm control</u>**, not resynchronization.",
+"D": "CRT is for **<u>reduced EF</u>** with dyssynchrony."
+},
+"questionBankCategory": "GENERATED",
+"origin": "GENERATED",
+"generationSource": "Written by Claude for a lecture-emphasis point with no batch 2029 samplex question yet",
+"bookTitle": "Katzung's Basic & Clinical Pharmacology",
+"bookEdition": "16e",
+"bookChapter": "Ch. 13 Drugs Used in Heart Failure",
+"emphasis": [
+"HF28"
+]
 }
 ]
 },
@@ -19971,6 +21459,102 @@
 "bookTitle": "Katzung's Basic & Clinical Pharmacology",
 "bookEdition": "16e",
 "bookChapter": "Ch. 14 Agents Used in Cardiac Arrhythmias"
+},
+{
+"id": "GEN-PHARMA-EMP-AA01",
+"subject": "PHARMA",
+"topic": "Anti-Arrythmic Drugs",
+"lectureLabel": "Anti-Arrythmic Drugs",
+"questionType": "MCQ",
+"stem": "Which pairing of channel blockade and main effect is correct?",
+"choices": {
+"A": "Na⁺ blockade slows conduction; K⁺ blockade prolongs the refractory period",
+"B": "Na⁺ blockade prolongs the refractory period; K⁺ blockade speeds conduction",
+"C": "Ca²⁺ blockade speeds AV conduction; K⁺ blockade shortens the QT",
+"D": "β blockade shortens the AV-node refractory period"
+},
+"correctAnswer": "A",
+"correctAnswerText": "Na⁺ blockade slows conduction; K⁺ blockade prolongs the refractory period",
+"rationale": "Slowing phase 0 (Na⁺) slows conduction; delaying repolarization (K⁺) lengthens the action potential, refractory period and QT.",
+"choiceRationales": {
+"A": "**<u>Na⁺ blockade</u>** slows conduction and **<u>K⁺ blockade</u>** lengthens refractoriness (long QT).",
+"B": "The effects are swapped, and K⁺ blockade does not **<u>speed conduction</u>**.",
+"C": "Ca²⁺ blockade **<u>slows</u>** AV conduction, and K⁺ blockade **<u>prolongs</u>** the QT.",
+"D": "β blockade **<u>lengthens</u>** AV-node refractoriness."
+},
+"questionBankCategory": "GENERATED",
+"origin": "GENERATED",
+"generationSource": "Written by Claude for a lecture-emphasis point with no batch 2029 samplex question yet",
+"bookTitle": "Katzung's Basic & Clinical Pharmacology",
+"bookEdition": "16e",
+"bookChapter": "Ch. 14 Agents Used in Cardiac Arrhythmias",
+"emphasis": [
+"AA01"
+]
+},
+{
+"id": "GEN-PHARMA-EMP-AA04",
+"subject": "PHARMA",
+"topic": "Anti-Arrythmic Drugs",
+"lectureLabel": "Anti-Arrythmic Drugs",
+"questionType": "MCQ",
+"stem": "Which is NOT a requirement for **<u>reentry</u>**?",
+"choices": {
+"A": "Enhanced phase 4 automaticity of a pacemaker cell",
+"B": "Two parallel conduction pathways",
+"C": "Unidirectional block with a prolonged refractory pathway",
+"D": "Slowed conduction and an initiating premature beat"
+},
+"correctAnswer": "A",
+"correctAnswerText": "Enhanced phase 4 automaticity of a pacemaker cell",
+"rationale": "Reentry, the most clinically important tachyarrhythmia mechanism, needs two pathways, unidirectional block, slowed conduction and a trigger. It is ended by blocking the circuit (lengthening refractoriness or slowing conduction further).",
+"choiceRationales": {
+"A": "**<u>Enhanced automaticity</u>** is a separate mechanism (disturbed impulse formation), not a reentry requirement.",
+"B": "Two pathways, unidirectional block and slowed conduction with a premature beat are the classic **<u>criteria for reentry</u>**.",
+"C": "Two pathways, unidirectional block and slowed conduction with a premature beat are the classic **<u>criteria for reentry</u>**.",
+"D": "Two pathways, unidirectional block and slowed conduction with a premature beat are the classic **<u>criteria for reentry</u>**."
+},
+"questionBankCategory": "GENERATED",
+"origin": "GENERATED",
+"generationSource": "Written by Claude for a lecture-emphasis point with no batch 2029 samplex question yet",
+"bookTitle": "Katzung's Basic & Clinical Pharmacology",
+"bookEdition": "16e",
+"bookChapter": "Ch. 14 Agents Used in Cardiac Arrhythmias",
+"emphasis": [
+"AA04"
+]
+},
+{
+"id": "GEN-PHARMA-EMP-AA09",
+"subject": "PHARMA",
+"topic": "Anti-Arrythmic Drugs",
+"lectureLabel": "Anti-Arrythmic Drugs",
+"questionType": "MCQ",
+"stem": "Class III drugs such as sotalol show **<u>reverse use dependence</u>**. This means:",
+"choices": {
+"A": "They prolong the action potential most at slow heart rates",
+"B": "They work best at fast heart rates",
+"C": "They block Na⁺ channels mainly in depolarized tissue",
+"D": "Their effect is independent of heart rate"
+},
+"correctAnswer": "A",
+"correctAnswerText": "They prolong the action potential most at slow heart rates",
+"rationale": "Reverse use dependence explains why torsades risk is greatest during bradycardia.",
+"choiceRationales": {
+"A": "**<u>AP prolongation is greatest at slow rates</u>**, raising torsades risk in bradycardia.",
+"B": "Stronger action at fast rates is **<u>use dependence</u>**, typical of class IC.",
+"C": "Preferential block of depolarized tissue describes **<u>lidocaine</u>** (class IB).",
+"D": "Their effect does change with **<u>heart rate</u>**."
+},
+"questionBankCategory": "GENERATED",
+"origin": "GENERATED",
+"generationSource": "Written by Claude for a lecture-emphasis point with no batch 2029 samplex question yet",
+"bookTitle": "Katzung's Basic & Clinical Pharmacology",
+"bookEdition": "16e",
+"bookChapter": "Ch. 14 Agents Used in Cardiac Arrhythmias",
+"emphasis": [
+"AA09"
+]
 }
 ],
 "Where each drug acts: SA node, AV node, atria, ventricles": [
@@ -20002,6 +21586,38 @@
 "bookTitle": "Katzung's Basic & Clinical Pharmacology",
 "bookEdition": "16e",
 "bookChapter": "Ch. 14 Agents Used in Cardiac Arrhythmias"
+},
+{
+"id": "GEN-PHARMA-EMP-AA10",
+"subject": "PHARMA",
+"topic": "Anti-Arrythmic Drugs",
+"lectureLabel": "Anti-Arrythmic Drugs",
+"questionType": "MCQ",
+"stem": "Which antiarrhythmic classes act mainly on the **<u>AV node</u>**?",
+"choices": {
+"A": "Classes II and IV",
+"B": "Classes IA and IC",
+"C": "Class IB only",
+"D": "Class III only"
+},
+"correctAnswer": "A",
+"correctAnswerText": "Classes II and IV",
+"rationale": "β-blockers (II) and calcium channel blockers (IV) slow AV conduction. IA, IC and III act on the atria (converting AF/flutter to sinus rhythm), and all classes except IV act on the ventricles.",
+"choiceRationales": {
+"A": "**<u>Classes II and IV</u>** depress the calcium-dependent AV node.",
+"B": "IA and IC act on **<u>atrial and ventricular</u>** muscle, not mainly the AV node.",
+"C": "IB acts **<u>only on the ventricles</u>**.",
+"D": "Class III lengthens refractoriness in **<u>atria and ventricles</u>**."
+},
+"questionBankCategory": "GENERATED",
+"origin": "GENERATED",
+"generationSource": "Written by Claude for a lecture-emphasis point with no batch 2029 samplex question yet",
+"bookTitle": "Katzung's Basic & Clinical Pharmacology",
+"bookEdition": "16e",
+"bookChapter": "Ch. 14 Agents Used in Cardiac Arrhythmias",
+"emphasis": [
+"AA10"
+]
 }
 ],
 "Lidocaine for ventricular arrhythmias": [
@@ -20064,6 +21680,38 @@
 "bookTitle": "Katzung's Basic & Clinical Pharmacology",
 "bookEdition": "16e",
 "bookChapter": "Ch. 14 Agents Used in Cardiac Arrhythmias"
+},
+{
+"id": "GEN-PHARMA-EMP-AA12",
+"subject": "PHARMA",
+"topic": "Anti-Arrythmic Drugs",
+"lectureLabel": "Anti-Arrythmic Drugs",
+"questionType": "MCQ",
+"stem": "Compared with amiodarone, **<u>dronedarone</u>**:",
+"choices": {
+"A": "Does not cause thyroid problems but can cause liver toxicity",
+"B": "Has a longer elimination half-life",
+"C": "Causes more corneal deposits",
+"D": "Causes blue-gray skin discoloration more often"
+},
+"correctAnswer": "A",
+"correctAnswerText": "Does not cause thyroid problems but can cause liver toxicity",
+"rationale": "Dronedarone lacks iodine, so thyroid effects are absent; it carries hepatotoxicity and a shorter half-life.",
+"choiceRationales": {
+"A": "No iodine means **<u>no thyroid toxicity</u>**, but **<u>liver injury</u>** is a warning.",
+"B": "Amiodarone has the much **<u>longer half-life</u>** (weeks).",
+"C": "**<u>Corneal deposits</u>** are an amiodarone effect.",
+"D": "**<u>Blue-gray skin</u>** in sun-exposed areas is an amiodarone effect."
+},
+"questionBankCategory": "GENERATED",
+"origin": "GENERATED",
+"generationSource": "Written by Claude for a lecture-emphasis point with no batch 2029 samplex question yet",
+"bookTitle": "Katzung's Basic & Clinical Pharmacology",
+"bookEdition": "16e",
+"bookChapter": "Ch. 14 Agents Used in Cardiac Arrhythmias",
+"emphasis": [
+"AA12"
+]
 }
 ],
 "Torsades de pointes, QT prolongation and proarrhythmia": [
@@ -20095,6 +21743,98 @@
 "bookTitle": "Katzung's Basic & Clinical Pharmacology",
 "bookEdition": "16e",
 "bookChapter": "Ch. 14 Agents Used in Cardiac Arrhythmias"
+},
+{
+"id": "GEN-PHARMA-EMP-AA03",
+"subject": "PHARMA",
+"topic": "Anti-Arrythmic Drugs",
+"lectureLabel": "Anti-Arrythmic Drugs",
+"questionType": "MCQ",
+"stem": "**<u>Delayed afterdepolarizations</u>** (DADs) are typically caused by:",
+"choices": {
+"A": "Intracellular calcium overload, as in digitalis toxicity",
+"B": "QT prolongation from K⁺-channel blockers",
+"C": "Bradycardia with quinidine",
+"D": "Congenital long QT syndrome"
+},
+"correctAnswer": "A",
+"correctAnswerText": "Intracellular calcium overload, as in digitalis toxicity",
+"rationale": "DADs arise after full repolarization from Ca²⁺ overload (digitalis toxicity, catecholamines); EADs arise during a prolonged action potential (long QT, K⁺ blockers).",
+"choiceRationales": {
+"A": "**<u>Calcium overload</u>** drives DADs, the classic mechanism of digitalis arrhythmias.",
+"B": "QT prolongation from K⁺ blockers, bradycardia with quinidine and congenital long QT all cause **<u>early afterdepolarizations</u>** (EADs), which lead to torsades.",
+"C": "QT prolongation from K⁺ blockers, bradycardia with quinidine and congenital long QT all cause **<u>early afterdepolarizations</u>** (EADs), which lead to torsades.",
+"D": "QT prolongation from K⁺ blockers, bradycardia with quinidine and congenital long QT all cause **<u>early afterdepolarizations</u>** (EADs), which lead to torsades."
+},
+"questionBankCategory": "GENERATED",
+"origin": "GENERATED",
+"generationSource": "Written by Claude for a lecture-emphasis point with no batch 2029 samplex question yet",
+"bookTitle": "Katzung's Basic & Clinical Pharmacology",
+"bookEdition": "16e",
+"bookChapter": "Ch. 14 Agents Used in Cardiac Arrhythmias",
+"emphasis": [
+"AA03"
+]
+},
+{
+"id": "GEN-PHARMA-EMP-AA15",
+"subject": "PHARMA",
+"topic": "Anti-Arrythmic Drugs",
+"lectureLabel": "Anti-Arrythmic Drugs",
+"questionType": "MCQ",
+"stem": "A patient develops torsades de pointes; serum magnesium is **<u>normal</u>**. What is given?",
+"choices": {
+"A": "IV magnesium sulfate",
+"B": "IV procainamide",
+"C": "Oral sotalol",
+"D": "No magnesium, since the level is normal"
+},
+"correctAnswer": "A",
+"correctAnswerText": "IV magnesium sulfate",
+"rationale": "IV magnesium (about 1–2 g) stops torsades even when serum Mg is normal; QT-prolonging drugs are stopped and potassium corrected.",
+"choiceRationales": {
+"A": "**<u>Magnesium sulfate</u>** works regardless of the serum level.",
+"B": "Procainamide **<u>prolongs the QT</u>** and worsens torsades.",
+"C": "Sotalol is a K⁺ blocker that **<u>causes torsades</u>**.",
+"D": "A normal level does not rule out benefit; **<u>magnesium is still given</u>**."
+},
+"questionBankCategory": "GENERATED",
+"origin": "GENERATED",
+"generationSource": "Written by Claude for a lecture-emphasis point with no batch 2029 samplex question yet",
+"bookTitle": "Katzung's Basic & Clinical Pharmacology",
+"bookEdition": "16e",
+"bookChapter": "Ch. 14 Agents Used in Cardiac Arrhythmias",
+"emphasis": [
+"AA15"
+]
+},
+{
+"id": "GEN-PHARMA-EMP-AA16",
+"subject": "PHARMA",
+"topic": "Anti-Arrythmic Drugs",
+"lectureLabel": "Anti-Arrythmic Drugs",
+"questionType": "TRUE_FALSE",
+"stem": "TRUE OR FALSE: **<u>Hypokalemia</u>** increases the risk of drug-induced arrhythmias such as torsades de pointes.",
+"choices": {
+"A": "True",
+"B": "False"
+},
+"correctAnswer": "A",
+"correctAnswerText": "True",
+"rationale": "Low potassium reduces K⁺ currents and prolongs repolarization, so it is proarrhythmic, especially with QT-prolonging drugs.",
+"choiceRationales": {
+"A": "**<u>Hypokalemia</u>** is proarrhythmic and is corrected before antiarrhythmic therapy.",
+"B": "The statement is true, so \"False\" does not fit; the reason is under \"True\"."
+},
+"questionBankCategory": "GENERATED",
+"origin": "GENERATED",
+"generationSource": "Written by Claude for a lecture-emphasis point with no batch 2029 samplex question yet",
+"bookTitle": "Katzung's Basic & Clinical Pharmacology",
+"bookEdition": "16e",
+"bookChapter": "Ch. 14 Agents Used in Cardiac Arrhythmias",
+"emphasis": [
+"AA16"
+]
 }
 ],
 "Adenosine and terminating SVT": [
@@ -20155,6 +21895,38 @@
 "bookTitle": "Katzung's Basic & Clinical Pharmacology",
 "bookEdition": "16e",
 "bookChapter": "Ch. 14 Agents Used in Cardiac Arrhythmias"
+},
+{
+"id": "GEN-PHARMA-EMP-AA14",
+"subject": "PHARMA",
+"topic": "Anti-Arrythmic Drugs",
+"lectureLabel": "Anti-Arrythmic Drugs",
+"questionType": "MCQ",
+"stem": "What is the drug of choice to convert **<u>paroxysmal supraventricular tachycardia</u>** to sinus rhythm?",
+"choices": {
+"A": "Adenosine",
+"B": "Amiodarone",
+"C": "Lidocaine",
+"D": "Digoxin"
+},
+"correctAnswer": "A",
+"correctAnswerText": "Adenosine",
+"rationale": "Rapid IV adenosine transiently blocks the AV node, breaking AV-nodal reentry; its half-life is seconds.",
+"choiceRationales": {
+"A": "**<u>Adenosine</u>** is first-line for PSVT conversion.",
+"B": "Amiodarone is for ventricular arrhythmias and AF, not first-line **<u>PSVT</u>** conversion.",
+"C": "Lidocaine acts **<u>only on the ventricles</u>**.",
+"D": "Digoxin works too slowly and is not used for **<u>acute conversion</u>**."
+},
+"questionBankCategory": "GENERATED",
+"origin": "GENERATED",
+"generationSource": "Written by Claude for a lecture-emphasis point with no batch 2029 samplex question yet",
+"bookTitle": "Katzung's Basic & Clinical Pharmacology",
+"bookEdition": "16e",
+"bookChapter": "Ch. 14 Agents Used in Cardiac Arrhythmias",
+"emphasis": [
+"AA14"
+]
 }
 ],
 "Rate control in atrial fibrillation": [
@@ -20217,6 +21989,102 @@
 "bookTitle": "Katzung's Basic & Clinical Pharmacology",
 "bookEdition": "16e",
 "bookChapter": "Ch. 14 Agents Used in Cardiac Arrhythmias"
+},
+{
+"id": "GEN-PHARMA-EMP-AA07",
+"subject": "PHARMA",
+"topic": "Anti-Arrythmic Drugs",
+"lectureLabel": "Anti-Arrythmic Drugs",
+"questionType": "MCQ",
+"stem": "A 66-year-old with a prior MI and reduced EF develops atrial fibrillation. Which antiarrhythmic should be **<u>avoided</u>**?",
+"choices": {
+"A": "Flecainide",
+"B": "Amiodarone",
+"C": "Metoprolol",
+"D": "Digoxin"
+},
+"correctAnswer": "A",
+"correctAnswerText": "Flecainide",
+"rationale": "Class IC drugs bind slowly, strongly slow conduction and are use-dependent (worse at fast rates); after MI or with low EF they are proarrhythmic (CAST trial).",
+"choiceRationales": {
+"A": "**<u>Flecainide</u>** raised mortality after MI and is avoided with structural heart disease.",
+"B": "Amiodarone is the antiarrhythmic usable with **<u>structural heart disease</u>**.",
+"C": "Metoprolol is a **<u>rate-control</u>** drug and benefits post-MI patients.",
+"D": "Digoxin can control rate in AF with **<u>reduced EF</u>**."
+},
+"questionBankCategory": "GENERATED",
+"origin": "GENERATED",
+"generationSource": "Written by Claude for a lecture-emphasis point with no batch 2029 samplex question yet",
+"bookTitle": "Katzung's Basic & Clinical Pharmacology",
+"bookEdition": "16e",
+"bookChapter": "Ch. 14 Agents Used in Cardiac Arrhythmias",
+"emphasis": [
+"AA07"
+]
+},
+{
+"id": "GEN-PHARMA-EMP-AA08",
+"subject": "PHARMA",
+"topic": "Anti-Arrythmic Drugs",
+"lectureLabel": "Anti-Arrythmic Drugs",
+"questionType": "MCQ",
+"stem": "Three to five days after starting an antiarrhythmic, a patient has diarrhea, tinnitus, blurred vision and hearing disturbance. Which drug is responsible?",
+"choices": {
+"A": "Quinidine",
+"B": "Lidocaine",
+"C": "Adenosine",
+"D": "Sotalol"
+},
+"correctAnswer": "A",
+"correctAnswerText": "Quinidine",
+"rationale": "This is cinchonism, typical of quinidine (class IA, about equal Na⁺ and K⁺ block, with torsades risk).",
+"choiceRationales": {
+"A": "**<u>Quinidine</u>** causes cinchonism: GI upset, tinnitus, visual and hearing changes.",
+"B": "Lidocaine toxicity is mainly **<u>CNS</u>** (paresthesia, seizures).",
+"C": "Adenosine causes brief **<u>flushing and chest discomfort</u>** lasting seconds.",
+"D": "Sotalol's main risk is **<u>torsades</u>** and bradycardia."
+},
+"questionBankCategory": "GENERATED",
+"origin": "GENERATED",
+"generationSource": "Written by Claude for a lecture-emphasis point with no batch 2029 samplex question yet",
+"bookTitle": "Katzung's Basic & Clinical Pharmacology",
+"bookEdition": "16e",
+"bookChapter": "Ch. 14 Agents Used in Cardiac Arrhythmias",
+"emphasis": [
+"AA08"
+]
+},
+{
+"id": "GEN-PHARMA-EMP-AA13",
+"subject": "PHARMA",
+"topic": "Anti-Arrythmic Drugs",
+"lectureLabel": "Anti-Arrythmic Drugs",
+"questionType": "MCQ",
+"stem": "**<u>Dysgeusia</u>** (altered, metallic or bitter taste) is a characteristic adverse effect of which drug used to convert atrial fibrillation?",
+"choices": {
+"A": "Vernakalant",
+"B": "Ibutilide",
+"C": "Flecainide",
+"D": "Amiodarone"
+},
+"correctAnswer": "A",
+"correctAnswerText": "Vernakalant",
+"rationale": "Vernakalant is an atrial-selective drug for rapid AF conversion; taste disturbance and sneezing are typical.",
+"choiceRationales": {
+"A": "**<u>Vernakalant</u>** commonly causes dysgeusia.",
+"B": "Ibutilide's main risk is **<u>torsades</u>**.",
+"C": "Flecainide's main risk is **<u>proarrhythmia</u>** with structural disease.",
+"D": "Amiodarone causes **<u>thyroid, lung and skin</u>** toxicity."
+},
+"questionBankCategory": "GENERATED",
+"origin": "GENERATED",
+"generationSource": "Written by Claude for a lecture-emphasis point with no batch 2029 samplex question yet",
+"bookTitle": "Katzung's Basic & Clinical Pharmacology",
+"bookEdition": "16e",
+"bookChapter": "Ch. 14 Agents Used in Cardiac Arrhythmias",
+"emphasis": [
+"AA13"
+]
 }
 ],
 "WPW with atrial fibrillation: what not to give": [

@@ -216,6 +216,9 @@
     '#sxHub .sxSq.s-st{box-shadow:inset 0 -3px 0 #e0a92a}',
     '#sxHub .sxSq.s-cur{outline:2px solid var(--blue);outline-offset:1px;color:var(--blue)}',
     '#sxHub .sxPadBar{margin:12px 0 6px}#sxHub .sxPadT.s-on{border-color:var(--blue);color:var(--blue)}#sxHub .sxPad{border:1px solid var(--line);border-radius:8px;background:var(--p2);padding:8px;margin:0 0 12px}#sxHub .sxPadTools{display:flex;flex-wrap:wrap;gap:6px;margin:0 0 8px}#sxHub .sxPadTools .sxBtn.s-on{border-color:var(--blue);color:var(--blue)}#sxHub .sxPadCv{display:block;width:100%;background:var(--p);border:1px dashed var(--line);border-radius:6px;touch-action:none;cursor:crosshair}#sxHub .sxPadNote{display:block;width:100%;margin:8px 0 0;padding:8px;border:1px solid var(--line);border-radius:6px;background:var(--p);color:var(--ink);font:14px/1.45 Arial,Helvetica,sans-serif;resize:vertical}',
+    '#sxHub .sxSq{position:relative}#sxHub .sxSq.s-y29::before,#sxHub .sxSq.s-y28::before{content:"";position:absolute;left:-1px;right:-1px;top:-1px;height:4px;border-radius:3px 3px 0 0;background:#e8590c}#sxHub .sxSq.s-y28::before{background:#1098ad}#sxHub .sxSq.s-y29.s-y28::before{background:linear-gradient(90deg,#e8590c 50%,#1098ad 50%)}#sxHub .sxSq.s-emp::after{content:"\\1F4CC";position:absolute;top:-9px;right:-7px;font-size:11px;line-height:1;pointer-events:none}',
+    '#sxHub .sxHyC{display:inline-flex;gap:3px;flex:none;align-items:center}#sxHub .sxHyC b,#sxHub .sxOlKey b{display:inline-block;min-width:1.9em;text-align:center;font:700 10px/16px Arial,Helvetica,sans-serif;border-radius:8px;color:#fff;padding:0 4px}#sxHub .sxHyC b.s-29,#sxHub .sxOlKey b.s-29{background:#e8590c}#sxHub .sxHyC b.s-28,#sxHub .sxOlKey b.s-28{background:#1098ad}#sxHub .sxHyC b.s-emp,#sxHub .sxOlKey b.s-emp{background:none;min-width:0;padding:0;font-size:12px}#sxHub .sxOlC.s-hy29{border-left-color:#e8590c}#sxHub .sxOlC.s-hy28{border-left-color:#1098ad}#sxHub .sxOlC.s-cur{border-left-color:var(--blue)}#sxHub .sxClName .sxHyC{margin-left:8px;vertical-align:2px}#sxHub .sxClKey{display:flex;flex-wrap:wrap;gap:4px 12px;margin:-3px 0 9px;font:600 11px Arial,Helvetica,sans-serif;color:var(--mute)}#sxHub .sxClKey i{display:inline-block;width:14px;height:4px;border-radius:2px;margin-right:5px;vertical-align:middle}',
+    '#sxHub .sxTag.s-y29{background:#e8590c;border-color:#e8590c;color:#fff}#sxHub .sxTag.s-y28{background:#1098ad;border-color:#1098ad;color:#fff}#sxHub .sxTag.s-emp{color:#b02a5b;border-color:#f0b3c8;background:#fdeef3}body.darkMode #sxHub .sxTag.s-emp{color:#ffb3cf;background:#3a1f2a;border-color:#7a3a55}#sxHub .sxEmpN{margin:12px 0 4px;padding:10px 12px;border:1px solid #f0b3c8;border-left:4px solid #d6336c;border-radius:6px;background:#fdf3f7;font-size:13.5px;color:var(--ink)}body.darkMode #sxHub .sxEmpN{background:#2d1a22;border-color:#7a3a55;border-left-color:#e0608f}#sxHub .sxEmpN ul{margin:6px 0 0;padding-left:18px}#sxHub .sxEmpN small{color:var(--mute);font-weight:700}',
     '#sxHub .sxSq.s-gen{border-color:#9b6bd6;background:rgba(155,107,214,.18);color:#7c4dbd;border-style:dashed}body.darkMode #sxHub .sxSq.s-gen{color:#c9a6ff}#sxHub .sxSq.s-gen.s-ok{background:#2f855a;border-color:#b48cf0;color:#fff;border-style:solid}#sxHub .sxSq.s-gen.s-bad{background:#c2414b;border-color:#b48cf0;color:#fff;border-style:solid}#sxHub .sxGenTxt{color:#9b6bd6;font-weight:700}body.darkMode #sxHub .sxGenTxt{color:#c9a6ff}#sxHub .sxGenRow{display:flex;flex-wrap:wrap;align-items:center;gap:6px 10px;margin:0 0 9px;font-size:12px;color:var(--mute)}#sxHub .sxGenBtn.s-on{border-color:#9b6bd6;color:#9b6bd6}body.darkMode #sxHub .sxGenBtn.s-on{color:#c9a6ff}',
     '#sxHub .sxLegend{margin:12px 0 4px;background:var(--p);border:1px solid var(--line);border-radius:6px;padding:11px 13px;font-size:12.5px;color:var(--mute);display:grid;gap:5px}',
     '#sxHub .sxLegend kbd{font:700 11.5px Arial,sans-serif;border:1px solid var(--line);border-bottom-width:2px;border-radius:3px;padding:1px 6px;color:var(--ink);background:var(--p2)}',
@@ -845,13 +848,67 @@
     var v = sxVerifiedRepeat(q, subj);
     if (v) return '<span class="sxTag s-rep" title="Verified from separately dated original exams; years are exam years, not batch years">🔁 Repeat \u00d7' + v.length + ' · Exams ' + esc(v.join(' · ')) + '</span>';
     if (q && q.rs && q.rs.yrs && q.rs.yrs.length > 1) return '<span class="sxTag s-rep" title="Same question asked in ' + q.rs.n + ' batches (matched from question text and batch records)">🔁 Repeat \u00d7' + q.rs.n + ' · Batch ' + esc(q.rs.yrs.join(' · ')) + '</span>';
-    return '<span class="sxTag s-yr">' + esc(q ? q.yr : '') + '</span>';
+    var by = sxBatchYrs(q);
+    return '<span class="sxTag s-yr' + (by[2029] ? ' s-y29' : by[2028] ? ' s-y28' : '') + '">' + esc(q ? q.yr : '') + '</span>';
   }
   function sxRepeatGridLabel(q, subj) {
     var years = sxVerifiedRepeat(q, subj);
     return years ? ' · verified repeat, exam years ' + years.join(', ') : q && q.rs ? ' · possible repeat, batches ' + q.rs.yrs.join(', ') : '';
   }
 
+  /* Batch years a question was asked in, counting every copy of it (the
+     same question asked in other batches), single years only. */
+  function sxBatchYrs(q) {
+    var o = {};
+    if (!q || q.gen) return o;
+    (q.dm && q.dm.length ? q.dm : [q]).forEach(function (m) {
+      var r = m.raw || {}, y = rxYears(r.batchYear) || rxYears(r.samplexBatch) || rxYears(r.sourceYearBatch);
+      if (y && y[0] === y[1]) o[y[0]] = 1;
+    });
+    return o;
+  }
+  /* Lecture emphasis: points a lecturer stressed ("Do not forget" lists and
+     emphasized points in the YL2 docs), mapped to the questions that test
+     them. Published as samplex-emphasis/<SUBJECT>.json; loaded once. */
+  var EMP_FILE_VER = '1', EMPF = {};
+  function empLoad(subj) {
+    var f = EMPF[subj];
+    if (f) return f.map;
+    f = EMPF[subj] = { map: null };
+    var fin = function (d) {
+      var m = {};
+      if (d && d.lessons) Object.keys(d.lessons).forEach(function (les) {
+        var L = d.lessons[les] || {};
+        (L.points || []).forEach(function (p) {
+          var pt = { id: p.id, text: p.text, label: L.label || les, lesson: les };
+          (p.qids || []).concat(p.gen || []).forEach(function (id) { var a = m[id] || (m[id] = []); if (a.indexOf(pt) < 0) a.push(pt); });
+        });
+      });
+      f.map = m;
+      if (mounted && mounted.subj === subj && SUBJ === subj) all();
+    };
+    try {
+      fetch('samplex-emphasis/' + encodeURIComponent(subj) + '.json?v=' + EMP_FILE_VER, { cache: 'no-cache' })
+        .then(function (r) { return r.ok ? r.json() : null; }).then(fin, function () { fin(null); });
+    } catch (e) { fin(null); }
+    return null;
+  }
+  function sxEmp(q, subj) {
+    if (!q) return null;
+    var m = empLoad(subj || SUBJ); if (!m) return null;
+    var p = m[q.id] || null;
+    if (!p && q.dm) q.dm.some(function (o) { return (p = m[o.id] || null); });
+    return p;
+  }
+  function sxEmpTag(q, subj) {
+    var p = sxEmp(q, subj); if (!p) return '';
+    return '<span class="sxTag s-emp" title="Stressed by the lecturer (' + esc(p[0].label) + '); the point shows after you answer">📌 Lecture emphasis</span>';
+  }
+  function sxEmpNote(q, subj) {
+    var p = sxEmp(q, subj); if (!p) return '';
+    return '<div class="sxEmpN" role="note"><strong>📌 Lecture emphasis</strong> <small>· ' + esc(p[0].label) + '</small><ul>' +
+      p.map(function (x) { return '<li>' + esc(x.text) + '</li>'; }).join('') + '</ul></div>';
+  }
   function rxLabelN(n) { return n >= 4 ? '4+ batches' : n + ' batches'; }
   var RX = { key: '', ready: false, sets: [], job: 0 }, RXC = {};
   function rxReady() { return RX.ready && RX.subj === SUBJ; }
@@ -1047,7 +1104,7 @@
      questions, live in samplex-generated/<SUBJECT>.json, apart from the
      question banks. They appear only in SBR mode, only when the student turns
      them on, and after that concept's samplex questions. */
-  var GEN_FILE_VER = '1', GENF = {};
+  var GEN_FILE_VER = '2', GENF = {};
   function genLoad(subj, done) {
     var f = GENF[subj];
     if (f && f.data !== undefined) return done(f.data);
@@ -1142,12 +1199,20 @@
     var st = sbState(done, n, bad || 0), pct = n ? Math.max(done ? 4 : 0, Math.round(100 * done / n)) : 0;
     return '<i class="sxOlBar s-' + st + '" title="' + SB_STATE[st] + (bad ? ' · ' + bad + ' wrong' : '') + '"><b style="width:' + pct + '%"></b></i>';
   }
+  /* High-yield marks for a concept: how many of its questions were asked
+     in batch 2029 and 2028, and how many test a point the lecturer stressed. */
+  function sbHyChips(e) {
+    var h = (e.y29 ? '<b class="s-29" title="' + e.y29 + ' batch 2029 samplex question' + (e.y29 === 1 ? '' : 's') + '">29</b>' : '') +
+      (e.y28 ? '<b class="s-28" title="' + e.y28 + ' batch 2028 samplex question' + (e.y28 === 1 ? '' : 's') + '">28</b>' : '') +
+      (e.emp ? '<b class="s-emp" title="' + e.emp + ' question' + (e.emp === 1 ? '' : 's') + ' on lecture-emphasis points">📌</b>' : '');
+    return h ? '<span class="sxHyC">' + h + '</span>' : '';
+  }
   function sbOutlineHtml(lessons, L, c) {
     var h = '<div class="sxOl' + (sbOutline ? '' : ' s-shut') + '"><button type="button" class="sxOlTog" data-sbol="1" aria-expanded="' + sbOutline + '"><span><span class="sxOlCaret">' + (sbOutline ? '▾' : '▸') + ' </span>Lessons and concepts</span><span class="sxOlP">' + lessons.length + ' lessons</span></button>';
-    h += '<div class="sxOlKey" aria-hidden="true"><span><i class="s-prog"></i>In progress</span><span><i class="s-fix"></i>Mistakes to fix</span><span><i class="s-ok"></i>Mastered</span></div>';
+    h += '<div class="sxOlKey" aria-hidden="true"><span><i class="s-prog"></i>In progress</span><span><i class="s-fix"></i>Mistakes to fix</span><span><i class="s-ok"></i>Mastered</span><span><b class="s-29">29</b>Batch 2029 samplex</span><span><b class="s-28">28</b>Batch 2028 samplex</span><span><b class="s-emp">📌</b>Lecture emphasis</span></div>';
     h += '<ol class="sxOlL">' + lessons.map(function (x, k) {
       var open = sbOpen[k] != null ? sbOpen[k] : x === L;
-      var row = '<li class="sxOlLi' + (x === L ? ' s-cur' : '') + '"><button type="button" class="sxOlLes" data-sbles="' + k + '" aria-expanded="' + open + '"><span class="sxOlCar">' + (open ? '▾' : '▸') + '</span><span class="sxOlN">' + (k + 1) + '.</span><span class="sxOlT">' + esc(x.short) + '</span><span class="sxOlP">' + x.done + '/' + x.total + '</span>' + sbMBar(x.done, x.total, x.bad) + '</button>';
+      var row = '<li class="sxOlLi' + (x === L ? ' s-cur' : '') + '"><button type="button" class="sxOlLes" data-sbles="' + k + '" aria-expanded="' + open + '"><span class="sxOlCar">' + (open ? '▾' : '▸') + '</span><span class="sxOlN">' + (k + 1) + '.</span><span class="sxOlT">' + esc(x.short) + '</span>' + sbHyChips({ y29: x.y29, y28: x.y28, emp: x.emp }) + '<span class="sxOlP">' + x.done + '/' + x.total + '</span>' + sbMBar(x.done, x.total, x.bad) + '</button>';
       if (open) {
         var dom = function (e) { var best = '', n = -1; Object.keys(e.tps).forEach(function (t) { if (e.tps[t] > n) { n = e.tps[t]; best = t; } }); return best; };
         /* No source-topic sub-headers: a lesson's concepts read as one list
@@ -1157,7 +1222,7 @@
           var head = '';
           if (multi && groups[j] !== last) { last = groups[j]; head = '<li class="sxOlGrp" aria-hidden="true">' + esc(groups[j] || 'Other') + '</li>'; }
           var cur = e.c === c, all = e.done >= e.n;
-          return head + '<li><button type="button" class="sxOlC' + (cur ? ' s-cur' : '') + (all && !e.bad ? ' s-done' : all ? ' s-fixme' : e.done ? ' s-part' : '') + '" data-clgo="' + e.at + '"' + (cur ? ' aria-current="true"' : '') + '><span class="sxOlN">' + (j + 1) + '.</span><span class="sxOlT">' + esc(e.c.label) + '</span><span class="sxOlP">' + (all && !e.bad ? '✔ ' : '') + e.done + '/' + e.n + (S.cr && S.cr[e.c.id] && S.cr[e.c.id].length ? ' <small title="Rounds finished">· ' + S.cr[e.c.id].length + (S.cr[e.c.id].length === 1 ? ' round' : ' rounds') + '</small>' : '') + '</span>' + sbMBar(e.done, e.n, e.bad) + '</button></li>';
+          return head + '<li><button type="button" class="sxOlC' + (cur ? ' s-cur' : '') + (e.y29 ? ' s-hy29' : e.y28 ? ' s-hy28' : '') + (all && !e.bad ? ' s-done' : all ? ' s-fixme' : e.done ? ' s-part' : '') + '" data-clgo="' + e.at + '"' + (cur ? ' aria-current="true"' : '') + '><span class="sxOlN">' + (j + 1) + '.</span><span class="sxOlT">' + esc(e.c.label) + '</span>' + sbHyChips(e) + '<span class="sxOlP">' + (all && !e.bad ? '✔ ' : '') + e.done + '/' + e.n + (S.cr && S.cr[e.c.id] && S.cr[e.c.id].length ? ' <small title="Rounds finished">· ' + S.cr[e.c.id].length + (S.cr[e.c.id].length === 1 ? ' round' : ' rounds') + '</small>' : '') + '</span>' + sbMBar(e.done, e.n, e.bad) + '</button></li>';
         }).join('') + '</ol>';
       }
       return row + '</li>';
@@ -1234,8 +1299,9 @@
       if (!L) { L = byL[k.lesson] = { name: k.lesson, short: k.short || k.lesson, at: j, list: [], done: 0, total: 0 }; lessons.push(L); }
       var rx = visibleRecorded(x), E;
       L.total++; if (rx) { L.done++; if (!rx.ok) L.bad = (L.bad || 0) + 1; }
-      if (!seen[k.id]) { seen[k.id] = { c: k, at: j, n: 0, done: 0, bad: 0, tps: {} }; L.list.push(seen[k.id]); }
+      if (!seen[k.id]) { seen[k.id] = { c: k, at: j, n: 0, done: 0, bad: 0, tps: {}, y29: 0, y28: 0, emp: 0 }; L.list.push(seen[k.id]); }
       E = seen[k.id]; E.n++; if (rx) { E.done++; if (!rx.ok) E.bad++; }
+      var by = sxBatchYrs(x); if (by[2029]) { E.y29++; L.y29 = (L.y29 || 0) + 1; } if (by[2028]) { E.y28++; L.y28 = (L.y28 || 0) + 1; } if (sxEmp(x)) { E.emp++; L.emp = (L.emp || 0) + 1; }
       if (!x.gen && x.tp) seen[k.id].tps[x.tp] = (seen[k.id].tps[x.tp] || 0) + 1;
     });
     var all = []; lessons.forEach(function (L) { L.list.forEach(function (e) { all.push(e); }); });
@@ -1245,20 +1311,22 @@
     var dots = '';
     for (var j = from; j <= to; j++) {
       var r = visibleRecorded(view[j]);
-      dots += '<button class="sxSq' + (view[j].gen ? ' s-gen' : '') + (r ? (r.ok ? ' s-ok' : ' s-bad') : '') + (j === idx ? ' s-cur' : '') + '" data-i="' + j + '" aria-label="Question ' + (j - from + 1) + ' of this concept' + (view[j].gen ? ', generated' : '') + '">' + (j - from + 1) + '</button>';
+      var qy = sxBatchYrs(view[j]), qe = sxEmp(view[j]);
+      dots += '<button class="sxSq' + (view[j].gen ? ' s-gen' : '') + (qy[2029] ? ' s-y29' : '') + (qy[2028] ? ' s-y28' : '') + (qe ? ' s-emp' : '') + (r ? (r.ok ? ' s-ok' : ' s-bad') : '') + (j === idx ? ' s-cur' : '') + '" data-i="' + j + '" aria-label="Question ' + (j - from + 1) + ' of this concept' + (view[j].gen ? ', generated' : '') + (qy[2029] ? ', batch 2029 samplex' : '') + (qy[2028] ? ', batch 2028 samplex' : '') + (qe ? ', lecture emphasis' : '') + '" title="' + (qy[2029] ? 'Batch 2029 samplex · ' : '') + (qy[2028] ? 'Batch 2028 samplex · ' : '') + (qe ? 'Lecture emphasis · ' : '') + 'Question ' + (j - from + 1) + '">' + (j - from + 1) + '</button>';
     }
     var nGen = 0; for (var g2 = from; g2 <= to; g2++) if (view[g2].gen) nGen++;
-    var crBox = crHtml(c, from, to);
+    var crBox = crHtml(c, from, to), curE = null;
+    byL[c.lesson].list.forEach(function (e) { if (e.c === c) curE = e; });
     var genAll = (SB.gen || []).length, genHere = 0;
     (SB.gen || []).forEach(function (x) { if (x.cl === c) genHere++; });
     var pct = L.total ? Math.round(100 * L.done / L.total) : 0;
     sbSide = sbOutlineHtml(lessons, L, c);
     return '<div class="sxCl" role="group" aria-label="Concept">' +
       '<div class="sxClTop"><span class="sxClLes">🧠 ' + esc(L.short) + '</span><span class="sxClMeta">Lesson ' + (li + 1) + ' of ' + lessons.length + ' · concept ' + (ci + 1) + ' of ' + L.list.length + '</span></div>' +
-      '<div class="sxClName">' + esc(c.label) + '</div>' +
+      '<div class="sxClName">' + esc(c.label) + (curE ? sbHyChips(curE) : '') + '</div>' +
       '<div class="sxClProg" title="' + L.done + ' of ' + L.total + ' answered in ' + esc(L.short) + '"><i style="width:' + pct + '%"></i></div>' +
       '<div class="sxClSub">Question ' + (idx - from + 1) + ' of ' + (to - from + 1) + ' in this concept' + (nGen ? ' (' + (to - from + 1 - nGen) + ' samplex, <span class="sxGenTxt">' + nGen + ' generated</span>)' : '') + ' · ' + L.done + ' of ' + L.total + ' answered in this lesson</div>' +
-      '<div class="sxClDots">' + dots + '</div>' + crBox +
+      '<div class="sxClDots">' + dots + '</div>' + (curE && (curE.y29 || curE.y28 || curE.emp) ? '<div class="sxClKey" aria-hidden="true">' + (curE.y29 ? '<span><i style="background:#e8590c"></i>Batch 2029 samplex</span>' : '') + (curE.y28 ? '<span><i style="background:#1098ad"></i>Batch 2028 samplex</span>' : '') + (curE.emp ? '<span>📌 Lecture emphasis</span>' : '') + '</div>' : '') + crBox +
       (genAll ? '<div class="sxGenRow"><button type="button" class="sxBtn sxGenBtn' + (S.gen ? ' s-on' : '') + '" data-gen="1" aria-pressed="' + (S.gen ? 'true' : 'false') + '">' + (S.gen ? '✓ Generated questions included' : '➕ Include generated questions') + '</button><span>' + (genHere ? genHere + ' for this concept · ' : 'None for this concept yet · ') + genAll + ' in all, added after the samplex ones</span></div>' : '') +
       '<div class="sxClNav">' +
       '<div class="sxClBtns"><button type="button" class="sxBtn" data-clgo="' + (at > 0 ? all[at - 1].at : '') + '"' + (at > 0 ? '' : ' disabled') + '>◀ Previous concept</button>' +
@@ -3506,7 +3574,7 @@
   function sxgRender(el, g) {
     var done = g.rows.filter(function (v) { return !!S.ans[v.id]; }).length, right = g.rows.filter(function (v) { return S.ans[v.id] && S.ans[v.id].ok; }).length;
     var q0 = g.rows[0], r0 = q0.raw;
-    var html = (S.tab === 'sbr' ? sbBar(q0) : '') + '<div class="sxTags">' + (g.solo ? sxYearTags(q0, SUBJ) : '<span class="sxTag s-yr">' + esc(q0.yr) + '</span>') +
+    var html = (S.tab === 'sbr' ? sbBar(q0) : '') + '<div class="sxTags">' + (g.solo ? sxYearTags(q0, SUBJ) + sxEmpTag(q0, SUBJ) : '<span class="sxTag s-yr">' + esc(q0.yr) + '</span>') +
       '<span class="sxTag">' + esc(q0.tp) + '</span>' +
       (q0.ex && q0.as && q0.as !== q0.tp ? '<span class="sxTag" title="' + esc(q0.exRaw || q0.ex) + '">' + esc(q0.as || q0.ex) + '</span>' : '') +
       (!q0.gen && q0.sf && q0.sf !== 'Source not recorded' ? '<span class="sxTag s-sf" title="Source file: ' + esc(String(r0.sourceTitle || q0.sf)) + '">\uD83D\uDCC4 ' + esc(q0.sf.length > 38 ? q0.sf.slice(0, 36) + '…' : q0.sf) + '</span>' : '') +
@@ -4145,7 +4213,7 @@ function comparisonBoxes(parts, neutralFace) {
     else sxShown = { id: q.id, toOrig: null };
     var L = function(l) { return show && show[l] ? show[l] : l; }, RM = function(t) { return show ? sxRemapLetters(t, show) : t; };
     var out = q.open ? '' : eliminated(q);
-    var html = (S.tab === 'sbr' ? sbBar(q) : '') + '<div class="sxTags">' + sxYearTags(q, SUBJ) + (TYN > 1 ? '<span class="sxTag s-ty">' + esc(q.ty) + '</span>' : '') + '<span class="sxTag">' + esc(q.tp) + '</span>' +
+    var html = (S.tab === 'sbr' ? sbBar(q) : '') + '<div class="sxTags">' + sxYearTags(q, SUBJ) + sxEmpTag(q, SUBJ) + (TYN > 1 ? '<span class="sxTag s-ty">' + esc(q.ty) + '</span>' : '') + '<span class="sxTag">' + esc(q.tp) + '</span>' +
       (r.subtopic && r.subtopic !== q.tp ? '<span class="sxTag">' + esc(r.subtopic) + '</span>' : '') +
       (q.ex && q.as && q.as !== q.tp ? '<span class="sxTag" title="' + esc(q.exRaw || q.ex) + '">' + esc(q.as) + '</span>' : '') +
       (!q.gen && q.sf && q.sf !== 'Source not recorded' && q.sf.toLowerCase() !== String(q.ex || '').toLowerCase() ? '<span class="sxTag s-sf" title="Source file: ' + esc(String(q.raw.sourceTitle || q.sf)) + '">\uD83D\uDCC4 ' + esc(q.sf.length > 38 ? q.sf.slice(0, 36) + '…' : q.sf) + '</span>' : '') +
@@ -4261,6 +4329,7 @@ function comparisonBoxes(parts, neutralFace) {
         html += '<section class="sxXp rBlocks" aria-label="' + ratioLabel + '">' + (worked || tf || tfl ? '<div class="s-h"><strong>' + ratioLabel + '</strong></div>' : '') + sxOptInEquationLines(ratioDisplay, q, x, function(value){return sxWorkedRationale(value, worked);}) + (showRImgs ? '<div class="sxFig">' + rImgs.map(function (f) { return img(f, 'Rationale figure'); }).join('') + '</div>' : '') + tfFig + diag + '</section>';
       }
     }
+    if (x) html += sxEmpNote(q, SUBJ);
     html += padHtml(view[idx]);
     html += '<div class="sxNav"><button class="sxNb" id="sxPrev" ' + (idx ? '' : 'disabled') + '>← Prev</button><span class="sxCtr">' + (idx + 1) + ' of ' + view.length + '</span><button class="sxNb" id="sxNext" >' + (idx < view.length - 1 ? 'Next →' : 'Finish ✓') + '</button></div>';
     if(mg&&mg.solo) html='<p class="sxNote"><button type="button" class="sxBtn" data-sxm-grouped="1">Return to grouped matching</button></p>'+html;
