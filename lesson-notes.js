@@ -7,7 +7,7 @@
   'use strict';
   if (window.__bmsomLessonNotes) return;
   window.__bmsomLessonNotes = true;
-  var VER = '40';
+  var VER = '41';
   var BASE = '/lesson-notes/';
   var IDX = {}, LES = {}, SRCH = {};
   /* Katzung 16e chapters for each lesson (Drive file ids) */
@@ -1148,6 +1148,12 @@
     }
     var anchor = y2h || g2.parentNode.querySelector('.lnHomeTH') || box;
     if (bar.nextElementSibling !== anchor) anchor.parentNode.insertBefore(bar, anchor);
+    /* sit close under the banner, whatever empty space the page leaves there */
+    var hero = document.querySelector('#home .homeHeader');
+    if (hero && hero.offsetParent && bar.offsetParent) {
+      var cur = parseFloat(bar.style.marginTop) || 6, gap = bar.getBoundingClientRect().top - hero.getBoundingClientRect().bottom;
+      if (Math.abs(gap - 8) > 2) bar.style.setProperty('margin-top', Math.min(6, cur - (gap - 8)) + 'px', 'important');
+    }
     var keyNow = avail.map(function (t) { return t.k; }).join(',') + '|' + k;
     if (bar.dataset.key !== keyNow) {
       bar.dataset.key = keyNow;
