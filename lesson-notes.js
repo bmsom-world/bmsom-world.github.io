@@ -7,7 +7,7 @@
   'use strict';
   if (window.__bmsomLessonNotes) return;
   window.__bmsomLessonNotes = true;
-  var VER = '29';
+  var VER = '30';
   var BASE = '/lesson-notes/';
   var IDX = {}, LES = {}, SRCH = {};
   /* Katzung 16e chapters for each lesson (Drive file ids) */
@@ -265,7 +265,7 @@
   function rich(s) {
     var h = esc(s);
     h = h.replace(/\*\*([\s\S]+?)\*\*/g, '<strong>$1</strong>');
-    h = h.replace(/(^|[\s(\u201c"'\-\u2013\u2014\/>])_([^_]+?)_(?=$|[\s).,;:!?\u201d"'\-\u2013\u2014\/<])/g, '$1<em>$2</em>');
+    h = h.replace(/(^|[\s(\u201c"'\-\u2013\u2014\/>\u27e7])_([^_]+?)_(?=$|[\s).,;:!?\u201d"'\-\u2013\u2014\/<\u27e6])/g, '$1<em>$2</em>');
     h = h.replace(/\u27e6([a-z])\u27e7([\s\S]*?)\u27e6\/\1\u27e7/g, '<span class="lnC-$1">$2</span>').replace(/\u27e6\/?[a-z]\u27e7/g, '');
     h = h.replace(/\*\*/g, '').replace(/\u2217/g, '*');
     h = h.replace(/^((?:\s*<[^>]+>)*)\s*[\u25cf\u25cb\u25a0\u25aa\u2022]\s*/, '$1');
