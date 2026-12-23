@@ -895,6 +895,27 @@
     } catch (e) { fin(null); }
     return null;
   }
+  /* Trans picture for each question's full rationale, for subjects whose
+     bank keeps trans pages under other picture types (Patho). Each pick was
+     checked against the page text: only a trans page among the three best
+     matches for the question (or a highlighted answer cutout) is used.
+     Published as samplex-refs/<SUBJECT>.json; loaded once. */
+  var TRP_FILE_VER = '1', TRPF = {}, TRP_SUBJ = { PATHO: 1 };
+  function trpLoad(subj) {
+    if (!TRP_SUBJ[subj]) return null;
+    var f = TRPF[subj];
+    if (f) return f.map;
+    f = TRPF[subj] = { map: null };
+    var fin = function (d) {
+      f.map = d || {};
+      if (mounted && mounted.subj === subj && SUBJ === subj) all();
+    };
+    try {
+      fetch('samplex-refs/' + encodeURIComponent(subj) + '.json?v=' + TRP_FILE_VER, { cache: 'no-cache' })
+        .then(function (r) { return r.ok ? r.json() : null; }).then(fin, function () { fin(null); });
+    } catch (e) { fin(null); }
+    return null;
+  }
   function sxEmp(q, subj) {
     if (!q) return null;
     var m = empLoad(subj || SUBJ); if (!m) return null;
@@ -3302,6 +3323,10 @@
       return !(/SOURCE_PAGE$/.test(String(im.imageType || '')) && cutPages.indexOf(pg) >= 0);
     });
     var t = sxRefPick(free, SX_REF_ORDER.trans), b = sxRefPick(free, SX_REF_ORDER.book);
+    if (!t) {
+      var tm = trpLoad(SUBJ), tf = tm && tm[String(r.id || '').toUpperCase()];
+      if (tf && cutIds.indexOf(tf) < 0 && noRef.indexOf(String(tf).slice(0, 12)) < 0) t = tf;
+    }
     if (b === t) b = '';
     var h = '';
     if (rx.length) h += '<figure class="sxRefRx"><figcaption>Original answer key</figcaption>' + rx.slice(0, 2).map(function (f) { return img(f, 'Original prescription answer key'); }).join('') + '</figure>';
