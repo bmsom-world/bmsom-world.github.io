@@ -729,6 +729,29 @@
     if (sim >= 0.8) return true;
     return sim >= 0.7 && ov >= 0.75;
   }
+
+  /* Independent evidence is maintained separately from the fuzzy repeat engine.
+     Exact original question IDs only: verified original exam years are not
+     inferred from graduation batch, stem similarity, or generated questions. */
+  function sxVerifiedRepeat(q, subj) {
+    var map = typeof window !== 'undefined' && window.BMSOM_VERIFIED_REPEAT_EVIDENCE_V1;
+    if (!q || q.gen || !map || !Object.prototype.hasOwnProperty.call(map, q.id)) return null;
+    var entry = map[q.id];
+    if (!entry || entry.subject !== subj || !Array.isArray(entry.examYears) || entry.examYears.length < 2 ||
+        !entry.examYears.every(function (yr) { return /^(?:19|20)\d{2}$/.test(yr); })) return null;
+    var years = entry.examYears.filter(function (yr, i, arr) { return arr.indexOf(yr) === i; }).sort();
+    return years.length >= 2 ? years : null;
+  }
+  function sxRepeatTag(q, subj) {
+    var years = sxVerifiedRepeat(q, subj);
+    if (years) return '<span class="sxTag s-rep" title="Verified from separately dated original exams; years are exam years, not batch years">🔁 Verified repeat · ' + esc(years.join(' · ')) + '</span>';
+    return q && q.rs ? '<span class="sxTag s-rep" title="Possible repeat from similar question text and batch metadata; not verified from original exams">🔁 Possible repeat · ' + esc(q.rs.yrs.join(' · ')) + '</span>' : '';
+  }
+  function sxRepeatGridLabel(q, subj) {
+    var years = sxVerifiedRepeat(q, subj);
+    return years ? ' · verified repeat, exam years ' + years.join(', ') : q && q.rs ? ' · possible repeat, batches ' + q.rs.yrs.join(', ') : '';
+  }
+
   function rxLabelN(n) { return n >= 4 ? '4+ batches' : n + ' batches'; }
   var RX = { key: '', ready: false, sets: [], job: 0 }, RXC = {};
   function rxReady() { return RX.ready && RX.subj === SUBJ; }
@@ -2726,7 +2749,7 @@
     var from = gridPage * GRID_PAGE, to = Math.min(view.length, from + GRID_PAGE);
     g.innerHTML = view.slice(from, to).map(function (q, k) {
       var i = from + k, x = visibleRecorded(q);
-      return '<button class="sxSq ' + (q.gen ? 's-gen ' : '') + (x ? (x.ok ? 's-ok' : 's-bad') : '') + (S.star[q.id] ? ' s-st' : '') + (i === idx ? ' s-cur' : '') + '" data-i="' + i + '" title="' + esc(q.yr + ' · ' + q.tp + (q.rs ? ' · repeated in ' + q.rs.yrs.join(', ') : '')) + '">' + (i + 1) + '</button>';
+      return '<button class="sxSq ' + (q.gen ? 's-gen ' : '') + (x ? (x.ok ? 's-ok' : 's-bad') : '') + (S.star[q.id] ? ' s-st' : '') + (i === idx ? ' s-cur' : '') + '" data-i="' + i + '" title="' + esc(q.yr + ' · ' + q.tp + sxRepeatGridLabel(q, SUBJ)) + '">' + (i + 1) + '</button>';
     }).join('');
     var gp = $('#sxGpage');
     if (gp) gp.innerHTML = pages > 1
@@ -3081,7 +3104,7 @@
     var done = g.rows.filter(function (v) { return !!S.ans[v.id]; }).length, right = g.rows.filter(function (v) { return S.ans[v.id] && S.ans[v.id].ok; }).length;
     var q0 = g.rows[0], r0 = q0.raw;
     var html = (S.tab === 'sbr' ? sbBar(q0) : '') + '<div class="sxTags"><span class="sxTag s-yr">' + esc(q0.yr) + '</span>' +
-      (g.solo && q0.rs ? '<span class="sxTag s-rep" title="Asked in these batches">🔁 Repeated ' + q0.rs.n + '×: ' + esc(q0.rs.yrs.join(' · ')) + '</span>' : '') +
+      (g.solo ? sxRepeatTag(q0, SUBJ) : '') +
       '<span class="sxTag">' + esc(q0.tp) + '</span>' +
       (q0.ex && q0.as && q0.as !== q0.tp ? '<span class="sxTag" title="' + esc(q0.exRaw || q0.ex) + '">' + esc(q0.as || q0.ex) + '</span>' : '') +
       (!q0.gen && q0.sf && q0.sf !== 'Source not recorded' ? '<span class="sxTag s-sf" title="Source file: ' + esc(String(r0.sourceTitle || q0.sf)) + '">\uD83D\uDCC4 ' + esc(q0.sf.length > 38 ? q0.sf.slice(0, 36) + '…' : q0.sf) + '</span>' : '') +
@@ -3767,7 +3790,7 @@ function comparisonBoxes(parts, neutralFace) {
     var L = function(l) { return show && show[l] ? show[l] : l; }, RM = function(t) { return show ? sxRemapLetters(t, show) : t; };
     var out = q.open ? '' : eliminated(q);
     var html = (S.tab === 'sbr' ? sbBar(q) : '') + '<div class="sxTags"><span class="sxTag s-yr">' + esc(q.yr) + '</span>' +
-      (q.rs ? '<span class="sxTag s-rep" title="Asked in these batches">🔁 Repeated ' + q.rs.n + '×: ' + esc(q.rs.yrs.join(' · ')) + '</span>' : '') + (TYN > 1 ? '<span class="sxTag s-ty">' + esc(q.ty) + '</span>' : '') + '<span class="sxTag">' + esc(q.tp) + '</span>' +
+      sxRepeatTag(q, SUBJ) + (TYN > 1 ? '<span class="sxTag s-ty">' + esc(q.ty) + '</span>' : '') + '<span class="sxTag">' + esc(q.tp) + '</span>' +
       (r.subtopic && r.subtopic !== q.tp ? '<span class="sxTag">' + esc(r.subtopic) + '</span>' : '') +
       (q.ex && q.as && q.as !== q.tp ? '<span class="sxTag" title="' + esc(q.exRaw || q.ex) + '">' + esc(q.as) + '</span>' : '') +
       (!q.gen && q.sf && q.sf !== 'Source not recorded' && q.sf.toLowerCase() !== String(q.ex || '').toLowerCase() ? '<span class="sxTag s-sf" title="Source file: ' + esc(String(q.raw.sourceTitle || q.sf)) + '">\uD83D\uDCC4 ' + esc(q.sf.length > 38 ? q.sf.slice(0, 36) + '…' : q.sf) + '</span>' : '') +
