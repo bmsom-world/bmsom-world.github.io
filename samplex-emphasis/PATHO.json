@@ -1,0 +1,321 @@
+{
+"v": 1,
+"subject": "PATHO",
+"source": "Trans \"Take Note / Important Info\" stars (lecture emphasis)",
+"lessons": {
+"PATHO::FLUIDANDHEMODYNAMICS": {
+"label": "Fluid and Hemodynamics",
+"points": [
+{
+"id": "hemo-3-1-4.2",
+"text": "One of the degradation products is D-dimer"
+},
+{
+"id": "hemo-5-5-3.1",
+"text": "Tissue Time before irreversible damage"
+},
+{
+"id": "hemo-6-2.4",
+"text": "Hypovolemic Shock External Fluid Loss Hemorrhage Diarrhea Dehydration Decreased blood volume → Decreased venous return → Decreased cardiac output"
+},
+{
+"id": "hemo-6-2.5",
+"text": "Hypovolemic Shock Internal Fluid Loss Endotoxemia Burns Trauma Anaphylaxis Internal fluid loss is part of the inflammatory cause of shock and is not much talked about in hypovolemic shock Increased vascular permeability → Interstitial fluid accumulation → Decreased intravascular fluid / blood volume → Decreased venous return → Decreased cardiac output"
+},
+{
+"id": "hemo-6-2.6",
+"text": "Hypovolemic Shock Internal Fluid Loss Endotoxemia Burns Trauma Anaphylaxis Internal fluid loss is part of the inflammatory cause of shock and is not much talked about in hypovolemic shock Increased vascular permeability → Interstitial fluid accumulation → Decreased intravascular fluid / blood volume → Decreased venous return → Decreased cardiac output"
+},
+{
+"id": "hemo-6-2.7",
+"text": "Cardiogenic Shock Myocardial Damage E.g. Cardiac infarct"
+},
+{
+"id": "hemo-6-2.8",
+"text": "Cardiogenic Shock Outflow Obstruction E.g. Pulmonary embolism"
+},
+{
+"id": "hemo-6-2.9",
+"text": "Cardiogenic Shock Outflow Obstruction E.g. Pulmonary embolism"
+}
+]
+},
+"PATHO::INFLAMMATIONANDREPAIR": {
+"label": "Inflammation & Repair",
+"points": [
+{
+"id": "inflam-3-3.11",
+"text": "Classical Pathway PRO-inflammatory M1 Macrophages Produces Nitric Oxide (NO), lysosomal enzymes that will enhance their capability to kill ingested organisms, and cytokines that stimulate inflammation"
+},
+{
+"id": "inflam-3-3.12",
+"text": "Alternative Pathway ANTI-inflammatory M2 Macrophages Produces growth factors Terminates inflammation and promotes tissue repair"
+},
+{
+"id": "inflam-5-3.18",
+"text": "1. 2. 3. 4. 5. Sentinel cells in tissues (macrophages, dendritic cells, and other cell types) recognize microbes and damaged cells and liberate mediators, which trigger the vascular and cellular reactions of inflammation. RECOGNITION of noxious agent of leukocytes and plasma proteins"
+},
+{
+"id": "inflam-5-3.19",
+"text": "1. 2. 3. 4. 5. Sentinel cells in tissues (macrophages, dendritic cells, and other cell types) recognize microbes and damaged cells and liberate mediators, which trigger the vascular and cellular reactions of inflammation. RECRUITMENT of noxious agent of leukocytes and plasma proteins"
+},
+{
+"id": "inflam-5-3.20",
+"text": "1. 2. 3. 4. 5. Sentinel cells in tissues (macrophages, dendritic cells, and other cell types) recognize microbes and damaged cells and liberate mediators, which trigger the vascular and cellular reactions of inflammation. into the tissues REMOVAL of the stimulus for inflammation REGULATION of the response to heal damaged tissue REPAIR of noxious agent of leukocytes and plasma proteins"
+}
+]
+},
+"PATHO::NEOPLASIAANDCANCERGENETICS": {
+"label": "Neoplasia & Cancer Genetics",
+"points": [
+{
+"id": "neo-2-1.10",
+"text": "REMEMBER: NOT all tumors with the suffix “-oma” are benign. EXCEPTIONS: Lymphoma : Malignant tumor of lymphocytes or their precursors Melanoma : Malignant tumor of melanocytes Mesothelioma : Malignant tumor of mesothelial cells Seminoma : Malignant tumor of the testes BENIGN TUMORS (Robbins & Cotran Pathologic Basis of Disease,, p. 268) Relatively innocent implies that it will remain localized, wi"
+},
+{
+"id": "neo-4.3",
+"text": "Fig 33. Development of a cancer through stepwise acquisition of complementary mutations Driver Mutations Mutations that contribute to the acquisition of cancer hallmarks Initiating Mutations First driver mutation Cells bearing initiating mutations may be found in blood samples taken as long as a decade before diagnosis In Figure 33, the carcinogen-induced mutation is the initiating mutation Additi"
+},
+{
+"id": "neo-5-1-1-5.9",
+"text": "Defects in G1-S checkpoints are the more important ones in"
+},
+{
+"id": "neo-5-1-1-5.30",
+"text": "Fig 38. Role of RB in regulated G1-S Checkpoint Left side: Hypophosphorylated RB RB is activated BINDS to E2F transcription factor → RB-E2F complex RB-E2F complex binds to DNA leading to inhibition of transcription of genes for the S phase of the cell cycle Right side: Hyperphosphorylated RB RB is inactivated RELEASES E2F transcription factor Leads to activation of transcription of S phase genes H"
+}
+]
+},
+"PATHO::HEADANDNECKPATHOLOGY": {
+"label": "Head and Neck Pathology",
+"points": [
+{
+"id": "hn-1-4-1.2",
+"text": "Fig 15. Gross appearance of oral manifestation of hairy leukoplakia. Gross characteristics: White, confluent patches of fluffy (“hairy”), hyperkeratotic thickenings Almost always situated on the lateral border of the tongue Resembles oral candidiasis but this CANNOT be scraped"
+}
+]
+},
+"PATHO::PNSANDCNSPATHOLOGY": {
+"label": "PNS & CNS Pathology",
+"points": [
+{
+"id": "cns-2.1",
+"text": "Gliosis is the most important histopathologic marker of CNS injury regardless of any etiology"
+},
+{
+"id": "cns-8-2-2.3",
+"text": "Important in Dandy-Walker is Cystic Formation"
+}
+]
+},
+"PATHO::CARDIOVASCULARPATHOLOGY": {
+"label": "Cardiovascular Pathology",
+"points": [
+{
+"id": "cardio-5-3-3.0",
+"text": "Direct injury to valves or myocardium Can produce: Regurgitation and stenosis with CHF Ring abscess, perforation of the myocardium Vegetation on Heart Valves Classic hallmark of Infective Endocarditis Friable, bulky potentially destructive lesions containing fibrin, inflammatory cells, and bacteria or other organisms."
+}
+]
+},
+"PATHO::ENVIRONMENTALPATHOLOGY": {
+"label": "Environmental Pathology",
+"points": [
+{
+"id": "env-1-1.0",
+"text": "The rising levels of greenhouse gasses such as carbon dioxide (CO2), ozone, and methane in the atmosphere. These gasses produce the greenhouse effect."
+},
+{
+"id": "env-1-1.4",
+"text": "Burning fossil fuels like coal and oil is one of the major sources of energy used for powering transportation and businesses that humans use every day. This contributes greatly to greenhouse emissions in the world."
+},
+{
+"id": "env-1-1.7",
+"text": "Increased levels of greenhouse gasses are projected to cause the global temperature to rise by 2°C to 5°C by the year 2100."
+},
+{
+"id": "env-1-2-1.0",
+"text": "High temperatures have been correlated with a high risk of developing cardiovascular disease."
+},
+{
+"id": "env-1-2-2.1",
+"text": "Increases the amount of pollen and allergens produced by plants, mold proliferation, and the concentration of outer ozone and particulate matter at ground level. Can exacerbate diseases of the respiratory system such as asthma, rhinosinusitis, chronic obstructive pulmonary disease (COPD), and respiratory tract infection."
+},
+{
+"id": "env-2-1.0",
+"text": "1. The definition of a poison is not straightforward. It is a quantitative concept that depends on dosage. 2. Xenobiotics are exogenous chemicals in the environment in air, water, food, and soil. May be absorbed into the body through inhalation, ingestion, and skin contact. “All substances are poisons; the right dosage differentiates a poison from a remedy Ex: Paracetamol for fever, toxic at large"
+},
+{
+"id": "env-2-4-3.0",
+"text": "MOST ABUSED drug in the Philippines."
+},
+{
+"id": "env-5-1-4.1",
+"text": "It has a high affinity for sulfhydryl groups and interferes with two enzymes involved in heme synthesis: Δ-aminolevulinic acid dehydratase Ferrochelatase Leading to hypochromic, microcytic anemia. ATPases in RBC membranes burst and die. Iron deposits (blue dots) surrounding the nucleus of an immature RBC in blood smear."
+},
+{
+"id": "env-5-2-1.3",
+"text": "Metallic Mercury (Elemental Mercury) The mercury vapors released from metallic mercury are in dental amalgams, a possible occupational hazard for dental workers."
+},
+{
+"id": "env-5-2-1.4",
+"text": "Inorganic Mercury (Mercuric Chloride) Inorganic mercury from the natural degassing of the earth’s crust or from industrial contamination is converted to organic compounds such as methyl mercury by bacteria. Almost 90% of ingested methylmercury is absorbed in the GI tract. The consumption of fish contaminated by the release of methyl mercury from industrial sources in Minamata Bay and the Agano Riv"
+},
+{
+"id": "env-5-2-1.5",
+"text": "Organic Mercury (Methyl Mercury) The lipid solubility of methylmercury and metallic mercury facilitates their accumulation in the brain, disturbing neuromotor, cognitive, and behavioral functions. The developing brain is extremely sensitive to methylmercury. The main sources of exposure are contaminated fish (methylmercury) Fish that are high in mercury include swordfish, mackerel, *salmon, *tuna,"
+},
+{
+"id": "env-5-2-2.2",
+"text": "To protect against potential fetal brain damage, the CDC has recommended that pregnant women avoid consumption of fish known to contain high levels of mercury. Ingested mercury can injure the gut and cause ulcerations and blood diarrhea. In the kidneys, mercury can cause acute tubular necrosis and renal failure. Chronic exposure can cause nephrotic syndrome."
+},
+{
+"id": "env-5-3-3.1",
+"text": "✤ Increased risk for the development of cancers is the most serious consequence of chronic exposure, particularly of the lung, bladder, and skin. Arsenic-induced skin tumors differ from those induced by sunlight: Often multiple and usually appear on the palms and soles. The mechanisms of arsenic carcinogenesis in the skin and lungs have not been elucidated but may involve defects in nucleotide exc"
+},
+{
+"id": "env-5-4.3",
+"text": "Food is the most important source of cadmium exposure for the general population."
+},
+{
+"id": "env-5-4-1.5",
+"text": "Cadmium is not directly genotoxic and most likely produces DNA damage through the generation of ROS."
+},
+{
+"id": "env-7-1.7",
+"text": "Used in controlling malaria DTT poisoning symptoms include vomiting, tremors, shakiness and seizures Non-pesticide organochlorines Polychlorinated biphenyls (PCBs) Dioxin (TCDD: 2,3,7,8-tetrachlorodibenzo-p-dioxin) Most organochlorines disrupt hormonal balance because of anti-estrogenic or anti-androgenic activity"
+},
+{
+"id": "env-8-3.1",
+"text": "Types of Injury Burn Ventricular Fibrillation or cardiac and respiratory center failure, resulting from disruption of nerve impulse conduction Type of injury, severity and extent of burns depend on: Strength (amperage) Duration Path of electric current within the body"
+},
+{
+"id": "env-8-4.32",
+"text": "The first system affected with radiation is the hematopoietic system (e.g. leukemia)"
+},
+{
+"id": "env-10-4-1.1",
+"text": "FUNCTIONS OF VITAMIN A Maintenance of Normal Vision Visual process involves four forms of vitamin A-containing pigments One rhodopsin Most light-sensitive pigment Three oidopsins Responsive to specific colors in bright light Cell Growth and Differentiation Vitamin A and retinoids play an important role in the orderly differentiation of mucus-secreting epithelium when a deficiency state exists, the"
+}
+]
+},
+"PATHO::BONEJOINTANDSOFTTISSUEPATHOLOGY": {
+"label": "Bone, Joint, and Soft Tissue Pathology",
+"points": [
+{
+"id": "bone-1-1-3-1.15",
+"text": "proliferating chondrocytes activates the PTH receptor to maintain chondrocyte proliferation. Wnt growth factor (✤ expressed in the growth plate-proliferating zone): Bind receptors Frizzled and LRP5/6 to active Beta-catenin signaling Induces both proliferation and differentiation Bone morphogenic proteins (BMPs) , members of the TGF-β family, are expressed at various stages of chondrocyte developme"
+},
+{
+"id": "bone-1-3-1.2",
+"text": "Gain-of-function mutations in FGFR3 (Fibroblast Growth Factor Receptor 3) gene During endochondral ossification, FGFR3 inhibits proliferation of chondrocytes, thereby inhibiting endochondral growth Bone differentiates early"
+},
+{
+"id": "bone-1-3-1.4",
+"text": "Not associated with changes in longevity, intelligence or reproductive status Usually just the height that is affected"
+},
+{
+"id": "bone-3.5",
+"text": "Hallmark: mosaic pattern of lamellar bone (seen in the osteosclerotic phase) Jigsaw-like pattern: produced by unusually prominent cement lines These cement lines join haphazardly oriented units of lamellar bones"
+},
+{
+"id": "bone-1-9-2.5",
+"text": "60% occur on the knee (distal femur and proximal humerus), metaphyseal region"
+},
+{
+"id": "bone-1-11-1.2",
+"text": "Location: arise in the epiphysis , majority arise around the knee (distal femur and proximal tibia)"
+},
+{
+"id": "bone-1-12-2.5",
+"text": "“ _Onion skin”_ appearance The characteristic periosteal reaction produces layers of reactive bone deposited in an onion-skin fashion"
+},
+{
+"id": "bone-1-12-2.9",
+"text": "EWS gene = Ewing sarcoma"
+},
+{
+"id": "bone-2-2.1",
+"text": "“Rice bodies”: due to hyperplasia and proliferation of the synovial tissues."
+},
+{
+"id": "bone-7-2.45",
+"text": "Indolent behavior Amplification of 12q13-q15 Key gene: MDM2 Molecular: t(12,16) - FUS-DDIT3 fusion Behavior Intermediate grade Relatively more aggressive course compared to well-differentiated liposarcoma Molecular: complex karyotype Very aggressive behavior Frequently metastasizes WELL-DIFFERENTIATED LIPOSARCOMA Adipocytes with scattered atypical spindle cells in the thick fibrous stroma Atypical"
+}
+]
+},
+"PATHO::GI1": {
+"label": "GI 1",
+"points": [
+{
+"id": "gi1-1-5.14",
+"text": "RULE OF 2’s Occurs in approximately 2% of the population Generally present within 2 feet (60cm) of the ileocecal valve Approximately 2 inches (5cm) long Male:female ratio of 2:1 Most often symptomatic by age 2 (although only ~4% are symptomatic)"
+},
+{
+"id": "gi1-5-4.8",
+"text": "TYPES OF COLONIC POLYPS (Robbins & Cotran Pathologic Basis of Disease, 10e, p. 807-808) Hyperplastic Polyps Benign epithelial proliferation often discovered at ages 60–70 NO malignant potential Most commonly found in the left colon Usually 5mm in diameter Smooth nodular protrusions of the mucosa composed of mature goblet and absorptive cells with a serrated surface architecture Hallmark: Serration"
+}
+]
+},
+"PATHO::BREASTPATHOLOGY": {
+"label": "Breast Pathology",
+"points": [
+{
+"id": "breast-5-4.1",
+"text": "One member of this group, the radial sclerosing lesion (“radial scar”). Has an irregular shape Closely mimics invasive carcinoma"
+},
+{
+"id": "breast-5-5.12",
+"text": "The most important cause of gynecomastia is cirrhosis of the liver. The liver is the one responsible for metabolizing estrogen."
+}
+]
+},
+"PATHO::PATHOLOGIESOFTHEFEMALEGENITALTRACT": {
+"label": "Pathologies of the Female Genital Tract",
+"points": [
+{
+"id": "fgt-4.4",
+"text": "Cystic ( except Benner Tumor; presents as solid lesions) Predominantly Cystic with Solid Foci Partly Cystic, Partly Solid to Entirely Solid"
+}
+]
+},
+"PATHO::RENALPATHOLOGY": {
+"label": "Renal Pathology",
+"points": [
+{
+"id": "renal-3-5.44",
+"text": "Collapsing variant 50% ESRD in 6 months (worst prognosis)"
+},
+{
+"id": "renal-3-6.2",
+"text": "Primary Majority (75%) of cases of Membranous Nephropathy No known systemic cause Although recently, 70% of primary have antibodies against PLA2R (shed from podocytes) – most common/important Antibodies are raised against this podocyte antigen and then when these antibodies bind to this antigen somehow the entire complex gets shed so that it deposits in the subepithelial space Idiopathic, antibodi"
+}
+]
+},
+"PATHO::PATHOLOGIESOFTHEMALEGENITALTRACT": {
+"label": "Pathologies of the Male Genital Tract",
+"points": [
+{
+"id": "mgt-5-4-8.8",
+"text": "Microscopic Round or polygonal cells with abundant granular, eosinophilic cytoplasm and indistinct cell borders. Lipochrome pigment, lipid droplets and eosinophilic Reinke crystalloids"
+}
+]
+},
+"PATHO::ENDOCRINEPATHOLOGY": {
+"label": "Endocrine Pathology",
+"points": [
+{
+"id": "endo-2-1-1.0",
+"text": "DESCRIPTION Pituitary neuroendocrine tumor Most common cause of hyperpituitarism 10-15% of intracranial neoplasm Usually found in adults (peak incidence 35-60 years old) Classified according to size, hormone production and transcription factor expressed (+) Hormone and Transcription factor immunohistochemistry in both functioning and nonfunctional tumors MICROADENOMA <1cm/10mm < MACROADENOMA Micro"
+},
+{
+"id": "endo-2-2-5.6",
+"text": "Diagnostic criteria: Presence of metastasis (Only reliable/essential criteria) . Associated with multiple local recurrence. Hormone secreting tumors: Prolactin and ACTH (Functional tumor). Resembles adenoma in histology and IHC (Difficult to diagnose). PITUITARY BLASTOMA Rare; seen in children (<2 years old); An embryonal intrasellar neoplasm. Mutations of DICER1 (microRNA processing protein). Pre"
+},
+{
+"id": "endo-5-1-1.2",
+"text": "PRIMARY HYPERPLASIA Sporadic or familial (MEN syndrome) Usually involves more than 1 gland Diffuse or nodular pattern Chief cell hyperplasia with no rim of normal tissues Water-clear hyperplasia - clear cytoplasm due to increased glycogen Decrease fat cells PARATHYROID CARCINOMA Difficult to distinguish from adenomas Invasion of surrounding tissues and metastasis are the only diagnostic criteria f"
+}
+]
+}
+}
+}
