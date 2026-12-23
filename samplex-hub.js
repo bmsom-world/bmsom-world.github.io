@@ -3903,11 +3903,15 @@ function comparisonBoxes(parts, neutralFace) {
     var previousId = view[idx] && view[idx].id;
     gridPage = -1;
     computeView();
-    if (typeof resumeTopic === 'string' && resumeTopic && !S.mode && S.tab !== 'stats' && S.tab !== 'trend' &&
+    if (typeof resumeTopic === 'string' && resumeTopic && (!S.mode || S.mode === 'unfinished') && S.tab !== 'stats' && S.tab !== 'trend' &&
         S.f.more.indexOf('Wrong') < 0 && S.f.more.indexOf('Missed 2+') < 0) {
       idx = nextUnansweredInTopic(view, idx, resumeTopic);
       if (view[idx] && view[idx].id !== previousId) shownAt = Date.now();
-      if (asking && view[idx]) S.pos[posKey()] = view[idx].id;
+      if (asking && view[idx]) {
+        S.pos[posKey()] = view[idx].id;
+        // An explicit topic selection should continue directly if a card is pending.
+        if (view[idx].tp === resumeTopic && !visibleRecorded(view[idx])) asking = false;
+      }
     }
     /* A filter whose questions are all answered asks what to do next. */
     if (freshView && view.length && S.tab !== 'stats' && S.tab !== 'trend' && !reviewing() && nextOpen() < 0) asking = true;
@@ -4238,7 +4242,9 @@ function comparisonBoxes(parts, neutralFace) {
       var enterTopic = k === 'tp' && !!v && S.f.tp.indexOf(v) < 0;
       if (!v) S.f[k] = []; else { var a = S.f[k], i = a.indexOf(v); if (i < 0) a.push(v); else a.splice(i, 1); }
       touch();
-      all(enterTopic ? v : null); return;
+      // Removing one of two selected topics also opens the sole remaining topic.
+      var resumeTopic = enterTopic ? v : k === 'tp' && !!v && S.f.tp.length === 1 ? S.f.tp[0] : null;
+      all(resumeTopic); return;
     }
     if(t.dataset.sxmCheck){sxmCheck();return;}
     if(t.dataset.sxmSolo){var mix=sxmActive();if(mix&&mix.rows&&mix.done&&mix.done<mix.rows.length){sxmSolo.set(S.ans,mix.m.start);var first=mix.rows.findIndex(function(v){return !S.ans[v.id];});if(first>=0){idx=mix.p[first];shownAt=Date.now();} renderCard();var target=$('#sxCard .sxOpt');if(target)target.focus();}return;}
