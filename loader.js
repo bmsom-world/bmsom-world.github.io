@@ -47,7 +47,7 @@
       '<script src="/music.js" defer><\/script>' +
       '<script src="/microbiology-reviewer-link.js?v=samplex" defer><\/script>' +
       '<script src="/samplex-repeat-evidence.js?v=2" defer><\/script>' +
-      '<script src="/samplex-hub.js?v=104" defer><\/script>' +
+      '<script src="/samplex-hub.js?v=105" defer><\/script>' +
       '<script src="/year3-hub.js?v=12" defer><\/script>' +
       '<script src="/bmsom-study-tips.js?v=2" defer><\/script>' +
       '<script src="/usmle-hub.js?v=39" defer><\/script>' +
