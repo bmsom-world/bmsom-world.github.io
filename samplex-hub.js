@@ -1476,7 +1476,8 @@
       return plain(t) ? '<div class="sxWhy rBlocks"><div class="s-h"><strong>' + title + '</strong></div>' + rationaleRich(t) + '</div>' : '';
     };
     h += why(q.key, 'Why');
-    if (!x.ok && x.p && x.p !== q.key) h += why(x.p, 'Your pick');
+    /* VR items keep one rationale: the wrong pick's note only restates it. */
+    if (spec.kind !== 'vr' && !x.ok && x.p && x.p !== q.key) h += why(x.p, 'Your pick');
     return h;
   }
 
