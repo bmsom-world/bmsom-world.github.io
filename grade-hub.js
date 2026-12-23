@@ -264,7 +264,7 @@
     '#bmsomGradeHub .ghOverall{display:flex;flex-wrap:wrap;gap:10px 22px;align-items:baseline;padding:14px 20px;background:#111827;border-bottom:1px solid var(--gh-line);color:var(--gh-dim);font-size:13px}' +
     '#bmsomGradeHub .ghOverall strong{font-size:22px;color:#fff;font-variant-numeric:tabular-nums}' +
     '#bmsomGradeHub .ghWrap{display:grid;grid-template-columns:270px minmax(0,1fr);min-height:420px}' +
-    '#bmsomGradeHub .ghSide{border-right:1px solid var(--gh-line);background:#10172a;padding:10px 8px;max-height:760px;overflow:auto}' +
+    '#bmsomGradeHub .ghSide{border-right:1px solid var(--gh-line);background:#10172a;padding:10px 8px;max-height:760px;overflow:auto;scrollbar-color:#3d4c6d #10172a;scrollbar-width:thin}' +
     '#bmsomGradeHub .ghSide ol{list-style:none;margin:0;padding:0;counter-reset:gh}' +
     '#bmsomGradeHub .ghSide li{counter-increment:gh;margin:0 0 4px}' +
     '#bmsomGradeHub .ghSide button{display:grid!important;grid-template-columns:26px minmax(0,1fr) auto;gap:8px;align-items:center;width:100%!important;padding:9px 10px!important;border:1px solid transparent!important;background:transparent!important;color:var(--gh-text)!important;text-align:left!important;font-weight:600!important}' +
