@@ -7,9 +7,11 @@
   'use strict';
   if (window.__bmsomLessonNotes) return;
   window.__bmsomLessonNotes = true;
-  var VER = '9';
+  var VER = '10';
   var BASE = '/lesson-notes/';
   var IDX = {}, LES = {}, SRCH = {};
+  /* Katzung 16e chapters for each lesson (Drive file ids) */
+  var BOOK = {"pk":[[3,"Pharmacokinetics Pharmacodynamics Rational Dosing the Time Course of Dru","1D3Lfto95-mDOPicdzZkhC_t2L7lFag6W"],[4,"Drug Biotransformation","1_CpHLO3-cTFv4yNKQzf6a9YiQtogu29f"],[5,"Pharmacogenomics","1yJ7wKtJN4jxgFVpX8ZChnoAW1Vw_0get"]],"pd":[[2,"Drug Receptors Pharmacodynamics","1VpRH0ZcCCkyeMU7RV6HwER2qoxvs2IEl"]],"ans":[[6,"Introduction to Autonomic Pharmacology","1SgxF9ntR9bMewaESvs7BB7gaOdIkQTFg"],[7,"Cholinoceptor Activating Cholinesterase Inhibiting Drugs","15Tx5JOsWLuDhmDfmuhMQiSPB8tdsC4u3"],[8,"Cholinoceptor Blocking Drugs","1Bj-dpYLCSSPGJK8ODiHAaNSFWPHVoNrv"],[9,"Adrenoceptor Agonists Sympathomimetic Drugs","15CTH6Qd-0wu0cXjk1fqws-U7djezYAMC"],[10,"Adrenoceptor Antagonist Drugs","1j6bltCTBNkUfhM_VreK8E1wFzFeE0FqQ"]],"aut":[[16,"Histamine Serotonin Anti Obesity Drugs the Ergot Alkaloids","1dtWR79cTQGG0DBvzc79GcNLof_sw8ypF"],[17,"Vasoactive Peptides","1USVuhwBiK1Ld9u_H-u8zWtvtydiL5DfY"],[18,"The Eicosanoids Prostaglandins Thromboxanes Leukotrienes Related Compoun","1f0wJ6sVEKS4_YBw7i2FkcVlk3GkfEUCx"]],"rx":[[66,"Rational Prescribing Prescription Writing","1mGLnJihQAHmB3y0YyMsc8u4teT_gfkrA"]],"nsaid":[[36,"Nonsteroidal Anti Inflammatory Drugs Disease Modifying Antirheumatic Dru","10NHUHih7dp0Icfpx7JXGEroWjs0qGudn"],[31,"Opioid Agonists Antagonists","1ym5KmlGix09zz88CJ0FZ1dH-sS4k_gfL"],[25,"General Anesthetics","1uZc8Y9-TjUkSkgUOuWR6_mkusFc7Ymmd"],[26,"Local Anesthetics","1EC0LdO3MfJZNY-Z8tp307cpn9oSiG77H"]],"acv":[[24,"Antiseizure Medications","1k2rtDRWajzu4oUd7OHPFgqzmwuYVXfuW"],[28,"Pharmacologic Management of Parkinsonism Other Movement Disorders","1YxHC5fi8V5NfBkMiK5mszLbCaqu4pUiV"],[60,"Special Aspects of Geriatric Pharmacology","1nBwaqTpGqO7n0ixdZkn3vXHBWZbs3MVl"]],"psy":[[22,"Sedative Hypnotic Drugs","1NUE7dF1XB3-4s13OaI-2jSUjQm7DrkGQ"],[29,"Antipsychotic Agents Lithium","1EVo8z8nBYADnrUGlkU0X2Yltq79EIpsD"],[30,"Antidepressant Agents","1vyxNouPYBt42x0tGo3kSP0-AitDIgouP"]],"ster":[[39,"Adrenocorticosteroids Adrenocortical Antagonists","14u-sLyYQoANPRhwEA8ND0G7qs7PIT8ZL"]],"dmard":[[36,"Nonsteroidal Anti Inflammatory Drugs Disease Modifying Antirheumatic Dru","10NHUHih7dp0Icfpx7JXGEroWjs0qGudn"]],"gout":[[36,"Nonsteroidal Anti Inflammatory Drugs Disease Modifying Antirheumatic Dru","10NHUHih7dp0Icfpx7JXGEroWjs0qGudn"]],"diu":[[15,"Diuretic Agents","1FMDk0bcRByg6-GoviciLVk9oXJsElvls"]],"resp":[[20,"Drugs Used in Asthma Chronic Obstructive Pulmonary Disease","1iWVKUqzJyMajp7vXe3rERCmmLpi-E3_n"]],"ahtn":[[11,"Antihypertensive Agents","17hWt0bMK4gz0gPfWIHsfts_lBWVnzeph"]],"ang":[[12,"Vasodilators the Treatment of Angina Pectoris Coronary Syndromes","1wR9MM0Aso9uRXQtTe_3x6xH-J3hM2VVV"],[34,"Drugs Used in Disorders of Coagulation","11FQoMYduCeefVAAPzXRPdfE0r4UGPkVL"],[35,"Agents Used in Dyslipidemia","1W9E4ljXrNYl_Xw3FHdeAszhWET42GQTa"]],"hf":[[13,"Drugs Used in Heart Failure","1dhMdhOOMCQTGO82urYUnRcrs6VK7Udvq"]],"arr":[[14,"Agents Used in Cardiac Arrhythmias","1ZVz_ZFswDTtIsUx0e1Kq6T0uoY40dQht"]],"abx":[[51,"Clinical Use of Antimicrobial Agents","1VQIGyPSHhym3Q7cQMIn9PqEMZycQi2pn"]],"spec":[[43,"Beta Lactam Other Cell Wall Membrane Active Antibiotics","1CTyRtdU_Rf4KcoztJpj0weYKt6viThBX"],[44,"Tetracyclines Macrolides Clindamycin Chloramphenicol Streptogramins Oxaz","1sM3MHqdk-tl3GijvItUQVbOF7SSy-w44"],[45,"Aminoglycosides Spectinomycin","13EAABaovzHCdeY-2WZbg_0zhcmvTACZz"],[46,"Sulfonamides Trimethoprim Quinolones","1zRzWKgSNdp3fD8NVeogq3fei_MtsPYw4"],[50,"Miscellaneous Antimicrobial Agents Disinfectants Antiseptics Sterilants.","1zpVfB8AhFcSb3Q-K_eSOhFKdxUSi92yE"]],"myco":[[47,"Antimycobacterial Drugs","1dTMJjVWoomv_UmtxugBzI1tVnPXhoJyx"],[48,"Antifungal Agents","1E0UIg0La0Tz_Ed5vbKZS7fK0u9tn662D"]],"av":[[49,"Antiviral Agents","1F2SWhjFNH87BE5Us0ay_IYr-aEDan5RS"]],"mal":[[52,"Antiprotozoal Drugs","1yuSaCYH4BEYXivAzaSS17FWBKemITfR-"],[53,"Pharmacology of the Antihelminthic Drugs","1dDrq3fqadNU6BrvckDHg1JoWGjVYxCR3"]],"neo":[[54,"Cancer Chemotherapy","12l8cziARUgjeWkSyQjko7nvYjQ81Ot76"]],"gi":[[62,"Drugs Used in the Treatment of Gastrointestinal Diseases","1HYSLUdiLxDGrx9_7CUaEzznFcVRHRUCv"]],"thy":[[38,"Thyroid Antithyroid Drugs","1AzsQJK4eyG92Rt-JasOUK7COkW_echN_"],[42,"Agents That Affect Bone Mineral Homeostasis","1n4cqU2k1QsvXpB_4hK5Kz1R--0V0OIAg"]],"dm":[[41,"Pancreatic Hormones Glucose Lowering Drugs","1wGdYM2t7gOvuzKqmITmf2etf26KjUOia"]],"gon":[[40,"The Gonadal Hormones Inhibitors","1cP7Sgdr94w7iqZZYzcajfCXsFt5xthRa"]],"devp":[[59,"Special Aspects of Perinatal Pediatric Pharmacology","1Ob1rKzCPLNe2dqD55-vw_ccuID2c_rGF"]],"tox":[[56,"Introduction to Toxicology Occupational Environmental","1XkEyzpPHH6zUkmVlUAMyCZG2RVu8Er5O"],[57,"Heavy Metal Intoxication Chelators","1EDVpuYA8X8UDcLLG8kMAyuKczEz5qcEk"],[58,"Management of the Poisoned Patient","1Ve9ZV0Mwkqx0ghU3AhDibpKy3MniuPv4"]],"derm":[[61,"Dermatologic Pharmacology","15OA6M_tSBQfEmn3pjhpFV848C263gY2P"]]};
 
   function getIdx(subj) {
     return IDX[subj] || (IDX[subj] = fetch(BASE + subj + '/index.json?v=' + VER, { cache: 'no-cache' })
@@ -48,6 +50,25 @@
     '.lnToc a.on{background:#3a2c1c;color:#ffe3ad!important}',
     '.lnArt{min-width:0}',
     '.lnSec{scroll-margin-top:70px}',
+    '.lnBookOn .lnArt,.lnBookOn .lnToc,.lnBookOn .lnHYBtn,.lnBookOn .lnFindBtn,.lnBookOn .lnTocBtn{display:none!important}.lnBookOn .lnBody{display:block!important}.lnBook{display:none}.lnBookOn .lnBook{display:block}',
+    '.lnBookTabs{display:flex;flex-wrap:wrap;gap:6px;align-items:center;margin:0 0 8px}.lnBookTab{appearance:none;border:1px solid #80c5c5;background:#fff;color:#006d6d;border-radius:16px;padding:5px 11px;font:600 12.5px Arial,sans-serif;cursor:pointer}.lnBookTab.on{background:#008b8b;color:#fff;border-color:#008b8b}',
+    '.lnBookOpen{margin-left:auto;font:600 12.5px Arial,sans-serif;background:#fff;color:#006d6d!important;border:1px solid #80c5c5;border-radius:16px;padding:5px 11px;text-decoration:none!important}.lnBookF{display:block;width:100%;height:calc(100vh - 210px);min-height:480px;border:0;border-radius:8px;background:#fff}',
+    '.lnRoot .lnBar .lnBookBtn[aria-pressed="true"]{background:#008b8b!important;color:#fff!important;border-color:#008b8b!important}',
+    '.lnHub .lnHead{background:#fff;border:0;border-top:4px solid #008b8b;border-radius:10px}.lnHub .lnHead h2{color:#006d6d!important;font-family:Poppins,Arial,sans-serif}',
+    '.lnHubInline{background:#fff;color:#111;border:1px solid #80c5c5;border-top:4px solid #008b8b;border-radius:12px;padding:12px 14px;margin:14px 0}',
+    '.lnHubTop{display:flex;align-items:center;justify-content:space-between;gap:10px;margin:0 0 8px}.lnHubTitle{font:800 18px/1.25 Poppins,Arial,sans-serif;color:#006d6d}.lnHubInline .lnMeta{color:#555;font-size:13px}',
+    '.lnHubG{background:#fff;border:1px solid #cfe3e3;border-radius:10px;margin:0 0 8px;overflow:hidden}',
+    '.lnHubG>summary{cursor:pointer;list-style:none;background:#80c5c5;color:#000;font:700 15px/1.3 Poppins,Arial,sans-serif;padding:9px 12px;text-transform:uppercase}.lnHubG>summary::-webkit-details-marker{display:none}.lnHubG>summary small{font:600 12px Arial,sans-serif;text-transform:none;margin-left:6px;color:#124}',
+    '.lnHubG>summary::before{content:"\\25B8";display:inline-block;margin-right:8px;transition:transform .15s}.lnHubG[open]>summary::before{transform:rotate(90deg)}',
+    '.lnHubR{display:flex;align-items:stretch;border-top:1px solid #e3eeee}.lnHubR:first-child{border-top:0}',
+    '.lnHubCk{display:flex;align-items:center;padding:0 4px 0 12px;cursor:pointer}.lnHubCk input{width:20px;height:20px;accent-color:#008b8b;cursor:pointer;margin:0}',
+    '.lnHubA{flex:1;display:flex;align-items:center;gap:10px;padding:10px 12px 10px 6px;color:#111!important;text-decoration:none!important;min-width:0}.lnHubA:hover{background:#f2f9f9}',
+    '.lnHubN{flex:0 0 26px;height:26px;border-radius:50%;background:#e0f2f2;color:#006d6d;font:700 12px/26px Arial,sans-serif;text-align:center}',
+    '.lnHubT{flex:1;min-width:0;font:600 14.5px/1.3 Arial,sans-serif}.lnHubT small{display:block;font:400 12px/1.35 Arial,sans-serif;color:#666;margin-top:2px}',
+    '.lnHubM{display:flex;gap:4px;flex:0 0 auto}.lnHubM .lnMk{position:static;margin:0}',
+    '.lnHubBar{position:sticky;bottom:0;display:flex;align-items:center;gap:8px;background:#fff;border:1px solid #80c5c5;border-radius:10px;padding:8px 10px;margin-top:8px;box-shadow:0 -2px 8px rgba(0,0,0,.06)}.lnHubSel{flex:1;font:600 13px Arial,sans-serif;color:#333}',
+    '.lnRoot .lnHubBar .lnHubGo:not([disabled]),.lnHubGo:not([disabled]){background:#008b8b!important;color:#fff!important;border-color:#008b8b!important}.lnHubGo[disabled]{opacity:.5}',
+    '.lnRoot .lnSec[id$="--lesson"]>h3.lnH1{background:#00575b;font-size:19px;padding:10px 12px;margin-top:36px}',
     '.lnHYOn .lnArt .lnSec:not(.lnHasHY){display:none}.lnHYOn .lnArt .lnU:not(.lnMarked){display:none}.lnHYOn .lnArt .lnSec>p:not(.lnU),.lnHYOn .lnArt .lnSec>.lnCap{display:none}',
     '.lnRoot .lnBar .lnHYBtn[aria-pressed="true"],.lnHYBtn[aria-pressed="true"]{background:#008b8b!important;color:#fff!important;border-color:#008b8b!important}',
     '.lnArt h3.lnH1{font:700 19px/1.3 Georgia,serif;color:#f6e3bd!important;margin:26px 0 10px;padding:10px 14px;background:linear-gradient(90deg,#3b2a1f,transparent);border-left:4px solid var(--ln-gold);border-radius:8px}',
@@ -355,6 +376,32 @@
       default: return '';
     }
   }
+  function bookOf(L) {
+    var seen = {}, out = [];
+    (L.slugs || [L.slug]).forEach(function (sl) { (BOOK[sl] || []).forEach(function (c) { if (!seen[c[0]]) { seen[c[0]] = 1; out.push(c); } }); });
+    return out;
+  }
+  function wireBook(root, L) {
+    var b = root.querySelector('.lnBookBtn'); if (!b) return;
+    var chs = bookOf(L), box = null;
+    function show(i) {
+      box.querySelectorAll('.lnBookTab').forEach(function (t, k) { t.classList.toggle('on', k === i); });
+      box.querySelector('iframe').src = 'https://drive.google.com/file/d/' + chs[i][2] + '/preview';
+      box.querySelector('.lnBookOpen').href = 'https://drive.google.com/file/d/' + chs[i][2] + '/view';
+    }
+    b.onclick = function () {
+      var on = !root.classList.contains('lnBookOn');
+      if (on && !box) {
+        box = document.createElement('div'); box.className = 'lnBook';
+        box.innerHTML = '<div class="lnBookTabs">' + chs.map(function (c, k) { return '<button type="button" class="lnBookTab" data-i="' + k + '">Ch ' + c[0] + ' \u00b7 ' + esc(c[1]) + '</button>'; }).join('') +
+          '<a class="lnBookOpen" target="_blank" rel="noopener">Open in Drive \u2197</a></div><iframe class="lnBookF" title="Katzung chapter" loading="lazy" allow="autoplay"></iframe>';
+        box.querySelector('.lnBookTabs').onclick = function (e) { var t = e.target.closest('.lnBookTab'); if (t) show(+t.getAttribute('data-i')); };
+        root.querySelector('.lnBody').appendChild(box); show(0);
+      }
+      root.classList.toggle('lnBookOn', on); b.setAttribute('aria-pressed', on ? 'true' : 'false');
+      b.textContent = on ? '\ud83d\udcd6 Back to trans' : '\ud83d\udcd5 Book';
+    };
+  }
   function lessonHtml(L) {
     var imgBase = BASE + L.subject + '/img/' + L.slug + '/';
     var toc = '', art = '';
@@ -365,11 +412,12 @@
       var ctr = { n: 0 };
       art += '<section class="lnSec lnL' + lvl + '" id="s-' + esc(s.id) + '" data-sec="' + esc(s.id) + '">' +
         (s.id === 'intro' && s.t === 'Overview' ? '' : '<' + tag + '>' + (s.n ? '<span class="lnNum">' + esc(s.n) + '</span>' : '') + esc(titleCase(s.t)) + '</' + tag.split(' ')[0] + '>') +
-        (s.b || []).map(function (b) { return blockHtml(b, s.id, ctr, imgBase); }).join('') + '</section>';
+        (s.b || []).map(function (b) { return blockHtml(b, s.id, ctr, s._slug ? BASE + L.subject + '/img/' + s._slug + '/' : imgBase); }).join('') + '</section>';
     });
     var meta = [L.lecturer, L.date, L.batch ? 'Batch ' + L.batch + ' trans' : ''].filter(Boolean).join(' \u00b7 ');
     return '<div class="lnHead"><h2>' + esc(L.title) + '</h2><div class="lnMeta">' + esc(meta) + '</div></div>' +
       '<div class="lnBar"><button type="button" class="lnBtn lnTocBtn">\u2630 Contents</button>' +
+      (bookOf(L).length ? '<button type="button" class="lnBtn lnBookBtn" aria-pressed="false" title="Read the matching Katzung chapter">\ud83d\udcd5 Book</button>' : '') +
       '<button type="button" class="lnBtn lnHYBtn" aria-pressed="false" title="Show only the parts asked in 2029 or 2028 or stressed in lecture">\u2605 High yield</button>' +
       '<button type="button" class="lnBtn lnFindBtn" title="Search these notes" aria-label="Search these notes">\ud83d\udd0e</button>' +
       '<label class="lnFind"><input type="search" placeholder="Find in these notes" aria-label="Find in these notes"><span class="lnCnt"></span><button type="button" class="lnFindX" aria-label="Close search">\u2715</button></label>' +
@@ -479,6 +527,7 @@
     host.classList.add('lnRoot');
     host.innerHTML = lessonHtml(L);
     wire(host, scroller);
+    wireBook(host, L);
     applyMarks(host, L);
   }
   var MARKS = {};
@@ -494,7 +543,7 @@
   }
   function applyMarks(host, L) {
     getMarks(L.subject).then(function (all) {
-      var mk = all[L.slug]; if (!mk || !host.isConnected) return;
+      var mk = {}; (L.slugs || [L.slug]).forEach(function (sl) { var m = all[sl] || {}; Object.keys(m).forEach(function (k) { mk[k] = m[k]; }); }); if (!host.isConnected) return;
       var secHit = {};
       Object.keys(mk).forEach(function (u) {
         var el = host.querySelector('#u-' + cssId(u)) || host.querySelector('#s-' + cssId(u)); if (!el) return;
@@ -517,8 +566,8 @@
   /* ---------- full page view (#notes/<slug>/<unit>) ---------- */
   var pageOpen = false, pageScrollY = 0;
   function parseHash(h) {
-    var m = String(h || '').match(/^#notes\/([A-Z0-9_]+)\/([a-z0-9_-]+)(?:\/([^\s]*))?$/i);
-    return m ? { subj: m[1].toUpperCase(), slug: m[2], unit: m[3] ? decodeURIComponent(m[3]) : '' } : null;
+    var m = String(h || '').match(/^#notes\/([A-Z0-9_]+)(?:\/([a-z0-9_+-]+)(?:\/([^\s]*))?)?\/?$/i);
+    return m ? { subj: m[1].toUpperCase(), slug: m[2] || '', unit: m[3] ? decodeURIComponent(m[3]) : '' } : null;
   }
   function openPage(subj, slug, unit, push) {
     addCss();
@@ -534,16 +583,96 @@
     pg.hidden = false;
     pg.innerHTML = '<div class="lnTop"><button type="button" class="lnBtn lnBack">\u2190 Back</button><span class="lnTT">Loading notes\u2026</span></div><div class="lnHost"></div>';
     pg.querySelector('.lnBack').onclick = function () { if (history.state && history.state.lnPage) history.back(); else closePage(); };
-    if (push) { try { history.pushState({ lnPage: 1 }, '', '#notes/' + subj + '/' + slug + (unit ? '/' + encodeURIComponent(unit) : '')); } catch (e) {} }
-    getLesson(subj, slug).then(function (L) {
+    if (push) { try { history.pushState({ lnPage: 1 }, '', '#notes/' + subj + (slug ? '/' + slug : '') + (unit ? '/' + encodeURIComponent(unit) : '')); } catch (e) {} }
+    var hubB = document.createElement('button'); hubB.type = 'button'; hubB.className = 'lnBtn lnHubBtn'; hubB.textContent = '\ud83d\udcda Trans Hub';
+    hubB.onclick = function () { openPage(subj, '', '', true); };
+    if (slug) pg.querySelector('.lnTop').appendChild(hubB);
+    if (!slug) { renderHubPage(pg, subj); return; }
+    loadLessons(subj, slug).then(function (L) {
       if (!pageOpen) return;
-      pg.querySelector('.lnTT').textContent = L.title + ' \u00b7 Lecture notes';
+      pg.querySelector('.lnTT').textContent = (L.combined ? L.slugs.length + ' lessons together' : L.title) + ' \u00b7 Lecture notes';
       var host = pg.querySelector('.lnHost');
       renderInto(host, L, pg);
       host.classList.remove('lnRoot');
       requestAnimationFrame(function () { goUnit(pg, unit); });
     }).catch(function () { pg.querySelector('.lnTT').textContent = 'These notes could not load. Check your connection and try again.'; });
   }
+  /* one lesson, or several joined with + (shown one after another as one set of notes) */
+  function loadLessons(subj, slug) {
+    var list = slug.split('+').filter(Boolean);
+    if (list.length < 2) return getLesson(subj, slug);
+    return Promise.all(list.map(function (sl) { return getLesson(subj, sl); })).then(function (Ls) {
+      var secs = [];
+      Ls.forEach(function (L) {
+        secs.push({ id: L.slug + '--lesson', n: '', t: L.title, l: 1, b: [], _slug: L.slug, _les: 1 });
+        (L.sections || []).forEach(function (s) { var c = {}; for (var k in s) c[k] = s[k]; c._slug = L.slug; secs.push(c); });
+      });
+      return { subject: subj, slug: list[0], slugs: list, title: Ls.map(function (L) { return L.title; }).join(' + '), lecturer: '', date: '', batch: '', sections: secs, combined: 1 };
+    });
+  }
+  function hubBody(subj, idx, marks, inline) {
+    var les = idx.lessons || {}, by = {};
+    Object.keys(les).forEach(function (id) { var x = les[id]; (by[x.shifting || '?'] = by[x.shifting || '?'] || []).push(x); });
+    var ord = { 1: '1st', 2: '2nd', 3: '3rd', 4: '4th' }, n = 0;
+    var h = '<div class="lnHubGroups">';
+    Object.keys(by).sort().forEach(function (sh) {
+      h += '<details class="lnHubG"' + (inline ? '' : ' open') + '><summary>' + (ord[sh] || sh) + ' shifting <small>' + by[sh].length + ' lessons</small></summary><div class="lnHubL">';
+      by[sh].forEach(function (x) {
+        n++;
+        var m = marks[x.slug] || {}, c = [0, 0, 0]; Object.keys(m).forEach(function (u) { c[0] += m[u][0] ? 1 : 0; c[1] += m[u][1] ? 1 : 0; c[2] += m[u][2] ? 1 : 0; });
+        h += '<div class="lnHubR"><label class="lnHubCk"><input type="checkbox" value="' + esc(x.slug) + '" aria-label="Select ' + esc(x.title) + '"></label>' +
+          '<a class="lnHubA" href="#notes/' + subj + '/' + esc(x.slug) + '" data-ln-href="#notes/' + subj + '/' + esc(x.slug) + '"><span class="lnHubN">' + n + '</span><span class="lnHubT">' + esc(x.title) +
+          '<small>' + esc([x.lecturer, 'Batch ' + x.batch + ' trans'].filter(Boolean).join(' \u00b7 ')) + '</small></span>' +
+          '<span class="lnHubM">' + (c[0] ? '<b class="lnMk lnMk29">29</b>' : '') + (c[1] ? '<b class="lnMk lnMk28">28</b>' : '') + (c[2] ? '<b class="lnMk lnMkE">\ud83d\udccc</b>' : '') + '</span></a></div>';
+      });
+      h += '</div></details>';
+    });
+    return h + '</div><div class="lnHubBar"><span class="lnHubSel">Tick lessons to read them together</span><button type="button" class="lnBtn lnHubGo" disabled>Open together</button><button type="button" class="lnBtn lnHubClr" hidden>Clear</button></div>';
+  }
+  function wireHub(box, subj) {
+    var sel = box.querySelector('.lnHubSel'), go = box.querySelector('.lnHubGo'), clr = box.querySelector('.lnHubClr');
+    function upd() {
+      var on = [].slice.call(box.querySelectorAll('.lnHubCk input:checked')).map(function (i) { return i.value; });
+      go.disabled = on.length < 2; clr.hidden = !on.length;
+      sel.textContent = on.length ? on.length + ' selected' + (on.length < 2 ? ', tick one more' : '') : 'Tick lessons to read them together';
+      return on;
+    }
+    box.addEventListener('change', upd);
+    go.onclick = function () { var on = upd(); if (on.length > 1) openPage(subj, on.join('+'), '', true); };
+    clr.onclick = function () { box.querySelectorAll('.lnHubCk input').forEach(function (i) { i.checked = false; }); upd(); };
+  }
+  function renderHubPage(pg, subj) {
+    pg.querySelector('.lnTT').textContent = 'Trans Hub';
+    Promise.all([getIdx(subj), getMarks(subj)]).then(function (r) {
+      if (!pageOpen) return;
+      var host = pg.querySelector('.lnHost');
+      host.innerHTML = '<div class="lnHub"><div class="lnHead"><h2>Trans Hub</h2><div class="lnMeta">' + Object.keys(r[0].lessons || {}).length + ' lecture notes \u00b7 tap a lesson to read it, or tick two or more to read them together</div></div>' + hubBody(subj, r[0], r[1], false) + '</div>';
+      wireHub(host, subj);
+    });
+  }
+  /* the Trans Hub also sits on the subject page, above the lesson list */
+  function syncSubjectHub() {
+    var panel = document.getElementById('topicListStep');
+    var subj = String(window.currentTopicSubject || '').trim().toUpperCase();
+    var old = document.getElementById('lnTransHub');
+    if (!panel || !panel.offsetParent || !subj) { if (old && (!panel || !panel.contains(old))) old.remove(); return; }
+    if (old && old.getAttribute('data-subj') === subj && panel.contains(old)) return;
+    if (old) old.remove();
+    getIdx(subj).then(function (idx) {
+      if (!Object.keys(idx.lessons || {}).length || document.getElementById('lnTransHub')) return;
+      getMarks(subj).then(function (marks) {
+        if (document.getElementById('lnTransHub')) return;
+        addCss();
+        var sec = document.createElement('section'); sec.id = 'lnTransHub'; sec.className = 'lnRoot lnHub lnHubInline'; sec.setAttribute('data-subj', subj);
+        sec.innerHTML = '<div class="lnHubTop"><div><div class="lnHubTitle">\ud83d\udcda Trans Hub</div><div class="lnMeta">Full lecture notes for every lesson</div></div><button type="button" class="lnBtn lnHubAll">Open Trans Hub</button></div>' + hubBody(subj, idx, marks, true);
+        sec.querySelector('.lnHubAll').onclick = function () { openPage(subj, '', '', true); };
+        var list = document.getElementById('topicList'), hub = document.getElementById('sxHub');
+        if (hub && hub.parentNode === panel) hub.after(sec); else if (list && list.parentNode) list.parentNode.insertBefore(sec, list); else panel.appendChild(sec);
+        wireHub(sec, subj);
+      });
+    });
+  }
+  setInterval(syncSubjectHub, 1500);
   function closePage() {
     var pg = document.getElementById('lnPage'); if (!pg) return;
     pageOpen = false; pg.hidden = true; pg.innerHTML = '';

@@ -81,6 +81,16 @@
    "n": 95,
    "figs": 84
   },
+  "PHARMA::RESPIRATORYDRUGS": {
+   "slug": "resp",
+   "title": "Respiratory Drugs",
+   "batch": "2028",
+   "shifting": "2",
+   "lecturer": "Dr. Jude P. Guiang",
+   "date": "October 22, 2025",
+   "n": 66,
+   "figs": 44
+  },
   "PHARMA::ADRENOCORTICOSTEROIDS": {
    "slug": "ster",
    "title": "Adrenocorticosteroids and Adrenocortical Antagonists",
@@ -120,16 +130,6 @@
    "date": "November 05, 2026",
    "n": 19,
    "figs": 10
-  },
-  "PHARMA::RESPIRATORYDRUGS": {
-   "slug": "resp",
-   "title": "Respiratory Drugs",
-   "batch": "2028",
-   "shifting": "2",
-   "lecturer": "Dr. Jude P. Guiang",
-   "date": "October 22, 2025",
-   "n": 66,
-   "figs": 44
   },
   "PHARMA::ANTIHYPERTENSIVES": {
    "slug": "ahtn",
