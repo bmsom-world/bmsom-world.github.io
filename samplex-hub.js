@@ -1743,11 +1743,13 @@
       } catch (e) { res(0); }
     });
   }
+  /* Rows read from a backup or helper tab (any table whose name starts with
+     "_", such as _BACKUP_S2_SAMPLEX_20261127) are never shown. */
   function readAll(db, subj) {
     return new Promise(function (res) {
       try {
         var r = db.transaction('q').objectStore('q').getAll(range(subj));
-        r.onsuccess = function () { res((r.result || []).map(function (x) { return x && x.q; }).filter(Boolean)); };
+        r.onsuccess = function () { res((r.result || []).map(function (x) { return x && x.q; }).filter(function (q) { return q && !/^_/.test(String(q.sourceTable || '').trim()); })); };
         r.onerror = function () { res([]); };
       } catch (e) { res([]); }
     });
