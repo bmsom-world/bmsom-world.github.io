@@ -117,6 +117,19 @@
     'body.darkMode #sxHub .sxTag.s-hy{color:#f0cd6a;background:#3a2f12;border-color:#6d5a24}',
     '#sxHub .sxStar{margin-left:auto;border:1px solid var(--line);background:var(--p2);border-radius:4px;padding:5px 10px;font-size:12px;font-weight:700;color:var(--mute)}',
     '#sxHub .sxStar.s-on{background:#fff8e4;border-color:#e2c37a;color:#b07c00}',
+    '#sxHub .sxFlag{margin-left:6px;border:1px solid var(--line);background:var(--p2);border-radius:4px;padding:5px 10px;font-size:12px;font-weight:700;color:var(--mute);cursor:pointer}',
+    '#sxHub .sxFlag.s-on{background:#fdecea;border-color:#e3a19a;color:#b3261e}',
+    'body.darkMode #sxHub .sxFlag.s-on{background:#3b1d1b;border-color:#7a3a34;color:#f2a49c}',
+    '#sxHub .sxFlagBox{margin:8px 0 12px;padding:10px 12px;border:1px solid #e3a19a;border-left:4px solid #d9534f;border-radius:8px;background:var(--p2)}',
+    '#sxHub .sxFlagBox label{display:block;font-size:13px;font-weight:700;margin-bottom:6px;color:var(--lfg)}',
+    '#sxHub .sxFlagBox textarea{width:100%;box-sizing:border-box;min-height:52px;font:14px/1.4 Arial,Helvetica,sans-serif;padding:8px;border:1px solid var(--line);border-radius:6px;background:var(--p1,transparent);color:inherit;resize:vertical}',
+    '#sxHub .sxFlagBox .sxFlagAct{display:flex;flex-wrap:wrap;gap:6px;margin-top:8px}',
+    '#sxHub .sxFlagShow{margin:6px 0 10px;font-size:13px;color:#b3261e}',
+    'body.darkMode #sxHub .sxFlagShow{color:#f2a49c}',
+    '#sxHub .sxSq.s-fl{box-shadow:inset 0 -3px 0 #d9534f}',
+    '#sxHub .sxFlagsPanel{margin:8px 0;padding:10px 12px;border:1px solid var(--line);border-radius:8px;background:var(--p2)}',
+    '#sxHub .sxFlagsPanel textarea{width:100%;box-sizing:border-box;min-height:120px;font:12px/1.4 ui-monospace,Menlo,Consolas,monospace;padding:8px;border:1px solid var(--line);border-radius:6px;background:transparent;color:inherit}',
+    '#sxHub .sxFlagsPanel p{margin:0 0 6px;font-size:13px}',
     'body.darkMode #sxHub .sxStar.s-on{background:#3a2f12;border-color:#6d5a24;color:#f0cd6a}',
     '#sxHub .sxQ{font:500 17px/1.55 Arial,Helvetica,sans-serif;margin:0 0 14px;color:var(--ink);overflow-wrap:anywhere}',
     '#sxHub .sxN,#sxHub .sxcN{display:none}',
@@ -1854,7 +1867,7 @@
   var SUBJ = '', D = [], view = [], idx = 0, S = null, mounted = null, loading = false, stateOwner = '';
   var TPO = [], YRO = [], EXO = [], SFO = [], SHO = ['1st shifting', '2nd shifting', 'Other'], TYN = 0;
   function blankState() {
-    return { tab: 'year', f: { as: [], yr: [], sh: [], tp: [], ty: [], src: [], sf: [], more: [], rc: [] }, qx: '', ans: {}, hint: {}, star: {}, starT: {}, touch: 0, rDirty: 0, pos: {}, shuffle: 0, h: {}, rounds: [], mode: '', modeIds: null, reopened: {} };
+    return { tab: 'year', f: { as: [], yr: [], sh: [], tp: [], ty: [], src: [], sf: [], more: [], rc: [] }, qx: '', ans: {}, hint: {}, star: {}, starT: {}, fl: {}, touch: 0, rDirty: 0, pos: {}, shuffle: 0, h: {}, rounds: [], mode: '', modeIds: null, reopened: {} };
   }
   function owner() { try { return authToken && currentUser && currentUser.userId ? String(currentUser.userId) : ''; } catch(e){return '';} }
   function stateKey(code,who){return STORE_KEY+(who?who+'|':'guest|')+code;}
@@ -1916,7 +1929,7 @@
   /* Subjects with concept groups open in SBR mode; the other modes stay one tap away. */
   var SBR_FRONT = { PHARMA: 1, PATHO: 1 }, sbrOpen = false;
   function normalizeState(st) {
-    st.f=Object.assign(blankState().f,st.f||{});st.h=normalHistory(st.h);st.ans=st.ans||{};st.reopened=st.reopened||{};st.hint=st.hint||{};st.star=st.star||{};st.starT=st.starT||{};st.pos=st.pos||{};
+    st.f=Object.assign(blankState().f,st.f||{});st.h=normalHistory(st.h);st.ans=st.ans||{};st.reopened=st.reopened||{};st.hint=st.hint||{};st.star=st.star||{};st.starT=st.starT||{};st.fl=st.fl||{};st.pos=st.pos||{};
     if(!st.ord){st.ord=1;st.shuffle=0;} /* rounds used to be left shuffled; the default is newest batch first */
     // Legacy versions persisted an undated reopen flag forever, hiding verified
     // history on later visits. Keep only deliberate, timestamped retest flags.
@@ -2334,6 +2347,7 @@
     Object.keys(st.reopened || {}).forEach(function (id) { if (st.h[id]) doc.r[qh(id)] = Number(st.reopened[id]) || 0; });
     Object.keys(st.star || {}).forEach(function (id) { doc.s[qh(id)] = 1; });
     Object.keys(st.starT || {}).forEach(function (id) { doc.s[qh(id)] = st.star[id] ? st.starT[id] : -st.starT[id]; });
+    doc.fl = {}; Object.keys(st.fl || {}).forEach(function (id) { var f = st.fl[id]; if (f && f.t) doc.fl[id] = [f.t, String(f.n || '').slice(0, 300), f.d ? 1 : 0]; });
     var key = st.tab + JSON.stringify(st.f) + '|' + st.qx + '|' + st.shuffle + '|' + (st.mode || '');
     doc.sess = { tab: st.tab, f: st.f, qx: st.qx || '', sh: st.shuffle || 0, mode: st.mode || '',
       mi: st.mode && st.modeIds ? Object.keys(st.modeIds).map(qh).join('') : '', pos: st.pos[key] ? qh(st.pos[key]) : '' };
@@ -2341,8 +2355,9 @@
   }
   function roundMerge(x, y) {
     if (!x) return y; if (!y) return x;
-    var newer = (y.touch || 0) > (x.touch || 0) ? y : x, out = { v: 1, touch: newer.touch || 0, a: {}, r: {}, s: {}, sess: newer.sess || null, rounds: [] };
+    var newer = (y.touch || 0) > (x.touch || 0) ? y : x, out = { v: 1, touch: newer.touch || 0, a: {}, r: {}, s: {}, sess: newer.sess || null, rounds: [], fl: {} };
     [x, y].forEach(function (d) {
+      Object.keys(d.fl || {}).forEach(function (k) { var n = d.fl[k]; if (Array.isArray(n) && (!out.fl[k] || n[0] > out.fl[k][0])) out.fl[k] = n; });
       Object.keys(d.a).forEach(function (k) {
         var o = out.a[k], n = d.a[k]; if (!o) { out.a[k] = n; return; }
         var last = n[4] > o[4] ? n : o;
@@ -2359,7 +2374,7 @@
   function roundPack(doc) {
     var g = {}, keep = Object.keys(doc.a).sort(function (p, q) { return doc.a[q][4] - doc.a[p][4]; });
     Object.keys(doc.r).forEach(function (k) { var a = doc.a[k]; if (a && a[4] > doc.r[k]) return; var t = doc.r[k]; g[t] = (g[t] || '') + k; });
-    var out = { v: 1, touch: doc.touch, sess: doc.sess, rounds: doc.rounds, s: doc.s, r: g, a: {} };
+    var out = { v: 1, touch: doc.touch, sess: doc.sess, rounds: doc.rounds, s: doc.s, fl: doc.fl || {}, r: g, a: {} };
     var room = 280000 - JSON.stringify(out).length;
     for (var i = 0; i < keep.length; i++) { var row = doc.a[keep[i]]; room -= JSON.stringify(row).length + 10; if (room < 0) break; out.a[keep[i]] = row; }
     return out;
@@ -2367,7 +2382,7 @@
   function roundUnpack(raw) {
     if (!raw || raw.v !== 1) return null;
     var obj = function (o) { return o && typeof o === 'object' ? o : {}; };
-    var doc = { v: 1, touch: Number(raw.touch) || 0, sess: raw.sess || null, rounds: Array.isArray(raw.rounds) ? raw.rounds : [], a: {}, r: {}, s: obj(raw.s) }, a = obj(raw.a), r = obj(raw.r);
+    var doc = { v: 1, touch: Number(raw.touch) || 0, sess: raw.sess || null, rounds: Array.isArray(raw.rounds) ? raw.rounds : [], a: {}, r: {}, s: obj(raw.s), fl: obj(raw.fl) }, a = obj(raw.a), r = obj(raw.r);
     Object.keys(a).forEach(function (k) { if (Array.isArray(a[k]) && a[k][0] > 0) doc.a[k] = a[k]; });
     Object.keys(r).forEach(function (t) { hashes(r[t]).forEach(function (k) { doc.r[k] = Number(t) || 0; }); });
     return doc;
@@ -2387,6 +2402,10 @@
         if (Math.abs(s) > mine) { if (s > 0) st.star[q.id] = 1; else delete st.star[q.id]; st.starT[q.id] = Math.abs(s); } }
     });
     st.h = mergeHistory(st.h, rec); hydrateHistory();
+    st.fl = st.fl || {};
+    Object.keys(doc.fl || {}).forEach(function (fid) { var n = doc.fl[fid], o = st.fl[fid];
+      if (Array.isArray(n) && (!o || n[0] > (o.t || 0))) st.fl[fid] = { t: n[0], n: n[1] || '', d: n[2] ? 1 : 0 }; });
+    flagMirror();
     st.rounds = roundMerge({ a: {}, r: {}, s: {}, rounds: st.rounds || [] }, { a: {}, r: {}, s: {}, rounds: doc.rounds }).rounds;
     var x = doc.sess;
     if (x && sbrOpen && x.tab !== 'sbr') x = null; /* the hub opened in SBR; keep it there */
@@ -2466,6 +2485,49 @@
     if (S.star[q.id]) delete S.star[q.id]; else S.star[q.id] = 1;
     S.starT[q.id] = Date.now(); stay[q.id] = 1; touch();
   }
+  /* Mistake flags: marked per question, synced with the account like stars,
+     and mirrored on this device across subjects so they can be copied out. */
+  var FLAG_KEY = 'bmsom-sx-flags-v1', flagEdit = '';
+  function flagOn(id) { var f = S && S.fl && S.fl[id]; return !!(f && f.t && !f.d); }
+  function flagStore() { try { var o = JSON.parse(localStorage.getItem(FLAG_KEY) || '{}'); return o && typeof o === 'object' ? o : {}; } catch (e) { return {}; } }
+  function flagMirror() {
+    if (!SUBJ || !S) return;
+    var all = flagStore(), mine = {}, byId = {};
+    D.forEach(function (q) { byId[q.id] = q; });
+    Object.keys(S.fl || {}).forEach(function (id) {
+      var f = S.fl[id]; if (!f || !f.t || f.d) return;
+      var q = byId[id], old = all[SUBJ] && all[SUBJ][id] || {};
+      mine[id] = { t: f.t, n: f.n || '', yr: q ? q.yr : old.yr || '', tp: q ? q.tp : old.tp || '',
+        q: q ? plain(q.raw && q.raw.stem || '').replace(/\s+/g, ' ').slice(0, 140) : old.q || '' };
+    });
+    if (Object.keys(mine).length) all[SUBJ] = mine; else delete all[SUBJ];
+    try { localStorage.setItem(FLAG_KEY, JSON.stringify(all)); } catch (e) {}
+  }
+  function flagSet(q, on, note) {
+    var o = S.fl[q.id] || {};
+    S.fl[q.id] = { t: Date.now(), n: note == null ? (o.n || '') : String(note).trim().slice(0, 300), d: on ? 0 : 1 };
+    stay[q.id] = 1; flagMirror(); touch();
+  }
+  function flagCount() { var all = flagStore(), n = 0; Object.keys(all).forEach(function (k) { n += Object.keys(all[k] || {}).length; }); return n; }
+  function flagText() {
+    var all = flagStore(), rows = ['Subject\tQuestion ID\tFlagged at\tBatch\tTopic\tNote\tQuestion'];
+    Object.keys(all).sort().forEach(function (sj) {
+      Object.keys(all[sj]).sort(function (a, b) { return all[sj][a].t - all[sj][b].t; }).forEach(function (id) {
+        var f = all[sj][id], cl = function (v) { return String(v == null ? '' : v).replace(/[\t\r\n]+/g, ' ').trim(); };
+        rows.push([sj, id, new Date(f.t).toISOString().slice(0, 16).replace('T', ' '), cl(f.yr), cl(f.tp), cl(f.n), cl(f.q)].join('\t'));
+      });
+    });
+    return rows.join('\n');
+  }
+  function flagPanel(open) {
+    var pn = $('#sxFlagsPanel'); if (!pn) return;
+    if (!open) { pn.hidden = true; pn.innerHTML = ''; return; }
+    var n = flagCount();
+    pn.hidden = false;
+    pn.innerHTML = '<p><strong>' + n + ' flagged question' + (n === 1 ? '' : 's') + '</strong> on this device, every subject. Copy them and paste them in your chat so they get fixed.</p>' +
+      '<textarea id="sxFlagsText" readonly aria-label="Flagged questions">' + esc(flagText()) + '</textarea>' +
+      '<div class="sxFlagAct" style="display:flex;gap:6px;margin-top:8px"><button class="sxBtn" id="sxFlagsCopy">Copy</button><button class="sxBtn" id="sxFlagsClose">Close</button></div>';
+  }
 
   /* ---------- start screen: ask before starting ---------- */
   function idsCount(m) { var x = modeIds(m); return x ? Object.keys(x).length : 0; }
@@ -2530,6 +2592,7 @@
         var m = f.more[i];
         if (m === 'High-yield ★' && !q.hy) return false;
         if (m === 'Starred' && !S.star[q.id]) return false;
+        if (m === 'Flagged' && !flagOn(q.id)) return false;
         /* Answered and wrong mean answered anywhere, not just in this view:
            S.h carries the shared record, so a question done from a lesson
            samplex button is not offered again here as unanswered. */
@@ -2578,7 +2641,7 @@
      the next unanswered question. The order then holds still until the next
      change, so nothing moves mid-round. */
   var stay = {}, viewKey = null, behind = null, freshView = false;
-  function reviewing() { return S.f.more.some(function (m) { return m === 'Wrong' || m === 'Missed 2+' || m === 'Starred'; }); }
+  function reviewing() { return S.f.more.some(function (m) { return m === 'Wrong' || m === 'Missed 2+' || m === 'Starred' || m === 'Flagged'; }); }
   function computeView() {
     var key = posKey(), here = view[idx];
     freshView = key !== viewKey;
@@ -2710,8 +2773,8 @@
       '</div></div>';
   }
   function moreRow() {
-    var opts = ['High-yield ★', 'Starred', 'Unanswered', 'Wrong', 'Missed 2+'];
-    var counts = { 'High-yield ★': 0, Starred: 0, Unanswered: 0, Wrong: 0, 'Missed 2+': 0 };
+    var opts = ['High-yield ★', 'Starred', 'Flagged', 'Unanswered', 'Wrong', 'Missed 2+'];
+    var counts = { 'High-yield ★': 0, Starred: 0, Flagged: 0, Unanswered: 0, Wrong: 0, 'Missed 2+': 0 };
     var setSeen = {};
     D.forEach(function (q) {
       if (!pass(q, 'more')) return;
@@ -2719,6 +2782,7 @@
       var a = S.ans[q.id], h = grpH(q);
       if (q.hy) counts['High-yield ★']++;
       if (S.star[q.id]) counts.Starred++;
+      if (flagOn(q.id)) counts.Flagged++;
       if (!everAnswered(q)) counts.Unanswered++;
       if(grpLatest(q)&&!grpLatest(q).ok)counts.Wrong++;
       if (h && h.w >= 2) counts['Missed 2+']++;
@@ -2947,6 +3011,7 @@
     $('#sxScore').innerHTML = !a&&owner()&&historyStatus!=='ready' ? '<small>'+(historyStatus==='error'?'Saved responses not fully synced · Retry':'Checking saved responses…')+'</small>' : c + ' / ' + a + ' correct<small>' + a + ' of ' + view.length + ' answered</small>';
     var gs = $('#sxGstat'); if (gs) gs.textContent = a + ' answered · ' + (a ? Math.round(100 * c / a) : 0) + '%';
     $('#sxShuffle').classList.toggle('s-on', !!S.shuffle);
+    var fb = $('#sxFlagsBtn'); if (fb) { var fc = flagCount(); fb.hidden = !fc; fb.textContent = '⚑ Flags (' + fc + ')'; }
     [['sxMistakes', 'mistakes'], ['sxUnfinished', 'unfinished'], ['sxDues', 'dues']].forEach(function (b) {
       var el = $('#' + b[0]); if (el) el.classList.toggle('s-on', S.mode === b[1]);
     });
@@ -3014,7 +3079,7 @@
     var from = gridPage * GRID_PAGE, to = Math.min(view.length, from + GRID_PAGE);
     g.innerHTML = view.slice(from, to).map(function (q, k) {
       var i = from + k, x = visibleRecorded(q);
-      return '<button class="sxSq ' + (q.gen ? 's-gen ' : '') + (x ? (x.ok ? 's-ok' : 's-bad') : '') + (S.star[q.id] ? ' s-st' : '') + (i === idx ? ' s-cur' : '') + '" data-i="' + i + '" title="' + esc(q.yr + ' · ' + q.tp + sxRepeatGridLabel(q, SUBJ)) + '">' + (i + 1) + '</button>';
+      return '<button class="sxSq ' + (q.gen ? 's-gen ' : '') + (x ? (x.ok ? 's-ok' : 's-bad') : '') + (S.star[q.id] ? ' s-st' : '') + (flagOn(q.id) ? ' s-fl' : '') + (i === idx ? ' s-cur' : '') + '" data-i="' + i + '" title="' + esc(q.yr + ' · ' + q.tp + sxRepeatGridLabel(q, SUBJ)) + '">' + (i + 1) + '</button>';
     }).join('');
     var gp = $('#sxGpage');
     if (gp) gp.innerHTML = pages > 1
@@ -4024,7 +4089,12 @@ function comparisonBoxes(parts, neutralFace) {
       (q.ex && q.as && q.as !== q.tp ? '<span class="sxTag" title="' + esc(q.exRaw || q.ex) + '">' + esc(q.as) + '</span>' : '') +
       (!q.gen && q.sf && q.sf !== 'Source not recorded' && q.sf.toLowerCase() !== String(q.ex || '').toLowerCase() ? '<span class="sxTag s-sf" title="Source file: ' + esc(String(q.raw.sourceTitle || q.sf)) + '">\uD83D\uDCC4 ' + esc(q.sf.length > 38 ? q.sf.slice(0, 36) + '…' : q.sf) + '</span>' : '') +
       (q.hy ? '<span class="sxTag s-hy">★ High-yield</span>' : '') +
-      '<button class="sxStar ' + (S.star[q.id] ? 's-on' : '') + '" id="sxStarBtn" aria-pressed="' + !!S.star[q.id] + '">' + (S.star[q.id] ? '★ Starred' : '☆ Star') + '</button></div>' +
+      '<button class="sxStar ' + (S.star[q.id] ? 's-on' : '') + '" id="sxStarBtn" aria-pressed="' + !!S.star[q.id] + '">' + (S.star[q.id] ? '★ Starred' : '☆ Star') + '</button>' +
+      '<button class="sxFlag ' + (flagOn(q.id) ? 's-on' : '') + '" id="sxFlagBtn" aria-pressed="' + flagOn(q.id) + '" title="Mark this question for fixing">' + (flagOn(q.id) ? '⚑ Flagged' : '⚑ Flag mistake') + '</button></div>' +
+      (flagEdit === q.id && flagOn(q.id) ? '<div class="sxFlagBox"><label for="sxFlagNote">Flagged for fixing. What looks wrong? (optional)</label>' +
+        '<textarea id="sxFlagNote" maxlength="300" placeholder="Wrong key, typo, missing text, rationale…">' + esc(S.fl[q.id].n || '') + '</textarea>' +
+        '<div class="sxFlagAct"><button class="sxBtn" id="sxFlagSave">Save</button><button class="sxBtn" id="sxFlagDel">Remove flag</button></div></div>'
+       : flagOn(q.id) ? '<p class="sxFlagShow">⚑ Flagged for fixing' + (S.fl[q.id].n ? ': ' + esc(S.fl[q.id].n) : '') + '</p>' : '') +
       (qcs ? qcHead(q, qcs, x) : comparison ? comparisonBoxes(comparison,questionFace)+'<div class="sxQ"><span class="sxN">'+(idx+1)+'.</span>'+(comparison.prompt?questionFace(comparison.prompt,x):'<span class="sxSrOnly">Compare the displayed items.</span>')+'</div>' : caseBox ? sxCaseHeader(caseBox)+'<div class="sxQ"><span class="sxN">' + (idx + 1) + '.</span>' + questionFace(caseBox.prompt,x) + '</div>' : priorBox ? sxPriorHeader(priorBox,!!x)+'<div class="sxQ"><span class="sxN">'+(idx+1)+'.</span>'+questionFace(priorBox.followup,x)+'</div>' : cx ? sxcHead(cx,q)+'<div class="sxQ"><span class="sxN">'+(idx+1)+'.</span>'+questionFace(untangleOptions(sxTFClean(sxSimpleTFStem(printedMatchingStem(cx.prompt),simpleTF),!!tfl),r.choices,q.letters),x)+'</div>' : (function(){var m=sxmKnown(q,true), text=m?sxmCase(r.stem,m.directions,m.caseFoldDirections):r.stem, show=m&&text!==String(r.stem||"");return (show?sxmBox("Instructions",m.directions,x)+sxmBox("Shared case",m.sharedCaseText,x):"")+'<div class="sxQ"><span class="sxN">' + (idx + 1) + '.</span>' + questionFace(show?text:untangleOptions(sxTFClean(sxSimpleTFStem(printedMatchingStem(r.stem),simpleTF),!!tfl),r.choices,q.letters), x) + '</div>';})()) +
       (q.fig.length ? '<div class="sxFig">' + q.fig.map(function (f) { return img(f, 'Question figure'); }).join('') + '</div>' : '');
     if (q.open) {
@@ -4261,7 +4331,8 @@ function comparisonBoxes(parts, neutralFace) {
       '<div class="sxHead"><div class="sxHL"><div class="sxTitle" role="heading" aria-level="2">Samplex Hub · ' + esc(subjectName()) + '</div><p id="sxSub">Loading…</p><button class="sxBtn" id="sxSync" aria-live="polite">Waiting for response sync…</button>' + subjectSwitcher() + '</div><div class="sxBand">' + esc(SUBJ) + '</div></div>' +
       '<div class="sxBar"><div class="sxPill" id="sxScore">0 / 0 correct</div><div class="sxBtns">' +
       '<button class="sxBtn" id="sxRounds" title="Continue, new round, mistakes only and more">🔁 Change round</button>' +
-      '<button class="sxBtn" id="sxShuffle">🔀 Shuffle</button><button class="sxBtn" id="sxToLessons">Lessons ↓</button></div></div>' +
+      '<button class="sxBtn" id="sxShuffle">🔀 Shuffle</button><button class="sxBtn" id="sxToLessons">Lessons ↓</button><button class="sxBtn" id="sxFlagsBtn" hidden>⚑ Flags</button></div></div>' +
+      '<div class="sxFlagsPanel" id="sxFlagsPanel" hidden></div>' +
       '<div class="sxTabs" role="tablist"><button class="sxTab s-front" role="tab" data-tab="sbr">🧠 SBR mode</button><button class="sxTab" role="tab" data-tab="year">📅 By batch</button><button class="sxTab" role="tab" data-tab="type">🧩 By question type</button><button class="sxTab" role="tab" data-tab="exam">📝 By assessment</button><button class="sxTab" role="tab" data-tab="case">🩺 Case analysis</button><button class="sxTab" role="tab" data-tab="rep">🔁 Repeats only</button><button class="sxTab" role="tab" data-tab="trend">📈 Exam trends</button><button class="sxTab" role="tab" data-tab="stats">📊 Progress</button></div>' +
       '<div class="sxFiltBar"><button class="sxBtn sxFiltT" id="sxFiltToggle" aria-controls="sxFilters" aria-expanded="true">Filters<b id="sxFiltN"></b></button></div>' +
       '<div class="sxFilters" id="sxFilters"><div class="sxLoad" id="sxLoad" style="margin:0">Loading questions…</div></div>' +
@@ -4537,6 +4608,15 @@ function comparisonBoxes(parts, neutralFace) {
       case 'sxIdGradeWrong': sxIDGrade(false); break;
       case 'sxCountOk': var q = view[idx]; if (q && S.ans[q.id]) { S.ans[q.id].ok = true; soft(); } break;
       case 'sxStarBtn': var qs = view[idx]; if (qs) { toggleStar(qs); soft(); } break;
+      case 'sxFlagBtn': var qf = view[idx]; if (qf) { if (!flagOn(qf.id)) { flagSet(qf, true); flagEdit = qf.id; } else flagEdit = flagEdit === qf.id ? '' : qf.id; soft(); var na = $('#sxFlagNote'); if (na) na.focus(); } break;
+      case 'sxFlagSave': var qn = view[idx], ta = $('#sxFlagNote'); if (qn) { flagSet(qn, true, ta ? ta.value : ''); flagEdit = ''; soft(); var fbn = $('#sxFlagBtn'); if (fbn) fbn.focus(); } break;
+      case 'sxFlagDel': var qd = view[idx]; if (qd) { flagSet(qd, false); flagEdit = ''; soft(); var fbd = $('#sxFlagBtn'); if (fbd) fbd.focus(); } break;
+      case 'sxFlagsBtn': var pnl = $('#sxFlagsPanel'); flagPanel(pnl && pnl.hidden); break;
+      case 'sxFlagsClose': flagPanel(false); break;
+      case 'sxFlagsCopy': var txt = flagText(), tb = $('#sxFlagsText'), done = function () { t.textContent = 'Copied'; setTimeout(function () { t.textContent = 'Copy'; }, 1800); };
+        if (navigator.clipboard && navigator.clipboard.writeText) navigator.clipboard.writeText(txt).then(done, function () { if (tb) { tb.focus(); tb.select(); } });
+        else if (tb) { tb.focus(); tb.select(); try { document.execCommand('copy'); done(); } catch (e) {} }
+        break;
       case 'sxShuffle': S.shuffle = S.shuffle ? 0 : (Date.now() % 100000) + 1; touch(); all(); break;
       case 'sxRounds': askAgain(); break;
       case 'sxExitMode': exitMode(); break;
