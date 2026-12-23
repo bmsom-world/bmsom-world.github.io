@@ -4040,6 +4040,35 @@
 "bookTitle": "Katzung's Basic & Clinical Pharmacology",
 "bookEdition": "16e",
 "bookChapter": "Ch. 8 Cholinoceptor-Blocking Drugs"
+},
+{
+"id": "GEN-PHARMA-ANS-D030",
+"subject": "PHARMA",
+"topic": "Autonomic Nervous System",
+"lectureLabel": "Autonomic Nervous System",
+"questionType": "MCQ",
+"stem": "Atropine is contraindicated in an elderly man with:",
+"choices": {
+"A": "Bronchorrhea",
+"B": "Benign prostatic hyperplasia",
+"C": "Bradycardia",
+"D": "Organophosphate poisoning"
+},
+"correctAnswer": "B",
+"correctAnswerText": "Benign prostatic hyperplasia",
+"rationale": "Antimuscarinics relax the detrusor and can precipitate urinary retention in BPH; they can also trigger angle-closure glaucoma.",
+"choiceRationales": {
+"A": "Atropine dries **<u>secretions</u>**.",
+"B": "Correct. Atropine can cause **<u>urinary retention</u>** in BPH.",
+"C": "Atropine treats **<u>bradycardia</u>**.",
+"D": "Atropine treats **<u>organophosphate poisoning</u>**."
+},
+"questionBankCategory": "GENERATED",
+"origin": "GENERATED",
+"generationSource": "Written by Claude, patterned on this concept's samplex questions",
+"bookTitle": "Katzung's Basic & Clinical Pharmacology",
+"bookEdition": "16e",
+"bookChapter": "Ch. 8 Cholinoceptor-Blocking Drugs"
 }
 ],
 "Antimuscarinic uses: motion sickness, COPD, bladder, GI spasm": [
@@ -4240,6 +4269,35 @@
 "B": "**<u>Motion sickness</u>** is treated with scopolamine.",
 "C": "Myasthenia is treated with **<u>cholinesterase inhibitors</u>**.",
 "D": "Pilocarpine can slow the heart, not treat **<u>bradycardia</u>**."
+},
+"questionBankCategory": "GENERATED",
+"origin": "GENERATED",
+"generationSource": "Written by Claude, patterned on this concept's samplex questions",
+"bookTitle": "Katzung's Basic & Clinical Pharmacology",
+"bookEdition": "16e",
+"bookChapter": "Ch. 7 Cholinoceptor-Activating & Cholinesterase-Inhibiting Drugs"
+},
+{
+"id": "GEN-PHARMA-ANS-D029",
+"subject": "PHARMA",
+"topic": "Autonomic Nervous System",
+"lectureLabel": "Autonomic Nervous System",
+"questionType": "MCQ",
+"stem": "**<u>Bethanechol</u>** is used to treat:",
+"choices": {
+"A": "Urinary retention",
+"B": "Glaucoma emergency",
+"C": "Myasthenic crisis",
+"D": "Bradycardia"
+},
+"correctAnswer": "A",
+"correctAnswerText": "Urinary retention",
+"rationale": "Bethanechol is a muscarinic agonist resistant to cholinesterase that stimulates the detrusor and bowel; it is used for non-obstructive urinary retention and ileus.",
+"choiceRationales": {
+"A": "Correct. Bethanechol contracts the **<u>detrusor</u>**.",
+"B": "**<u>Pilocarpine</u>** is the muscarinic agonist used in glaucoma.",
+"C": "**<u>Myasthenic crisis</u>** is treated with cholinesterase inhibitors and support.",
+"D": "Muscarinic agonists cause **<u>bradycardia</u>**."
 },
 "questionBankCategory": "GENERATED",
 "origin": "GENERATED",
@@ -5041,6 +5099,35 @@
 "B": "Ketoacidosis is not a **<u>beta-blocker</u>** effect.",
 "C": "Beta blockade does not increase **<u>insulin release</u>**.",
 "D": "The main concern is masked hypoglycemia, not **<u>hyperglycemia</u>**."
+},
+"questionBankCategory": "GENERATED",
+"origin": "GENERATED",
+"generationSource": "Written by Claude, patterned on this concept's samplex questions",
+"bookTitle": "Katzung's Basic & Clinical Pharmacology",
+"bookEdition": "16e",
+"bookChapter": "Ch. 10 Adrenoceptor Antagonist Drugs"
+},
+{
+"id": "GEN-PHARMA-ANS-D031",
+"subject": "PHARMA",
+"topic": "Autonomic Nervous System",
+"lectureLabel": "Autonomic Nervous System",
+"questionType": "MCQ",
+"stem": "Beta blockers can mask which warning sign of **<u>hypoglycemia</u>**?",
+"choices": {
+"A": "Sweating",
+"B": "Confusion",
+"C": "Tremor and tachycardia",
+"D": "Hunger"
+},
+"correctAnswer": "C",
+"correctAnswerText": "Tremor and tachycardia",
+"rationale": "Tremor and tachycardia are beta-mediated, so beta blockers hide them; sweating is cholinergic sympathetic and remains.",
+"choiceRationales": {
+"A": "**<u>Sweating</u>** is cholinergic and persists.",
+"B": "**<u>Confusion</u>** is neuroglycopenic.",
+"C": "Correct. Beta blockade hides **<u>tremor and palpitations</u>**.",
+"D": "**<u>Hunger</u>** is not beta-mediated."
 },
 "questionBankCategory": "GENERATED",
 "origin": "GENERATED",
@@ -9589,6 +9676,35 @@
 "bookTitle": "Katzung's Basic & Clinical Pharmacology",
 "bookEdition": "16e",
 "bookChapter": "Ch. 26 Local Anesthetics"
+},
+{
+"id": "GEN-PHARMA-NSA-D024",
+"subject": "PHARMA",
+"topic": "NSAIDs, Analgesia and Anesthesia",
+"lectureLabel": "NSAIDs, Analgesia and Anesthesia",
+"questionType": "MCQ",
+"stem": "An allergic reaction is more common with **<u>ester</u>** local anesthetics because they:",
+"choices": {
+"A": "Last longer",
+"B": "Are metabolized to PABA",
+"C": "Are more lipid-soluble",
+"D": "Are metabolized in the liver"
+},
+"correctAnswer": "B",
+"correctAnswerText": "Are metabolized to PABA",
+"rationale": "Esters such as procaine and benzocaine are hydrolyzed by plasma cholinesterase to para-aminobenzoic acid, which is allergenic.",
+"choiceRationales": {
+"A": "Duration depends on **<u>protein binding</u>**.",
+"B": "Correct. Esters form **<u>PABA</u>**.",
+"C": "Lipid solubility sets **<u>potency</u>**, not allergy.",
+"D": "**<u>Amides</u>** are metabolized in the liver."
+},
+"questionBankCategory": "GENERATED",
+"origin": "GENERATED",
+"generationSource": "Written by Claude, patterned on this concept's samplex questions",
+"bookTitle": "Katzung's Basic & Clinical Pharmacology",
+"bookEdition": "16e",
+"bookChapter": "Ch. 26 Local Anesthetics"
 }
 ],
 "Inhaled anesthetics: MAC and speed of induction": [
@@ -9758,6 +9874,35 @@
 "B": "Airway **<u>reflexes</u>** are relatively preserved.",
 "C": "Correct. Ketamine **<u>stimulates the sympathetic system</u>**.",
 "D": "It raises **<u>heart rate</u>**."
+},
+"questionBankCategory": "GENERATED",
+"origin": "GENERATED",
+"generationSource": "Written by Claude, patterned on this concept's samplex questions",
+"bookTitle": "Katzung's Basic & Clinical Pharmacology",
+"bookEdition": "16e",
+"bookChapter": "Ch. 25 General Anesthetics"
+},
+{
+"id": "GEN-PHARMA-NSA-D025",
+"subject": "PHARMA",
+"topic": "NSAIDs, Analgesia and Anesthesia",
+"lectureLabel": "NSAIDs, Analgesia and Anesthesia",
+"questionType": "MCQ",
+"stem": "**<u>Etomidate</u>** is chosen for induction in unstable patients because it:",
+"choices": {
+"A": "Has minimal cardiovascular depression",
+"B": "Stimulates the adrenal cortex",
+"C": "Provides strong analgesia",
+"D": "Suppresses vomiting"
+},
+"correctAnswer": "A",
+"correctAnswerText": "Has minimal cardiovascular depression",
+"rationale": "Etomidate keeps blood pressure and cardiac output stable, but it inhibits 11-beta-hydroxylase and suppresses adrenal steroid synthesis.",
+"choiceRationales": {
+"A": "Correct. Etomidate causes little **<u>cardiovascular depression</u>**.",
+"B": "It **<u>suppresses</u>** adrenal steroid synthesis.",
+"C": "**<u>Ketamine</u>** provides analgesia; etomidate does not.",
+"D": "Etomidate causes **<u>nausea and vomiting</u>**."
 },
 "questionBankCategory": "GENERATED",
 "origin": "GENERATED",
@@ -11282,6 +11427,35 @@
 "bookTitle": "Katzung's Basic & Clinical Pharmacology",
 "bookEdition": "16e",
 "bookChapter": "Ch. 29 Antipsychotic Agents & Lithium"
+},
+{
+"id": "GEN-PHARMA-PSY-D019",
+"subject": "PHARMA",
+"topic": "Psychopharmacology Drugs",
+"lectureLabel": "Psychopharmacology Drugs",
+"questionType": "MCQ",
+"stem": "**<u>Thioridazine</u>** is linked to which adverse effect?",
+"choices": {
+"A": "Retinal pigment deposits",
+"B": "Hyperglycemia",
+"C": "Corneal deposits",
+"D": "Agranulocytosis"
+},
+"correctAnswer": "A",
+"correctAnswerText": "Retinal pigment deposits",
+"rationale": "Thioridazine at high doses causes pigmentary retinopathy and QT prolongation; chlorpromazine causes corneal and lens deposits.",
+"choiceRationales": {
+"A": "Correct. Thioridazine causes **<u>retinal</u>** pigment deposits.",
+"B": "**<u>Hyperglycemia</u>** is linked to olanzapine and clozapine.",
+"C": "**<u>Corneal deposits</u>** follow chlorpromazine.",
+"D": "**<u>Agranulocytosis</u>** is classic for clozapine."
+},
+"questionBankCategory": "GENERATED",
+"origin": "GENERATED",
+"generationSource": "Written by Claude, patterned on this concept's samplex questions",
+"bookTitle": "Katzung's Basic & Clinical Pharmacology",
+"bookEdition": "16e",
+"bookChapter": "Ch. 29 Antipsychotic Agents & Lithium"
 }
 ],
 "Atypical antipsychotics: 5-HT2A/D2 profile, clozapine, aripiprazole, quetiapine": [
@@ -11698,6 +11872,35 @@
 "bookTitle": "Katzung's Basic & Clinical Pharmacology",
 "bookEdition": "16e",
 "bookChapter": "Ch. 30 Antidepressant Agents"
+},
+{
+"id": "GEN-PHARMA-PSY-D020",
+"subject": "PHARMA",
+"topic": "Psychopharmacology Drugs",
+"lectureLabel": "Psychopharmacology Drugs",
+"questionType": "MCQ",
+"stem": "Which antidepressant is least likely to cause **<u>sexual dysfunction</u>**?",
+"choices": {
+"A": "Venlafaxine",
+"B": "Bupropion",
+"C": "Paroxetine",
+"D": "Sertraline"
+},
+"correctAnswer": "B",
+"correctAnswerText": "Bupropion",
+"rationale": "Bupropion inhibits dopamine and norepinephrine reuptake and has little serotonergic effect, so it rarely causes sexual dysfunction or weight gain.",
+"choiceRationales": {
+"A": "**<u>SNRIs</u>** commonly cause sexual dysfunction.",
+"B": "Correct. **<u>Bupropion</u>** spares sexual function.",
+"C": "**<u>Paroxetine</u>** commonly causes sexual dysfunction.",
+"D": "**<u>SSRIs</u>** commonly cause sexual dysfunction."
+},
+"questionBankCategory": "GENERATED",
+"origin": "GENERATED",
+"generationSource": "Written by Claude, patterned on this concept's samplex questions",
+"bookTitle": "Katzung's Basic & Clinical Pharmacology",
+"bookEdition": "16e",
+"bookChapter": "Ch. 30 Antidepressant Agents"
 }
 ],
 "Lithium and mood stabilizers for bipolar disorder": [
@@ -11787,6 +11990,35 @@
 "bookTitle": "Katzung's Basic & Clinical Pharmacology",
 "bookEdition": "16e",
 "bookChapter": "Ch. 29 Antipsychotic Agents & Lithium"
+},
+{
+"id": "GEN-PHARMA-PSY-D018",
+"subject": "PHARMA",
+"topic": "Psychopharmacology Drugs",
+"lectureLabel": "Psychopharmacology Drugs",
+"questionType": "MCQ",
+"stem": "Before starting **<u>lithium</u>**, which tests are needed?",
+"choices": {
+"A": "Liver enzymes only",
+"B": "Lipid profile",
+"C": "Kidney and thyroid function",
+"D": "Blood glucose only"
+},
+"correctAnswer": "C",
+"correctAnswerText": "Kidney and thyroid function",
+"rationale": "Lithium is cleared by the kidney and can cause hypothyroidism and nephrogenic diabetes insipidus, so renal and thyroid function are checked at baseline and during therapy.",
+"choiceRationales": {
+"A": "**<u>Valproate</u>** needs liver monitoring.",
+"B": "**<u>Lipids</u>** matter for atypical antipsychotics.",
+"C": "Correct. Check **<u>renal and thyroid</u>** function.",
+"D": "**<u>Glucose</u>** monitoring suits atypical antipsychotics."
+},
+"questionBankCategory": "GENERATED",
+"origin": "GENERATED",
+"generationSource": "Written by Claude, patterned on this concept's samplex questions",
+"bookTitle": "Katzung's Basic & Clinical Pharmacology",
+"bookEdition": "16e",
+"bookChapter": "Ch. 29 Antipsychotic Agents & Lithium"
 }
 ],
 "Benzodiazepines: choice, duration and anxiety use": [
@@ -11840,6 +12072,35 @@
 "B": "**<u>Clonazepam</u>** is long-acting.",
 "C": "**<u>Diazepam</u>** is long-acting through metabolites.",
 "D": "Correct. **<u>Alprazolam</u>** is fast and short-acting."
+},
+"questionBankCategory": "GENERATED",
+"origin": "GENERATED",
+"generationSource": "Written by Claude, patterned on this concept's samplex questions",
+"bookTitle": "Katzung's Basic & Clinical Pharmacology",
+"bookEdition": "16e",
+"bookChapter": "Ch. 22 Sedative-Hypnotic Drugs"
+},
+{
+"id": "GEN-PHARMA-PSY-D021",
+"subject": "PHARMA",
+"topic": "Psychopharmacology Drugs",
+"lectureLabel": "Psychopharmacology Drugs",
+"questionType": "MCQ",
+"stem": "Which drug is a non-benzodiazepine **<u>hypnotic</u>** acting at the BZ1 site?",
+"choices": {
+"A": "Buspirone",
+"B": "Hydroxyzine",
+"C": "Ramelteon",
+"D": "Zolpidem"
+},
+"correctAnswer": "D",
+"correctAnswerText": "Zolpidem",
+"rationale": "Zolpidem, zaleplon and eszopiclone bind the benzodiazepine site of GABA-A receptors containing alpha-1 subunits; flumazenil reverses them.",
+"choiceRationales": {
+"A": "**<u>Buspirone</u>** is a 5-HT1A partial agonist.",
+"B": "**<u>Hydroxyzine</u>** is an H1 antagonist.",
+"C": "**<u>Ramelteon</u>** is a melatonin agonist.",
+"D": "Correct. **<u>Zolpidem</u>** acts at the BZ1 site."
 },
 "questionBankCategory": "GENERATED",
 "origin": "GENERATED",
@@ -13111,6 +13372,35 @@
 "bookTitle": "Katzung's Basic & Clinical Pharmacology",
 "bookEdition": "16e",
 "bookChapter": "Ch. 20 Drugs Used in Asthma"
+},
+{
+"id": "GEN-PHARMA-RES-D021",
+"subject": "PHARMA",
+"topic": "Respiratory Drugs",
+"lectureLabel": "Respiratory Drugs",
+"questionType": "MCQ",
+"stem": "Inhaled **<u>ipratropium</u>** causes few systemic effects because it is:",
+"choices": {
+"A": "Rapidly metabolized in the lung",
+"B": "A quaternary amine poorly absorbed",
+"C": "Given in very small doses only",
+"D": "A beta-2 agonist"
+},
+"correctAnswer": "B",
+"correctAnswerText": "A quaternary amine poorly absorbed",
+"rationale": "Ipratropium is a quaternary ammonium compound, so little crosses mucosa or the blood-brain barrier; dry mouth is the main adverse effect.",
+"choiceRationales": {
+"A": "It is not **<u>rapidly metabolized</u>** in the lung.",
+"B": "Correct. As a **<u>quaternary amine</u>** it is poorly absorbed.",
+"C": "Dose size is not the **<u>main reason</u>**.",
+"D": "It is a **<u>muscarinic antagonist</u>**."
+},
+"questionBankCategory": "GENERATED",
+"origin": "GENERATED",
+"generationSource": "Written by Claude, patterned on this concept's samplex questions",
+"bookTitle": "Katzung's Basic & Clinical Pharmacology",
+"bookEdition": "16e",
+"bookChapter": "Ch. 20 Drugs Used in Asthma"
 }
 ],
 "SABA + ipratropium: additive bronchodilation": [
@@ -13439,6 +13729,35 @@
 "B": "Acting peripherally as a local anesthetic is how **<u>benzonatate</u>** works.",
 "C": "Correct. **<u>Dextromethorphan</u>** acts on the medullary cough center and gives no opioid analgesia.",
 "D": "**<u>Dextromethorphan</u>** does not act on bronchial smooth muscle."
+},
+"questionBankCategory": "GENERATED",
+"origin": "GENERATED",
+"generationSource": "Written by Claude, patterned on this concept's samplex questions",
+"bookTitle": "Katzung's Basic & Clinical Pharmacology",
+"bookEdition": "16e",
+"bookChapter": "Ch. 31 Opioid Agonists & Antagonists"
+},
+{
+"id": "GEN-PHARMA-RES-D022",
+"subject": "PHARMA",
+"topic": "Respiratory Drugs",
+"lectureLabel": "Respiratory Drugs",
+"questionType": "MCQ",
+"stem": "**<u>Dextromethorphan</u>** differs from codeine in that it:",
+"choices": {
+"A": "Is not analgesic",
+"B": "Is a stronger analgesic",
+"C": "Acts peripherally only",
+"D": "Causes more constipation"
+},
+"correctAnswer": "A",
+"correctAnswerText": "Is not analgesic",
+"rationale": "Dextromethorphan is a nonanalgesic NMDA-antagonist antitussive with low addiction potential at usual doses.",
+"choiceRationales": {
+"A": "Correct. It is **<u>nonanalgesic</u>** and rarely addictive.",
+"B": "It has **<u>no analgesic</u>** action.",
+"C": "It acts **<u>centrally</u>** on the cough center.",
+"D": "It causes **<u>less constipation</u>**."
 },
 "questionBankCategory": "GENERATED",
 "origin": "GENERATED",
