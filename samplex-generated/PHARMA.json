@@ -26271,6 +26271,35 @@
 "bookTitle": "Katzung's Basic & Clinical Pharmacology",
 "bookEdition": "16e",
 "bookChapter": "Ch. 52 Antiprotozoal Drugs"
+},
+{
+"id": "GEN-PHARMA-PAR-D001",
+"subject": "PHARMA",
+"topic": "Antimalarials, Antiprotozoals, Antihelmintics",
+"lectureLabel": "Antimalarials, Antiprotozoals, Antihelmintics",
+"questionType": "MCQ",
+"stem": "Which drug kills dormant liver hypnozoites of P. vivax?",
+"choices": {
+"A": "Artesunate",
+"B": "Mefloquine",
+"C": "Chloroquine",
+"D": "Primaquine"
+},
+"correctAnswer": "D",
+"correctAnswerText": "Primaquine",
+"rationale": "Primaquine and tafenoquine are tissue schizonticides that eradicate hypnozoites, preventing relapse; the others act on blood stages.",
+"choiceRationales": {
+"A": "Artesunate acts on blood stages.",
+"B": "Mefloquine acts on blood stages.",
+"C": "Chloroquine acts on blood stages.",
+"D": "Correct. **<u>Primaquine</u>** kills hypnozoites."
+},
+"questionBankCategory": "GENERATED",
+"origin": "GENERATED",
+"generationSource": "Written by Claude, patterned on this concept's samplex questions",
+"bookTitle": "Katzung's Basic & Clinical Pharmacology",
+"bookEdition": "16e",
+"bookChapter": "Ch. 52 Antiprotozoal Drugs"
 }
 ],
 "Primaquine and tafenoquine: radical cure and G6PD hemolysis": [
@@ -26326,6 +26355,35 @@
 "B": "Hypnozoites are killed by primaquine or tafenoquine; chloroquine acts only on blood stages.",
 "C": "DHFR is inhibited by pyrimethamine and proguanil, which block parasite folate synthesis.",
 "D": "Mitochondrial electron transport is blocked by atovaquone at the cytochrome bc1 complex."
+},
+"questionBankCategory": "GENERATED",
+"origin": "GENERATED",
+"generationSource": "Written by Claude, patterned on this concept's samplex questions",
+"bookTitle": "Katzung's Basic & Clinical Pharmacology",
+"bookEdition": "16e",
+"bookChapter": "Ch. 52 Antiprotozoal Drugs"
+},
+{
+"id": "GEN-PHARMA-PAR-D002",
+"subject": "PHARMA",
+"topic": "Antimalarials, Antiprotozoals, Antihelmintics",
+"lectureLabel": "Antimalarials, Antiprotozoals, Antihelmintics",
+"questionType": "MCQ",
+"stem": "Chloroquine resistance in P. falciparum is mainly due to:",
+"choices": {
+"A": "Loss of thymidine kinase",
+"B": "Altered PBPs",
+"C": "Mutations in the PfCRT transporter",
+"D": "DHFR mutations"
+},
+"correctAnswer": "C",
+"correctAnswerText": "Mutations in the PfCRT transporter",
+"rationale": "PfCRT mutations pump chloroquine out of the parasite food vacuole; DHFR mutations cause pyrimethamine resistance.",
+"choiceRationales": {
+"A": "Thymidine kinase loss causes acyclovir resistance.",
+"B": "Altered PBPs cause MRSA.",
+"C": "Correct. **<u>PfCRT</u>** mutations cause resistance.",
+"D": "DHFR mutations affect pyrimethamine."
 },
 "questionBankCategory": "GENERATED",
 "origin": "GENERATED",
@@ -26393,6 +26451,35 @@
 "bookTitle": "Katzung's Basic & Clinical Pharmacology",
 "bookEdition": "16e",
 "bookChapter": "Ch. 52 Antiprotozoal Drugs"
+},
+{
+"id": "GEN-PHARMA-PAR-D003",
+"subject": "PHARMA",
+"topic": "Antimalarials, Antiprotozoals, Antihelmintics",
+"lectureLabel": "Antimalarials, Antiprotozoals, Antihelmintics",
+"questionType": "MCQ",
+"stem": "IV quinine in severe malaria requires glucose monitoring because it causes:",
+"choices": {
+"A": "Hyperglycemia",
+"B": "Hypoglycemia",
+"C": "Hypercalcemia",
+"D": "Hyperkalemia"
+},
+"correctAnswer": "B",
+"correctAnswerText": "Hypoglycemia",
+"rationale": "Quinine stimulates insulin release, causing hypoglycemia, especially in pregnant women and children.",
+"choiceRationales": {
+"A": "It lowers, not raises, glucose.",
+"B": "Correct. Quinine causes **<u>hypoglycemia</u>**.",
+"C": "Hypercalcemia is not typical.",
+"D": "Hyperkalemia is not typical."
+},
+"questionBankCategory": "GENERATED",
+"origin": "GENERATED",
+"generationSource": "Written by Claude, patterned on this concept's samplex questions",
+"bookTitle": "Katzung's Basic & Clinical Pharmacology",
+"bookEdition": "16e",
+"bookChapter": "Ch. 52 Antiprotozoal Drugs"
 }
 ],
 "Artemisinins and combination therapy for falciparum malaria": [
@@ -26424,6 +26511,35 @@
 "bookTitle": "Katzung's Basic & Clinical Pharmacology",
 "bookEdition": "16e",
 "bookChapter": "Ch. 52 Antiprotozoal Drugs"
+},
+{
+"id": "GEN-PHARMA-PAR-D004",
+"subject": "PHARMA",
+"topic": "Antimalarials, Antiprotozoals, Antihelmintics",
+"lectureLabel": "Antimalarials, Antiprotozoals, Antihelmintics",
+"questionType": "MCQ",
+"stem": "The drug of choice for severe falciparum malaria is:",
+"choices": {
+"A": "Oral chloroquine",
+"B": "IV artesunate",
+"C": "Oral primaquine",
+"D": "Oral doxycycline alone"
+},
+"correctAnswer": "B",
+"correctAnswerText": "IV artesunate",
+"rationale": "IV artesunate clears parasites quickly and lowers mortality compared with quinine; oral ACT follows once the patient can swallow.",
+"choiceRationales": {
+"A": "Chloroquine resistance is common.",
+"B": "Correct. **<u>IV artesunate</u>** is first-line.",
+"C": "Primaquine is a tissue schizonticide.",
+"D": "Doxycycline is too slow alone."
+},
+"questionBankCategory": "GENERATED",
+"origin": "GENERATED",
+"generationSource": "Written by Claude, patterned on this concept's samplex questions",
+"bookTitle": "Katzung's Basic & Clinical Pharmacology",
+"bookEdition": "16e",
+"bookChapter": "Ch. 52 Antiprotozoal Drugs"
 }
 ],
 "Malaria chemoprophylaxis for travelers": [
@@ -26448,6 +26564,35 @@
 "B": "Quinine is not used for prophylaxis.",
 "C": "Primaquine is not used that way here.",
 "D": "Correct. Atovaquone–proguanil is daily."
+},
+"questionBankCategory": "GENERATED",
+"origin": "GENERATED",
+"generationSource": "Written by Claude, patterned on this concept's samplex questions",
+"bookTitle": "Katzung's Basic & Clinical Pharmacology",
+"bookEdition": "16e",
+"bookChapter": "Ch. 52 Antiprotozoal Drugs"
+},
+{
+"id": "GEN-PHARMA-PAR-D005",
+"subject": "PHARMA",
+"topic": "Antimalarials, Antiprotozoals, Antihelmintics",
+"lectureLabel": "Antimalarials, Antiprotozoals, Antihelmintics",
+"questionType": "MCQ",
+"stem": "Atovaquone-proguanil for prophylaxis is continued for how long after leaving the malarious area?",
+"choices": {
+"A": "6 months",
+"B": "4 weeks",
+"C": "7 days",
+"D": "Not continued"
+},
+"correctAnswer": "C",
+"correctAnswerText": "7 days",
+"rationale": "Atovaquone-proguanil also kills liver-stage parasites, so it is stopped 7 days after return; doxycycline and mefloquine are continued for 4 weeks.",
+"choiceRationales": {
+"A": "6 months is not used.",
+"B": "4 weeks applies to doxycycline and mefloquine.",
+"C": "Correct. Continue for **<u>7 days</u>**.",
+"D": "It is continued briefly."
 },
 "questionBankCategory": "GENERATED",
 "origin": "GENERATED",
@@ -26579,6 +26724,35 @@
 "bookTitle": "Katzung's Basic & Clinical Pharmacology",
 "bookEdition": "16e",
 "bookChapter": "Ch. 52 Antiprotozoal Drugs"
+},
+{
+"id": "GEN-PHARMA-PAR-D006",
+"subject": "PHARMA",
+"topic": "Antimalarials, Antiprotozoals, Antihelmintics",
+"lectureLabel": "Antimalarials, Antiprotozoals, Antihelmintics",
+"questionType": "MCQ",
+"stem": "Which drug is a luminal amebicide?",
+"choices": {
+"A": "Paromomycin",
+"B": "Metronidazole",
+"C": "Tinidazole",
+"D": "Chloroquine"
+},
+"correctAnswer": "A",
+"correctAnswerText": "Paromomycin",
+"rationale": "Paromomycin, diloxanide furoate and iodoquinol act in the gut lumen to clear cysts; metronidazole and tinidazole treat tissue invasion.",
+"choiceRationales": {
+"A": "Correct. **<u>Paromomycin</u>** is a luminal agent.",
+"B": "Metronidazole is a tissue amebicide.",
+"C": "Tinidazole is a tissue amebicide.",
+"D": "Chloroquine was used for liver abscess."
+},
+"questionBankCategory": "GENERATED",
+"origin": "GENERATED",
+"generationSource": "Written by Claude, patterned on this concept's samplex questions",
+"bookTitle": "Katzung's Basic & Clinical Pharmacology",
+"bookEdition": "16e",
+"bookChapter": "Ch. 52 Antiprotozoal Drugs"
 }
 ],
 "Metronidazole: mechanism, disulfiram reaction, trichomoniasis": [
@@ -26672,6 +26846,35 @@
 "bookTitle": "Katzung's Basic & Clinical Pharmacology",
 "bookEdition": "16e",
 "bookChapter": "Ch. 53 Clinical Pharmacology of the Antihelminthic Drugs"
+},
+{
+"id": "GEN-PHARMA-PAR-D008",
+"subject": "PHARMA",
+"topic": "Antimalarials, Antiprotozoals, Antihelmintics",
+"lectureLabel": "Antimalarials, Antiprotozoals, Antihelmintics",
+"questionType": "MCQ",
+"stem": "Neurocysticercosis treatment with albendazole is given with:",
+"choices": {
+"A": "Beta blockers",
+"B": "Antihistamines only",
+"C": "Antacids",
+"D": "Corticosteroids"
+},
+"correctAnswer": "D",
+"correctAnswerText": "Corticosteroids",
+"rationale": "Killing cysts in the brain causes inflammation and edema, so dexamethasone or prednisolone is given; antiseizure drugs are added as needed.",
+"choiceRationales": {
+"A": "Beta blockers have no role.",
+"B": "Antihistamines are not enough.",
+"C": "Antacids have no role.",
+"D": "Correct. **<u>Corticosteroids</u>** reduce inflammation."
+},
+"questionBankCategory": "GENERATED",
+"origin": "GENERATED",
+"generationSource": "Written by Claude, patterned on this concept's samplex questions",
+"bookTitle": "Katzung's Basic & Clinical Pharmacology",
+"bookEdition": "16e",
+"bookChapter": "Ch. 53 Clinical Pharmacology of the Antihelminthic Drugs"
 }
 ],
 "Ivermectin and DEC: filariasis, onchocerciasis, strongyloidiasis, Mazzotti": [
@@ -26696,6 +26899,35 @@
 "B": "Pyrantel treats pinworm and roundworm but is not effective against Strongyloides.",
 "C": "Metronidazole treats protozoa such as Giardia and Entamoeba; it has no effect on nematodes.",
 "D": "Correct. Ivermectin is first-line for Strongyloides and prevents hyperinfection in at-risk patients."
+},
+"questionBankCategory": "GENERATED",
+"origin": "GENERATED",
+"generationSource": "Written by Claude, patterned on this concept's samplex questions",
+"bookTitle": "Katzung's Basic & Clinical Pharmacology",
+"bookEdition": "16e",
+"bookChapter": "Ch. 53 Clinical Pharmacology of the Antihelminthic Drugs"
+},
+{
+"id": "GEN-PHARMA-PAR-D007",
+"subject": "PHARMA",
+"topic": "Antimalarials, Antiprotozoals, Antihelmintics",
+"lectureLabel": "Antimalarials, Antiprotozoals, Antihelmintics",
+"questionType": "MCQ",
+"stem": "DEC is avoided in onchocerciasis because it causes:",
+"choices": {
+"A": "Severe Mazzotti reaction",
+"B": "Hemolysis",
+"C": "Seizures only",
+"D": "Hypoglycemia"
+},
+"correctAnswer": "A",
+"correctAnswerText": "Severe Mazzotti reaction",
+"rationale": "Rapid microfilarial killing by DEC triggers intense inflammation (Mazzotti reaction) and eye damage; ivermectin is used instead.",
+"choiceRationales": {
+"A": "Correct. DEC causes a severe **<u>Mazzotti reaction</u>**.",
+"B": "Hemolysis is linked to primaquine.",
+"C": "Seizures are not the main concern.",
+"D": "Hypoglycemia is linked to quinine."
 },
 "questionBankCategory": "GENERATED",
 "origin": "GENERATED",
@@ -26760,6 +26992,35 @@
 "B": "Correct. Antimetabolites block DNA synthesis, so they act in the S phase.",
 "C": "Anthracyclines intercalate DNA and generate free radicals across the cycle, so they are largely nonspecific.",
 "D": "Platinum agents form DNA cross-links in any phase and are cell-cycle nonspecific."
+},
+"questionBankCategory": "GENERATED",
+"origin": "GENERATED",
+"generationSource": "Written by Claude, patterned on this concept's samplex questions",
+"bookTitle": "Katzung's Basic & Clinical Pharmacology",
+"bookEdition": "16e",
+"bookChapter": "Ch. 54 Cancer Chemotherapy"
+},
+{
+"id": "GEN-PHARMA-ONC-D001",
+"subject": "PHARMA",
+"topic": "Antineoplastic Agents",
+"lectureLabel": "Antineoplastic Agents",
+"questionType": "MCQ",
+"stem": "Which anticancer drug class is cell-cycle NONSPECIFIC?",
+"choices": {
+"A": "Antimetabolites",
+"B": "Taxanes",
+"C": "Vinca alkaloids",
+"D": "Alkylating agents"
+},
+"correctAnswer": "D",
+"correctAnswerText": "Alkylating agents",
+"rationale": "Alkylating agents and anthracyclines damage cells in any phase; antimetabolites act in S phase and vinca alkaloids and taxanes in M phase.",
+"choiceRationales": {
+"A": "Antimetabolites are S-phase specific.",
+"B": "Taxanes are M-phase specific.",
+"C": "Vinca alkaloids are M-phase specific.",
+"D": "Correct. **<u>Alkylating agents</u>** are nonspecific."
 },
 "questionBankCategory": "GENERATED",
 "origin": "GENERATED",
@@ -26891,6 +27152,35 @@
 "bookTitle": "Katzung's Basic & Clinical Pharmacology",
 "bookEdition": "16e",
 "bookChapter": "Ch. 54 Cancer Chemotherapy"
+},
+{
+"id": "GEN-PHARMA-ONC-D002",
+"subject": "PHARMA",
+"topic": "Antineoplastic Agents",
+"lectureLabel": "Antineoplastic Agents",
+"questionType": "MCQ",
+"stem": "5-Fluorouracil works by inhibiting:",
+"choices": {
+"A": "Thymidylate synthase",
+"B": "Topoisomerase II",
+"C": "Dihydrofolate reductase",
+"D": "Tubulin polymerization"
+},
+"correctAnswer": "A",
+"correctAnswerText": "Thymidylate synthase",
+"rationale": "5-FU is converted to FdUMP, which inhibits thymidylate synthase; leucovorin enhances this binding.",
+"choiceRationales": {
+"A": "Correct. 5-FU inhibits **<u>thymidylate synthase</u>**.",
+"B": "Etoposide inhibits topoisomerase II.",
+"C": "Methotrexate inhibits DHFR.",
+"D": "Vinca alkaloids inhibit tubulin polymerization."
+},
+"questionBankCategory": "GENERATED",
+"origin": "GENERATED",
+"generationSource": "Written by Claude, patterned on this concept's samplex questions",
+"bookTitle": "Katzung's Basic & Clinical Pharmacology",
+"bookEdition": "16e",
+"bookChapter": "Ch. 54 Cancer Chemotherapy"
 }
 ],
 "Anthracyclines: cardiotoxicity, dexrazoxane, radiation recall": [
@@ -26915,6 +27205,35 @@
 "B": "Pulmonary fibrosis is the dose-limiting toxicity of bleomycin, not doxorubicin.",
 "C": "Peripheral neuropathy limits vincristine, taxanes and cisplatin rather than doxorubicin.",
 "D": "Correct. Cumulative doxorubicin damages myocytes through free radicals, causing dilated cardiomyopathy."
+},
+"questionBankCategory": "GENERATED",
+"origin": "GENERATED",
+"generationSource": "Written by Claude, patterned on this concept's samplex questions",
+"bookTitle": "Katzung's Basic & Clinical Pharmacology",
+"bookEdition": "16e",
+"bookChapter": "Ch. 54 Cancer Chemotherapy"
+},
+{
+"id": "GEN-PHARMA-ONC-D003",
+"subject": "PHARMA",
+"topic": "Antineoplastic Agents",
+"lectureLabel": "Antineoplastic Agents",
+"questionType": "MCQ",
+"stem": "Dexrazoxane is given with doxorubicin to:",
+"choices": {
+"A": "Reduce cardiotoxicity",
+"B": "Reduce nausea",
+"C": "Prevent neuropathy",
+"D": "Prevent hemorrhagic cystitis"
+},
+"correctAnswer": "A",
+"correctAnswerText": "Reduce cardiotoxicity",
+"rationale": "Dexrazoxane chelates iron and reduces free-radical damage to heart muscle from anthracyclines.",
+"choiceRationales": {
+"A": "Correct. It reduces **<u>cardiotoxicity</u>**.",
+"B": "Antiemetics reduce nausea.",
+"C": "It does not prevent neuropathy.",
+"D": "Mesna prevents cystitis."
 },
 "questionBankCategory": "GENERATED",
 "origin": "GENERATED",
@@ -27015,6 +27334,35 @@
 "bookTitle": "Katzung's Basic & Clinical Pharmacology",
 "bookEdition": "16e",
 "bookChapter": "Ch. 54 Cancer Chemotherapy"
+},
+{
+"id": "GEN-PHARMA-ONC-D004",
+"subject": "PHARMA",
+"topic": "Antineoplastic Agents",
+"lectureLabel": "Antineoplastic Agents",
+"questionType": "MCQ",
+"stem": "Which platinum drug causes less nephrotoxicity but more marrow suppression than cisplatin?",
+"choices": {
+"A": "Oxaliplatin",
+"B": "Carboplatin",
+"C": "Bleomycin",
+"D": "Vincristine"
+},
+"correctAnswer": "B",
+"correctAnswerText": "Carboplatin",
+"rationale": "Carboplatin is less nephrotoxic, ototoxic and emetogenic, but myelosuppression is dose-limiting; oxaliplatin causes cold-induced neuropathy.",
+"choiceRationales": {
+"A": "Oxaliplatin causes neuropathy.",
+"B": "Correct. **<u>Carboplatin</u>** is mainly myelosuppressive.",
+"C": "Bleomycin is not a platinum drug.",
+"D": "Vincristine is not a platinum drug."
+},
+"questionBankCategory": "GENERATED",
+"origin": "GENERATED",
+"generationSource": "Written by Claude, patterned on this concept's samplex questions",
+"bookTitle": "Katzung's Basic & Clinical Pharmacology",
+"bookEdition": "16e",
+"bookChapter": "Ch. 54 Cancer Chemotherapy"
 }
 ],
 "Topoisomerase inhibitors and therapy-related leukemia": [
@@ -27039,6 +27387,35 @@
 "B": "Tubulin is the target of vinca alkaloids and taxanes, which act on the mitotic spindle.",
 "C": "Topoisomerase I is inhibited by irinotecan and topotecan, not etoposide.",
 "D": "Dihydrofolate reductase is inhibited by methotrexate, a folate antagonist."
+},
+"questionBankCategory": "GENERATED",
+"origin": "GENERATED",
+"generationSource": "Written by Claude, patterned on this concept's samplex questions",
+"bookTitle": "Katzung's Basic & Clinical Pharmacology",
+"bookEdition": "16e",
+"bookChapter": "Ch. 54 Cancer Chemotherapy"
+},
+{
+"id": "GEN-PHARMA-ONC-D005",
+"subject": "PHARMA",
+"topic": "Antineoplastic Agents",
+"lectureLabel": "Antineoplastic Agents",
+"questionType": "MCQ",
+"stem": "Irinotecan's dose-limiting toxicity is:",
+"choices": {
+"A": "Pulmonary fibrosis",
+"B": "Severe diarrhea",
+"C": "Hemorrhagic cystitis",
+"D": "Cardiomyopathy"
+},
+"correctAnswer": "B",
+"correctAnswerText": "Severe diarrhea",
+"rationale": "Irinotecan, a topoisomerase I inhibitor, causes early cholinergic and late severe diarrhea, plus myelosuppression.",
+"choiceRationales": {
+"A": "Bleomycin causes pulmonary fibrosis.",
+"B": "Correct. It causes **<u>severe diarrhea</u>**.",
+"C": "Cyclophosphamide causes cystitis.",
+"D": "Anthracyclines cause cardiomyopathy."
 },
 "questionBankCategory": "GENERATED",
 "origin": "GENERATED",
@@ -27101,6 +27478,35 @@
 "B": "Neuropathy is linked to vincristine, taxanes and platinum agents rather than trastuzumab.",
 "C": "Pulmonary fibrosis is linked to bleomycin, busulfan and amiodarone, not trastuzumab.",
 "D": "Correct. Trastuzumab blocks HER2 signals that heart cells use, so ejection fraction is monitored."
+},
+"questionBankCategory": "GENERATED",
+"origin": "GENERATED",
+"generationSource": "Written by Claude, patterned on this concept's samplex questions",
+"bookTitle": "Katzung's Basic & Clinical Pharmacology",
+"bookEdition": "16e",
+"bookChapter": "Ch. 54 Cancer Chemotherapy"
+},
+{
+"id": "GEN-PHARMA-ONC-D006",
+"subject": "PHARMA",
+"topic": "Antineoplastic Agents",
+"lectureLabel": "Antineoplastic Agents",
+"questionType": "MCQ",
+"stem": "Rituximab targets which antigen?",
+"choices": {
+"A": "EGFR",
+"B": "HER2",
+"C": "CD20",
+"D": "VEGF"
+},
+"correctAnswer": "C",
+"correctAnswerText": "CD20",
+"rationale": "Rituximab binds CD20 on B cells and is used in B-cell lymphomas, CLL and rheumatoid arthritis; it can reactivate hepatitis B.",
+"choiceRationales": {
+"A": "Cetuximab targets EGFR.",
+"B": "Trastuzumab targets HER2.",
+"C": "Correct. Rituximab targets **<u>CD20</u>**.",
+"D": "Bevacizumab targets VEGF."
 },
 "questionBankCategory": "GENERATED",
 "origin": "GENERATED",
@@ -27385,6 +27791,35 @@
 "bookTitle": "Katzung's Basic & Clinical Pharmacology",
 "bookEdition": "16e",
 "bookChapter": "Ch. 62 Drugs Used in the Treatment of Gastrointestinal Diseases"
+},
+{
+"id": "GEN-PHARMA-GI-D001",
+"subject": "PHARMA",
+"topic": "GI Drugs & Pharmaconutrition",
+"lectureLabel": "GI Drugs & Pharmaconutrition",
+"questionType": "MCQ",
+"stem": "Which antacid causes diarrhea?",
+"choices": {
+"A": "Magnesium hydroxide",
+"B": "Calcium carbonate",
+"C": "Sucralfate",
+"D": "Aluminum hydroxide"
+},
+"correctAnswer": "A",
+"correctAnswerText": "Magnesium hydroxide",
+"rationale": "Magnesium salts are osmotic and cause diarrhea; aluminum causes constipation, so they are often combined.",
+"choiceRationales": {
+"A": "Correct. **<u>Magnesium hydroxide</u>** causes diarrhea.",
+"B": "Calcium carbonate can cause constipation.",
+"C": "Sucralfate can cause constipation.",
+"D": "Aluminum causes constipation."
+},
+"questionBankCategory": "GENERATED",
+"origin": "GENERATED",
+"generationSource": "Written by Claude, patterned on this concept's samplex questions",
+"bookTitle": "Katzung's Basic & Clinical Pharmacology",
+"bookEdition": "16e",
+"bookChapter": "Ch. 62 Drugs Used in the Treatment of Gastrointestinal Diseases"
 }
 ],
 "Mucosal protectants and NSAID ulcers: sucralfate, misoprostol, bismuth": [
@@ -27409,6 +27844,35 @@
 "B": "Sucralfate does not inhibit the proton pump; that is how omeprazole works.",
 "C": "Sucralfate is not an H2 blocker; famotidine and similar drugs block H2 receptors.",
 "D": "Sucralfate is not an antibiotic and does not kill H. pylori."
+},
+"questionBankCategory": "GENERATED",
+"origin": "GENERATED",
+"generationSource": "Written by Claude, patterned on this concept's samplex questions",
+"bookTitle": "Katzung's Basic & Clinical Pharmacology",
+"bookEdition": "16e",
+"bookChapter": "Ch. 62 Drugs Used in the Treatment of Gastrointestinal Diseases"
+},
+{
+"id": "GEN-PHARMA-GI-D002",
+"subject": "PHARMA",
+"topic": "GI Drugs & Pharmaconutrition",
+"lectureLabel": "GI Drugs & Pharmaconutrition",
+"questionType": "MCQ",
+"stem": "Bismuth subsalicylate may cause:",
+"choices": {
+"A": "Hypokalemia",
+"B": "Black tongue and stools",
+"C": "Severe diarrhea",
+"D": "Gynecomastia"
+},
+"correctAnswer": "B",
+"correctAnswerText": "Black tongue and stools",
+"rationale": "Bismuth forms bismuth sulfide in the gut, harmlessly blackening the stool and tongue; it is part of quadruple H. pylori therapy.",
+"choiceRationales": {
+"A": "Hypokalemia is not typical.",
+"B": "Correct. It causes **<u>black stools</u>**.",
+"C": "It is antidiarrheal.",
+"D": "Gynecomastia is linked to cimetidine."
 },
 "questionBankCategory": "GENERATED",
 "origin": "GENERATED",
@@ -27685,6 +28149,35 @@
 "bookTitle": "Katzung's Basic & Clinical Pharmacology",
 "bookEdition": "16e",
 "bookChapter": "Ch. 62 Drugs Used in the Treatment of Gastrointestinal Diseases"
+},
+{
+"id": "GEN-PHARMA-GI-D003",
+"subject": "PHARMA",
+"topic": "GI Drugs & Pharmaconutrition",
+"lectureLabel": "GI Drugs & Pharmaconutrition",
+"questionType": "MCQ",
+"stem": "Polyethylene glycol (PEG) is used for bowel preparation because it is:",
+"choices": {
+"A": "An iso-osmotic, non-absorbed osmotic agent",
+"B": "A stool softener",
+"C": "A bulk-forming fiber",
+"D": "A stimulant laxative"
+},
+"correctAnswer": "A",
+"correctAnswerText": "An iso-osmotic, non-absorbed osmotic agent",
+"rationale": "PEG solutions retain water in the bowel without significant fluid or electrolyte shifts, cleansing the colon before colonoscopy.",
+"choiceRationales": {
+"A": "Correct. PEG is a **<u>non-absorbed osmotic</u>** agent.",
+"B": "Docusate is a softener.",
+"C": "Psyllium is bulk-forming.",
+"D": "Senna and bisacodyl are stimulants."
+},
+"questionBankCategory": "GENERATED",
+"origin": "GENERATED",
+"generationSource": "Written by Claude, patterned on this concept's samplex questions",
+"bookTitle": "Katzung's Basic & Clinical Pharmacology",
+"bookEdition": "16e",
+"bookChapter": "Ch. 62 Drugs Used in the Treatment of Gastrointestinal Diseases"
 }
 ],
 "Antidiarrheals: loperamide, diphenoxylate, octreotide": [
@@ -27716,6 +28209,35 @@
 "bookTitle": "Katzung's Basic & Clinical Pharmacology",
 "bookEdition": "16e",
 "bookChapter": "Ch. 62 Drugs Used in the Treatment of Gastrointestinal Diseases"
+},
+{
+"id": "GEN-PHARMA-GI-D004",
+"subject": "PHARMA",
+"topic": "GI Drugs & Pharmaconutrition",
+"lectureLabel": "GI Drugs & Pharmaconutrition",
+"questionType": "MCQ",
+"stem": "Octreotide is used for diarrhea from:",
+"choices": {
+"A": "Lactose intolerance",
+"B": "Traveler's diarrhea",
+"C": "Carcinoid and VIPoma tumors",
+"D": "C. difficile infection"
+},
+"correctAnswer": "C",
+"correctAnswerText": "Carcinoid and VIPoma tumors",
+"rationale": "Octreotide, a somatostatin analog, inhibits secretion of hormones such as serotonin and VIP that cause secretory diarrhea.",
+"choiceRationales": {
+"A": "Lactose intolerance needs diet change.",
+"B": "Traveler's diarrhea uses antibiotics or loperamide.",
+"C": "Correct. It treats **<u>hormone-secreting tumor</u>** diarrhea.",
+"D": "C. difficile needs antibiotics."
+},
+"questionBankCategory": "GENERATED",
+"origin": "GENERATED",
+"generationSource": "Written by Claude, patterned on this concept's samplex questions",
+"bookTitle": "Katzung's Basic & Clinical Pharmacology",
+"bookEdition": "16e",
+"bookChapter": "Ch. 62 Drugs Used in the Treatment of Gastrointestinal Diseases"
 }
 ],
 "IBS and ulcerative colitis": [
@@ -27740,6 +28262,35 @@
 "B": "TNF is blocked by biologics such as infliximab, not by mesalamine.",
 "C": "Correct. Mesalamine works locally on the inflamed colonic mucosa, which is why it is formulated for colonic release.",
 "D": "Mesalamine is not an antibiotic and does not kill colonic bacteria."
+},
+"questionBankCategory": "GENERATED",
+"origin": "GENERATED",
+"generationSource": "Written by Claude, patterned on this concept's samplex questions",
+"bookTitle": "Katzung's Basic & Clinical Pharmacology",
+"bookEdition": "16e",
+"bookChapter": "Ch. 62 Drugs Used in the Treatment of Gastrointestinal Diseases"
+},
+{
+"id": "GEN-PHARMA-GI-D005",
+"subject": "PHARMA",
+"topic": "GI Drugs & Pharmaconutrition",
+"lectureLabel": "GI Drugs & Pharmaconutrition",
+"questionType": "MCQ",
+"stem": "Alosetron, a 5-HT3 antagonist, is used for:",
+"choices": {
+"A": "Crohn disease fistulas",
+"B": "Constipation-predominant IBS",
+"C": "Gallstones",
+"D": "Severe diarrhea-predominant IBS in women"
+},
+"correctAnswer": "D",
+"correctAnswerText": "Severe diarrhea-predominant IBS in women",
+"rationale": "Alosetron slows colonic transit; its use is restricted because of ischemic colitis and severe constipation.",
+"choiceRationales": {
+"A": "Infliximab treats fistulas.",
+"B": "It would worsen constipation.",
+"C": "Ursodiol treats gallstones.",
+"D": "Correct. It treats **<u>IBS-D</u>** in women."
 },
 "questionBankCategory": "GENERATED",
 "origin": "GENERATED",
@@ -27802,6 +28353,35 @@
 "A": "Correct. T4 lasts longer.",
 "B": "T3 is shorter-lived.",
 "C": "They differ."
+},
+"questionBankCategory": "GENERATED",
+"origin": "GENERATED",
+"generationSource": "Written by Claude, patterned on this concept's samplex questions",
+"bookTitle": "Katzung's Basic & Clinical Pharmacology",
+"bookEdition": "16e",
+"bookChapter": "Ch. 38 Thyroid & Antithyroid Drugs"
+},
+{
+"id": "GEN-PHARMA-THY-D001",
+"subject": "PHARMA",
+"topic": "Thyroid Hormones, Anti-Thyroid & Anti-Osteoporosis Agents",
+"lectureLabel": "Thyroid Hormones, Anti-Thyroid & Anti-Osteoporosis Agents",
+"questionType": "MCQ",
+"stem": "Which thyroid hormone is more potent at the receptor?",
+"choices": {
+"A": "T3",
+"B": "T4",
+"C": "Reverse T3",
+"D": "Thyroglobulin"
+},
+"correctAnswer": "A",
+"correctAnswerText": "T3",
+"rationale": "T3 binds nuclear thyroid receptors about 10 times more strongly than T4, which acts largely as a prohormone.",
+"choiceRationales": {
+"A": "Correct. **<u>T3</u>** is more potent.",
+"B": "T4 is mainly a prohormone.",
+"C": "Reverse T3 is inactive.",
+"D": "Thyroglobulin is a storage protein."
 },
 "questionBankCategory": "GENERATED",
 "origin": "GENERATED",
@@ -28082,6 +28662,35 @@
 "bookTitle": "Katzung's Basic & Clinical Pharmacology",
 "bookEdition": "16e",
 "bookChapter": "Ch. 38 Thyroid & Antithyroid Drugs"
+},
+{
+"id": "GEN-PHARMA-THY-D002",
+"subject": "PHARMA",
+"topic": "Thyroid Hormones, Anti-Thyroid & Anti-Osteoporosis Agents",
+"lectureLabel": "Thyroid Hormones, Anti-Thyroid & Anti-Osteoporosis Agents",
+"questionType": "MCQ",
+"stem": "A common long-term result of radioactive iodine therapy for Graves disease is:",
+"choices": {
+"A": "Agranulocytosis",
+"B": "Hypothyroidism",
+"C": "Thyroid cancer",
+"D": "Hepatitis"
+},
+"correctAnswer": "B",
+"correctAnswerText": "Hypothyroidism",
+"rationale": "I-131 destroys thyroid tissue, and most patients become hypothyroid and need lifelong levothyroxine.",
+"choiceRationales": {
+"A": "Agranulocytosis is linked to thioamides.",
+"B": "Correct. Most become **<u>hypothyroid</u>**.",
+"C": "Cancer risk is not increased significantly.",
+"D": "Hepatitis is linked to PTU."
+},
+"questionBankCategory": "GENERATED",
+"origin": "GENERATED",
+"generationSource": "Written by Claude, patterned on this concept's samplex questions",
+"bookTitle": "Katzung's Basic & Clinical Pharmacology",
+"bookEdition": "16e",
+"bookChapter": "Ch. 38 Thyroid & Antithyroid Drugs"
 }
 ],
 "Beta-blockers, steroids, thyroid storm and T4-to-T3 conversion": [
@@ -28168,6 +28777,35 @@
 "B": "Correct. Take it with plain water, stay upright for 30 minutes and wait before food.",
 "C": "Milk binds alendronate and blocks absorption; bedtime dosing also risks esophagitis.",
 "D": "Lying down risks esophagitis, and food blocks absorption."
+},
+"questionBankCategory": "GENERATED",
+"origin": "GENERATED",
+"generationSource": "Written by Claude, patterned on this concept's samplex questions",
+"bookTitle": "Katzung's Basic & Clinical Pharmacology",
+"bookEdition": "16e",
+"bookChapter": "Ch. 42 Agents That Affect Bone Mineral Homeostasis"
+},
+{
+"id": "GEN-PHARMA-THY-D003",
+"subject": "PHARMA",
+"topic": "Thyroid Hormones, Anti-Thyroid & Anti-Osteoporosis Agents",
+"lectureLabel": "Thyroid Hormones, Anti-Thyroid & Anti-Osteoporosis Agents",
+"questionType": "MCQ",
+"stem": "A rare but serious adverse effect of long-term bisphosphonates is:",
+"choices": {
+"A": "Hypercalcemia",
+"B": "Gingival hyperplasia",
+"C": "Osteonecrosis of the jaw",
+"D": "Pulmonary fibrosis"
+},
+"correctAnswer": "C",
+"correctAnswerText": "Osteonecrosis of the jaw",
+"rationale": "Long-term or high-dose bisphosphonates can cause osteonecrosis of the jaw and atypical femoral fractures.",
+"choiceRationales": {
+"A": "They can cause hypocalcemia.",
+"B": "Gingival hyperplasia is a phenytoin effect.",
+"C": "Correct. They can cause **<u>jaw osteonecrosis</u>**.",
+"D": "Pulmonary fibrosis is not typical."
 },
 "questionBankCategory": "GENERATED",
 "origin": "GENERATED",
@@ -28292,6 +28930,35 @@
 "B": "Needs renal activation.",
 "C": "Correct. Calcitriol is already active.",
 "D": "Needs renal activation."
+},
+"questionBankCategory": "GENERATED",
+"origin": "GENERATED",
+"generationSource": "Written by Claude, patterned on this concept's samplex questions",
+"bookTitle": "Katzung's Basic & Clinical Pharmacology",
+"bookEdition": "16e",
+"bookChapter": "Ch. 42 Agents That Affect Bone Mineral Homeostasis"
+},
+{
+"id": "GEN-PHARMA-THY-D004",
+"subject": "PHARMA",
+"topic": "Thyroid Hormones, Anti-Thyroid & Anti-Osteoporosis Agents",
+"lectureLabel": "Thyroid Hormones, Anti-Thyroid & Anti-Osteoporosis Agents",
+"questionType": "MCQ",
+"stem": "Cinacalcet treats secondary hyperparathyroidism by:",
+"choices": {
+"A": "Binding phosphate",
+"B": "Blocking vitamin D receptors",
+"C": "Inhibiting osteoclasts",
+"D": "Activating the calcium-sensing receptor"
+},
+"correctAnswer": "D",
+"correctAnswerText": "Activating the calcium-sensing receptor",
+"rationale": "Cinacalcet is a calcimimetic that makes parathyroid cells more sensitive to calcium, lowering PTH.",
+"choiceRationales": {
+"A": "Sevelamer binds phosphate.",
+"B": "It does not block vitamin D receptors.",
+"C": "Bisphosphonates inhibit osteoclasts.",
+"D": "Correct. It activates the **<u>calcium-sensing receptor</u>**."
 },
 "questionBankCategory": "GENERATED",
 "origin": "GENERATED",
