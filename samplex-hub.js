@@ -238,6 +238,7 @@
     '#sxHub .sxBtn.s-go{margin-top:10px}',
     '#sxHub .sxBarsWide li{grid-template-columns:1fr 150px 46px 40px}',
     '#sxHub .sxRepD{margin:-2px 0 10px;font-size:12.5px;color:var(--mute)}#sxHub .sxRepD summary{cursor:pointer;font-weight:700;color:var(--gold,#c9a84a)}#sxHub .sxRepD ul{margin:6px 0 0;padding-left:18px}#sxHub .sxRepD li{margin:2px 0}#sxHub .sxRepD li.s-me{font-weight:700;color:var(--ink)}',
+    '#sxHub .sxCard{container-type:inline-size}#sxHub .sxSbWrap{display:flex;flex-direction:column}#sxHub .sxSbMain{min-width:0}#sxHub .sxSbSide .sxOl{margin:0 0 12px}#sxHub .sxOl.s-shut .sxOlL{display:none}#sxHub .sxSbSide .sxOlLes .sxOlT{white-space:normal}@container (min-width:720px){#sxHub .sxSbWrap{display:grid;grid-template-columns:minmax(0,1fr) clamp(240px,30%,330px);grid-template-areas:"main side";gap:16px;align-items:stretch}#sxHub .sxSbMain{grid-area:main}#sxHub .sxSbSide{grid-area:side;min-width:0}#sxHub .sxSbSide .sxOl{position:sticky;top:10px;margin:0;display:flex;flex-direction:column;max-height:calc(100vh - 20px);max-height:calc(100dvh - 20px)}#sxHub .sxSbSide .sxOl.s-shut .sxOlL,#sxHub .sxSbSide .sxOlL{display:block;max-height:none;flex:1 1 auto;min-height:0}#sxHub .sxSbSide .sxOlTog{pointer-events:none;cursor:default}#sxHub .sxSbSide .sxOlCaret{display:none}#sxHub .sxSbSide .sxOlLes{font-size:13px;padding:7px 10px}#sxHub .sxSbSide .sxOlC{padding:5px 10px 5px 26px;font-size:12.5px}#sxHub .sxSbSide .sxOlBar{width:36px}#sxHub .sxSbSide .sxOlGrp{padding-left:26px}}',
     '#sxHub .sxCl{border:1px solid var(--line);background:var(--p2);border-radius:8px;padding:12px 14px;margin:0 0 12px}#sxHub .sxClTop{display:flex;flex-wrap:wrap;gap:4px 12px;align-items:baseline;justify-content:space-between}#sxHub .sxClLes{font-weight:700;color:var(--gold,#c9a84a);font-size:14px}#sxHub .sxClMeta,#sxHub .sxClSub{font-size:12px;color:var(--mute)}#sxHub .sxClName{font-weight:700;font-size:16px;line-height:1.35;color:var(--ink);margin:4px 0 8px}#sxHub .sxClProg{height:5px;border-radius:3px;background:var(--line);overflow:hidden;margin:0 0 5px}#sxHub .sxClProg i{display:block;height:100%;background:var(--okln,#45c97a)}',
     '#sxHub .sxClDots{display:flex;flex-wrap:wrap;gap:5px;margin:9px 0}#sxHub .sxClDots .sxSq{width:34px;flex:0 0 34px}#sxHub .sxClNav{display:flex;flex-wrap:wrap;gap:8px;align-items:flex-end}#sxHub .sxClSel{display:flex;flex-direction:column;gap:2px;flex:1 1 14rem;min-width:0;font-size:11px;font-weight:700;color:var(--mute);text-transform:uppercase;letter-spacing:.04em}#sxHub .sxClSel select{width:100%;min-width:0;max-width:100%;padding:7px;border:1px solid var(--line);border-radius:5px;background:var(--p);color:var(--ink);font:inherit;font-size:13px;font-weight:400;text-transform:none;letter-spacing:normal}#sxHub .sxClBtns{display:flex;gap:6px;flex:1 1 100%}#sxHub .sxClBtns .sxBtn{flex:1 1 0}',
     '#sxHub .sxQcHead{display:flex;flex-wrap:wrap;gap:8px;align-items:baseline;margin:6px 0 8px}#sxHub .sxQcK{font-size:11px;font-weight:800;letter-spacing:.06em;border:1px solid var(--line);border-radius:4px;padding:2px 6px;color:var(--mute)}#sxHub .sxQcP{font-size:16px;font-weight:700;color:var(--ink)}#sxHub .sxQcCond{margin:0 0 8px;color:var(--mute);font-size:13.5px}',
@@ -971,10 +972,9 @@
   /* The SBR outline: lessons in course order, each opening to its concepts
      (grouped under the sheet topic when a lesson spans several), with
      progress; the current concept is marked and any concept is one tap. */
-  var sbOutline = (function () { try { return localStorage.getItem('sxSbOutline') !== '0'; } catch (e) { return true; } })(), sbOpen = {};
+  var sbOutline = (function () { try { return localStorage.getItem('sxSbOutlineM') === '1'; } catch (e) { return false; } })(), sbOpen = {};
   function sbOutlineHtml(lessons, L, c) {
-    var h = '<div class="sxOl"><button type="button" class="sxOlTog" data-sbol="1" aria-expanded="' + sbOutline + '"><span>' + (sbOutline ? '▾' : '▸') + ' Lessons and concepts</span><span class="sxOlP">' + lessons.length + ' lessons</span></button>';
-    if (!sbOutline) return h + '</div>';
+    var h = '<div class="sxOl' + (sbOutline ? '' : ' s-shut') + '"><button type="button" class="sxOlTog" data-sbol="1" aria-expanded="' + sbOutline + '"><span><span class="sxOlCaret">' + (sbOutline ? '▾' : '▸') + ' </span>Lessons and concepts</span><span class="sxOlP">' + lessons.length + ' lessons</span></button>';
     h += '<ol class="sxOlL">' + lessons.map(function (x, k) {
       var open = sbOpen[k] != null ? sbOpen[k] : x === L, pct = x.total ? Math.round(100 * x.done / x.total) : 0;
       var row = '<li class="sxOlLi' + (x === L ? ' s-cur' : '') + '"><button type="button" class="sxOlLes" data-sbles="' + k + '" aria-expanded="' + open + '"><span class="sxOlCar">' + (open ? '▾' : '▸') + '</span><span class="sxOlN">' + (k + 1) + '.</span><span class="sxOlT">' + esc(x.short) + '</span><i class="sxOlBar" aria-hidden="true"><b style="width:' + pct + '%"></b></i><span class="sxOlP">' + x.done + '/' + x.total + '</span></button>';
@@ -992,10 +992,17 @@
     }).join('') + '</ol>';
     return h + '</div>';
   }
+  var sbSide = '';
+  function sbWrap(html) {
+    var side = S.tab === 'sbr' ? sbSide : '';
+    sbSide = '';
+    if (!side) return html;
+    return '<div class="sxSbWrap"><aside class="sxSbSide" aria-label="Lessons and concepts">' + side + '</aside><div class="sxSbMain">' + html + '</div></div>';
+  }
   function sbOlScroll() {
     var list = $('#sxCard .sxOlL'), cur = list && list.querySelector('.sxOlC.s-cur');
-    if (!list || !cur) return;
-    var top = cur.offsetTop - list.offsetTop;
+    if (!list || !cur || !list.clientHeight) return;
+    var top = cur.getBoundingClientRect().top - list.getBoundingClientRect().top + list.scrollTop;
     if (top < list.scrollTop || top > list.scrollTop + list.clientHeight - 40) list.scrollTop = Math.max(0, top - 60);
   }
   function sbBar(q) {
@@ -1028,6 +1035,7 @@
     var genAll = (SB.gen || []).length, genHere = 0;
     (SB.gen || []).forEach(function (x) { if (x.cl === c) genHere++; });
     var pct = L.total ? Math.round(100 * L.done / L.total) : 0;
+    sbSide = sbOutlineHtml(lessons, L, c);
     return '<div class="sxCl" role="group" aria-label="Concept">' +
       '<div class="sxClTop"><span class="sxClLes">🧠 ' + esc(L.short) + '</span><span class="sxClMeta">Lesson ' + (li + 1) + ' of ' + lessons.length + ' · concept ' + (ci + 1) + ' of ' + L.list.length + '</span></div>' +
       '<div class="sxClName">' + esc(c.label) + '</div>' +
@@ -1035,7 +1043,6 @@
       '<div class="sxClSub">Question ' + (idx - from + 1) + ' of ' + (to - from + 1) + ' in this concept' + (nGen ? ' (' + (to - from + 1 - nGen) + ' samplex, <span class="sxGenTxt">' + nGen + ' generated</span>)' : '') + ' · ' + L.done + ' of ' + L.total + ' answered in this lesson</div>' +
       '<div class="sxClDots">' + dots + '</div>' +
       (genAll ? '<div class="sxGenRow"><button type="button" class="sxBtn sxGenBtn' + (S.gen ? ' s-on' : '') + '" data-gen="1" aria-pressed="' + (S.gen ? 'true' : 'false') + '">' + (S.gen ? '✓ Generated questions included' : '➕ Include generated questions') + '</button><span>' + (genHere ? genHere + ' for this concept · ' : 'None for this concept yet · ') + genAll + ' in all, added after the samplex ones</span></div>' : '') +
-      sbOutlineHtml(lessons, L, c) +
       '<div class="sxClNav">' +
       '<div class="sxClBtns"><button type="button" class="sxBtn" data-clgo="' + (at > 0 ? all[at - 1].at : '') + '"' + (at > 0 ? '' : ' disabled') + '>◀ Previous concept</button>' +
       '<button type="button" class="sxBtn" data-clgo="' + (at < all.length - 1 ? all[at + 1].at : '') + '"' + (at < all.length - 1 ? '' : ' disabled') + '>Next concept ▶</button></div></div></div>';
@@ -3175,7 +3182,7 @@
     html += '</section>';
     html += padHtml(view[g.a]);
     html += '<div class="sxNav"><button class="sxNb" id="sxPrev"' + (g.a === 0 ? ' disabled' : '') + '>← Prev</button><span class="sxCtr">' + (g.a + 1) + '–' + (g.b + 1) + ' of ' + view.length + '</span><button class="sxNb" id="sxNext">' + (g.b === view.length - 1 ? 'Finish ✓' : 'Next →') + '</button></div>';
-    el.innerHTML = html; padMount(); sbOlScroll();
+    el.innerHTML = sbWrap(html); padMount(); sbOlScroll();
   }
   var sxgDraft = {};
   function sxgCheck() {
@@ -3869,7 +3876,7 @@ function comparisonBoxes(parts, neutralFace) {
     html += '<div class="sxNav"><button class="sxNb" id="sxPrev" ' + (idx ? '' : 'disabled') + '>← Prev</button><span class="sxCtr">' + (idx + 1) + ' of ' + view.length + '</span><button class="sxNb" id="sxNext" >' + (idx < view.length - 1 ? 'Next →' : 'Finish ✓') + '</button></div>';
     if(mg&&mg.solo) html='<p class="sxNote"><button type="button" class="sxBtn" data-sxm-grouped="1">Return to grouped matching</button></p>'+html;
     if(mg&&mg.reason) html='<p class="sxNote">'+esc(mg.reason)+'</p>'+html;
-    el.innerHTML = html; padMount(); sbOlScroll();
+    el.innerHTML = sbWrap(html); padMount(); sbOlScroll();
     var inp = $('#sxIdIn'); if (inp && document.activeElement && document.activeElement.closest && document.activeElement.closest('#sxHub')) inp.focus({ preventScroll: true });
   }
   /* When the current card was first shown, so an attempt can carry a response
@@ -4221,7 +4228,7 @@ function comparisonBoxes(parts, neutralFace) {
     if (t.id === 'sxSaveNote') { retryMs = 0; flush(); return; }
     if (t.dataset.pad) { padAct(t.dataset.pad); return; }
     if (t.dataset.gen) { S.gen = !S.gen; var keep = view[idx]; touch(); all(); if (keep && view.indexOf(keep) >= 0) { idx = view.indexOf(keep); soft(); } return; }
-    if (t.dataset.sbol) { sbOutline = !sbOutline; try { localStorage.setItem('sxSbOutline', sbOutline ? '1' : '0'); } catch (e2) {} soft(); var tg = $('.sxOlTog'); if (tg) tg.focus({ preventScroll: true }); return; }
+    if (t.dataset.sbol) { sbOutline = !sbOutline; try { localStorage.setItem('sxSbOutlineM', sbOutline ? '1' : '0'); } catch (e2) {} soft(); var tg = $('.sxOlTog'); if (tg) tg.focus({ preventScroll: true }); return; }
     if (t.dataset.sbles != null) { var lk = +t.dataset.sbles, isOpen = $('[data-sbles="' + lk + '"]').getAttribute('aria-expanded') === 'true'; sbOpen[lk] = !isOpen; soft(); var lb = $('[data-sbles="' + lk + '"]'); if (lb) lb.focus({ preventScroll: true }); return; }
     if (t.dataset.clgo) { idx = +t.dataset.clgo; asking = false; shownAt = Date.now(); soft(); touch(); $('#sxCard').scrollIntoView({ block: 'nearest' }); return; }
     if (t.classList.contains('sxTab')) { S.tab = t.dataset.tab; touch(); all(); return; }
