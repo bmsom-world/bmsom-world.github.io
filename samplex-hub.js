@@ -1437,7 +1437,7 @@
      answer is always the original letter, so the key never changes. */
   function qcPlain(s) { return String(s == null ? '' : s).replace(/<\/?[a-z][a-z0-9]*(?:\s[^<>]*)?\/?>/gi, ' ').replace(/\*\*|__/g, '').replace(/&gt;/g, '>').replace(/&lt;/g, '<').replace(/&amp;/g, '&').replace(/[＞]/g, '>').replace(/[＜]/g, '<').replace(/[＝≈]/g, '=').replace(/\s+/g, ' ').trim(); }
   function qcRelation(choice) {
-    var t = qcPlain(choice).toLowerCase().replace(/^[a-e]\s*(?:[:.)]|—|–|-)\s+/, '').replace(/\bitems?\b|\bquantit(?:y|ies)\b|#|\bthe\b/g, ' ').replace(/\bno\.\s*(?=\d)/g, '').replace(/(\d)\s*\)/g, '$1').replace(/\(\s*(\d)/g, '$1').replace(/^\s*if\s+/, '').replace(/\s+/g, ' ').trim();
+    var t = qcPlain(choice).toLowerCase().replace(/^[a-e]\s*(?:[:.)]|—|–|-)\s+/, '').replace(/\bitems?\b|\bquantit(?:y|ies)\b|#|\bthe\b/g, ' ').replace(/\bno\.\s*(?=\d)/g, '').replace(/(\d)\s*\)/g, '$1').replace(/\(\s*(\d)/g, '$1').replace(/^\s*if\s+/, '').replace(/\bis\s*([<>=])\s*(?:than|to)\b/g, '$1').replace(/\s+/g, ' ').trim();
     if (/cannot be determined|can'?t be determined|undetermined|not be determined/.test(t)) return '?';
     if (/^(?:1 )?(?:has )?no (?:fixed |consistent )?relationship(?: (?:with|to) 2)?$|^(?:are |is )?not related$|^(?:they |1 and 2 )?cannot be compared$|^1 and 2 (?:are )?not related$|^there is no relationship$|^no relationship between (?:two|1 and 2)$/.test(t)) return 'nr';
     if (/^1\s*=\s*1$/.test(t)) return '=';
@@ -1472,7 +1472,7 @@
     if (/^no (?:consistent )?(?:relationship|effect|change)$/.test(t) || /1 (?:has|will have) no (?:effect|change|relationship)/.test(t) || /increase in 1 (?:will have no change in|does not change|has no effect on) 2$/.test(t) || /^1 has no effect ?\/? ?relationship (?:to|on|with) 2$/.test(t)) return 'none';
     return '';
   }
-  var QC_LEAD = /^\s*(?:\d{1,3}\s*[.)]\s*)?(?:quantitative\s+(?:comparisons?|relationships?|analysis)|variation\s+relationships?|relationship|qc|vr)\b\s*(?:q\s*\d+\s*[.:]?)?\s*(?:[:—–-]\s*)?/i;
+  var QC_LEAD = /^\s*(?:\d{1,3}\s*[.)]\s*)?(?:quantitative\s+(?:comparisons?|relationships?|analysis)|variation\s+relationships?|variable\s+relationships?|inverse,?\s*direct,?\s*or\s+no\s+relationship|relationship|qc|vr)\b\s*(?:q\s*\d+\s*[.:]?)?\s*(?:[:—–-]\s*)?/i;
   /* Keep short subscripts when the stem is flattened to plain text: C<sub>ss</sub> → Cₛₛ */
   var QC_SUB = { 0: '₀', 1: '₁', 2: '₂', 3: '₃', 4: '₄', 5: '₅', 6: '₆', 7: '₇', 8: '₈', 9: '₉', a: 'ₐ', e: 'ₑ', h: 'ₕ', i: 'ᵢ', j: 'ⱼ', k: 'ₖ', l: 'ₗ', m: 'ₘ', n: 'ₙ', o: 'ₒ', p: 'ₚ', r: 'ᵣ', s: 'ₛ', t: 'ₜ', u: 'ᵤ', v: 'ᵥ', x: 'ₓ', '+': '₊', '-': '₋' };
   function qcKeepSub(stem) {
@@ -1527,6 +1527,8 @@
     /* "With CL fixed, how does increasing Vd affect half-life?" */
     if (kind === 'vr' && !/\(\s*1\s*\)/.test(s) && (mm = /^(.*?)\bhow does (?:an? )?(?:increasing|increase in|raising|rise in)\s+(?:the\s+)?(.{2,60}?)\s+(?:affect|change|alter|influence)\s+(?:the\s+)?(.{2,60}?)\s*\??$/i.exec(s))) return qcDone(mm[1], mm[2], mm[3], kind);
     if (kind === 'vr' && !/\(\s*1\s*\)/.test(s) && (mm = /^(.*?)\bincreasing\s+(?:the\s+)?(.{2,60}?)\s+(?:changes|has what effect on|affects)\s+(?:the\s+)?(.{2,60}?)(?:\s+how)?\s*\??$/i.exec(s))) return qcDone(mm[1], mm[2], mm[3], kind);
+    /* "Vd (1) : t½ (2)" */
+    if ((mm = /^\s*((?:(?!\(\s*[12]\s*\)).){1,70}?)\s*\(\s*1\s*\)\s*[:;,]\s*((?:(?!\(\s*[12]\s*\)).){1,70}?)\s*\(\s*2\s*\)\s*\.?$/.exec(s))) return qcDone('', mm[1], mm[2], kind);
     /* "X: Y" pair alone */
     if ((mm = /^\s*([^:()]{1,40}?)\s*:\s*([^:()]{1,40}?)\s*$/.exec(s))) return qcDone('', mm[1], mm[2], kind);
     /* "(1) X and (2) Y, how does …" */
@@ -1601,9 +1603,23 @@
       raw[l] = op === '=' ? '=' : (op === '>') === leftIs1 ? '>' : '<';
     });
   }
+  /* "QUANTITATIVE COMPARISON (choose the drug with the greater effect): Dryness of the mouth"
+     with the two drugs as choices A and B: (1) is A, (2) is B. */
+  function sxQC2(q) {
+    if (q.letters.length !== 2 || q.letters[0] !== 'A' || q.letters[1] !== 'B' || (q.key !== 'A' && q.key !== 'B')) return null;
+    var st = qcPlain(q.raw.stem);
+    if (!/^\s*(?:\d{1,3}\s*[.)]\s*)?(?:quantitative\s+comparisons?|qc)\b/i.test(st)) return null;
+    var a = qcPlain(q.raw.choices.A), b = qcPlain(q.raw.choices.B);
+    if (!a || !b || a.length > 80 || b.length > 80 || /^(?:true|false|yes|no)$/i.test(a)) return null;
+    var pr = st.replace(QC_LEAD, '').replace(/^\(\s*choose[^)]*\)\s*/i, '').replace(/^[\s:—–-]+/, '').replace(/[\s:]+$/, '');
+    pr = pr.charAt(0).toUpperCase() + pr.slice(1);
+    return { kind: 'qc', two: true, rel: { A: '>', B: '<' }, by: { '>': 'A', '<': 'B' }, prompt: pr, item1: a, item2: b };
+  }
   function sxQC(q) {
-    if (!q || q.open || !q.raw || !q.letters || q.letters.length < 3 || q.letters.length > 4) return null;
+    if (!q || q.open || !q.raw || !q.letters) return null;
     if (QC_CACHE && QC_CACHE.has(q)) return QC_CACHE.get(q);
+    if (q.letters.length === 2) { var two = sxQC2(q); if (QC_CACHE) QC_CACHE.set(q, two); return two; }
+    if (q.letters.length < 3 || q.letters.length > 4) return null;
     var r = q.raw, rel = {}, by = {}, ok = true;
     var raw = {};
     q.letters.forEach(function (l) { raw[l] = qcRelation(r.choices[l]); });
@@ -4279,7 +4295,7 @@ function comparisonBoxes(parts, neutralFace) {
     else sxShown = { id: q.id, toOrig: null };
     var L = function(l) { return show && show[l] ? show[l] : l; }, RM = function(t) { return show ? sxRemapLetters(t, show) : t; };
     var out = q.open ? '' : eliminated(q);
-    var html = (S.tab === 'sbr' ? sbBar(q) : '') + '<div class="sxTags">' + sxYearTags(q, SUBJ) + sxEmpTag(q, SUBJ) + (TYN > 1 ? '<span class="sxTag s-ty">' + esc(q.ty) + '</span>' : '') + '<span class="sxTag">' + esc(q.tp) + '</span>' +
+    var html = (S.tab === 'sbr' ? sbBar(q) : '') + '<div class="sxTags">' + sxYearTags(q, SUBJ) + sxEmpTag(q, SUBJ) + (TYN > 1 ? '<span class="sxTag s-ty">' + esc(qcs ? (qcs.kind === 'vr' ? 'Variation Relationship' : 'Quantitative Comparison') : q.ty) + '</span>' : '') + '<span class="sxTag">' + esc(q.tp) + '</span>' +
       (r.subtopic && r.subtopic !== q.tp ? '<span class="sxTag">' + esc(r.subtopic) + '</span>' : '') +
       (q.ex && q.as && q.as !== q.tp ? '<span class="sxTag" title="' + esc(q.exRaw || q.ex) + '">' + esc(q.as) + '</span>' : '') +
       (!q.gen && q.sf && q.sf !== 'Source not recorded' && q.sf.toLowerCase() !== String(q.ex || '').toLowerCase() ? '<span class="sxTag s-sf" title="Source file: ' + esc(String(q.raw.sourceTitle || q.sf)) + '">\uD83D\uDCC4 ' + esc(q.sf.length > 38 ? q.sf.slice(0, 36) + '…' : q.sf) + '</span>' : '') +
