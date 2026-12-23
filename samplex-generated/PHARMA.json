@@ -1,7 +1,7 @@
 {
 "v": 1,
 "subject": "PHARMA",
-"note": "Generated practice questions patterned on the samplex questions of each SBR concept. Not part of the question banks.",
+"note": "Generated practice questions patterned on the samplex questions of each SBR concept. Not part of the question banks. Retired IDs are kept in retiredIds and never reused.",
 "lessons": {
 "Pharmacokinetics": {
 "pH, pKa and where a drug is absorbed": [
@@ -82,35 +82,6 @@
 "A": "Correct. The acid is about 97% non-ionized at pH 2, while the base is essentially fully ionized.",
 "B": "A weak base is protonated and charged in acid, so it has the smaller non-ionized fraction.",
 "C": "The two differ by orders of magnitude, so they are not equal."
-},
-"questionBankCategory": "GENERATED",
-"origin": "GENERATED",
-"generationSource": "Written by Claude, patterned on this concept's samplex questions",
-"bookTitle": "Katzung's Basic & Clinical Pharmacology",
-"bookEdition": "16e",
-"bookChapter": "Ch. 1 Introduction: The Nature of Drugs"
-},
-{
-"id": "GEN-PHARMA-PK-D001",
-"subject": "PHARMA",
-"topic": "Pharmacokinetics",
-"lectureLabel": "Pharmacokinetics",
-"questionType": "MCQ",
-"stem": "Most orally given drugs, even weak acids, are absorbed mainly in the small intestine. What is the main reason?",
-"choices": {
-"A": "Its slower blood flow",
-"B": "Its lower pH than the stomach",
-"C": "Its huge absorptive surface area",
-"D": "Its lack of drug transporters"
-},
-"correctAnswer": "C",
-"correctAnswerText": "Its huge absorptive surface area",
-"rationale": "Although a weak acid is less ionized in the stomach, the small intestine's villi and microvilli give an enormous surface area and rich blood flow, so total absorption is greatest there.",
-"choiceRationales": {
-"A": "Intestinal blood flow is high, which helps keep a concentration gradient.",
-"B": "The small intestine is less acidic (about pH 6 to 7.5), not more.",
-"C": "Correct. The **<u>large surface area</u>** and blood flow of the small intestine outweigh the ionization advantage of the stomach.",
-"D": "The intestine has many uptake and efflux transporters."
 },
 "questionBankCategory": "GENERATED",
 "origin": "GENERATED",
@@ -2719,35 +2690,6 @@
 "bookChapter": "Ch. 2 Drug Receptors & Pharmacodynamics"
 },
 {
-"id": "GEN-PHARMA-PD-D006",
-"subject": "PHARMA",
-"topic": "Pharmacodynamics",
-"lectureLabel": "Pharmacodynamics",
-"questionType": "MCQ",
-"stem": "In a tissue with SPARE receptors, how does the EC50 of a full agonist compare with its Kd?",
-"choices": {
-"A": "EC50 equals Kd",
-"B": "EC50 cannot be measured",
-"C": "EC50 is lower than Kd",
-"D": "EC50 is higher than Kd"
-},
-"correctAnswer": "C",
-"correctAnswerText": "EC50 is lower than Kd",
-"rationale": "With spare receptors, a maximal response occurs when only part of the receptors are bound, so half-maximal response needs less than half occupancy. EC50 is therefore lower than Kd.",
-"choiceRationales": {
-"A": "EC50 = Kd applies when response is proportional to occupancy.",
-"B": "EC50 is read from the graded curve.",
-"C": "Correct. With **<u>spare receptors</u>**, EC50 < Kd.",
-"D": "EC50 > Kd is not the spare-receptor pattern."
-},
-"questionBankCategory": "GENERATED",
-"origin": "GENERATED",
-"generationSource": "Written by Claude, patterned on this concept's samplex questions",
-"bookTitle": "Katzung's Basic & Clinical Pharmacology",
-"bookEdition": "16e",
-"bookChapter": "Ch. 2 Drug Receptors & Pharmacodynamics"
-},
-{
 "id": "GEN-PHARMA-PD-D007",
 "subject": "PHARMA",
 "topic": "Pharmacodynamics",
@@ -2855,64 +2797,6 @@
 "A": "Correct. The full agonist reaches the higher maximum.",
 "B": "A partial agonist has the lower Emax.",
 "C": "Their maximal responses differ by definition."
-},
-"questionBankCategory": "GENERATED",
-"origin": "GENERATED",
-"generationSource": "Written by Claude, patterned on this concept's samplex questions",
-"bookTitle": "Katzung's Basic & Clinical Pharmacology",
-"bookEdition": "16e",
-"bookChapter": "Ch. 2 Drug Receptors & Pharmacodynamics"
-},
-{
-"id": "GEN-PHARMA-PD-D008",
-"subject": "PHARMA",
-"topic": "Pharmacodynamics",
-"lectureLabel": "Pharmacodynamics",
-"questionType": "MCQ",
-"stem": "Which drug is a PARTIAL agonist used for opioid use disorder?",
-"choices": {
-"A": "Naltrexone",
-"B": "Buprenorphine",
-"C": "Methadone",
-"D": "Naloxone"
-},
-"correctAnswer": "B",
-"correctAnswerText": "Buprenorphine",
-"rationale": "Buprenorphine is a mu-opioid partial agonist with high affinity and a ceiling on respiratory depression. Methadone is a full agonist, while naloxone and naltrexone are antagonists.",
-"choiceRationales": {
-"A": "Naltrexone is an antagonist used to prevent relapse.",
-"B": "Correct. **<u>Buprenorphine</u>** is a mu partial agonist.",
-"C": "Methadone is a full mu agonist.",
-"D": "Naloxone is a competitive antagonist."
-},
-"questionBankCategory": "GENERATED",
-"origin": "GENERATED",
-"generationSource": "Written by Claude, patterned on this concept's samplex questions",
-"bookTitle": "Katzung's Basic & Clinical Pharmacology",
-"bookEdition": "16e",
-"bookChapter": "Ch. 2 Drug Receptors & Pharmacodynamics"
-},
-{
-"id": "GEN-PHARMA-PD-D009",
-"subject": "PHARMA",
-"topic": "Pharmacodynamics",
-"lectureLabel": "Pharmacodynamics",
-"questionType": "MCQ",
-"stem": "When a partial agonist is given with a high dose of a full agonist, the partial agonist acts as:",
-"choices": {
-"A": "A synergist",
-"B": "An inverse agonist",
-"C": "An antagonist",
-"D": "An enzyme inducer"
-},
-"correctAnswer": "C",
-"correctAnswerText": "An antagonist",
-"rationale": "A partial agonist occupies receptors but produces less than the maximal effect, so it competes with and lowers the response to a full agonist.",
-"choiceRationales": {
-"A": "It lowers, not increases, the full agonist's effect.",
-"B": "Inverse agonists lower constitutive activity below baseline.",
-"C": "Correct. It acts as a **<u>competitive antagonist</u>** of the full agonist.",
-"D": "Partial agonism is a receptor effect, not enzyme induction."
 },
 "questionBankCategory": "GENERATED",
 "origin": "GENERATED",
@@ -3125,35 +3009,6 @@
 "bookChapter": "Ch. 2 Drug Receptors & Pharmacodynamics"
 },
 {
-"id": "GEN-PHARMA-PD-D011",
-"subject": "PHARMA",
-"topic": "Pharmacodynamics",
-"lectureLabel": "Pharmacodynamics",
-"questionType": "MCQ",
-"stem": "How does a competitive antagonist change the agonist dose-response curve?",
-"choices": {
-"A": "No change at any dose",
-"B": "Shifts it right, same Emax",
-"C": "Lowers Emax, same EC50",
-"D": "Shifts it left, higher Emax"
-},
-"correctAnswer": "B",
-"correctAnswerText": "Shifts it right, same Emax",
-"rationale": "A surmountable competitive antagonist raises the agonist concentration needed (higher apparent EC50), but enough agonist still reaches the full Emax.",
-"choiceRationales": {
-"A": "The shift is the hallmark of competitive antagonism.",
-"B": "Correct. A **<u>right shift</u>** with unchanged Emax is competitive antagonism.",
-"C": "A lower Emax suggests irreversible or noncompetitive antagonism.",
-"D": "Antagonists do not increase potency or Emax."
-},
-"questionBankCategory": "GENERATED",
-"origin": "GENERATED",
-"generationSource": "Written by Claude, patterned on this concept's samplex questions",
-"bookTitle": "Katzung's Basic & Clinical Pharmacology",
-"bookEdition": "16e",
-"bookChapter": "Ch. 2 Drug Receptors & Pharmacodynamics"
-},
-{
 "id": "GEN-PHARMA-PD-D012",
 "subject": "PHARMA",
 "topic": "Pharmacodynamics",
@@ -3272,35 +3127,6 @@
 "bookChapter": "Ch. 2 Drug Receptors & Pharmacodynamics"
 },
 {
-"id": "GEN-PHARMA-PD-D013",
-"subject": "PHARMA",
-"topic": "Pharmacodynamics",
-"lectureLabel": "Pharmacodynamics",
-"questionType": "MCQ",
-"stem": "Protamine reversing heparin is an example of:",
-"choices": {
-"A": "Pharmacokinetic antagonism",
-"B": "Competitive antagonism",
-"C": "Chemical antagonism",
-"D": "Physiologic antagonism"
-},
-"correctAnswer": "C",
-"correctAnswerText": "Chemical antagonism",
-"rationale": "Protamine is strongly basic and binds the acidic heparin molecule directly, inactivating it without acting on any receptor.",
-"choiceRationales": {
-"A": "It does not change heparin's absorption or elimination.",
-"B": "Protamine does not compete at a receptor.",
-"C": "Correct. Direct binding of the drug itself is **<u>chemical antagonism</u>**.",
-"D": "Physiologic antagonism uses opposing receptor systems."
-},
-"questionBankCategory": "GENERATED",
-"origin": "GENERATED",
-"generationSource": "Written by Claude, patterned on this concept's samplex questions",
-"bookTitle": "Katzung's Basic & Clinical Pharmacology",
-"bookEdition": "16e",
-"bookChapter": "Ch. 2 Drug Receptors & Pharmacodynamics"
-},
-{
 "id": "GEN-PHARMA-PD-D014",
 "subject": "PHARMA",
 "topic": "Pharmacodynamics",
@@ -3321,35 +3147,6 @@
 "B": "Levodopa's effect rises, not falls.",
 "C": "Correct. A drug inactive alone that increases another's effect shows **<u>potentiation</u>**.",
 "D": "Synergism needs both drugs to act, with more than additive effect."
-},
-"questionBankCategory": "GENERATED",
-"origin": "GENERATED",
-"generationSource": "Written by Claude, patterned on this concept's samplex questions",
-"bookTitle": "Katzung's Basic & Clinical Pharmacology",
-"bookEdition": "16e",
-"bookChapter": "Ch. 2 Drug Receptors & Pharmacodynamics"
-},
-{
-"id": "GEN-PHARMA-PD-D015",
-"subject": "PHARMA",
-"topic": "Pharmacodynamics",
-"lectureLabel": "Pharmacodynamics",
-"questionType": "MCQ",
-"stem": "Trimethoprim plus sulfamethoxazole gives a greater effect than the sum of each. This is:",
-"choices": {
-"A": "Additive effect",
-"B": "Physiologic antagonism",
-"C": "Potentiation",
-"D": "Synergism"
-},
-"correctAnswer": "D",
-"correctAnswerText": "Synergism",
-"rationale": "Both drugs block sequential steps of folate synthesis, so together they kill bacteria more than the sum of their separate effects.",
-"choiceRationales": {
-"A": "Additive means the combined effect equals the sum.",
-"B": "The two drugs act in the same direction.",
-"C": "Potentiation needs one drug that is inactive alone.",
-"D": "Correct. Sequential folate blockade is **<u>synergism</u>**."
 },
 "questionBankCategory": "GENERATED",
 "origin": "GENERATED",
@@ -3439,35 +3236,6 @@
 "B": "PLC and IP3 are the Gq pathway (e.g. alpha-1, M1, M3).",
 "C": "Chloride channels are opened by GABA-A, not by Gs.",
 "D": "Inhibiting adenylyl cyclase is the Gi pathway (e.g. alpha-2, M2)."
-},
-"questionBankCategory": "GENERATED",
-"origin": "GENERATED",
-"generationSource": "Written by Claude, patterned on this concept's samplex questions",
-"bookTitle": "Katzung's Basic & Clinical Pharmacology",
-"bookEdition": "16e",
-"bookChapter": "Ch. 2 Drug Receptors & Pharmacodynamics"
-},
-{
-"id": "GEN-PHARMA-PD-D016",
-"subject": "PHARMA",
-"topic": "Pharmacodynamics",
-"lectureLabel": "Pharmacodynamics",
-"questionType": "MCQ",
-"stem": "Which drug acts through a NUCLEAR (intracellular) receptor?",
-"choices": {
-"A": "Prednisone",
-"B": "Epinephrine",
-"C": "Acetylcholine",
-"D": "Insulin"
-},
-"correctAnswer": "A",
-"correctAnswerText": "Prednisone",
-"rationale": "Steroids cross the membrane and bind cytoplasmic or nuclear receptors that act as transcription factors, so their effects take hours. Epinephrine uses GPCRs, acetylcholine uses nicotinic channels or muscarinic GPCRs, and insulin uses a receptor tyrosine kinase.",
-"choiceRationales": {
-"A": "Correct. Corticosteroids act on **<u>intracellular receptors</u>**.",
-"B": "Epinephrine acts on G protein-coupled receptors.",
-"C": "Acetylcholine acts on ion channels or GPCRs.",
-"D": "Insulin acts on a receptor tyrosine kinase."
 },
 "questionBankCategory": "GENERATED",
 "origin": "GENERATED",
@@ -3673,35 +3441,6 @@
 "B": "Down-regulation follows chronic agonist exposure, not chronic blockade.",
 "C": "Chronic blockade does change receptor number; the cell adds receptors to compensate.",
 "D": "Blockers occupy receptors reversibly; they do not remove them."
-},
-"questionBankCategory": "GENERATED",
-"origin": "GENERATED",
-"generationSource": "Written by Claude, patterned on this concept's samplex questions",
-"bookTitle": "Katzung's Basic & Clinical Pharmacology",
-"bookEdition": "16e",
-"bookChapter": "Ch. 2 Drug Receptors & Pharmacodynamics"
-},
-{
-"id": "GEN-PHARMA-PD-D020",
-"subject": "PHARMA",
-"topic": "Pharmacodynamics",
-"lectureLabel": "Pharmacodynamics",
-"questionType": "MCQ",
-"stem": "Repeated ephedrine doses quickly lose effect because stored norepinephrine is depleted. This is:",
-"choices": {
-"A": "Drug resistance",
-"B": "Down-regulation",
-"C": "Pharmacokinetic tolerance",
-"D": "Tachyphylaxis"
-},
-"correctAnswer": "D",
-"correctAnswerText": "Tachyphylaxis",
-"rationale": "Tachyphylaxis is a rapid fall in response over a few doses. Indirect sympathomimetics such as ephedrine and tyramine release stored norepinephrine, which runs out.",
-"choiceRationales": {
-"A": "Resistance refers to microbes or tumors.",
-"B": "Down-regulation is a slower loss of receptor numbers.",
-"C": "Pharmacokinetic tolerance is faster drug removal, such as enzyme induction.",
-"D": "Correct. A rapid loss of effect is **<u>tachyphylaxis</u>**."
 },
 "questionBankCategory": "GENERATED",
 "origin": "GENERATED",
@@ -4069,35 +3808,6 @@
 "bookChapter": "Ch. 7 Cholinoceptor-Activating & Cholinesterase-Inhibiting Drugs"
 },
 {
-"id": "GEN-PHARMA-ANS-D001",
-"subject": "PHARMA",
-"topic": "Autonomic Nervous System",
-"lectureLabel": "Autonomic Nervous System",
-"questionType": "MCQ",
-"stem": "Pralidoxime must be given early in organophosphate poisoning because:",
-"choices": {
-"A": "It causes seizures later",
-"B": "The enzyme-poison bond ages",
-"C": "It only works orally",
-"D": "It is quickly excreted"
-},
-"correctAnswer": "B",
-"correctAnswerText": "The enzyme-poison bond ages",
-"rationale": "Pralidoxime regenerates acetylcholinesterase by removing the phosphate group, but once the phosphorylated enzyme loses an alkyl group ('ages'), the bond becomes permanent and the oxime no longer works.",
-"choiceRationales": {
-"A": "Late seizures are not caused by pralidoxime.",
-"B": "Correct. **<u>Aging</u>** of the phosphorylated enzyme makes it resistant to pralidoxime.",
-"C": "Pralidoxime is given intravenously.",
-"D": "Its excretion is not the reason for early use."
-},
-"questionBankCategory": "GENERATED",
-"origin": "GENERATED",
-"generationSource": "Written by Claude, patterned on this concept's samplex questions",
-"bookTitle": "Katzung's Basic & Clinical Pharmacology",
-"bookEdition": "16e",
-"bookChapter": "Ch. 7 Cholinoceptor-Activating & Cholinesterase-Inhibiting Drugs"
-},
-{
 "id": "GEN-PHARMA-ANS-D002",
 "subject": "PHARMA",
 "topic": "Autonomic Nervous System",
@@ -4185,35 +3895,6 @@
 "bookTitle": "Katzung's Basic & Clinical Pharmacology",
 "bookEdition": "16e",
 "bookChapter": "Ch. 8 Cholinoceptor-Blocking Drugs"
-},
-{
-"id": "GEN-PHARMA-ANS-D003",
-"subject": "PHARMA",
-"topic": "Autonomic Nervous System",
-"lectureLabel": "Autonomic Nervous System",
-"questionType": "MCQ",
-"stem": "A patient who ate wild mushrooms develops sweating, salivation, miosis and bradycardia within 30 minutes. The best treatment is:",
-"choices": {
-"A": "Atropine",
-"B": "Physostigmine",
-"C": "Pralidoxime",
-"D": "Epinephrine"
-},
-"correctAnswer": "A",
-"correctAnswerText": "Atropine",
-"rationale": "Rapid-onset mushroom poisoning with muscarinic signs (Inocybe or Clitocybe species) is treated with atropine, a muscarinic antagonist.",
-"choiceRationales": {
-"A": "Correct. **<u>Atropine</u>** blocks the muscarinic excess.",
-"B": "Physostigmine would worsen cholinergic excess.",
-"C": "Pralidoxime regenerates cholinesterase after organophosphates.",
-"D": "Epinephrine does not block muscarinic receptors."
-},
-"questionBankCategory": "GENERATED",
-"origin": "GENERATED",
-"generationSource": "Written by Claude, patterned on this concept's samplex questions",
-"bookTitle": "Katzung's Basic & Clinical Pharmacology",
-"bookEdition": "16e",
-"bookChapter": "Ch. 7 Cholinoceptor-Activating & Cholinesterase-Inhibiting Drugs"
 }
 ],
 "Atropine: effects, toxicity and cautions": [
@@ -4655,64 +4336,6 @@
 "bookTitle": "Katzung's Basic & Clinical Pharmacology",
 "bookEdition": "16e",
 "bookChapter": "Ch. 7 Cholinoceptor-Activating & Cholinesterase-Inhibiting Drugs"
-},
-{
-"id": "GEN-PHARMA-ANS-D007",
-"subject": "PHARMA",
-"topic": "Autonomic Nervous System",
-"lectureLabel": "Autonomic Nervous System",
-"questionType": "MCQ",
-"stem": "Which cholinesterase inhibitor is used for long-term oral treatment of myasthenia gravis?",
-"choices": {
-"A": "Edrophonium",
-"B": "Pyridostigmine",
-"C": "Physostigmine",
-"D": "Echothiophate"
-},
-"correctAnswer": "B",
-"correctAnswerText": "Pyridostigmine",
-"rationale": "Pyridostigmine has a longer action (3 to 6 hours) and is used orally for maintenance. Edrophonium is ultra-short and was used for diagnosis.",
-"choiceRationales": {
-"A": "Edrophonium acts for only minutes.",
-"B": "Correct. **<u>Pyridostigmine</u>** is the maintenance drug.",
-"C": "Physostigmine enters the brain and is used for anticholinergic toxicity.",
-"D": "Echothiophate was used topically for glaucoma."
-},
-"questionBankCategory": "GENERATED",
-"origin": "GENERATED",
-"generationSource": "Written by Claude, patterned on this concept's samplex questions",
-"bookTitle": "Katzung's Basic & Clinical Pharmacology",
-"bookEdition": "16e",
-"bookChapter": "Ch. 7 Cholinoceptor-Activating & Cholinesterase-Inhibiting Drugs"
-},
-{
-"id": "GEN-PHARMA-ANS-D008",
-"subject": "PHARMA",
-"topic": "Autonomic Nervous System",
-"lectureLabel": "Autonomic Nervous System",
-"questionType": "MCQ",
-"stem": "Which cholinesterase inhibitor crosses the blood-brain barrier and reverses atropine delirium?",
-"choices": {
-"A": "Neostigmine",
-"B": "Physostigmine",
-"C": "Pyridostigmine",
-"D": "Edrophonium"
-},
-"correctAnswer": "B",
-"correctAnswerText": "Physostigmine",
-"rationale": "Physostigmine is a tertiary amine and enters the CNS. Neostigmine, pyridostigmine and edrophonium are quaternary and stay in the periphery.",
-"choiceRationales": {
-"A": "Neostigmine is quaternary and does not enter the CNS.",
-"B": "Correct. **<u>Physostigmine</u>** is a tertiary amine that enters the brain.",
-"C": "Pyridostigmine is quaternary.",
-"D": "Edrophonium is quaternary and very short-acting."
-},
-"questionBankCategory": "GENERATED",
-"origin": "GENERATED",
-"generationSource": "Written by Claude, patterned on this concept's samplex questions",
-"bookTitle": "Katzung's Basic & Clinical Pharmacology",
-"bookEdition": "16e",
-"bookChapter": "Ch. 7 Cholinoceptor-Activating & Cholinesterase-Inhibiting Drugs"
 }
 ],
 "Glaucoma drugs": [
@@ -4802,35 +4425,6 @@
 "bookTitle": "Katzung's Basic & Clinical Pharmacology",
 "bookEdition": "16e",
 "bookChapter": "Ch. 10 Adrenoceptor Antagonist Drugs"
-},
-{
-"id": "GEN-PHARMA-ANS-D010",
-"subject": "PHARMA",
-"topic": "Autonomic Nervous System",
-"lectureLabel": "Autonomic Nervous System",
-"questionType": "MCQ",
-"stem": "Which antiglaucoma drug may darken the iris and lengthen the eyelashes?",
-"choices": {
-"A": "Pilocarpine",
-"B": "Acetazolamide",
-"C": "Timolol",
-"D": "Latanoprost"
-},
-"correctAnswer": "D",
-"correctAnswerText": "Latanoprost",
-"rationale": "Prostaglandin F2-alpha analogs such as latanoprost increase uveoscleral outflow and can cause brown iris pigmentation and eyelash growth.",
-"choiceRationales": {
-"A": "Pilocarpine causes miosis and brow ache.",
-"B": "Acetazolamide causes paresthesia and acidosis.",
-"C": "Timolol may cause bradycardia or bronchospasm.",
-"D": "Correct. **<u>Latanoprost</u>** can darken the iris."
-},
-"questionBankCategory": "GENERATED",
-"origin": "GENERATED",
-"generationSource": "Written by Claude, patterned on this concept's samplex questions",
-"bookTitle": "Katzung's Basic & Clinical Pharmacology",
-"bookEdition": "16e",
-"bookChapter": "Ch. 10 Adrenoceptor Antagonist Drugs"
 }
 ],
 "Botulinum toxin": [
@@ -4891,35 +4485,6 @@
 "bookTitle": "Katzung's Basic & Clinical Pharmacology",
 "bookEdition": "16e",
 "bookChapter": "Ch. 6 Introduction to Autonomic Pharmacology"
-},
-{
-"id": "GEN-PHARMA-ANS-D011",
-"subject": "PHARMA",
-"topic": "Autonomic Nervous System",
-"lectureLabel": "Autonomic Nervous System",
-"questionType": "MCQ",
-"stem": "Botulinum toxin is used clinically for:",
-"choices": {
-"A": "Organophosphate poisoning",
-"B": "Blepharospasm and spasticity",
-"C": "Postoperative ileus",
-"D": "Myasthenia gravis"
-},
-"correctAnswer": "B",
-"correctAnswerText": "Blepharospasm and spasticity",
-"rationale": "Botulinum toxin cleaves SNARE proteins and blocks acetylcholine release, relaxing overactive muscles in blepharospasm, dystonia, spasticity and cosmetic uses.",
-"choiceRationales": {
-"A": "It does not treat cholinergic excess.",
-"B": "Correct. Blocking ACh release relaxes **<u>overactive muscles</u>**.",
-"C": "It would further reduce gut motility.",
-"D": "It would worsen myasthenic weakness."
-},
-"questionBankCategory": "GENERATED",
-"origin": "GENERATED",
-"generationSource": "Written by Claude, patterned on this concept's samplex questions",
-"bookTitle": "Katzung's Basic & Clinical Pharmacology",
-"bookEdition": "16e",
-"bookChapter": "Ch. 6 Introduction to Autonomic Pharmacology"
 }
 ],
 "Pheochromocytoma and phenoxybenzamine": [
@@ -4973,35 +4538,6 @@
 "B": "It does not block cardiac muscarinic receptors.",
 "C": "It does not block ganglionic nicotinic receptors.",
 "D": "Correct. Blocking presynaptic alpha-2 removes feedback inhibition, so more norepinephrine reaches cardiac beta-1 receptors."
-},
-"questionBankCategory": "GENERATED",
-"origin": "GENERATED",
-"generationSource": "Written by Claude, patterned on this concept's samplex questions",
-"bookTitle": "Katzung's Basic & Clinical Pharmacology",
-"bookEdition": "16e",
-"bookChapter": "Ch. 10 Adrenoceptor Antagonist Drugs"
-},
-{
-"id": "GEN-PHARMA-ANS-D012",
-"subject": "PHARMA",
-"topic": "Autonomic Nervous System",
-"lectureLabel": "Autonomic Nervous System",
-"questionType": "MCQ",
-"stem": "Before pheochromocytoma surgery, the patient is given:",
-"choices": {
-"A": "Propranolol alone first",
-"B": "Epinephrine infusion",
-"C": "Bethanechol",
-"D": "Phenoxybenzamine first"
-},
-"correctAnswer": "D",
-"correctAnswerText": "Phenoxybenzamine first",
-"rationale": "Alpha blockade with phenoxybenzamine controls hypertension first. A beta blocker is added only after alpha blockade to avoid unopposed alpha vasoconstriction.",
-"choiceRationales": {
-"A": "A beta blocker alone leaves alpha vasoconstriction unopposed.",
-"B": "Epinephrine would worsen the crisis.",
-"C": "Bethanechol is a muscarinic agonist.",
-"D": "Correct. **<u>Alpha blockade</u>** comes before any beta blocker."
 },
 "questionBankCategory": "GENERATED",
 "origin": "GENERATED",
@@ -5187,64 +4723,6 @@
 "bookTitle": "Katzung's Basic & Clinical Pharmacology",
 "bookEdition": "16e",
 "bookChapter": "Ch. 9 Adrenoceptor Agonists & Sympathomimetic Drugs"
-},
-{
-"id": "GEN-PHARMA-ANS-D015",
-"subject": "PHARMA",
-"topic": "Autonomic Nervous System",
-"lectureLabel": "Autonomic Nervous System",
-"questionType": "MCQ",
-"stem": "An IV phenylephrine bolus raises BP. The heart rate typically:",
-"choices": {
-"A": "Rises by vagal blockade",
-"B": "Falls by baroreceptor reflex",
-"C": "Rises by beta-1 stimulation",
-"D": "Stays unchanged"
-},
-"correctAnswer": "B",
-"correctAnswerText": "Falls by baroreceptor reflex",
-"rationale": "Phenylephrine is a pure alpha-1 agonist with no beta action; the rise in pressure triggers a vagal baroreceptor reflex that slows the heart.",
-"choiceRationales": {
-"A": "Phenylephrine does not block the vagus.",
-"B": "Correct. **<u>Reflex bradycardia</u>** follows the pressor effect.",
-"C": "Phenylephrine has no beta-1 activity.",
-"D": "The baroreceptor reflex changes heart rate."
-},
-"questionBankCategory": "GENERATED",
-"origin": "GENERATED",
-"generationSource": "Written by Claude, patterned on this concept's samplex questions",
-"bookTitle": "Katzung's Basic & Clinical Pharmacology",
-"bookEdition": "16e",
-"bookChapter": "Ch. 9 Adrenoceptor Agonists & Sympathomimetic Drugs"
-},
-{
-"id": "GEN-PHARMA-ANS-D016",
-"subject": "PHARMA",
-"topic": "Autonomic Nervous System",
-"lectureLabel": "Autonomic Nervous System",
-"questionType": "MCQ",
-"stem": "Rebound nasal congestion after several days of oxymetazoline spray is called:",
-"choices": {
-"A": "Vasomotor rhinitis",
-"B": "Rhinitis medicamentosa",
-"C": "Allergic rhinitis",
-"D": "Atrophic rhinitis"
-},
-"correctAnswer": "B",
-"correctAnswerText": "Rhinitis medicamentosa",
-"rationale": "Prolonged alpha-agonist decongestant use causes rebound vasodilation and congestion when the drug wears off, so use is limited to about 3 days.",
-"choiceRationales": {
-"A": "Vasomotor rhinitis is not drug-induced.",
-"B": "Correct. Rebound congestion is **<u>rhinitis medicamentosa</u>**.",
-"C": "Allergic rhinitis is IgE-mediated.",
-"D": "Atrophic rhinitis involves mucosal atrophy."
-},
-"questionBankCategory": "GENERATED",
-"origin": "GENERATED",
-"generationSource": "Written by Claude, patterned on this concept's samplex questions",
-"bookTitle": "Katzung's Basic & Clinical Pharmacology",
-"bookEdition": "16e",
-"bookChapter": "Ch. 9 Adrenoceptor Agonists & Sympathomimetic Drugs"
 }
 ],
 "Alpha-1 blockers: BPH, BP and first-dose hypotension": [
@@ -5387,35 +4865,6 @@
 "B": "ARBs are contraindicated in pregnancy.",
 "C": "ACE inhibitors are contraindicated in pregnancy.",
 "D": "Correct. Methyldopa is used in pregnancy."
-},
-"questionBankCategory": "GENERATED",
-"origin": "GENERATED",
-"generationSource": "Written by Claude, patterned on this concept's samplex questions",
-"bookTitle": "Katzung's Basic & Clinical Pharmacology",
-"bookEdition": "16e",
-"bookChapter": "Ch. 9 Adrenoceptor Agonists & Sympathomimetic Drugs"
-},
-{
-"id": "GEN-PHARMA-ANS-D018",
-"subject": "PHARMA",
-"topic": "Autonomic Nervous System",
-"lectureLabel": "Autonomic Nervous System",
-"questionType": "MCQ",
-"stem": "Abrupt stopping of clonidine can cause:",
-"choices": {
-"A": "Severe hypotension",
-"B": "Hypoglycemia",
-"C": "Rebound hypertensive crisis",
-"D": "Bradycardia"
-},
-"correctAnswer": "C",
-"correctAnswerText": "Rebound hypertensive crisis",
-"rationale": "Clonidine lowers central sympathetic outflow; sudden withdrawal releases a surge of catecholamines, causing rebound hypertension, tachycardia and anxiety.",
-"choiceRationales": {
-"A": "Hypotension occurs on the drug, not after stopping.",
-"B": "Clonidine withdrawal does not cause hypoglycemia.",
-"C": "Correct. Withdrawal causes **<u>rebound hypertension</u>**.",
-"D": "Tachycardia, not bradycardia, follows withdrawal."
 },
 "questionBankCategory": "GENERATED",
 "origin": "GENERATED",
@@ -5748,35 +5197,6 @@
 "bookTitle": "Katzung's Basic & Clinical Pharmacology",
 "bookEdition": "16e",
 "bookChapter": "Ch. 9 Adrenoceptor Agonists & Sympathomimetic Drugs"
-},
-{
-"id": "GEN-PHARMA-ANS-D023",
-"subject": "PHARMA",
-"topic": "Autonomic Nervous System",
-"lectureLabel": "Autonomic Nervous System",
-"questionType": "MCQ",
-"stem": "At low doses (1–2 mcg/kg/min), dopamine mainly acts on:",
-"choices": {
-"A": "D1 receptors in renal vessels",
-"B": "Alpha-1 receptors",
-"C": "Beta-2 receptors",
-"D": "Muscarinic receptors"
-},
-"correctAnswer": "A",
-"correctAnswerText": "D1 receptors in renal vessels",
-"rationale": "Low-dose dopamine stimulates D1 receptors, dilating renal and mesenteric vessels. Moderate doses add beta-1 inotropy, and high doses add alpha-1 vasoconstriction.",
-"choiceRationales": {
-"A": "Correct. Low doses act on **<u>D1 receptors</u>**.",
-"B": "Alpha-1 effects appear at high doses.",
-"C": "Dopamine has little beta-2 activity.",
-"D": "Dopamine does not act on muscarinic receptors."
-},
-"questionBankCategory": "GENERATED",
-"origin": "GENERATED",
-"generationSource": "Written by Claude, patterned on this concept's samplex questions",
-"bookTitle": "Katzung's Basic & Clinical Pharmacology",
-"bookEdition": "16e",
-"bookChapter": "Ch. 9 Adrenoceptor Agonists & Sympathomimetic Drugs"
 }
 ],
 "Epinephrine and norepinephrine receptor effects": [
@@ -5828,35 +5248,6 @@
 "B": "Norepinephrine has little beta-2 activity.",
 "C": "Correct. The baroreflex slows the heart.",
 "D": "Norepinephrine raises systolic and diastolic pressure through alpha-1 vasoconstriction."
-},
-"questionBankCategory": "GENERATED",
-"origin": "GENERATED",
-"generationSource": "Written by Claude, patterned on this concept's samplex questions",
-"bookTitle": "Katzung's Basic & Clinical Pharmacology",
-"bookEdition": "16e",
-"bookChapter": "Ch. 9 Adrenoceptor Agonists & Sympathomimetic Drugs"
-},
-{
-"id": "GEN-PHARMA-ANS-D024",
-"subject": "PHARMA",
-"topic": "Autonomic Nervous System",
-"lectureLabel": "Autonomic Nervous System",
-"questionType": "MCQ",
-"stem": "Norepinephrine infusion usually causes:",
-"choices": {
-"A": "Lower BP with tachycardia",
-"B": "Bronchodilation",
-"C": "Lower peripheral resistance",
-"D": "Higher BP with reflex slowing"
-},
-"correctAnswer": "D",
-"correctAnswerText": "Higher BP with reflex slowing",
-"rationale": "Norepinephrine acts on alpha-1 and beta-1 but little on beta-2, so peripheral resistance and BP rise, and the reflex vagal response often slows the heart despite direct beta-1 stimulation.",
-"choiceRationales": {
-"A": "It raises BP.",
-"B": "It has little beta-2 activity.",
-"C": "It raises peripheral resistance.",
-"D": "Correct. **<u>Alpha-1</u>** vasoconstriction raises BP and triggers reflex bradycardia."
 },
 "questionBankCategory": "GENERATED",
 "origin": "GENERATED",
@@ -6489,64 +5880,6 @@
 "bookEdition": "16e",
 "bookChapter": "Ch. 16 Histamine, Serotonin, & the Ergot Alkaloids",
 "variantOf": "YL2-PHARMA-B2029-LE1-025"
-},
-{
-"id": "GEN-PHARMA-AUT-D003",
-"subject": "PHARMA",
-"topic": "Autacoids",
-"lectureLabel": "Autacoids",
-"questionType": "MCQ",
-"stem": "Which H1 antihistamine is used for acute dystonia from antipsychotics?",
-"choices": {
-"A": "Loratadine",
-"B": "Diphenhydramine",
-"C": "Cetirizine",
-"D": "Fexofenadine"
-},
-"correctAnswer": "B",
-"correctAnswerText": "Diphenhydramine",
-"rationale": "Diphenhydramine has antimuscarinic action and enters the brain, so it rapidly relieves drug-induced acute dystonic reactions.",
-"choiceRationales": {
-"A": "Loratadine does not enter the brain well.",
-"B": "Correct. **<u>Diphenhydramine</u>** treats acute dystonia.",
-"C": "Cetirizine lacks useful antimuscarinic action.",
-"D": "Fexofenadine does not enter the brain."
-},
-"questionBankCategory": "GENERATED",
-"origin": "GENERATED",
-"generationSource": "Written by Claude, patterned on this concept's samplex questions",
-"bookTitle": "Katzung's Basic & Clinical Pharmacology",
-"bookEdition": "16e",
-"bookChapter": "Ch. 16 Histamine, Serotonin, & the Ergot Alkaloids"
-},
-{
-"id": "GEN-PHARMA-AUT-D004",
-"subject": "PHARMA",
-"topic": "Autacoids",
-"lectureLabel": "Autacoids",
-"questionType": "MCQ",
-"stem": "Which antihistamine is commonly used to prevent motion sickness?",
-"choices": {
-"A": "Cromolyn",
-"B": "Fexofenadine",
-"C": "Famotidine",
-"D": "Meclizine"
-},
-"correctAnswer": "D",
-"correctAnswerText": "Meclizine",
-"rationale": "Meclizine, dimenhydrinate and promethazine block H1 and muscarinic receptors in vestibular pathways and prevent motion sickness.",
-"choiceRationales": {
-"A": "Cromolyn is a mast cell stabilizer.",
-"B": "Fexofenadine does not enter the brain.",
-"C": "Famotidine is an H2 blocker.",
-"D": "Correct. **<u>Meclizine</u>** prevents motion sickness."
-},
-"questionBankCategory": "GENERATED",
-"origin": "GENERATED",
-"generationSource": "Written by Claude, patterned on this concept's samplex questions",
-"bookTitle": "Katzung's Basic & Clinical Pharmacology",
-"bookEdition": "16e",
-"bookChapter": "Ch. 16 Histamine, Serotonin, & the Ergot Alkaloids"
 }
 ],
 "H1 inverse agonism and receptor states": [
@@ -6696,64 +6029,6 @@
 "bookTitle": "Katzung's Basic & Clinical Pharmacology",
 "bookEdition": "16e",
 "bookChapter": "Ch. 16 Histamine, Serotonin, & the Ergot Alkaloids"
-},
-{
-"id": "GEN-PHARMA-AUT-D005",
-"subject": "PHARMA",
-"topic": "Autacoids",
-"lectureLabel": "Autacoids",
-"questionType": "MCQ",
-"stem": "Which H2 blocker most strongly inhibits CYP enzymes?",
-"choices": {
-"A": "Cimetidine",
-"B": "Ranitidine",
-"C": "Famotidine",
-"D": "Nizatidine"
-},
-"correctAnswer": "A",
-"correctAnswerText": "Cimetidine",
-"rationale": "Cimetidine's imidazole ring inhibits several CYP enzymes, raising levels of warfarin, theophylline and phenytoin. It also has antiandrogen effects.",
-"choiceRationales": {
-"A": "Correct. **<u>Cimetidine</u>** inhibits CYP enzymes.",
-"B": "Ranitidine inhibits CYP far less.",
-"C": "Famotidine has negligible CYP inhibition.",
-"D": "Nizatidine has negligible CYP inhibition."
-},
-"questionBankCategory": "GENERATED",
-"origin": "GENERATED",
-"generationSource": "Written by Claude, patterned on this concept's samplex questions",
-"bookTitle": "Katzung's Basic & Clinical Pharmacology",
-"bookEdition": "16e",
-"bookChapter": "Ch. 16 Histamine, Serotonin, & the Ergot Alkaloids"
-},
-{
-"id": "GEN-PHARMA-AUT-D006",
-"subject": "PHARMA",
-"topic": "Autacoids",
-"lectureLabel": "Autacoids",
-"questionType": "MCQ",
-"stem": "Cromolyn prevents allergic symptoms by:",
-"choices": {
-"A": "Blocking leukotriene receptors",
-"B": "Inhibiting COX",
-"C": "Blocking H1 receptors",
-"D": "Stabilizing mast cells"
-},
-"correctAnswer": "D",
-"correctAnswerText": "Stabilizing mast cells",
-"rationale": "Cromolyn reduces mediator release from mast cells and must be used before exposure; it does not block histamine already released.",
-"choiceRationales": {
-"A": "Montelukast blocks leukotriene receptors.",
-"B": "It does not inhibit COX.",
-"C": "It does not block H1 receptors.",
-"D": "Correct. Cromolyn is a **<u>mast cell stabilizer</u>**."
-},
-"questionBankCategory": "GENERATED",
-"origin": "GENERATED",
-"generationSource": "Written by Claude, patterned on this concept's samplex questions",
-"bookTitle": "Katzung's Basic & Clinical Pharmacology",
-"bookEdition": "16e",
-"bookChapter": "Ch. 16 Histamine, Serotonin, & the Ergot Alkaloids"
 }
 ],
 "Triptans and migraine": [
@@ -6836,35 +6111,6 @@
 "B": "Bradycardia is not the concern.",
 "C": "Correct. 5-HT1B stimulation can cause **<u>coronary vasospasm</u>**.",
 "D": "They tend to raise blood pressure."
-},
-"questionBankCategory": "GENERATED",
-"origin": "GENERATED",
-"generationSource": "Written by Claude, patterned on this concept's samplex questions",
-"bookTitle": "Katzung's Basic & Clinical Pharmacology",
-"bookEdition": "16e",
-"bookChapter": "Ch. 16 Histamine, Serotonin, & the Ergot Alkaloids"
-},
-{
-"id": "GEN-PHARMA-AUT-D008",
-"subject": "PHARMA",
-"topic": "Autacoids",
-"lectureLabel": "Autacoids",
-"questionType": "MCQ",
-"stem": "Triptans relieve migraine by acting as:",
-"choices": {
-"A": "5-HT2A antagonists",
-"B": "D2 antagonists",
-"C": "5-HT3 antagonists",
-"D": "5-HT1B/1D agonists"
-},
-"correctAnswer": "D",
-"correctAnswerText": "5-HT1B/1D agonists",
-"rationale": "Triptans constrict dilated cranial vessels (5-HT1B) and block release of CGRP and other peptides from trigeminal nerves (5-HT1D).",
-"choiceRationales": {
-"A": "5-HT2A antagonism describes atypical antipsychotics.",
-"B": "D2 antagonists are antiemetics, not triptans.",
-"C": "5-HT3 antagonists are antiemetics.",
-"D": "Correct. Triptans are **<u>5-HT1B/1D agonists</u>**."
 },
 "questionBankCategory": "GENERATED",
 "origin": "GENERATED",
@@ -7168,35 +6414,6 @@
 "bookEdition": "16e",
 "bookChapter": "Ch. 37 Hypothalamic & Pituitary Hormones",
 "variantOf": "YL2-PHARMA-B2029-LE1-021"
-},
-{
-"id": "GEN-PHARMA-AUT-D011",
-"subject": "PHARMA",
-"topic": "Autacoids",
-"lectureLabel": "Autacoids",
-"questionType": "MCQ",
-"stem": "Which drug is preferred for prolactinoma because it is better tolerated and given once or twice weekly?",
-"choices": {
-"A": "Cabergoline",
-"B": "Metoclopramide",
-"C": "Haloperidol",
-"D": "Bromocriptine"
-},
-"correctAnswer": "A",
-"correctAnswerText": "Cabergoline",
-"rationale": "Cabergoline is a long-acting D2 agonist that lowers prolactin with fewer adverse effects than bromocriptine.",
-"choiceRationales": {
-"A": "Correct. **<u>Cabergoline</u>** is long-acting and well tolerated.",
-"B": "Metoclopramide is a D2 antagonist that raises prolactin.",
-"C": "Haloperidol raises prolactin.",
-"D": "Bromocriptine works but needs daily dosing and has more side effects."
-},
-"questionBankCategory": "GENERATED",
-"origin": "GENERATED",
-"generationSource": "Written by Claude, patterned on this concept's samplex questions",
-"bookTitle": "Katzung's Basic & Clinical Pharmacology",
-"bookEdition": "16e",
-"bookChapter": "Ch. 16 Histamine, Serotonin, & the Ergot Alkaloids"
 }
 ],
 "5-HT3 antagonists and other antiemetics": [
@@ -7376,64 +6593,6 @@
 "bookEdition": "16e",
 "bookChapter": "Ch. 62 Drugs Used in the Treatment of Gastrointestinal Diseases",
 "variantOf": "YL2-PHARMA-B2029-SE1-082"
-},
-{
-"id": "GEN-PHARMA-AUT-D012",
-"subject": "PHARMA",
-"topic": "Autacoids",
-"lectureLabel": "Autacoids",
-"questionType": "MCQ",
-"stem": "A notable adverse effect of ondansetron is:",
-"choices": {
-"A": "Extrapyramidal symptoms",
-"B": "Hyperprolactinemia",
-"C": "QT prolongation",
-"D": "Diarrhea"
-},
-"correctAnswer": "C",
-"correctAnswerText": "QT prolongation",
-"rationale": "Ondansetron can prolong the QT interval and cause headache and constipation. Unlike D2 blockers, it does not cause extrapyramidal effects.",
-"choiceRationales": {
-"A": "EPS is typical of D2 antagonists like metoclopramide.",
-"B": "It does not raise prolactin.",
-"C": "Correct. Ondansetron can cause **<u>QT prolongation</u>**.",
-"D": "It causes constipation rather than diarrhea."
-},
-"questionBankCategory": "GENERATED",
-"origin": "GENERATED",
-"generationSource": "Written by Claude, patterned on this concept's samplex questions",
-"bookTitle": "Katzung's Basic & Clinical Pharmacology",
-"bookEdition": "16e",
-"bookChapter": "Ch. 16 Histamine, Serotonin, & the Ergot Alkaloids"
-},
-{
-"id": "GEN-PHARMA-AUT-D013",
-"subject": "PHARMA",
-"topic": "Autacoids",
-"lectureLabel": "Autacoids",
-"questionType": "MCQ",
-"stem": "Which antiemetic is an NK1 receptor antagonist used for delayed chemotherapy vomiting?",
-"choices": {
-"A": "Aprepitant",
-"B": "Metoclopramide",
-"C": "Dronabinol",
-"D": "Ondansetron"
-},
-"correctAnswer": "A",
-"correctAnswerText": "Aprepitant",
-"rationale": "Aprepitant blocks substance P at NK1 receptors and is added to a 5-HT3 antagonist and dexamethasone for highly emetogenic chemotherapy.",
-"choiceRationales": {
-"A": "Correct. **<u>Aprepitant</u>** is an NK1 antagonist.",
-"B": "Metoclopramide is a D2 antagonist.",
-"C": "Dronabinol is a cannabinoid.",
-"D": "Ondansetron is a 5-HT3 antagonist."
-},
-"questionBankCategory": "GENERATED",
-"origin": "GENERATED",
-"generationSource": "Written by Claude, patterned on this concept's samplex questions",
-"bookTitle": "Katzung's Basic & Clinical Pharmacology",
-"bookEdition": "16e",
-"bookChapter": "Ch. 16 Histamine, Serotonin, & the Ergot Alkaloids"
 }
 ],
 "Other serotonin drugs: buspirone, cyproheptadine, ketanserin, tegaserod, SSRIs": [
@@ -7790,35 +6949,6 @@
 "bookTitle": "Katzung's Basic & Clinical Pharmacology",
 "bookEdition": "16e",
 "bookChapter": "Ch. 18 The Eicosanoids"
-},
-{
-"id": "GEN-PHARMA-AUT-D017",
-"subject": "PHARMA",
-"topic": "Autacoids",
-"lectureLabel": "Autacoids",
-"questionType": "MCQ",
-"stem": "Alprostadil (PGE1) is used in a newborn with ductal-dependent heart disease to:",
-"choices": {
-"A": "Stimulate breathing",
-"B": "Raise systemic resistance",
-"C": "Keep the ductus arteriosus open",
-"D": "Close the ductus arteriosus"
-},
-"correctAnswer": "C",
-"correctAnswerText": "Keep the ductus arteriosus open",
-"rationale": "PGE1 relaxes ductal smooth muscle and keeps it patent until surgery. Indomethacin or ibuprofen are used to close it.",
-"choiceRationales": {
-"A": "Apnea is actually a known adverse effect.",
-"B": "PGE1 is a vasodilator.",
-"C": "Correct. PGE1 keeps the **<u>ductus open</u>**.",
-"D": "NSAIDs close the ductus."
-},
-"questionBankCategory": "GENERATED",
-"origin": "GENERATED",
-"generationSource": "Written by Claude, patterned on this concept's samplex questions",
-"bookTitle": "Katzung's Basic & Clinical Pharmacology",
-"bookEdition": "16e",
-"bookChapter": "Ch. 18 The Eicosanoids"
 }
 ],
 "COX-1 vs COX-2, aspirin and thromboxane": [
@@ -7906,64 +7036,6 @@
 "bookTitle": "Katzung's Basic & Clinical Pharmacology",
 "bookEdition": "16e",
 "bookChapter": "Ch. 18 The Eicosanoids: Prostaglandins, Thromboxanes, Leukotrienes, & Related Compounds"
-},
-{
-"id": "GEN-PHARMA-AUT-D018",
-"subject": "PHARMA",
-"topic": "Autacoids",
-"lectureLabel": "Autacoids",
-"questionType": "MCQ",
-"stem": "Low-dose aspirin protects against thrombosis because it:",
-"choices": {
-"A": "Blocks thrombin",
-"B": "Irreversibly blocks platelet COX-1",
-"C": "Blocks P2Y12 receptors",
-"D": "Reversibly blocks COX-2"
-},
-"correctAnswer": "B",
-"correctAnswerText": "Irreversibly blocks platelet COX-1",
-"rationale": "Aspirin acetylates platelet COX-1, stopping thromboxane A2 production for the platelet's 7–10-day life, since platelets cannot make new enzyme.",
-"choiceRationales": {
-"A": "Dabigatran blocks thrombin.",
-"B": "Correct. Aspirin **<u>irreversibly acetylates COX-1</u>**.",
-"C": "Clopidogrel blocks P2Y12.",
-"D": "Its effect is irreversible and mainly on COX-1."
-},
-"questionBankCategory": "GENERATED",
-"origin": "GENERATED",
-"generationSource": "Written by Claude, patterned on this concept's samplex questions",
-"bookTitle": "Katzung's Basic & Clinical Pharmacology",
-"bookEdition": "16e",
-"bookChapter": "Ch. 18 The Eicosanoids"
-},
-{
-"id": "GEN-PHARMA-AUT-D019",
-"subject": "PHARMA",
-"topic": "Autacoids",
-"lectureLabel": "Autacoids",
-"questionType": "MCQ",
-"stem": "Selective COX-2 inhibitors have a higher risk of:",
-"choices": {
-"A": "Platelet dysfunction",
-"B": "Gastric ulcer bleeding",
-"C": "Myocardial infarction and stroke",
-"D": "Aspirin-like Reye syndrome"
-},
-"correctAnswer": "C",
-"correctAnswerText": "Myocardial infarction and stroke",
-"rationale": "COX-2 inhibitors reduce vascular prostacyclin but not platelet thromboxane, shifting the balance toward thrombosis and raising cardiovascular risk.",
-"choiceRationales": {
-"A": "They do not inhibit platelets.",
-"B": "They cause fewer gastric ulcers.",
-"C": "Correct. They raise **<u>cardiovascular thrombotic</u>** risk.",
-"D": "Reye syndrome is linked to aspirin in children."
-},
-"questionBankCategory": "GENERATED",
-"origin": "GENERATED",
-"generationSource": "Written by Claude, patterned on this concept's samplex questions",
-"bookTitle": "Katzung's Basic & Clinical Pharmacology",
-"bookEdition": "16e",
-"bookChapter": "Ch. 18 The Eicosanoids"
 }
 ],
 "Leukotrienes, aspirin-exacerbated asthma and montelukast": [
@@ -8084,35 +7156,6 @@
 "bookEdition": "16e",
 "bookChapter": "Ch. 18 The Eicosanoids: Prostaglandins, Thromboxanes, Leukotrienes, & Related Compounds",
 "variantOf": "B2028-S1-PHARMA-700F3863"
-},
-{
-"id": "GEN-PHARMA-AUT-D020",
-"subject": "PHARMA",
-"topic": "Autacoids",
-"lectureLabel": "Autacoids",
-"questionType": "MCQ",
-"stem": "Montelukast works by:",
-"choices": {
-"A": "Blocking CysLT1 receptors",
-"B": "Inhibiting 5-lipoxygenase",
-"C": "Blocking H1 receptors",
-"D": "Stabilizing mast cells"
-},
-"correctAnswer": "A",
-"correctAnswerText": "Blocking CysLT1 receptors",
-"rationale": "Montelukast and zafirlukast antagonize the cysteinyl leukotriene receptor, reducing bronchoconstriction and inflammation. Zileuton inhibits 5-lipoxygenase.",
-"choiceRationales": {
-"A": "Correct. Montelukast blocks **<u>CysLT1 receptors</u>**.",
-"B": "Zileuton inhibits 5-lipoxygenase.",
-"C": "Montelukast is not an antihistamine.",
-"D": "Cromolyn stabilizes mast cells."
-},
-"questionBankCategory": "GENERATED",
-"origin": "GENERATED",
-"generationSource": "Written by Claude, patterned on this concept's samplex questions",
-"bookTitle": "Katzung's Basic & Clinical Pharmacology",
-"bookEdition": "16e",
-"bookChapter": "Ch. 18 The Eicosanoids"
 },
 {
 "id": "GEN-PHARMA-AUT-D021",
@@ -8261,35 +7304,6 @@
 "bookEdition": "16e",
 "bookChapter": "Ch. 17 Vasoactive Peptides",
 "variantOf": "YL2-PHARMA-B2029-LE1-017"
-},
-{
-"id": "GEN-PHARMA-AUT-D022",
-"subject": "PHARMA",
-"topic": "Autacoids",
-"lectureLabel": "Autacoids",
-"questionType": "MCQ",
-"stem": "The dry cough with ACE inhibitors is due to:",
-"choices": {
-"A": "Histamine release",
-"B": "Aldosterone excess",
-"C": "Accumulation of bradykinin",
-"D": "Excess angiotensin II"
-},
-"correctAnswer": "C",
-"correctAnswerText": "Accumulation of bradykinin",
-"rationale": "ACE (kininase II) also breaks down bradykinin; ACE inhibitors let bradykinin and substance P accumulate in the airway, causing cough. ARBs do not.",
-"choiceRationales": {
-"A": "Histamine is not the cause.",
-"B": "Aldosterone falls with ACE inhibitors.",
-"C": "Correct. **<u>Bradykinin</u>** accumulates.",
-"D": "Angiotensin II is reduced."
-},
-"questionBankCategory": "GENERATED",
-"origin": "GENERATED",
-"generationSource": "Written by Claude, patterned on this concept's samplex questions",
-"bookTitle": "Katzung's Basic & Clinical Pharmacology",
-"bookEdition": "16e",
-"bookChapter": "Ch. 17 Vasoactive Peptides"
 }
 ],
 "Bradykinin, icatibant and hereditary angioedema": [
@@ -8470,35 +7484,6 @@
 "bookEdition": "16e",
 "bookChapter": "Ch. 17 Vasoactive Peptides",
 "variantOf": "PHA-B2029-QZ3-D-Q03"
-},
-{
-"id": "GEN-PHARMA-AUT-D023",
-"subject": "PHARMA",
-"topic": "Autacoids",
-"lectureLabel": "Autacoids",
-"questionType": "MCQ",
-"stem": "Desmopressin is used for central diabetes insipidus because it is a selective:",
-"choices": {
-"A": "V1 receptor agonist",
-"B": "Oxytocin agonist",
-"C": "V2 receptor antagonist",
-"D": "V2 receptor agonist"
-},
-"correctAnswer": "D",
-"correctAnswerText": "V2 receptor agonist",
-"rationale": "Desmopressin activates renal V2 receptors, increasing water reabsorption, with little V1 vasoconstriction. It is also used for hemophilia A, von Willebrand disease and bedwetting.",
-"choiceRationales": {
-"A": "V1 agonism causes vasoconstriction.",
-"B": "It has no useful oxytocin action.",
-"C": "V2 antagonists (vaptans) cause water loss.",
-"D": "Correct. Desmopressin is a **<u>V2 agonist</u>**."
-},
-"questionBankCategory": "GENERATED",
-"origin": "GENERATED",
-"generationSource": "Written by Claude, patterned on this concept's samplex questions",
-"bookTitle": "Katzung's Basic & Clinical Pharmacology",
-"bookEdition": "16e",
-"bookChapter": "Ch. 17 Vasoactive Peptides"
 }
 ],
 "Vasoactive peptides: endothelin, VIP, NPY, CGRP": [
@@ -9190,35 +8175,6 @@
 "bookChapter": "Ch. 36 Nonsteroidal Anti-Inflammatory Drugs, Disease-Modifying Antirheumatic Drugs, Nonopioid Analgesics, & Drugs Used in Gout"
 },
 {
-"id": "GEN-PHARMA-NSA-D003",
-"subject": "PHARMA",
-"topic": "NSAIDs, Analgesia and Anesthesia",
-"lectureLabel": "NSAIDs, Analgesia and Anesthesia",
-"questionType": "MCQ",
-"stem": "Severe salicylate poisoning is managed by:",
-"choices": {
-"A": "Urine alkalinization with bicarbonate",
-"B": "Urine acidification with ammonium",
-"C": "Flumazenil",
-"D": "N-acetylcysteine"
-},
-"correctAnswer": "A",
-"correctAnswerText": "Urine alkalinization with bicarbonate",
-"rationale": "Salicylic acid is a weak acid; alkaline urine traps the ionized form and speeds renal excretion. Hemodialysis is used for severe cases.",
-"choiceRationales": {
-"A": "Correct. **<u>Alkaline diuresis</u>** traps ionized salicylate.",
-"B": "Acidification would increase reabsorption.",
-"C": "Flumazenil reverses benzodiazepines.",
-"D": "NAC treats paracetamol poisoning."
-},
-"questionBankCategory": "GENERATED",
-"origin": "GENERATED",
-"generationSource": "Written by Claude, patterned on this concept's samplex questions",
-"bookTitle": "Katzung's Basic & Clinical Pharmacology",
-"bookEdition": "16e",
-"bookChapter": "Ch. 36 Nonsteroidal Anti-Inflammatory Drugs, DMARDs, Nonopioid Analgesics, & Drugs Used in Gout"
-},
-{
 "id": "GEN-PHARMA-NSA-D004",
 "subject": "PHARMA",
 "topic": "NSAIDs, Analgesia and Anesthesia",
@@ -9306,35 +8262,6 @@
 "bookTitle": "Katzung's Basic & Clinical Pharmacology",
 "bookEdition": "16e",
 "bookChapter": "Ch. 36 Nonsteroidal Anti-Inflammatory Drugs, Disease-Modifying Antirheumatic Drugs, Nonopioid Analgesics, & Drugs Used in Gout"
-},
-{
-"id": "GEN-PHARMA-NSA-D005",
-"subject": "PHARMA",
-"topic": "NSAIDs, Analgesia and Anesthesia",
-"lectureLabel": "NSAIDs, Analgesia and Anesthesia",
-"questionType": "MCQ",
-"stem": "Paracetamol differs from NSAIDs because it:",
-"choices": {
-"A": "Causes Reye syndrome",
-"B": "Inhibits platelets",
-"C": "Causes gastric ulcers",
-"D": "Has weak anti-inflammatory action"
-},
-"correctAnswer": "D",
-"correctAnswerText": "Has weak anti-inflammatory action",
-"rationale": "Paracetamol is analgesic and antipyretic but weakly anti-inflammatory, probably because peroxides at inflamed sites block its COX action. It spares the stomach and platelets.",
-"choiceRationales": {
-"A": "Reye syndrome is linked to aspirin.",
-"B": "It does not inhibit platelets.",
-"C": "It does not cause gastric ulcers at usual doses.",
-"D": "Correct. It has **<u>weak anti-inflammatory</u>** action."
-},
-"questionBankCategory": "GENERATED",
-"origin": "GENERATED",
-"generationSource": "Written by Claude, patterned on this concept's samplex questions",
-"bookTitle": "Katzung's Basic & Clinical Pharmacology",
-"bookEdition": "16e",
-"bookChapter": "Ch. 36 Nonsteroidal Anti-Inflammatory Drugs, DMARDs, Nonopioid Analgesics, & Drugs Used in Gout"
 },
 {
 "id": "GEN-PHARMA-NSA-D006",
@@ -9513,35 +8440,6 @@
 "bookTitle": "Katzung's Basic & Clinical Pharmacology",
 "bookEdition": "16e",
 "bookChapter": "Ch. 36 Nonsteroidal Anti-Inflammatory Drugs, Disease-Modifying Antirheumatic Drugs, Nonopioid Analgesics, & Drugs Used in Gout"
-},
-{
-"id": "GEN-PHARMA-NSA-D008",
-"subject": "PHARMA",
-"topic": "NSAIDs, Analgesia and Anesthesia",
-"lectureLabel": "NSAIDs, Analgesia and Anesthesia",
-"questionType": "MCQ",
-"stem": "NSAIDs can precipitate acute kidney injury mainly by:",
-"choices": {
-"A": "Increasing renin release",
-"B": "Direct tubular necrosis",
-"C": "Blocking renal prostaglandins",
-"D": "Blocking ADH"
-},
-"correctAnswer": "C",
-"correctAnswerText": "Blocking renal prostaglandins",
-"rationale": "In volume depletion, heart failure or cirrhosis, renal blood flow depends on vasodilator prostaglandins. NSAIDs remove them, constricting the afferent arteriole.",
-"choiceRationales": {
-"A": "NSAIDs tend to reduce renin.",
-"B": "Prerenal ischemia, not direct necrosis, is the main mechanism.",
-"C": "Correct. They remove **<u>vasodilator prostaglandins</u>**.",
-"D": "They do not block ADH."
-},
-"questionBankCategory": "GENERATED",
-"origin": "GENERATED",
-"generationSource": "Written by Claude, patterned on this concept's samplex questions",
-"bookTitle": "Katzung's Basic & Clinical Pharmacology",
-"bookEdition": "16e",
-"bookChapter": "Ch. 36 Nonsteroidal Anti-Inflammatory Drugs, DMARDs, Nonopioid Analgesics, & Drugs Used in Gout"
 }
 ],
 "Specific NSAIDs: ketorolac, piroxicam, nabumetone, mefenamic acid, sulindac": [
@@ -9780,35 +8678,6 @@
 "bookTitle": "Katzung's Basic & Clinical Pharmacology",
 "bookEdition": "16e",
 "bookChapter": "Ch. 36 Nonsteroidal Anti-Inflammatory Drugs, Disease-Modifying Antirheumatic Drugs, Nonopioid Analgesics, & Drugs Used in Gout"
-},
-{
-"id": "GEN-PHARMA-NSA-D011",
-"subject": "PHARMA",
-"topic": "NSAIDs, Analgesia and Anesthesia",
-"lectureLabel": "NSAIDs, Analgesia and Anesthesia",
-"questionType": "MCQ",
-"stem": "Indomethacin closes a patent ductus arteriosus by:",
-"choices": {
-"A": "Blocking beta receptors",
-"B": "Increasing nitric oxide",
-"C": "Increasing prostaglandin E1",
-"D": "Reducing prostaglandin E2"
-},
-"correctAnswer": "D",
-"correctAnswerText": "Reducing prostaglandin E2",
-"rationale": "The ductus is kept open by PGE2 and PGI2. COX inhibition with indomethacin or ibuprofen lowers these, allowing closure in preterm infants.",
-"choiceRationales": {
-"A": "Beta blockade does not close the ductus.",
-"B": "Nitric oxide would relax the ductus.",
-"C": "PGE1 keeps the ductus open.",
-"D": "Correct. Lower **<u>PGE2</u>** lets the ductus close."
-},
-"questionBankCategory": "GENERATED",
-"origin": "GENERATED",
-"generationSource": "Written by Claude, patterned on this concept's samplex questions",
-"bookTitle": "Katzung's Basic & Clinical Pharmacology",
-"bookEdition": "16e",
-"bookChapter": "Ch. 36 Nonsteroidal Anti-Inflammatory Drugs, DMARDs, Nonopioid Analgesics, & Drugs Used in Gout"
 }
 ],
 "Opioid receptors and mechanisms": [
@@ -10076,35 +8945,6 @@
 "bookTitle": "Katzung's Basic & Clinical Pharmacology",
 "bookEdition": "16e",
 "bookChapter": "Ch. 31 Opioid Agonists & Antagonists"
-},
-{
-"id": "GEN-PHARMA-NSA-D013",
-"subject": "PHARMA",
-"topic": "NSAIDs, Analgesia and Anesthesia",
-"lectureLabel": "NSAIDs, Analgesia and Anesthesia",
-"questionType": "MCQ",
-"stem": "After naloxone reverses a heroin overdose, the patient must be observed because:",
-"choices": {
-"A": "Naloxone's action is shorter",
-"B": "Naloxone causes seizures",
-"C": "Naloxone is a partial agonist",
-"D": "Naloxone causes hypotension"
-},
-"correctAnswer": "A",
-"correctAnswerText": "Naloxone's action is shorter",
-"rationale": "Naloxone acts for 1–2 hours, often less than the opioid taken, so respiratory depression can return and repeat doses or an infusion may be needed.",
-"choiceRationales": {
-"A": "Correct. Naloxone's **<u>short duration</u>** can let depression return.",
-"B": "Seizures are not typical of naloxone.",
-"C": "Naloxone is a pure antagonist.",
-"D": "Hypotension is not the main concern."
-},
-"questionBankCategory": "GENERATED",
-"origin": "GENERATED",
-"generationSource": "Written by Claude, patterned on this concept's samplex questions",
-"bookTitle": "Katzung's Basic & Clinical Pharmacology",
-"bookEdition": "16e",
-"bookChapter": "Ch. 31 Opioid Agonists & Antagonists"
 }
 ],
 "Opioids plus NSAIDs: multimodal pain control": [
@@ -10254,64 +9094,6 @@
 "bookTitle": "Katzung's Basic & Clinical Pharmacology",
 "bookEdition": "16e",
 "bookChapter": "Ch. 26 Local Anesthetics"
-},
-{
-"id": "GEN-PHARMA-NSA-D014",
-"subject": "PHARMA",
-"topic": "NSAIDs, Analgesia and Anesthesia",
-"lectureLabel": "NSAIDs, Analgesia and Anesthesia",
-"questionType": "MCQ",
-"stem": "Which local anesthetic is most cardiotoxic if injected IV by mistake?",
-"choices": {
-"A": "Procaine",
-"B": "Lidocaine",
-"C": "Chloroprocaine",
-"D": "Bupivacaine"
-},
-"correctAnswer": "D",
-"correctAnswerText": "Bupivacaine",
-"rationale": "Bupivacaine binds cardiac sodium channels tightly and dissociates slowly, causing hard-to-treat arrhythmias and arrest. Lipid emulsion is used for rescue.",
-"choiceRationales": {
-"A": "Procaine is a short-acting ester with low cardiotoxicity.",
-"B": "Lidocaine is less cardiotoxic and is even an antiarrhythmic.",
-"C": "Chloroprocaine is very short-acting.",
-"D": "Correct. **<u>Bupivacaine</u>** is the most cardiotoxic."
-},
-"questionBankCategory": "GENERATED",
-"origin": "GENERATED",
-"generationSource": "Written by Claude, patterned on this concept's samplex questions",
-"bookTitle": "Katzung's Basic & Clinical Pharmacology",
-"bookEdition": "16e",
-"bookChapter": "Ch. 26 Local Anesthetics"
-},
-{
-"id": "GEN-PHARMA-NSA-D015",
-"subject": "PHARMA",
-"topic": "NSAIDs, Analgesia and Anesthesia",
-"lectureLabel": "NSAIDs, Analgesia and Anesthesia",
-"questionType": "MCQ",
-"stem": "Epinephrine is added to lidocaine to:",
-"choices": {
-"A": "Prevent allergic reactions",
-"B": "Increase systemic absorption",
-"C": "Prolong the block and reduce toxicity",
-"D": "Speed the onset of block"
-},
-"correctAnswer": "C",
-"correctAnswerText": "Prolong the block and reduce toxicity",
-"rationale": "Epinephrine constricts local vessels, slowing absorption, so the anesthetic stays at the nerve longer and peak blood levels fall. It is avoided in end-arterial areas such as digits.",
-"choiceRationales": {
-"A": "It does not prevent allergy.",
-"B": "It reduces systemic absorption.",
-"C": "Correct. Vasoconstriction **<u>prolongs the block</u>** and lowers toxicity.",
-"D": "Onset depends mainly on pKa."
-},
-"questionBankCategory": "GENERATED",
-"origin": "GENERATED",
-"generationSource": "Written by Claude, patterned on this concept's samplex questions",
-"bookTitle": "Katzung's Basic & Clinical Pharmacology",
-"bookEdition": "16e",
-"bookChapter": "Ch. 26 Local Anesthetics"
 }
 ],
 "Inhaled anesthetics: MAC and speed of induction": [
@@ -10363,35 +9145,6 @@
 "A": "Correct. The lower MAC is more potent.",
 "B": "A MAC over 100% is very weak.",
 "C": "Their potencies differ greatly."
-},
-"questionBankCategory": "GENERATED",
-"origin": "GENERATED",
-"generationSource": "Written by Claude, patterned on this concept's samplex questions",
-"bookTitle": "Katzung's Basic & Clinical Pharmacology",
-"bookEdition": "16e",
-"bookChapter": "Ch. 25 General Anesthetics"
-},
-{
-"id": "GEN-PHARMA-NSA-D016",
-"subject": "PHARMA",
-"topic": "NSAIDs, Analgesia and Anesthesia",
-"lectureLabel": "NSAIDs, Analgesia and Anesthesia",
-"questionType": "MCQ",
-"stem": "An inhaled anesthetic with LOW blood solubility will have:",
-"choices": {
-"A": "Slower induction",
-"B": "More hepatotoxicity",
-"C": "Faster induction and recovery",
-"D": "Higher potency"
-},
-"correctAnswer": "C",
-"correctAnswerText": "Faster induction and recovery",
-"rationale": "Low blood:gas partition coefficient (desflurane, nitrous oxide, sevoflurane) means alveolar and brain levels rise quickly, so induction and recovery are fast. Potency relates to lipid solubility and MAC.",
-"choiceRationales": {
-"A": "High blood solubility slows induction.",
-"B": "Hepatotoxicity is linked to halothane metabolism.",
-"C": "Correct. Low **<u>blood solubility</u>** gives fast induction and recovery.",
-"D": "Potency depends on lipid solubility (MAC)."
 },
 "questionBankCategory": "GENERATED",
 "origin": "GENERATED",
@@ -10517,35 +9270,6 @@
 "bookTitle": "Katzung's Basic & Clinical Pharmacology",
 "bookEdition": "16e",
 "bookChapter": "Ch. 25 General Anesthetics"
-},
-{
-"id": "GEN-PHARMA-NSA-D019",
-"subject": "PHARMA",
-"topic": "NSAIDs, Analgesia and Anesthesia",
-"lectureLabel": "NSAIDs, Analgesia and Anesthesia",
-"questionType": "MCQ",
-"stem": "Propofol is popular for day surgery because of:",
-"choices": {
-"A": "Rapid, clear-headed recovery",
-"B": "Long duration",
-"C": "Strong analgesia",
-"D": "Raised blood pressure"
-},
-"correctAnswer": "A",
-"correctAnswerText": "Rapid, clear-headed recovery",
-"rationale": "Propofol acts at GABA-A receptors, has rapid redistribution and clearance, and patients wake quickly with little nausea. It has no analgesic action and lowers blood pressure.",
-"choiceRationales": {
-"A": "Correct. Propofol gives a **<u>rapid, clear-headed recovery</u>**.",
-"B": "It is short-acting.",
-"C": "Propofol has no analgesic action.",
-"D": "It lowers blood pressure."
-},
-"questionBankCategory": "GENERATED",
-"origin": "GENERATED",
-"generationSource": "Written by Claude, patterned on this concept's samplex questions",
-"bookTitle": "Katzung's Basic & Clinical Pharmacology",
-"bookEdition": "16e",
-"bookChapter": "Ch. 25 General Anesthetics"
 }
 ],
 "Neuromuscular blockers and malignant hyperthermia": [
@@ -10664,64 +9388,6 @@
 "bookTitle": "Katzung's Basic & Clinical Pharmacology",
 "bookEdition": "16e",
 "bookChapter": "Ch. 27 Skeletal Muscle Relaxants"
-},
-{
-"id": "GEN-PHARMA-NSA-D020",
-"subject": "PHARMA",
-"topic": "NSAIDs, Analgesia and Anesthesia",
-"lectureLabel": "NSAIDs, Analgesia and Anesthesia",
-"questionType": "MCQ",
-"stem": "Malignant hyperthermia is treated with:",
-"choices": {
-"A": "Neostigmine",
-"B": "Baclofen",
-"C": "Succinylcholine",
-"D": "Dantrolene"
-},
-"correctAnswer": "D",
-"correctAnswerText": "Dantrolene",
-"rationale": "Dantrolene blocks RyR1 calcium release from the sarcoplasmic reticulum, stopping the muscle hypermetabolism of malignant hyperthermia.",
-"choiceRationales": {
-"A": "Neostigmine reverses nondepolarizing blockers.",
-"B": "Baclofen acts on GABA-B in the spinal cord.",
-"C": "Succinylcholine triggers malignant hyperthermia.",
-"D": "Correct. **<u>Dantrolene</u>** blocks RyR1 calcium release."
-},
-"questionBankCategory": "GENERATED",
-"origin": "GENERATED",
-"generationSource": "Written by Claude, patterned on this concept's samplex questions",
-"bookTitle": "Katzung's Basic & Clinical Pharmacology",
-"bookEdition": "16e",
-"bookChapter": "Ch. 27 Skeletal Muscle Relaxants"
-},
-{
-"id": "GEN-PHARMA-NSA-D021",
-"subject": "PHARMA",
-"topic": "NSAIDs, Analgesia and Anesthesia",
-"lectureLabel": "NSAIDs, Analgesia and Anesthesia",
-"questionType": "MCQ",
-"stem": "Succinylcholine is avoided in a patient with recent major burns because it can cause:",
-"choices": {
-"A": "Severe hyperkalemia",
-"B": "Hypoglycemia",
-"C": "Bradykinin angioedema",
-"D": "Bronchospasm"
-},
-"correctAnswer": "A",
-"correctAnswerText": "Severe hyperkalemia",
-"rationale": "After burns, crush injury or denervation, extra-junctional nicotinic receptors spread over muscle, and succinylcholine depolarization releases large amounts of potassium.",
-"choiceRationales": {
-"A": "Correct. It can cause **<u>life-threatening hyperkalemia</u>**.",
-"B": "Hypoglycemia is not the concern.",
-"C": "Angioedema is not linked to succinylcholine.",
-"D": "Bronchospasm is not the main concern."
-},
-"questionBankCategory": "GENERATED",
-"origin": "GENERATED",
-"generationSource": "Written by Claude, patterned on this concept's samplex questions",
-"bookTitle": "Katzung's Basic & Clinical Pharmacology",
-"bookEdition": "16e",
-"bookChapter": "Ch. 27 Skeletal Muscle Relaxants"
 }
 ],
 "Spasmolytics: baclofen, diazepam, botulinum": [
@@ -10775,35 +9441,6 @@
 "B": "Tizanidine is a central alpha-2 agonist.",
 "C": "Correct. Dantrolene acts in muscle.",
 "D": "Diazepam acts centrally."
-},
-"questionBankCategory": "GENERATED",
-"origin": "GENERATED",
-"generationSource": "Written by Claude, patterned on this concept's samplex questions",
-"bookTitle": "Katzung's Basic & Clinical Pharmacology",
-"bookEdition": "16e",
-"bookChapter": "Ch. 27 Skeletal Muscle Relaxants"
-},
-{
-"id": "GEN-PHARMA-NSA-D022",
-"subject": "PHARMA",
-"topic": "NSAIDs, Analgesia and Anesthesia",
-"lectureLabel": "NSAIDs, Analgesia and Anesthesia",
-"questionType": "MCQ",
-"stem": "Baclofen relieves spasticity by acting on:",
-"choices": {
-"A": "GABA-B receptors in the spinal cord",
-"B": "Nicotinic receptors",
-"C": "RyR1 in muscle",
-"D": "GABA-A receptors in the brain"
-},
-"correctAnswer": "A",
-"correctAnswerText": "GABA-B receptors in the spinal cord",
-"rationale": "Baclofen is a GABA-B agonist that reduces excitatory transmitter release in the spinal cord. Abrupt withdrawal can cause seizures and hallucinations.",
-"choiceRationales": {
-"A": "Correct. Baclofen is a spinal **<u>GABA-B agonist</u>**.",
-"B": "Neuromuscular blockers act on nicotinic receptors.",
-"C": "Dantrolene acts on RyR1.",
-"D": "Benzodiazepines act on GABA-A."
 },
 "questionBankCategory": "GENERATED",
 "origin": "GENERATED",
@@ -10904,64 +9541,6 @@
 "bookTitle": "Katzung's Basic & Clinical Pharmacology",
 "bookEdition": "16e",
 "bookChapter": "Ch. 24 Antiseizure Drugs"
-},
-{
-"id": "GEN-PHARMA-ACV-D001",
-"subject": "PHARMA",
-"topic": "Anticonvulsants",
-"lectureLabel": "Anticonvulsants",
-"questionType": "MCQ",
-"stem": "Which drug is first-line for childhood absence seizures?",
-"choices": {
-"A": "Carbamazepine",
-"B": "Ethosuximide",
-"C": "Gabapentin",
-"D": "Phenytoin"
-},
-"correctAnswer": "B",
-"correctAnswerText": "Ethosuximide",
-"rationale": "Ethosuximide blocks T-type calcium channels in thalamic neurons, which generate the 3-Hz spike-and-wave of absence seizures. Carbamazepine and phenytoin can worsen absence seizures.",
-"choiceRationales": {
-"A": "Carbamazepine can worsen absence seizures.",
-"B": "Correct. **<u>Ethosuximide</u>** blocks thalamic T-type calcium channels.",
-"C": "Gabapentin is not effective for absence.",
-"D": "Phenytoin can worsen absence seizures."
-},
-"questionBankCategory": "GENERATED",
-"origin": "GENERATED",
-"generationSource": "Written by Claude, patterned on this concept's samplex questions",
-"bookTitle": "Katzung's Basic & Clinical Pharmacology",
-"bookEdition": "16e",
-"bookChapter": "Ch. 24 Antiseizure Drugs"
-},
-{
-"id": "GEN-PHARMA-ACV-D002",
-"subject": "PHARMA",
-"topic": "Anticonvulsants",
-"lectureLabel": "Anticonvulsants",
-"questionType": "MCQ",
-"stem": "Which antiseizure drug can WORSEN myoclonic seizures?",
-"choices": {
-"A": "Carbamazepine",
-"B": "Clonazepam",
-"C": "Valproate",
-"D": "Levetiracetam"
-},
-"correctAnswer": "A",
-"correctAnswerText": "Carbamazepine",
-"rationale": "Sodium-channel drugs such as carbamazepine and phenytoin may aggravate myoclonic and absence seizures. Valproate, levetiracetam and clonazepam treat myoclonus.",
-"choiceRationales": {
-"A": "Correct. **<u>Carbamazepine</u>** can worsen myoclonus.",
-"B": "Clonazepam treats myoclonic seizures.",
-"C": "Valproate treats myoclonic seizures.",
-"D": "Levetiracetam treats myoclonic seizures."
-},
-"questionBankCategory": "GENERATED",
-"origin": "GENERATED",
-"generationSource": "Written by Claude, patterned on this concept's samplex questions",
-"bookTitle": "Katzung's Basic & Clinical Pharmacology",
-"bookEdition": "16e",
-"bookChapter": "Ch. 24 Antiseizure Drugs"
 }
 ],
 "Status epilepticus: benzodiazepines first, then phenytoin, levetiracetam, phenobarbital": [
@@ -11044,35 +9623,6 @@
 "B": "Haloperidol lowers the seizure threshold.",
 "C": "Ethosuximide is only for absence seizures.",
 "D": "Correct. A **<u>second-line IV agent</u>** such as fosphenytoin follows."
-},
-"questionBankCategory": "GENERATED",
-"origin": "GENERATED",
-"generationSource": "Written by Claude, patterned on this concept's samplex questions",
-"bookTitle": "Katzung's Basic & Clinical Pharmacology",
-"bookEdition": "16e",
-"bookChapter": "Ch. 24 Antiseizure Drugs"
-},
-{
-"id": "GEN-PHARMA-ACV-D004",
-"subject": "PHARMA",
-"topic": "Anticonvulsants",
-"lectureLabel": "Anticonvulsants",
-"questionType": "MCQ",
-"stem": "Fosphenytoin is preferred over IV phenytoin because it:",
-"choices": {
-"A": "Needs no dose adjustment",
-"B": "Causes less infusion-site injury",
-"C": "Has no cardiac effects",
-"D": "Acts more quickly in the brain"
-},
-"correctAnswer": "B",
-"correctAnswerText": "Causes less infusion-site injury",
-"rationale": "Phenytoin needs an alkaline, propylene glycol vehicle that can damage veins ('purple glove'). Fosphenytoin is water-soluble, can be given faster and is converted to phenytoin.",
-"choiceRationales": {
-"A": "Dosing is still in phenytoin equivalents.",
-"B": "Correct. Fosphenytoin causes less **<u>tissue injury</u>**.",
-"C": "It can still cause hypotension and arrhythmias.",
-"D": "It must first be converted to phenytoin."
 },
 "questionBankCategory": "GENERATED",
 "origin": "GENERATED",
@@ -11407,35 +9957,6 @@
 "bookChapter": "Ch. 24 Antiseizure Drugs"
 },
 {
-"id": "GEN-PHARMA-ACV-D007",
-"subject": "PHARMA",
-"topic": "Anticonvulsants",
-"lectureLabel": "Anticonvulsants",
-"questionType": "MCQ",
-"stem": "Why can a small phenytoin dose increase cause toxicity?",
-"choices": {
-"A": "Rapid renal clearance",
-"B": "Low protein binding",
-"C": "Saturable (zero-order) metabolism",
-"D": "Short half-life"
-},
-"correctAnswer": "C",
-"correctAnswerText": "Saturable (zero-order) metabolism",
-"rationale": "Phenytoin metabolism saturates within the therapeutic range, so elimination becomes zero-order and levels rise disproportionately with dose.",
-"choiceRationales": {
-"A": "It is cleared mainly by the liver.",
-"B": "It is highly (about 90%) protein bound.",
-"C": "Correct. Phenytoin shows **<u>zero-order kinetics</u>** at therapeutic levels.",
-"D": "Its half-life lengthens as levels rise."
-},
-"questionBankCategory": "GENERATED",
-"origin": "GENERATED",
-"generationSource": "Written by Claude, patterned on this concept's samplex questions",
-"bookTitle": "Katzung's Basic & Clinical Pharmacology",
-"bookEdition": "16e",
-"bookChapter": "Ch. 24 Antiseizure Drugs"
-},
-{
 "id": "GEN-PHARMA-ACV-D008",
 "subject": "PHARMA",
 "topic": "Anticonvulsants",
@@ -11670,35 +10191,6 @@
 "bookTitle": "Katzung's Basic & Clinical Pharmacology",
 "bookEdition": "16e",
 "bookChapter": "Ch. 24 Antiseizure Drugs"
-},
-{
-"id": "GEN-PHARMA-ACV-D012",
-"subject": "PHARMA",
-"topic": "Anticonvulsants",
-"lectureLabel": "Anticonvulsants",
-"questionType": "MCQ",
-"stem": "Which antiseizure drug is among the safest choices in pregnancy?",
-"choices": {
-"A": "Topiramate",
-"B": "Valproate",
-"C": "Lamotrigine",
-"D": "Phenytoin"
-},
-"correctAnswer": "C",
-"correctAnswerText": "Lamotrigine",
-"rationale": "Lamotrigine and levetiracetam have the lowest malformation rates; lamotrigine levels fall in pregnancy, so monitoring is needed.",
-"choiceRationales": {
-"A": "Topiramate is linked to oral clefts.",
-"B": "Valproate has the highest risk.",
-"C": "Correct. **<u>Lamotrigine</u>** has a low malformation risk.",
-"D": "Phenytoin causes fetal hydantoin syndrome."
-},
-"questionBankCategory": "GENERATED",
-"origin": "GENERATED",
-"generationSource": "Written by Claude, patterned on this concept's samplex questions",
-"bookTitle": "Katzung's Basic & Clinical Pharmacology",
-"bookEdition": "16e",
-"bookChapter": "Ch. 24 Antiseizure Drugs"
 }
 ],
 "Valproate: broad spectrum and other uses (bipolar, migraine)": [
@@ -11752,35 +10244,6 @@
 "B": "Gingival hyperplasia is a phenytoin effect.",
 "C": "Kidney stones are a topiramate effect.",
 "D": "Correct. Hepatotoxicity is the main risk."
-},
-"questionBankCategory": "GENERATED",
-"origin": "GENERATED",
-"generationSource": "Written by Claude, patterned on this concept's samplex questions",
-"bookTitle": "Katzung's Basic & Clinical Pharmacology",
-"bookEdition": "16e",
-"bookChapter": "Ch. 24 Antiseizure Drugs"
-},
-{
-"id": "GEN-PHARMA-ACV-D013",
-"subject": "PHARMA",
-"topic": "Anticonvulsants",
-"lectureLabel": "Anticonvulsants",
-"questionType": "MCQ",
-"stem": "A serious idiosyncratic toxicity of valproate in young children is:",
-"choices": {
-"A": "Gingival hyperplasia",
-"B": "Aplastic anemia",
-"C": "Fatal hepatotoxicity",
-"D": "Visual field loss"
-},
-"correctAnswer": "C",
-"correctAnswerText": "Fatal hepatotoxicity",
-"rationale": "Valproate hepatotoxicity is most likely in children under 2 years on several antiseizure drugs. Pancreatitis, weight gain, tremor and hair loss also occur.",
-"choiceRationales": {
-"A": "Gingival hyperplasia is linked to phenytoin.",
-"B": "Aplastic anemia is linked to felbamate and carbamazepine.",
-"C": "Correct. Valproate can cause **<u>fatal hepatotoxicity</u>**.",
-"D": "Visual field loss is linked to vigabatrin."
 },
 "questionBankCategory": "GENERATED",
 "origin": "GENERATED",
@@ -12055,35 +10518,6 @@
 "bookTitle": "Katzung's Basic & Clinical Pharmacology",
 "bookEdition": "16e",
 "bookChapter": "Ch. 28 Pharmacologic Management of Parkinsonism & Other Movement Disorders"
-},
-{
-"id": "GEN-PHARMA-ACV-D017",
-"subject": "PHARMA",
-"topic": "Anticonvulsants",
-"lectureLabel": "Anticonvulsants",
-"questionType": "MCQ",
-"stem": "Dopamine agonists such as pramipexole may cause:",
-"choices": {
-"A": "Severe hepatotoxicity",
-"B": "Agranulocytosis",
-"C": "Gingival hyperplasia",
-"D": "Impulse-control disorders"
-},
-"correctAnswer": "D",
-"correctAnswerText": "Impulse-control disorders",
-"rationale": "Dopamine agonists can cause compulsive gambling, shopping or hypersexuality, sudden sleep attacks and hallucinations.",
-"choiceRationales": {
-"A": "Severe hepatotoxicity is linked to tolcapone.",
-"B": "Agranulocytosis is not typical.",
-"C": "Gingival hyperplasia is a phenytoin effect.",
-"D": "Correct. They can cause **<u>impulse-control disorders</u>**."
-},
-"questionBankCategory": "GENERATED",
-"origin": "GENERATED",
-"generationSource": "Written by Claude, patterned on this concept's samplex questions",
-"bookTitle": "Katzung's Basic & Clinical Pharmacology",
-"bookEdition": "16e",
-"bookChapter": "Ch. 28 Pharmacologic Management of Parkinsonism & Other Movement Disorders"
 }
 ],
 "Alzheimer drugs: cholinesterase inhibitors and memantine": [
@@ -12144,38 +10578,8 @@
 "bookTitle": "Katzung's Basic & Clinical Pharmacology",
 "bookEdition": "16e",
 "bookChapter": "Ch. 60 Special Aspects of Geriatric Pharmacology"
-},
-{
-"id": "GEN-PHARMA-ACV-D018",
-"subject": "PHARMA",
-"topic": "Anticonvulsants",
-"lectureLabel": "Anticonvulsants",
-"questionType": "MCQ",
-"stem": "A common adverse effect of donepezil is:",
-"choices": {
-"A": "Hypertensive crisis",
-"B": "Nausea and bradycardia",
-"C": "Hyperglycemia",
-"D": "Dry mouth and constipation"
-},
-"correctAnswer": "B",
-"correctAnswerText": "Nausea and bradycardia",
-"rationale": "Cholinesterase inhibitors increase acetylcholine, causing nausea, diarrhea, vivid dreams and bradycardia or syncope.",
-"choiceRationales": {
-"A": "Hypertensive crisis is linked to MAO inhibitors.",
-"B": "Correct. Cholinergic effects include **<u>nausea and bradycardia</u>**.",
-"C": "Hyperglycemia is not typical.",
-"D": "Dry mouth and constipation are antimuscarinic effects."
-},
-"questionBankCategory": "GENERATED",
-"origin": "GENERATED",
-"generationSource": "Written by Claude, patterned on this concept's samplex questions",
-"bookTitle": "Katzung's Basic & Clinical Pharmacology",
-"bookEdition": "16e",
-"bookChapter": "Ch. 28 Pharmacologic Management of Parkinsonism & Other Movement Disorders"
 }
-],
-"Gabapentin and pregabalin": []
+]
 },
 "Psychopharmacology Drugs": {
 "Dopamine pathways and antipsychotic side effects (EPS, prolactin, negative symptoms)": [
@@ -12296,35 +10700,6 @@
 "bookChapter": "Ch. 2 Drug Receptors & Pharmacodynamics"
 },
 {
-"id": "GEN-PHARMA-PSY-D001",
-"subject": "PHARMA",
-"topic": "Psychopharmacology Drugs",
-"lectureLabel": "Psychopharmacology Drugs",
-"questionType": "MCQ",
-"stem": "Galactorrhea with antipsychotics is due to D2 blockade in the:",
-"choices": {
-"A": "Mesocortical pathway",
-"B": "Tuberoinfundibular pathway",
-"C": "Mesolimbic pathway",
-"D": "Nigrostriatal pathway"
-},
-"correctAnswer": "B",
-"correctAnswerText": "Tuberoinfundibular pathway",
-"rationale": "Dopamine from the tuberoinfundibular pathway inhibits prolactin release; blocking it raises prolactin, causing galactorrhea, amenorrhea and gynecomastia.",
-"choiceRationales": {
-"A": "Mesocortical blockade may worsen negative symptoms.",
-"B": "Correct. **<u>Tuberoinfundibular</u>** D2 blockade raises prolactin.",
-"C": "Mesolimbic blockade gives the antipsychotic effect.",
-"D": "Nigrostriatal blockade causes extrapyramidal effects."
-},
-"questionBankCategory": "GENERATED",
-"origin": "GENERATED",
-"generationSource": "Written by Claude, patterned on this concept's samplex questions",
-"bookTitle": "Katzung's Basic & Clinical Pharmacology",
-"bookEdition": "16e",
-"bookChapter": "Ch. 29 Antipsychotic Agents & Lithium"
-},
-{
 "id": "GEN-PHARMA-PSY-D002",
 "subject": "PHARMA",
 "topic": "Psychopharmacology Drugs",
@@ -12405,35 +10780,6 @@
 "B": "Muscarinic blockade gives dry mouth and constipation.",
 "C": "Correct. Alpha-1 blockade lowers pressure.",
 "D": "D2 blockade gives antipsychotic effects and EPS."
-},
-"questionBankCategory": "GENERATED",
-"origin": "GENERATED",
-"generationSource": "Written by Claude, patterned on this concept's samplex questions",
-"bookTitle": "Katzung's Basic & Clinical Pharmacology",
-"bookEdition": "16e",
-"bookChapter": "Ch. 29 Antipsychotic Agents & Lithium"
-},
-{
-"id": "GEN-PHARMA-PSY-D003",
-"subject": "PHARMA",
-"topic": "Psychopharmacology Drugs",
-"lectureLabel": "Psychopharmacology Drugs",
-"questionType": "MCQ",
-"stem": "Compared with haloperidol, chlorpromazine causes MORE:",
-"choices": {
-"A": "D2 receptor potency",
-"B": "Hyperprolactinemia per mg",
-"C": "Extrapyramidal symptoms",
-"D": "Sedation and orthostatic hypotension"
-},
-"correctAnswer": "D",
-"correctAnswerText": "Sedation and orthostatic hypotension",
-"rationale": "Low-potency typicals block H1, alpha-1 and muscarinic receptors, causing sedation, hypotension and anticholinergic effects; high-potency drugs cause more EPS.",
-"choiceRationales": {
-"A": "Haloperidol is more potent at D2.",
-"B": "Haloperidol is more potent per mg.",
-"C": "Haloperidol causes more EPS.",
-"D": "Correct. Low-potency drugs cause more **<u>sedation and hypotension</u>**."
 },
 "questionBankCategory": "GENERATED",
 "origin": "GENERATED",
@@ -12559,35 +10905,6 @@
 "bookTitle": "Katzung's Basic & Clinical Pharmacology",
 "bookEdition": "16e",
 "bookChapter": "Ch. 29 Antipsychotic Agents & Lithium"
-},
-{
-"id": "GEN-PHARMA-PSY-D005",
-"subject": "PHARMA",
-"topic": "Psychopharmacology Drugs",
-"lectureLabel": "Psychopharmacology Drugs",
-"questionType": "MCQ",
-"stem": "Which atypical antipsychotic causes the most weight gain and diabetes risk?",
-"choices": {
-"A": "Olanzapine",
-"B": "Aripiprazole",
-"C": "Ziprasidone",
-"D": "Lurasidone"
-},
-"correctAnswer": "A",
-"correctAnswerText": "Olanzapine",
-"rationale": "Olanzapine and clozapine cause the most weight gain, dyslipidemia and insulin resistance; aripiprazole, ziprasidone and lurasidone are more weight-neutral.",
-"choiceRationales": {
-"A": "Correct. **<u>Olanzapine</u>** has the highest metabolic risk.",
-"B": "Aripiprazole is relatively weight-neutral.",
-"C": "Ziprasidone is relatively weight-neutral.",
-"D": "Lurasidone is relatively weight-neutral."
-},
-"questionBankCategory": "GENERATED",
-"origin": "GENERATED",
-"generationSource": "Written by Claude, patterned on this concept's samplex questions",
-"bookTitle": "Katzung's Basic & Clinical Pharmacology",
-"bookEdition": "16e",
-"bookChapter": "Ch. 29 Antipsychotic Agents & Lithium"
 }
 ],
 "Neuroleptic malignant syndrome and antipsychotic emergencies": [
@@ -12641,35 +10958,6 @@
 "B": "NMS follows dopamine blockade by antipsychotics; SSRIs cause serotonin syndrome.",
 "C": "Correct. NMS develops over days with lead-pipe rigidity; serotonin syndrome comes on within hours with clonus and hyperreflexia.",
 "D": "NMS develops over days; serotonin syndrome usually starts within hours."
-},
-"questionBankCategory": "GENERATED",
-"origin": "GENERATED",
-"generationSource": "Written by Claude, patterned on this concept's samplex questions",
-"bookTitle": "Katzung's Basic & Clinical Pharmacology",
-"bookEdition": "16e",
-"bookChapter": "Ch. 29 Antipsychotic Agents & Lithium"
-},
-{
-"id": "GEN-PHARMA-PSY-D006",
-"subject": "PHARMA",
-"topic": "Psychopharmacology Drugs",
-"lectureLabel": "Psychopharmacology Drugs",
-"questionType": "MCQ",
-"stem": "Neuroleptic malignant syndrome is treated with:",
-"choices": {
-"A": "Physostigmine",
-"B": "Epinephrine",
-"C": "Dantrolene",
-"D": "Haloperidol"
-},
-"correctAnswer": "C",
-"correctAnswerText": "Dantrolene",
-"rationale": "Stopping the antipsychotic, cooling and fluids are first steps; dantrolene relaxes muscle and bromocriptine restores dopamine activity.",
-"choiceRationales": {
-"A": "Physostigmine treats anticholinergic toxicity.",
-"B": "Epinephrine has no role.",
-"C": "Correct. **<u>Dantrolene</u>** relaxes muscle; bromocriptine is another option.",
-"D": "More antipsychotic would worsen it."
 },
 "questionBankCategory": "GENERATED",
 "origin": "GENERATED",
@@ -12737,35 +11025,6 @@
 "bookTitle": "Katzung's Basic & Clinical Pharmacology",
 "bookEdition": "16e",
 "bookChapter": "Ch. 30 Antidepressant Agents"
-},
-{
-"id": "GEN-PHARMA-PSY-D007",
-"subject": "PHARMA",
-"topic": "Psychopharmacology Drugs",
-"lectureLabel": "Psychopharmacology Drugs",
-"questionType": "MCQ",
-"stem": "Venlafaxine is classed as an:",
-"choices": {
-"A": "NaSSA",
-"B": "MAOI",
-"C": "SSRI",
-"D": "SNRI"
-},
-"correctAnswer": "D",
-"correctAnswerText": "SNRI",
-"rationale": "Venlafaxine and duloxetine block both serotonin and norepinephrine reuptake; venlafaxine can raise blood pressure at higher doses.",
-"choiceRationales": {
-"A": "Mirtazapine is the NaSSA.",
-"B": "MAOIs block monoamine breakdown.",
-"C": "SSRIs block serotonin reuptake only.",
-"D": "Correct. Venlafaxine is an **<u>SNRI</u>**."
-},
-"questionBankCategory": "GENERATED",
-"origin": "GENERATED",
-"generationSource": "Written by Claude, patterned on this concept's samplex questions",
-"bookTitle": "Katzung's Basic & Clinical Pharmacology",
-"bookEdition": "16e",
-"bookChapter": "Ch. 30 Antidepressant Agents"
 }
 ],
 "Choosing antidepressants and their other uses": [
@@ -12819,35 +11078,6 @@
 "B": "MAO inhibitors are not used for pain and carry dietary and drug interaction risks.",
 "C": "SSRIs are less effective for neuropathic pain than tricyclics or SNRIs.",
 "D": "Bupropion is not used for pain; it is used for depression and smoking cessation."
-},
-"questionBankCategory": "GENERATED",
-"origin": "GENERATED",
-"generationSource": "Written by Claude, patterned on this concept's samplex questions",
-"bookTitle": "Katzung's Basic & Clinical Pharmacology",
-"bookEdition": "16e",
-"bookChapter": "Ch. 30 Antidepressant Agents"
-},
-{
-"id": "GEN-PHARMA-PSY-D008",
-"subject": "PHARMA",
-"topic": "Psychopharmacology Drugs",
-"lectureLabel": "Psychopharmacology Drugs",
-"questionType": "MCQ",
-"stem": "Which antidepressant is also used for smoking cessation?",
-"choices": {
-"A": "Sertraline",
-"B": "Phenelzine",
-"C": "Imipramine",
-"D": "Bupropion"
-},
-"correctAnswer": "D",
-"correctAnswerText": "Bupropion",
-"rationale": "Bupropion inhibits dopamine and norepinephrine reuptake, helps smoking cessation and causes little sexual dysfunction, but lowers the seizure threshold.",
-"choiceRationales": {
-"A": "Sertraline is an SSRI.",
-"B": "Phenelzine is an MAOI.",
-"C": "Imipramine is a TCA.",
-"D": "Correct. **<u>Bupropion</u>** aids smoking cessation."
 },
 "questionBankCategory": "GENERATED",
 "origin": "GENERATED",
@@ -12973,35 +11203,6 @@
 "bookTitle": "Katzung's Basic & Clinical Pharmacology",
 "bookEdition": "16e",
 "bookChapter": "Ch. 30 Antidepressant Agents"
-},
-{
-"id": "GEN-PHARMA-PSY-D011",
-"subject": "PHARMA",
-"topic": "Psychopharmacology Drugs",
-"lectureLabel": "Psychopharmacology Drugs",
-"questionType": "MCQ",
-"stem": "TCA overdose is dangerous mainly because of:",
-"choices": {
-"A": "Renal failure",
-"B": "Hypoglycemia",
-"C": "Sodium channel blockade",
-"D": "Hepatic necrosis"
-},
-"correctAnswer": "C",
-"correctAnswerText": "Sodium channel blockade",
-"rationale": "TCAs block cardiac sodium channels, widening the QRS and causing arrhythmias, plus seizures and anticholinergic effects. Sodium bicarbonate is the antidote.",
-"choiceRationales": {
-"A": "Renal failure is not the main danger.",
-"B": "Hypoglycemia is not typical.",
-"C": "Correct. **<u>Sodium channel blockade</u>** causes QRS widening.",
-"D": "Hepatic necrosis is typical of paracetamol."
-},
-"questionBankCategory": "GENERATED",
-"origin": "GENERATED",
-"generationSource": "Written by Claude, patterned on this concept's samplex questions",
-"bookTitle": "Katzung's Basic & Clinical Pharmacology",
-"bookEdition": "16e",
-"bookChapter": "Ch. 30 Antidepressant Agents"
 }
 ],
 "Lithium and mood stabilizers for bipolar disorder": [
@@ -13055,35 +11256,6 @@
 "B": "Lithium does not cause diabetes mellitus.",
 "C": "Correct. Lithium causes nephrogenic DI.",
 "D": "ADH secretion is normal."
-},
-"questionBankCategory": "GENERATED",
-"origin": "GENERATED",
-"generationSource": "Written by Claude, patterned on this concept's samplex questions",
-"bookTitle": "Katzung's Basic & Clinical Pharmacology",
-"bookEdition": "16e",
-"bookChapter": "Ch. 29 Antipsychotic Agents & Lithium"
-},
-{
-"id": "GEN-PHARMA-PSY-D012",
-"subject": "PHARMA",
-"topic": "Psychopharmacology Drugs",
-"lectureLabel": "Psychopharmacology Drugs",
-"questionType": "MCQ",
-"stem": "Which drug class RAISES lithium levels and risks toxicity?",
-"choices": {
-"A": "Thiazide diuretics",
-"B": "Carbonic anhydrase inhibitors",
-"C": "Osmotic diuretics",
-"D": "Theophylline"
-},
-"correctAnswer": "A",
-"correctAnswerText": "Thiazide diuretics",
-"rationale": "Thiazides, ACE inhibitors and NSAIDs increase proximal sodium and lithium reabsorption, raising lithium levels. Theophylline and osmotic diuretics increase lithium excretion.",
-"choiceRationales": {
-"A": "Correct. **<u>Thiazides</u>** raise lithium levels.",
-"B": "Acetazolamide increases lithium excretion.",
-"C": "Osmotic diuretics increase lithium excretion.",
-"D": "Theophylline lowers lithium levels."
 },
 "questionBankCategory": "GENERATED",
 "origin": "GENERATED",
@@ -13180,35 +11352,6 @@
 "bookTitle": "Katzung's Basic & Clinical Pharmacology",
 "bookEdition": "16e",
 "bookChapter": "Ch. 22 Sedative-Hypnotic Drugs"
-},
-{
-"id": "GEN-PHARMA-PSY-D014",
-"subject": "PHARMA",
-"topic": "Psychopharmacology Drugs",
-"lectureLabel": "Psychopharmacology Drugs",
-"questionType": "MCQ",
-"stem": "Which benzodiazepine is preferred in elderly or liver patients because it has no active metabolites?",
-"choices": {
-"A": "Chlordiazepoxide",
-"B": "Flurazepam",
-"C": "Lorazepam",
-"D": "Diazepam"
-},
-"correctAnswer": "C",
-"correctAnswerText": "Lorazepam",
-"rationale": "Lorazepam, oxazepam and temazepam are conjugated directly by glucuronidation, so they are less affected by age and liver disease.",
-"choiceRationales": {
-"A": "Chlordiazepoxide has active metabolites.",
-"B": "Flurazepam has a long-acting metabolite.",
-"C": "Correct. **<u>Lorazepam</u>** is directly glucuronidated.",
-"D": "Diazepam has long-acting active metabolites."
-},
-"questionBankCategory": "GENERATED",
-"origin": "GENERATED",
-"generationSource": "Written by Claude, patterned on this concept's samplex questions",
-"bookTitle": "Katzung's Basic & Clinical Pharmacology",
-"bookEdition": "16e",
-"bookChapter": "Ch. 22 Sedative-Hypnotic Drugs"
 }
 ],
 "Benzodiazepine mechanism, flumazenil and barbiturate comparison": [
@@ -13262,35 +11405,6 @@
 "B": "Correct. Reversing benzodiazepines in a dependent patient, or in mixed tricyclic overdose, can trigger seizures.",
 "C": "Tyramine crises occur with MAO inhibitors, not flumazenil.",
 "D": "Flumazenil does not depress breathing; it reverses benzodiazepine sedation."
-},
-"questionBankCategory": "GENERATED",
-"origin": "GENERATED",
-"generationSource": "Written by Claude, patterned on this concept's samplex questions",
-"bookTitle": "Katzung's Basic & Clinical Pharmacology",
-"bookEdition": "16e",
-"bookChapter": "Ch. 22 Sedative-Hypnotic Drugs"
-},
-{
-"id": "GEN-PHARMA-PSY-D015",
-"subject": "PHARMA",
-"topic": "Psychopharmacology Drugs",
-"lectureLabel": "Psychopharmacology Drugs",
-"questionType": "MCQ",
-"stem": "Benzodiazepines differ from barbiturates because benzodiazepines:",
-"choices": {
-"A": "Increase the duration of opening",
-"B": "Open Cl channels without GABA",
-"C": "Increase the frequency of Cl channel opening",
-"D": "Strongly induce liver enzymes"
-},
-"correctAnswer": "C",
-"correctAnswerText": "Increase the frequency of Cl channel opening",
-"rationale": "Benzodiazepines need GABA and increase channel opening frequency, giving a higher safety margin. Barbiturates prolong opening and at high doses open the channel directly.",
-"choiceRationales": {
-"A": "Barbiturates increase opening duration.",
-"B": "Barbiturates can open channels without GABA.",
-"C": "Correct. Benzodiazepines increase opening **<u>frequency</u>**.",
-"D": "Barbiturates are the enzyme inducers."
 },
 "questionBankCategory": "GENERATED",
 "origin": "GENERATED",
@@ -13542,35 +11656,6 @@
 "bookTitle": "Katzung's Basic & Clinical Pharmacology",
 "bookEdition": "16e",
 "bookChapter": "Ch. 20 Drugs Used in Asthma"
-},
-{
-"id": "GEN-PHARMA-RES-D017",
-"subject": "PHARMA",
-"topic": "Respiratory Drugs",
-"lectureLabel": "Respiratory Drugs",
-"questionType": "MCQ",
-"stem": "If a beta blocker is needed in an asthmatic, the safest choice is:",
-"choices": {
-"A": "Nadolol",
-"B": "Bisoprolol",
-"C": "Propranolol",
-"D": "Timolol"
-},
-"correctAnswer": "B",
-"correctAnswerText": "Bisoprolol",
-"rationale": "Beta-1 selective blockers carry less bronchospasm risk, though selectivity falls at high doses. Nonselective blockers, even eye drops like timolol, can trigger attacks.",
-"choiceRationales": {
-"A": "Nadolol is nonselective.",
-"B": "Correct. **<u>Bisoprolol</u>** is cardioselective, so it carries less bronchospasm risk.",
-"C": "Propranolol is nonselective.",
-"D": "Timolol is nonselective, even topically."
-},
-"questionBankCategory": "GENERATED",
-"origin": "GENERATED",
-"generationSource": "Written by Claude, patterned on this concept's samplex questions",
-"bookTitle": "Katzung's Basic & Clinical Pharmacology",
-"bookEdition": "16e",
-"bookChapter": "Ch. 20 Drugs Used in Asthma"
 }
 ],
 "Theophylline mechanism: PDE inhibition, adenosine block, HDAC": [
@@ -13662,35 +11747,6 @@
 "bookTitle": "Katzung's Basic & Clinical Pharmacology",
 "bookEdition": "16e",
 "bookChapter": "Ch. 20 Drugs Used in Asthma"
-},
-{
-"id": "GEN-PHARMA-RES-D001",
-"subject": "PHARMA",
-"topic": "Respiratory Drugs",
-"lectureLabel": "Respiratory Drugs",
-"questionType": "MCQ",
-"stem": "Which drug RAISES theophylline levels and can cause toxicity?",
-"choices": {
-"A": "Cigarette smoking",
-"B": "Ciprofloxacin",
-"C": "Phenytoin",
-"D": "Rifampicin"
-},
-"correctAnswer": "B",
-"correctAnswerText": "Ciprofloxacin",
-"rationale": "Ciprofloxacin, erythromycin and cimetidine inhibit CYP1A2 and raise theophylline levels. Smoking, rifampicin and phenytoin induce its metabolism and lower levels.",
-"choiceRationales": {
-"A": "Smoking induces CYP1A2 and lowers levels.",
-"B": "Correct. **<u>Ciprofloxacin</u>** inhibits CYP1A2.",
-"C": "Phenytoin induces metabolism.",
-"D": "Rifampicin induces metabolism and lowers levels."
-},
-"questionBankCategory": "GENERATED",
-"origin": "GENERATED",
-"generationSource": "Written by Claude, patterned on this concept's samplex questions",
-"bookTitle": "Katzung's Basic & Clinical Pharmacology",
-"bookEdition": "16e",
-"bookChapter": "Ch. 20 Drugs Used in Asthma"
 }
 ],
 "Theophylline toxicity, narrow therapeutic index and dosing": [
@@ -13744,35 +11800,6 @@
 "B": "It has many side effects.",
 "C": "Vd is not the reason for monitoring.",
 "D": "Correct. Its therapeutic index is narrow."
-},
-"questionBankCategory": "GENERATED",
-"origin": "GENERATED",
-"generationSource": "Written by Claude, patterned on this concept's samplex questions",
-"bookTitle": "Katzung's Basic & Clinical Pharmacology",
-"bookEdition": "16e",
-"bookChapter": "Ch. 20 Drugs Used in Asthma"
-},
-{
-"id": "GEN-PHARMA-RES-D002",
-"subject": "PHARMA",
-"topic": "Respiratory Drugs",
-"lectureLabel": "Respiratory Drugs",
-"questionType": "MCQ",
-"stem": "Severe theophylline toxicity is most dangerous because of:",
-"choices": {
-"A": "Seizures and arrhythmias",
-"B": "Bradycardia",
-"C": "Hypoglycemia only",
-"D": "Bronchospasm"
-},
-"correctAnswer": "A",
-"correctAnswerText": "Seizures and arrhythmias",
-"rationale": "Theophylline has a narrow therapeutic index; high levels cause vomiting, tachyarrhythmias and seizures, which can be fatal.",
-"choiceRationales": {
-"A": "Correct. **<u>Seizures and arrhythmias</u>** are life-threatening.",
-"B": "It causes tachycardia, not bradycardia.",
-"C": "Hypoglycemia is not the main danger.",
-"D": "Theophylline is a bronchodilator."
 },
 "questionBankCategory": "GENERATED",
 "origin": "GENERATED",
@@ -14109,35 +12136,6 @@
 "bookTitle": "Katzung's Basic & Clinical Pharmacology",
 "bookEdition": "16e",
 "bookChapter": "Ch. 20 Drugs Used in Asthma"
-},
-{
-"id": "GEN-PHARMA-RES-D006",
-"subject": "PHARMA",
-"topic": "Respiratory Drugs",
-"lectureLabel": "Respiratory Drugs",
-"questionType": "MCQ",
-"stem": "Frequent SABA use reduces response over time; this is reversed by adding:",
-"choices": {
-"A": "More SABA",
-"B": "An antihistamine",
-"C": "A beta blocker",
-"D": "An inhaled corticosteroid"
-},
-"correctAnswer": "D",
-"correctAnswerText": "An inhaled corticosteroid",
-"rationale": "Corticosteroids increase beta-2 receptor expression and reduce inflammation, restoring responsiveness; heavy SABA reliance signals poor control.",
-"choiceRationales": {
-"A": "More SABA worsens tolerance.",
-"B": "Antihistamines do not restore beta response.",
-"C": "Beta blockers worsen asthma.",
-"D": "Correct. **<u>Corticosteroids</u>** restore beta-2 response."
-},
-"questionBankCategory": "GENERATED",
-"origin": "GENERATED",
-"generationSource": "Written by Claude, patterned on this concept's samplex questions",
-"bookTitle": "Katzung's Basic & Clinical Pharmacology",
-"bookEdition": "16e",
-"bookChapter": "Ch. 20 Drugs Used in Asthma"
 }
 ],
 "ICS local adverse effects and why ICS is safe": [
@@ -14349,35 +12347,6 @@
 "bookTitle": "Katzung's Basic & Clinical Pharmacology",
 "bookEdition": "16e",
 "bookChapter": "Ch. 20 Drugs Used in Asthma"
-},
-{
-"id": "GEN-PHARMA-RES-D008",
-"subject": "PHARMA",
-"topic": "Respiratory Drugs",
-"lectureLabel": "Respiratory Drugs",
-"questionType": "MCQ",
-"stem": "Omalizumab treats severe allergic asthma by:",
-"choices": {
-"A": "Stabilizing mast cells directly",
-"B": "Blocking leukotrienes",
-"C": "Blocking IL-5",
-"D": "Binding free IgE"
-},
-"correctAnswer": "D",
-"correctAnswerText": "Binding free IgE",
-"rationale": "Omalizumab binds circulating IgE, preventing it from attaching to mast cells and basophils; it is dosed by IgE level and body weight.",
-"choiceRationales": {
-"A": "Cromolyn stabilizes mast cells.",
-"B": "Montelukast blocks leukotriene receptors.",
-"C": "Mepolizumab blocks IL-5.",
-"D": "Correct. Omalizumab binds **<u>free IgE</u>**."
-},
-"questionBankCategory": "GENERATED",
-"origin": "GENERATED",
-"generationSource": "Written by Claude, patterned on this concept's samplex questions",
-"bookTitle": "Katzung's Basic & Clinical Pharmacology",
-"bookEdition": "16e",
-"bookChapter": "Ch. 20 Drugs Used in Asthma"
 }
 ],
 "Anti-IL-5, anti-IL-4R, anti-TSLP and asthma biomarkers": [
@@ -14438,35 +12407,6 @@
 "bookTitle": "Katzung's Basic & Clinical Pharmacology",
 "bookEdition": "16e",
 "bookChapter": "Ch. 20 Drugs Used in Asthma"
-},
-{
-"id": "GEN-PHARMA-RES-D009",
-"subject": "PHARMA",
-"topic": "Respiratory Drugs",
-"lectureLabel": "Respiratory Drugs",
-"questionType": "MCQ",
-"stem": "Mepolizumab is best suited for severe asthma with high:",
-"choices": {
-"A": "Serum IgE only",
-"B": "Neutrophils",
-"C": "Blood glucose",
-"D": "Blood eosinophils"
-},
-"correctAnswer": "D",
-"correctAnswerText": "Blood eosinophils",
-"rationale": "Anti-IL-5 drugs (mepolizumab, reslizumab) and the IL-5 receptor antibody benralizumab reduce eosinophils and exacerbations in eosinophilic asthma.",
-"choiceRationales": {
-"A": "High IgE points to omalizumab.",
-"B": "Neutrophilic asthma responds poorly.",
-"C": "Glucose is unrelated.",
-"D": "Correct. Anti-IL-5 therapy targets **<u>eosinophilic</u>** asthma."
-},
-"questionBankCategory": "GENERATED",
-"origin": "GENERATED",
-"generationSource": "Written by Claude, patterned on this concept's samplex questions",
-"bookTitle": "Katzung's Basic & Clinical Pharmacology",
-"bookEdition": "16e",
-"bookChapter": "Ch. 20 Drugs Used in Asthma"
 }
 ],
 "Leukotriene modifiers and aspirin-exacerbated asthma": [
@@ -14520,35 +12460,6 @@
 "B": "Correct. Montelukast carries a warning for neuropsychiatric effects such as sleep disturbance, mood changes and suicidality.",
 "C": "Low potassium is a beta-2 agonist effect.",
 "D": "Oral thrush is linked to inhaled steroids."
-},
-"questionBankCategory": "GENERATED",
-"origin": "GENERATED",
-"generationSource": "Written by Claude, patterned on this concept's samplex questions",
-"bookTitle": "Katzung's Basic & Clinical Pharmacology",
-"bookEdition": "16e",
-"bookChapter": "Ch. 20 Drugs Used in Asthma"
-},
-{
-"id": "GEN-PHARMA-RES-D010",
-"subject": "PHARMA",
-"topic": "Respiratory Drugs",
-"lectureLabel": "Respiratory Drugs",
-"questionType": "MCQ",
-"stem": "Zileuton requires liver function monitoring because it:",
-"choices": {
-"A": "Causes hypokalemia",
-"B": "Can raise liver enzymes",
-"C": "Causes kidney failure",
-"D": "Causes agranulocytosis"
-},
-"correctAnswer": "B",
-"correctAnswerText": "Can raise liver enzymes",
-"rationale": "Zileuton inhibits 5-lipoxygenase and can be hepatotoxic; it also inhibits theophylline metabolism.",
-"choiceRationales": {
-"A": "Hypokalemia is a beta-agonist effect.",
-"B": "Correct. Zileuton can cause **<u>hepatotoxicity</u>**.",
-"C": "Kidney failure is not typical.",
-"D": "Agranulocytosis is not typical."
 },
 "questionBankCategory": "GENERATED",
 "origin": "GENERATED",
@@ -14798,35 +12709,6 @@
 "bookTitle": "Katzung's Basic & Clinical Pharmacology",
 "bookEdition": "16e",
 "bookChapter": "Ch. 20 Drugs Used in Asthma"
-},
-{
-"id": "GEN-PHARMA-RES-D013",
-"subject": "PHARMA",
-"topic": "Respiratory Drugs",
-"lectureLabel": "Respiratory Drugs",
-"questionType": "MCQ",
-"stem": "In severe acute asthma not responding to bronchodilators, which IV drug may be added?",
-"choices": {
-"A": "Montelukast",
-"B": "Propranolol",
-"C": "Magnesium sulfate",
-"D": "Cromolyn"
-},
-"correctAnswer": "C",
-"correctAnswerText": "Magnesium sulfate",
-"rationale": "IV magnesium relaxes bronchial smooth muscle by blocking calcium entry and helps severe exacerbations alongside SABA, ipratropium and systemic steroids.",
-"choiceRationales": {
-"A": "Montelukast is a controller.",
-"B": "Propranolol would worsen bronchospasm.",
-"C": "Correct. IV **<u>magnesium sulfate</u>** helps severe attacks.",
-"D": "Cromolyn is preventive only."
-},
-"questionBankCategory": "GENERATED",
-"origin": "GENERATED",
-"generationSource": "Written by Claude, patterned on this concept's samplex questions",
-"bookTitle": "Katzung's Basic & Clinical Pharmacology",
-"bookEdition": "16e",
-"bookChapter": "Ch. 20 Drugs Used in Asthma"
 }
 ],
 "Controller selection and stepping up asthma therapy": [
@@ -14882,35 +12764,6 @@
 "B": "Correct. A short-acting beta-2 agonist 5 to 15 minutes before exercise is the usual first step.",
 "C": "Propranolol would worsen bronchospasm.",
 "D": "Exercise-induced bronchospasm is not caused by infection."
-},
-"questionBankCategory": "GENERATED",
-"origin": "GENERATED",
-"generationSource": "Written by Claude, patterned on this concept's samplex questions",
-"bookTitle": "Katzung's Basic & Clinical Pharmacology",
-"bookEdition": "16e",
-"bookChapter": "Ch. 20 Drugs Used in Asthma"
-},
-{
-"id": "GEN-PHARMA-RES-D019",
-"subject": "PHARMA",
-"topic": "Respiratory Drugs",
-"lectureLabel": "Respiratory Drugs",
-"questionType": "MCQ",
-"stem": "Exercise-induced bronchospasm is best prevented by:",
-"choices": {
-"A": "Oral steroid after exercise",
-"B": "Antibiotics",
-"C": "SABA 15 minutes before exercise",
-"D": "Propranolol before exercise"
-},
-"correctAnswer": "C",
-"correctAnswerText": "SABA 15 minutes before exercise",
-"rationale": "A SABA taken shortly before exercise prevents bronchospasm; regular ICS is added if symptoms are frequent.",
-"choiceRationales": {
-"A": "Steroids after exercise do not prevent attacks.",
-"B": "Antibiotics have no role.",
-"C": "Correct. A **<u>SABA before exercise</u>** prevents attacks.",
-"D": "Propranolol worsens bronchospasm."
 },
 "questionBankCategory": "GENERATED",
 "origin": "GENERATED",
@@ -15160,35 +13013,6 @@
 "bookTitle": "Katzung's Basic & Clinical Pharmacology",
 "bookEdition": "16e",
 "bookChapter": "Ch. 20 Drugs Used in Asthma"
-},
-{
-"id": "GEN-PHARMA-RES-D016",
-"subject": "PHARMA",
-"topic": "Respiratory Drugs",
-"lectureLabel": "Respiratory Drugs",
-"questionType": "MCQ",
-"stem": "N-acetylcysteine acts as a mucolytic by:",
-"choices": {
-"A": "Cleaving disulfide bonds",
-"B": "Suppressing cough",
-"C": "Blocking histamine",
-"D": "Stimulating cilia"
-},
-"correctAnswer": "A",
-"correctAnswerText": "Cleaving disulfide bonds",
-"rationale": "The free sulfhydryl group of acetylcysteine cleaves disulfide bonds in mucoproteins, thinning mucus; it is also the paracetamol antidote.",
-"choiceRationales": {
-"A": "Correct. It breaks **<u>disulfide bonds</u>**.",
-"B": "It is not an antitussive.",
-"C": "It is not an antihistamine.",
-"D": "It does not directly stimulate cilia."
-},
-"questionBankCategory": "GENERATED",
-"origin": "GENERATED",
-"generationSource": "Written by Claude, patterned on this concept's samplex questions",
-"bookTitle": "Katzung's Basic & Clinical Pharmacology",
-"bookEdition": "16e",
-"bookChapter": "Ch. 20 Drugs Used in Asthma"
 }
 ],
 "Allergic rhinitis and antihistamines": [
@@ -15398,35 +13222,6 @@
 "bookTitle": "Katzung's Basic & Clinical Pharmacology",
 "bookEdition": "16e",
 "bookChapter": "Ch. 39 Adrenocorticosteroids & Adrenocortical Antagonists"
-},
-{
-"id": "GEN-PHARMA-STE-D002",
-"subject": "PHARMA",
-"topic": "Adrenocorticosteroids",
-"lectureLabel": "Adrenocorticosteroids",
-"questionType": "MCQ",
-"stem": "For cerebral edema, which steroid is preferred because it has no salt-retaining effect?",
-"choices": {
-"A": "Fludrocortisone",
-"B": "Cortisone",
-"C": "Dexamethasone",
-"D": "Hydrocortisone"
-},
-"correctAnswer": "C",
-"correctAnswerText": "Dexamethasone",
-"rationale": "Dexamethasone is a potent, long-acting glucocorticoid with negligible mineralocorticoid activity, avoiding fluid retention.",
-"choiceRationales": {
-"A": "Fludrocortisone is mainly a mineralocorticoid.",
-"B": "Cortisone retains salt.",
-"C": "Correct. **<u>Dexamethasone</u>** has negligible mineralocorticoid action.",
-"D": "Hydrocortisone retains salt."
-},
-"questionBankCategory": "GENERATED",
-"origin": "GENERATED",
-"generationSource": "Written by Claude, patterned on this concept's samplex questions",
-"bookTitle": "Katzung's Basic & Clinical Pharmacology",
-"bookEdition": "16e",
-"bookChapter": "Ch. 39 Adrenocorticosteroids & Adrenocortical Antagonists"
 }
 ],
 "Fludrocortisone and mineralocorticoid replacement": [
@@ -15451,35 +13246,6 @@
 "B": "Suppressing ACTH completely is not the goal in Addison disease replacement.",
 "C": "Hydrocortisone, not fludrocortisone, addresses glucose and hypoglycemia.",
 "D": "Hydrocortisone covers glucocorticoid needs; fludrocortisone adds little anti-inflammatory effect."
-},
-"questionBankCategory": "GENERATED",
-"origin": "GENERATED",
-"generationSource": "Written by Claude, patterned on this concept's samplex questions",
-"bookTitle": "Katzung's Basic & Clinical Pharmacology",
-"bookEdition": "16e",
-"bookChapter": "Ch. 39 Adrenocorticosteroids & Adrenocortical Antagonists"
-},
-{
-"id": "GEN-PHARMA-STE-D003",
-"subject": "PHARMA",
-"topic": "Adrenocorticosteroids",
-"lectureLabel": "Adrenocorticosteroids",
-"questionType": "MCQ",
-"stem": "In primary adrenal insufficiency (Addison disease), which drug is added to hydrocortisone?",
-"choices": {
-"A": "Fludrocortisone",
-"B": "Spironolactone",
-"C": "Dexamethasone",
-"D": "Ketoconazole"
-},
-"correctAnswer": "A",
-"correctAnswerText": "Fludrocortisone",
-"rationale": "Addison disease destroys both glucocorticoid and mineralocorticoid production, so fludrocortisone replaces aldosterone alongside hydrocortisone.",
-"choiceRationales": {
-"A": "Correct. **<u>Fludrocortisone</u>** replaces aldosterone.",
-"B": "Spironolactone blocks aldosterone.",
-"C": "Dexamethasone lacks mineralocorticoid effect.",
-"D": "Ketoconazole blocks steroid synthesis."
 },
 "questionBankCategory": "GENERATED",
 "origin": "GENERATED",
@@ -15578,35 +13344,6 @@
 "bookTitle": "Katzung's Basic & Clinical Pharmacology",
 "bookEdition": "16e",
 "bookChapter": "Ch. 39 Adrenocorticosteroids & Adrenocortical Antagonists"
-},
-{
-"id": "GEN-PHARMA-STE-D004",
-"subject": "PHARMA",
-"topic": "Adrenocorticosteroids",
-"lectureLabel": "Adrenocorticosteroids",
-"questionType": "MCQ",
-"stem": "About how much hydrocortisone equals 5 mg of prednisone in anti-inflammatory effect?",
-"choices": {
-"A": "20 mg",
-"B": "0.75 mg",
-"C": "5 mg",
-"D": "50 mg"
-},
-"correctAnswer": "A",
-"correctAnswerText": "20 mg",
-"rationale": "Equivalent doses: hydrocortisone 20 mg = prednisone 5 mg = methylprednisolone 4 mg = dexamethasone 0.75 mg.",
-"choiceRationales": {
-"A": "Correct. **<u>Hydrocortisone 20 mg</u>** equals prednisone 5 mg.",
-"B": "0.75 mg is the dexamethasone equivalent.",
-"C": "5 mg hydrocortisone is a quarter of the effect.",
-"D": "50 mg is too much."
-},
-"questionBankCategory": "GENERATED",
-"origin": "GENERATED",
-"generationSource": "Written by Claude, patterned on this concept's samplex questions",
-"bookTitle": "Katzung's Basic & Clinical Pharmacology",
-"bookEdition": "16e",
-"bookChapter": "Ch. 39 Adrenocorticosteroids & Adrenocortical Antagonists"
 }
 ],
 "Dosing time, alternate-day dosing and HPA suppression": [
@@ -15667,35 +13404,6 @@
 "bookTitle": "Katzung's Basic & Clinical Pharmacology",
 "bookEdition": "16e",
 "bookChapter": "Ch. 39 Adrenocorticosteroids & Adrenocortical Antagonists"
-},
-{
-"id": "GEN-PHARMA-STE-D005",
-"subject": "PHARMA",
-"topic": "Adrenocorticosteroids",
-"lectureLabel": "Adrenocorticosteroids",
-"questionType": "MCQ",
-"stem": "Giving a daily steroid dose in the early morning helps to:",
-"choices": {
-"A": "Increase anti-inflammatory effect",
-"B": "Speed absorption",
-"C": "Limit HPA axis suppression",
-"D": "Avoid hyperglycemia entirely"
-},
-"correctAnswer": "C",
-"correctAnswerText": "Limit HPA axis suppression",
-"rationale": "A morning dose matches the natural cortisol peak and causes less suppression of ACTH; alternate-day dosing of intermediate-acting steroids reduces suppression further.",
-"choiceRationales": {
-"A": "Timing does not boost the anti-inflammatory effect.",
-"B": "Absorption is not the reason.",
-"C": "Correct. Morning dosing limits **<u>HPA suppression</u>**.",
-"D": "Hyperglycemia can still occur."
-},
-"questionBankCategory": "GENERATED",
-"origin": "GENERATED",
-"generationSource": "Written by Claude, patterned on this concept's samplex questions",
-"bookTitle": "Katzung's Basic & Clinical Pharmacology",
-"bookEdition": "16e",
-"bookChapter": "Ch. 39 Adrenocorticosteroids & Adrenocortical Antagonists"
 }
 ],
 "Tapering and adrenal suppression": [
@@ -15720,35 +13428,6 @@
 "B": "Correct. Six weeks of prednisone suppresses the HPA axis, so stopping abruptly can cause adrenal crisis.",
 "C": "Blood glucose tends to fall rather than rise when steroids are stopped.",
 "D": "Cushing features come from taking steroids, not from stopping them."
-},
-"questionBankCategory": "GENERATED",
-"origin": "GENERATED",
-"generationSource": "Written by Claude, patterned on this concept's samplex questions",
-"bookTitle": "Katzung's Basic & Clinical Pharmacology",
-"bookEdition": "16e",
-"bookChapter": "Ch. 39 Adrenocorticosteroids & Adrenocortical Antagonists"
-},
-{
-"id": "GEN-PHARMA-STE-D006",
-"subject": "PHARMA",
-"topic": "Adrenocorticosteroids",
-"lectureLabel": "Adrenocorticosteroids",
-"questionType": "MCQ",
-"stem": "Stopping long-term prednisone abruptly risks:",
-"choices": {
-"A": "Cushing syndrome",
-"B": "Acute adrenal insufficiency",
-"C": "Hypertension",
-"D": "Hyperglycemia"
-},
-"correctAnswer": "B",
-"correctAnswerText": "Acute adrenal insufficiency",
-"rationale": "Chronic steroids suppress ACTH and atrophy the adrenal cortex; sudden withdrawal leaves the body unable to make cortisol, so doses are tapered.",
-"choiceRationales": {
-"A": "Cushing syndrome occurs during use.",
-"B": "Correct. Abrupt withdrawal risks **<u>adrenal crisis</u>**.",
-"C": "Hypotension, not hypertension, occurs in crisis.",
-"D": "Hypoglycemia is more typical in crisis."
 },
 "questionBankCategory": "GENERATED",
 "origin": "GENERATED",
@@ -15809,35 +13488,6 @@
 "B": "Cortisol acts on many tissues, not only the kidney.",
 "C": "Correct. Cortisol allows catecholamines and glucagon to have their full effects, as in maintaining vascular tone.",
 "D": "Cortisol supports vasoconstriction by letting catecholamines act; it does not cause vasodilation."
-},
-"questionBankCategory": "GENERATED",
-"origin": "GENERATED",
-"generationSource": "Written by Claude, patterned on this concept's samplex questions",
-"bookTitle": "Katzung's Basic & Clinical Pharmacology",
-"bookEdition": "16e",
-"bookChapter": "Ch. 39 Adrenocorticosteroids & Adrenocortical Antagonists"
-},
-{
-"id": "GEN-PHARMA-STE-D007",
-"subject": "PHARMA",
-"topic": "Adrenocorticosteroids",
-"lectureLabel": "Adrenocorticosteroids",
-"questionType": "MCQ",
-"stem": "Normal cortisol secretion peaks:",
-"choices": {
-"A": "At midnight",
-"B": "In the early morning",
-"C": "Evenly through the day",
-"D": "In the late afternoon"
-},
-"correctAnswer": "B",
-"correctAnswerText": "In the early morning",
-"rationale": "ACTH and cortisol follow a circadian rhythm with a peak around waking (about 8 AM) and a low near midnight.",
-"choiceRationales": {
-"A": "Cortisol is lowest near midnight.",
-"B": "Correct. Cortisol peaks in the **<u>early morning</u>**.",
-"C": "Secretion is not constant.",
-"D": "Levels are falling by late afternoon."
 },
 "questionBankCategory": "GENERATED",
 "origin": "GENERATED",
@@ -16056,35 +13706,6 @@
 "bookTitle": "Katzung's Basic & Clinical Pharmacology",
 "bookEdition": "16e",
 "bookChapter": "Ch. 39 Adrenocorticosteroids & Adrenocortical Antagonists"
-},
-{
-"id": "GEN-PHARMA-STE-D008",
-"subject": "PHARMA",
-"topic": "Adrenocorticosteroids",
-"lectureLabel": "Adrenocorticosteroids",
-"questionType": "MCQ",
-"stem": "Glucocorticoids cause which change in white blood cells?",
-"choices": {
-"A": "No change",
-"B": "Neutrophilia with lymphopenia",
-"C": "Neutropenia with lymphocytosis",
-"D": "Eosinophilia"
-},
-"correctAnswer": "B",
-"correctAnswerText": "Neutrophilia with lymphopenia",
-"rationale": "Steroids release neutrophils from the marginated pool (neutrophilia) and redistribute lymphocytes, eosinophils and monocytes out of the blood.",
-"choiceRationales": {
-"A": "White cell changes are typical.",
-"B": "Correct. Steroids cause **<u>neutrophilia and lymphopenia</u>**.",
-"C": "The changes are the opposite.",
-"D": "Eosinophils fall."
-},
-"questionBankCategory": "GENERATED",
-"origin": "GENERATED",
-"generationSource": "Written by Claude, patterned on this concept's samplex questions",
-"bookTitle": "Katzung's Basic & Clinical Pharmacology",
-"bookEdition": "16e",
-"bookChapter": "Ch. 39 Adrenocorticosteroids & Adrenocortical Antagonists"
 }
 ],
 "Metabolic adverse effects: hyperglycemia, hypertension, electrolytes": [
@@ -16291,35 +13912,6 @@
 "B": "Correct. Replacing cortisol removes the ACTH drive that causes excess adrenal androgens.",
 "C": "Glucocorticoids lower androgen production, not raise it.",
 "D": "Blocking aldosterone receptors is how spironolactone works."
-},
-"questionBankCategory": "GENERATED",
-"origin": "GENERATED",
-"generationSource": "Written by Claude, patterned on this concept's samplex questions",
-"bookTitle": "Katzung's Basic & Clinical Pharmacology",
-"bookEdition": "16e",
-"bookChapter": "Ch. 39 Adrenocorticosteroids & Adrenocortical Antagonists"
-},
-{
-"id": "GEN-PHARMA-STE-D011",
-"subject": "PHARMA",
-"topic": "Adrenocorticosteroids",
-"lectureLabel": "Adrenocorticosteroids",
-"questionType": "MCQ",
-"stem": "Congenital adrenal hyperplasia is treated with glucocorticoids to:",
-"choices": {
-"A": "Suppress excess ACTH",
-"B": "Raise ACTH",
-"C": "Increase androgen output",
-"D": "Block aldosterone"
-},
-"correctAnswer": "A",
-"correctAnswerText": "Suppress excess ACTH",
-"rationale": "In 21-hydroxylase deficiency, low cortisol raises ACTH, driving adrenal androgen excess; glucocorticoid replacement suppresses ACTH and the androgens.",
-"choiceRationales": {
-"A": "Correct. Glucocorticoids **<u>suppress ACTH</u>**.",
-"B": "ACTH is already high.",
-"C": "Androgens are already high.",
-"D": "Aldosterone is often deficient."
 },
 "questionBankCategory": "GENERATED",
 "origin": "GENERATED",
@@ -17314,35 +14906,6 @@
 "bookTitle": "Katzung's Basic & Clinical Pharmacology",
 "bookEdition": "16e",
 "bookChapter": "Ch. 36 Nonsteroidal Anti-Inflammatory Drugs, Disease-Modifying Antirheumatic Drugs, Nonopioid Analgesics, & Drugs Used in Gout"
-},
-{
-"id": "GEN-PHARMA-GOU-D002",
-"subject": "PHARMA",
-"topic": "Anti-Gout",
-"lectureLabel": "Anti-Gout",
-"questionType": "MCQ",
-"stem": "The dose-limiting adverse effect of colchicine is:",
-"choices": {
-"A": "Diarrhea",
-"B": "Hyperkalemia",
-"C": "Hypertension",
-"D": "Constipation"
-},
-"correctAnswer": "A",
-"correctAnswerText": "Diarrhea",
-"rationale": "Colchicine commonly causes diarrhea, nausea and abdominal pain; overdose causes multiorgan failure and marrow suppression.",
-"choiceRationales": {
-"A": "Correct. **<u>Diarrhea</u>** limits its dose.",
-"B": "Hyperkalemia is not typical.",
-"C": "Hypertension is not typical.",
-"D": "It causes diarrhea, not constipation."
-},
-"questionBankCategory": "GENERATED",
-"origin": "GENERATED",
-"generationSource": "Written by Claude, patterned on this concept's samplex questions",
-"bookTitle": "Katzung's Basic & Clinical Pharmacology",
-"bookEdition": "16e",
-"bookChapter": "Ch. 36 Nonsteroidal Anti-Inflammatory Drugs, DMARDs, Nonopioid Analgesics, & Drugs Used in Gout"
 }
 ],
 "Xanthine oxidase inhibitors: allopurinol and febuxostat": [
@@ -17403,35 +14966,6 @@
 "bookTitle": "Katzung's Basic & Clinical Pharmacology",
 "bookEdition": "16e",
 "bookChapter": "Ch. 36 Nonsteroidal Anti-Inflammatory Drugs, Disease-Modifying Antirheumatic Drugs, Nonopioid Analgesics, & Drugs Used in Gout"
-},
-{
-"id": "GEN-PHARMA-GOU-D003",
-"subject": "PHARMA",
-"topic": "Anti-Gout",
-"lectureLabel": "Anti-Gout",
-"questionType": "MCQ",
-"stem": "Febuxostat differs from allopurinol because it is:",
-"choices": {
-"A": "Renally contraindicated",
-"B": "A non-purine XO inhibitor",
-"C": "A urate oxidase enzyme",
-"D": "A uricosuric"
-},
-"correctAnswer": "B",
-"correctAnswerText": "A non-purine XO inhibitor",
-"rationale": "Febuxostat is a non-purine selective xanthine oxidase inhibitor that needs less dose change in kidney disease but may carry cardiovascular risk.",
-"choiceRationales": {
-"A": "It needs less renal adjustment.",
-"B": "Correct. Febuxostat is a **<u>non-purine</u>** inhibitor.",
-"C": "Rasburicase is a urate oxidase.",
-"D": "Uricosurics increase urate excretion."
-},
-"questionBankCategory": "GENERATED",
-"origin": "GENERATED",
-"generationSource": "Written by Claude, patterned on this concept's samplex questions",
-"bookTitle": "Katzung's Basic & Clinical Pharmacology",
-"bookEdition": "16e",
-"bookChapter": "Ch. 36 Nonsteroidal Anti-Inflammatory Drugs, DMARDs, Nonopioid Analgesics, & Drugs Used in Gout"
 }
 ],
 "Allopurinol hypersensitivity and drug interactions": [
@@ -17463,35 +14997,6 @@
 "bookTitle": "Katzung's Basic & Clinical Pharmacology",
 "bookEdition": "16e",
 "bookChapter": "Ch. 36 Nonsteroidal Anti-Inflammatory Drugs, Disease-Modifying Antirheumatic Drugs, Nonopioid Analgesics, & Drugs Used in Gout"
-},
-{
-"id": "GEN-PHARMA-GOU-D004",
-"subject": "PHARMA",
-"topic": "Anti-Gout",
-"lectureLabel": "Anti-Gout",
-"questionType": "MCQ",
-"stem": "Before starting allopurinol in high-risk Asian patients, testing is recommended for:",
-"choices": {
-"A": "TPMT",
-"B": "HLA-B*1502",
-"C": "HLA-B*5801",
-"D": "G6PD"
-},
-"correctAnswer": "C",
-"correctAnswerText": "HLA-B*5801",
-"rationale": "HLA-B*5801 carriers have a high risk of allopurinol-induced Stevens-Johnson syndrome and DRESS. HLA-B*1502 is linked to carbamazepine reactions.",
-"choiceRationales": {
-"A": "TPMT is relevant to azathioprine.",
-"B": "HLA-B*1502 is linked to carbamazepine.",
-"C": "Correct. Test for **<u>HLA-B*5801</u>**.",
-"D": "G6PD is relevant to primaquine."
-},
-"questionBankCategory": "GENERATED",
-"origin": "GENERATED",
-"generationSource": "Written by Claude, patterned on this concept's samplex questions",
-"bookTitle": "Katzung's Basic & Clinical Pharmacology",
-"bookEdition": "16e",
-"bookChapter": "Ch. 36 Nonsteroidal Anti-Inflammatory Drugs, DMARDs, Nonopioid Analgesics, & Drugs Used in Gout"
 }
 ],
 "Don't start urate-lowering drugs during an acute attack": [
@@ -17643,35 +15148,6 @@
 "bookTitle": "Katzung's Basic & Clinical Pharmacology",
 "bookEdition": "16e",
 "bookChapter": "Ch. 36 Nonsteroidal Anti-Inflammatory Drugs, Disease-Modifying Antirheumatic Drugs, Nonopioid Analgesics, & Drugs Used in Gout"
-},
-{
-"id": "GEN-PHARMA-GOU-D006",
-"subject": "PHARMA",
-"topic": "Anti-Gout",
-"lectureLabel": "Anti-Gout",
-"questionType": "MCQ",
-"stem": "Probenecid raises penicillin blood levels because it:",
-"choices": {
-"A": "Increases penicillin absorption",
-"B": "Inhibits penicillin metabolism",
-"C": "Displaces it from albumin",
-"D": "Blocks penicillin tubular secretion"
-},
-"correctAnswer": "D",
-"correctAnswerText": "Blocks penicillin tubular secretion",
-"rationale": "Probenecid inhibits organic anion transporters in the proximal tubule, slowing renal secretion of penicillins and cephalosporins.",
-"choiceRationales": {
-"A": "Absorption is not changed.",
-"B": "Penicillin is not mainly metabolized.",
-"C": "Protein displacement is not the mechanism.",
-"D": "Correct. It blocks **<u>tubular secretion</u>**."
-},
-"questionBankCategory": "GENERATED",
-"origin": "GENERATED",
-"generationSource": "Written by Claude, patterned on this concept's samplex questions",
-"bookTitle": "Katzung's Basic & Clinical Pharmacology",
-"bookEdition": "16e",
-"bookChapter": "Ch. 36 Nonsteroidal Anti-Inflammatory Drugs, DMARDs, Nonopioid Analgesics, & Drugs Used in Gout"
 }
 ],
 "Aspirin, NSAIDs and urate": [
@@ -17732,35 +15208,6 @@
 "bookTitle": "Katzung's Basic & Clinical Pharmacology",
 "bookEdition": "16e",
 "bookChapter": "Ch. 36 Nonsteroidal Anti-Inflammatory Drugs, Disease-Modifying Antirheumatic Drugs, Nonopioid Analgesics, & Drugs Used in Gout"
-},
-{
-"id": "GEN-PHARMA-GOU-D007",
-"subject": "PHARMA",
-"topic": "Anti-Gout",
-"lectureLabel": "Anti-Gout",
-"questionType": "MCQ",
-"stem": "Low-dose aspirin affects urate by:",
-"choices": {
-"A": "Inhibiting xanthine oxidase",
-"B": "Reducing urate excretion",
-"C": "Having no effect",
-"D": "Increasing urate excretion"
-},
-"correctAnswer": "B",
-"correctAnswerText": "Reducing urate excretion",
-"rationale": "Low-dose salicylate competes with urate secretion and raises serum urate; it also blocks the uricosuric effect of probenecid.",
-"choiceRationales": {
-"A": "Aspirin does not inhibit xanthine oxidase.",
-"B": "Correct. Low-dose aspirin **<u>reduces urate excretion</u>**.",
-"C": "It raises serum urate.",
-"D": "Only very high doses are uricosuric."
-},
-"questionBankCategory": "GENERATED",
-"origin": "GENERATED",
-"generationSource": "Written by Claude, patterned on this concept's samplex questions",
-"bookTitle": "Katzung's Basic & Clinical Pharmacology",
-"bookEdition": "16e",
-"bookChapter": "Ch. 36 Nonsteroidal Anti-Inflammatory Drugs, DMARDs, Nonopioid Analgesics, & Drugs Used in Gout"
 }
 ],
 "Gout drug overview: comparing colchicine, allopurinol, febuxostat, uricosurics": [
@@ -17876,35 +15323,6 @@
 "B": "Correct. Most diuretics are highly protein-bound, so they reach the lumen through organic acid or base transporters in the proximal tubule.",
 "C": "Spironolactone acts from the blood side, but no diuretic reaches its site by collecting duct reabsorption.",
 "D": "Protein binding keeps most diuretics from being filtered; secretion delivers them to the lumen."
-},
-"questionBankCategory": "GENERATED",
-"origin": "GENERATED",
-"generationSource": "Written by Claude, patterned on this concept's samplex questions",
-"bookTitle": "Katzung's Basic & Clinical Pharmacology",
-"bookEdition": "16e",
-"bookChapter": "Ch. 15 Diuretic Agents"
-},
-{
-"id": "GEN-PHARMA-DIU-D001",
-"subject": "PHARMA",
-"topic": "Diuretics",
-"lectureLabel": "Diuretics",
-"questionType": "MCQ",
-"stem": "Where do thiazide diuretics act?",
-"choices": {
-"A": "Proximal tubule",
-"B": "Distal convoluted tubule",
-"C": "Collecting duct",
-"D": "Thick ascending limb"
-},
-"correctAnswer": "B",
-"correctAnswerText": "Distal convoluted tubule",
-"rationale": "Thiazides block the Na+/Cl- cotransporter (NCC) in the distal convoluted tubule. Loops act on the thick ascending limb, acetazolamide on the proximal tubule, and K-sparing drugs on the collecting duct.",
-"choiceRationales": {
-"A": "Acetazolamide acts on the proximal tubule.",
-"B": "Correct. Thiazides block NCC in the **<u>distal convoluted tubule</u>**.",
-"C": "Potassium-sparing diuretics act on the collecting duct.",
-"D": "Loop diuretics act on the thick ascending limb."
 },
 "questionBankCategory": "GENERATED",
 "origin": "GENERATED",
@@ -18054,35 +15472,6 @@
 "B": "Loop diuretics do not raise contractility; inotropes such as digoxin or dobutamine do.",
 "C": "Remodeling is slowed by ACE inhibitors, ARBs, beta blockers and MRAs, not by loop diuretics.",
 "D": "Correct. Loop diuretics improve symptoms of fluid overload, but no trial shows they reduce death in heart failure."
-},
-"questionBankCategory": "GENERATED",
-"origin": "GENERATED",
-"generationSource": "Written by Claude, patterned on this concept's samplex questions",
-"bookTitle": "Katzung's Basic & Clinical Pharmacology",
-"bookEdition": "16e",
-"bookChapter": "Ch. 15 Diuretic Agents"
-},
-{
-"id": "GEN-PHARMA-DIU-D002",
-"subject": "PHARMA",
-"topic": "Diuretics",
-"lectureLabel": "Diuretics",
-"questionType": "MCQ",
-"stem": "IV furosemide relieves acute pulmonary edema quickly partly because it:",
-"choices": {
-"A": "Increases plasma volume",
-"B": "Is a potassium-sparing drug",
-"C": "Raises cardiac afterload",
-"D": "Causes venodilation before diuresis"
-},
-"correctAnswer": "D",
-"correctAnswerText": "Causes venodilation before diuresis",
-"rationale": "IV furosemide increases venous capacitance within minutes, lowering preload, and then causes a brisk diuresis.",
-"choiceRationales": {
-"A": "It reduces plasma volume.",
-"B": "It causes potassium loss.",
-"C": "It does not raise afterload.",
-"D": "Correct. Early **<u>venodilation</u>** lowers preload."
 },
 "questionBankCategory": "GENERATED",
 "origin": "GENERATED",
@@ -18268,35 +15657,6 @@
 "bookTitle": "Katzung's Basic & Clinical Pharmacology",
 "bookEdition": "16e",
 "bookChapter": "Ch. 15 Diuretic Agents"
-},
-{
-"id": "GEN-PHARMA-DIU-D004",
-"subject": "PHARMA",
-"topic": "Diuretics",
-"lectureLabel": "Diuretics",
-"questionType": "MCQ",
-"stem": "Thiazides are useful in patients with recurrent calcium kidney stones because they:",
-"choices": {
-"A": "Reduce urinary calcium",
-"B": "Increase urinary calcium",
-"C": "Alkalinize the urine",
-"D": "Dissolve stones"
-},
-"correctAnswer": "A",
-"correctAnswerText": "Reduce urinary calcium",
-"rationale": "Thiazides increase distal calcium reabsorption, lowering urinary calcium and stone formation.",
-"choiceRationales": {
-"A": "Correct. They **<u>reduce urinary calcium</u>**.",
-"B": "Loop diuretics increase urinary calcium.",
-"C": "Urine alkalinization uses citrate or bicarbonate.",
-"D": "They prevent rather than dissolve stones."
-},
-"questionBankCategory": "GENERATED",
-"origin": "GENERATED",
-"generationSource": "Written by Claude, patterned on this concept's samplex questions",
-"bookTitle": "Katzung's Basic & Clinical Pharmacology",
-"bookEdition": "16e",
-"bookChapter": "Ch. 15 Diuretic Agents"
 }
 ],
 "Diuretic-induced hyperuricemia and gout": [
@@ -18321,35 +15681,6 @@
 "B": "Correct. Both are organic acids that compete with urate for proximal secretion, and the volume loss raises urate reabsorption.",
 "C": "Diuretics do not change dietary purine intake.",
 "D": "Urate is freely filtered; diuretics act on its secretion and reabsorption."
-},
-"questionBankCategory": "GENERATED",
-"origin": "GENERATED",
-"generationSource": "Written by Claude, patterned on this concept's samplex questions",
-"bookTitle": "Katzung's Basic & Clinical Pharmacology",
-"bookEdition": "16e",
-"bookChapter": "Ch. 15 Diuretic Agents"
-},
-{
-"id": "GEN-PHARMA-DIU-D005",
-"subject": "PHARMA",
-"topic": "Diuretics",
-"lectureLabel": "Diuretics",
-"questionType": "MCQ",
-"stem": "Thiazides can precipitate gout because they:",
-"choices": {
-"A": "Increase urate excretion",
-"B": "Increase urate production",
-"C": "Compete with urate secretion",
-"D": "Inhibit xanthine oxidase"
-},
-"correctAnswer": "C",
-"correctAnswerText": "Compete with urate secretion",
-"rationale": "Thiazides and loops are organic acids secreted by the same proximal transporters as urate; volume contraction also increases urate reabsorption.",
-"choiceRationales": {
-"A": "They reduce urate excretion.",
-"B": "They do not increase production.",
-"C": "Correct. They **<u>compete with urate secretion</u>**.",
-"D": "Allopurinol inhibits xanthine oxidase."
 },
 "questionBankCategory": "GENERATED",
 "origin": "GENERATED",
@@ -18410,35 +15741,6 @@
 "B": "Correct. Low potassium reduces insulin release.",
 "C": "They do not block insulin receptors.",
 "D": "That is not the mechanism."
-},
-"questionBankCategory": "GENERATED",
-"origin": "GENERATED",
-"generationSource": "Written by Claude, patterned on this concept's samplex questions",
-"bookTitle": "Katzung's Basic & Clinical Pharmacology",
-"bookEdition": "16e",
-"bookChapter": "Ch. 15 Diuretic Agents"
-},
-{
-"id": "GEN-PHARMA-DIU-D006",
-"subject": "PHARMA",
-"topic": "Diuretics",
-"lectureLabel": "Diuretics",
-"questionType": "MCQ",
-"stem": "Which electrolyte change is most typical of thiazides in elderly women?",
-"choices": {
-"A": "Hyperkalemia",
-"B": "Hyponatremia",
-"C": "Hypernatremia",
-"D": "Hypocalcemia"
-},
-"correctAnswer": "B",
-"correctAnswerText": "Hyponatremia",
-"rationale": "Thiazides impair urine dilution in the distal tubule and can cause dangerous hyponatremia, especially in elderly women.",
-"choiceRationales": {
-"A": "They cause hypokalemia.",
-"B": "Correct. Thiazides cause **<u>hyponatremia</u>**.",
-"C": "They do not cause hypernatremia.",
-"D": "They cause hypercalcemia."
 },
 "questionBankCategory": "GENERATED",
 "origin": "GENERATED",
@@ -18626,35 +15928,6 @@
 "bookTitle": "Katzung's Basic & Clinical Pharmacology",
 "bookEdition": "16e",
 "bookChapter": "Ch. 15 Diuretic Agents"
-},
-{
-"id": "GEN-PHARMA-DIU-D008",
-"subject": "PHARMA",
-"topic": "Diuretics",
-"lectureLabel": "Diuretics",
-"questionType": "MCQ",
-"stem": "Diuretic-induced hypokalemia is most dangerous in a patient taking:",
-"choices": {
-"A": "Digoxin",
-"B": "Metformin",
-"C": "Amlodipine",
-"D": "Paracetamol"
-},
-"correctAnswer": "A",
-"correctAnswerText": "Digoxin",
-"rationale": "Low potassium increases digoxin binding to Na/K-ATPase and the risk of digitalis arrhythmias.",
-"choiceRationales": {
-"A": "Correct. Hypokalemia enhances **<u>digoxin toxicity</u>**.",
-"B": "Metformin is not affected.",
-"C": "Amlodipine is not affected.",
-"D": "Paracetamol is not affected."
-},
-"questionBankCategory": "GENERATED",
-"origin": "GENERATED",
-"generationSource": "Written by Claude, patterned on this concept's samplex questions",
-"bookTitle": "Katzung's Basic & Clinical Pharmacology",
-"bookEdition": "16e",
-"bookChapter": "Ch. 15 Diuretic Agents"
 }
 ],
 "Signature adverse effect of each diuretic": [
@@ -18717,35 +15990,6 @@
 "bookTitle": "Katzung's Basic & Clinical Pharmacology",
 "bookEdition": "16e",
 "bookChapter": "Ch. 15 Diuretic Agents"
-},
-{
-"id": "GEN-PHARMA-DIU-D009",
-"subject": "PHARMA",
-"topic": "Diuretics",
-"lectureLabel": "Diuretics",
-"questionType": "MCQ",
-"stem": "The diuretic of choice for ascites in cirrhosis is:",
-"choices": {
-"A": "Hydrochlorothiazide alone",
-"B": "Acetazolamide",
-"C": "Mannitol",
-"D": "Spironolactone"
-},
-"correctAnswer": "D",
-"correctAnswerText": "Spironolactone",
-"rationale": "Cirrhosis causes secondary hyperaldosteronism; spironolactone counters it, often combined with furosemide.",
-"choiceRationales": {
-"A": "Thiazides alone are not first-line.",
-"B": "Acetazolamide can worsen hepatic encephalopathy.",
-"C": "Mannitol is not used for ascites.",
-"D": "Correct. **<u>Spironolactone</u>** counters hyperaldosteronism."
-},
-"questionBankCategory": "GENERATED",
-"origin": "GENERATED",
-"generationSource": "Written by Claude, patterned on this concept's samplex questions",
-"bookTitle": "Katzung's Basic & Clinical Pharmacology",
-"bookEdition": "16e",
-"bookChapter": "Ch. 15 Diuretic Agents"
 }
 ],
 "Spironolactone vs eplerenone: gynecomastia and antiandrogen effects": [
@@ -18770,35 +16014,6 @@
 "B": "ENaC blockade describes amiloride; eplerenone blocks aldosterone receptors.",
 "C": "Correct. Eplerenone binds androgen and progesterone receptors far less, so gynecomastia is rare.",
 "D": "Stronger androgen blockade would cause more gynecomastia, not less."
-},
-"questionBankCategory": "GENERATED",
-"origin": "GENERATED",
-"generationSource": "Written by Claude, patterned on this concept's samplex questions",
-"bookTitle": "Katzung's Basic & Clinical Pharmacology",
-"bookEdition": "16e",
-"bookChapter": "Ch. 15 Diuretic Agents"
-},
-{
-"id": "GEN-PHARMA-DIU-D010",
-"subject": "PHARMA",
-"topic": "Diuretics",
-"lectureLabel": "Diuretics",
-"questionType": "MCQ",
-"stem": "Eplerenone is preferred over spironolactone in a man with gynecomastia because it:",
-"choices": {
-"A": "Blocks ENaC",
-"B": "Is a loop diuretic",
-"C": "More MR-selective",
-"D": "Does not cause hyperkalemia"
-},
-"correctAnswer": "C",
-"correctAnswerText": "More MR-selective",
-"rationale": "Spironolactone also blocks androgen and progesterone receptors, causing gynecomastia; eplerenone is more selective, though hyperkalemia still occurs.",
-"choiceRationales": {
-"A": "Amiloride blocks ENaC.",
-"B": "It is an aldosterone antagonist.",
-"C": "Correct. Eplerenone is more **<u>MR-selective</u>**.",
-"D": "It can still cause hyperkalemia."
 },
 "questionBankCategory": "GENERATED",
 "origin": "GENERATED",
@@ -19102,35 +16317,6 @@
 "bookTitle": "Katzung's Basic & Clinical Pharmacology",
 "bookEdition": "16e",
 "bookChapter": "Ch. 15 Diuretic Agents"
-},
-{
-"id": "GEN-PHARMA-DIU-D013",
-"subject": "PHARMA",
-"topic": "Diuretics",
-"lectureLabel": "Diuretics",
-"questionType": "MCQ",
-"stem": "Thiazides lose effectiveness when GFR falls below about:",
-"choices": {
-"A": "60 mL/min",
-"B": "120 mL/min",
-"C": "30 mL/min",
-"D": "90 mL/min"
-},
-"correctAnswer": "C",
-"correctAnswerText": "30 mL/min",
-"rationale": "Thiazides need adequate filtration and tubular secretion; below roughly 30 mL/min loop diuretics are needed (metolazone is an exception).",
-"choiceRationales": {
-"A": "They still work at 60 mL/min.",
-"B": "120 mL/min is normal.",
-"C": "Correct. Below about **<u>30 mL/min</u>** thiazides lose effect.",
-"D": "They still work at 90 mL/min."
-},
-"questionBankCategory": "GENERATED",
-"origin": "GENERATED",
-"generationSource": "Written by Claude, patterned on this concept's samplex questions",
-"bookTitle": "Katzung's Basic & Clinical Pharmacology",
-"bookEdition": "16e",
-"bookChapter": "Ch. 15 Diuretic Agents"
 }
 ],
 "Thiazides and desmopressin in diabetes insipidus": [
@@ -19155,35 +16341,6 @@
 "B": "Correct. Mild volume loss increases proximal sodium and water reabsorption, so less water reaches the collecting duct.",
 "C": "Thiazides have no ADH-like action at V2 receptors.",
 "D": "In nephrogenic DI, more ADH would not help because the kidney does not respond to it."
-},
-"questionBankCategory": "GENERATED",
-"origin": "GENERATED",
-"generationSource": "Written by Claude, patterned on this concept's samplex questions",
-"bookTitle": "Katzung's Basic & Clinical Pharmacology",
-"bookEdition": "16e",
-"bookChapter": "Ch. 15 Diuretic Agents"
-},
-{
-"id": "GEN-PHARMA-DIU-D014",
-"subject": "PHARMA",
-"topic": "Diuretics",
-"lectureLabel": "Diuretics",
-"questionType": "MCQ",
-"stem": "Nephrogenic diabetes insipidus is treated with:",
-"choices": {
-"A": "Thiazide diuretics",
-"B": "Mannitol",
-"C": "Loop diuretics",
-"D": "Desmopressin"
-},
-"correctAnswer": "A",
-"correctAnswerText": "Thiazide diuretics",
-"rationale": "Thiazides cause mild volume depletion and increase proximal reabsorption, paradoxically reducing urine output in nephrogenic DI; desmopressin works only for central DI.",
-"choiceRationales": {
-"A": "Correct. **<u>Thiazides</u>** reduce urine output in nephrogenic DI.",
-"B": "Mannitol would worsen polyuria.",
-"C": "Loops would worsen polyuria.",
-"D": "Desmopressin needs responsive kidneys."
 },
 "questionBankCategory": "GENERATED",
 "origin": "GENERATED",
@@ -19275,35 +16432,6 @@
 "B": "Statins do not interact this way.",
 "C": "ACE inhibitors are often combined with loops.",
 "D": "Correct. NSAIDs blunt diuresis."
-},
-"questionBankCategory": "GENERATED",
-"origin": "GENERATED",
-"generationSource": "Written by Claude, patterned on this concept's samplex questions",
-"bookTitle": "Katzung's Basic & Clinical Pharmacology",
-"bookEdition": "16e",
-"bookChapter": "Ch. 15 Diuretic Agents"
-},
-{
-"id": "GEN-PHARMA-DIU-D015",
-"subject": "PHARMA",
-"topic": "Diuretics",
-"lectureLabel": "Diuretics",
-"questionType": "MCQ",
-"stem": "NSAIDs reduce the effect of loop diuretics because they:",
-"choices": {
-"A": "Block renal prostaglandin synthesis",
-"B": "Increase NKCC2 expression",
-"C": "Raise GFR",
-"D": "Speed diuretic metabolism"
-},
-"correctAnswer": "A",
-"correctAnswerText": "Block renal prostaglandin synthesis",
-"rationale": "Renal prostaglandins support diuretic response; NSAIDs blunt natriuresis and can cause diuretic resistance and kidney injury.",
-"choiceRationales": {
-"A": "Correct. NSAIDs block **<u>renal prostaglandins</u>**.",
-"B": "They do not increase transporter expression.",
-"C": "They tend to lower GFR.",
-"D": "They do not speed metabolism."
 },
 "questionBankCategory": "GENERATED",
 "origin": "GENERATED",
@@ -19675,35 +16803,6 @@
 "bookTitle": "Katzung's Basic & Clinical Pharmacology",
 "bookEdition": "16e",
 "bookChapter": "Ch. 11 Antihypertensive Agents"
-},
-{
-"id": "GEN-PHARMA-AHT-D004",
-"subject": "PHARMA",
-"topic": "Antihypertensives",
-"lectureLabel": "Antihypertensives",
-"questionType": "MCQ",
-"stem": "In diabetic kidney disease with albuminuria, ACE inhibitors protect the kidney by:",
-"choices": {
-"A": "Constricting the afferent arteriole",
-"B": "Increasing proteinuria",
-"C": "Raising glomerular pressure",
-"D": "Dilating the efferent arteriole"
-},
-"correctAnswer": "D",
-"correctAnswerText": "Dilating the efferent arteriole",
-"rationale": "Angiotensin II constricts the efferent arteriole; blocking it lowers glomerular pressure and proteinuria, slowing nephropathy.",
-"choiceRationales": {
-"A": "The afferent arteriole is not constricted.",
-"B": "They reduce proteinuria.",
-"C": "They lower glomerular pressure.",
-"D": "Correct. They **<u>dilate the efferent arteriole</u>**."
-},
-"questionBankCategory": "GENERATED",
-"origin": "GENERATED",
-"generationSource": "Written by Claude, patterned on this concept's samplex questions",
-"bookTitle": "Katzung's Basic & Clinical Pharmacology",
-"bookEdition": "16e",
-"bookChapter": "Ch. 11 Antihypertensive Agents"
 }
 ],
 "Compelling indications: heart failure, post-MI, diabetes": [
@@ -19915,35 +17014,6 @@
 "bookTitle": "Katzung's Basic & Clinical Pharmacology",
 "bookEdition": "16e",
 "bookChapter": "Ch. 11 Antihypertensive Agents"
-},
-{
-"id": "GEN-PHARMA-AHT-D006",
-"subject": "PHARMA",
-"topic": "Antihypertensives",
-"lectureLabel": "Antihypertensives",
-"questionType": "MCQ",
-"stem": "A common adverse effect of amlodipine is:",
-"choices": {
-"A": "Ankle edema",
-"B": "Constipation",
-"C": "Dry cough",
-"D": "Bradycardia"
-},
-"correctAnswer": "A",
-"correctAnswerText": "Ankle edema",
-"rationale": "Dihydropyridines dilate arterioles more than venules, raising capillary pressure and causing ankle edema; verapamil causes constipation and bradycardia.",
-"choiceRationales": {
-"A": "Correct. DHPs cause **<u>ankle edema</u>**.",
-"B": "Constipation is typical of verapamil.",
-"C": "Dry cough is typical of ACE inhibitors.",
-"D": "Bradycardia is typical of non-DHPs."
-},
-"questionBankCategory": "GENERATED",
-"origin": "GENERATED",
-"generationSource": "Written by Claude, patterned on this concept's samplex questions",
-"bookTitle": "Katzung's Basic & Clinical Pharmacology",
-"bookEdition": "16e",
-"bookChapter": "Ch. 11 Antihypertensive Agents"
 }
 ],
 "Reflex tachycardia and adding a beta-blocker to a vasodilator": [
@@ -19968,35 +17038,6 @@
 "B": "They do not prevent hydralazine-induced lupus, which depends on dose and acetylator status.",
 "C": "These drugs do not change how hydralazine is absorbed.",
 "D": "Correct. The beta blocker blunts reflex tachycardia and the diuretic counters salt and water retention."
-},
-"questionBankCategory": "GENERATED",
-"origin": "GENERATED",
-"generationSource": "Written by Claude, patterned on this concept's samplex questions",
-"bookTitle": "Katzung's Basic & Clinical Pharmacology",
-"bookEdition": "16e",
-"bookChapter": "Ch. 11 Antihypertensive Agents"
-},
-{
-"id": "GEN-PHARMA-AHT-D007",
-"subject": "PHARMA",
-"topic": "Antihypertensives",
-"lectureLabel": "Antihypertensives",
-"questionType": "MCQ",
-"stem": "A beta blocker is added to hydralazine to:",
-"choices": {
-"A": "Increase vasodilation",
-"B": "Prevent reflex tachycardia",
-"C": "Lower potassium",
-"D": "Prevent lupus"
-},
-"correctAnswer": "B",
-"correctAnswerText": "Prevent reflex tachycardia",
-"rationale": "Direct vasodilators trigger baroreflex tachycardia and renin release; beta blockers and diuretics counter these.",
-"choiceRationales": {
-"A": "It does not increase vasodilation.",
-"B": "Correct. It prevents **<u>reflex tachycardia</u>**.",
-"C": "It is not added to lower potassium.",
-"D": "It does not prevent drug-induced lupus."
 },
 "questionBankCategory": "GENERATED",
 "origin": "GENERATED",
@@ -20153,35 +17194,6 @@
 "bookTitle": "Katzung's Basic & Clinical Pharmacology",
 "bookEdition": "16e",
 "bookChapter": "Ch. 11 Antihypertensive Agents"
-},
-{
-"id": "GEN-PHARMA-AHT-D009",
-"subject": "PHARMA",
-"topic": "Antihypertensives",
-"lectureLabel": "Antihypertensives",
-"questionType": "MCQ",
-"stem": "Prolonged nitroprusside infusion can cause:",
-"choices": {
-"A": "Bronchospasm",
-"B": "Cyanide toxicity",
-"C": "Hyperkalemia",
-"D": "Hypoglycemia"
-},
-"correctAnswer": "B",
-"correctAnswerText": "Cyanide toxicity",
-"rationale": "Nitroprusside releases cyanide, which is converted to thiocyanate; long or high-dose infusions risk cyanide and thiocyanate toxicity.",
-"choiceRationales": {
-"A": "Bronchospasm is not typical.",
-"B": "Correct. It can cause **<u>cyanide toxicity</u>**.",
-"C": "Hyperkalemia is not typical.",
-"D": "Hypoglycemia is not typical."
-},
-"questionBankCategory": "GENERATED",
-"origin": "GENERATED",
-"generationSource": "Written by Claude, patterned on this concept's samplex questions",
-"bookTitle": "Katzung's Basic & Clinical Pharmacology",
-"bookEdition": "16e",
-"bookChapter": "Ch. 11 Antihypertensive Agents"
 }
 ],
 "Hypertension in pregnancy": [
@@ -20206,35 +17218,6 @@
 "B": "Renin inhibitors act on the same system and are also contraindicated in pregnancy.",
 "C": "ARBs are contraindicated in pregnancy for the same fetal kidney risks.",
 "D": "ACE inhibitors are contraindicated in pregnancy because they harm fetal kidneys."
-},
-"questionBankCategory": "GENERATED",
-"origin": "GENERATED",
-"generationSource": "Written by Claude, patterned on this concept's samplex questions",
-"bookTitle": "Katzung's Basic & Clinical Pharmacology",
-"bookEdition": "16e",
-"bookChapter": "Ch. 11 Antihypertensive Agents"
-},
-{
-"id": "GEN-PHARMA-AHT-D010",
-"subject": "PHARMA",
-"topic": "Antihypertensives",
-"lectureLabel": "Antihypertensives",
-"questionType": "MCQ",
-"stem": "Which antihypertensive is safe in pregnancy?",
-"choices": {
-"A": "Labetalol",
-"B": "Losartan",
-"C": "Aliskiren",
-"D": "Enalapril"
-},
-"correctAnswer": "A",
-"correctAnswerText": "Labetalol",
-"rationale": "Labetalol, nifedipine and methyldopa are preferred in pregnancy; RAS blockers are contraindicated.",
-"choiceRationales": {
-"A": "Correct. **<u>Labetalol</u>** is safe in pregnancy.",
-"B": "ARBs are fetotoxic.",
-"C": "Renin inhibitors are fetotoxic.",
-"D": "ACE inhibitors are fetotoxic."
 },
 "questionBankCategory": "GENERATED",
 "origin": "GENERATED",
@@ -20730,35 +17713,6 @@
 "bookTitle": "Katzung's Basic & Clinical Pharmacology",
 "bookEdition": "16e",
 "bookChapter": "Ch. 12 Vasodilators & the Treatment of Angina Pectoris"
-},
-{
-"id": "GEN-PHARMA-ANG-D003",
-"subject": "PHARMA",
-"topic": "Antianginals, Antiplatelets, Fibrinolytics, Anticoagulants, and Antihyperlipidemic Drugs",
-"lectureLabel": "Antianginals, Antiplatelets, Fibrinolytics, Anticoagulants, and Antihyperlipidemic Drugs",
-"questionType": "MCQ",
-"stem": "Which drug is preferred for vasospastic (Prinzmetal) angina?",
-"choices": {
-"A": "Nonselective beta blocker",
-"B": "Ivabradine",
-"C": "Aspirin alone",
-"D": "Calcium channel blocker"
-},
-"correctAnswer": "D",
-"correctAnswerText": "Calcium channel blocker",
-"rationale": "Calcium channel blockers and nitrates relieve coronary spasm; nonselective beta blockers may worsen spasm by leaving alpha vasoconstriction unopposed.",
-"choiceRationales": {
-"A": "Nonselective beta blockers may worsen spasm.",
-"B": "Ivabradine only slows the heart.",
-"C": "Aspirin does not relieve spasm.",
-"D": "Correct. **<u>Calcium channel blockers</u>** relieve spasm."
-},
-"questionBankCategory": "GENERATED",
-"origin": "GENERATED",
-"generationSource": "Written by Claude, patterned on this concept's samplex questions",
-"bookTitle": "Katzung's Basic & Clinical Pharmacology",
-"bookEdition": "16e",
-"bookChapter": "Ch. 12 Vasodilators & the Treatment of Angina Pectoris"
 }
 ],
 "Ivabradine, ranolazine, trimetazidine and nicorandil": [
@@ -20872,35 +17826,6 @@
 "B": "Correct. tPA is fibrin selective.",
 "C": "Direct thrombin inhibition is the action of bivalirudin or dabigatran, not of plasminogen activators.",
 "D": "Alteplase acts on plasminogen; antiplatelet drugs are what act on platelets."
-},
-"questionBankCategory": "GENERATED",
-"origin": "GENERATED",
-"generationSource": "Written by Claude, patterned on this concept's samplex questions",
-"bookTitle": "Katzung's Basic & Clinical Pharmacology",
-"bookEdition": "16e",
-"bookChapter": "Ch. 34 Drugs Used in Disorders of Coagulation"
-},
-{
-"id": "GEN-PHARMA-ANG-D004",
-"subject": "PHARMA",
-"topic": "Antianginals, Antiplatelets, Fibrinolytics, Anticoagulants, and Antihyperlipidemic Drugs",
-"lectureLabel": "Antianginals, Antiplatelets, Fibrinolytics, Anticoagulants, and Antihyperlipidemic Drugs",
-"questionType": "MCQ",
-"stem": "An absolute contraindication to fibrinolytic therapy is:",
-"choices": {
-"A": "Current smoking",
-"B": "Age over 65 years",
-"C": "Prior brain hemorrhage",
-"D": "Well-controlled diabetes"
-},
-"correctAnswer": "C",
-"correctAnswerText": "Prior brain hemorrhage",
-"rationale": "Any previous intracranial hemorrhage, recent ischemic stroke, active bleeding or suspected aortic dissection rules out fibrinolysis.",
-"choiceRationales": {
-"A": "Smoking is not a contraindication.",
-"B": "Age alone is not absolute.",
-"C": "Correct. **<u>Prior intracranial hemorrhage</u>** is absolute.",
-"D": "Diabetes is not a contraindication."
 },
 "questionBankCategory": "GENERATED",
 "origin": "GENERATED",
@@ -21177,35 +18102,6 @@
 "bookTitle": "Katzung's Basic & Clinical Pharmacology",
 "bookEdition": "16e",
 "bookChapter": "Ch. 34 Drugs Used in Disorders of Coagulation"
-},
-{
-"id": "GEN-PHARMA-ANG-D006",
-"subject": "PHARMA",
-"topic": "Antianginals, Antiplatelets, Fibrinolytics, Anticoagulants, and Antihyperlipidemic Drugs",
-"lectureLabel": "Antianginals, Antiplatelets, Fibrinolytics, Anticoagulants, and Antihyperlipidemic Drugs",
-"questionType": "MCQ",
-"stem": "A patient with a mechanical heart valve needs long-term anticoagulation with:",
-"choices": {
-"A": "Dabigatran",
-"B": "Warfarin",
-"C": "Aspirin alone",
-"D": "Apixaban"
-},
-"correctAnswer": "B",
-"correctAnswerText": "Warfarin",
-"rationale": "DOACs are contraindicated with mechanical valves (dabigatran increased thrombosis and bleeding); warfarin remains the standard.",
-"choiceRationales": {
-"A": "Dabigatran is contraindicated.",
-"B": "Correct. **<u>Warfarin</u>** is used for mechanical valves.",
-"C": "Aspirin alone is insufficient.",
-"D": "DOACs are not used for mechanical valves."
-},
-"questionBankCategory": "GENERATED",
-"origin": "GENERATED",
-"generationSource": "Written by Claude, patterned on this concept's samplex questions",
-"bookTitle": "Katzung's Basic & Clinical Pharmacology",
-"bookEdition": "16e",
-"bookChapter": "Ch. 34 Drugs Used in Disorders of Coagulation"
 }
 ],
 "Anticoagulant monitoring, reversal and interactions": [
@@ -21357,35 +18253,6 @@
 "bookTitle": "Katzung's Basic & Clinical Pharmacology",
 "bookEdition": "16e",
 "bookChapter": "Ch. 35 Agents Used in Dyslipidemia"
-},
-{
-"id": "GEN-PHARMA-ANG-D008",
-"subject": "PHARMA",
-"topic": "Antianginals, Antiplatelets, Fibrinolytics, Anticoagulants, and Antihyperlipidemic Drugs",
-"lectureLabel": "Antianginals, Antiplatelets, Fibrinolytics, Anticoagulants, and Antihyperlipidemic Drugs",
-"questionType": "MCQ",
-"stem": "The risk of statin myopathy rises most when a statin is combined with:",
-"choices": {
-"A": "Ezetimibe",
-"B": "Omega-3 fatty acids",
-"C": "Bile acid resins",
-"D": "Gemfibrozil"
-},
-"correctAnswer": "D",
-"correctAnswerText": "Gemfibrozil",
-"rationale": "Gemfibrozil inhibits statin glucuronidation and uptake, raising statin levels; fenofibrate is safer to combine.",
-"choiceRationales": {
-"A": "Ezetimibe adds little risk.",
-"B": "Omega-3s add little risk.",
-"C": "Resins add little myopathy risk.",
-"D": "Correct. **<u>Gemfibrozil</u>** raises myopathy risk."
-},
-"questionBankCategory": "GENERATED",
-"origin": "GENERATED",
-"generationSource": "Written by Claude, patterned on this concept's samplex questions",
-"bookTitle": "Katzung's Basic & Clinical Pharmacology",
-"bookEdition": "16e",
-"bookChapter": "Ch. 35 Agents Used in Dyslipidemia"
 }
 ],
 "Fibrates, niacin and omega-3: triglycerides and HDL": [
@@ -21439,35 +18306,6 @@
 "B": "The flush is not histamine driven, so antihistamines help little.",
 "C": "Taking niacin with food, not on an empty stomach, makes flushing milder.",
 "D": "Correct. Aspirin blocks the prostaglandin that causes flushing."
-},
-"questionBankCategory": "GENERATED",
-"origin": "GENERATED",
-"generationSource": "Written by Claude, patterned on this concept's samplex questions",
-"bookTitle": "Katzung's Basic & Clinical Pharmacology",
-"bookEdition": "16e",
-"bookChapter": "Ch. 35 Agents Used in Dyslipidemia"
-},
-{
-"id": "GEN-PHARMA-ANG-D009",
-"subject": "PHARMA",
-"topic": "Antianginals, Antiplatelets, Fibrinolytics, Anticoagulants, and Antihyperlipidemic Drugs",
-"lectureLabel": "Antianginals, Antiplatelets, Fibrinolytics, Anticoagulants, and Antihyperlipidemic Drugs",
-"questionType": "MCQ",
-"stem": "Flushing with niacin is reduced by pretreatment with:",
-"choices": {
-"A": "Atorvastatin",
-"B": "Ezetimibe",
-"C": "Aspirin",
-"D": "Gemfibrozil"
-},
-"correctAnswer": "C",
-"correctAnswerText": "Aspirin",
-"rationale": "Niacin flushing is prostaglandin-mediated, so taking aspirin 30 minutes before reduces it.",
-"choiceRationales": {
-"A": "Statins do not prevent flushing.",
-"B": "Ezetimibe does not prevent flushing.",
-"C": "Correct. **<u>Aspirin</u>** reduces prostaglandin flushing.",
-"D": "Gemfibrozil does not prevent flushing."
 },
 "questionBankCategory": "GENERATED",
 "origin": "GENERATED",
@@ -21748,35 +18586,6 @@
 "bookTitle": "Katzung's Basic & Clinical Pharmacology",
 "bookEdition": "16e",
 "bookChapter": "Ch. 13 Drugs Used in Heart Failure"
-},
-{
-"id": "GEN-PHARMA-HF-D001",
-"subject": "PHARMA",
-"topic": "Drugs for Heart Failure",
-"lectureLabel": "Drugs for Heart Failure",
-"questionType": "MCQ",
-"stem": "A classic visual symptom of digoxin toxicity is:",
-"choices": {
-"A": "Yellow-green vision",
-"B": "Night blindness",
-"C": "Tunnel vision",
-"D": "Red-tinged vision"
-},
-"correctAnswer": "A",
-"correctAnswerText": "Yellow-green vision",
-"rationale": "Digoxin toxicity causes nausea, confusion, arrhythmias and xanthopsia (yellow halos); digoxin-specific Fab fragments are the antidote.",
-"choiceRationales": {
-"A": "Correct. **<u>Yellow-green vision</u>** is classic.",
-"B": "Night blindness is linked to vitamin A deficiency.",
-"C": "Tunnel vision is not typical.",
-"D": "Red vision is linked to sildenafil less typically."
-},
-"questionBankCategory": "GENERATED",
-"origin": "GENERATED",
-"generationSource": "Written by Claude, patterned on this concept's samplex questions",
-"bookTitle": "Katzung's Basic & Clinical Pharmacology",
-"bookEdition": "16e",
-"bookChapter": "Ch. 13 Drugs Used in Heart Failure"
 }
 ],
 "Inotropes: dobutamine, dopamine and PDE3 inhibitors": [
@@ -21832,35 +18641,6 @@
 "B": "Esmolol is a short IV agent and sotalol is an antiarrhythmic; neither is used to improve HF survival.",
 "C": "Pindolol and acebutolol have intrinsic sympathomimetic activity, which is avoided in heart failure.",
 "D": "Correct. Only carvedilol, metoprolol succinate and bisoprolol lowered mortality in HFrEF trials."
-},
-"questionBankCategory": "GENERATED",
-"origin": "GENERATED",
-"generationSource": "Written by Claude, patterned on this concept's samplex questions",
-"bookTitle": "Katzung's Basic & Clinical Pharmacology",
-"bookEdition": "16e",
-"bookChapter": "Ch. 13 Drugs Used in Heart Failure"
-},
-{
-"id": "GEN-PHARMA-HF-D002",
-"subject": "PHARMA",
-"topic": "Drugs for Heart Failure",
-"lectureLabel": "Drugs for Heart Failure",
-"questionType": "MCQ",
-"stem": "Which beta blocker is proven to reduce mortality in HFrEF?",
-"choices": {
-"A": "Propranolol",
-"B": "Bisoprolol",
-"C": "Atenolol",
-"D": "Pindolol"
-},
-"correctAnswer": "B",
-"correctAnswerText": "Bisoprolol",
-"rationale": "Bisoprolol, carvedilol and metoprolol succinate reduce mortality in stable HFrEF when started low and titrated up.",
-"choiceRationales": {
-"A": "Propranolol is not an HFrEF drug.",
-"B": "Correct. **<u>Bisoprolol</u>** reduces HFrEF mortality.",
-"C": "Atenolol lacks HFrEF outcome evidence.",
-"D": "Pindolol has ISA and is not used."
 },
 "questionBankCategory": "GENERATED",
 "origin": "GENERATED",
@@ -21928,35 +18708,6 @@
 "bookTitle": "Katzung's Basic & Clinical Pharmacology",
 "bookEdition": "16e",
 "bookChapter": "Ch. 13 Drugs Used in Heart Failure"
-},
-{
-"id": "GEN-PHARMA-HF-D003",
-"subject": "PHARMA",
-"topic": "Drugs for Heart Failure",
-"lectureLabel": "Drugs for Heart Failure",
-"questionType": "MCQ",
-"stem": "Sacubitril in sacubitril-valsartan works by inhibiting:",
-"choices": {
-"A": "ACE",
-"B": "Neprilysin",
-"C": "Aldosterone synthase",
-"D": "Renin"
-},
-"correctAnswer": "B",
-"correctAnswerText": "Neprilysin",
-"rationale": "Neprilysin breaks down natriuretic peptides; blocking it raises them, promoting natriuresis and vasodilation. It must not be given with an ACE inhibitor because of angioedema.",
-"choiceRationales": {
-"A": "ACE inhibitors block ACE.",
-"B": "Correct. Sacubitril inhibits **<u>neprilysin</u>**.",
-"C": "It does not block aldosterone synthase.",
-"D": "Aliskiren blocks renin."
-},
-"questionBankCategory": "GENERATED",
-"origin": "GENERATED",
-"generationSource": "Written by Claude, patterned on this concept's samplex questions",
-"bookTitle": "Katzung's Basic & Clinical Pharmacology",
-"bookEdition": "16e",
-"bookChapter": "Ch. 13 Drugs Used in Heart Failure"
 }
 ],
 "Aldosterone antagonists in heart failure": [
@@ -22012,35 +18763,6 @@
 "B": "These are IV inotropes and pressors for acute decompensation or shock, not long-term therapy.",
 "C": "Correct. An ARNI or ACEi/ARB, an evidence-based beta blocker, an MRA and an SGLT2 inhibitor each lower mortality.",
 "D": "These treat coronary disease and clots; they do not change heart failure outcomes as the pillars do."
-},
-"questionBankCategory": "GENERATED",
-"origin": "GENERATED",
-"generationSource": "Written by Claude, patterned on this concept's samplex questions",
-"bookTitle": "Katzung's Basic & Clinical Pharmacology",
-"bookEdition": "16e",
-"bookChapter": "Ch. 13 Drugs Used in Heart Failure"
-},
-{
-"id": "GEN-PHARMA-HF-D004",
-"subject": "PHARMA",
-"topic": "Drugs for Heart Failure",
-"lectureLabel": "Drugs for Heart Failure",
-"questionType": "MCQ",
-"stem": "Which drug class is one of the four pillars of HFrEF therapy?",
-"choices": {
-"A": "Sulfonylureas",
-"B": "Thiazolidinediones",
-"C": "SGLT2 inhibitors",
-"D": "Nondihydropyridine CCBs"
-},
-"correctAnswer": "C",
-"correctAnswerText": "SGLT2 inhibitors",
-"rationale": "The four pillars are ARNI/ACEI/ARB, evidence-based beta blocker, MRA and SGLT2 inhibitor (dapagliflozin or empagliflozin), all of which reduce death and hospitalization.",
-"choiceRationales": {
-"A": "Sulfonylureas do not help HFrEF.",
-"B": "Thiazolidinediones worsen heart failure.",
-"C": "Correct. **<u>SGLT2 inhibitors</u>** are a pillar.",
-"D": "Verapamil and diltiazem worsen HFrEF."
 },
 "questionBankCategory": "GENERATED",
 "origin": "GENERATED",
@@ -22325,35 +19047,6 @@
 "bookTitle": "Katzung's Basic & Clinical Pharmacology",
 "bookEdition": "16e",
 "bookChapter": "Ch. 14 Agents Used in Cardiac Arrhythmias"
-},
-{
-"id": "GEN-PHARMA-ARR-D002",
-"subject": "PHARMA",
-"topic": "Anti-Arrythmic Drugs",
-"lectureLabel": "Anti-Arrythmic Drugs",
-"questionType": "MCQ",
-"stem": "Long-term amiodarone requires monitoring of:",
-"choices": {
-"A": "Platelet count only",
-"B": "Thyroid, liver and lung function",
-"C": "Serum uric acid",
-"D": "Hearing and vision only"
-},
-"correctAnswer": "B",
-"correctAnswerText": "Thyroid, liver and lung function",
-"rationale": "Amiodarone contains iodine and accumulates in tissue, causing thyroid dysfunction, pulmonary fibrosis, hepatotoxicity, corneal deposits and skin discoloration.",
-"choiceRationales": {
-"A": "Platelets are not the main concern.",
-"B": "Correct. Monitor **<u>thyroid, liver and lungs</u>**.",
-"C": "Uric acid is not affected.",
-"D": "Hearing is not the main concern."
-},
-"questionBankCategory": "GENERATED",
-"origin": "GENERATED",
-"generationSource": "Written by Claude, patterned on this concept's samplex questions",
-"bookTitle": "Katzung's Basic & Clinical Pharmacology",
-"bookEdition": "16e",
-"bookChapter": "Ch. 14 Agents Used in Cardiac Arrhythmias"
 }
 ],
 "Torsades de pointes, QT prolongation and proarrhythmia": [
@@ -22378,35 +19071,6 @@
 "B": "Correct. Magnesium is first-line.",
 "C": "Procainamide prolongs QT.",
 "D": "Sotalol prolongs QT."
-},
-"questionBankCategory": "GENERATED",
-"origin": "GENERATED",
-"generationSource": "Written by Claude, patterned on this concept's samplex questions",
-"bookTitle": "Katzung's Basic & Clinical Pharmacology",
-"bookEdition": "16e",
-"bookChapter": "Ch. 14 Agents Used in Cardiac Arrhythmias"
-},
-{
-"id": "GEN-PHARMA-ARR-D004",
-"subject": "PHARMA",
-"topic": "Anti-Arrythmic Drugs",
-"lectureLabel": "Anti-Arrythmic Drugs",
-"questionType": "MCQ",
-"stem": "Torsades de pointes is treated first with:",
-"choices": {
-"A": "IV amiodarone",
-"B": "Oral sotalol",
-"C": "IV magnesium sulfate",
-"D": "IV procainamide"
-},
-"correctAnswer": "C",
-"correctAnswerText": "IV magnesium sulfate",
-"rationale": "Magnesium suppresses early afterdepolarizations; QT-prolonging drugs such as amiodarone, sotalol and procainamide would worsen torsades.",
-"choiceRationales": {
-"A": "Amiodarone prolongs QT.",
-"B": "Sotalol prolongs QT.",
-"C": "Correct. IV **<u>magnesium</u>** is first-line.",
-"D": "Procainamide prolongs QT."
 },
 "questionBankCategory": "GENERATED",
 "origin": "GENERATED",
@@ -22467,35 +19131,6 @@
 "B": "Carbamazepine increases heart block risk.",
 "C": "Correct. Theophylline blocks adenosine receptors.",
 "D": "Verapamil does not block adenosine."
-},
-"questionBankCategory": "GENERATED",
-"origin": "GENERATED",
-"generationSource": "Written by Claude, patterned on this concept's samplex questions",
-"bookTitle": "Katzung's Basic & Clinical Pharmacology",
-"bookEdition": "16e",
-"bookChapter": "Ch. 14 Agents Used in Cardiac Arrhythmias"
-},
-{
-"id": "GEN-PHARMA-ARR-D003",
-"subject": "PHARMA",
-"topic": "Anti-Arrythmic Drugs",
-"lectureLabel": "Anti-Arrythmic Drugs",
-"questionType": "MCQ",
-"stem": "Adenosine terminates paroxysmal SVT because it:",
-"choices": {
-"A": "Briefly blocks AV nodal conduction",
-"B": "Stimulates beta-1 receptors",
-"C": "Blocks sodium channels",
-"D": "Prolongs ventricular repolarization"
-},
-"correctAnswer": "A",
-"correctAnswerText": "Briefly blocks AV nodal conduction",
-"rationale": "Adenosine activates A1 receptors, opening potassium channels and blocking AV nodal conduction for seconds; its half-life is under 10 seconds.",
-"choiceRationales": {
-"A": "Correct. It **<u>blocks AV nodal conduction</u>**.",
-"B": "It does not stimulate beta-1.",
-"C": "Class I drugs block sodium channels.",
-"D": "Class III drugs prolong repolarization."
 },
 "questionBankCategory": "GENERATED",
 "origin": "GENERATED",
@@ -22589,35 +19224,6 @@
 "B": "Correct. Blocking the AV node pushes impulses down the accessory pathway and can cause ventricular fibrillation.",
 "C": "Electrical cardioversion is the treatment of choice if the patient is unstable.",
 "D": "Procainamide slows the accessory pathway and is a recommended drug for pre-excited AF."
-},
-"questionBankCategory": "GENERATED",
-"origin": "GENERATED",
-"generationSource": "Written by Claude, patterned on this concept's samplex questions",
-"bookTitle": "Katzung's Basic & Clinical Pharmacology",
-"bookEdition": "16e",
-"bookChapter": "Ch. 14 Agents Used in Cardiac Arrhythmias"
-},
-{
-"id": "GEN-PHARMA-ARR-D005",
-"subject": "PHARMA",
-"topic": "Anti-Arrythmic Drugs",
-"lectureLabel": "Anti-Arrythmic Drugs",
-"questionType": "MCQ",
-"stem": "In atrial fibrillation with Wolff-Parkinson-White syndrome, which drug is dangerous?",
-"choices": {
-"A": "Electrical cardioversion",
-"B": "Procainamide",
-"C": "Ibutilide",
-"D": "Verapamil"
-},
-"correctAnswer": "D",
-"correctAnswerText": "Verapamil",
-"rationale": "AV nodal blockers (verapamil, diltiazem, digoxin, adenosine) can speed conduction down the accessory pathway, causing ventricular fibrillation.",
-"choiceRationales": {
-"A": "Cardioversion is safe if unstable.",
-"B": "Procainamide is a preferred drug.",
-"C": "Ibutilide can be used.",
-"D": "Correct. **<u>AV nodal blockers</u>** like verapamil are dangerous."
 },
 "questionBankCategory": "GENERATED",
 "origin": "GENERATED",
@@ -26722,35 +23328,6 @@
 "bookTitle": "Katzung's Basic & Clinical Pharmacology",
 "bookEdition": "16e",
 "bookChapter": "Ch. 52 Antiprotozoal Drugs"
-},
-{
-"id": "GEN-PHARMA-PAR-D006",
-"subject": "PHARMA",
-"topic": "Antimalarials, Antiprotozoals, Antihelmintics",
-"lectureLabel": "Antimalarials, Antiprotozoals, Antihelmintics",
-"questionType": "MCQ",
-"stem": "Which drug is a luminal amebicide?",
-"choices": {
-"A": "Paromomycin",
-"B": "Metronidazole",
-"C": "Tinidazole",
-"D": "Chloroquine"
-},
-"correctAnswer": "A",
-"correctAnswerText": "Paromomycin",
-"rationale": "Paromomycin, diloxanide furoate and iodoquinol act in the gut lumen to clear cysts; metronidazole and tinidazole treat tissue invasion.",
-"choiceRationales": {
-"A": "Correct. **<u>Paromomycin</u>** is a luminal agent.",
-"B": "Metronidazole is a tissue amebicide.",
-"C": "Tinidazole is a tissue amebicide.",
-"D": "Chloroquine was used for liver abscess."
-},
-"questionBankCategory": "GENERATED",
-"origin": "GENERATED",
-"generationSource": "Written by Claude, patterned on this concept's samplex questions",
-"bookTitle": "Katzung's Basic & Clinical Pharmacology",
-"bookEdition": "16e",
-"bookChapter": "Ch. 52 Antiprotozoal Drugs"
 }
 ],
 "Metronidazole: mechanism, disulfiram reaction, trichomoniasis": [
@@ -29208,35 +25785,6 @@
 "bookTitle": "Katzung's Basic & Clinical Pharmacology",
 "bookEdition": "16e",
 "bookChapter": "Ch. 41 Pancreatic Hormones & Antidiabetic Drugs"
-},
-{
-"id": "GEN-PHARMA-DM-D004",
-"subject": "PHARMA",
-"topic": "Pancreatic Hormones and Anti-Diabetic Drugs",
-"lectureLabel": "Pancreatic Hormones and Anti-Diabetic Drugs",
-"questionType": "MCQ",
-"stem": "Insulin glargine provides a peakless basal level because it:",
-"choices": {
-"A": "Precipitating under the skin",
-"B": "Is a rapid-acting analog",
-"C": "Binds albumin tightly",
-"D": "Is given IV"
-},
-"correctAnswer": "A",
-"correctAnswerText": "Precipitating under the skin",
-"rationale": "Glargine is soluble at acidic pH but precipitates at body pH under the skin, releasing insulin slowly over about 24 hours.",
-"choiceRationales": {
-"A": "Correct. It forms a **<u>slowly dissolving precipitate</u>**.",
-"B": "It is long-acting.",
-"C": "Detemir binds albumin.",
-"D": "It is given subcutaneously."
-},
-"questionBankCategory": "GENERATED",
-"origin": "GENERATED",
-"generationSource": "Written by Claude, patterned on this concept's samplex questions",
-"bookTitle": "Katzung's Basic & Clinical Pharmacology",
-"bookEdition": "16e",
-"bookChapter": "Ch. 41 Pancreatic Hormones & Antidiabetic Drugs"
 }
 ],
 "Insulin regimens: when to start, adding mealtime doses, premixes, fixing fasting or night lows": [
@@ -30275,35 +26823,6 @@
 "bookTitle": "Katzung's Basic & Clinical Pharmacology",
 "bookEdition": "16e",
 "bookChapter": "Ch. 40 The Gonadal Hormones & Inhibitors"
-},
-{
-"id": "GEN-PHARMA-GON-D001",
-"subject": "PHARMA",
-"topic": "Gonadal Pharmacology",
-"lectureLabel": "Gonadal Pharmacology",
-"questionType": "MCQ",
-"stem": "Combined oral contraceptives are contraindicated in a woman who:",
-"choices": {
-"A": "Smokes and is over 35",
-"B": "Has acne",
-"C": "Is 20 and healthy",
-"D": "Has dysmenorrhea"
-},
-"correctAnswer": "A",
-"correctAnswerText": "Smokes and is over 35",
-"rationale": "Estrogen raises venous thrombosis and stroke risk, which is greatly increased by smoking after age 35, migraine with aura and prior thrombosis.",
-"choiceRationales": {
-"A": "Correct. **<u>Smoking over age 35</u>** is a contraindication.",
-"B": "COCs treat acne.",
-"C": "Healthy young women can use them.",
-"D": "COCs treat dysmenorrhea."
-},
-"questionBankCategory": "GENERATED",
-"origin": "GENERATED",
-"generationSource": "Written by Claude, patterned on this concept's samplex questions",
-"bookTitle": "Katzung's Basic & Clinical Pharmacology",
-"bookEdition": "16e",
-"bookChapter": "Ch. 40 The Gonadal Hormones & Inhibitors"
 }
 ],
 "Progestins and depot medroxyprogesterone: uses and adverse effects": [
@@ -30508,35 +27027,6 @@
 "B": "Both raise clot risk.",
 "C": "Correct.",
 "D": "It can worsen hot flushes."
-},
-"questionBankCategory": "GENERATED",
-"origin": "GENERATED",
-"generationSource": "Written by Claude, patterned on this concept's samplex questions",
-"bookTitle": "Katzung's Basic & Clinical Pharmacology",
-"bookEdition": "16e",
-"bookChapter": "Ch. 40 The Gonadal Hormones & Inhibitors"
-},
-{
-"id": "GEN-PHARMA-GON-D002",
-"subject": "PHARMA",
-"topic": "Gonadal Pharmacology",
-"lectureLabel": "Gonadal Pharmacology",
-"questionType": "MCQ",
-"stem": "Unlike tamoxifen, raloxifene does NOT:",
-"choices": {
-"A": "Increase clot risk",
-"B": "Stimulate the endometrium",
-"C": "Protect bone",
-"D": "Block breast estrogen receptors"
-},
-"correctAnswer": "B",
-"correctAnswerText": "Stimulate the endometrium",
-"rationale": "Raloxifene is an antagonist in breast and uterus and an agonist in bone; tamoxifen stimulates the endometrium and raises endometrial cancer risk. Both increase thrombosis.",
-"choiceRationales": {
-"A": "Both raise clot risk.",
-"B": "Correct. Raloxifene does not **<u>stimulate the endometrium</u>**.",
-"C": "Raloxifene protects bone.",
-"D": "Raloxifene blocks breast receptors."
 },
 "questionBankCategory": "GENERATED",
 "origin": "GENERATED",
@@ -30895,35 +27385,6 @@
 "B": "Raising SHBG is an effect of combined oral contraceptives, not spironolactone.",
 "C": "Spironolactone is an aldosterone and androgen antagonist, not a progestin.",
 "D": "Aromatase inhibitors lower estrogen and do not treat hirsutism."
-},
-"questionBankCategory": "GENERATED",
-"origin": "GENERATED",
-"generationSource": "Written by Claude, patterned on this concept's samplex questions",
-"bookTitle": "Katzung's Basic & Clinical Pharmacology",
-"bookEdition": "16e",
-"bookChapter": "Ch. 40 The Gonadal Hormones & Inhibitors"
-},
-{
-"id": "GEN-PHARMA-GON-D003",
-"subject": "PHARMA",
-"topic": "Gonadal Pharmacology",
-"lectureLabel": "Gonadal Pharmacology",
-"questionType": "MCQ",
-"stem": "Finasteride treats BPH by:",
-"choices": {
-"A": "Blocking alpha-1 receptors",
-"B": "Suppressing LH",
-"C": "Inhibiting 5-alpha reductase type 2",
-"D": "Blocking androgen receptors"
-},
-"correctAnswer": "C",
-"correctAnswerText": "Inhibiting 5-alpha reductase type 2",
-"rationale": "Finasteride blocks conversion of testosterone to DHT, shrinking the prostate over months; it lowers PSA by about half.",
-"choiceRationales": {
-"A": "Tamsulosin blocks alpha-1.",
-"B": "GnRH analogs suppress LH.",
-"C": "Correct. It inhibits **<u>5-alpha reductase</u>**.",
-"D": "Flutamide blocks androgen receptors."
 },
 "questionBankCategory": "GENERATED",
 "origin": "GENERATED",
@@ -31644,35 +28105,6 @@
 "B": "Spina bifida is linked to valproate.",
 "C": "Ebstein anomaly is linked to lithium.",
 "D": "Correct. Thalidomide during organogenesis classically causes phocomelia and other limb defects."
-},
-"questionBankCategory": "GENERATED",
-"origin": "GENERATED",
-"generationSource": "Written by Claude, patterned on this concept's samplex questions",
-"bookTitle": "Katzung's Basic & Clinical Pharmacology",
-"bookEdition": "16e",
-"bookChapter": "Ch. 59 Perinatal & Pediatric Pharmacology"
-},
-{
-"id": "GEN-PHARMA-DEV-D002",
-"subject": "PHARMA",
-"topic": "Developmental Pharmacology",
-"lectureLabel": "Developmental Pharmacology",
-"questionType": "MCQ",
-"stem": "Thalidomide taken in early pregnancy classically causes:",
-"choices": {
-"A": "Tooth staining",
-"B": "Phocomelia (limb defects)",
-"C": "Vaginal cancer later",
-"D": "Gray baby syndrome"
-},
-"correctAnswer": "B",
-"correctAnswerText": "Phocomelia (limb defects)",
-"rationale": "Thalidomide caused phocomelia and other limb defects when taken during weeks 3 to 8; it is now used for leprosy reactions and myeloma with strict controls.",
-"choiceRationales": {
-"A": "Tooth staining is tetracycline.",
-"B": "Correct. It causes **<u>phocomelia</u>**.",
-"C": "Vaginal cancer follows DES.",
-"D": "Gray baby syndrome is chloramphenicol."
 },
 "questionBankCategory": "GENERATED",
 "origin": "GENERATED",
@@ -32638,35 +29070,6 @@
 "bookTitle": "Katzung's Basic & Clinical Pharmacology",
 "bookEdition": "16e",
 "bookChapter": "Ch. 58 Management of the Poisoned Patient"
-},
-{
-"id": "GEN-PHARMA-TOX-D001",
-"subject": "PHARMA",
-"topic": "Toxicology",
-"lectureLabel": "Toxicology",
-"questionType": "MCQ",
-"stem": "Activated charcoal does NOT bind well to:",
-"choices": {
-"A": "Iron and lithium",
-"B": "Aspirin",
-"C": "Paracetamol",
-"D": "Phenobarbital"
-},
-"correctAnswer": "A",
-"correctAnswerText": "Iron and lithium",
-"rationale": "Charcoal poorly adsorbs metals (iron, lithium), alcohols, acids, alkalis and hydrocarbons.",
-"choiceRationales": {
-"A": "Correct. It binds **<u>iron and lithium</u>** poorly.",
-"B": "Charcoal binds aspirin.",
-"C": "Charcoal binds paracetamol.",
-"D": "Charcoal binds phenobarbital."
-},
-"questionBankCategory": "GENERATED",
-"origin": "GENERATED",
-"generationSource": "Written by Claude, patterned on this concept's samplex questions",
-"bookTitle": "Katzung's Basic & Clinical Pharmacology",
-"bookEdition": "16e",
-"bookChapter": "Ch. 58 Management of the Poisoned Patient"
 }
 ],
 "Enhanced elimination: urine pH, hemodialysis and forced diuresis": [
@@ -32720,35 +29123,6 @@
 "B": "Correct.",
 "C": "Large Vd.",
 "D": "Large Vd and supportive care works."
-},
-"questionBankCategory": "GENERATED",
-"origin": "GENERATED",
-"generationSource": "Written by Claude, patterned on this concept's samplex questions",
-"bookTitle": "Katzung's Basic & Clinical Pharmacology",
-"bookEdition": "16e",
-"bookChapter": "Ch. 58 Management of the Poisoned Patient"
-},
-{
-"id": "GEN-PHARMA-TOX-D002",
-"subject": "PHARMA",
-"topic": "Toxicology",
-"lectureLabel": "Toxicology",
-"questionType": "MCQ",
-"stem": "Which poisoning is effectively removed by hemodialysis?",
-"choices": {
-"A": "Digoxin",
-"B": "Lithium",
-"C": "Organophosphates",
-"D": "Tricyclic antidepressants"
-},
-"correctAnswer": "B",
-"correctAnswerText": "Lithium",
-"rationale": "Dialysis works for small, water-soluble, poorly protein-bound drugs with small Vd, such as lithium, methanol, ethylene glycol and salicylate.",
-"choiceRationales": {
-"A": "Digoxin has a large Vd.",
-"B": "Correct. **<u>Lithium</u>** is dialyzable.",
-"C": "Organophosphates are lipid-soluble.",
-"D": "TCAs have a large Vd and high binding."
 },
 "questionBankCategory": "GENERATED",
 "origin": "GENERATED",
@@ -33261,35 +29635,6 @@
 "bookTitle": "Katzung's Basic & Clinical Pharmacology",
 "bookEdition": "16e",
 "bookChapter": "Ch. 58 Management of the Poisoned Patient"
-},
-{
-"id": "GEN-PHARMA-TOX-D005",
-"subject": "PHARMA",
-"topic": "Toxicology",
-"lectureLabel": "Toxicology",
-"questionType": "MCQ",
-"stem": "Fomepizole treats methanol poisoning by inhibiting:",
-"choices": {
-"A": "Aldehyde dehydrogenase",
-"B": "CYP2E1",
-"C": "Acetylcholinesterase",
-"D": "Alcohol dehydrogenase"
-},
-"correctAnswer": "D",
-"correctAnswerText": "Alcohol dehydrogenase",
-"rationale": "Blocking alcohol dehydrogenase prevents conversion of methanol to formaldehyde and formic acid, which cause blindness and acidosis.",
-"choiceRationales": {
-"A": "Disulfiram inhibits aldehyde dehydrogenase.",
-"B": "CYP2E1 is not the target.",
-"C": "Organophosphates inhibit cholinesterase.",
-"D": "Correct. It inhibits **<u>alcohol dehydrogenase</u>**."
-},
-"questionBankCategory": "GENERATED",
-"origin": "GENERATED",
-"generationSource": "Written by Claude, patterned on this concept's samplex questions",
-"bookTitle": "Katzung's Basic & Clinical Pharmacology",
-"bookEdition": "16e",
-"bookChapter": "Ch. 58 Management of the Poisoned Patient"
 }
 ],
 "Cyanide and carbon monoxide: hypoxia, hydroxocobalamin, thiosulfate, oxygen": [
@@ -33432,35 +29777,6 @@
 "B": "Not the choice.",
 "C": "Correct.",
 "D": "Dimercaprol is given IM."
-},
-"questionBankCategory": "GENERATED",
-"origin": "GENERATED",
-"generationSource": "Written by Claude, patterned on this concept's samplex questions",
-"bookTitle": "Katzung's Basic & Clinical Pharmacology",
-"bookEdition": "16e",
-"bookChapter": "Ch. 57 Heavy Metal Intoxication & Chelators"
-},
-{
-"id": "GEN-PHARMA-TOX-D003",
-"subject": "PHARMA",
-"topic": "Toxicology",
-"lectureLabel": "Toxicology",
-"questionType": "MCQ",
-"stem": "Lead inhibits which heme synthesis enzymes?",
-"choices": {
-"A": "ALA dehydratase",
-"B": "Thymidylate synthase",
-"C": "Acetylcholinesterase",
-"D": "Cytochrome oxidase"
-},
-"correctAnswer": "A",
-"correctAnswerText": "ALA dehydratase",
-"rationale": "Lead blocks ALA dehydratase and ferrochelatase, causing microcytic anemia with basophilic stippling.",
-"choiceRationales": {
-"A": "Correct. Lead inhibits **<u>ALA dehydratase</u>** (and ferrochelatase).",
-"B": "5-FU inhibits thymidylate synthase.",
-"C": "Organophosphates inhibit acetylcholinesterase.",
-"D": "Cyanide inhibits cytochrome oxidase."
 },
 "questionBankCategory": "GENERATED",
 "origin": "GENERATED",
@@ -34218,5 +30534,134 @@
 }
 ]
 }
-}
+},
+"retiredIds": [
+"GEN-PHARMA-ACV-D001",
+"GEN-PHARMA-ACV-D002",
+"GEN-PHARMA-ACV-D004",
+"GEN-PHARMA-ACV-D007",
+"GEN-PHARMA-ACV-D012",
+"GEN-PHARMA-ACV-D013",
+"GEN-PHARMA-ACV-D017",
+"GEN-PHARMA-ACV-D018",
+"GEN-PHARMA-AHT-D004",
+"GEN-PHARMA-AHT-D006",
+"GEN-PHARMA-AHT-D007",
+"GEN-PHARMA-AHT-D009",
+"GEN-PHARMA-AHT-D010",
+"GEN-PHARMA-ANG-D003",
+"GEN-PHARMA-ANG-D004",
+"GEN-PHARMA-ANG-D006",
+"GEN-PHARMA-ANG-D008",
+"GEN-PHARMA-ANG-D009",
+"GEN-PHARMA-ANS-D001",
+"GEN-PHARMA-ANS-D003",
+"GEN-PHARMA-ANS-D007",
+"GEN-PHARMA-ANS-D008",
+"GEN-PHARMA-ANS-D010",
+"GEN-PHARMA-ANS-D011",
+"GEN-PHARMA-ANS-D012",
+"GEN-PHARMA-ANS-D015",
+"GEN-PHARMA-ANS-D016",
+"GEN-PHARMA-ANS-D018",
+"GEN-PHARMA-ANS-D023",
+"GEN-PHARMA-ANS-D024",
+"GEN-PHARMA-ARR-D002",
+"GEN-PHARMA-ARR-D003",
+"GEN-PHARMA-ARR-D004",
+"GEN-PHARMA-ARR-D005",
+"GEN-PHARMA-AUT-D003",
+"GEN-PHARMA-AUT-D004",
+"GEN-PHARMA-AUT-D005",
+"GEN-PHARMA-AUT-D006",
+"GEN-PHARMA-AUT-D008",
+"GEN-PHARMA-AUT-D011",
+"GEN-PHARMA-AUT-D012",
+"GEN-PHARMA-AUT-D013",
+"GEN-PHARMA-AUT-D017",
+"GEN-PHARMA-AUT-D018",
+"GEN-PHARMA-AUT-D019",
+"GEN-PHARMA-AUT-D020",
+"GEN-PHARMA-AUT-D022",
+"GEN-PHARMA-AUT-D023",
+"GEN-PHARMA-DEV-D002",
+"GEN-PHARMA-DIU-D001",
+"GEN-PHARMA-DIU-D002",
+"GEN-PHARMA-DIU-D004",
+"GEN-PHARMA-DIU-D005",
+"GEN-PHARMA-DIU-D006",
+"GEN-PHARMA-DIU-D008",
+"GEN-PHARMA-DIU-D009",
+"GEN-PHARMA-DIU-D010",
+"GEN-PHARMA-DIU-D013",
+"GEN-PHARMA-DIU-D014",
+"GEN-PHARMA-DIU-D015",
+"GEN-PHARMA-DM-D004",
+"GEN-PHARMA-GON-D001",
+"GEN-PHARMA-GON-D002",
+"GEN-PHARMA-GON-D003",
+"GEN-PHARMA-GOU-D002",
+"GEN-PHARMA-GOU-D003",
+"GEN-PHARMA-GOU-D004",
+"GEN-PHARMA-GOU-D006",
+"GEN-PHARMA-GOU-D007",
+"GEN-PHARMA-HF-D001",
+"GEN-PHARMA-HF-D002",
+"GEN-PHARMA-HF-D003",
+"GEN-PHARMA-HF-D004",
+"GEN-PHARMA-NSA-D003",
+"GEN-PHARMA-NSA-D005",
+"GEN-PHARMA-NSA-D008",
+"GEN-PHARMA-NSA-D011",
+"GEN-PHARMA-NSA-D013",
+"GEN-PHARMA-NSA-D014",
+"GEN-PHARMA-NSA-D015",
+"GEN-PHARMA-NSA-D016",
+"GEN-PHARMA-NSA-D019",
+"GEN-PHARMA-NSA-D020",
+"GEN-PHARMA-NSA-D021",
+"GEN-PHARMA-NSA-D022",
+"GEN-PHARMA-PAR-D006",
+"GEN-PHARMA-PD-D006",
+"GEN-PHARMA-PD-D008",
+"GEN-PHARMA-PD-D009",
+"GEN-PHARMA-PD-D011",
+"GEN-PHARMA-PD-D013",
+"GEN-PHARMA-PD-D015",
+"GEN-PHARMA-PD-D016",
+"GEN-PHARMA-PD-D020",
+"GEN-PHARMA-PK-D001",
+"GEN-PHARMA-PSY-D001",
+"GEN-PHARMA-PSY-D003",
+"GEN-PHARMA-PSY-D005",
+"GEN-PHARMA-PSY-D006",
+"GEN-PHARMA-PSY-D007",
+"GEN-PHARMA-PSY-D008",
+"GEN-PHARMA-PSY-D011",
+"GEN-PHARMA-PSY-D012",
+"GEN-PHARMA-PSY-D014",
+"GEN-PHARMA-PSY-D015",
+"GEN-PHARMA-RES-D001",
+"GEN-PHARMA-RES-D002",
+"GEN-PHARMA-RES-D006",
+"GEN-PHARMA-RES-D008",
+"GEN-PHARMA-RES-D009",
+"GEN-PHARMA-RES-D010",
+"GEN-PHARMA-RES-D013",
+"GEN-PHARMA-RES-D016",
+"GEN-PHARMA-RES-D017",
+"GEN-PHARMA-RES-D019",
+"GEN-PHARMA-STE-D002",
+"GEN-PHARMA-STE-D003",
+"GEN-PHARMA-STE-D004",
+"GEN-PHARMA-STE-D005",
+"GEN-PHARMA-STE-D006",
+"GEN-PHARMA-STE-D007",
+"GEN-PHARMA-STE-D008",
+"GEN-PHARMA-STE-D011",
+"GEN-PHARMA-TOX-D001",
+"GEN-PHARMA-TOX-D002",
+"GEN-PHARMA-TOX-D003",
+"GEN-PHARMA-TOX-D005"
+]
 }
