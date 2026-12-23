@@ -2629,7 +2629,11 @@
     if (typeof sxgCluster === 'function') view = sxgCluster(view);
     var p = S.pos[key], at = -1, next = -1;
     for (var i = 0; i < view.length; i++) if (view[i].id === p) { at = i; break; }
-    if (freshView && !reviewing()) {
+    if (freshView && !reviewing() && S.tab === 'sbr' && at >= 0 && view[at].cl) {
+      /* SBR: back in a concept, land on its next unanswered question, or on
+         its finished screen when every question there has an answer. */
+      at = sbNextIn(at);
+    } else if (freshView && !reviewing()) {
       if (here && !visibleRecorded(here) && view.indexOf(here) >= 0) at = view.indexOf(here);
       else if (at < 0 || visibleRecorded(view[at])) {
         for (var j = 0; j < view.length; j++) if (!visibleRecorded(view[j])) { next = j; break; }
@@ -2637,6 +2641,14 @@
       }
     }
     idx = Math.min(Math.max(0, at), Math.max(0, view.length - 1));
+  }
+  function sbNextIn(i) {
+    var cl = view[i] && view[i].cl; if (!cl) return i;
+    var a = i, b = i;
+    while (a > 0 && view[a - 1].cl === cl) a--;
+    while (b < view.length - 1 && view[b + 1].cl === cl) b++;
+    for (var k = a; k <= b; k++) if (!visibleRecorded(view[k])) return k;
+    return b;
   }
   function posKey() { return S.tab + JSON.stringify(S.f) + '|' + S.qx + '|' + S.shuffle + '|' + (S.mode || ''); }
 
@@ -4461,7 +4473,7 @@ function comparisonBoxes(parts, neutralFace) {
     if (t.dataset.sbol) { sbOutline = !sbOutline; try { localStorage.setItem('sxSbOutlineM', sbOutline ? '1' : '0'); } catch (e2) {} soft(); var tg = $('.sxOlTog'); if (tg) tg.focus({ preventScroll: true }); return; }
     if (t.dataset.sbles != null) { var lk = +t.dataset.sbles, isOpen = $('[data-sbles="' + lk + '"]').getAttribute('aria-expanded') === 'true'; sbOpen[lk] = !isOpen; soft(); var lb = $('[data-sbles="' + lk + '"]'); if (lb) lb.focus({ preventScroll: true }); return; }
     if (t.dataset.crnew || t.dataset.crmis) { crStart(t.dataset.crnew || t.dataset.crmis, !!t.dataset.crmis); return; }
-    if (t.dataset.clgo) { idx = +t.dataset.clgo; asking = false; shownAt = Date.now(); soft(); touch(); $('#sxCard').scrollIntoView({ block: 'nearest' }); return; }
+    if (t.dataset.clgo) { idx = S.tab === 'sbr' ? sbNextIn(+t.dataset.clgo) : +t.dataset.clgo; asking = false; shownAt = Date.now(); soft(); touch(); $('#sxCard').scrollIntoView({ block: 'nearest' }); return; }
     if (t.classList.contains('sxTab')) { sbrOpen = false; S.tab = t.dataset.tab; touch(); all(); return; }
     if (t.dataset.more) { chipOpen[t.dataset.more] = !chipOpen[t.dataset.more]; renderFilters(); return; }
     if (t.dataset.gp) { gridPage = Math.max(0, (gridPage < 0 ? Math.floor(idx / GRID_PAGE) : gridPage) + (+t.dataset.gp)); renderGrid(); return; }
