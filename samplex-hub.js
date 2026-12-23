@@ -4104,8 +4104,10 @@ function comparisonBoxes(parts, neutralFace) {
            and the explanation, the second left out when it says the same) */
         var vw = plain(vrPend.why), vm = plain(ratioDisplay);
         html += '<section class="sxXp sxVrA rBlocks ' + (x.ok ? 's-ok' : 's-bad') + '" aria-label="Answer and rationale"><p class="sxVrAns">Answer: ' + vrPend.ans + '</p>' +
-          (vw ? '<div class="sxVrT">' + rationaleRich(vrPend.why) + '</div>' : '') +
-          (vm && vm !== vw ? '<div class="sxVrT">' + sxOptInEquationLines(ratioDisplay, q, x, function (value) { return sxWorkedRationale(value, worked); }) + '</div>' : '') +
+          /* one rationale only: the full explanation when there is one,
+             otherwise the answer's own note */
+          (vm ? '<div class="sxVrT">' + sxOptInEquationLines(ratioDisplay, q, x, function (value) { return sxWorkedRationale(value, worked); }) + '</div>'
+            : vw ? '<div class="sxVrT">' + rationaleRich(vrPend.why) + '</div>' : '') +
           (showRImgs ? '<div class="sxFig">' + rImgs.map(function (f) { return img(f, 'Rationale figure'); }).join('') + '</div>' : '') + diag + '</section>';
         vrPend = null;
       } else if (!q.open && (worked || plain(ratioDisplay) || showRImgs || diag || tfFig)) {
