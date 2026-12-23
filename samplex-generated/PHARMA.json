@@ -29210,6 +29210,35 @@
 "bookTitle": "Katzung's Basic & Clinical Pharmacology",
 "bookEdition": "16e",
 "bookChapter": "Ch. 41 Pancreatic Hormones & Antidiabetic Drugs"
+},
+{
+"id": "GEN-PHARMA-DM-D004",
+"subject": "PHARMA",
+"topic": "Pancreatic Hormones and Anti-Diabetic Drugs",
+"lectureLabel": "Pancreatic Hormones and Anti-Diabetic Drugs",
+"questionType": "MCQ",
+"stem": "Insulin glargine provides a peakless basal level because it:",
+"choices": {
+"A": "Forms a slowly dissolving precipitate",
+"B": "Is a rapid-acting analog",
+"C": "Binds albumin tightly",
+"D": "Is given IV"
+},
+"correctAnswer": "A",
+"correctAnswerText": "Forms a slowly dissolving precipitate",
+"rationale": "Glargine is soluble at acidic pH but precipitates at body pH under the skin, releasing insulin slowly over about 24 hours.",
+"choiceRationales": {
+"A": "Correct. It forms a **<u>slowly dissolving precipitate</u>**.",
+"B": "It is long-acting.",
+"C": "Detemir binds albumin.",
+"D": "It is given subcutaneously."
+},
+"questionBankCategory": "GENERATED",
+"origin": "GENERATED",
+"generationSource": "Written by Claude, patterned on this concept's samplex questions",
+"bookTitle": "Katzung's Basic & Clinical Pharmacology",
+"bookEdition": "16e",
+"bookChapter": "Ch. 41 Pancreatic Hormones & Antidiabetic Drugs"
 }
 ],
 "Insulin regimens: when to start, adding mealtime doses, premixes, fixing fasting or night lows": [
@@ -29489,6 +29518,35 @@
 "bookTitle": "Katzung's Basic & Clinical Pharmacology",
 "bookEdition": "16e",
 "bookChapter": "Ch. 41 Pancreatic Hormones & Antidiabetic Drugs"
+},
+{
+"id": "GEN-PHARMA-DM-D001",
+"subject": "PHARMA",
+"topic": "Pancreatic Hormones and Anti-Diabetic Drugs",
+"lectureLabel": "Pancreatic Hormones and Anti-Diabetic Drugs",
+"questionType": "MCQ",
+"stem": "Metformin is stopped before iodinated contrast in renal impairment because of:",
+"choices": {
+"A": "Hyperkalemia",
+"B": "Weight gain",
+"C": "Lactic acidosis risk",
+"D": "Hypoglycemia"
+},
+"correctAnswer": "C",
+"correctAnswerText": "Lactic acidosis risk",
+"rationale": "Contrast can cause acute kidney injury, and metformin accumulation can then cause lactic acidosis; it is held around the procedure when eGFR is reduced.",
+"choiceRationales": {
+"A": "Hyperkalemia is not the concern.",
+"B": "Metformin is weight-neutral or lowers weight.",
+"C": "Correct. The concern is **<u>lactic acidosis</u>**.",
+"D": "Metformin rarely causes hypoglycemia alone."
+},
+"questionBankCategory": "GENERATED",
+"origin": "GENERATED",
+"generationSource": "Written by Claude, patterned on this concept's samplex questions",
+"bookTitle": "Katzung's Basic & Clinical Pharmacology",
+"bookEdition": "16e",
+"bookChapter": "Ch. 41 Pancreatic Hormones & Antidiabetic Drugs"
 }
 ],
 "Thiazolidinediones: PPAR-gamma, insulin sensitizing and lipids": [
@@ -29544,6 +29602,35 @@
 "B": "Mild hypertension is not a contraindication to TZDs.",
 "C": "Correct. TZDs cause fluid retention, which can worsen advanced heart failure.",
 "D": "Asthma is not a contraindication to TZDs."
+},
+"questionBankCategory": "GENERATED",
+"origin": "GENERATED",
+"generationSource": "Written by Claude, patterned on this concept's samplex questions",
+"bookTitle": "Katzung's Basic & Clinical Pharmacology",
+"bookEdition": "16e",
+"bookChapter": "Ch. 41 Pancreatic Hormones & Antidiabetic Drugs"
+},
+{
+"id": "GEN-PHARMA-DM-D002",
+"subject": "PHARMA",
+"topic": "Pancreatic Hormones and Anti-Diabetic Drugs",
+"lectureLabel": "Pancreatic Hormones and Anti-Diabetic Drugs",
+"questionType": "MCQ",
+"stem": "Pioglitazone is avoided in patients with:",
+"choices": {
+"A": "Hypertension",
+"B": "Asthma",
+"C": "Obesity",
+"D": "Heart failure"
+},
+"correctAnswer": "D",
+"correctAnswerText": "Heart failure",
+"rationale": "Thiazolidinediones cause fluid retention and can precipitate heart failure; they also raise fracture risk.",
+"choiceRationales": {
+"A": "Hypertension is not a contraindication.",
+"B": "Asthma is not a contraindication.",
+"C": "Obesity is not a contraindication.",
+"D": "Correct. They are avoided in **<u>heart failure</u>**."
 },
 "questionBankCategory": "GENERATED",
 "origin": "GENERATED",
@@ -29728,6 +29815,35 @@
 "B": "SGLT2 inhibitors rarely cause hypoglycemia when used alone.",
 "C": "Hyperkalemia is not a typical effect of SGLT2 inhibitors.",
 "D": "SGLT2 inhibitors cause modest weight loss, not gain."
+},
+"questionBankCategory": "GENERATED",
+"origin": "GENERATED",
+"generationSource": "Written by Claude, patterned on this concept's samplex questions",
+"bookTitle": "Katzung's Basic & Clinical Pharmacology",
+"bookEdition": "16e",
+"bookChapter": "Ch. 41 Pancreatic Hormones & Antidiabetic Drugs"
+},
+{
+"id": "GEN-PHARMA-DM-D003",
+"subject": "PHARMA",
+"topic": "Pancreatic Hormones and Anti-Diabetic Drugs",
+"lectureLabel": "Pancreatic Hormones and Anti-Diabetic Drugs",
+"questionType": "MCQ",
+"stem": "A rare serious effect of SGLT2 inhibitors is:",
+"choices": {
+"A": "Lactic acidosis",
+"B": "Euglycemic diabetic ketoacidosis",
+"C": "Pancreatitis",
+"D": "Severe hypoglycemia alone"
+},
+"correctAnswer": "B",
+"correctAnswerText": "Euglycemic diabetic ketoacidosis",
+"rationale": "SGLT2 inhibitors can cause ketoacidosis with near-normal glucose, especially with fasting, surgery or insulin reduction.",
+"choiceRationales": {
+"A": "Lactic acidosis is linked to metformin.",
+"B": "Correct. They can cause **<u>euglycemic DKA</u>**.",
+"C": "Pancreatitis is linked to incretin drugs.",
+"D": "They rarely cause hypoglycemia alone."
 },
 "questionBankCategory": "GENERATED",
 "origin": "GENERATED",
@@ -30161,6 +30277,35 @@
 "bookTitle": "Katzung's Basic & Clinical Pharmacology",
 "bookEdition": "16e",
 "bookChapter": "Ch. 40 The Gonadal Hormones & Inhibitors"
+},
+{
+"id": "GEN-PHARMA-GON-D001",
+"subject": "PHARMA",
+"topic": "Gonadal Pharmacology",
+"lectureLabel": "Gonadal Pharmacology",
+"questionType": "MCQ",
+"stem": "Combined oral contraceptives are contraindicated in a woman who:",
+"choices": {
+"A": "Smokes and is over 35",
+"B": "Has acne",
+"C": "Is 20 and healthy",
+"D": "Has dysmenorrhea"
+},
+"correctAnswer": "A",
+"correctAnswerText": "Smokes and is over 35",
+"rationale": "Estrogen raises venous thrombosis and stroke risk, which is greatly increased by smoking after age 35, migraine with aura and prior thrombosis.",
+"choiceRationales": {
+"A": "Correct. **<u>Smoking over age 35</u>** is a contraindication.",
+"B": "COCs treat acne.",
+"C": "Healthy young women can use them.",
+"D": "COCs treat dysmenorrhea."
+},
+"questionBankCategory": "GENERATED",
+"origin": "GENERATED",
+"generationSource": "Written by Claude, patterned on this concept's samplex questions",
+"bookTitle": "Katzung's Basic & Clinical Pharmacology",
+"bookEdition": "16e",
+"bookChapter": "Ch. 40 The Gonadal Hormones & Inhibitors"
 }
 ],
 "Progestins and depot medroxyprogesterone: uses and adverse effects": [
@@ -30365,6 +30510,35 @@
 "B": "Both raise clot risk.",
 "C": "Correct.",
 "D": "It can worsen hot flushes."
+},
+"questionBankCategory": "GENERATED",
+"origin": "GENERATED",
+"generationSource": "Written by Claude, patterned on this concept's samplex questions",
+"bookTitle": "Katzung's Basic & Clinical Pharmacology",
+"bookEdition": "16e",
+"bookChapter": "Ch. 40 The Gonadal Hormones & Inhibitors"
+},
+{
+"id": "GEN-PHARMA-GON-D002",
+"subject": "PHARMA",
+"topic": "Gonadal Pharmacology",
+"lectureLabel": "Gonadal Pharmacology",
+"questionType": "MCQ",
+"stem": "Unlike tamoxifen, raloxifene does NOT:",
+"choices": {
+"A": "Increase clot risk",
+"B": "Stimulate the endometrium",
+"C": "Protect bone",
+"D": "Block breast estrogen receptors"
+},
+"correctAnswer": "B",
+"correctAnswerText": "Stimulate the endometrium",
+"rationale": "Raloxifene is an antagonist in breast and uterus and an agonist in bone; tamoxifen stimulates the endometrium and raises endometrial cancer risk. Both increase thrombosis.",
+"choiceRationales": {
+"A": "Both raise clot risk.",
+"B": "Correct. Raloxifene does not **<u>stimulate the endometrium</u>**.",
+"C": "Raloxifene protects bone.",
+"D": "Raloxifene blocks breast receptors."
 },
 "questionBankCategory": "GENERATED",
 "origin": "GENERATED",
@@ -30730,6 +30904,35 @@
 "bookTitle": "Katzung's Basic & Clinical Pharmacology",
 "bookEdition": "16e",
 "bookChapter": "Ch. 40 The Gonadal Hormones & Inhibitors"
+},
+{
+"id": "GEN-PHARMA-GON-D003",
+"subject": "PHARMA",
+"topic": "Gonadal Pharmacology",
+"lectureLabel": "Gonadal Pharmacology",
+"questionType": "MCQ",
+"stem": "Finasteride treats BPH by:",
+"choices": {
+"A": "Blocking alpha-1 receptors",
+"B": "Suppressing LH",
+"C": "Inhibiting 5-alpha reductase type 2",
+"D": "Blocking androgen receptors"
+},
+"correctAnswer": "C",
+"correctAnswerText": "Inhibiting 5-alpha reductase type 2",
+"rationale": "Finasteride blocks conversion of testosterone to DHT, shrinking the prostate over months; it lowers PSA by about half.",
+"choiceRationales": {
+"A": "Tamsulosin blocks alpha-1.",
+"B": "GnRH analogs suppress LH.",
+"C": "Correct. It inhibits **<u>5-alpha reductase</u>**.",
+"D": "Flutamide blocks androgen receptors."
+},
+"questionBankCategory": "GENERATED",
+"origin": "GENERATED",
+"generationSource": "Written by Claude, patterned on this concept's samplex questions",
+"bookTitle": "Katzung's Basic & Clinical Pharmacology",
+"bookEdition": "16e",
+"bookChapter": "Ch. 40 The Gonadal Hormones & Inhibitors"
 }
 ],
 "Antiprogestins: mifepristone and ulipristal": [
@@ -31054,6 +31257,35 @@
 "B": "P-glycoprotein transports drugs; it does not metabolize them.",
 "C": "Glucose crosses by GLUT1, not P-glycoprotein.",
 "D": "Correct. Placental P-glycoprotein is an efflux pump that sends some drugs back to the maternal side, protecting the fetus."
+},
+"questionBankCategory": "GENERATED",
+"origin": "GENERATED",
+"generationSource": "Written by Claude, patterned on this concept's samplex questions",
+"bookTitle": "Katzung's Basic & Clinical Pharmacology",
+"bookEdition": "16e",
+"bookChapter": "Ch. 59 Perinatal & Pediatric Pharmacology"
+},
+{
+"id": "GEN-PHARMA-DEV-D001",
+"subject": "PHARMA",
+"topic": "Developmental Pharmacology",
+"lectureLabel": "Developmental Pharmacology",
+"questionType": "MCQ",
+"stem": "Which drug property most favors placental transfer?",
+"choices": {
+"A": "High lipid solubility",
+"B": "High ionization",
+"C": "Large molecular size",
+"D": "High protein binding"
+},
+"correctAnswer": "A",
+"correctAnswerText": "High lipid solubility",
+"rationale": "Small, lipid-soluble, unionized, unbound drugs cross the placenta easily; heparin is too large and charged.",
+"choiceRationales": {
+"A": "Correct. **<u>Lipid solubility</u>** favors transfer.",
+"B": "Ionized drugs cross poorly.",
+"C": "Large molecules cross poorly.",
+"D": "Bound drug cannot cross."
 },
 "questionBankCategory": "GENERATED",
 "origin": "GENERATED",
@@ -31414,6 +31646,35 @@
 "B": "Spina bifida is linked to valproate.",
 "C": "Ebstein anomaly is linked to lithium.",
 "D": "Correct. Thalidomide during organogenesis classically causes phocomelia and other limb defects."
+},
+"questionBankCategory": "GENERATED",
+"origin": "GENERATED",
+"generationSource": "Written by Claude, patterned on this concept's samplex questions",
+"bookTitle": "Katzung's Basic & Clinical Pharmacology",
+"bookEdition": "16e",
+"bookChapter": "Ch. 59 Perinatal & Pediatric Pharmacology"
+},
+{
+"id": "GEN-PHARMA-DEV-D002",
+"subject": "PHARMA",
+"topic": "Developmental Pharmacology",
+"lectureLabel": "Developmental Pharmacology",
+"questionType": "MCQ",
+"stem": "Thalidomide taken in early pregnancy classically causes:",
+"choices": {
+"A": "Tooth staining",
+"B": "Phocomelia (limb defects)",
+"C": "Vaginal cancer later",
+"D": "Gray baby syndrome"
+},
+"correctAnswer": "B",
+"correctAnswerText": "Phocomelia (limb defects)",
+"rationale": "Thalidomide caused phocomelia and other limb defects when taken during weeks 3 to 8; it is now used for leprosy reactions and myeloma with strict controls.",
+"choiceRationales": {
+"A": "Tooth staining is tetracycline.",
+"B": "Correct. It causes **<u>phocomelia</u>**.",
+"C": "Vaginal cancer follows DES.",
+"D": "Gray baby syndrome is chloramphenicol."
 },
 "questionBankCategory": "GENERATED",
 "origin": "GENERATED",
@@ -31992,6 +32253,35 @@
 "bookTitle": "Katzung's Basic & Clinical Pharmacology",
 "bookEdition": "16e",
 "bookChapter": "Ch. 59 Perinatal & Pediatric Pharmacology"
+},
+{
+"id": "GEN-PHARMA-DEV-D003",
+"subject": "PHARMA",
+"topic": "Developmental Pharmacology",
+"lectureLabel": "Developmental Pharmacology",
+"questionType": "MCQ",
+"stem": "Hexachlorophene and boric acid are dangerous in infants because of:",
+"choices": {
+"A": "Low body water",
+"B": "Rapid renal clearance",
+"C": "High skin absorption",
+"D": "High gastric acidity"
+},
+"correctAnswer": "C",
+"correctAnswerText": "High skin absorption",
+"rationale": "Infants have thin skin and a large surface area relative to weight, so topical chemicals reach toxic blood levels.",
+"choiceRationales": {
+"A": "Neonates have high body water.",
+"B": "Renal clearance is reduced in neonates.",
+"C": "Correct. Infants have **<u>high skin absorption</u>**.",
+"D": "Neonatal gastric acidity is low."
+},
+"questionBankCategory": "GENERATED",
+"origin": "GENERATED",
+"generationSource": "Written by Claude, patterned on this concept's samplex questions",
+"bookTitle": "Katzung's Basic & Clinical Pharmacology",
+"bookEdition": "16e",
+"bookChapter": "Ch. 59 Perinatal & Pediatric Pharmacology"
 }
 ],
 "Geriatric pharmacokinetics and pharmacodynamics": [
@@ -32081,6 +32371,35 @@
 "bookTitle": "Katzung's Basic & Clinical Pharmacology",
 "bookEdition": "16e",
 "bookChapter": "Ch. 60 Special Aspects of Geriatric Pharmacology"
+},
+{
+"id": "GEN-PHARMA-DEV-D004",
+"subject": "PHARMA",
+"topic": "Developmental Pharmacology",
+"lectureLabel": "Developmental Pharmacology",
+"questionType": "MCQ",
+"stem": "Which change in older adults most often requires lower doses of renally cleared drugs?",
+"choices": {
+"A": "Higher albumin",
+"B": "Increased body water",
+"C": "Faster gastric emptying",
+"D": "Reduced GFR"
+},
+"correctAnswer": "D",
+"correctAnswerText": "Reduced GFR",
+"rationale": "GFR falls with age even when creatinine looks normal, so drugs such as digoxin, aminoglycosides and lithium need lower doses.",
+"choiceRationales": {
+"A": "Albumin tends to fall.",
+"B": "Body water falls with age.",
+"C": "Gastric emptying slows.",
+"D": "Correct. **<u>Reduced GFR</u>** lowers clearance."
+},
+"questionBankCategory": "GENERATED",
+"origin": "GENERATED",
+"generationSource": "Written by Claude, patterned on this concept's samplex questions",
+"bookTitle": "Katzung's Basic & Clinical Pharmacology",
+"bookEdition": "16e",
+"bookChapter": "Ch. 59 Perinatal & Pediatric Pharmacology"
 }
 ],
 "Adverse drug reactions, adherence and drug choice in the elderly": [
@@ -32321,6 +32640,35 @@
 "bookTitle": "Katzung's Basic & Clinical Pharmacology",
 "bookEdition": "16e",
 "bookChapter": "Ch. 58 Management of the Poisoned Patient"
+},
+{
+"id": "GEN-PHARMA-TOX-D001",
+"subject": "PHARMA",
+"topic": "Toxicology",
+"lectureLabel": "Toxicology",
+"questionType": "MCQ",
+"stem": "Activated charcoal does NOT bind well to:",
+"choices": {
+"A": "Iron and lithium",
+"B": "Aspirin",
+"C": "Paracetamol",
+"D": "Phenobarbital"
+},
+"correctAnswer": "A",
+"correctAnswerText": "Iron and lithium",
+"rationale": "Charcoal poorly adsorbs metals (iron, lithium), alcohols, acids, alkalis and hydrocarbons.",
+"choiceRationales": {
+"A": "Correct. It binds **<u>iron and lithium</u>** poorly.",
+"B": "Charcoal binds aspirin.",
+"C": "Charcoal binds paracetamol.",
+"D": "Charcoal binds phenobarbital."
+},
+"questionBankCategory": "GENERATED",
+"origin": "GENERATED",
+"generationSource": "Written by Claude, patterned on this concept's samplex questions",
+"bookTitle": "Katzung's Basic & Clinical Pharmacology",
+"bookEdition": "16e",
+"bookChapter": "Ch. 58 Management of the Poisoned Patient"
 }
 ],
 "Enhanced elimination: urine pH, hemodialysis and forced diuresis": [
@@ -32374,6 +32722,35 @@
 "B": "Correct.",
 "C": "Large Vd.",
 "D": "Large Vd and supportive care works."
+},
+"questionBankCategory": "GENERATED",
+"origin": "GENERATED",
+"generationSource": "Written by Claude, patterned on this concept's samplex questions",
+"bookTitle": "Katzung's Basic & Clinical Pharmacology",
+"bookEdition": "16e",
+"bookChapter": "Ch. 58 Management of the Poisoned Patient"
+},
+{
+"id": "GEN-PHARMA-TOX-D002",
+"subject": "PHARMA",
+"topic": "Toxicology",
+"lectureLabel": "Toxicology",
+"questionType": "MCQ",
+"stem": "Which poisoning is effectively removed by hemodialysis?",
+"choices": {
+"A": "Digoxin",
+"B": "Lithium",
+"C": "Organophosphates",
+"D": "Tricyclic antidepressants"
+},
+"correctAnswer": "B",
+"correctAnswerText": "Lithium",
+"rationale": "Dialysis works for small, water-soluble, poorly protein-bound drugs with small Vd, such as lithium, methanol, ethylene glycol and salicylate.",
+"choiceRationales": {
+"A": "Digoxin has a large Vd.",
+"B": "Correct. **<u>Lithium</u>** is dialyzable.",
+"C": "Organophosphates are lipid-soluble.",
+"D": "TCAs have a large Vd and high binding."
 },
 "questionBankCategory": "GENERATED",
 "origin": "GENERATED",
@@ -32886,6 +33263,35 @@
 "bookTitle": "Katzung's Basic & Clinical Pharmacology",
 "bookEdition": "16e",
 "bookChapter": "Ch. 58 Management of the Poisoned Patient"
+},
+{
+"id": "GEN-PHARMA-TOX-D005",
+"subject": "PHARMA",
+"topic": "Toxicology",
+"lectureLabel": "Toxicology",
+"questionType": "MCQ",
+"stem": "Fomepizole treats methanol poisoning by inhibiting:",
+"choices": {
+"A": "Aldehyde dehydrogenase",
+"B": "CYP2E1",
+"C": "Acetylcholinesterase",
+"D": "Alcohol dehydrogenase"
+},
+"correctAnswer": "D",
+"correctAnswerText": "Alcohol dehydrogenase",
+"rationale": "Blocking alcohol dehydrogenase prevents conversion of methanol to formaldehyde and formic acid, which cause blindness and acidosis.",
+"choiceRationales": {
+"A": "Disulfiram inhibits aldehyde dehydrogenase.",
+"B": "CYP2E1 is not the target.",
+"C": "Organophosphates inhibit cholinesterase.",
+"D": "Correct. It inhibits **<u>alcohol dehydrogenase</u>**."
+},
+"questionBankCategory": "GENERATED",
+"origin": "GENERATED",
+"generationSource": "Written by Claude, patterned on this concept's samplex questions",
+"bookTitle": "Katzung's Basic & Clinical Pharmacology",
+"bookEdition": "16e",
+"bookChapter": "Ch. 58 Management of the Poisoned Patient"
 }
 ],
 "Cyanide and carbon monoxide: hypoxia, hydroxocobalamin, thiosulfate, oxygen": [
@@ -33035,6 +33441,35 @@
 "bookTitle": "Katzung's Basic & Clinical Pharmacology",
 "bookEdition": "16e",
 "bookChapter": "Ch. 57 Heavy Metal Intoxication & Chelators"
+},
+{
+"id": "GEN-PHARMA-TOX-D003",
+"subject": "PHARMA",
+"topic": "Toxicology",
+"lectureLabel": "Toxicology",
+"questionType": "MCQ",
+"stem": "Lead inhibits which heme synthesis enzymes?",
+"choices": {
+"A": "ALA dehydratase and ferrochelatase",
+"B": "Thymidylate synthase",
+"C": "Acetylcholinesterase",
+"D": "Cytochrome oxidase"
+},
+"correctAnswer": "A",
+"correctAnswerText": "ALA dehydratase and ferrochelatase",
+"rationale": "Lead blocks ALA dehydratase and ferrochelatase, causing microcytic anemia with basophilic stippling.",
+"choiceRationales": {
+"A": "Correct. Lead inhibits **<u>ALA dehydratase and ferrochelatase</u>**.",
+"B": "5-FU inhibits thymidylate synthase.",
+"C": "Organophosphates inhibit acetylcholinesterase.",
+"D": "Cyanide inhibits cytochrome oxidase."
+},
+"questionBankCategory": "GENERATED",
+"origin": "GENERATED",
+"generationSource": "Written by Claude, patterned on this concept's samplex questions",
+"bookTitle": "Katzung's Basic & Clinical Pharmacology",
+"bookEdition": "16e",
+"bookChapter": "Ch. 57 Heavy Metal Intoxication & Chelators"
 }
 ],
 "Mercury and arsenic poisoning": [
@@ -33148,6 +33583,35 @@
 "B": "Deferoxamine is given IV and does not work by binding iron in the gut; charcoal does not bind iron either.",
 "C": "Deferoxamine does not block iron absorption.",
 "D": "Deferoxamine does not increase iron storage."
+},
+"questionBankCategory": "GENERATED",
+"origin": "GENERATED",
+"generationSource": "Written by Claude, patterned on this concept's samplex questions",
+"bookTitle": "Katzung's Basic & Clinical Pharmacology",
+"bookEdition": "16e",
+"bookChapter": "Ch. 57 Heavy Metal Intoxication & Chelators"
+},
+{
+"id": "GEN-PHARMA-TOX-D004",
+"subject": "PHARMA",
+"topic": "Toxicology",
+"lectureLabel": "Toxicology",
+"questionType": "MCQ",
+"stem": "Iron overdose is treated with:",
+"choices": {
+"A": "Fomepizole",
+"B": "Penicillamine",
+"C": "Deferoxamine",
+"D": "Dimercaprol"
+},
+"correctAnswer": "C",
+"correctAnswerText": "Deferoxamine",
+"rationale": "Deferoxamine chelates free iron, forming ferrioxamine, which turns urine reddish ('vin rosé').",
+"choiceRationales": {
+"A": "Fomepizole is for methanol.",
+"B": "Penicillamine is for copper and lead.",
+"C": "Correct. **<u>Deferoxamine</u>** chelates iron.",
+"D": "Dimercaprol is for arsenic, mercury and lead."
 },
 "questionBankCategory": "GENERATED",
 "origin": "GENERATED",
@@ -33426,6 +33890,35 @@
 "bookTitle": "Katzung's Basic & Clinical Pharmacology",
 "bookEdition": "16e",
 "bookChapter": "Ch. 61 Dermatologic Pharmacology"
+},
+{
+"id": "GEN-PHARMA-DER-D001",
+"subject": "PHARMA",
+"topic": "Dermatologicals & ARDs",
+"lectureLabel": "Dermatologicals & ARDs",
+"questionType": "MCQ",
+"stem": "Which vehicle gives the greatest drug penetration and is best for dry, thick lesions?",
+"choices": {
+"A": "Powder",
+"B": "Ointment",
+"C": "Gel",
+"D": "Lotion"
+},
+"correctAnswer": "B",
+"correctAnswerText": "Ointment",
+"rationale": "Ointments are occlusive, hydrating the stratum corneum and increasing absorption; they suit dry, thick plaques but not hairy or weeping areas.",
+"choiceRationales": {
+"A": "Powders mainly dry the skin.",
+"B": "Correct. **<u>Ointments</u>** penetrate best.",
+"C": "Gels suit oily or hairy skin.",
+"D": "Lotions penetrate less and suit hairy areas."
+},
+"questionBankCategory": "GENERATED",
+"origin": "GENERATED",
+"generationSource": "Written by Claude, patterned on this concept's samplex questions",
+"bookTitle": "Katzung's Basic & Clinical Pharmacology",
+"bookEdition": "16e",
+"bookChapter": "Ch. 61 Dermatologic Pharmacology"
 }
 ],
 "Topical corticosteroids: potency modifications and local adverse effects": [
@@ -33575,6 +34068,35 @@
 "bookTitle": "Katzung's Basic & Clinical Pharmacology",
 "bookEdition": "16e",
 "bookChapter": "Ch. 61 Dermatologic Pharmacology"
+},
+{
+"id": "GEN-PHARMA-DER-D002",
+"subject": "PHARMA",
+"topic": "Dermatologicals & ARDs",
+"lectureLabel": "Dermatologicals & ARDs",
+"questionType": "MCQ",
+"stem": "Isotretinoin requires two forms of contraception because it is:",
+"choices": {
+"A": "Highly teratogenic",
+"B": "An enzyme inducer",
+"C": "Nephrotoxic",
+"D": "Ototoxic"
+},
+"correctAnswer": "A",
+"correctAnswerText": "Highly teratogenic",
+"rationale": "Isotretinoin causes severe craniofacial, cardiac and CNS birth defects; pregnancy must be excluded before and during treatment.",
+"choiceRationales": {
+"A": "Correct. It is **<u>highly teratogenic</u>**.",
+"B": "It is not a major enzyme inducer.",
+"C": "It is not nephrotoxic.",
+"D": "It is not ototoxic."
+},
+"questionBankCategory": "GENERATED",
+"origin": "GENERATED",
+"generationSource": "Written by Claude, patterned on this concept's samplex questions",
+"bookTitle": "Katzung's Basic & Clinical Pharmacology",
+"bookEdition": "16e",
+"bookChapter": "Ch. 61 Dermatologic Pharmacology"
 }
 ],
 "Topical antifungals and immunomodulators": [
@@ -33666,6 +34188,35 @@
 "bookTitle": "Katzung's Basic & Clinical Pharmacology",
 "bookEdition": "16e",
 "bookChapter": "Ch. 4 Drug Biotransformation"
+},
+{
+"id": "GEN-PHARMA-DER-D003",
+"subject": "PHARMA",
+"topic": "Dermatologicals & ARDs",
+"lectureLabel": "Dermatologicals & ARDs",
+"questionType": "MCQ",
+"stem": "Stevens-Johnson syndrome from carbamazepine is which type of adverse reaction?",
+"choices": {
+"A": "Delayed carcinogenic (type D)",
+"B": "Dose-related (type A)",
+"C": "Idiosyncratic (type B)",
+"D": "Withdrawal (type E)"
+},
+"correctAnswer": "C",
+"correctAnswerText": "Idiosyncratic (type B)",
+"rationale": "Type B reactions are unpredictable and not dose-related, often immune or genetic (HLA-B*1502 in Asians for carbamazepine).",
+"choiceRationales": {
+"A": "Type D effects appear after years.",
+"B": "Type A reactions are predictable and dose-related.",
+"C": "Correct. It is **<u>idiosyncratic (type B)</u>**.",
+"D": "Type E follows drug withdrawal."
+},
+"questionBankCategory": "GENERATED",
+"origin": "GENERATED",
+"generationSource": "Written by Claude, patterned on this concept's samplex questions",
+"bookTitle": "Katzung's Basic & Clinical Pharmacology",
+"bookEdition": "16e",
+"bookChapter": "Ch. 61 Dermatologic Pharmacology"
 }
 ]
 }
