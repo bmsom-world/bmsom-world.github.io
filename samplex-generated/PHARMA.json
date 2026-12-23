@@ -2253,6 +2253,35 @@
 "bookTitle": "Katzung's Basic & Clinical Pharmacology",
 "bookEdition": "16e",
 "bookChapter": "Ch. 2 Drug Receptors & Pharmacodynamics"
+},
+{
+"id": "GEN-PHARMA-PD-D001",
+"subject": "PHARMA",
+"topic": "Pharmacodynamics",
+"lectureLabel": "Pharmacodynamics",
+"questionType": "MCQ",
+"stem": "Which value is read directly from a GRADED dose-response curve?",
+"choices": {
+"A": "Therapeutic index",
+"B": "Median toxic dose (TD50)",
+"C": "Maximal efficacy (Emax)",
+"D": "Median lethal dose (LD50)"
+},
+"correctAnswer": "C",
+"correctAnswerText": "Maximal efficacy (Emax)",
+"rationale": "A graded curve plots the size of the response in one subject or tissue against dose, so it shows Emax and EC50. Quantal curves plot the percentage of a population that shows an all-or-none effect, giving ED50, TD50 and LD50, from which the therapeutic index is calculated.",
+"choiceRationales": {
+"A": "The therapeutic index (TD50/ED50) uses quantal data.",
+"B": "TD50 comes from a quantal curve of a toxic all-or-none effect.",
+"C": "Correct. **<u>Emax</u>** is the plateau of a graded curve.",
+"D": "LD50 comes from a quantal curve of death in a population."
+},
+"questionBankCategory": "GENERATED",
+"origin": "GENERATED",
+"generationSource": "Written by Claude, patterned on this concept's samplex questions",
+"bookTitle": "Katzung's Basic & Clinical Pharmacology",
+"bookEdition": "16e",
+"bookChapter": "Ch. 2 Drug Receptors & Pharmacodynamics"
 }
 ],
 "Potency vs efficacy (EC50 and Emax)": [
@@ -2333,6 +2362,64 @@
 "A": "Correct. Loop diuretics have greater efficacy.",
 "B": "Thiazides have the lower ceiling.",
 "C": "Their maximal effects differ."
+},
+"questionBankCategory": "GENERATED",
+"origin": "GENERATED",
+"generationSource": "Written by Claude, patterned on this concept's samplex questions",
+"bookTitle": "Katzung's Basic & Clinical Pharmacology",
+"bookEdition": "16e",
+"bookChapter": "Ch. 2 Drug Receptors & Pharmacodynamics"
+},
+{
+"id": "GEN-PHARMA-PD-D002",
+"subject": "PHARMA",
+"topic": "Pharmacodynamics",
+"lectureLabel": "Pharmacodynamics",
+"questionType": "MCQ",
+"stem": "Drug A has an EC50 of 1 mg; Drug B has an EC50 of 10 mg and the same Emax. Which statement is TRUE?",
+"choices": {
+"A": "A is more efficacious than B",
+"B": "B is more potent than A",
+"C": "B has a higher Emax",
+"D": "A is more potent than B"
+},
+"correctAnswer": "D",
+"correctAnswerText": "A is more potent than B",
+"rationale": "Potency is the amount of drug needed for a given effect; the lower EC50 makes Drug A ten times more potent. Equal Emax means equal efficacy.",
+"choiceRationales": {
+"A": "Efficacy is Emax, and the Emax values are equal.",
+"B": "B needs ten times more drug, so it is less potent.",
+"C": "The question states the Emax values are equal.",
+"D": "Correct. The lower **<u>EC50</u>** means greater potency."
+},
+"questionBankCategory": "GENERATED",
+"origin": "GENERATED",
+"generationSource": "Written by Claude, patterned on this concept's samplex questions",
+"bookTitle": "Katzung's Basic & Clinical Pharmacology",
+"bookEdition": "16e",
+"bookChapter": "Ch. 2 Drug Receptors & Pharmacodynamics"
+},
+{
+"id": "GEN-PHARMA-PD-D003",
+"subject": "PHARMA",
+"topic": "Pharmacodynamics",
+"lectureLabel": "Pharmacodynamics",
+"questionType": "MCQ",
+"stem": "For choosing between two analgesics in a patient with severe pain, which property matters MOST?",
+"choices": {
+"A": "Potency (EC50)",
+"B": "Maximal efficacy",
+"C": "Receptor affinity alone",
+"D": "Molecular weight"
+},
+"correctAnswer": "B",
+"correctAnswerText": "Maximal efficacy",
+"rationale": "A drug with higher efficacy can relieve more severe pain, whatever the dose needed. Potency only changes the dose size, which can be adjusted.",
+"choiceRationales": {
+"A": "Lower potency is overcome by giving a larger dose.",
+"B": "Correct. **<u>Efficacy</u>** decides how much relief is possible.",
+"C": "High affinity does not guarantee a large response.",
+"D": "Molecular weight does not decide clinical benefit."
 },
 "questionBankCategory": "GENERATED",
 "origin": "GENERATED",
@@ -2485,6 +2572,64 @@
 "bookTitle": "Katzung's Basic & Clinical Pharmacology",
 "bookEdition": "16e",
 "bookChapter": "Ch. 3 Pharmacokinetics & Pharmacodynamics: Rational Dosing & the Time Course of Drug Action"
+},
+{
+"id": "GEN-PHARMA-PD-D004",
+"subject": "PHARMA",
+"topic": "Pharmacodynamics",
+"lectureLabel": "Pharmacodynamics",
+"questionType": "MCQ",
+"stem": "Drug X has TD50 = 100 mg and ED50 = 10 mg. Drug Y has TD50 = 60 mg and ED50 = 20 mg. Which is TRUE?",
+"choices": {
+"A": "Y is the more potent drug",
+"B": "Both have the same therapeutic index",
+"C": "X has the larger therapeutic index",
+"D": "Y has the larger therapeutic index"
+},
+"correctAnswer": "C",
+"correctAnswerText": "X has the larger therapeutic index",
+"rationale": "Therapeutic index = TD50/ED50. Drug X has 100/10 = 10, Drug Y has 60/20 = 3, so X has the wider safety margin. X is also more potent (lower ED50).",
+"choiceRationales": {
+"A": "Y has the higher ED50, so it is less potent.",
+"B": "The ratios are 10 and 3, not equal.",
+"C": "Correct. X has a **<u>therapeutic index</u>** of 10 versus 3.",
+"D": "Y's index is only 3."
+},
+"questionBankCategory": "GENERATED",
+"origin": "GENERATED",
+"generationSource": "Written by Claude, patterned on this concept's samplex questions",
+"bookTitle": "Katzung's Basic & Clinical Pharmacology",
+"bookEdition": "16e",
+"bookChapter": "Ch. 2 Drug Receptors & Pharmacodynamics"
+},
+{
+"id": "GEN-PHARMA-PD-D005",
+"subject": "PHARMA",
+"topic": "Pharmacodynamics",
+"lectureLabel": "Pharmacodynamics",
+"questionType": "MCQ",
+"stem": "Which drug is classically noted for a NARROW therapeutic index that needs level monitoring?",
+"choices": {
+"A": "Paracetamol at usual doses",
+"B": "Lithium",
+"C": "Amoxicillin",
+"D": "Loratadine"
+},
+"correctAnswer": "B",
+"correctAnswerText": "Lithium",
+"rationale": "Lithium's toxic levels are close to its therapeutic levels, so serum concentrations are monitored. Digoxin, theophylline, warfarin and aminoglycosides are other narrow-index drugs.",
+"choiceRationales": {
+"A": "Paracetamol is safe at usual doses; toxicity needs overdose.",
+"B": "Correct. **<u>Lithium</u>** has a narrow therapeutic index.",
+"C": "Amoxicillin has a wide margin of safety.",
+"D": "Loratadine has a wide margin of safety."
+},
+"questionBankCategory": "GENERATED",
+"origin": "GENERATED",
+"generationSource": "Written by Claude, patterned on this concept's samplex questions",
+"bookTitle": "Katzung's Basic & Clinical Pharmacology",
+"bookEdition": "16e",
+"bookChapter": "Ch. 2 Drug Receptors & Pharmacodynamics"
 }
 ],
 "Spare receptors and Kd vs EC50": [
@@ -2565,6 +2710,64 @@
 "B": "Emax falls only once the irreversible antagonist has used up the spare receptors.",
 "C": "Some receptors are lost, so more agonist is needed and the curve does change.",
 "D": "Correct. Spare receptors let a full agonist still reach Emax at higher doses, so the curve first shifts right."
+},
+"questionBankCategory": "GENERATED",
+"origin": "GENERATED",
+"generationSource": "Written by Claude, patterned on this concept's samplex questions",
+"bookTitle": "Katzung's Basic & Clinical Pharmacology",
+"bookEdition": "16e",
+"bookChapter": "Ch. 2 Drug Receptors & Pharmacodynamics"
+},
+{
+"id": "GEN-PHARMA-PD-D006",
+"subject": "PHARMA",
+"topic": "Pharmacodynamics",
+"lectureLabel": "Pharmacodynamics",
+"questionType": "MCQ",
+"stem": "In a tissue with SPARE receptors, how does the EC50 of a full agonist compare with its Kd?",
+"choices": {
+"A": "EC50 equals Kd",
+"B": "EC50 cannot be measured",
+"C": "EC50 is lower than Kd",
+"D": "EC50 is higher than Kd"
+},
+"correctAnswer": "C",
+"correctAnswerText": "EC50 is lower than Kd",
+"rationale": "With spare receptors, a maximal response occurs when only part of the receptors are bound, so half-maximal response needs less than half occupancy. EC50 is therefore lower than Kd.",
+"choiceRationales": {
+"A": "EC50 = Kd applies when response is proportional to occupancy.",
+"B": "EC50 is read from the graded curve.",
+"C": "Correct. With **<u>spare receptors</u>**, EC50 < Kd.",
+"D": "EC50 > Kd is not the spare-receptor pattern."
+},
+"questionBankCategory": "GENERATED",
+"origin": "GENERATED",
+"generationSource": "Written by Claude, patterned on this concept's samplex questions",
+"bookTitle": "Katzung's Basic & Clinical Pharmacology",
+"bookEdition": "16e",
+"bookChapter": "Ch. 2 Drug Receptors & Pharmacodynamics"
+},
+{
+"id": "GEN-PHARMA-PD-D007",
+"subject": "PHARMA",
+"topic": "Pharmacodynamics",
+"lectureLabel": "Pharmacodynamics",
+"questionType": "MCQ",
+"stem": "Which tissue response suggests the presence of spare receptors?",
+"choices": {
+"A": "Response only at full occupancy",
+"B": "No response to a full agonist",
+"C": "Response falls as dose rises",
+"D": "Full response with low occupancy"
+},
+"correctAnswer": "D",
+"correctAnswerText": "Full response with low occupancy",
+"rationale": "Receptors are 'spare' when the maximal response is reached before all receptors are occupied, for example because one receptor activates many effector molecules.",
+"choiceRationales": {
+"A": "Needing every receptor means there is no reserve.",
+"B": "No response suggests absent or blocked receptors.",
+"C": "A falling response suggests toxicity or desensitization.",
+"D": "Correct. A maximal response with **<u>partial occupancy</u>** shows spare receptors."
 },
 "questionBankCategory": "GENERATED",
 "origin": "GENERATED",
@@ -2659,6 +2862,64 @@
 "bookTitle": "Katzung's Basic & Clinical Pharmacology",
 "bookEdition": "16e",
 "bookChapter": "Ch. 2 Drug Receptors & Pharmacodynamics"
+},
+{
+"id": "GEN-PHARMA-PD-D008",
+"subject": "PHARMA",
+"topic": "Pharmacodynamics",
+"lectureLabel": "Pharmacodynamics",
+"questionType": "MCQ",
+"stem": "Which drug is a PARTIAL agonist used for opioid use disorder?",
+"choices": {
+"A": "Naltrexone",
+"B": "Buprenorphine",
+"C": "Methadone",
+"D": "Naloxone"
+},
+"correctAnswer": "B",
+"correctAnswerText": "Buprenorphine",
+"rationale": "Buprenorphine is a mu-opioid partial agonist with high affinity and a ceiling on respiratory depression. Methadone is a full agonist, while naloxone and naltrexone are antagonists.",
+"choiceRationales": {
+"A": "Naltrexone is an antagonist used to prevent relapse.",
+"B": "Correct. **<u>Buprenorphine</u>** is a mu partial agonist.",
+"C": "Methadone is a full mu agonist.",
+"D": "Naloxone is a competitive antagonist."
+},
+"questionBankCategory": "GENERATED",
+"origin": "GENERATED",
+"generationSource": "Written by Claude, patterned on this concept's samplex questions",
+"bookTitle": "Katzung's Basic & Clinical Pharmacology",
+"bookEdition": "16e",
+"bookChapter": "Ch. 2 Drug Receptors & Pharmacodynamics"
+},
+{
+"id": "GEN-PHARMA-PD-D009",
+"subject": "PHARMA",
+"topic": "Pharmacodynamics",
+"lectureLabel": "Pharmacodynamics",
+"questionType": "MCQ",
+"stem": "When a partial agonist is given with a high dose of a full agonist, the partial agonist acts as:",
+"choices": {
+"A": "A synergist",
+"B": "An inverse agonist",
+"C": "An antagonist",
+"D": "An enzyme inducer"
+},
+"correctAnswer": "C",
+"correctAnswerText": "An antagonist",
+"rationale": "A partial agonist occupies receptors but produces less than the maximal effect, so it competes with and lowers the response to a full agonist.",
+"choiceRationales": {
+"A": "It lowers, not increases, the full agonist's effect.",
+"B": "Inverse agonists lower constitutive activity below baseline.",
+"C": "Correct. It acts as a **<u>competitive antagonist</u>** of the full agonist.",
+"D": "Partial agonism is a receptor effect, not enzyme induction."
+},
+"questionBankCategory": "GENERATED",
+"origin": "GENERATED",
+"generationSource": "Written by Claude, patterned on this concept's samplex questions",
+"bookTitle": "Katzung's Basic & Clinical Pharmacology",
+"bookEdition": "16e",
+"bookChapter": "Ch. 2 Drug Receptors & Pharmacodynamics"
 }
 ],
 "Inverse agonists, neutral antagonists and the two-state model": [
@@ -2746,6 +3007,35 @@
 "bookTitle": "Katzung's Basic & Clinical Pharmacology",
 "bookEdition": "16e",
 "bookChapter": "Ch. 2 Drug Receptors & Pharmacodynamics"
+},
+{
+"id": "GEN-PHARMA-PD-D010",
+"subject": "PHARMA",
+"topic": "Pharmacodynamics",
+"lectureLabel": "Pharmacodynamics",
+"questionType": "MCQ",
+"stem": "H1 antihistamines such as cetirizine are now classed as:",
+"choices": {
+"A": "Partial agonists",
+"B": "Physiologic antagonists",
+"C": "Full agonists",
+"D": "Inverse agonists"
+},
+"correctAnswer": "D",
+"correctAnswerText": "Inverse agonists",
+"rationale": "H1 receptors have some constitutive activity, and most H1 'blockers' lower it by stabilizing the inactive state, so they are inverse agonists.",
+"choiceRationales": {
+"A": "They produce no partial activation of H1 receptors.",
+"B": "Physiologic antagonism uses a different receptor, as epinephrine does.",
+"C": "They do not activate H1 receptors.",
+"D": "Correct. H1 antihistamines are **<u>inverse agonists</u>**."
+},
+"questionBankCategory": "GENERATED",
+"origin": "GENERATED",
+"generationSource": "Written by Claude, patterned on this concept's samplex questions",
+"bookTitle": "Katzung's Basic & Clinical Pharmacology",
+"bookEdition": "16e",
+"bookChapter": "Ch. 2 Drug Receptors & Pharmacodynamics"
 }
 ],
 "Competitive, noncompetitive and irreversible antagonism": [
@@ -2826,6 +3116,64 @@
 "A": "More agonist reduces, not increases, the block.",
 "B": "Competition makes the block depend on agonist concentration.",
 "C": "Correct. Higher agonist concentration overcomes competitive block."
+},
+"questionBankCategory": "GENERATED",
+"origin": "GENERATED",
+"generationSource": "Written by Claude, patterned on this concept's samplex questions",
+"bookTitle": "Katzung's Basic & Clinical Pharmacology",
+"bookEdition": "16e",
+"bookChapter": "Ch. 2 Drug Receptors & Pharmacodynamics"
+},
+{
+"id": "GEN-PHARMA-PD-D011",
+"subject": "PHARMA",
+"topic": "Pharmacodynamics",
+"lectureLabel": "Pharmacodynamics",
+"questionType": "MCQ",
+"stem": "How does a competitive antagonist change the agonist dose-response curve?",
+"choices": {
+"A": "No change at any dose",
+"B": "Shifts it right, same Emax",
+"C": "Lowers Emax, same EC50",
+"D": "Shifts it left, higher Emax"
+},
+"correctAnswer": "B",
+"correctAnswerText": "Shifts it right, same Emax",
+"rationale": "A surmountable competitive antagonist raises the agonist concentration needed (higher apparent EC50), but enough agonist still reaches the full Emax.",
+"choiceRationales": {
+"A": "The shift is the hallmark of competitive antagonism.",
+"B": "Correct. A **<u>right shift</u>** with unchanged Emax is competitive antagonism.",
+"C": "A lower Emax suggests irreversible or noncompetitive antagonism.",
+"D": "Antagonists do not increase potency or Emax."
+},
+"questionBankCategory": "GENERATED",
+"origin": "GENERATED",
+"generationSource": "Written by Claude, patterned on this concept's samplex questions",
+"bookTitle": "Katzung's Basic & Clinical Pharmacology",
+"bookEdition": "16e",
+"bookChapter": "Ch. 2 Drug Receptors & Pharmacodynamics"
+},
+{
+"id": "GEN-PHARMA-PD-D012",
+"subject": "PHARMA",
+"topic": "Pharmacodynamics",
+"lectureLabel": "Pharmacodynamics",
+"questionType": "MCQ",
+"stem": "Phenoxybenzamine blocks alpha receptors covalently. Its effect on the agonist curve is:",
+"choices": {
+"A": "Higher Emax, same EC50",
+"B": "Right shift, same Emax",
+"C": "Left shift, same Emax",
+"D": "Lower Emax, not surmountable"
+},
+"correctAnswer": "D",
+"correctAnswerText": "Lower Emax, not surmountable",
+"rationale": "Irreversible antagonists remove receptors from use, so with no spare receptors left the maximal response falls and more agonist cannot overcome it. Recovery needs new receptor synthesis.",
+"choiceRationales": {
+"A": "Antagonists do not raise Emax.",
+"B": "That pattern is competitive (surmountable) antagonism.",
+"C": "A left shift means increased potency.",
+"D": "Correct. **<u>Irreversible antagonism</u>** lowers Emax."
 },
 "questionBankCategory": "GENERATED",
 "origin": "GENERATED",
@@ -2922,6 +3270,93 @@
 "bookTitle": "Katzung's Basic & Clinical Pharmacology",
 "bookEdition": "16e",
 "bookChapter": "Ch. 2 Drug Receptors & Pharmacodynamics"
+},
+{
+"id": "GEN-PHARMA-PD-D013",
+"subject": "PHARMA",
+"topic": "Pharmacodynamics",
+"lectureLabel": "Pharmacodynamics",
+"questionType": "MCQ",
+"stem": "Protamine reversing heparin is an example of:",
+"choices": {
+"A": "Pharmacokinetic antagonism",
+"B": "Competitive antagonism",
+"C": "Chemical antagonism",
+"D": "Physiologic antagonism"
+},
+"correctAnswer": "C",
+"correctAnswerText": "Chemical antagonism",
+"rationale": "Protamine is strongly basic and binds the acidic heparin molecule directly, inactivating it without acting on any receptor.",
+"choiceRationales": {
+"A": "It does not change heparin's absorption or elimination.",
+"B": "Protamine does not compete at a receptor.",
+"C": "Correct. Direct binding of the drug itself is **<u>chemical antagonism</u>**.",
+"D": "Physiologic antagonism uses opposing receptor systems."
+},
+"questionBankCategory": "GENERATED",
+"origin": "GENERATED",
+"generationSource": "Written by Claude, patterned on this concept's samplex questions",
+"bookTitle": "Katzung's Basic & Clinical Pharmacology",
+"bookEdition": "16e",
+"bookChapter": "Ch. 2 Drug Receptors & Pharmacodynamics"
+},
+{
+"id": "GEN-PHARMA-PD-D014",
+"subject": "PHARMA",
+"topic": "Pharmacodynamics",
+"lectureLabel": "Pharmacodynamics",
+"questionType": "MCQ",
+"stem": "Carbidopa increases the brain effect of levodopa although it has no effect alone. This is:",
+"choices": {
+"A": "Additive effect",
+"B": "Antagonism",
+"C": "Potentiation",
+"D": "Synergism"
+},
+"correctAnswer": "C",
+"correctAnswerText": "Potentiation",
+"rationale": "Potentiation is when a drug with no effect of its own increases the effect of another. Carbidopa blocks peripheral dopa decarboxylase, so more levodopa reaches the brain.",
+"choiceRationales": {
+"A": "Additive effects need both drugs to act alone.",
+"B": "Levodopa's effect rises, not falls.",
+"C": "Correct. A drug inactive alone that increases another's effect shows **<u>potentiation</u>**.",
+"D": "Synergism needs both drugs to act, with more than additive effect."
+},
+"questionBankCategory": "GENERATED",
+"origin": "GENERATED",
+"generationSource": "Written by Claude, patterned on this concept's samplex questions",
+"bookTitle": "Katzung's Basic & Clinical Pharmacology",
+"bookEdition": "16e",
+"bookChapter": "Ch. 2 Drug Receptors & Pharmacodynamics"
+},
+{
+"id": "GEN-PHARMA-PD-D015",
+"subject": "PHARMA",
+"topic": "Pharmacodynamics",
+"lectureLabel": "Pharmacodynamics",
+"questionType": "MCQ",
+"stem": "Trimethoprim plus sulfamethoxazole gives a greater effect than the sum of each. This is:",
+"choices": {
+"A": "Additive effect",
+"B": "Physiologic antagonism",
+"C": "Potentiation",
+"D": "Synergism"
+},
+"correctAnswer": "D",
+"correctAnswerText": "Synergism",
+"rationale": "Both drugs block sequential steps of folate synthesis, so together they kill bacteria more than the sum of their separate effects.",
+"choiceRationales": {
+"A": "Additive means the combined effect equals the sum.",
+"B": "The two drugs act in the same direction.",
+"C": "Potentiation needs one drug that is inactive alone.",
+"D": "Correct. Sequential folate blockade is **<u>synergism</u>**."
+},
+"questionBankCategory": "GENERATED",
+"origin": "GENERATED",
+"generationSource": "Written by Claude, patterned on this concept's samplex questions",
+"bookTitle": "Katzung's Basic & Clinical Pharmacology",
+"bookEdition": "16e",
+"bookChapter": "Ch. 2 Drug Receptors & Pharmacodynamics"
 }
 ],
 "Receptor types and signaling": [
@@ -3011,6 +3446,64 @@
 "bookTitle": "Katzung's Basic & Clinical Pharmacology",
 "bookEdition": "16e",
 "bookChapter": "Ch. 2 Drug Receptors & Pharmacodynamics"
+},
+{
+"id": "GEN-PHARMA-PD-D016",
+"subject": "PHARMA",
+"topic": "Pharmacodynamics",
+"lectureLabel": "Pharmacodynamics",
+"questionType": "MCQ",
+"stem": "Which drug acts through a NUCLEAR (intracellular) receptor?",
+"choices": {
+"A": "Prednisone",
+"B": "Epinephrine",
+"C": "Acetylcholine",
+"D": "Insulin"
+},
+"correctAnswer": "A",
+"correctAnswerText": "Prednisone",
+"rationale": "Steroids cross the membrane and bind cytoplasmic or nuclear receptors that act as transcription factors, so their effects take hours. Epinephrine uses GPCRs, acetylcholine uses nicotinic channels or muscarinic GPCRs, and insulin uses a receptor tyrosine kinase.",
+"choiceRationales": {
+"A": "Correct. Corticosteroids act on **<u>intracellular receptors</u>**.",
+"B": "Epinephrine acts on G protein-coupled receptors.",
+"C": "Acetylcholine acts on ion channels or GPCRs.",
+"D": "Insulin acts on a receptor tyrosine kinase."
+},
+"questionBankCategory": "GENERATED",
+"origin": "GENERATED",
+"generationSource": "Written by Claude, patterned on this concept's samplex questions",
+"bookTitle": "Katzung's Basic & Clinical Pharmacology",
+"bookEdition": "16e",
+"bookChapter": "Ch. 2 Drug Receptors & Pharmacodynamics"
+},
+{
+"id": "GEN-PHARMA-PD-D017",
+"subject": "PHARMA",
+"topic": "Pharmacodynamics",
+"lectureLabel": "Pharmacodynamics",
+"questionType": "MCQ",
+"stem": "Nicotinic acetylcholine receptors at the neuromuscular junction work by:",
+"choices": {
+"A": "Opening a sodium cation channel",
+"B": "Activating a tyrosine kinase",
+"C": "Activating adenylyl cyclase",
+"D": "Opening a chloride channel"
+},
+"correctAnswer": "A",
+"correctAnswerText": "Opening a sodium cation channel",
+"rationale": "The nicotinic receptor is a ligand-gated ion channel; acetylcholine binding opens it to Na+ (and K+), depolarizing the end plate within milliseconds.",
+"choiceRationales": {
+"A": "Correct. It is a **<u>ligand-gated cation channel</u>**.",
+"B": "Tyrosine kinase receptors bind insulin and growth factors.",
+"C": "Adenylyl cyclase is coupled to Gs-linked GPCRs.",
+"D": "Chloride channels are GABA-A and glycine receptors."
+},
+"questionBankCategory": "GENERATED",
+"origin": "GENERATED",
+"generationSource": "Written by Claude, patterned on this concept's samplex questions",
+"bookTitle": "Katzung's Basic & Clinical Pharmacology",
+"bookEdition": "16e",
+"bookChapter": "Ch. 2 Drug Receptors & Pharmacodynamics"
 }
 ],
 "Receptor occupancy, affinity, Kd and Bmax": [
@@ -3062,6 +3555,64 @@
 "A": "Kd is a direct, inverse measure of affinity, so it must change when affinity changes.",
 "B": "Correct. Kd falls as affinity rises.",
 "C": "Higher affinity means a lower Kd, because less drug is needed to occupy half the receptors."
+},
+"questionBankCategory": "GENERATED",
+"origin": "GENERATED",
+"generationSource": "Written by Claude, patterned on this concept's samplex questions",
+"bookTitle": "Katzung's Basic & Clinical Pharmacology",
+"bookEdition": "16e",
+"bookChapter": "Ch. 2 Drug Receptors & Pharmacodynamics"
+},
+{
+"id": "GEN-PHARMA-PD-D018",
+"subject": "PHARMA",
+"topic": "Pharmacodynamics",
+"lectureLabel": "Pharmacodynamics",
+"questionType": "MCQ",
+"stem": "Which change follows adding an IRREVERSIBLE antagonist to a receptor preparation?",
+"choices": {
+"A": "Bmax is unchanged",
+"B": "Bmax falls",
+"C": "Bmax rises",
+"D": "Kd of the agonist falls"
+},
+"correctAnswer": "B",
+"correctAnswerText": "Bmax falls",
+"rationale": "An irreversible antagonist permanently takes receptors out of use, so the total number of available binding sites (Bmax) falls. A competitive antagonist changes apparent Kd but not Bmax.",
+"choiceRationales": {
+"A": "Bmax stays the same with competitive antagonists.",
+"B": "Correct. Fewer usable receptors means a lower **<u>Bmax</u>**.",
+"C": "Receptors are removed, not added.",
+"D": "A lower Kd would mean higher affinity."
+},
+"questionBankCategory": "GENERATED",
+"origin": "GENERATED",
+"generationSource": "Written by Claude, patterned on this concept's samplex questions",
+"bookTitle": "Katzung's Basic & Clinical Pharmacology",
+"bookEdition": "16e",
+"bookChapter": "Ch. 2 Drug Receptors & Pharmacodynamics"
+},
+{
+"id": "GEN-PHARMA-PD-D019",
+"subject": "PHARMA",
+"topic": "Pharmacodynamics",
+"lectureLabel": "Pharmacodynamics",
+"questionType": "MCQ",
+"stem": "A LOWER Kd for a drug means:",
+"choices": {
+"A": "Greater efficacy",
+"B": "Higher receptor affinity",
+"C": "More receptors present",
+"D": "Lower receptor affinity"
+},
+"correctAnswer": "B",
+"correctAnswerText": "Higher receptor affinity",
+"rationale": "Kd is the concentration that occupies half the receptors, so a lower Kd means the drug binds more tightly, which is higher affinity. The receptor number is Bmax, and efficacy is Emax.",
+"choiceRationales": {
+"A": "Efficacy is shown by Emax, not Kd.",
+"B": "Correct. A lower **<u>Kd</u>** means higher affinity.",
+"C": "Receptor number is shown by Bmax.",
+"D": "Lower affinity would raise Kd."
 },
 "questionBankCategory": "GENERATED",
 "origin": "GENERATED",
@@ -3129,6 +3680,64 @@
 "bookTitle": "Katzung's Basic & Clinical Pharmacology",
 "bookEdition": "16e",
 "bookChapter": "Ch. 2 Drug Receptors & Pharmacodynamics"
+},
+{
+"id": "GEN-PHARMA-PD-D020",
+"subject": "PHARMA",
+"topic": "Pharmacodynamics",
+"lectureLabel": "Pharmacodynamics",
+"questionType": "MCQ",
+"stem": "Repeated ephedrine doses quickly lose effect because stored norepinephrine is depleted. This is:",
+"choices": {
+"A": "Drug resistance",
+"B": "Down-regulation",
+"C": "Pharmacokinetic tolerance",
+"D": "Tachyphylaxis"
+},
+"correctAnswer": "D",
+"correctAnswerText": "Tachyphylaxis",
+"rationale": "Tachyphylaxis is a rapid fall in response over a few doses. Indirect sympathomimetics such as ephedrine and tyramine release stored norepinephrine, which runs out.",
+"choiceRationales": {
+"A": "Resistance refers to microbes or tumors.",
+"B": "Down-regulation is a slower loss of receptor numbers.",
+"C": "Pharmacokinetic tolerance is faster drug removal, such as enzyme induction.",
+"D": "Correct. A rapid loss of effect is **<u>tachyphylaxis</u>**."
+},
+"questionBankCategory": "GENERATED",
+"origin": "GENERATED",
+"generationSource": "Written by Claude, patterned on this concept's samplex questions",
+"bookTitle": "Katzung's Basic & Clinical Pharmacology",
+"bookEdition": "16e",
+"bookChapter": "Ch. 2 Drug Receptors & Pharmacodynamics"
+},
+{
+"id": "GEN-PHARMA-PD-D021",
+"subject": "PHARMA",
+"topic": "Pharmacodynamics",
+"lectureLabel": "Pharmacodynamics",
+"questionType": "MCQ",
+"stem": "Prolonged beta-agonist use reduces the number of beta receptors on the cell surface. This is:",
+"choices": {
+"A": "Down-regulation",
+"B": "Supersensitivity",
+"C": "Up-regulation",
+"D": "Physiologic antagonism"
+},
+"correctAnswer": "A",
+"correctAnswerText": "Down-regulation",
+"rationale": "Chronic agonist exposure leads to receptor internalization and breakdown, lowering receptor numbers over days. Up-regulation and supersensitivity follow chronic blockade.",
+"choiceRationales": {
+"A": "Correct. Fewer receptors after chronic agonist use is **<u>down-regulation</u>**.",
+"B": "Supersensitivity also follows chronic blockade.",
+"C": "Up-regulation follows chronic antagonist use.",
+"D": "No opposing receptor system is involved."
+},
+"questionBankCategory": "GENERATED",
+"origin": "GENERATED",
+"generationSource": "Written by Claude, patterned on this concept's samplex questions",
+"bookTitle": "Katzung's Basic & Clinical Pharmacology",
+"bookEdition": "16e",
+"bookChapter": "Ch. 2 Drug Receptors & Pharmacodynamics"
 }
 ],
 "Variability in drug response": [
@@ -3182,6 +3791,184 @@
 "B": "Post-receptor signalling is pharmacodynamic.",
 "C": "Receptor number is pharmacodynamic.",
 "D": "Target organ state is pharmacodynamic."
+},
+"questionBankCategory": "GENERATED",
+"origin": "GENERATED",
+"generationSource": "Written by Claude, patterned on this concept's samplex questions",
+"bookTitle": "Katzung's Basic & Clinical Pharmacology",
+"bookEdition": "16e",
+"bookChapter": "Ch. 2 Drug Receptors & Pharmacodynamics"
+},
+{
+"id": "GEN-PHARMA-PD-D022",
+"subject": "PHARMA",
+"topic": "Pharmacodynamics",
+"lectureLabel": "Pharmacodynamics",
+"questionType": "MCQ",
+"stem": "Slow acetylators given isoniazid are more likely to develop:",
+"choices": {
+"A": "Hearing loss",
+"B": "Peripheral neuropathy",
+"C": "Gingival hyperplasia",
+"D": "Hypoglycemia"
+},
+"correctAnswer": "B",
+"correctAnswerText": "Peripheral neuropathy",
+"rationale": "N-acetyltransferase 2 activity is genetically variable. Slow acetylators keep higher isoniazid levels, raising the risk of neuropathy, which pyridoxine helps prevent.",
+"choiceRationales": {
+"A": "Hearing loss is typical of aminoglycosides.",
+"B": "Correct. **<u>Slow acetylators</u>** have more isoniazid neuropathy.",
+"C": "Gingival hyperplasia is typical of phenytoin.",
+"D": "Hypoglycemia is not the acetylator-linked effect."
+},
+"questionBankCategory": "GENERATED",
+"origin": "GENERATED",
+"generationSource": "Written by Claude, patterned on this concept's samplex questions",
+"bookTitle": "Katzung's Basic & Clinical Pharmacology",
+"bookEdition": "16e",
+"bookChapter": "Ch. 2 Drug Receptors & Pharmacodynamics"
+},
+{
+"id": "GEN-PHARMA-PD-D023",
+"subject": "PHARMA",
+"topic": "Pharmacodynamics",
+"lectureLabel": "Pharmacodynamics",
+"questionType": "MCQ",
+"stem": "Which drug toxicity is linked to a genetic variant of CYP2C9 and VKORC1?",
+"choices": {
+"A": "Isoniazid neuropathy",
+"B": "Primaquine hemolysis",
+"C": "Succinylcholine apnea",
+"D": "Warfarin bleeding"
+},
+"correctAnswer": "D",
+"correctAnswerText": "Warfarin bleeding",
+"rationale": "CYP2C9 variants slow warfarin metabolism and VKORC1 variants raise sensitivity to it, so these patients need lower doses. Primaquine hemolysis is G6PD-linked, succinylcholine apnea is pseudocholinesterase-linked, and isoniazid neuropathy is acetylator-linked.",
+"choiceRationales": {
+"A": "Isoniazid neuropathy is linked to slow acetylation.",
+"B": "Primaquine hemolysis is linked to G6PD deficiency.",
+"C": "Prolonged apnea is linked to atypical pseudocholinesterase.",
+"D": "Correct. **<u>CYP2C9 and VKORC1</u>** variants affect warfarin dosing."
+},
+"questionBankCategory": "GENERATED",
+"origin": "GENERATED",
+"generationSource": "Written by Claude, patterned on this concept's samplex questions",
+"bookTitle": "Katzung's Basic & Clinical Pharmacology",
+"bookEdition": "16e",
+"bookChapter": "Ch. 2 Drug Receptors & Pharmacodynamics"
+}
+],
+"Adverse drug reactions: extension of pharmacologic action vs genetic basis": [
+{
+"id": "GEN-PHARMA-PD-D024",
+"subject": "PHARMA",
+"topic": "Pharmacodynamics",
+"lectureLabel": "Pharmacodynamics",
+"questionType": "MCQ",
+"stem": "Which adverse effect is an EXTENSION of the drug's main pharmacologic action?",
+"choices": {
+"A": "Rash with penicillin",
+"B": "Bleeding with warfarin",
+"C": "Anaphylaxis with cefazolin",
+"D": "Hemolysis with primaquine"
+},
+"correctAnswer": "B",
+"correctAnswerText": "Bleeding with warfarin",
+"rationale": "Bleeding follows directly from warfarin's anticoagulant action. Primaquine hemolysis depends on G6PD deficiency, and rash or anaphylaxis is an immunologic reaction.",
+"choiceRationales": {
+"A": "A drug rash is an allergic reaction.",
+"B": "Correct. Bleeding is an **<u>extension of anticoagulant action</u>**.",
+"C": "Anaphylaxis is an immunologic reaction.",
+"D": "This needs G6PD deficiency, a genetic factor."
+},
+"questionBankCategory": "GENERATED",
+"origin": "GENERATED",
+"generationSource": "Written by Claude, patterned on this concept's samplex questions",
+"bookTitle": "Katzung's Basic & Clinical Pharmacology",
+"bookEdition": "16e",
+"bookChapter": "Ch. 2 Drug Receptors & Pharmacodynamics"
+},
+{
+"id": "GEN-PHARMA-PD-D025",
+"subject": "PHARMA",
+"topic": "Pharmacodynamics",
+"lectureLabel": "Pharmacodynamics",
+"questionType": "MCQ",
+"stem": "Which adverse effect has a GENETIC basis rather than being dose-related?",
+"choices": {
+"A": "Sedation with diphenhydramine",
+"B": "Malignant hyperthermia with halothane",
+"C": "Hypotension with nitroglycerin",
+"D": "Hypoglycemia with insulin"
+},
+"correctAnswer": "B",
+"correctAnswerText": "Malignant hyperthermia with halothane",
+"rationale": "Malignant hyperthermia occurs in people with RYR1 mutations exposed to volatile anesthetics or succinylcholine. The other effects follow from each drug's usual action.",
+"choiceRationales": {
+"A": "Sedation follows from central H1 blockade.",
+"B": "Correct. It is linked to an **<u>RYR1 mutation</u>**.",
+"C": "Hypotension follows from nitrate vasodilation.",
+"D": "Hypoglycemia follows from insulin's glucose-lowering action."
+},
+"questionBankCategory": "GENERATED",
+"origin": "GENERATED",
+"generationSource": "Written by Claude, patterned on this concept's samplex questions",
+"bookTitle": "Katzung's Basic & Clinical Pharmacology",
+"bookEdition": "16e",
+"bookChapter": "Ch. 2 Drug Receptors & Pharmacodynamics"
+}
+],
+"Matching drugs to clinical indications: etoricoxib, aspirin, levocetirizine, valsartan": [
+{
+"id": "GEN-PHARMA-PD-D026",
+"subject": "PHARMA",
+"topic": "Pharmacodynamics",
+"lectureLabel": "Pharmacodynamics",
+"questionType": "MCQ",
+"stem": "Match the drug with its clinical indication: 45-year-old with allergic rhinitis and sneezing.",
+"choices": {
+"A": "Etoricoxib",
+"B": "Low-dose aspirin",
+"C": "Valsartan",
+"D": "Levocetirizine"
+},
+"correctAnswer": "D",
+"correctAnswerText": "Levocetirizine",
+"rationale": "Levocetirizine is a second-generation H1 antihistamine that relieves sneezing, itch and rhinorrhea with little sedation.",
+"choiceRationales": {
+"A": "Etoricoxib is a COX-2 inhibitor for arthritis pain.",
+"B": "Low-dose aspirin is an antiplatelet drug.",
+"C": "Valsartan is an ARB for hypertension.",
+"D": "Correct. **<u>Levocetirizine</u>** treats allergic rhinitis."
+},
+"questionBankCategory": "GENERATED",
+"origin": "GENERATED",
+"generationSource": "Written by Claude, patterned on this concept's samplex questions",
+"bookTitle": "Katzung's Basic & Clinical Pharmacology",
+"bookEdition": "16e",
+"bookChapter": "Ch. 2 Drug Receptors & Pharmacodynamics"
+},
+{
+"id": "GEN-PHARMA-PD-D027",
+"subject": "PHARMA",
+"topic": "Pharmacodynamics",
+"lectureLabel": "Pharmacodynamics",
+"questionType": "MCQ",
+"stem": "Match the drug with its clinical indication: 55-year-old with hypertension and ACE-inhibitor cough.",
+"choices": {
+"A": "Valsartan",
+"B": "Levocetirizine",
+"C": "Low-dose aspirin",
+"D": "Etoricoxib"
+},
+"correctAnswer": "A",
+"correctAnswerText": "Valsartan",
+"rationale": "ARBs such as valsartan block AT1 receptors without raising bradykinin, so they do not cause the dry cough seen with ACE inhibitors.",
+"choiceRationales": {
+"A": "Correct. **<u>Valsartan</u>** replaces an ACE inhibitor that causes cough.",
+"B": "Levocetirizine is an antihistamine.",
+"C": "Aspirin does not treat hypertension.",
+"D": "Etoricoxib can raise blood pressure."
 },
 "questionBankCategory": "GENERATED",
 "origin": "GENERATED",
