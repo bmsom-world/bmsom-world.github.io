@@ -4193,6 +4193,7 @@ function comparisonBoxes(parts, neutralFace) {
     if (asking) { renderAsk(el); return; }
     var q = view[idx], r = q.raw, x = S.ans[q.id], h = S.hint[q.id] || 0;
     S.pos[posKey()] = q.id;
+    try{el.setAttribute('data-lid',String((r&&r.lessonId)||''));el.setAttribute('data-subj',String((r&&r.subject)||''));el.setAttribute('data-tp',String(q.tp||''));}catch(e){}
     if(sxModifiedErgotamine(q)){sxRenderModifiedErgotamine(el);return;}
     var mg=sxmActive();if(mg&&mg.rows){sxmRender(el,mg);return;}
     var gg=sxgActive();if(gg){sxgRender(el,gg);return;}
