@@ -7,7 +7,7 @@
   'use strict';
   if (window.__bmsomLessonNotes) return;
   window.__bmsomLessonNotes = true;
-  var VER = '12';
+  var VER = '13';
   var BASE = '/lesson-notes/';
   var IDX = {}, LES = {}, SRCH = {};
   /* Katzung 16e chapters for each lesson (Drive file ids) */
@@ -209,6 +209,14 @@
 
     '.lnRoot .lnArt li.lnT29,.lnRoot .lnArt p.lnT29,.lnRoot .lnArt ul.lnT29{background:rgba(232,89,12,.07)}.lnRoot .lnArt li.lnT28,.lnRoot .lnArt p.lnT28,.lnRoot .lnArt ul.lnT28{background:rgba(16,152,173,.08)}.lnRoot .lnArt li.lnTE:not(.lnT29):not(.lnT28){background:rgba(229,189,115,.14)}',
     '#lnPage{background:#00575b}#lnPage .lnTop{background:#00575b}#lnPage .lnTop .lnTT{color:#fff}',
+    '#lnPage{padding:0 clamp(6px,1.4vw,18px) 40px}#lnPage .lnTop{flex-wrap:wrap;row-gap:6px;padding:8px 0 6px}#lnPage .lnTop .lnTT{flex:1 1 140px;min-width:0}',
+    '#lnPage .lnArt{max-width:none}@media(min-width:980px){#lnPage .lnBody{grid-template-columns:240px minmax(0,1fr)}}',
+    '#lnPage .lnHead{padding:10px 110px 8px 14px}#lnPage .lnHead h2{font-size:clamp(18px,2.4vw,22px)!important}#lnPage .lnHead::after{width:100px;font-size:26px}',
+    '.lnTopTabs{display:flex;gap:6px;margin-left:auto}#lnPage .lnTopTabs .lnBtn{background:transparent!important;color:#fff!important;border:1px solid rgba(255,255,255,.45)!important}#lnPage .lnTopTabs .lnBtn.on{background:#fff!important;color:#006d6d!important;border-color:#fff!important}',
+    '@media(max-width:640px){.lnTopTabs{order:5;width:100%;margin-left:0}.lnTopTabs .lnBtn{flex:1}}',
+    '.lnOpenCard{display:flex;align-items:center;justify-content:space-between;gap:12px;background:#fff;color:#111;border:1px solid #80c5c5;border-left:5px solid #008b8b;border-radius:10px;padding:12px 14px}.lnOpenCard b{display:block;font:700 16px/1.3 Poppins,Arial,sans-serif;color:#006d6d}.lnOpenCard span{font-size:13px;color:#555}',
+    '.lnOpenCard .lnOpenNotes{background:#008b8b!important;color:#fff!important;border-color:#008b8b!important}',
+    '.lnRoot .lnHead h2{-webkit-text-fill-color:#111!important;background:none!important;opacity:1!important}',
     '#lnPage .lnTop .lnBack{background:#fff!important;color:#006d6d!important;border:1px solid #80c5c5!important}',
     '.lnRoot.lnEx{background:#fff;color:#111;border:1px solid #80c5c5;border-left:4px solid #008b8b;border-radius:6px}',
     '.lnRoot.lnEx .lnExH{color:#006d6d;font-family:Poppins,Arial,sans-serif}',
@@ -584,6 +592,7 @@
     var m = String(h || '').match(/^#notes\/([A-Z0-9_]+)(?:\/([a-z0-9_+-]+)(?:\/([^\s]*))?)?\/?$/i);
     return m ? { subj: m[1].toUpperCase(), slug: m[2] || '', unit: m[3] ? decodeURIComponent(m[3]) : '' } : null;
   }
+  var lessonCtx = null;
   function openPage(subj, slug, unit, push) {
     addCss();
     var pg = document.getElementById('lnPage');
@@ -602,6 +611,13 @@
     var hubB = document.createElement('button'); hubB.type = 'button'; hubB.className = 'lnBtn lnHubBtn'; hubB.textContent = '\ud83d\udcda Trans Hub';
     hubB.onclick = function () { openPage(subj, '', '', true); };
     if (slug) pg.querySelector('.lnTop').appendChild(hubB);
+    if (slug && lessonCtx) {
+      var ctx = lessonCtx, tb = document.createElement('div'); tb.className = 'lnTopTabs';
+      tb.innerHTML = '<button type="button" class="lnBtn on" aria-pressed="true">\ud83d\udcd6 Notes</button><button type="button" class="lnBtn" data-t="practice">\ud83c\udfaf Practice</button><button type="button" class="lnBtn" data-t="more">\ud83c\udfac Video</button>';
+      tb.onclick = function (e) { var t = e.target.closest('[data-t]'); if (!t) return; var w = t.getAttribute('data-t'); if (history.state && history.state.lnPage) history.back(); else closePage(); setTimeout(function () { ctx.pick(w); }, 0); };
+      pg.querySelector('.lnTop').appendChild(tb);
+    }
+    lessonCtx = null;
     if (!slug) { renderHubPage(pg, subj); return; }
     loadLessons(subj, slug).then(function (L) {
       if (!pageOpen) return;
@@ -739,18 +755,21 @@
       var notesHost = document.createElement('div'); panels.notes.appendChild(notesHost);
       notesHost.innerHTML = '<div class="lnEmpty">Loading the lecture notes\u2026</div>';
       var rendered = false;
-      function renderNotes() {
-        if (rendered) return; rendered = true;
-        getLesson(subj, info.slug).then(function (L) { if (notesHost.isConnected) renderInto(notesHost, L, null); })
-          .catch(function () { rendered = false; notesHost.innerHTML = '<div class="lnEmpty">These notes could not load. Check your connection, then open this tab again.</div>'; });
+      notesHost.innerHTML = '<div class="lnOpenCard"><div><b>\ud83d\udcd6 ' + esc(info.title || 'Lecture notes') + '</b><span>Full lecture notes, on the whole screen</span></div><button type="button" class="lnBtn lnOpenNotes">Open notes</button></div>';
+      function openFull() {
+        lessonCtx = { pick: function (t) { select(t, true); } };
+        openPage(subj, info.slug, '', true);
       }
-      function select(name) {
+      notesHost.querySelector('.lnOpenNotes').onclick = openFull;
+      function renderNotes(user) { if (user !== 'quiet') openFull(); }
+      function select(name, quiet) {
         tabs.querySelectorAll('.lnTab').forEach(function (b) { b.setAttribute('aria-selected', String(b.dataset.tab === name)); });
         Object.keys(panels).forEach(function (k) { panels[k].hidden = k !== name; });
         try { localStorage.setItem(TABKEY, name); } catch (e) {}
-        if (name === 'notes') renderNotes();
+        if (name === 'notes') renderNotes(quiet ? 'quiet' : '');
       }
       tabs.addEventListener('click', function (e) { var b = e.target.closest('.lnTab'); if (b) select(b.dataset.tab); });
+      area.addEventListener('ln-pick', function (e) { select(e.detail, true); });
       var saved = 'notes'; try { saved = localStorage.getItem(TABKEY) || 'notes'; } catch (e) {}
       select(panels[saved] ? saved : 'notes');
       // anything mounted later goes into its panel
