@@ -2357,13 +2357,13 @@
 "questionType": "MCQ",
 "stem": "Long-term use of a beta-blocker can lead to:",
 "choices": {
-"A": "Receptor up-regulation and rebound",
-"B": "Receptor down-regulation",
+"A": "Receptor up-regulation, rebound",
+"B": "Receptor down-regulation, tolerance",
 "C": "No change in receptor number",
 "D": "Loss of all beta receptors"
 },
 "correctAnswer": "A",
-"correctAnswerText": "Receptor up-regulation and rebound",
+"correctAnswerText": "Receptor up-regulation, rebound",
 "rationale": "Chronic blockade increases receptor number. Stopping suddenly exposes the extra receptors to catecholamines, causing tachycardia, hypertension or angina.",
 "choiceRationales": {
 "A": "Correct. Chronic blockade up-regulates beta receptors, so stopping suddenly can cause rebound tachycardia and angina.",
@@ -3373,9 +3373,9 @@
 "questionType": "MCQ",
 "stem": "What is the first-line drug for anaphylactic shock?",
 "choices": {
-"A": "IV diphenhydramine",
-"B": "IV hydrocortisone",
-"C": "Inhaled salbutamol",
+"A": "Intravenous diphenhydramine",
+"B": "Intravenous hydrocortisone",
+"C": "Inhaled salbutamol by nebulizer",
 "D": "Intramuscular epinephrine"
 },
 "correctAnswer": "D",
@@ -3764,8 +3764,8 @@
 "choices": {
 "A": "Bronchial beta-2 receptors",
 "B": "Renal and mesenteric D1 receptors",
-"C": "Vascular alpha-1 receptors",
-"D": "Cardiac beta-1 receptors"
+"C": "Vascular alpha-1 receptors in skin",
+"D": "Cardiac beta-1 receptors in the SA node"
 },
 "correctAnswer": "B",
 "correctAnswerText": "Renal and mesenteric D1 receptors",
@@ -4030,9 +4030,9 @@
 "stem": "Long-term metoclopramide use can cause:",
 "choices": {
 "A": "Tardive dyskinesia",
-"B": "Bradycardia",
-"C": "Hypoglycemia",
-"D": "Hypokalemia"
+"B": "Sinus bradycardia",
+"C": "Severe hypoglycemia",
+"D": "Low serum potassium"
 },
 "correctAnswer": "A",
 "correctAnswerText": "Tardive dyskinesia",
@@ -4719,11 +4719,11 @@
 "choices": {
 "A": "Blocks the action of oxytocin",
 "B": "Stimulates prolactin release",
-"C": "Inhibits pituitary prolactin release",
-"D": "Acts on breast tissue directly"
+"C": "Inhibits prolactin release",
+"D": "Acts directly on breast tissue"
 },
 "correctAnswer": "C",
-"correctAnswerText": "Inhibits pituitary prolactin release",
+"correctAnswerText": "Inhibits prolactin release",
 "rationale": "Dopamine from the hypothalamus acts on pituitary D2 receptors to suppress prolactin.",
 "choiceRationales": {
 "A": "Dopamine does not block oxytocin, which controls milk ejection, not milk production.",
@@ -5255,13 +5255,13 @@
 "questionType": "MCQ",
 "stem": "Why do selective COX-2 inhibitors carry a higher risk of heart attack and stroke?",
 "choices": {
-"A": "They lower prostacyclin but spare thromboxane",
-"B": "They lower blood pressure too much",
+"A": "They lower prostacyclin, spare thromboxane",
+"B": "They lower blood pressure far too much",
 "C": "They irreversibly inhibit platelets",
 "D": "They raise HDL cholesterol levels"
 },
 "correctAnswer": "A",
-"correctAnswerText": "They lower prostacyclin but spare thromboxane",
+"correctAnswerText": "They lower prostacyclin, spare thromboxane",
 "rationale": "COX-2 makes protective PGI2 in endothelium, while platelets use COX-1 for TXA2. Tipping the balance favours thrombosis.",
 "choiceRationales": {
 "A": "Correct. COX-2 inhibitors cut vascular PGI2 while platelet TXA2 (made by COX-1) continues, tilting the balance toward clotting.",
@@ -5645,10 +5645,10 @@
 "A": "It is a V2 receptor antagonist",
 "B": "It raises blood pressure more",
 "C": "It acts mainly at V1 receptors",
-"D": "It is V2-selective and longer-acting"
+"D": "It is V2-selective, longer-acting"
 },
 "correctAnswer": "D",
-"correctAnswerText": "It is V2-selective and longer-acting",
+"correctAnswerText": "It is V2-selective, longer-acting",
 "rationale": "Desmopressin acts on renal V2 receptors to insert aquaporins, with minimal V1 vasoconstriction.",
 "choiceRationales": {
 "A": "V2 antagonists such as tolvaptan cause water loss, the opposite of what DI needs.",
@@ -6782,12 +6782,12 @@
 "stem": "Why should allopurinol doses be reduced in a patient on azathioprine?",
 "choices": {
 "A": "It causes hyperkalemia with azathioprine",
-"B": "The two compete for kidney excretion",
+"B": "The two drugs compete for kidney excretion",
 "C": "It speeds up azathioprine metabolism",
-"D": "It blocks breakdown of azathioprine's active form"
+"D": "It blocks breakdown of 6-mercaptopurine"
 },
 "correctAnswer": "D",
-"correctAnswerText": "It blocks breakdown of azathioprine's active form",
+"correctAnswerText": "It blocks breakdown of 6-mercaptopurine",
 "rationale": "6-Mercaptopurine is broken down by xanthine oxidase. Blocking it raises levels and causes bone marrow suppression.",
 "choiceRationales": {
 "A": "Hyperkalemia is not the problem with this combination.",
@@ -6990,10 +6990,10 @@
 "questionType": "MCQ",
 "stem": "Repeated meperidine doses in renal failure can cause seizures because of:",
 "choices": {
-"A": "Histamine release",
+"A": "Release of histamine",
 "B": "Accumulation of normeperidine",
-"C": "Serotonin release",
-"D": "Morphine-6-glucuronide"
+"C": "Release of serotonin",
+"D": "Morphine-6-glucuronide buildup"
 },
 "correctAnswer": "B",
 "correctAnswerText": "Accumulation of normeperidine",
@@ -7050,13 +7050,13 @@
 "questionType": "MCQ",
 "stem": "Why may a patient need repeated naloxone doses after a methadone overdose?",
 "choices": {
-"A": "Naloxone is only given orally",
-"B": "Naloxone's action is shorter than methadone's",
+"A": "Naloxone can only be given orally",
+"B": "Naloxone wears off before methadone",
 "C": "Methadone is not reversed by naloxone",
 "D": "Naloxone is a partial agonist"
 },
 "correctAnswer": "B",
-"correctAnswerText": "Naloxone's action is shorter than methadone's",
+"correctAnswerText": "Naloxone wears off before methadone",
 "rationale": "Naloxone lasts about 1–2 hours, so respiratory depression can return; repeated doses or an infusion are needed.",
 "choiceRationales": {
 "A": "Naloxone is given IV, IM or intranasally.",
@@ -7080,9 +7080,9 @@
 "stem": "Naloxone given to an opioid-dependent patient will:",
 "choices": {
 "A": "Precipitate withdrawal",
-"B": "Have no effect",
-"C": "Cause euphoria",
-"D": "Deepen sedation"
+"B": "Have no effect at all",
+"C": "Cause marked euphoria",
+"D": "Deepen the sedation"
 },
 "correctAnswer": "A",
 "correctAnswerText": "Precipitate withdrawal",
@@ -7380,10 +7380,10 @@
 "A": "Inhibiting acetylcholine release",
 "B": "Competitive block of nicotinic receptors",
 "C": "Blocking calcium release in muscle",
-"D": "Persistent depolarization of the motor end plate"
+"D": "Persistent end-plate depolarization"
 },
 "correctAnswer": "D",
-"correctAnswerText": "Persistent depolarization of the motor end plate",
+"correctAnswerText": "Persistent end-plate depolarization",
 "rationale": "It acts like ACh but is not broken down by acetylcholinesterase, so the end plate stays depolarized (phase I block).",
 "choiceRationales": {
 "A": "Botulinum toxin blocks release.",
@@ -7407,9 +7407,9 @@
 "stem": "Prolonged apnea after succinylcholine suggests:",
 "choices": {
 "A": "Atypical plasma cholinesterase",
-"B": "Liver induction",
-"C": "Myasthenia gravis",
-"D": "Malignant hyperthermia"
+"B": "Hepatic enzyme induction",
+"C": "Undiagnosed myasthenia gravis",
+"D": "Malignant hyperthermia trait"
 },
 "correctAnswer": "A",
 "correctAnswerText": "Atypical plasma cholinesterase",
@@ -7651,10 +7651,10 @@
 "A": "GABA-A receptor chloride channels",
 "B": "The enzyme GABA transaminase",
 "C": "Fast voltage-gated sodium channels",
-"D": "The alpha-2-delta calcium channel subunit"
+"D": "The alpha-2-delta calcium subunit"
 },
 "correctAnswer": "D",
-"correctAnswerText": "The alpha-2-delta calcium channel subunit",
+"correctAnswerText": "The alpha-2-delta calcium subunit",
 "rationale": "Despite their names, they do not act on GABA receptors. They reduce calcium entry and transmitter release.",
 "choiceRationales": {
 "A": "Despite their names, they do not act on GABA-A receptors.",
@@ -8310,13 +8310,13 @@
 "questionType": "MCQ",
 "stem": "Compared with chlorpromazine, haloperidol causes:",
 "choices": {
-"A": "More EPS, less sedation and hypotension",
-"B": "Less EPS and more sedation",
+"A": "More EPS, less sedation",
+"B": "Less EPS, more sedation",
 "C": "Stronger anticholinergic effects",
 "D": "Much more weight gain"
 },
 "correctAnswer": "A",
-"correctAnswerText": "More EPS, less sedation and hypotension",
+"correctAnswerText": "More EPS, less sedation",
 "rationale": "High-potency agents bind D2 strongly with little action at muscarinic, H1 and alpha-1 receptors.",
 "choiceRationales": {
 "A": "Correct. High-potency haloperidol binds D2 strongly, causing more EPS but fewer sedative and hypotensive effects.",
@@ -8640,12 +8640,12 @@
 "stem": "A patient on phenelzine eats aged cheese and develops a severe headache and very high blood pressure. Why?",
 "choices": {
 "A": "Cheese blocks phenelzine metabolism",
-"B": "Tyramine then releases excess norepinephrine",
+"B": "Tyramine releases excess norepinephrine",
 "C": "Tyramine blocks serotonin reuptake",
 "D": "Phenelzine blocks alpha-1 receptors"
 },
 "correctAnswer": "B",
-"correctAnswerText": "Tyramine then releases excess norepinephrine",
+"correctAnswerText": "Tyramine releases excess norepinephrine",
 "rationale": "Gut and liver MAO normally destroys tyramine. With it inhibited, tyramine reaches nerve endings and releases norepinephrine.",
 "choiceRationales": {
 "A": "The cheese reaction comes from tyramine, not from changes in phenelzine metabolism.",
@@ -8702,10 +8702,10 @@
 "A": "Theophylline",
 "B": "Caffeine",
 "C": "Acetazolamide",
-"D": "Hydrochlorothiazide"
+"D": "Thiazides"
 },
 "correctAnswer": "D",
-"correctAnswerText": "Hydrochlorothiazide",
+"correctAnswerText": "Thiazides",
 "rationale": "Thiazides cause sodium loss, and the proximal tubule then reabsorbs more sodium and lithium. NSAIDs and ACE inhibitors do the same.",
 "choiceRationales": {
 "A": "Theophylline lowers lithium levels.",
@@ -9636,13 +9636,13 @@
 "questionType": "MCQ",
 "stem": "Which finding best predicts benefit from anti-IL-5 therapy?",
 "choices": {
-"A": "A normal sputum",
-"B": "A high blood eosinophil count",
+"A": "A normal sputum smear",
+"B": "High blood eosinophils",
 "C": "A high neutrophil count",
-"D": "A low IgE level"
+"D": "A low serum IgE level"
 },
 "correctAnswer": "B",
-"correctAnswerText": "A high blood eosinophil count",
+"correctAnswerText": "High blood eosinophils",
 "rationale": "Anti-IL-5 agents lower eosinophils, so they work best in eosinophilic asthma.",
 "choiceRationales": {
 "A": "Normal sputum gives no guide.",
@@ -10308,13 +10308,13 @@
 "questionType": "MCQ",
 "stem": "In Addison disease, fludrocortisone is added to hydrocortisone to:",
 "choices": {
-"A": "Replace aldosterone and correct salt loss",
+"A": "Replace aldosterone, correct salt loss",
 "B": "Suppress ACTH secretion completely",
-"C": "Treat fasting hypoglycemia",
-"D": "Boost its anti-inflammatory effect"
+"C": "Treat fasting hypoglycemia episodes",
+"D": "Boost the anti-inflammatory effect"
 },
 "correctAnswer": "A",
-"correctAnswerText": "Replace aldosterone and correct salt loss",
+"correctAnswerText": "Replace aldosterone, correct salt loss",
 "rationale": "Primary adrenal failure loses both cortisol and aldosterone, so a mineralocorticoid is needed.",
 "choiceRationales": {
 "A": "Correct. Fludrocortisone is a potent mineralocorticoid that replaces aldosterone and corrects salt loss.",
@@ -10431,12 +10431,12 @@
 "stem": "Giving a daily glucocorticoid dose in the morning reduces adrenal suppression because:",
 "choices": {
 "A": "It is excreted faster in the morning",
-"B": "It avoids food interactions",
+"B": "It avoids interactions with food",
 "C": "It is absorbed better in the morning",
-"D": "It matches the natural morning cortisol peak"
+"D": "It mimics the morning cortisol peak"
 },
 "correctAnswer": "D",
-"correctAnswerText": "It matches the natural morning cortisol peak",
+"correctAnswerText": "It mimics the morning cortisol peak",
 "rationale": "A morning dose leaves the evening low that lets the pituitary release ACTH overnight.",
 "choiceRationales": {
 "A": "Excretion timing is not the reason.",
@@ -10491,12 +10491,12 @@
 "stem": "A patient on prednisone 20 mg daily for 6 weeks stops abruptly. What is the main risk?",
 "choices": {
 "A": "Rising blood pressure",
-"B": "Acute adrenal insufficiency",
+"B": "Acute adrenal crisis",
 "C": "Rising blood glucose",
 "D": "New Cushing syndrome"
 },
 "correctAnswer": "B",
-"correctAnswerText": "Acute adrenal insufficiency",
+"correctAnswerText": "Acute adrenal crisis",
 "rationale": "Weeks of steroid suppress ACTH and the adrenals atrophy, so a taper is needed.",
 "choiceRationales": {
 "A": "Blood pressure tends to fall in adrenal insufficiency.",
@@ -10917,12 +10917,12 @@
 "stem": "In congenital adrenal hyperplasia from 21-hydroxylase deficiency, glucocorticoids are given to:",
 "choices": {
 "A": "Stimulate the adrenal gland to grow",
-"B": "Replace cortisol and suppress ACTH-driven androgens",
+"B": "Replace cortisol and suppress ACTH",
 "C": "Increase adrenal androgen production",
 "D": "Block aldosterone receptors in the kidney"
 },
 "correctAnswer": "B",
-"correctAnswerText": "Replace cortisol and suppress ACTH-driven androgens",
+"correctAnswerText": "Replace cortisol and suppress ACTH",
 "rationale": "Restoring feedback lowers ACTH, reducing adrenal androgen excess.",
 "choiceRationales": {
 "A": "Glucocorticoids suppress the adrenal through ACTH; they do not stimulate it.",
@@ -11071,10 +11071,10 @@
 "questionType": "MCQ",
 "stem": "How is methotrexate usually dosed for rheumatoid arthritis?",
 "choices": {
-"A": "Only during flares",
+"A": "Daily, only during flares",
 "B": "Once weekly, with folic acid",
-"C": "Daily at high dose",
-"D": "Monthly by infusion"
+"C": "Daily at a high dose",
+"D": "Monthly by IV infusion"
 },
 "correctAnswer": "B",
 "correctAnswerText": "Once weekly, with folic acid",
@@ -11160,10 +11160,10 @@
 "questionType": "MCQ",
 "stem": "Methotrexate is contraindicated in pregnancy because it is:",
 "choices": {
-"A": "Too weakly absorbed",
-"B": "Inactive in women",
+"A": "Too weakly absorbed orally",
+"B": "Inactive in female patients",
 "C": "Teratogenic and abortifacient",
-"D": "Excreted in urine"
+"D": "Excreted unchanged in urine"
 },
 "correctAnswer": "C",
 "correctAnswerText": "Teratogenic and abortifacient",
@@ -11525,12 +11525,12 @@
 "stem": "Which is the most common dose-limiting effect of colchicine?",
 "choices": {
 "A": "Raised blood pressure",
-"B": "Excess hair growth",
+"B": "Excess facial hair growth",
 "C": "High blood sugar",
-"D": "Diarrhea and abdominal pain"
+"D": "Diarrhea and cramps"
 },
 "correctAnswer": "D",
-"correctAnswerText": "Diarrhea and abdominal pain",
+"correctAnswerText": "Diarrhea and cramps",
 "rationale": "GI upset appears first; severe overdose causes multiorgan failure.",
 "choiceRationales": {
 "A": "Hypertension is not a typical effect of colchicine at usual doses.",
@@ -11951,10 +11951,10 @@
 "A": "Thiazide diuretics",
 "B": "Osmotic diuretics",
 "C": "Loop diuretics",
-"D": "Potassium-sparing agents"
+"D": "K-sparing agents"
 },
 "correctAnswer": "D",
-"correctAnswerText": "Potassium-sparing agents",
+"correctAnswerText": "K-sparing agents",
 "rationale": "The collecting duct reabsorbs only about 2–5% of filtered sodium.",
 "choiceRationales": {
 "A": "Thiazides act in the distal tubule (about 5 to 10% of sodium) and are moderately effective.",
@@ -12099,10 +12099,10 @@
 "questionType": "MCQ",
 "stem": "The risk of loop diuretic ototoxicity rises with:",
 "choices": {
-"A": "Use with thiazides only",
+"A": "Combined use with thiazides",
 "B": "High IV doses with aminoglycosides",
-"C": "Low oral doses",
-"D": "Young healthy patients"
+"C": "Low oral maintenance doses",
+"D": "Young patients with normal kidneys"
 },
 "correctAnswer": "B",
 "correctAnswerText": "High IV doses with aminoglycosides",
@@ -12131,12 +12131,12 @@
 "stem": "Which diuretic is used to reduce calcium kidney stones in hypercalciuria?",
 "choices": {
 "A": "Furosemide",
-"B": "Hydrochlorothiazide",
+"B": "Thiazides",
 "C": "Mannitol",
 "D": "Acetazolamide"
 },
 "correctAnswer": "B",
-"correctAnswerText": "Hydrochlorothiazide",
+"correctAnswerText": "Thiazides",
 "rationale": "Thiazides increase distal calcium reabsorption, lowering urine calcium.",
 "choiceRationales": {
 "A": "Loops increase calcium loss.",
@@ -12461,13 +12461,13 @@
 "questionType": "MCQ",
 "stem": "Spironolactone is the diuretic of choice for ascites in cirrhosis because:",
 "choices": {
-"A": "It is the strongest diuretic",
-"B": "It lowers blood ammonia",
+"A": "It is the strongest diuretic available",
+"B": "It lowers blood ammonia levels",
 "C": "It never causes hyperkalemia",
-"D": "High aldosterone drives sodium retention"
+"D": "Aldosterone drives sodium retention"
 },
 "correctAnswer": "D",
-"correctAnswerText": "High aldosterone drives sodium retention",
+"correctAnswerText": "Aldosterone drives sodium retention",
 "rationale": "Cirrhosis activates the RAAS, so blocking aldosterone works well; furosemide is often added.",
 "choiceRationales": {
 "A": "Spironolactone is a weak diuretic on its own; loop diuretics are stronger.",
@@ -12761,9 +12761,9 @@
 "questionType": "MCQ",
 "stem": "How do thiazides reduce urine volume in nephrogenic diabetes insipidus?",
 "choices": {
-"A": "They block aquaporins",
+"A": "They block collecting-duct aquaporins",
 "B": "They boost proximal reabsorption",
-"C": "They act like ADH",
+"C": "They act like ADH on V2 receptors",
 "D": "They raise ADH release"
 },
 "correctAnswer": "B",
@@ -12888,10 +12888,10 @@
 "A": "Stroke volume alone",
 "B": "Heart rate alone",
 "C": "Central venous return",
-"D": "Peripheral vascular resistance"
+"D": "Vascular resistance"
 },
 "correctAnswer": "D",
-"correctAnswerText": "Peripheral vascular resistance",
+"correctAnswerText": "Vascular resistance",
 "rationale": "Antihypertensives lower one or both: cardiac output or resistance.",
 "choiceRationales": {
 "A": "Stroke volume is part of cardiac output, so it is already in the equation.",
@@ -13433,8 +13433,8 @@
 "questionType": "MCQ",
 "stem": "In acute aortic dissection, which drug is given first to lower heart rate and shear stress?",
 "choices": {
-"A": "IV furosemide",
-"B": "IV hydralazine",
+"A": "IV furosemide bolus",
+"B": "IV hydralazine bolus",
 "C": "Oral nifedipine",
 "D": "IV esmolol or labetalol"
 },
@@ -14529,7 +14529,7 @@
 "choices": {
 "A": "Long-acting oral nitrates",
 "B": "ACE inhibitors and beta blockers",
-"C": "Dobutamine and milrinone",
+"C": "Dobutamine and milrinone infusions",
 "D": "Digoxin and loop diuretics"
 },
 "correctAnswer": "B",
@@ -14621,12 +14621,12 @@
 "stem": "Digoxin slows ventricular rate in atrial fibrillation mainly by:",
 "choices": {
 "A": "Prolonging the QT interval",
-"B": "Increasing vagal tone at the AV node",
-"C": "Blocking sodium channels",
-"D": "Blocking beta receptors"
+"B": "Raising vagal tone at the AV node",
+"C": "Blocking cardiac sodium channels",
+"D": "Blocking cardiac beta receptors"
 },
 "correctAnswer": "B",
-"correctAnswerText": "Increasing vagal tone at the AV node",
+"correctAnswerText": "Raising vagal tone at the AV node",
 "rationale": "Its parasympathomimetic effect slows AV conduction, but it works poorly during exercise.",
 "choiceRationales": {
 "A": "Digoxin actually shortens the QT interval; QT prolongation is a class III effect.",
@@ -14895,13 +14895,13 @@
 "questionType": "MCQ",
 "stem": "Hydralazine with isosorbide dinitrate in HFrEF reduces:",
 "choices": {
-"A": "Potassium levels",
-"B": "Only heart rate",
-"C": "Only contractility",
-"D": "Both afterload and preload"
+"A": "Serum potassium levels",
+"B": "Heart rate alone",
+"C": "Contractility alone",
+"D": "Afterload and preload"
 },
 "correctAnswer": "D",
-"correctAnswerText": "Both afterload and preload",
+"correctAnswerText": "Afterload and preload",
 "rationale": "Hydralazine dilates arterioles and nitrates dilate veins; the combination helps especially in Black patients.",
 "choiceRationales": {
 "A": "Neither drug has a meaningful effect on potassium levels.",
@@ -15236,11 +15236,11 @@
 "choices": {
 "A": "Ibutilide given intravenously",
 "B": "Flecainide for rhythm control",
-"C": "Beta blockers, diltiazem or verapamil",
+"C": "Beta blockers or diltiazem",
 "D": "Lidocaine given intravenously"
 },
 "correctAnswer": "C",
-"correctAnswerText": "Beta blockers, diltiazem or verapamil",
+"correctAnswerText": "Beta blockers or diltiazem",
 "rationale": "They slow AV conduction; digoxin is added if needed.",
 "choiceRationales": {
 "A": "Ibutilide is used to convert atrial fibrillation to sinus rhythm, not for long-term rate control.",
@@ -15983,7 +15983,7 @@
 "A": "Gray baby syndrome in infants",
 "B": "Tooth staining in children",
 "C": "Thrombocytopenia, serotonin syndrome",
-"D": "Ototoxicity and nephrotoxicity"
+"D": "Ototoxicity and nephrotoxicity in adults"
 },
 "correctAnswer": "C",
 "correctAnswerText": "Thrombocytopenia, serotonin syndrome",
@@ -16197,11 +16197,11 @@
 "choices": {
 "A": "Intravenous vancomycin",
 "B": "Oral ciprofloxacin",
-"C": "Oral vancomycin or fidaxomicin",
+"C": "Oral vancomycin",
 "D": "Oral clindamycin"
 },
 "correctAnswer": "C",
-"correctAnswerText": "Oral vancomycin or fidaxomicin",
+"correctAnswerText": "Oral vancomycin",
 "rationale": "Oral vancomycin stays in the gut; IV vancomycin does not reach the colon.",
 "choiceRationales": {
 "A": "IV vancomycin does not reach the colon in useful amounts.",
@@ -16817,7 +16817,7 @@
 "questionType": "MCQ",
 "stem": "Pyridoxine is given with isoniazid to prevent:",
 "choices": {
-"A": "Hyperuricemia",
+"A": "Hyperuricemia and gout",
 "B": "Optic neuritis",
 "C": "Hepatotoxicity",
 "D": "Peripheral neuropathy"
@@ -16943,7 +16943,7 @@
 "choices": {
 "A": "Streptomycin only",
 "B": "Isoniazid and rifampicin",
-"C": "Pyrazinamide only",
+"C": "Pyrazinamide and ethambutol",
 "D": "Ethambutol only"
 },
 "correctAnswer": "B",
@@ -17157,12 +17157,12 @@
 "stem": "Ketoconazole can cause gynecomastia because it:",
 "choices": {
 "A": "Inhibits aromatase only",
-"B": "Inhibits human steroid synthesis",
-"C": "Stimulates prolactin",
+"B": "Inhibits steroid synthesis",
+"C": "Stimulates prolactin release",
 "D": "Blocks estrogen receptors"
 },
 "correctAnswer": "B",
-"correctAnswerText": "Inhibits human steroid synthesis",
+"correctAnswerText": "Inhibits steroid synthesis",
 "rationale": "It inhibits CYP enzymes in adrenal and gonadal steroidogenesis.",
 "choiceRationales": {
 "A": "Ketoconazole blocks several steroidogenic enzymes, not aromatase alone.",
@@ -17219,9 +17219,9 @@
 "stem": "The main toxicity of flucytosine is:",
 "choices": {
 "A": "Bone marrow suppression",
-"B": "Ototoxicity",
+"B": "Ototoxicity and vertigo",
 "C": "Optic neuritis",
-"D": "Red man syndrome"
+"D": "Red man syndrome rash"
 },
 "correctAnswer": "A",
 "correctAnswerText": "Bone marrow suppression",
@@ -17931,13 +17931,13 @@
 "questionType": "MCQ",
 "stem": "Mefloquine should be avoided in patients with:",
 "choices": {
-"A": "Gout on allopurinol",
+"A": "Gout treated with allopurinol",
 "B": "Mild intermittent asthma",
 "C": "Well-controlled hypertension",
-"D": "A history of psychosis or seizures"
+"D": "Past psychosis or seizures"
 },
 "correctAnswer": "D",
-"correctAnswerText": "A history of psychosis or seizures",
+"correctAnswerText": "Past psychosis or seizures",
 "rationale": "Mefloquine can cause anxiety, psychosis and seizures.",
 "choiceRationales": {
 "A": "Gout and allopurinol do not interact with mefloquine.",
@@ -18089,10 +18089,10 @@
 "A": "Primaquine alone for 14 days",
 "B": "Doxycycline alone for 7 days",
 "C": "No drug, since vivax is mild",
-"D": "A blood schizonticide plus primaquine"
+"D": "Chloroquine plus primaquine"
 },
 "correctAnswer": "D",
-"correctAnswerText": "A blood schizonticide plus primaquine",
+"correctAnswerText": "Chloroquine plus primaquine",
 "rationale": "Chloroquine or an ACT clears the blood; primaquine prevents relapse.",
 "choiceRationales": {
 "A": "Primaquine is weak against blood stages, so used alone it would not clear the acute attack.",
@@ -18148,9 +18148,9 @@
 "questionType": "MCQ",
 "stem": "Patients on metronidazole should avoid alcohol because of:",
 "choices": {
-"A": "New-onset seizures",
+"A": "New-onset tonic seizures",
 "B": "A disulfiram-like reaction",
-"C": "Severe hypoglycemia",
+"C": "Severe fasting hypoglycemia",
 "D": "Acute liver necrosis"
 },
 "correctAnswer": "B",
@@ -18398,13 +18398,13 @@
 "questionType": "MCQ",
 "stem": "High-dose methotrexate is followed by leucovorin to:",
 "choices": {
-"A": "Rescue normal cells by bypassing DHFR",
-"B": "Increase methotrexate effect",
+"A": "Rescue normal cells past DHFR",
+"B": "Increase the methotrexate effect",
 "C": "Prevent hemorrhagic cystitis",
-"D": "Speed excretion"
+"D": "Speed renal excretion of the drug"
 },
 "correctAnswer": "A",
-"correctAnswerText": "Rescue normal cells by bypassing DHFR",
+"correctAnswerText": "Rescue normal cells past DHFR",
 "rationale": "Urine alkalinization and hydration also speed methotrexate excretion.",
 "choiceRationales": {
 "A": "Correct. Leucovorin is already-reduced folate, so normal cells can make DNA even though DHFR is blocked.",
@@ -18774,8 +18774,8 @@
 "choices": {
 "A": "Only when pain occurs",
 "B": "30–60 minutes before breakfast",
-"C": "At bedtime with a snack",
-"D": "Right after each meal"
+"C": "At bedtime with a light snack",
+"D": "Right after each main meal"
 },
 "correctAnswer": "B",
 "correctAnswerText": "30–60 minutes before breakfast",
@@ -19171,11 +19171,11 @@
 "choices": {
 "A": "Activating gut opioid receptors",
 "B": "Blocking tumor necrosis factor",
-"C": "Acting topically on the colonic lining",
+"C": "Acting topically on the colon",
 "D": "Killing bacteria in the colon"
 },
 "correctAnswer": "C",
-"correctAnswerText": "Acting topically on the colonic lining",
+"correctAnswerText": "Acting topically on the colon",
 "rationale": "Formulations release it in the colon.",
 "choiceRationales": {
 "A": "Mesalamine has no opioid action; loperamide is the opioid used for diarrhea.",
@@ -19445,10 +19445,10 @@
 "A": "Give aspirin and keep going",
 "B": "Switch to PTU and continue",
 "C": "Double the methimazole dose",
-"D": "Stop it and check a white cell count"
+"D": "Stop it and check the WBC"
 },
 "correctAnswer": "D",
-"correctAnswerText": "Stop it and check a white cell count",
+"correctAnswerText": "Stop it and check the WBC",
 "rationale": "These may be signs of agranulocytosis.",
 "choiceRationales": {
 "A": "Continuing without a blood count risks missing life-threatening agranulocytosis.",
@@ -19691,8 +19691,8 @@
 "stem": "Raloxifene reduces vertebral fractures and also:",
 "choices": {
 "A": "Lowers breast cancer risk, raises clots",
-"B": "Relieves menopausal hot flushes",
-"C": "Raises breast cancer risk",
+"B": "Relieves menopausal hot flushes well",
+"C": "Raises the risk of breast cancer",
 "D": "Raises endometrial cancer risk"
 },
 "correctAnswer": "A",
@@ -19754,11 +19754,11 @@
 "choices": {
 "A": "Calcitonin nasal spray",
 "B": "Vitamin D on its own",
-"C": "An anabolic like teriparatide",
+"C": "Teriparatide injections",
 "D": "Raloxifene on its own"
 },
 "correctAnswer": "C",
-"correctAnswerText": "An anabolic like teriparatide",
+"correctAnswerText": "Teriparatide injections",
 "rationale": "Anabolic therapy followed by an antiresorptive gives the largest gains.",
 "choiceRationales": {
 "A": "Calcitonin has weak effects on fracture risk and is not first-line.",
@@ -19939,12 +19939,12 @@
 "stem": "Insulin glargine gives a peakless profile because it:",
 "choices": {
 "A": "It contains protamine to slow release",
-"B": "It precipitates in tissue and dissolves slowly",
+"B": "It precipitates and dissolves slowly",
 "C": "It binds albumin in the circulation",
 "D": "It is a monomer absorbed quickly"
 },
 "correctAnswer": "B",
-"correctAnswerText": "It precipitates in tissue and dissolves slowly",
+"correctAnswerText": "It precipitates and dissolves slowly",
 "rationale": "Its acidic solution forms microprecipitates under the skin; it should not be mixed with other insulins.",
 "choiceRationales": {
 "A": "Protamine is what slows NPH insulin.",
@@ -20151,10 +20151,10 @@
 "questionType": "MCQ",
 "stem": "Repaglinide is suited to a patient with irregular meals because it:",
 "choices": {
-"A": "Is given by injection",
+"A": "Is given only by IV injection",
 "B": "Never causes hypoglycemia",
 "C": "Acts fast and briefly with meals",
-"D": "Lasts a full 24 hours"
+"D": "Lasts a full 24 hours or more"
 },
 "correctAnswer": "C",
 "correctAnswerText": "Acts fast and briefly with meals",
@@ -20368,13 +20368,13 @@
 "questionType": "MCQ",
 "stem": "GLP-1 agonists cause weight loss mainly by:",
 "choices": {
-"A": "Slowing gastric emptying and reducing appetite",
-"B": "Inhibiting fat absorption",
+"A": "Slowing gastric emptying, curbing appetite",
+"B": "Inhibiting intestinal fat absorption",
 "C": "Raising metabolic rate through thyroid",
-"D": "Increasing urinary glucose"
+"D": "Increasing urinary glucose excretion"
 },
 "correctAnswer": "A",
-"correctAnswerText": "Slowing gastric emptying and reducing appetite",
+"correctAnswerText": "Slowing gastric emptying, curbing appetite",
 "rationale": "Nausea is common early.",
 "choiceRationales": {
 "A": "Correct. Satiety and slower emptying.",
@@ -20648,12 +20648,12 @@
 "stem": "17α-alkylation of testosterone (as in methyltestosterone) mainly:",
 "choices": {
 "A": "Prevents conversion to DHT",
-"B": "Allows oral use by slowing hepatic metabolism",
+"B": "Allows oral use by slowing metabolism",
 "C": "Turns it into a progestin",
 "D": "Makes the drug a pure anabolic agent"
 },
 "correctAnswer": "B",
-"correctAnswerText": "Allows oral use by slowing hepatic metabolism",
+"correctAnswerText": "Allows oral use by slowing metabolism",
 "rationale": "Alkylated androgens survive first-pass metabolism but carry a risk of cholestatic jaundice and liver tumors.",
 "choiceRationales": {
 "A": "Not the purpose of alkylation.",
@@ -20708,9 +20708,9 @@
 "stem": "Which effect of estrogen raises the risk of venous thrombosis?",
 "choices": {
 "A": "More hepatic clotting factors",
-"B": "Lower plasma fibrinogen",
+"B": "Lower plasma fibrinogen levels",
 "C": "Lower plasma HDL levels",
-"D": "Higher antithrombin III"
+"D": "Higher antithrombin III levels"
 },
 "correctAnswer": "A",
 "correctAnswerText": "More hepatic clotting factors",
@@ -20767,13 +20767,13 @@
 "questionType": "MCQ",
 "stem": "A 15-year-old girl has primary hypogonadism and no breast development. Estrogen replacement should be:",
 "choices": {
-"A": "Low dose, raised slowly, progestin added later",
+"A": "Low dose, raised slowly",
 "B": "Full adult dose from the start",
 "C": "Given together with testosterone",
 "D": "Withheld until she turns 18"
 },
 "correctAnswer": "A",
-"correctAnswerText": "Low dose, raised slowly, progestin added later",
+"correctAnswerText": "Low dose, raised slowly",
 "rationale": "Slow increases mimic puberty and allow growth before the epiphyses close.",
 "choiceRationales": {
 "A": "Correct. A low starting dose mimics normal puberty and allows full height gain; a progestin is added once bleeding starts or after about 2 years.",
@@ -20858,13 +20858,13 @@
 "questionType": "MCQ",
 "stem": "The main contraceptive action of combined oral contraceptives is:",
 "choices": {
-"A": "Blocking the LH surge and ovulation",
+"A": "Blocking the LH surge",
 "B": "Preventing implantation only",
 "C": "Killing sperm in the vagina",
 "D": "Raising FSH secretion"
 },
 "correctAnswer": "A",
-"correctAnswerText": "Blocking the LH surge and ovulation",
+"correctAnswerText": "Blocking the LH surge",
 "rationale": "Thickened cervical mucus and endometrial changes add to this.",
 "choiceRationales": {
 "A": "Correct. Estrogen and progestin feedback suppresses the midcycle LH surge, so ovulation does not happen.",
@@ -20890,16 +20890,16 @@
 "A": "Gallstone disease",
 "B": "High blood pressure",
 "C": "Deep vein thrombosis",
-"D": "Ovarian and endometrial cancer"
+"D": "Ovarian cancer"
 },
 "correctAnswer": "D",
-"correctAnswerText": "Ovarian and endometrial cancer",
+"correctAnswerText": "Ovarian cancer",
 "rationale": "The protection against ovarian and endometrial cancer lasts years after stopping.",
 "choiceRationales": {
 "A": "Estrogen raises cholesterol in bile and slightly increases gallstone risk.",
 "B": "Combined pills can raise blood pressure in some women.",
 "C": "The estrogen in combined pills raises the risk of venous thrombosis.",
-"D": "Correct. Fewer ovulations and progestin effects on the endometrium lower the risk of both cancers."
+"D": "Correct. Fewer ovulations and progestin effects lower the risk of ovarian cancer, and also of endometrial cancer."
 },
 "questionBankCategory": "GENERATED",
 "origin": "GENERATED",
@@ -20978,11 +20978,11 @@
 "choices": {
 "A": "Venous blood clots",
 "B": "Rising blood pressure",
-"C": "Irregular breakthrough bleeding",
+"C": "Breakthrough bleeding",
 "D": "Hair loss on the scalp"
 },
 "correctAnswer": "C",
-"correctAnswerText": "Irregular breakthrough bleeding",
+"correctAnswerText": "Breakthrough bleeding",
 "rationale": "Unpredictable spotting is common, especially in the first months.",
 "choiceRationales": {
 "A": "Progestin-only methods carry little clot risk compared with estrogen-containing pills.",
@@ -21009,11 +21009,11 @@
 "choices": {
 "A": "Clomiphene to restart ovulation",
 "B": "Testosterone injections",
-"C": "High-dose combined pills, then a taper",
+"C": "High-dose combined pills",
 "D": "Bromocriptine by mouth"
 },
 "correctAnswer": "C",
-"correctAnswerText": "High-dose combined pills, then a taper",
+"correctAnswerText": "High-dose combined pills",
 "rationale": "Estrogen stabilises the endometrium quickly; the progestin then lets it shed in an orderly way.",
 "choiceRationales": {
 "A": "Clomiphene induces ovulation and does not stop acute bleeding.",
@@ -21219,12 +21219,12 @@
 "stem": "Clomiphene induces ovulation by:",
 "choices": {
 "A": "Directly stimulating the ovary",
-"B": "Blocking hypothalamic estrogen feedback",
+"B": "Blocking estrogen feedback",
 "C": "Lowering prolactin release",
 "D": "Acting as an FSH analog"
 },
 "correctAnswer": "B",
-"correctAnswerText": "Blocking hypothalamic estrogen feedback",
+"correctAnswerText": "Blocking estrogen feedback",
 "rationale": "The brain senses less estrogen and releases more gonadotropins.",
 "choiceRationales": {
 "A": "Clomiphene acts centrally; gonadotropins such as FSH act directly on the ovary.",
@@ -21456,13 +21456,13 @@
 "questionType": "MCQ",
 "stem": "Flutamide is added when starting leuprolide for prostate cancer to:",
 "choices": {
-"A": "Block the initial testosterone flare",
-"B": "Inhibit DHT synthesis",
-"C": "Prevent hot flushes",
-"D": "Increase LH release"
+"A": "Block the testosterone flare",
+"B": "Inhibit DHT synthesis fully",
+"C": "Prevent hot flushes in men",
+"D": "Increase LH release further"
 },
 "correctAnswer": "A",
-"correctAnswerText": "Block the initial testosterone flare",
+"correctAnswerText": "Block the testosterone flare",
 "rationale": "Androgen receptor blockade prevents bone pain and other flare symptoms.",
 "choiceRationales": {
 "A": "Correct. Leuprolide first raises testosterone, and flutamide blocks androgen receptors during that flare.",
@@ -21576,13 +21576,13 @@
 "questionType": "MCQ",
 "stem": "A woman receiving magnesium sulfate loses her patellar reflexes. What should be done?",
 "choices": {
-"A": "Add a terbutaline dose",
-"B": "Stop it and give calcium gluconate",
+"A": "Add a dose of terbutaline",
+"B": "Stop it, give calcium gluconate",
 "C": "Increase the infusion rate",
 "D": "Start an oxytocin drip"
 },
 "correctAnswer": "B",
-"correctAnswerText": "Stop it and give calcium gluconate",
+"correctAnswerText": "Stop it, give calcium gluconate",
 "rationale": "Loss of reflexes comes before respiratory depression in magnesium toxicity.",
 "choiceRationales": {
 "A": "Terbutaline is a tocolytic and does not reverse magnesium toxicity.",
@@ -21606,12 +21606,12 @@
 "stem": "Indomethacin used as a tocolytic after 32 weeks can cause:",
 "choices": {
 "A": "Neonatal high blood glucose",
-"B": "Early closure of the fetal ductus",
-"C": "Fetal tachycardia",
+"B": "Early ductus arteriosus closure",
+"C": "Persistent fetal tachycardia",
 "D": "Maternal hypertension"
 },
 "correctAnswer": "B",
-"correctAnswerText": "Early closure of the fetal ductus",
+"correctAnswerText": "Early ductus arteriosus closure",
 "rationale": "Prostaglandins keep the ductus open; NSAIDs remove that effect.",
 "choiceRationales": {
 "A": "Neonatal hypoglycemia, not hyperglycemia, is linked to beta-agonist tocolytics.",
@@ -21848,12 +21848,12 @@
 "stem": "In pregnancy, a fall in serum albumin has which effect on a highly albumin-bound drug?",
 "choices": {
 "A": "Less free drug in the plasma",
-"B": "More free drug, though totals look low",
+"B": "More free drug, low total levels",
 "C": "No change in drug binding",
 "D": "Higher total drug levels"
 },
 "correctAnswer": "B",
-"correctAnswerText": "More free drug, though totals look low",
+"correctAnswerText": "More free drug, low total levels",
 "rationale": "Measured total levels can mislead; free levels matter.",
 "choiceRationales": {
 "A": "The free fraction rises, not falls, when albumin is low.",
@@ -21877,12 +21877,12 @@
 "stem": "Increased renal blood flow and GFR in pregnancy mean that drugs like ampicillin:",
 "choices": {
 "A": "Are cleared more slowly than usual",
-"B": "Are cleared faster and may need more dosing",
+"B": "Are cleared faster, may need more",
 "C": "Build up and need lower doses",
 "D": "Are not affected by pregnancy"
 },
 "correctAnswer": "B",
-"correctAnswerText": "Are cleared faster and may need more dosing",
+"correctAnswerText": "Are cleared faster, may need more",
 "rationale": "GFR rises by about 50% in pregnancy.",
 "choiceRationales": {
 "A": "Clearance rises in pregnancy, not falls.",
@@ -21910,10 +21910,10 @@
 "A": "Functional deficits alone",
 "B": "Major limb reduction defects",
 "C": "Growth restriction alone",
-"D": "All-or-none: embryo loss or no effect"
+"D": "All-or-none effect"
 },
 "correctAnswer": "D",
-"correctAnswerText": "All-or-none: embryo loss or no effect",
+"correctAnswerText": "All-or-none effect",
 "rationale": "Organ malformations come mostly from exposure during organogenesis, weeks 3 to 8.",
 "choiceRationales": {
 "A": "Functional deficits are typical of exposure in the fetal period.",
@@ -21936,13 +21936,13 @@
 "questionType": "MCQ",
 "stem": "Exposure to a drug in the late fetal period mainly causes:",
 "choices": {
-"A": "Growth restriction and function problems",
+"A": "Growth and functional problems",
 "B": "All-or-none pregnancy loss",
 "C": "Major structural malformations",
 "D": "No effect at that stage at all"
 },
 "correctAnswer": "A",
-"correctAnswerText": "Growth restriction and function problems",
+"correctAnswerText": "Growth and functional problems",
 "rationale": "Organs are already formed, so function and growth are affected.",
 "choiceRationales": {
 "A": "Correct. Organs are already formed, so late exposure affects growth and organ function instead.",
@@ -22059,10 +22059,10 @@
 "A": "Rivaroxaban by mouth",
 "B": "Aspirin on its own",
 "C": "Warfarin by mouth",
-"D": "Low-molecular-weight heparin"
+"D": "Enoxaparin injections"
 },
 "correctAnswer": "D",
-"correctAnswerText": "Low-molecular-weight heparin",
+"correctAnswerText": "Enoxaparin injections",
 "rationale": "Heparins do not cross the placenta.",
 "choiceRationales": {
 "A": "Direct oral anticoagulants such as rivaroxaban are not recommended in pregnancy.",
@@ -22297,12 +22297,12 @@
 "stem": "High-dose methimazole or PTU near term can cause:",
 "choices": {
 "A": "Gray baby syndrome",
-"B": "Fetal goiter and hypothyroidism",
+"B": "Fetal goiter",
 "C": "Fetal hyperthyroidism",
 "D": "Neural tube defects"
 },
 "correctAnswer": "B",
-"correctAnswerText": "Fetal goiter and hypothyroidism",
+"correctAnswerText": "Fetal goiter",
 "rationale": "Both cross the placenta and block fetal thyroid hormone synthesis.",
 "choiceRationales": {
 "A": "Chloramphenicol.",
@@ -22418,11 +22418,11 @@
 "choices": {
 "A": "Discoloration of the teeth",
 "B": "Damage to growing cartilage",
-"C": "Fetal eighth nerve damage, deafness",
+"C": "Eighth nerve damage, deafness",
 "D": "Gray baby syndrome at birth"
 },
 "correctAnswer": "C",
-"correctAnswerText": "Fetal eighth nerve damage, deafness",
+"correctAnswerText": "Eighth nerve damage, deafness",
 "rationale": "Other aminoglycosides carry similar risk.",
 "choiceRationales": {
 "A": "Tooth discoloration is linked to tetracyclines.",
@@ -23851,12 +23851,12 @@
 "stem": "Chronic arsenic exposure is classically marked by:",
 "choices": {
 "A": "Wrist drop from radial nerve palsy",
-"B": "Skin darkening, hyperkeratosis, neuropathy",
+"B": "Hyperkeratosis and neuropathy",
 "C": "A blue line on the gums only",
 "D": "Acute hemolysis with dark urine"
 },
 "correctAnswer": "B",
-"correctAnswerText": "Skin darkening, hyperkeratosis, neuropathy",
+"correctAnswerText": "Hyperkeratosis and neuropathy",
 "rationale": "Arsenic is also a carcinogen for skin, lung and bladder.",
 "choiceRationales": {
 "A": "Wrist drop is classically caused by lead.",
@@ -23973,10 +23973,10 @@
 "A": "Activated charcoal given alone",
 "B": "Sodium bicarbonate by mouth",
 "C": "Inducing vomiting straight away",
-"D": "Starch solution or milk to bind iodine"
+"D": "Starch solution or milk"
 },
 "correctAnswer": "D",
-"correctAnswerText": "Starch solution or milk to bind iodine",
+"correctAnswerText": "Starch solution or milk",
 "rationale": "Starch converts iodine to less toxic iodide.",
 "choiceRationales": {
 "A": "Charcoal alone is not the first choice for iodine.",
@@ -24001,7 +24001,7 @@
 "questionType": "MCQ",
 "stem": "Naphthalene mothballs are especially dangerous in G6PD deficiency because they cause:",
 "choices": {
-"A": "Liver failure",
+"A": "Acute liver failure",
 "B": "Seizures only",
 "C": "Kidney stones",
 "D": "Oxidative hemolysis"
@@ -24034,11 +24034,11 @@
 "choices": {
 "A": "Intravenous naloxone",
 "B": "Protamine sulfate infusion",
-"C": "Vitamin K plus prothrombin complex",
+"C": "Vitamin K plus PCC",
 "D": "Intravenous deferoxamine"
 },
 "correctAnswer": "C",
-"correctAnswerText": "Vitamin K plus prothrombin complex",
+"correctAnswerText": "Vitamin K plus PCC",
 "rationale": "Vitamin K alone takes hours to work.",
 "choiceRationales": {
 "A": "Naloxone reverses opioids.",
