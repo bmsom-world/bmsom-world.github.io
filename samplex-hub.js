@@ -3298,7 +3298,7 @@
   }
   function sxmBox(label,value,answered) {
     if(!value)return '';
-    return '<section class="sxXp rBlocks" aria-label="'+esc(label)+'"><strong>'+esc(label)+'</strong><div style="white-space:pre-wrap;margin:0 0 .65em">'+(answered?esc(reflow(value)):questionFace(value,false))+'</div></section>';
+    return '<section class="sxXp rBlocks" aria-label="'+esc(label)+'"><strong>'+esc(label)+'</strong><div style="white-space:pre-wrap;margin:0 0 .65em">'+(answered&&!/\n\s*\|?\s*:?-{3,}\s*\|/.test(String(value).replace(/<br\s*\/?>/gi,'\n'))?esc(reflow(value)):questionFace(value,false))+'</div></section>';
   }
   function sxmActive() {
     var q = view[idx], id = q && q.id;
