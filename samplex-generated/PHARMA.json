@@ -1409,66 +1409,6 @@
 "bookEdition": "16e",
 "bookChapter": "Ch. 3 Pharmacokinetics & Pharmacodynamics: Rational Dosing & the Time Course of Drug Action"
 }
-],
-"Therapeutic index and safety": [
-{
-"id": "GEN-PHARMA-PK-049",
-"subject": "PHARMA",
-"topic": "Pharmacokinetics",
-"lectureLabel": "Pharmacokinetics",
-"questionType": "MCQ",
-"stem": "Which drug has a narrow therapeutic index and needs level monitoring?",
-"choices": {
-"A": "Amoxicillin",
-"B": "Loratadine",
-"C": "Digoxin",
-"D": "Paracetamol at usual doses"
-},
-"correctAnswer": "C",
-"correctAnswerText": "Digoxin",
-"rationale": "Digoxin's toxic level is close to its effective level, so small changes in dose, kidney function or interacting drugs can cause toxicity.",
-"choiceRationales": {
-"A": "Amoxicillin has a wide margin of safety.",
-"B": "Loratadine has a wide margin of safety.",
-"C": "Correct. Digoxin needs careful monitoring.",
-"D": "Paracetamol is safe at usual doses; toxicity follows overdose."
-},
-"questionBankCategory": "GENERATED",
-"origin": "GENERATED",
-"generationSource": "Written by Claude, patterned on this concept's samplex questions",
-"bookTitle": "Katzung's Basic & Clinical Pharmacology",
-"bookEdition": "16e",
-"bookChapter": "Ch. 3 Pharmacokinetics & Pharmacodynamics: Rational Dosing & the Time Course of Drug Action"
-},
-{
-"id": "GEN-PHARMA-PK-050",
-"subject": "PHARMA",
-"topic": "Pharmacokinetics",
-"lectureLabel": "Pharmacokinetics",
-"questionType": "MCQ",
-"stem": "A drug's TD50 is 400 mg and its ED50 is 20 mg. What is its therapeutic index?",
-"choices": {
-"A": "0.05",
-"B": "20",
-"C": "380",
-"D": "8,000"
-},
-"correctAnswer": "B",
-"correctAnswerText": "20",
-"rationale": "TI = TD50 ÷ ED50 = 400 ÷ 20 = 20. A larger TI means a wider margin of safety.",
-"choiceRationales": {
-"A": "0.05 comes from dividing ED50 by TD50, which inverts the ratio.",
-"B": "Correct. 400 ÷ 20 = 20.",
-"C": "380 comes from subtracting instead of dividing.",
-"D": "8,000 comes from multiplying instead of dividing."
-},
-"questionBankCategory": "GENERATED",
-"origin": "GENERATED",
-"generationSource": "Written by Claude, patterned on this concept's samplex questions",
-"bookTitle": "Katzung's Basic & Clinical Pharmacology",
-"bookEdition": "16e",
-"bookChapter": "Ch. 3 Pharmacokinetics & Pharmacodynamics: Rational Dosing & the Time Course of Drug Action"
-}
 ]
 },
 "Pharmacodynamics": {
@@ -1733,6 +1673,64 @@
 "bookTitle": "Katzung's Basic & Clinical Pharmacology",
 "bookEdition": "16e",
 "bookChapter": "Ch. 2 Drug Receptors & Pharmacodynamics"
+},
+{
+"id": "GEN-PHARMA-PK-049",
+"subject": "PHARMA",
+"topic": "Pharmacodynamics",
+"lectureLabel": "Pharmacodynamics",
+"questionType": "MCQ",
+"stem": "Which drug has a narrow therapeutic index and needs level monitoring?",
+"choices": {
+"A": "Amoxicillin",
+"B": "Loratadine",
+"C": "Digoxin",
+"D": "Paracetamol at usual doses"
+},
+"correctAnswer": "C",
+"correctAnswerText": "Digoxin",
+"rationale": "Digoxin's toxic level is close to its effective level, so small changes in dose, kidney function or interacting drugs can cause toxicity.",
+"choiceRationales": {
+"A": "Amoxicillin has a wide margin of safety.",
+"B": "Loratadine has a wide margin of safety.",
+"C": "Correct. Digoxin needs careful monitoring.",
+"D": "Paracetamol is safe at usual doses; toxicity follows overdose."
+},
+"questionBankCategory": "GENERATED",
+"origin": "GENERATED",
+"generationSource": "Written by Claude, patterned on this concept's samplex questions",
+"bookTitle": "Katzung's Basic & Clinical Pharmacology",
+"bookEdition": "16e",
+"bookChapter": "Ch. 3 Pharmacokinetics & Pharmacodynamics: Rational Dosing & the Time Course of Drug Action"
+},
+{
+"id": "GEN-PHARMA-PK-050",
+"subject": "PHARMA",
+"topic": "Pharmacodynamics",
+"lectureLabel": "Pharmacodynamics",
+"questionType": "MCQ",
+"stem": "A drug's TD50 is 400 mg and its ED50 is 20 mg. What is its therapeutic index?",
+"choices": {
+"A": "0.05",
+"B": "20",
+"C": "380",
+"D": "8,000"
+},
+"correctAnswer": "B",
+"correctAnswerText": "20",
+"rationale": "TI = TD50 ÷ ED50 = 400 ÷ 20 = 20. A larger TI means a wider margin of safety.",
+"choiceRationales": {
+"A": "0.05 comes from dividing ED50 by TD50, which inverts the ratio.",
+"B": "Correct. 400 ÷ 20 = 20.",
+"C": "380 comes from subtracting instead of dividing.",
+"D": "8,000 comes from multiplying instead of dividing."
+},
+"questionBankCategory": "GENERATED",
+"origin": "GENERATED",
+"generationSource": "Written by Claude, patterned on this concept's samplex questions",
+"bookTitle": "Katzung's Basic & Clinical Pharmacology",
+"bookEdition": "16e",
+"bookChapter": "Ch. 3 Pharmacokinetics & Pharmacodynamics: Rational Dosing & the Time Course of Drug Action"
 }
 ],
 "Spare receptors and Kd vs EC50": [
@@ -2438,186 +2436,6 @@
 "bookEdition": "16e",
 "bookChapter": "Ch. 2 Drug Receptors & Pharmacodynamics"
 }
-],
-"Adrenergic receptor selectivity of specific drugs": [
-{
-"id": "GEN-PHARMA-PD-034",
-"subject": "PHARMA",
-"topic": "Pharmacodynamics",
-"lectureLabel": "Pharmacodynamics",
-"questionType": "MCQ",
-"stem": "Which drug is selective for alpha-1 receptors?",
-"choices": {
-"A": "Clonidine",
-"B": "Dobutamine",
-"C": "Phenylephrine",
-"D": "Isoproterenol"
-},
-"correctAnswer": "C",
-"correctAnswerText": "Phenylephrine",
-"rationale": "Phenylephrine is an alpha-1 agonist used for vasoconstriction and mydriasis.",
-"choiceRationales": {
-"A": "Clonidine acts on central alpha-2 receptors.",
-"B": "Dobutamine acts mainly on beta-1 receptors in the heart.",
-"C": "Correct. Phenylephrine acts on alpha-1.",
-"D": "Isoproterenol acts on beta-1 and beta-2."
-},
-"questionBankCategory": "GENERATED",
-"origin": "GENERATED",
-"generationSource": "Written by Claude, patterned on this concept's samplex questions",
-"bookTitle": "Katzung's Basic & Clinical Pharmacology",
-"bookEdition": "16e",
-"bookChapter": "Ch. 2 Drug Receptors & Pharmacodynamics"
-},
-{
-"id": "GEN-PHARMA-PD-035",
-"subject": "PHARMA",
-"topic": "Pharmacodynamics",
-"lectureLabel": "Pharmacodynamics",
-"questionType": "MCQ",
-"stem": "Which catecholamine acts on alpha-1, alpha-2 and beta-1 receptors but has little beta-2 effect?",
-"choices": {
-"A": "Dopamine at low dose",
-"B": "Norepinephrine",
-"C": "Isoproterenol",
-"D": "Epinephrine"
-},
-"correctAnswer": "B",
-"correctAnswerText": "Norepinephrine",
-"rationale": "Norepinephrine is a potent alpha and beta-1 agonist with weak beta-2 activity, so it raises both systolic and diastolic pressure.",
-"choiceRationales": {
-"A": "Low-dose dopamine acts mainly on D1 receptors.",
-"B": "Correct. Norepinephrine spares beta-2.",
-"C": "Isoproterenol is a pure beta agonist.",
-"D": "Epinephrine acts strongly on beta-2 as well."
-},
-"questionBankCategory": "GENERATED",
-"origin": "GENERATED",
-"generationSource": "Written by Claude, patterned on this concept's samplex questions",
-"bookTitle": "Katzung's Basic & Clinical Pharmacology",
-"bookEdition": "16e",
-"bookChapter": "Ch. 2 Drug Receptors & Pharmacodynamics"
-}
-],
-"Antipsychotics and D2 receptor effects": [
-{
-"id": "GEN-PHARMA-PD-036",
-"subject": "PHARMA",
-"topic": "Pharmacodynamics",
-"lectureLabel": "Pharmacodynamics",
-"questionType": "MCQ",
-"stem": "Extrapyramidal side effects of antipsychotics are due to D2 blockade in the:",
-"choices": {
-"A": "Mesolimbic pathway",
-"B": "Tuberoinfundibular pathway",
-"C": "Nigrostriatal pathway",
-"D": "Chemoreceptor trigger zone"
-},
-"correctAnswer": "C",
-"correctAnswerText": "Nigrostriatal pathway",
-"rationale": "Blocking D2 receptors in the striatum causes parkinsonism, acute dystonia and akathisia.",
-"choiceRationales": {
-"A": "Mesolimbic blockade gives the antipsychotic effect.",
-"B": "Tuberoinfundibular blockade raises prolactin.",
-"C": "Correct. The nigrostriatal pathway controls movement.",
-"D": "Blockade there gives an antiemetic effect."
-},
-"questionBankCategory": "GENERATED",
-"origin": "GENERATED",
-"generationSource": "Written by Claude, patterned on this concept's samplex questions",
-"bookTitle": "Katzung's Basic & Clinical Pharmacology",
-"bookEdition": "16e",
-"bookChapter": "Ch. 2 Drug Receptors & Pharmacodynamics"
-},
-{
-"id": "GEN-PHARMA-PD-037",
-"subject": "PHARMA",
-"topic": "Pharmacodynamics",
-"lectureLabel": "Pharmacodynamics",
-"questionType": "MCQ",
-"stem": "Dry mouth, blurred vision and constipation with chlorpromazine reflect blockade of:",
-"choices": {
-"A": "D2 receptors",
-"B": "H1 receptors",
-"C": "Alpha-1 receptors",
-"D": "Muscarinic receptors"
-},
-"correctAnswer": "D",
-"correctAnswerText": "Muscarinic receptors",
-"rationale": "Many low-potency antipsychotics also block muscarinic receptors, which gives anticholinergic effects.",
-"choiceRationales": {
-"A": "D2 blockade gives antipsychotic and extrapyramidal effects.",
-"B": "H1 blockade gives sedation and weight gain.",
-"C": "Alpha-1 blockade gives orthostatic hypotension.",
-"D": "Correct. These are antimuscarinic effects."
-},
-"questionBankCategory": "GENERATED",
-"origin": "GENERATED",
-"generationSource": "Written by Claude, patterned on this concept's samplex questions",
-"bookTitle": "Katzung's Basic & Clinical Pharmacology",
-"bookEdition": "16e",
-"bookChapter": "Ch. 2 Drug Receptors & Pharmacodynamics"
-}
-],
-"Antiepileptic mechanisms and CYP effects": [
-{
-"id": "GEN-PHARMA-PD-038",
-"subject": "PHARMA",
-"topic": "Pharmacodynamics",
-"lectureLabel": "Pharmacodynamics",
-"questionType": "MCQ",
-"stem": "Which antiepileptic is a strong CYP inducer that can lower oral contraceptive levels?",
-"choices": {
-"A": "Levetiracetam",
-"B": "Gabapentin",
-"C": "Carbamazepine",
-"D": "Valproate"
-},
-"correctAnswer": "C",
-"correctAnswerText": "Carbamazepine",
-"rationale": "Carbamazepine induces CYP3A4 and speeds the metabolism of many drugs, including estrogens and progestins.",
-"choiceRationales": {
-"A": "Levetiracetam has few CYP interactions.",
-"B": "Gabapentin is renally excreted with few interactions.",
-"C": "Correct. Carbamazepine is a strong inducer.",
-"D": "Valproate inhibits, rather than induces, drug-metabolizing enzymes."
-},
-"questionBankCategory": "GENERATED",
-"origin": "GENERATED",
-"generationSource": "Written by Claude, patterned on this concept's samplex questions",
-"bookTitle": "Katzung's Basic & Clinical Pharmacology",
-"bookEdition": "16e",
-"bookChapter": "Ch. 2 Drug Receptors & Pharmacodynamics"
-},
-{
-"id": "GEN-PHARMA-PD-039",
-"subject": "PHARMA",
-"topic": "Pharmacodynamics",
-"lectureLabel": "Pharmacodynamics",
-"questionType": "MCQ",
-"stem": "Phenytoin and carbamazepine control seizures mainly by:",
-"choices": {
-"A": "Blocking T-type calcium channels",
-"B": "Slowing sodium channel recovery",
-"C": "Binding the SV2A vesicle protein",
-"D": "Enhancing GABA-A chloride opening"
-},
-"correctAnswer": "B",
-"correctAnswerText": "Slowing sodium channel recovery",
-"rationale": "Both stabilise the inactive state of sodium channels and limit repetitive firing.",
-"choiceRationales": {
-"A": "Blocking thalamic T-type calcium channels is ethosuximide's mechanism for absence seizures.",
-"B": "Correct. They prolong the inactivated state of voltage-gated sodium channels and limit rapid repetitive firing.",
-"C": "Binding the synaptic vesicle protein SV2A is levetiracetam's mechanism.",
-"D": "Enhancing GABA-A chloride flow is how benzodiazepines and barbiturates act."
-},
-"questionBankCategory": "GENERATED",
-"origin": "GENERATED",
-"generationSource": "Written by Claude, patterned on this concept's samplex questions",
-"bookTitle": "Katzung's Basic & Clinical Pharmacology",
-"bookEdition": "16e",
-"bookChapter": "Ch. 2 Drug Receptors & Pharmacodynamics"
-}
 ]
 },
 "Autonomic Nervous System": {
@@ -3182,66 +3000,6 @@
 "bookTitle": "Katzung's Basic & Clinical Pharmacology",
 "bookEdition": "16e",
 "bookChapter": "Ch. 10 Adrenoceptor Antagonist Drugs"
-}
-],
-"Neuromuscular blockers and malignant hyperthermia": [
-{
-"id": "GEN-PHARMA-ANS-020",
-"subject": "PHARMA",
-"topic": "Autonomic Nervous System",
-"lectureLabel": "Autonomic Nervous System",
-"questionType": "MCQ",
-"stem": "Which drug treats malignant hyperthermia triggered by succinylcholine and volatile anesthetics?",
-"choices": {
-"A": "Dantrolene",
-"B": "Neostigmine",
-"C": "Baclofen",
-"D": "Atropine"
-},
-"correctAnswer": "A",
-"correctAnswerText": "Dantrolene",
-"rationale": "Dantrolene blocks the RyR1 calcium release channel in skeletal muscle sarcoplasmic reticulum, stopping the runaway contraction and heat production.",
-"choiceRationales": {
-"A": "Correct. Dantrolene is the specific treatment.",
-"B": "Neostigmine reverses nondepolarizing blockers only.",
-"C": "Baclofen acts on spinal GABA-B receptors.",
-"D": "Atropine does not affect muscle calcium release."
-},
-"questionBankCategory": "GENERATED",
-"origin": "GENERATED",
-"generationSource": "Written by Claude, patterned on this concept's samplex questions",
-"bookTitle": "Katzung's Basic & Clinical Pharmacology",
-"bookEdition": "16e",
-"bookChapter": "Ch. 27 Skeletal Muscle Relaxants"
-},
-{
-"id": "GEN-PHARMA-ANS-021",
-"subject": "PHARMA",
-"topic": "Autonomic Nervous System",
-"lectureLabel": "Autonomic Nervous System",
-"questionType": "MCQ",
-"stem": "Why can succinylcholine cause hyperkalemia in burn or crush injury patients?",
-"choices": {
-"A": "It blocks renal potassium excretion",
-"B": "It causes acute renal failure",
-"C": "Extra junctional receptors leak K+",
-"D": "It inhibits the Na/K ATPase"
-},
-"correctAnswer": "C",
-"correctAnswerText": "Extra junctional receptors leak K+",
-"rationale": "After burns, denervation or trauma, receptors spread over the muscle membrane. Succinylcholine depolarizes them all, releasing enough potassium to cause arrhythmia.",
-"choiceRationales": {
-"A": "Succinylcholine acts at the muscle membrane, not on renal potassium handling.",
-"B": "The hyperkalemia comes from muscle within minutes, not from kidney failure.",
-"C": "Correct. Denervation and burns spread acetylcholine receptors over the muscle membrane, so depolarization releases a large potassium load.",
-"D": "It does not inhibit the Na/K ATPase; that is digoxin."
-},
-"questionBankCategory": "GENERATED",
-"origin": "GENERATED",
-"generationSource": "Written by Claude, patterned on this concept's samplex questions",
-"bookTitle": "Katzung's Basic & Clinical Pharmacology",
-"bookEdition": "16e",
-"bookChapter": "Ch. 27 Skeletal Muscle Relaxants"
 }
 ],
 "Botulinum toxin": [
@@ -3991,124 +3749,64 @@
 "bookChapter": "Ch. 6 Introduction to Autonomic Pharmacology"
 }
 ],
-"D2 antagonists: metoclopramide and domperidone": [
+"Adrenergic receptor selectivity of specific drugs": [
 {
-"id": "GEN-PHARMA-ANS-047",
+"id": "GEN-PHARMA-PD-034",
 "subject": "PHARMA",
 "topic": "Autonomic Nervous System",
 "lectureLabel": "Autonomic Nervous System",
 "questionType": "MCQ",
-"stem": "Why does domperidone cause fewer extrapyramidal effects than metoclopramide?",
+"stem": "Which drug is selective for alpha-1 receptors?",
 "choices": {
-"A": "It is a D2 receptor agonist",
-"B": "It stays outside the brain",
-"C": "It is a 5-HT3 antagonist",
-"D": "It is given only intravenously"
+"A": "Clonidine",
+"B": "Dobutamine",
+"C": "Phenylephrine",
+"D": "Isoproterenol"
+},
+"correctAnswer": "C",
+"correctAnswerText": "Phenylephrine",
+"rationale": "Phenylephrine is an alpha-1 agonist used for vasoconstriction and mydriasis.",
+"choiceRationales": {
+"A": "Clonidine acts on central alpha-2 receptors.",
+"B": "Dobutamine acts mainly on beta-1 receptors in the heart.",
+"C": "Correct. Phenylephrine acts on alpha-1.",
+"D": "Isoproterenol acts on beta-1 and beta-2."
+},
+"questionBankCategory": "GENERATED",
+"origin": "GENERATED",
+"generationSource": "Written by Claude, patterned on this concept's samplex questions",
+"bookTitle": "Katzung's Basic & Clinical Pharmacology",
+"bookEdition": "16e",
+"bookChapter": "Ch. 2 Drug Receptors & Pharmacodynamics"
+},
+{
+"id": "GEN-PHARMA-PD-035",
+"subject": "PHARMA",
+"topic": "Autonomic Nervous System",
+"lectureLabel": "Autonomic Nervous System",
+"questionType": "MCQ",
+"stem": "Which catecholamine acts on alpha-1, alpha-2 and beta-1 receptors but has little beta-2 effect?",
+"choices": {
+"A": "Dopamine at low dose",
+"B": "Norepinephrine",
+"C": "Isoproterenol",
+"D": "Epinephrine"
 },
 "correctAnswer": "B",
-"correctAnswerText": "It stays outside the brain",
-"rationale": "Domperidone acts on peripheral D2 receptors and the chemoreceptor trigger zone, which lies outside the barrier, so it spares the striatum.",
+"correctAnswerText": "Norepinephrine",
+"rationale": "Norepinephrine is a potent alpha and beta-1 agonist with weak beta-2 activity, so it raises both systolic and diastolic pressure.",
 "choiceRationales": {
-"A": "Domperidone is a D2 antagonist; an agonist would not work as an antiemetic this way.",
-"B": "Correct. Domperidone barely crosses the blood–brain barrier, so it spares the basal ganglia.",
-"C": "5-HT3 antagonism describes ondansetron.",
-"D": "Domperidone is taken orally; the route does not explain its milder neurologic effects."
+"A": "Low-dose dopamine acts mainly on D1 receptors.",
+"B": "Correct. Norepinephrine spares beta-2.",
+"C": "Isoproterenol is a pure beta agonist.",
+"D": "Epinephrine acts strongly on beta-2 as well."
 },
 "questionBankCategory": "GENERATED",
 "origin": "GENERATED",
 "generationSource": "Written by Claude, patterned on this concept's samplex questions",
 "bookTitle": "Katzung's Basic & Clinical Pharmacology",
 "bookEdition": "16e",
-"bookChapter": "Ch. 8 Cholinoceptor-Blocking Drugs"
-},
-{
-"id": "GEN-PHARMA-ANS-048",
-"subject": "PHARMA",
-"topic": "Autonomic Nervous System",
-"lectureLabel": "Autonomic Nervous System",
-"questionType": "MCQ",
-"stem": "Long-term metoclopramide use can cause:",
-"choices": {
-"A": "Tardive dyskinesia",
-"B": "Sinus bradycardia",
-"C": "Severe hypoglycemia",
-"D": "Low serum potassium"
-},
-"correctAnswer": "A",
-"correctAnswerText": "Tardive dyskinesia",
-"rationale": "Prolonged striatal D2 blockade can cause tardive dyskinesia, which may be irreversible.",
-"choiceRationales": {
-"A": "Correct. Tardive dyskinesia is a key risk.",
-"B": "Bradycardia is not a typical effect; its main risks are neurologic.",
-"C": "Metoclopramide has no effect on blood glucose.",
-"D": "Metoclopramide does not cause potassium loss."
-},
-"questionBankCategory": "GENERATED",
-"origin": "GENERATED",
-"generationSource": "Written by Claude, patterned on this concept's samplex questions",
-"bookTitle": "Katzung's Basic & Clinical Pharmacology",
-"bookEdition": "16e",
-"bookChapter": "Ch. 8 Cholinoceptor-Blocking Drugs"
-}
-],
-"Ergot alkaloids and uterine drugs": [
-{
-"id": "GEN-PHARMA-ANS-049",
-"subject": "PHARMA",
-"topic": "Autonomic Nervous System",
-"lectureLabel": "Autonomic Nervous System",
-"questionType": "MCQ",
-"stem": "Which ergot derivative is used to stop postpartum hemorrhage?",
-"choices": {
-"A": "Ergotamine",
-"B": "Bromocriptine",
-"C": "Methylergonovine",
-"D": "Cabergoline"
-},
-"correctAnswer": "C",
-"correctAnswerText": "Methylergonovine",
-"rationale": "Methylergonovine causes strong sustained uterine contraction. It is avoided in hypertension.",
-"choiceRationales": {
-"A": "Ergotamine is used for migraine and is not the agent for uterine bleeding.",
-"B": "Bromocriptine is a dopamine agonist for hyperprolactinemia.",
-"C": "Correct. Methylergonovine treats postpartum hemorrhage.",
-"D": "Cabergoline is a dopamine agonist used to lower prolactin."
-},
-"questionBankCategory": "GENERATED",
-"origin": "GENERATED",
-"generationSource": "Written by Claude, patterned on this concept's samplex questions",
-"bookTitle": "Katzung's Basic & Clinical Pharmacology",
-"bookEdition": "16e",
-"bookChapter": "Ch. 9 Adrenoceptor Agonists & Sympathomimetic Drugs"
-},
-{
-"id": "GEN-PHARMA-ANS-050",
-"subject": "PHARMA",
-"topic": "Autonomic Nervous System",
-"lectureLabel": "Autonomic Nervous System",
-"questionType": "MCQ",
-"stem": "Which drug lowers prolactin by stimulating D2 receptors in the pituitary?",
-"choices": {
-"A": "Methylergonovine",
-"B": "Metoclopramide",
-"C": "Bromocriptine",
-"D": "Haloperidol"
-},
-"correctAnswer": "C",
-"correctAnswerText": "Bromocriptine",
-"rationale": "Dopamine normally inhibits prolactin release. Bromocriptine and cabergoline mimic it.",
-"choiceRationales": {
-"A": "Methylergonovine acts on the uterus.",
-"B": "Metoclopramide blocks D2 receptors and raises prolactin.",
-"C": "Correct. D2 agonists lower prolactin.",
-"D": "Haloperidol blocks pituitary D2 receptors and raises prolactin."
-},
-"questionBankCategory": "GENERATED",
-"origin": "GENERATED",
-"generationSource": "Written by Claude, patterned on this concept's samplex questions",
-"bookTitle": "Katzung's Basic & Clinical Pharmacology",
-"bookEdition": "16e",
-"bookChapter": "Ch. 9 Adrenoceptor Agonists & Sympathomimetic Drugs"
+"bookChapter": "Ch. 2 Drug Receptors & Pharmacodynamics"
 }
 ]
 },
@@ -4677,6 +4375,64 @@
 "bookEdition": "16e",
 "bookChapter": "Ch. 16 Histamine, Serotonin, & the Ergot Alkaloids",
 "variantOf": "SF26-P0091-N9-b35b32"
+},
+{
+"id": "GEN-PHARMA-ANS-049",
+"subject": "PHARMA",
+"topic": "Autacoids",
+"lectureLabel": "Autacoids",
+"questionType": "MCQ",
+"stem": "Which ergot derivative is used to stop postpartum hemorrhage?",
+"choices": {
+"A": "Ergotamine",
+"B": "Bromocriptine",
+"C": "Methylergonovine",
+"D": "Cabergoline"
+},
+"correctAnswer": "C",
+"correctAnswerText": "Methylergonovine",
+"rationale": "Methylergonovine causes strong sustained uterine contraction. It is avoided in hypertension.",
+"choiceRationales": {
+"A": "Ergotamine is used for migraine and is not the agent for uterine bleeding.",
+"B": "Bromocriptine is a dopamine agonist for hyperprolactinemia.",
+"C": "Correct. Methylergonovine treats postpartum hemorrhage.",
+"D": "Cabergoline is a dopamine agonist used to lower prolactin."
+},
+"questionBankCategory": "GENERATED",
+"origin": "GENERATED",
+"generationSource": "Written by Claude, patterned on this concept's samplex questions",
+"bookTitle": "Katzung's Basic & Clinical Pharmacology",
+"bookEdition": "16e",
+"bookChapter": "Ch. 9 Adrenoceptor Agonists & Sympathomimetic Drugs"
+},
+{
+"id": "GEN-PHARMA-ANS-050",
+"subject": "PHARMA",
+"topic": "Autacoids",
+"lectureLabel": "Autacoids",
+"questionType": "MCQ",
+"stem": "Which drug lowers prolactin by stimulating D2 receptors in the pituitary?",
+"choices": {
+"A": "Methylergonovine",
+"B": "Metoclopramide",
+"C": "Bromocriptine",
+"D": "Haloperidol"
+},
+"correctAnswer": "C",
+"correctAnswerText": "Bromocriptine",
+"rationale": "Dopamine normally inhibits prolactin release. Bromocriptine and cabergoline mimic it.",
+"choiceRationales": {
+"A": "Methylergonovine acts on the uterus.",
+"B": "Metoclopramide blocks D2 receptors and raises prolactin.",
+"C": "Correct. D2 agonists lower prolactin.",
+"D": "Haloperidol blocks pituitary D2 receptors and raises prolactin."
+},
+"questionBankCategory": "GENERATED",
+"origin": "GENERATED",
+"generationSource": "Written by Claude, patterned on this concept's samplex questions",
+"bookTitle": "Katzung's Basic & Clinical Pharmacology",
+"bookEdition": "16e",
+"bookChapter": "Ch. 9 Adrenoceptor Agonists & Sympathomimetic Drugs"
 }
 ],
 "Dopamine agonists for prolactin (bromocriptine, cabergoline)": [
@@ -5842,66 +5598,6 @@
 "bookEdition": "16e",
 "bookChapter": "Ch. 16 Histamine, Serotonin, & the Ergot Alkaloids"
 }
-],
-"Prokinetics: metoclopramide and 5-HT4 drugs": [
-{
-"id": "GEN-PHARMA-AUT-043",
-"subject": "PHARMA",
-"topic": "Autacoids",
-"lectureLabel": "Autacoids",
-"questionType": "MCQ",
-"stem": "Metoclopramide speeds gastric emptying mainly by:",
-"choices": {
-"A": "D2 block and 5-HT4 stimulation",
-"B": "Muscarinic receptor blockade",
-"C": "Motilin receptor stimulation",
-"D": "5-HT3 blockade on its own"
-},
-"correctAnswer": "A",
-"correctAnswerText": "D2 block and 5-HT4 stimulation",
-"rationale": "D2 blockade removes dopamine's inhibition of ACh release in the myenteric plexus, and 5-HT4 agonism enhances it.",
-"choiceRationales": {
-"A": "Correct. Blocking D2 and stimulating 5-HT4 both raise acetylcholine release in the gut and speed emptying.",
-"B": "Antimuscarinics slow gastric emptying, which is the opposite effect.",
-"C": "Erythromycin speeds emptying through motilin receptors; metoclopramide does not act there.",
-"D": "Metoclopramide has weak 5-HT3 blocking action, which adds to its antiemetic effect, not its prokinetic one."
-},
-"questionBankCategory": "GENERATED",
-"origin": "GENERATED",
-"generationSource": "Written by Claude, patterned on this concept's samplex questions",
-"bookTitle": "Katzung's Basic & Clinical Pharmacology",
-"bookEdition": "16e",
-"bookChapter": "Ch. 62 Drugs Used in the Treatment of Gastrointestinal Diseases"
-},
-{
-"id": "GEN-PHARMA-AUT-044",
-"subject": "PHARMA",
-"topic": "Autacoids",
-"lectureLabel": "Autacoids",
-"questionType": "MCQ",
-"stem": "Which antibiotic is used at low doses as a prokinetic for gastroparesis?",
-"choices": {
-"A": "Metronidazole",
-"B": "Amoxicillin",
-"C": "Ciprofloxacin",
-"D": "Erythromycin"
-},
-"correctAnswer": "D",
-"correctAnswerText": "Erythromycin",
-"rationale": "Erythromycin is a motilin receptor agonist and stimulates strong gastric contractions; tolerance develops.",
-"choiceRationales": {
-"A": "Metronidazole has no prokinetic effect.",
-"B": "Amoxicillin has no prokinetic effect.",
-"C": "Ciprofloxacin has no prokinetic effect.",
-"D": "Correct. Erythromycin stimulates motilin receptors."
-},
-"questionBankCategory": "GENERATED",
-"origin": "GENERATED",
-"generationSource": "Written by Claude, patterned on this concept's samplex questions",
-"bookTitle": "Katzung's Basic & Clinical Pharmacology",
-"bookEdition": "16e",
-"bookChapter": "Ch. 62 Drugs Used in the Treatment of Gastrointestinal Diseases"
-}
 ]
 },
 "Prescription Writing": {
@@ -6743,126 +6439,6 @@
 "bookChapter": "Ch. 36 Nonsteroidal Anti-Inflammatory Drugs, Disease-Modifying Antirheumatic Drugs, Nonopioid Analgesics, & Drugs Used in Gout"
 }
 ],
-"Gout: colchicine, allopurinol, febuxostat, uricosurics": [
-{
-"id": "GEN-PHARMA-NSA-019",
-"subject": "PHARMA",
-"topic": "NSAIDs, Analgesia and Anesthesia",
-"lectureLabel": "NSAIDs, Analgesia and Anesthesia",
-"questionType": "MCQ",
-"stem": "Allopurinol lowers uric acid by:",
-"choices": {
-"A": "Inhibiting xanthine oxidase",
-"B": "Converting urate to allantoin",
-"C": "Blocking neutrophil migration",
-"D": "Increasing renal urate excretion"
-},
-"correctAnswer": "A",
-"correctAnswerText": "Inhibiting xanthine oxidase",
-"rationale": "Allopurinol and its active metabolite oxypurinol inhibit xanthine oxidase, reducing uric acid production.",
-"choiceRationales": {
-"A": "Correct. It blocks urate production.",
-"B": "Pegloticase converts urate to allantoin.",
-"C": "Colchicine blocks neutrophil migration.",
-"D": "Probenecid increases urate excretion."
-},
-"questionBankCategory": "GENERATED",
-"origin": "GENERATED",
-"generationSource": "Written by Claude, patterned on this concept's samplex questions",
-"bookTitle": "Katzung's Basic & Clinical Pharmacology",
-"bookEdition": "16e",
-"bookChapter": "Ch. 36 Nonsteroidal Anti-Inflammatory Drugs, Disease-Modifying Antirheumatic Drugs, Nonopioid Analgesics, & Drugs Used in Gout"
-},
-{
-"id": "GEN-PHARMA-NSA-020",
-"subject": "PHARMA",
-"topic": "NSAIDs, Analgesia and Anesthesia",
-"lectureLabel": "NSAIDs, Analgesia and Anesthesia",
-"questionType": "MCQ",
-"stem": "Why should allopurinol doses be reduced in a patient on azathioprine?",
-"choices": {
-"A": "It causes hyperkalemia with azathioprine",
-"B": "The two drugs compete for kidney excretion",
-"C": "It speeds up azathioprine metabolism",
-"D": "It blocks breakdown of 6-mercaptopurine"
-},
-"correctAnswer": "D",
-"correctAnswerText": "It blocks breakdown of 6-mercaptopurine",
-"rationale": "6-Mercaptopurine is broken down by xanthine oxidase. Blocking it raises levels and causes bone marrow suppression.",
-"choiceRationales": {
-"A": "Hyperkalemia is not the problem with this combination.",
-"B": "The interaction is metabolic through xanthine oxidase, not renal competition.",
-"C": "Allopurinol inhibits azathioprine metabolism; it does not induce it.",
-"D": "Correct. Xanthine oxidase breaks down 6-mercaptopurine; allopurinol blocks this, so 6-MP builds up and marrow toxicity rises."
-},
-"questionBankCategory": "GENERATED",
-"origin": "GENERATED",
-"generationSource": "Written by Claude, patterned on this concept's samplex questions",
-"bookTitle": "Katzung's Basic & Clinical Pharmacology",
-"bookEdition": "16e",
-"bookChapter": "Ch. 36 Nonsteroidal Anti-Inflammatory Drugs, Disease-Modifying Antirheumatic Drugs, Nonopioid Analgesics, & Drugs Used in Gout"
-}
-],
-"DMARDs for rheumatoid arthritis": [
-{
-"id": "GEN-PHARMA-NSA-021",
-"subject": "PHARMA",
-"topic": "NSAIDs, Analgesia and Anesthesia",
-"lectureLabel": "NSAIDs, Analgesia and Anesthesia",
-"questionType": "MCQ",
-"stem": "Which drug is the first-line DMARD for rheumatoid arthritis?",
-"choices": {
-"A": "Paracetamol",
-"B": "Ibuprofen",
-"C": "Prednisone",
-"D": "Methotrexate"
-},
-"correctAnswer": "D",
-"correctAnswerText": "Methotrexate",
-"rationale": "Low-dose weekly methotrexate slows joint damage. Folic acid reduces its side effects.",
-"choiceRationales": {
-"A": "Paracetamol only relieves pain.",
-"B": "NSAIDs relieve symptoms but do not change the disease.",
-"C": "Steroids bridge but do not replace DMARDs.",
-"D": "Correct. Methotrexate is first-line."
-},
-"questionBankCategory": "GENERATED",
-"origin": "GENERATED",
-"generationSource": "Written by Claude, patterned on this concept's samplex questions",
-"bookTitle": "Katzung's Basic & Clinical Pharmacology",
-"bookEdition": "16e",
-"bookChapter": "Ch. 36 Nonsteroidal Anti-Inflammatory Drugs, Disease-Modifying Antirheumatic Drugs, Nonopioid Analgesics, & Drugs Used in Gout"
-},
-{
-"id": "GEN-PHARMA-NSA-022",
-"subject": "PHARMA",
-"topic": "NSAIDs, Analgesia and Anesthesia",
-"lectureLabel": "NSAIDs, Analgesia and Anesthesia",
-"questionType": "MCQ",
-"stem": "Which DMARD requires regular eye examinations because of retinal toxicity?",
-"choices": {
-"A": "Methotrexate",
-"B": "Hydroxychloroquine",
-"C": "Sulfasalazine",
-"D": "Leflunomide"
-},
-"correctAnswer": "B",
-"correctAnswerText": "Hydroxychloroquine",
-"rationale": "Hydroxychloroquine can accumulate in the retina and cause irreversible maculopathy with long-term use.",
-"choiceRationales": {
-"A": "Methotrexate is monitored for liver and blood toxicity.",
-"B": "Correct. Retinal screening is needed.",
-"C": "Sulfasalazine is monitored for blood counts.",
-"D": "Leflunomide is monitored for liver toxicity."
-},
-"questionBankCategory": "GENERATED",
-"origin": "GENERATED",
-"generationSource": "Written by Claude, patterned on this concept's samplex questions",
-"bookTitle": "Katzung's Basic & Clinical Pharmacology",
-"bookEdition": "16e",
-"bookChapter": "Ch. 36 Nonsteroidal Anti-Inflammatory Drugs, Disease-Modifying Antirheumatic Drugs, Nonopioid Analgesics, & Drugs Used in Gout"
-}
-],
 "Opioid receptors and mechanisms": [
 {
 "id": "GEN-PHARMA-NSA-023",
@@ -7426,6 +7002,64 @@
 "bookTitle": "Katzung's Basic & Clinical Pharmacology",
 "bookEdition": "16e",
 "bookChapter": "Ch. 27 Skeletal Muscle Relaxants"
+},
+{
+"id": "GEN-PHARMA-ANS-020",
+"subject": "PHARMA",
+"topic": "NSAIDs, Analgesia and Anesthesia",
+"lectureLabel": "NSAIDs, Analgesia and Anesthesia",
+"questionType": "MCQ",
+"stem": "Which drug treats malignant hyperthermia triggered by succinylcholine and volatile anesthetics?",
+"choices": {
+"A": "Dantrolene",
+"B": "Neostigmine",
+"C": "Baclofen",
+"D": "Atropine"
+},
+"correctAnswer": "A",
+"correctAnswerText": "Dantrolene",
+"rationale": "Dantrolene blocks the RyR1 calcium release channel in skeletal muscle sarcoplasmic reticulum, stopping the runaway contraction and heat production.",
+"choiceRationales": {
+"A": "Correct. Dantrolene is the specific treatment.",
+"B": "Neostigmine reverses nondepolarizing blockers only.",
+"C": "Baclofen acts on spinal GABA-B receptors.",
+"D": "Atropine does not affect muscle calcium release."
+},
+"questionBankCategory": "GENERATED",
+"origin": "GENERATED",
+"generationSource": "Written by Claude, patterned on this concept's samplex questions",
+"bookTitle": "Katzung's Basic & Clinical Pharmacology",
+"bookEdition": "16e",
+"bookChapter": "Ch. 27 Skeletal Muscle Relaxants"
+},
+{
+"id": "GEN-PHARMA-ANS-021",
+"subject": "PHARMA",
+"topic": "NSAIDs, Analgesia and Anesthesia",
+"lectureLabel": "NSAIDs, Analgesia and Anesthesia",
+"questionType": "MCQ",
+"stem": "Why can succinylcholine cause hyperkalemia in burn or crush injury patients?",
+"choices": {
+"A": "It blocks renal potassium excretion",
+"B": "It causes acute renal failure",
+"C": "Extra junctional receptors leak K+",
+"D": "It inhibits the Na/K ATPase"
+},
+"correctAnswer": "C",
+"correctAnswerText": "Extra junctional receptors leak K+",
+"rationale": "After burns, denervation or trauma, receptors spread over the muscle membrane. Succinylcholine depolarizes them all, releasing enough potassium to cause arrhythmia.",
+"choiceRationales": {
+"A": "Succinylcholine acts at the muscle membrane, not on renal potassium handling.",
+"B": "The hyperkalemia comes from muscle within minutes, not from kidney failure.",
+"C": "Correct. Denervation and burns spread acetylcholine receptors over the muscle membrane, so depolarization releases a large potassium load.",
+"D": "It does not inhibit the Na/K ATPase; that is digoxin."
+},
+"questionBankCategory": "GENERATED",
+"origin": "GENERATED",
+"generationSource": "Written by Claude, patterned on this concept's samplex questions",
+"bookTitle": "Katzung's Basic & Clinical Pharmacology",
+"bookEdition": "16e",
+"bookChapter": "Ch. 27 Skeletal Muscle Relaxants"
 }
 ],
 "Spasmolytics: baclofen, diazepam, botulinum": [
@@ -7697,6 +7331,64 @@
 "bookTitle": "Katzung's Basic & Clinical Pharmacology",
 "bookEdition": "16e",
 "bookChapter": "Ch. 24 Antiseizure Drugs"
+},
+{
+"id": "GEN-PHARMA-PD-038",
+"subject": "PHARMA",
+"topic": "Anticonvulsants",
+"lectureLabel": "Anticonvulsants",
+"questionType": "MCQ",
+"stem": "Which antiepileptic is a strong CYP inducer that can lower oral contraceptive levels?",
+"choices": {
+"A": "Levetiracetam",
+"B": "Gabapentin",
+"C": "Carbamazepine",
+"D": "Valproate"
+},
+"correctAnswer": "C",
+"correctAnswerText": "Carbamazepine",
+"rationale": "Carbamazepine induces CYP3A4 and speeds the metabolism of many drugs, including estrogens and progestins.",
+"choiceRationales": {
+"A": "Levetiracetam has few CYP interactions.",
+"B": "Gabapentin is renally excreted with few interactions.",
+"C": "Correct. Carbamazepine is a strong inducer.",
+"D": "Valproate inhibits, rather than induces, drug-metabolizing enzymes."
+},
+"questionBankCategory": "GENERATED",
+"origin": "GENERATED",
+"generationSource": "Written by Claude, patterned on this concept's samplex questions",
+"bookTitle": "Katzung's Basic & Clinical Pharmacology",
+"bookEdition": "16e",
+"bookChapter": "Ch. 2 Drug Receptors & Pharmacodynamics"
+},
+{
+"id": "GEN-PHARMA-PD-039",
+"subject": "PHARMA",
+"topic": "Anticonvulsants",
+"lectureLabel": "Anticonvulsants",
+"questionType": "MCQ",
+"stem": "Phenytoin and carbamazepine control seizures mainly by:",
+"choices": {
+"A": "Blocking T-type calcium channels",
+"B": "Slowing sodium channel recovery",
+"C": "Binding the SV2A vesicle protein",
+"D": "Enhancing GABA-A chloride opening"
+},
+"correctAnswer": "B",
+"correctAnswerText": "Slowing sodium channel recovery",
+"rationale": "Both stabilise the inactive state of sodium channels and limit repetitive firing.",
+"choiceRationales": {
+"A": "Blocking thalamic T-type calcium channels is ethosuximide's mechanism for absence seizures.",
+"B": "Correct. They prolong the inactivated state of voltage-gated sodium channels and limit rapid repetitive firing.",
+"C": "Binding the synaptic vesicle protein SV2A is levetiracetam's mechanism.",
+"D": "Enhancing GABA-A chloride flow is how benzodiazepines and barbiturates act."
+},
+"questionBankCategory": "GENERATED",
+"origin": "GENERATED",
+"generationSource": "Written by Claude, patterned on this concept's samplex questions",
+"bookTitle": "Katzung's Basic & Clinical Pharmacology",
+"bookEdition": "16e",
+"bookChapter": "Ch. 2 Drug Receptors & Pharmacodynamics"
 }
 ],
 "Enzyme induction, inhibition and antiseizure drug interactions": [
@@ -8299,6 +7991,64 @@
 "bookTitle": "Katzung's Basic & Clinical Pharmacology",
 "bookEdition": "16e",
 "bookChapter": "Ch. 29 Antipsychotic Agents & Lithium"
+},
+{
+"id": "GEN-PHARMA-PD-036",
+"subject": "PHARMA",
+"topic": "Psychopharmacology Drugs",
+"lectureLabel": "Psychopharmacology Drugs",
+"questionType": "MCQ",
+"stem": "Extrapyramidal side effects of antipsychotics are due to D2 blockade in the:",
+"choices": {
+"A": "Mesolimbic pathway",
+"B": "Tuberoinfundibular pathway",
+"C": "Nigrostriatal pathway",
+"D": "Chemoreceptor trigger zone"
+},
+"correctAnswer": "C",
+"correctAnswerText": "Nigrostriatal pathway",
+"rationale": "Blocking D2 receptors in the striatum causes parkinsonism, acute dystonia and akathisia.",
+"choiceRationales": {
+"A": "Mesolimbic blockade gives the antipsychotic effect.",
+"B": "Tuberoinfundibular blockade raises prolactin.",
+"C": "Correct. The nigrostriatal pathway controls movement.",
+"D": "Blockade there gives an antiemetic effect."
+},
+"questionBankCategory": "GENERATED",
+"origin": "GENERATED",
+"generationSource": "Written by Claude, patterned on this concept's samplex questions",
+"bookTitle": "Katzung's Basic & Clinical Pharmacology",
+"bookEdition": "16e",
+"bookChapter": "Ch. 2 Drug Receptors & Pharmacodynamics"
+},
+{
+"id": "GEN-PHARMA-PD-037",
+"subject": "PHARMA",
+"topic": "Psychopharmacology Drugs",
+"lectureLabel": "Psychopharmacology Drugs",
+"questionType": "MCQ",
+"stem": "Dry mouth, blurred vision and constipation with chlorpromazine reflect blockade of:",
+"choices": {
+"A": "D2 receptors",
+"B": "H1 receptors",
+"C": "Alpha-1 receptors",
+"D": "Muscarinic receptors"
+},
+"correctAnswer": "D",
+"correctAnswerText": "Muscarinic receptors",
+"rationale": "Many low-potency antipsychotics also block muscarinic receptors, which gives anticholinergic effects.",
+"choiceRationales": {
+"A": "D2 blockade gives antipsychotic and extrapyramidal effects.",
+"B": "H1 blockade gives sedation and weight gain.",
+"C": "Alpha-1 blockade gives orthostatic hypotension.",
+"D": "Correct. These are antimuscarinic effects."
+},
+"questionBankCategory": "GENERATED",
+"origin": "GENERATED",
+"generationSource": "Written by Claude, patterned on this concept's samplex questions",
+"bookTitle": "Katzung's Basic & Clinical Pharmacology",
+"bookEdition": "16e",
+"bookChapter": "Ch. 2 Drug Receptors & Pharmacodynamics"
 }
 ],
 "Typical antipsychotics: high vs low potency (haloperidol vs chlorpromazine)": [
@@ -11423,6 +11173,66 @@
 "bookEdition": "16e",
 "bookChapter": "Ch. 36 Nonsteroidal Anti-Inflammatory Drugs, Disease-Modifying Antirheumatic Drugs, Nonopioid Analgesics, & Drugs Used in Gout"
 }
+],
+"DMARD overview for rheumatoid arthritis": [
+{
+"id": "GEN-PHARMA-NSA-021",
+"subject": "PHARMA",
+"topic": "DMARDS",
+"lectureLabel": "DMARDS",
+"questionType": "MCQ",
+"stem": "Which drug is the first-line DMARD for rheumatoid arthritis?",
+"choices": {
+"A": "Paracetamol",
+"B": "Ibuprofen",
+"C": "Prednisone",
+"D": "Methotrexate"
+},
+"correctAnswer": "D",
+"correctAnswerText": "Methotrexate",
+"rationale": "Low-dose weekly methotrexate slows joint damage. Folic acid reduces its side effects.",
+"choiceRationales": {
+"A": "Paracetamol only relieves pain.",
+"B": "NSAIDs relieve symptoms but do not change the disease.",
+"C": "Steroids bridge but do not replace DMARDs.",
+"D": "Correct. Methotrexate is first-line."
+},
+"questionBankCategory": "GENERATED",
+"origin": "GENERATED",
+"generationSource": "Written by Claude, patterned on this concept's samplex questions",
+"bookTitle": "Katzung's Basic & Clinical Pharmacology",
+"bookEdition": "16e",
+"bookChapter": "Ch. 36 Nonsteroidal Anti-Inflammatory Drugs, Disease-Modifying Antirheumatic Drugs, Nonopioid Analgesics, & Drugs Used in Gout"
+},
+{
+"id": "GEN-PHARMA-NSA-022",
+"subject": "PHARMA",
+"topic": "DMARDS",
+"lectureLabel": "DMARDS",
+"questionType": "MCQ",
+"stem": "Which DMARD requires regular eye examinations because of retinal toxicity?",
+"choices": {
+"A": "Methotrexate",
+"B": "Hydroxychloroquine",
+"C": "Sulfasalazine",
+"D": "Leflunomide"
+},
+"correctAnswer": "B",
+"correctAnswerText": "Hydroxychloroquine",
+"rationale": "Hydroxychloroquine can accumulate in the retina and cause irreversible maculopathy with long-term use.",
+"choiceRationales": {
+"A": "Methotrexate is monitored for liver and blood toxicity.",
+"B": "Correct. Retinal screening is needed.",
+"C": "Sulfasalazine is monitored for blood counts.",
+"D": "Leflunomide is monitored for liver toxicity."
+},
+"questionBankCategory": "GENERATED",
+"origin": "GENERATED",
+"generationSource": "Written by Claude, patterned on this concept's samplex questions",
+"bookTitle": "Katzung's Basic & Clinical Pharmacology",
+"bookEdition": "16e",
+"bookChapter": "Ch. 36 Nonsteroidal Anti-Inflammatory Drugs, Disease-Modifying Antirheumatic Drugs, Nonopioid Analgesics, & Drugs Used in Gout"
+}
 ]
 },
 "Anti-Gout": {
@@ -11810,6 +11620,66 @@
 "B": "Correct. Indomethacin is classic.",
 "C": "Celecoxib can be used but is not the classic choice.",
 "D": "Paracetamol is not anti-inflammatory."
+},
+"questionBankCategory": "GENERATED",
+"origin": "GENERATED",
+"generationSource": "Written by Claude, patterned on this concept's samplex questions",
+"bookTitle": "Katzung's Basic & Clinical Pharmacology",
+"bookEdition": "16e",
+"bookChapter": "Ch. 36 Nonsteroidal Anti-Inflammatory Drugs, Disease-Modifying Antirheumatic Drugs, Nonopioid Analgesics, & Drugs Used in Gout"
+}
+],
+"Gout drug overview: comparing colchicine, allopurinol, febuxostat, uricosurics": [
+{
+"id": "GEN-PHARMA-NSA-019",
+"subject": "PHARMA",
+"topic": "Anti-Gout",
+"lectureLabel": "Anti-Gout",
+"questionType": "MCQ",
+"stem": "Allopurinol lowers uric acid by:",
+"choices": {
+"A": "Inhibiting xanthine oxidase",
+"B": "Converting urate to allantoin",
+"C": "Blocking neutrophil migration",
+"D": "Increasing renal urate excretion"
+},
+"correctAnswer": "A",
+"correctAnswerText": "Inhibiting xanthine oxidase",
+"rationale": "Allopurinol and its active metabolite oxypurinol inhibit xanthine oxidase, reducing uric acid production.",
+"choiceRationales": {
+"A": "Correct. It blocks urate production.",
+"B": "Pegloticase converts urate to allantoin.",
+"C": "Colchicine blocks neutrophil migration.",
+"D": "Probenecid increases urate excretion."
+},
+"questionBankCategory": "GENERATED",
+"origin": "GENERATED",
+"generationSource": "Written by Claude, patterned on this concept's samplex questions",
+"bookTitle": "Katzung's Basic & Clinical Pharmacology",
+"bookEdition": "16e",
+"bookChapter": "Ch. 36 Nonsteroidal Anti-Inflammatory Drugs, Disease-Modifying Antirheumatic Drugs, Nonopioid Analgesics, & Drugs Used in Gout"
+},
+{
+"id": "GEN-PHARMA-NSA-020",
+"subject": "PHARMA",
+"topic": "Anti-Gout",
+"lectureLabel": "Anti-Gout",
+"questionType": "MCQ",
+"stem": "Why should allopurinol doses be reduced in a patient on azathioprine?",
+"choices": {
+"A": "It causes hyperkalemia with azathioprine",
+"B": "The two drugs compete for kidney excretion",
+"C": "It speeds up azathioprine metabolism",
+"D": "It blocks breakdown of 6-mercaptopurine"
+},
+"correctAnswer": "D",
+"correctAnswerText": "It blocks breakdown of 6-mercaptopurine",
+"rationale": "6-Mercaptopurine is broken down by xanthine oxidase. Blocking it raises levels and causes bone marrow suppression.",
+"choiceRationales": {
+"A": "Hyperkalemia is not the problem with this combination.",
+"B": "The interaction is metabolic through xanthine oxidase, not renal competition.",
+"C": "Allopurinol inhibits azathioprine metabolism; it does not induce it.",
+"D": "Correct. Xanthine oxidase breaks down 6-mercaptopurine; allopurinol blocks this, so 6-MP builds up and marrow toxicity rises."
 },
 "questionBankCategory": "GENERATED",
 "origin": "GENERATED",
@@ -19060,6 +18930,122 @@
 "B": "Motilin receptor stimulation is how erythromycin speeds gastric emptying.",
 "C": "Blocking 5-HT3 is how ondansetron prevents nausea; it does not move the colon.",
 "D": "Correct. Neostigmine inhibits acetylcholinesterase, so more acetylcholine drives colonic contraction."
+},
+"questionBankCategory": "GENERATED",
+"origin": "GENERATED",
+"generationSource": "Written by Claude, patterned on this concept's samplex questions",
+"bookTitle": "Katzung's Basic & Clinical Pharmacology",
+"bookEdition": "16e",
+"bookChapter": "Ch. 62 Drugs Used in the Treatment of Gastrointestinal Diseases"
+},
+{
+"id": "GEN-PHARMA-ANS-047",
+"subject": "PHARMA",
+"topic": "GI Drugs & Pharmaconutrition",
+"lectureLabel": "GI Drugs & Pharmaconutrition",
+"questionType": "MCQ",
+"stem": "Why does domperidone cause fewer extrapyramidal effects than metoclopramide?",
+"choices": {
+"A": "It is a D2 receptor agonist",
+"B": "It stays outside the brain",
+"C": "It is a 5-HT3 antagonist",
+"D": "It is given only intravenously"
+},
+"correctAnswer": "B",
+"correctAnswerText": "It stays outside the brain",
+"rationale": "Domperidone acts on peripheral D2 receptors and the chemoreceptor trigger zone, which lies outside the barrier, so it spares the striatum.",
+"choiceRationales": {
+"A": "Domperidone is a D2 antagonist; an agonist would not work as an antiemetic this way.",
+"B": "Correct. Domperidone barely crosses the blood–brain barrier, so it spares the basal ganglia.",
+"C": "5-HT3 antagonism describes ondansetron.",
+"D": "Domperidone is taken orally; the route does not explain its milder neurologic effects."
+},
+"questionBankCategory": "GENERATED",
+"origin": "GENERATED",
+"generationSource": "Written by Claude, patterned on this concept's samplex questions",
+"bookTitle": "Katzung's Basic & Clinical Pharmacology",
+"bookEdition": "16e",
+"bookChapter": "Ch. 8 Cholinoceptor-Blocking Drugs"
+},
+{
+"id": "GEN-PHARMA-ANS-048",
+"subject": "PHARMA",
+"topic": "GI Drugs & Pharmaconutrition",
+"lectureLabel": "GI Drugs & Pharmaconutrition",
+"questionType": "MCQ",
+"stem": "Long-term metoclopramide use can cause:",
+"choices": {
+"A": "Tardive dyskinesia",
+"B": "Sinus bradycardia",
+"C": "Severe hypoglycemia",
+"D": "Low serum potassium"
+},
+"correctAnswer": "A",
+"correctAnswerText": "Tardive dyskinesia",
+"rationale": "Prolonged striatal D2 blockade can cause tardive dyskinesia, which may be irreversible.",
+"choiceRationales": {
+"A": "Correct. Tardive dyskinesia is a key risk.",
+"B": "Bradycardia is not a typical effect; its main risks are neurologic.",
+"C": "Metoclopramide has no effect on blood glucose.",
+"D": "Metoclopramide does not cause potassium loss."
+},
+"questionBankCategory": "GENERATED",
+"origin": "GENERATED",
+"generationSource": "Written by Claude, patterned on this concept's samplex questions",
+"bookTitle": "Katzung's Basic & Clinical Pharmacology",
+"bookEdition": "16e",
+"bookChapter": "Ch. 8 Cholinoceptor-Blocking Drugs"
+},
+{
+"id": "GEN-PHARMA-AUT-043",
+"subject": "PHARMA",
+"topic": "GI Drugs & Pharmaconutrition",
+"lectureLabel": "GI Drugs & Pharmaconutrition",
+"questionType": "MCQ",
+"stem": "Metoclopramide speeds gastric emptying mainly by:",
+"choices": {
+"A": "D2 block and 5-HT4 stimulation",
+"B": "Muscarinic receptor blockade",
+"C": "Motilin receptor stimulation",
+"D": "5-HT3 blockade on its own"
+},
+"correctAnswer": "A",
+"correctAnswerText": "D2 block and 5-HT4 stimulation",
+"rationale": "D2 blockade removes dopamine's inhibition of ACh release in the myenteric plexus, and 5-HT4 agonism enhances it.",
+"choiceRationales": {
+"A": "Correct. Blocking D2 and stimulating 5-HT4 both raise acetylcholine release in the gut and speed emptying.",
+"B": "Antimuscarinics slow gastric emptying, which is the opposite effect.",
+"C": "Erythromycin speeds emptying through motilin receptors; metoclopramide does not act there.",
+"D": "Metoclopramide has weak 5-HT3 blocking action, which adds to its antiemetic effect, not its prokinetic one."
+},
+"questionBankCategory": "GENERATED",
+"origin": "GENERATED",
+"generationSource": "Written by Claude, patterned on this concept's samplex questions",
+"bookTitle": "Katzung's Basic & Clinical Pharmacology",
+"bookEdition": "16e",
+"bookChapter": "Ch. 62 Drugs Used in the Treatment of Gastrointestinal Diseases"
+},
+{
+"id": "GEN-PHARMA-AUT-044",
+"subject": "PHARMA",
+"topic": "GI Drugs & Pharmaconutrition",
+"lectureLabel": "GI Drugs & Pharmaconutrition",
+"questionType": "MCQ",
+"stem": "Which antibiotic is used at low doses as a prokinetic for gastroparesis?",
+"choices": {
+"A": "Metronidazole",
+"B": "Amoxicillin",
+"C": "Ciprofloxacin",
+"D": "Erythromycin"
+},
+"correctAnswer": "D",
+"correctAnswerText": "Erythromycin",
+"rationale": "Erythromycin is a motilin receptor agonist and stimulates strong gastric contractions; tolerance develops.",
+"choiceRationales": {
+"A": "Metronidazole has no prokinetic effect.",
+"B": "Amoxicillin has no prokinetic effect.",
+"C": "Ciprofloxacin has no prokinetic effect.",
+"D": "Correct. Erythromycin stimulates motilin receptors."
 },
 "questionBankCategory": "GENERATED",
 "origin": "GENERATED",
