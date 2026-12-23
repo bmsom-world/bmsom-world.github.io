@@ -89,6 +89,180 @@
 "bookTitle": "Katzung's Basic & Clinical Pharmacology",
 "bookEdition": "16e",
 "bookChapter": "Ch. 1 Introduction: The Nature of Drugs"
+},
+{
+"id": "GEN-PHARMA-PK-D001",
+"subject": "PHARMA",
+"topic": "Pharmacokinetics",
+"lectureLabel": "Pharmacokinetics",
+"questionType": "MCQ",
+"stem": "Most orally given drugs, even weak acids, are absorbed mainly in the small intestine. What is the main reason?",
+"choices": {
+"A": "Its slower blood flow",
+"B": "Its lower pH than the stomach",
+"C": "Its huge absorptive surface area",
+"D": "Its lack of drug transporters"
+},
+"correctAnswer": "C",
+"correctAnswerText": "Its huge absorptive surface area",
+"rationale": "Although a weak acid is less ionized in the stomach, the small intestine's villi and microvilli give an enormous surface area and rich blood flow, so total absorption is greatest there.",
+"choiceRationales": {
+"A": "Intestinal blood flow is high, which helps keep a concentration gradient.",
+"B": "The small intestine is less acidic (about pH 6 to 7.5), not more.",
+"C": "Correct. The **<u>large surface area</u>** and blood flow of the small intestine outweigh the ionization advantage of the stomach.",
+"D": "The intestine has many uptake and efflux transporters."
+},
+"questionBankCategory": "GENERATED",
+"origin": "GENERATED",
+"generationSource": "Written by Claude, patterned on this concept's samplex questions",
+"bookTitle": "Katzung's Basic & Clinical Pharmacology",
+"bookEdition": "16e",
+"bookChapter": "Ch. 1 Introduction: The Nature of Drugs"
+},
+{
+"id": "GEN-PHARMA-PK-D002",
+"subject": "PHARMA",
+"topic": "Pharmacokinetics",
+"lectureLabel": "Pharmacokinetics",
+"questionType": "MCQ",
+"stem": "A patient takes an oral drug after a large, fatty meal that **<u>delays gastric emptying</u>**. What is the usual effect on its absorption?",
+"choices": {
+"A": "Faster onset and higher peak",
+"B": "No change in absorption",
+"C": "Complete loss of absorption",
+"D": "Slower onset and later peak"
+},
+"correctAnswer": "D",
+"correctAnswerText": "Slower onset and later peak",
+"rationale": "Most absorption happens in the small intestine, so anything that holds a drug in the stomach longer delays its arrival there. The time to peak (Tmax) lengthens and the peak may be lower.",
+"choiceRationales": {
+"A": "Faster gastric emptying, not delayed, speeds absorption.",
+"B": "Gastric emptying rate is a major determinant of absorption rate.",
+"C": "Absorption is delayed, not abolished; total extent is often similar.",
+"D": "Correct. **<u>Delayed gastric emptying</u>** slows delivery to the small intestine, so onset is slower and Tmax is later."
+},
+"questionBankCategory": "GENERATED",
+"origin": "GENERATED",
+"generationSource": "Written by Claude, patterned on this concept's samplex questions",
+"bookTitle": "Katzung's Basic & Clinical Pharmacology",
+"bookEdition": "16e",
+"bookChapter": "Ch. 1 Introduction: The Nature of Drugs"
+},
+{
+"id": "GEN-PHARMA-PK-D003",
+"subject": "PHARMA",
+"topic": "Pharmacokinetics",
+"lectureLabel": "Pharmacokinetics",
+"questionType": "MCQ",
+"stem": "Metoclopramide, a **<u>dopamine D2 antagonist</u>** in the gut, is given with oral paracetamol in migraine. How does it affect paracetamol absorption?",
+"choices": {
+"A": "Slows it by delaying gastric emptying",
+"B": "Speeds it by faster gastric emptying",
+"C": "Raises first-pass metabolism",
+"D": "Blocks paracetamol transporters"
+},
+"correctAnswer": "B",
+"correctAnswerText": "Speeds it by faster gastric emptying",
+"rationale": "Blocking D2 receptors in the gut increases upper GI motility and speeds gastric emptying, so drugs reach the small intestine sooner and are absorbed faster.",
+"choiceRationales": {
+"A": "Delayed emptying is the effect of anticholinergics or opioids, not D2 antagonists.",
+"B": "Correct. D2 blockade is **<u>prokinetic</u>**; faster gastric emptying speeds absorption of drugs absorbed in the small intestine.",
+"C": "Metoclopramide does not induce hepatic enzymes.",
+"D": "Paracetamol is absorbed by passive diffusion, not a blocked transporter."
+},
+"questionBankCategory": "GENERATED",
+"origin": "GENERATED",
+"generationSource": "Written by Claude, patterned on this concept's samplex questions",
+"bookTitle": "Katzung's Basic & Clinical Pharmacology",
+"bookEdition": "16e",
+"bookChapter": "Ch. 1 Introduction: The Nature of Drugs"
+},
+{
+"id": "GEN-PHARMA-PK-D004",
+"subject": "PHARMA",
+"topic": "Pharmacokinetics",
+"lectureLabel": "Pharmacokinetics",
+"questionType": "MCQ",
+"stem": "Which form of a weak acid or weak base crosses lipid cell membranes by passive diffusion?",
+"choices": {
+"A": "Both forms equally well",
+"B": "The protein-bound form",
+"C": "The non-ionized, lipid-soluble form",
+"D": "The ionized, water-soluble form"
+},
+"correctAnswer": "C",
+"correctAnswerText": "The non-ionized, lipid-soluble form",
+"rationale": "Passive diffusion across lipid membranes depends on lipid solubility. The uncharged (non-ionized) form is lipid-soluble and crosses, while the charged form is trapped in aqueous compartments.",
+"choiceRationales": {
+"A": "Only the non-ionized form diffuses readily.",
+"B": "Protein-bound drug is too large to diffuse and cannot leave the plasma.",
+"C": "Correct. The **<u>non-ionized</u>**, lipid-soluble form diffuses through membranes.",
+"D": "The ionized form is polar and **<u>cannot cross</u>** lipid membranes easily."
+},
+"questionBankCategory": "GENERATED",
+"origin": "GENERATED",
+"generationSource": "Written by Claude, patterned on this concept's samplex questions",
+"bookTitle": "Katzung's Basic & Clinical Pharmacology",
+"bookEdition": "16e",
+"bookChapter": "Ch. 1 Introduction: The Nature of Drugs"
+},
+{
+"id": "GEN-PHARMA-PK-D005",
+"subject": "PHARMA",
+"topic": "Pharmacokinetics",
+"lectureLabel": "Pharmacokinetics",
+"questionType": "MCQ",
+"stem": "Why does the pH of a body compartment change how much of a typical drug is ionized?",
+"choices": {
+"A": "Most drugs are permanently charged",
+"B": "Most drugs are weak acids or bases",
+"C": "Most drugs are strong acids or bases",
+"D": "Most drugs are neutral at any pH"
+},
+"correctAnswer": "B",
+"correctAnswerText": "Most drugs are weak acids or bases",
+"rationale": "Most drugs are weak acids or weak bases, so they exist in an equilibrium between ionized and non-ionized forms that shifts with pH, as the Henderson-Hasselbalch equation describes.",
+"choiceRationales": {
+"A": "Permanently charged drugs, such as quaternary amines, are the exception and are poorly absorbed.",
+"B": "Correct. **<u>Weak acids and bases</u>** shift between ionized and non-ionized forms as pH changes.",
+"C": "Strong acids and bases are almost fully ionized at all physiologic pH values, so pH would barely matter.",
+"D": "Truly neutral drugs are not affected by pH, but they are a minority."
+},
+"questionBankCategory": "GENERATED",
+"origin": "GENERATED",
+"generationSource": "Written by Claude, patterned on this concept's samplex questions",
+"bookTitle": "Katzung's Basic & Clinical Pharmacology",
+"bookEdition": "16e",
+"bookChapter": "Ch. 1 Introduction: The Nature of Drugs"
+},
+{
+"id": "GEN-PHARMA-PK-D006",
+"subject": "PHARMA",
+"topic": "Pharmacokinetics",
+"lectureLabel": "Pharmacokinetics",
+"questionType": "MCQ",
+"stem": "An oral tablet must first dissolve in the gut and then cross the intestinal lining. Which drug property mainly allows the second step?",
+"choices": {
+"A": "Large molecular size",
+"B": "High ionization",
+"C": "Lipid solubility",
+"D": "Water solubility"
+},
+"correctAnswer": "C",
+"correctAnswerText": "Lipid solubility",
+"rationale": "A drug needs enough water solubility to dissolve in gut fluid, but crossing the lipid membrane by passive diffusion depends on lipid solubility.",
+"choiceRationales": {
+"A": "Large molecules diffuse poorly.",
+"B": "Ionized drug crosses membranes poorly.",
+"C": "Correct. **<u>Lipid solubility</u>** drives passive diffusion across membranes.",
+"D": "Water solubility helps dissolution, not membrane diffusion."
+},
+"questionBankCategory": "GENERATED",
+"origin": "GENERATED",
+"generationSource": "Written by Claude, patterned on this concept's samplex questions",
+"bookTitle": "Katzung's Basic & Clinical Pharmacology",
+"bookEdition": "16e",
+"bookChapter": "Ch. 1 Introduction: The Nature of Drugs"
 }
 ],
 "Urine pH, ionization and faster renal excretion": [
@@ -172,6 +346,151 @@
 "bookTitle": "Katzung's Basic & Clinical Pharmacology",
 "bookEdition": "16e",
 "bookChapter": "Ch. 1 Introduction: The Nature of Drugs"
+},
+{
+"id": "GEN-PHARMA-PK-D007",
+"subject": "PHARMA",
+"topic": "Pharmacokinetics",
+"lectureLabel": "Pharmacokinetics",
+"questionType": "MCQ",
+"stem": "Penicillin is cleared much faster than its glomerular filtration rate alone would predict. Which process explains this?",
+"choices": {
+"A": "Passive tubular reabsorption",
+"B": "Biliary excretion",
+"C": "Glomerular filtration only",
+"D": "Active tubular secretion"
+},
+"correctAnswer": "D",
+"correctAnswerText": "Active tubular secretion",
+"rationale": "Renal clearance higher than GFR means the drug is added to the tubular fluid by active transport. Penicillin is secreted by the organic anion transporters of the proximal tubule, which probenecid blocks.",
+"choiceRationales": {
+"A": "Reabsorption would make clearance lower than GFR.",
+"B": "Penicillin is mainly eliminated by the kidney.",
+"C": "Filtration alone cannot exceed GFR.",
+"D": "Correct. **<u>Active tubular secretion</u>** through organic anion transporters adds penicillin to the urine."
+},
+"questionBankCategory": "GENERATED",
+"origin": "GENERATED",
+"generationSource": "Written by Claude, patterned on this concept's samplex questions",
+"bookTitle": "Katzung's Basic & Clinical Pharmacology",
+"bookEdition": "16e",
+"bookChapter": "Ch. 3 Pharmacokinetics & Pharmacodynamics"
+},
+{
+"id": "GEN-PHARMA-PK-D008",
+"subject": "PHARMA",
+"topic": "Pharmacokinetics",
+"lectureLabel": "Pharmacokinetics",
+"questionType": "MCQ",
+"stem": "Repeated oral doses of **<u>activated charcoal</u>** can speed elimination of a drug already in the blood, such as phenobarbital. What is the mechanism?",
+"choices": {
+"A": "Increases glomerular filtration",
+"B": "Interrupts enterohepatic recycling",
+"C": "Induces hepatic enzymes",
+"D": "Alkalinizes the urine"
+},
+"correctAnswer": "B",
+"correctAnswerText": "Interrupts enterohepatic recycling",
+"rationale": "Multiple-dose charcoal binds drug secreted into the bile and gut lumen, so it cannot be reabsorbed. This 'gut dialysis' interrupts enterohepatic recycling and lowers blood levels.",
+"choiceRationales": {
+"A": "Charcoal has no effect on GFR.",
+"B": "Correct. Charcoal binds drug in the gut and **<u>interrupts enterohepatic recycling</u>**.",
+"C": "Charcoal is not absorbed and does not induce enzymes.",
+"D": "Urine alkalinization uses sodium bicarbonate, not charcoal."
+},
+"questionBankCategory": "GENERATED",
+"origin": "GENERATED",
+"generationSource": "Written by Claude, patterned on this concept's samplex questions",
+"bookTitle": "Katzung's Basic & Clinical Pharmacology",
+"bookEdition": "16e",
+"bookChapter": "Ch. 3 Pharmacokinetics & Pharmacodynamics"
+},
+{
+"id": "GEN-PHARMA-PK-D009",
+"subject": "PHARMA",
+"topic": "Pharmacokinetics",
+"lectureLabel": "Pharmacokinetics",
+"questionType": "MCQ",
+"stem": "Probenecid is given with penicillin. What happens to penicillin levels and why?",
+"choices": {
+"A": "Fall, from faster renal excretion",
+"B": "Rise, from reduced hepatic metabolism",
+"C": "Rise, from blocked tubular secretion",
+"D": "Fall, from reduced oral absorption"
+},
+"correctAnswer": "C",
+"correctAnswerText": "Rise, from blocked tubular secretion",
+"rationale": "Probenecid competes with penicillin for the organic anion transporter in the proximal tubule, so penicillin secretion falls, its half-life lengthens and blood levels rise.",
+"choiceRationales": {
+"A": "Blocking secretion slows, not speeds, excretion.",
+"B": "Penicillin is not mainly cleared by the liver.",
+"C": "Correct. **<u>Competition for tubular secretion</u>** prolongs penicillin's half-life.",
+"D": "Probenecid does not reduce oral absorption."
+},
+"questionBankCategory": "GENERATED",
+"origin": "GENERATED",
+"generationSource": "Written by Claude, patterned on this concept's samplex questions",
+"bookTitle": "Katzung's Basic & Clinical Pharmacology",
+"bookEdition": "16e",
+"bookChapter": "Ch. 3 Pharmacokinetics & Pharmacodynamics"
+},
+{
+"id": "GEN-PHARMA-PK-D010",
+"subject": "PHARMA",
+"topic": "Pharmacokinetics",
+"lectureLabel": "Pharmacokinetics",
+"questionType": "MCQ",
+"stem": "Which drug fraction in plasma is **<u>filtered at the glomerulus</u>**?",
+"choices": {
+"A": "Albumin-bound drug only",
+"B": "Only the ionized metabolite",
+"C": "Both bound and unbound drug",
+"D": "Unbound drug only"
+},
+"correctAnswer": "D",
+"correctAnswerText": "Unbound drug only",
+"rationale": "Plasma proteins such as albumin are too large to pass the glomerular barrier, so only the free (unbound) drug is filtered. High protein binding therefore lowers filtration clearance.",
+"choiceRationales": {
+"A": "Albumin and anything bound to it are not filtered.",
+"B": "Filtration does not depend on ionization; both forms of free drug are filtered.",
+"C": "Bound drug stays in the plasma.",
+"D": "Correct. Only **<u>unbound</u>** drug passes the glomerular filter."
+},
+"questionBankCategory": "GENERATED",
+"origin": "GENERATED",
+"generationSource": "Written by Claude, patterned on this concept's samplex questions",
+"bookTitle": "Katzung's Basic & Clinical Pharmacology",
+"bookEdition": "16e",
+"bookChapter": "Ch. 3 Pharmacokinetics & Pharmacodynamics"
+},
+{
+"id": "GEN-PHARMA-PK-D011",
+"subject": "PHARMA",
+"topic": "Pharmacokinetics",
+"lectureLabel": "Pharmacokinetics",
+"questionType": "MCQ",
+"stem": "A lipid-soluble, non-ionized drug in the tubular fluid tends to:",
+"choices": {
+"A": "Be filtered a second time",
+"B": "Be passively reabsorbed",
+"C": "Be actively secreted",
+"D": "Stay trapped in the urine"
+},
+"correctAnswer": "B",
+"correctAnswerText": "Be passively reabsorbed",
+"rationale": "Non-ionized, lipid-soluble drug diffuses back across the tubular epithelium into the blood. Changing urine pH to ionize the drug traps it in the urine and speeds its excretion.",
+"choiceRationales": {
+"A": "Drug is filtered only once at the glomerulus.",
+"B": "Correct. Non-ionized drug is **<u>passively reabsorbed</u>** along the tubule.",
+"C": "Secretion is an active transport process, not driven by lipid solubility.",
+"D": "Ion trapping applies to the ionized form."
+},
+"questionBankCategory": "GENERATED",
+"origin": "GENERATED",
+"generationSource": "Written by Claude, patterned on this concept's samplex questions",
+"bookTitle": "Katzung's Basic & Clinical Pharmacology",
+"bookEdition": "16e",
+"bookChapter": "Ch. 3 Pharmacokinetics & Pharmacodynamics"
 }
 ],
 "Volume of distribution and what changes it": [
@@ -257,6 +576,151 @@
 "bookTitle": "Katzung's Basic & Clinical Pharmacology",
 "bookEdition": "16e",
 "bookChapter": "Ch. 3 Pharmacokinetics & Pharmacodynamics: Rational Dosing & the Time Course of Drug Action"
+},
+{
+"id": "GEN-PHARMA-PK-D012",
+"subject": "PHARMA",
+"topic": "Pharmacokinetics",
+"lectureLabel": "Pharmacokinetics",
+"questionType": "MCQ",
+"stem": "Warfarin is about 99% bound to albumin. What does this predict about its **<u>volume of distribution</u>**?",
+"choices": {
+"A": "Equal to extracellular fluid",
+"B": "Very large, above body water",
+"C": "Equal to total body water",
+"D": "Small, close to plasma volume"
+},
+"correctAnswer": "D",
+"correctAnswerText": "Small, close to plasma volume",
+"rationale": "Drug bound to plasma albumin stays in the vascular space, so plasma concentration stays high relative to dose and the apparent Vd is small (warfarin is about 0.14 L/kg).",
+"choiceRationales": {
+"A": "Vd near extracellular fluid fits polar drugs such as aminoglycosides.",
+"B": "A very large Vd suggests extensive tissue binding, as with digoxin or chloroquine.",
+"C": "Vd near total body water fits small water-soluble drugs such as ethanol.",
+"D": "Correct. **<u>High plasma protein binding</u>** keeps drug in the plasma, giving a small Vd."
+},
+"questionBankCategory": "GENERATED",
+"origin": "GENERATED",
+"generationSource": "Written by Claude, patterned on this concept's samplex questions",
+"bookTitle": "Katzung's Basic & Clinical Pharmacology",
+"bookEdition": "16e",
+"bookChapter": "Ch. 3 Pharmacokinetics & Pharmacodynamics"
+},
+{
+"id": "GEN-PHARMA-PK-D013",
+"subject": "PHARMA",
+"topic": "Pharmacokinetics",
+"lectureLabel": "Pharmacokinetics",
+"questionType": "MCQ",
+"stem": "Gentamicin is highly polar and ionized at body pH. Its Vd is closest to:",
+"choices": {
+"A": "Many times body weight",
+"B": "Total body water",
+"C": "Extracellular fluid volume",
+"D": "Plasma volume alone"
+},
+"correctAnswer": "C",
+"correctAnswerText": "Extracellular fluid volume",
+"rationale": "Polar, ionized drugs cannot cross cell membranes well, so they distribute in the extracellular fluid only. Aminoglycosides have a Vd of about 0.25 L/kg.",
+"choiceRationales": {
+"A": "Very large Vd needs tissue binding or high lipid solubility.",
+"B": "Entering cells would require lipid solubility.",
+"C": "Correct. Polar drugs stay in the **<u>extracellular fluid</u>**.",
+"D": "Gentamicin leaves the vessels into the interstitial fluid, so Vd exceeds plasma volume."
+},
+"questionBankCategory": "GENERATED",
+"origin": "GENERATED",
+"generationSource": "Written by Claude, patterned on this concept's samplex questions",
+"bookTitle": "Katzung's Basic & Clinical Pharmacology",
+"bookEdition": "16e",
+"bookChapter": "Ch. 3 Pharmacokinetics & Pharmacodynamics"
+},
+{
+"id": "GEN-PHARMA-PK-D014",
+"subject": "PHARMA",
+"topic": "Pharmacokinetics",
+"lectureLabel": "Pharmacokinetics",
+"questionType": "MCQ",
+"stem": "Ethanol is small, water-soluble and unbound. Its Vd approximates:",
+"choices": {
+"A": "Plasma volume",
+"B": "Many times body weight",
+"C": "Total body water",
+"D": "Extracellular fluid only"
+},
+"correctAnswer": "C",
+"correctAnswerText": "Total body water",
+"rationale": "Small water-soluble molecules cross membranes through aqueous channels and distribute throughout total body water (about 0.6 L/kg), the Vd of ethanol.",
+"choiceRationales": {
+"A": "Ethanol readily leaves the plasma.",
+"B": "Ethanol is not concentrated in tissues.",
+"C": "Correct. Ethanol distributes in **<u>total body water</u>**, about 0.6 L/kg.",
+"D": "Ethanol also enters cells."
+},
+"questionBankCategory": "GENERATED",
+"origin": "GENERATED",
+"generationSource": "Written by Claude, patterned on this concept's samplex questions",
+"bookTitle": "Katzung's Basic & Clinical Pharmacology",
+"bookEdition": "16e",
+"bookChapter": "Ch. 3 Pharmacokinetics & Pharmacodynamics"
+},
+{
+"id": "GEN-PHARMA-PK-D015",
+"subject": "PHARMA",
+"topic": "Pharmacokinetics",
+"lectureLabel": "Pharmacokinetics",
+"questionType": "MCQ",
+"stem": "Lithium distributes in total body water. In an elderly patient with less body water, the same dose gives:",
+"choices": {
+"A": "Lower plasma levels",
+"B": "Lower brain levels only",
+"C": "No change in levels",
+"D": "Higher plasma levels"
+},
+"correctAnswer": "D",
+"correctAnswerText": "Higher plasma levels",
+"rationale": "Older adults have less total body water and more fat. Water-soluble drugs such as lithium then have a smaller Vd, so the same dose produces a higher concentration.",
+"choiceRationales": {
+"A": "Lower levels would follow a larger Vd.",
+"B": "Brain levels follow plasma levels.",
+"C": "Vd and concentration change together.",
+"D": "Correct. A **<u>smaller Vd</u>** for water-soluble drugs gives higher levels."
+},
+"questionBankCategory": "GENERATED",
+"origin": "GENERATED",
+"generationSource": "Written by Claude, patterned on this concept's samplex questions",
+"bookTitle": "Katzung's Basic & Clinical Pharmacology",
+"bookEdition": "16e",
+"bookChapter": "Ch. 3 Pharmacokinetics & Pharmacodynamics"
+},
+{
+"id": "GEN-PHARMA-PK-D016",
+"subject": "PHARMA",
+"topic": "Pharmacokinetics",
+"lectureLabel": "Pharmacokinetics",
+"questionType": "MCQ",
+"stem": "Diazepam is highly lipid-soluble. In an obese patient compared with a lean patient, its Vd is:",
+"choices": {
+"A": "Larger, with a longer half-life",
+"B": "Smaller, with a shorter half-life",
+"C": "Unchanged by body fat",
+"D": "Smaller, with a longer half-life"
+},
+"correctAnswer": "A",
+"correctAnswerText": "Larger, with a longer half-life",
+"rationale": "Lipid-soluble drugs distribute into adipose tissue. More fat raises Vd, and since half-life is 0.693 × Vd / CL, the half-life lengthens.",
+"choiceRationales": {
+"A": "Correct. **<u>Lipophilic</u>** drugs gain Vd and half-life in obesity.",
+"B": "Fat increases, not decreases, the Vd of lipophilic drugs.",
+"C": "Adipose tissue is a major reservoir for lipophilic drugs.",
+"D": "A smaller Vd would shorten the half-life."
+},
+"questionBankCategory": "GENERATED",
+"origin": "GENERATED",
+"generationSource": "Written by Claude, patterned on this concept's samplex questions",
+"bookTitle": "Katzung's Basic & Clinical Pharmacology",
+"bookEdition": "16e",
+"bookChapter": "Ch. 3 Pharmacokinetics & Pharmacodynamics"
 }
 ],
 "Plasma protein binding and displacement": [
@@ -317,6 +781,64 @@
 "bookTitle": "Katzung's Basic & Clinical Pharmacology",
 "bookEdition": "16e",
 "bookChapter": "Ch. 3 Pharmacokinetics & Pharmacodynamics: Rational Dosing & the Time Course of Drug Action"
+},
+{
+"id": "GEN-PHARMA-PK-D017",
+"subject": "PHARMA",
+"topic": "Pharmacokinetics",
+"lectureLabel": "Pharmacokinetics",
+"questionType": "MCQ",
+"stem": "Displacement from albumin is usually NOT clinically important because:",
+"choices": {
+"A": "Free drug is cleared faster",
+"B": "Displaced drug is inactive",
+"C": "Bound drug acts on receptors",
+"D": "Albumin levels always rise"
+},
+"correctAnswer": "A",
+"correctAnswerText": "Free drug is cleared faster",
+"rationale": "When a drug is displaced, the free concentration rises briefly, but clearance of the free drug also rises, so steady-state free levels return to normal. It matters mainly for drugs with low clearance and narrow therapeutic index.",
+"choiceRationales": {
+"A": "Correct. Higher free drug leads to **<u>higher clearance</u>**, restoring free levels.",
+"B": "Displaced drug is active free drug.",
+"C": "Only free drug acts on receptors.",
+"D": "Albumin levels do not rise with displacement."
+},
+"questionBankCategory": "GENERATED",
+"origin": "GENERATED",
+"generationSource": "Written by Claude, patterned on this concept's samplex questions",
+"bookTitle": "Katzung's Basic & Clinical Pharmacology",
+"bookEdition": "16e",
+"bookChapter": "Ch. 3 Pharmacokinetics & Pharmacodynamics"
+},
+{
+"id": "GEN-PHARMA-PK-D018",
+"subject": "PHARMA",
+"topic": "Pharmacokinetics",
+"lectureLabel": "Pharmacokinetics",
+"questionType": "MCQ",
+"stem": "Hypoalbuminemia in nephrotic syndrome raises the free fraction of phenytoin. The total measured level may be:",
+"choices": {
+"A": "Unaffected by albumin level",
+"B": "Low while free drug is normal",
+"C": "High while free drug is low",
+"D": "An accurate guide to toxicity"
+},
+"correctAnswer": "B",
+"correctAnswerText": "Low while free drug is normal",
+"rationale": "With less albumin, more phenytoin is free and is cleared, so the total (bound plus free) level falls while free drug stays normal. Dosing to a 'normal' total level can cause toxicity.",
+"choiceRationales": {
+"A": "Albumin strongly affects measured total phenytoin.",
+"B": "Correct. With **<u>low albumin</u>**, total levels fall but free drug is normal.",
+"C": "Low albumin lowers the bound fraction, so totals fall.",
+"D": "Total level underestimates the active free drug."
+},
+"questionBankCategory": "GENERATED",
+"origin": "GENERATED",
+"generationSource": "Written by Claude, patterned on this concept's samplex questions",
+"bookTitle": "Katzung's Basic & Clinical Pharmacology",
+"bookEdition": "16e",
+"bookChapter": "Ch. 3 Pharmacokinetics & Pharmacodynamics"
 }
 ],
 "Enzyme induction and inhibition interactions": [
@@ -406,6 +928,122 @@
 "bookTitle": "Katzung's Basic & Clinical Pharmacology",
 "bookEdition": "16e",
 "bookChapter": "Ch. 4 Drug Biotransformation"
+},
+{
+"id": "GEN-PHARMA-PK-D019",
+"subject": "PHARMA",
+"topic": "Pharmacokinetics",
+"lectureLabel": "Pharmacokinetics",
+"questionType": "MCQ",
+"stem": "Rifampin is started in a patient on a CYP3A4 substrate. When is the **<u>induction</u>** effect fully developed?",
+"choices": {
+"A": "Never, induction is immediate",
+"B": "After several days to weeks",
+"C": "After the first single dose",
+"D": "Within the first hour"
+},
+"correctAnswer": "B",
+"correctAnswerText": "After several days to weeks",
+"rationale": "Induction needs new enzyme protein to be made, so it builds over several days and also takes days to fade after the inducer is stopped. Inhibition, by contrast, starts as soon as the inhibitor is present.",
+"choiceRationales": {
+"A": "Induction is gradual.",
+"B": "Correct. Induction needs **<u>new enzyme synthesis</u>**, so it takes days.",
+"C": "One dose is not enough to induce enzymes fully.",
+"D": "Inhibition, not induction, works within hours."
+},
+"questionBankCategory": "GENERATED",
+"origin": "GENERATED",
+"generationSource": "Written by Claude, patterned on this concept's samplex questions",
+"bookTitle": "Katzung's Basic & Clinical Pharmacology",
+"bookEdition": "16e",
+"bookChapter": "Ch. 4 Drug Biotransformation"
+},
+{
+"id": "GEN-PHARMA-PK-D020",
+"subject": "PHARMA",
+"topic": "Pharmacokinetics",
+"lectureLabel": "Pharmacokinetics",
+"questionType": "MCQ",
+"stem": "Which drug is a classic INDUCER of hepatic CYP enzymes?",
+"choices": {
+"A": "Erythromycin",
+"B": "Ketoconazole",
+"C": "Cimetidine",
+"D": "Phenobarbital"
+},
+"correctAnswer": "D",
+"correctAnswerText": "Phenobarbital",
+"rationale": "Phenobarbital, phenytoin, carbamazepine and rifampin are classic inducers. Ketoconazole, cimetidine and erythromycin are inhibitors.",
+"choiceRationales": {
+"A": "Erythromycin inhibits CYP3A4.",
+"B": "Ketoconazole is a strong CYP3A4 inhibitor.",
+"C": "Cimetidine is a broad CYP inhibitor.",
+"D": "Correct. **<u>Phenobarbital</u>** induces CYP2C and CYP3A enzymes."
+},
+"questionBankCategory": "GENERATED",
+"origin": "GENERATED",
+"generationSource": "Written by Claude, patterned on this concept's samplex questions",
+"bookTitle": "Katzung's Basic & Clinical Pharmacology",
+"bookEdition": "16e",
+"bookChapter": "Ch. 4 Drug Biotransformation"
+},
+{
+"id": "GEN-PHARMA-PK-D021",
+"subject": "PHARMA",
+"topic": "Pharmacokinetics",
+"lectureLabel": "Pharmacokinetics",
+"questionType": "MCQ",
+"stem": "Cimetidine is added for a patient on diazepam. Expected effect on diazepam?",
+"choices": {
+"A": "Higher levels, more sedation",
+"B": "No change in levels",
+"C": "Lower levels, less sedation",
+"D": "Faster onset, same levels"
+},
+"correctAnswer": "A",
+"correctAnswerText": "Higher levels, more sedation",
+"rationale": "Cimetidine inhibits several CYP enzymes, slowing oxidation of diazepam. Diazepam levels and half-life rise, causing more sedation.",
+"choiceRationales": {
+"A": "Correct. **<u>CYP inhibition</u>** raises diazepam levels.",
+"B": "Cimetidine is a well-known interacting drug.",
+"C": "Lower levels would follow an inducer.",
+"D": "Inhibition affects levels, not onset."
+},
+"questionBankCategory": "GENERATED",
+"origin": "GENERATED",
+"generationSource": "Written by Claude, patterned on this concept's samplex questions",
+"bookTitle": "Katzung's Basic & Clinical Pharmacology",
+"bookEdition": "16e",
+"bookChapter": "Ch. 4 Drug Biotransformation"
+},
+{
+"id": "GEN-PHARMA-PK-D022",
+"subject": "PHARMA",
+"topic": "Pharmacokinetics",
+"lectureLabel": "Pharmacokinetics",
+"questionType": "MCQ",
+"stem": "A drug interaction caused by one drug inducing the metabolism of another is a:",
+"choices": {
+"A": "Pharmacodynamic interaction",
+"B": "Pharmacokinetic interaction",
+"C": "Chemical antagonism",
+"D": "Physiologic antagonism"
+},
+"correctAnswer": "B",
+"correctAnswerText": "Pharmacokinetic interaction",
+"rationale": "Interactions that change absorption, distribution, metabolism or excretion are pharmacokinetic. Interactions at receptors or effector systems are pharmacodynamic.",
+"choiceRationales": {
+"A": "Pharmacodynamic interactions change response at the same drug level.",
+"B": "Correct. Changes in metabolism are **<u>pharmacokinetic</u>**.",
+"C": "Chemical antagonism is direct binding, like protamine and heparin.",
+"D": "Physiologic antagonism uses opposing systems, like histamine and epinephrine."
+},
+"questionBankCategory": "GENERATED",
+"origin": "GENERATED",
+"generationSource": "Written by Claude, patterned on this concept's samplex questions",
+"bookTitle": "Katzung's Basic & Clinical Pharmacology",
+"bookEdition": "16e",
+"bookChapter": "Ch. 66 Important Drug Interactions"
 }
 ],
 "Drug metabolism: phase I and II, acetylators": [
@@ -459,6 +1097,122 @@
 "B": "Isoniazid hepatotoxicity is not limited to alcohol users.",
 "C": "Low levels are a concern in fast acetylators.",
 "D": "Slow acetylators clear the drug more slowly."
+},
+"questionBankCategory": "GENERATED",
+"origin": "GENERATED",
+"generationSource": "Written by Claude, patterned on this concept's samplex questions",
+"bookTitle": "Katzung's Basic & Clinical Pharmacology",
+"bookEdition": "16e",
+"bookChapter": "Ch. 4 Drug Biotransformation"
+},
+{
+"id": "GEN-PHARMA-PK-D023",
+"subject": "PHARMA",
+"topic": "Pharmacokinetics",
+"lectureLabel": "Pharmacokinetics",
+"questionType": "MCQ",
+"stem": "Which reaction is a PHASE I reaction?",
+"choices": {
+"A": "N-acetylation",
+"B": "Glucuronide conjugation",
+"C": "Sulfate conjugation",
+"D": "CYP-mediated oxidation"
+},
+"correctAnswer": "D",
+"correctAnswerText": "CYP-mediated oxidation",
+"rationale": "Phase I reactions (oxidation, reduction, hydrolysis) add or unmask a polar group. Phase II reactions conjugate the drug with an endogenous molecule such as glucuronic acid, sulfate or acetate.",
+"choiceRationales": {
+"A": "Acetylation is phase II.",
+"B": "Glucuronidation is phase II.",
+"C": "Sulfation is phase II.",
+"D": "Correct. **<u>Oxidation</u>** by CYP enzymes is phase I."
+},
+"questionBankCategory": "GENERATED",
+"origin": "GENERATED",
+"generationSource": "Written by Claude, patterned on this concept's samplex questions",
+"bookTitle": "Katzung's Basic & Clinical Pharmacology",
+"bookEdition": "16e",
+"bookChapter": "Ch. 4 Drug Biotransformation"
+},
+{
+"id": "GEN-PHARMA-PK-D024",
+"subject": "PHARMA",
+"topic": "Pharmacokinetics",
+"lectureLabel": "Pharmacokinetics",
+"questionType": "MCQ",
+"stem": "Esters such as procaine and succinylcholine are inactivated mainly by:",
+"choices": {
+"A": "Glucuronidation",
+"B": "Hydrolysis by esterases",
+"C": "Renal excretion unchanged",
+"D": "CYP3A4 oxidation"
+},
+"correctAnswer": "B",
+"correctAnswerText": "Hydrolysis by esterases",
+"rationale": "Ester drugs are hydrolyzed by plasma and tissue esterases (such as plasma cholinesterase), a phase I reaction, which is why their action is short.",
+"choiceRationales": {
+"A": "Conjugation is not the main route for esters.",
+"B": "Correct. **<u>Hydrolysis</u>** by esterases is a phase I reaction.",
+"C": "They are metabolized, not excreted unchanged.",
+"D": "Ester local anesthetics are not mainly oxidized."
+},
+"questionBankCategory": "GENERATED",
+"origin": "GENERATED",
+"generationSource": "Written by Claude, patterned on this concept's samplex questions",
+"bookTitle": "Katzung's Basic & Clinical Pharmacology",
+"bookEdition": "16e",
+"bookChapter": "Ch. 4 Drug Biotransformation"
+},
+{
+"id": "GEN-PHARMA-PK-D025",
+"subject": "PHARMA",
+"topic": "Pharmacokinetics",
+"lectureLabel": "Pharmacokinetics",
+"questionType": "MCQ",
+"stem": "Which statement about phase II reactions is TRUE?",
+"choices": {
+"A": "They only occur in the kidney",
+"B": "They usually produce inactive, polar products",
+"C": "They always make a drug more active",
+"D": "They are absent in newborns"
+},
+"correctAnswer": "B",
+"correctAnswerText": "They usually produce inactive, polar products",
+"rationale": "Conjugation adds a large polar group, usually inactivating the drug and making it easy to excrete. Exceptions exist (morphine-6-glucuronide is active), and neonates have limited, not absent, glucuronidation.",
+"choiceRationales": {
+"A": "The liver is the main site.",
+"B": "Correct. Conjugates are usually **<u>inactive and polar</u>**.",
+"C": "Activation by conjugation is the exception.",
+"D": "Neonatal glucuronidation is reduced, not absent."
+},
+"questionBankCategory": "GENERATED",
+"origin": "GENERATED",
+"generationSource": "Written by Claude, patterned on this concept's samplex questions",
+"bookTitle": "Katzung's Basic & Clinical Pharmacology",
+"bookEdition": "16e",
+"bookChapter": "Ch. 4 Drug Biotransformation"
+},
+{
+"id": "GEN-PHARMA-PK-D026",
+"subject": "PHARMA",
+"topic": "Pharmacokinetics",
+"lectureLabel": "Pharmacokinetics",
+"questionType": "MCQ",
+"stem": "In paracetamol overdose, which pathways become saturated first, diverting drug to toxic NAPQI?",
+"choices": {
+"A": "Renal filtration and secretion",
+"B": "Acetylation and methylation",
+"C": "Hydrolysis and reduction",
+"D": "Glucuronidation and sulfation"
+},
+"correctAnswer": "D",
+"correctAnswerText": "Glucuronidation and sulfation",
+"rationale": "Most paracetamol is conjugated by glucuronidation and sulfation. In overdose these saturate, more drug goes through CYP2E1 to NAPQI, and glutathione is used up.",
+"choiceRationales": {
+"A": "Renal excretion of unchanged drug is minor.",
+"B": "These are minor pathways for paracetamol.",
+"C": "Paracetamol is not mainly hydrolyzed or reduced.",
+"D": "Correct. **<u>Glucuronidation and sulfation</u>** saturate in overdose."
 },
 "questionBankCategory": "GENERATED",
 "origin": "GENERATED",
