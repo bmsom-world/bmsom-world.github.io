@@ -91,6 +91,7 @@
     '#sxHub .sxBtn.s-on{background:var(--lbg);border-color:var(--lbd);color:var(--lfg)}',
     '#sxHub .sxTabs{display:flex;gap:6px;margin:12px 0 9px;flex-wrap:wrap}',
     '#sxHub .sxTab{display:block;flex:1 1 140px;border:1px solid var(--line);background:var(--p);border-radius:4px 4px 0 0;padding:9px 11px;font:700 13.5px Arial,Helvetica,sans-serif;color:var(--mute);min-height:42px}',
+    '#sxHub .sxTab.s-front{flex:1 1 100%;font-size:15px;color:var(--lfg);border-color:var(--blue);background:linear-gradient(90deg,rgba(80,130,255,.18),rgba(80,130,255,.05))}',
     '#sxHub .sxTab[aria-selected=true]{background:var(--lbg);border-color:var(--lbd);color:var(--lfg);box-shadow:inset 0 -3px 0 var(--blue)}',
     '#sxHub .sxFilters{background:var(--p);border:1px solid var(--line);border-radius:6px;padding:6px 12px}',
     '#sxHub .sxRow{display:flex;gap:10px;align-items:flex-start;padding:6px 0}',
@@ -890,6 +891,9 @@
     var ra = !!(S.ans[a.id] || (S.h[a.id] && S.h[a.id].n)), rb = !!(S.ans[b.id] || (S.h[b.id] && S.h[b.id].n));
     return ra !== rb ? ra : rxBetter(a, b);
   }
+  /* SBR: repeats lead each concept, verified ones first, then those asked in
+     the most batches. */
+  function sbRep(q) { if (!q || q.gen) return 0; var v = sxVerifiedRepeat(q, SUBJ); return v ? 100 + v.length : q.rs ? q.rs.n : 0; }
   function rxStrip(q) {
     var set = q.rs; if (!set) return '';
     return '<details class="sxRepD"><summary>Where it was asked (' + set.members.length + ' versions)</summary><ul>' +
@@ -977,6 +981,9 @@
           var tp = Object.keys(tps).sort(function (u, v) { return tps[v] - tps[u]; })[0];
           var cl = { tp: tp, label: String(c.n || ''), n: n, lesson: lesson, short: String((data.short && data.short[lesson]) || lesson) };
           mem.forEach(function (q) { q.cl = cl; });
+          /* every copy of a placed question (the same question asked in other
+             batches) joins its concept too, so repeats are never left out */
+          mem.forEach(function (q) { (q.dm || []).forEach(function (m) { if (!m.cl && !m.gen) m.cl = cl; }); });
           clusters.push(cl);
         });
       });
@@ -1835,6 +1842,8 @@
       out[id].w=Math.min(out[id].n,out[id].w);
     });return out;
   }
+  /* Subjects with concept groups open in SBR mode; the other modes stay one tap away. */
+  var SBR_FRONT = { PHARMA: 1, PATHO: 1 }, sbrOpen = false;
   function normalizeState(st) {
     st.f=Object.assign(blankState().f,st.f||{});st.h=normalHistory(st.h);st.ans=st.ans||{};st.reopened=st.reopened||{};st.hint=st.hint||{};st.star=st.star||{};st.starT=st.starT||{};st.pos=st.pos||{};
     if(!st.ord){st.ord=1;st.shuffle=0;} /* rounds used to be left shuffled; the default is newest batch first */
@@ -1866,7 +1875,7 @@
       if(local){S=Object.assign(S,local);hadLocal=true;}
       else {var legacy=JSON.parse(localStorage.getItem(STORE_KEY+SUBJ)||'null');if(legacy){S.f=Object.assign(blankState().f,legacy.f||{});S.tab=legacy.tab||'year';S.qx=legacy.qx||'';}}
     }catch(e){}
-    S=normalizeState(S);liveArm();
+    S=normalizeState(S);if(SBR_FRONT[SUBJ]){S.tab='sbr';sbrOpen=true;}else sbrOpen=false;liveArm();
     var state=S;state._recovering=true;
     progressGet('state:'+code).then(function(raw){
       delete state._recovering;if(!raw||S!==state||SUBJ!==subject||stateOwner!==who)return;
@@ -2309,6 +2318,7 @@
     st.h = mergeHistory(st.h, rec); hydrateHistory();
     st.rounds = roundMerge({ a: {}, r: {}, s: {}, rounds: st.rounds || [] }, { a: {}, r: {}, s: {}, rounds: doc.rounds }).rounds;
     var x = doc.sess;
+    if (x && sbrOpen && x.tab !== 'sbr') x = null; /* the hub opened in SBR; keep it there */
     if (x && doc.touch > touchOf(st) && ['year', 'type', 'exam', 'case', 'rep', 'sbr', 'trend', 'stats'].indexOf(x.tab) >= 0) {
       var mi = null;
       if (x.mode && MODE_NAME[x.mode]) { mi = {}; hashes(x.mi).forEach(function (k) { if (id[k]) mi[id[k]] = 1; }); if (!Object.keys(mi).length) mi = null; }
@@ -2534,7 +2544,7 @@
       }
     }
     if (S.shuffle && S.tab === 'sbr') {
-      view.sort(function (a, b) { return seeded(S.shuffle + a.cl.k * 7.13) - seeded(S.shuffle + b.cl.k * 7.13) || a.cl.k - b.cl.k || (a.gen ? 1 : 0) - (b.gen ? 1 : 0) || b.ry - a.ry || a.o - b.o; });
+      view.sort(function (a, b) { return seeded(S.shuffle + a.cl.k * 7.13) - seeded(S.shuffle + b.cl.k * 7.13) || a.cl.k - b.cl.k || (a.gen ? 1 : 0) - (b.gen ? 1 : 0) || sbRep(b) - sbRep(a) || b.ry - a.ry || a.o - b.o; });
     } else if (S.shuffle) {
       view.forEach(function (q) { q.r = seeded(S.shuffle + q.o * 7.13); });
       view.sort(function (a, b) { return a.r - b.r; });
@@ -2543,7 +2553,7 @@
     } else if (S.tab === 'exam') {
       view.sort(function (a, b) { return EXO.indexOf(a.as) - EXO.indexOf(b.as) || a.o - b.o; });
     } else if (S.tab === 'sbr') {
-      view.sort(function (a, b) { return a.cl.k - b.cl.k || (a.gen ? 1 : 0) - (b.gen ? 1 : 0) || b.ry - a.ry || a.o - b.o; });
+      view.sort(function (a, b) { return a.cl.k - b.cl.k || (a.gen ? 1 : 0) - (b.gen ? 1 : 0) || sbRep(b) - sbRep(a) || b.ry - a.ry || a.o - b.o; });
     } else if (S.tab === 'rep') {
       view.sort(function (a, b) { return b.rs.n - a.rs.n || b.rs.members.length - a.rs.members.length || b.ry - a.ry || a.o - b.o; });
     } else view.sort(function (a, b) { return a.o - b.o; });
@@ -4157,7 +4167,7 @@ function comparisonBoxes(parts, neutralFace) {
       '<div class="sxBar"><div class="sxPill" id="sxScore">0 / 0 correct</div><div class="sxBtns">' +
       '<button class="sxBtn" id="sxRounds" title="Continue, new round, mistakes only and more">🔁 Change round</button>' +
       '<button class="sxBtn" id="sxShuffle">🔀 Shuffle</button><button class="sxBtn" id="sxToLessons">Lessons ↓</button></div></div>' +
-      '<div class="sxTabs" role="tablist"><button class="sxTab" role="tab" data-tab="year">📅 By batch</button><button class="sxTab" role="tab" data-tab="type">🧩 By question type</button><button class="sxTab" role="tab" data-tab="exam">📝 By assessment</button><button class="sxTab" role="tab" data-tab="case">🩺 Case analysis</button><button class="sxTab" role="tab" data-tab="rep">🔁 Repeats only</button><button class="sxTab" role="tab" data-tab="sbr">🧠 SBR mode</button><button class="sxTab" role="tab" data-tab="trend">📈 Exam trends</button><button class="sxTab" role="tab" data-tab="stats">📊 Progress</button></div>' +
+      '<div class="sxTabs" role="tablist"><button class="sxTab s-front" role="tab" data-tab="sbr">🧠 SBR mode</button><button class="sxTab" role="tab" data-tab="year">📅 By batch</button><button class="sxTab" role="tab" data-tab="type">🧩 By question type</button><button class="sxTab" role="tab" data-tab="exam">📝 By assessment</button><button class="sxTab" role="tab" data-tab="case">🩺 Case analysis</button><button class="sxTab" role="tab" data-tab="rep">🔁 Repeats only</button><button class="sxTab" role="tab" data-tab="trend">📈 Exam trends</button><button class="sxTab" role="tab" data-tab="stats">📊 Progress</button></div>' +
       '<div class="sxFiltBar"><button class="sxBtn sxFiltT" id="sxFiltToggle" aria-controls="sxFilters" aria-expanded="true">Filters<b id="sxFiltN"></b></button></div>' +
       '<div class="sxFilters" id="sxFilters"><div class="sxLoad" id="sxLoad" style="margin:0">Loading questions…</div></div>' +
       '<section class="sxCard" id="sxCard" aria-live="polite"></section>' +
@@ -4386,7 +4396,7 @@ function comparisonBoxes(parts, neutralFace) {
     if (t.dataset.sbles != null) { var lk = +t.dataset.sbles, isOpen = $('[data-sbles="' + lk + '"]').getAttribute('aria-expanded') === 'true'; sbOpen[lk] = !isOpen; soft(); var lb = $('[data-sbles="' + lk + '"]'); if (lb) lb.focus({ preventScroll: true }); return; }
     if (t.dataset.crnew || t.dataset.crmis) { crStart(t.dataset.crnew || t.dataset.crmis, !!t.dataset.crmis); return; }
     if (t.dataset.clgo) { idx = +t.dataset.clgo; asking = false; shownAt = Date.now(); soft(); touch(); $('#sxCard').scrollIntoView({ block: 'nearest' }); return; }
-    if (t.classList.contains('sxTab')) { S.tab = t.dataset.tab; touch(); all(); return; }
+    if (t.classList.contains('sxTab')) { sbrOpen = false; S.tab = t.dataset.tab; touch(); all(); return; }
     if (t.dataset.more) { chipOpen[t.dataset.more] = !chipOpen[t.dataset.more]; renderFilters(); return; }
     if (t.dataset.gp) { gridPage = Math.max(0, (gridPage < 0 ? Math.floor(idx / GRID_PAGE) : gridPage) + (+t.dataset.gp)); renderGrid(); return; }
     if (t.dataset.rep) {
