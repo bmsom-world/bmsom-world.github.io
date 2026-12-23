@@ -17885,6 +17885,35 @@
 "bookTitle": "Katzung's Basic & Clinical Pharmacology",
 "bookEdition": "16e",
 "bookChapter": "Ch. 15 Diuretic Agents"
+},
+{
+"id": "GEN-PHARMA-DIU-D001",
+"subject": "PHARMA",
+"topic": "Diuretics",
+"lectureLabel": "Diuretics",
+"questionType": "MCQ",
+"stem": "Where do thiazide diuretics act?",
+"choices": {
+"A": "Proximal tubule",
+"B": "Distal convoluted tubule",
+"C": "Collecting duct",
+"D": "Thick ascending limb"
+},
+"correctAnswer": "B",
+"correctAnswerText": "Distal convoluted tubule",
+"rationale": "Thiazides block the Na+/Cl- cotransporter (NCC) in the distal convoluted tubule. Loops act on the thick ascending limb, acetazolamide on the proximal tubule, and K-sparing drugs on the collecting duct.",
+"choiceRationales": {
+"A": "Acetazolamide acts on the proximal tubule.",
+"B": "Correct. Thiazides block NCC in the **<u>distal convoluted tubule</u>**.",
+"C": "Potassium-sparing diuretics act on the collecting duct.",
+"D": "Loop diuretics act on the thick ascending limb."
+},
+"questionBankCategory": "GENERATED",
+"origin": "GENERATED",
+"generationSource": "Written by Claude, patterned on this concept's samplex questions",
+"bookTitle": "Katzung's Basic & Clinical Pharmacology",
+"bookEdition": "16e",
+"bookChapter": "Ch. 15 Diuretic Agents"
 }
 ],
 "Loop diuretics: NKCC2 block, TAL and why they are high-ceiling": [
@@ -18034,6 +18063,35 @@
 "bookTitle": "Katzung's Basic & Clinical Pharmacology",
 "bookEdition": "16e",
 "bookChapter": "Ch. 15 Diuretic Agents"
+},
+{
+"id": "GEN-PHARMA-DIU-D002",
+"subject": "PHARMA",
+"topic": "Diuretics",
+"lectureLabel": "Diuretics",
+"questionType": "MCQ",
+"stem": "IV furosemide relieves acute pulmonary edema quickly partly because it:",
+"choices": {
+"A": "Increases plasma volume",
+"B": "Is a potassium-sparing drug",
+"C": "Raises cardiac afterload",
+"D": "Causes venodilation before diuresis"
+},
+"correctAnswer": "D",
+"correctAnswerText": "Causes venodilation before diuresis",
+"rationale": "IV furosemide increases venous capacitance within minutes, lowering preload, and then causes a brisk diuresis.",
+"choiceRationales": {
+"A": "It reduces plasma volume.",
+"B": "It causes potassium loss.",
+"C": "It does not raise afterload.",
+"D": "Correct. Early **<u>venodilation</u>** lowers preload."
+},
+"questionBankCategory": "GENERATED",
+"origin": "GENERATED",
+"generationSource": "Written by Claude, patterned on this concept's samplex questions",
+"bookTitle": "Katzung's Basic & Clinical Pharmacology",
+"bookEdition": "16e",
+"bookChapter": "Ch. 15 Diuretic Agents"
 }
 ],
 "Loop diuretics for hypercalcemia, hyperkalemia and toxin elimination": [
@@ -18058,6 +18116,35 @@
 "B": "Correct. Patients with hypercalcemia are volume depleted; giving a loop diuretic first would worsen dehydration and raise calcium.",
 "C": "Saline is the main treatment; furosemide is only added once volume is restored, if at all.",
 "D": "Thiazides raise calcium reabsorption, so they would worsen hypercalcemia."
+},
+"questionBankCategory": "GENERATED",
+"origin": "GENERATED",
+"generationSource": "Written by Claude, patterned on this concept's samplex questions",
+"bookTitle": "Katzung's Basic & Clinical Pharmacology",
+"bookEdition": "16e",
+"bookChapter": "Ch. 15 Diuretic Agents"
+},
+{
+"id": "GEN-PHARMA-DIU-D003",
+"subject": "PHARMA",
+"topic": "Diuretics",
+"lectureLabel": "Diuretics",
+"questionType": "MCQ",
+"stem": "Which diuretic plus saline is used to treat hypercalcemia?",
+"choices": {
+"A": "Spironolactone",
+"B": "Hydrochlorothiazide",
+"C": "Amiloride",
+"D": "Furosemide"
+},
+"correctAnswer": "D",
+"correctAnswerText": "Furosemide",
+"rationale": "Loop diuretics reduce paracellular calcium reabsorption in the TAL, increasing calcium excretion; saline is given first to restore volume. Thiazides raise serum calcium.",
+"choiceRationales": {
+"A": "Spironolactone has little calcium effect.",
+"B": "Thiazides decrease calcium excretion.",
+"C": "Amiloride has little calcium effect.",
+"D": "Correct. Loop diuretics **<u>increase calcium excretion</u>**."
 },
 "questionBankCategory": "GENERATED",
 "origin": "GENERATED",
@@ -18183,6 +18270,35 @@
 "bookTitle": "Katzung's Basic & Clinical Pharmacology",
 "bookEdition": "16e",
 "bookChapter": "Ch. 15 Diuretic Agents"
+},
+{
+"id": "GEN-PHARMA-DIU-D004",
+"subject": "PHARMA",
+"topic": "Diuretics",
+"lectureLabel": "Diuretics",
+"questionType": "MCQ",
+"stem": "Thiazides are useful in patients with recurrent calcium kidney stones because they:",
+"choices": {
+"A": "Reduce urinary calcium",
+"B": "Increase urinary calcium",
+"C": "Alkalinize the urine",
+"D": "Dissolve stones"
+},
+"correctAnswer": "A",
+"correctAnswerText": "Reduce urinary calcium",
+"rationale": "Thiazides increase distal calcium reabsorption, lowering urinary calcium and stone formation.",
+"choiceRationales": {
+"A": "Correct. They **<u>reduce urinary calcium</u>**.",
+"B": "Loop diuretics increase urinary calcium.",
+"C": "Urine alkalinization uses citrate or bicarbonate.",
+"D": "They prevent rather than dissolve stones."
+},
+"questionBankCategory": "GENERATED",
+"origin": "GENERATED",
+"generationSource": "Written by Claude, patterned on this concept's samplex questions",
+"bookTitle": "Katzung's Basic & Clinical Pharmacology",
+"bookEdition": "16e",
+"bookChapter": "Ch. 15 Diuretic Agents"
 }
 ],
 "Diuretic-induced hyperuricemia and gout": [
@@ -18207,6 +18323,35 @@
 "B": "Correct. Both are organic acids that compete with urate for proximal secretion, and the volume loss raises urate reabsorption.",
 "C": "Diuretics do not change dietary purine intake.",
 "D": "Urate is freely filtered; diuretics act on its secretion and reabsorption."
+},
+"questionBankCategory": "GENERATED",
+"origin": "GENERATED",
+"generationSource": "Written by Claude, patterned on this concept's samplex questions",
+"bookTitle": "Katzung's Basic & Clinical Pharmacology",
+"bookEdition": "16e",
+"bookChapter": "Ch. 15 Diuretic Agents"
+},
+{
+"id": "GEN-PHARMA-DIU-D005",
+"subject": "PHARMA",
+"topic": "Diuretics",
+"lectureLabel": "Diuretics",
+"questionType": "MCQ",
+"stem": "Thiazides can precipitate gout because they:",
+"choices": {
+"A": "Increase urate excretion",
+"B": "Increase urate production",
+"C": "Compete with urate secretion",
+"D": "Inhibit xanthine oxidase"
+},
+"correctAnswer": "C",
+"correctAnswerText": "Compete with urate secretion",
+"rationale": "Thiazides and loops are organic acids secreted by the same proximal transporters as urate; volume contraction also increases urate reabsorption.",
+"choiceRationales": {
+"A": "They reduce urate excretion.",
+"B": "They do not increase production.",
+"C": "Correct. They **<u>compete with urate secretion</u>**.",
+"D": "Allopurinol inhibits xanthine oxidase."
 },
 "questionBankCategory": "GENERATED",
 "origin": "GENERATED",
@@ -18267,6 +18412,35 @@
 "B": "Correct. Low potassium reduces insulin release.",
 "C": "They do not block insulin receptors.",
 "D": "That is not the mechanism."
+},
+"questionBankCategory": "GENERATED",
+"origin": "GENERATED",
+"generationSource": "Written by Claude, patterned on this concept's samplex questions",
+"bookTitle": "Katzung's Basic & Clinical Pharmacology",
+"bookEdition": "16e",
+"bookChapter": "Ch. 15 Diuretic Agents"
+},
+{
+"id": "GEN-PHARMA-DIU-D006",
+"subject": "PHARMA",
+"topic": "Diuretics",
+"lectureLabel": "Diuretics",
+"questionType": "MCQ",
+"stem": "Which electrolyte change is most typical of thiazides in elderly women?",
+"choices": {
+"A": "Hyperkalemia",
+"B": "Hyponatremia",
+"C": "Hypernatremia",
+"D": "Hypocalcemia"
+},
+"correctAnswer": "B",
+"correctAnswerText": "Hyponatremia",
+"rationale": "Thiazides impair urine dilution in the distal tubule and can cause dangerous hyponatremia, especially in elderly women.",
+"choiceRationales": {
+"A": "They cause hypokalemia.",
+"B": "Correct. Thiazides cause **<u>hyponatremia</u>**.",
+"C": "They do not cause hypernatremia.",
+"D": "They cause hypercalcemia."
 },
 "questionBankCategory": "GENERATED",
 "origin": "GENERATED",
@@ -18365,6 +18539,35 @@
 "bookTitle": "Katzung's Basic & Clinical Pharmacology",
 "bookEdition": "16e",
 "bookChapter": "Ch. 15 Diuretic Agents"
+},
+{
+"id": "GEN-PHARMA-DIU-D007",
+"subject": "PHARMA",
+"topic": "Diuretics",
+"lectureLabel": "Diuretics",
+"questionType": "MCQ",
+"stem": "Acetazolamide causes which acid-base disorder?",
+"choices": {
+"A": "Respiratory acidosis",
+"B": "Hyperchloremic metabolic acidosis",
+"C": "Respiratory alkalosis",
+"D": "Metabolic alkalosis"
+},
+"correctAnswer": "B",
+"correctAnswerText": "Hyperchloremic metabolic acidosis",
+"rationale": "Carbonic anhydrase inhibition causes bicarbonate loss in urine, producing a normal anion gap (hyperchloremic) metabolic acidosis. Loops and thiazides cause metabolic alkalosis.",
+"choiceRationales": {
+"A": "It is not a respiratory disorder.",
+"B": "Correct. It causes **<u>hyperchloremic metabolic acidosis</u>**.",
+"C": "It is not a respiratory disorder.",
+"D": "Loop and thiazide diuretics cause alkalosis."
+},
+"questionBankCategory": "GENERATED",
+"origin": "GENERATED",
+"generationSource": "Written by Claude, patterned on this concept's samplex questions",
+"bookTitle": "Katzung's Basic & Clinical Pharmacology",
+"bookEdition": "16e",
+"bookChapter": "Ch. 15 Diuretic Agents"
 }
 ],
 "Potassium: hypokalemia, hyperkalemia and digitalis toxicity": [
@@ -18418,6 +18621,35 @@
 "B": "Calcium is not the issue.",
 "C": "Acidosis is more likely.",
 "D": "Correct. Potassium can rise dangerously."
+},
+"questionBankCategory": "GENERATED",
+"origin": "GENERATED",
+"generationSource": "Written by Claude, patterned on this concept's samplex questions",
+"bookTitle": "Katzung's Basic & Clinical Pharmacology",
+"bookEdition": "16e",
+"bookChapter": "Ch. 15 Diuretic Agents"
+},
+{
+"id": "GEN-PHARMA-DIU-D008",
+"subject": "PHARMA",
+"topic": "Diuretics",
+"lectureLabel": "Diuretics",
+"questionType": "MCQ",
+"stem": "Diuretic-induced hypokalemia is most dangerous in a patient taking:",
+"choices": {
+"A": "Digoxin",
+"B": "Metformin",
+"C": "Amlodipine",
+"D": "Paracetamol"
+},
+"correctAnswer": "A",
+"correctAnswerText": "Digoxin",
+"rationale": "Low potassium increases digoxin binding to Na/K-ATPase and the risk of digitalis arrhythmias.",
+"choiceRationales": {
+"A": "Correct. Hypokalemia enhances **<u>digoxin toxicity</u>**.",
+"B": "Metformin is not affected.",
+"C": "Amlodipine is not affected.",
+"D": "Paracetamol is not affected."
 },
 "questionBankCategory": "GENERATED",
 "origin": "GENERATED",
@@ -18487,6 +18719,35 @@
 "bookTitle": "Katzung's Basic & Clinical Pharmacology",
 "bookEdition": "16e",
 "bookChapter": "Ch. 15 Diuretic Agents"
+},
+{
+"id": "GEN-PHARMA-DIU-D009",
+"subject": "PHARMA",
+"topic": "Diuretics",
+"lectureLabel": "Diuretics",
+"questionType": "MCQ",
+"stem": "The diuretic of choice for ascites in cirrhosis is:",
+"choices": {
+"A": "Hydrochlorothiazide alone",
+"B": "Acetazolamide",
+"C": "Mannitol",
+"D": "Spironolactone"
+},
+"correctAnswer": "D",
+"correctAnswerText": "Spironolactone",
+"rationale": "Cirrhosis causes secondary hyperaldosteronism; spironolactone counters it, often combined with furosemide.",
+"choiceRationales": {
+"A": "Thiazides alone are not first-line.",
+"B": "Acetazolamide can worsen hepatic encephalopathy.",
+"C": "Mannitol is not used for ascites.",
+"D": "Correct. **<u>Spironolactone</u>** counters hyperaldosteronism."
+},
+"questionBankCategory": "GENERATED",
+"origin": "GENERATED",
+"generationSource": "Written by Claude, patterned on this concept's samplex questions",
+"bookTitle": "Katzung's Basic & Clinical Pharmacology",
+"bookEdition": "16e",
+"bookChapter": "Ch. 15 Diuretic Agents"
 }
 ],
 "Spironolactone vs eplerenone: gynecomastia and antiandrogen effects": [
@@ -18511,6 +18772,35 @@
 "B": "ENaC blockade describes amiloride; eplerenone blocks aldosterone receptors.",
 "C": "Correct. Eplerenone binds androgen and progesterone receptors far less, so gynecomastia is rare.",
 "D": "Stronger androgen blockade would cause more gynecomastia, not less."
+},
+"questionBankCategory": "GENERATED",
+"origin": "GENERATED",
+"generationSource": "Written by Claude, patterned on this concept's samplex questions",
+"bookTitle": "Katzung's Basic & Clinical Pharmacology",
+"bookEdition": "16e",
+"bookChapter": "Ch. 15 Diuretic Agents"
+},
+{
+"id": "GEN-PHARMA-DIU-D010",
+"subject": "PHARMA",
+"topic": "Diuretics",
+"lectureLabel": "Diuretics",
+"questionType": "MCQ",
+"stem": "Eplerenone is preferred over spironolactone in a man with gynecomastia because it:",
+"choices": {
+"A": "Blocks ENaC",
+"B": "Is a loop diuretic",
+"C": "Is more selective for mineralocorticoid receptors",
+"D": "Does not cause hyperkalemia"
+},
+"correctAnswer": "C",
+"correctAnswerText": "Is more selective for mineralocorticoid receptors",
+"rationale": "Spironolactone also blocks androgen and progesterone receptors, causing gynecomastia; eplerenone is more selective, though hyperkalemia still occurs.",
+"choiceRationales": {
+"A": "Amiloride blocks ENaC.",
+"B": "It is an aldosterone antagonist.",
+"C": "Correct. Eplerenone is more **<u>MR-selective</u>**.",
+"D": "It can still cause hyperkalemia."
 },
 "questionBankCategory": "GENERATED",
 "origin": "GENERATED",
@@ -18636,6 +18926,35 @@
 "bookTitle": "Katzung's Basic & Clinical Pharmacology",
 "bookEdition": "16e",
 "bookChapter": "Ch. 15 Diuretic Agents"
+},
+{
+"id": "GEN-PHARMA-DIU-D011",
+"subject": "PHARMA",
+"topic": "Diuretics",
+"lectureLabel": "Diuretics",
+"questionType": "MCQ",
+"stem": "Mannitol is used to reduce:",
+"choices": {
+"A": "Hyperkalemia",
+"B": "Raised intracranial pressure",
+"C": "Hypercalcemia",
+"D": "Edema in heart failure"
+},
+"correctAnswer": "B",
+"correctAnswerText": "Raised intracranial pressure",
+"rationale": "Mannitol stays in blood and tubules, drawing water out of brain and eye tissue; it can worsen heart failure by expanding plasma volume.",
+"choiceRationales": {
+"A": "It does not treat hyperkalemia.",
+"B": "Correct. Mannitol lowers **<u>intracranial pressure</u>**.",
+"C": "Loops treat hypercalcemia.",
+"D": "It can worsen heart failure."
+},
+"questionBankCategory": "GENERATED",
+"origin": "GENERATED",
+"generationSource": "Written by Claude, patterned on this concept's samplex questions",
+"bookTitle": "Katzung's Basic & Clinical Pharmacology",
+"bookEdition": "16e",
+"bookChapter": "Ch. 15 Diuretic Agents"
 }
 ],
 "Acetazolamide: mechanism, uses and toxicity": [
@@ -18689,6 +19008,35 @@
 "B": "Acetazolamide causes hypokalemia, not hyperkalemia.",
 "C": "Acetazolamide inhibits an enzyme; there is no receptor tolerance.",
 "D": "Correct. As plasma bicarbonate falls, less is filtered, so there is less for the drug to act on and the diuresis fades."
+},
+"questionBankCategory": "GENERATED",
+"origin": "GENERATED",
+"generationSource": "Written by Claude, patterned on this concept's samplex questions",
+"bookTitle": "Katzung's Basic & Clinical Pharmacology",
+"bookEdition": "16e",
+"bookChapter": "Ch. 15 Diuretic Agents"
+},
+{
+"id": "GEN-PHARMA-DIU-D012",
+"subject": "PHARMA",
+"topic": "Diuretics",
+"lectureLabel": "Diuretics",
+"questionType": "MCQ",
+"stem": "Acetazolamide is used to prevent:",
+"choices": {
+"A": "Hyperkalemia",
+"B": "Gout",
+"C": "Acute mountain sickness",
+"D": "Heart failure edema"
+},
+"correctAnswer": "C",
+"correctAnswerText": "Acute mountain sickness",
+"rationale": "The metabolic acidosis from acetazolamide stimulates breathing, helping acclimatization at altitude; it is also used for glaucoma.",
+"choiceRationales": {
+"A": "It does not prevent hyperkalemia.",
+"B": "It does not prevent gout.",
+"C": "Correct. It prevents **<u>mountain sickness</u>**.",
+"D": "It is a weak diuretic for edema."
 },
 "questionBankCategory": "GENERATED",
 "origin": "GENERATED",
@@ -18756,6 +19104,35 @@
 "bookTitle": "Katzung's Basic & Clinical Pharmacology",
 "bookEdition": "16e",
 "bookChapter": "Ch. 15 Diuretic Agents"
+},
+{
+"id": "GEN-PHARMA-DIU-D013",
+"subject": "PHARMA",
+"topic": "Diuretics",
+"lectureLabel": "Diuretics",
+"questionType": "MCQ",
+"stem": "Thiazides lose effectiveness when GFR falls below about:",
+"choices": {
+"A": "60 mL/min",
+"B": "120 mL/min",
+"C": "30 mL/min",
+"D": "90 mL/min"
+},
+"correctAnswer": "C",
+"correctAnswerText": "30 mL/min",
+"rationale": "Thiazides need adequate filtration and tubular secretion; below roughly 30 mL/min loop diuretics are needed (metolazone is an exception).",
+"choiceRationales": {
+"A": "They still work at 60 mL/min.",
+"B": "120 mL/min is normal.",
+"C": "Correct. Below about **<u>30 mL/min</u>** thiazides lose effect.",
+"D": "They still work at 90 mL/min."
+},
+"questionBankCategory": "GENERATED",
+"origin": "GENERATED",
+"generationSource": "Written by Claude, patterned on this concept's samplex questions",
+"bookTitle": "Katzung's Basic & Clinical Pharmacology",
+"bookEdition": "16e",
+"bookChapter": "Ch. 15 Diuretic Agents"
 }
 ],
 "Thiazides and desmopressin in diabetes insipidus": [
@@ -18780,6 +19157,35 @@
 "B": "Correct. Mild volume loss increases proximal sodium and water reabsorption, so less water reaches the collecting duct.",
 "C": "Thiazides have no ADH-like action at V2 receptors.",
 "D": "In nephrogenic DI, more ADH would not help because the kidney does not respond to it."
+},
+"questionBankCategory": "GENERATED",
+"origin": "GENERATED",
+"generationSource": "Written by Claude, patterned on this concept's samplex questions",
+"bookTitle": "Katzung's Basic & Clinical Pharmacology",
+"bookEdition": "16e",
+"bookChapter": "Ch. 15 Diuretic Agents"
+},
+{
+"id": "GEN-PHARMA-DIU-D014",
+"subject": "PHARMA",
+"topic": "Diuretics",
+"lectureLabel": "Diuretics",
+"questionType": "MCQ",
+"stem": "Nephrogenic diabetes insipidus is treated with:",
+"choices": {
+"A": "Thiazide diuretics",
+"B": "Mannitol",
+"C": "Loop diuretics",
+"D": "Desmopressin"
+},
+"correctAnswer": "A",
+"correctAnswerText": "Thiazide diuretics",
+"rationale": "Thiazides cause mild volume depletion and increase proximal reabsorption, paradoxically reducing urine output in nephrogenic DI; desmopressin works only for central DI.",
+"choiceRationales": {
+"A": "Correct. **<u>Thiazides</u>** reduce urine output in nephrogenic DI.",
+"B": "Mannitol would worsen polyuria.",
+"C": "Loops would worsen polyuria.",
+"D": "Desmopressin needs responsive kidneys."
 },
 "questionBankCategory": "GENERATED",
 "origin": "GENERATED",
@@ -18871,6 +19277,35 @@
 "B": "Statins do not interact this way.",
 "C": "ACE inhibitors are often combined with loops.",
 "D": "Correct. NSAIDs blunt diuresis."
+},
+"questionBankCategory": "GENERATED",
+"origin": "GENERATED",
+"generationSource": "Written by Claude, patterned on this concept's samplex questions",
+"bookTitle": "Katzung's Basic & Clinical Pharmacology",
+"bookEdition": "16e",
+"bookChapter": "Ch. 15 Diuretic Agents"
+},
+{
+"id": "GEN-PHARMA-DIU-D015",
+"subject": "PHARMA",
+"topic": "Diuretics",
+"lectureLabel": "Diuretics",
+"questionType": "MCQ",
+"stem": "NSAIDs reduce the effect of loop diuretics because they:",
+"choices": {
+"A": "Block renal prostaglandin synthesis",
+"B": "Increase NKCC2 expression",
+"C": "Raise GFR",
+"D": "Speed diuretic metabolism"
+},
+"correctAnswer": "A",
+"correctAnswerText": "Block renal prostaglandin synthesis",
+"rationale": "Renal prostaglandins support diuretic response; NSAIDs blunt natriuresis and can cause diuretic resistance and kidney injury.",
+"choiceRationales": {
+"A": "Correct. NSAIDs block **<u>renal prostaglandins</u>**.",
+"B": "They do not increase transporter expression.",
+"C": "They tend to lower GFR.",
+"D": "They do not speed metabolism."
 },
 "questionBankCategory": "GENERATED",
 "origin": "GENERATED",
@@ -19031,6 +19466,35 @@
 "bookTitle": "Katzung's Basic & Clinical Pharmacology",
 "bookEdition": "16e",
 "bookChapter": "Ch. 11 Antihypertensive Agents"
+},
+{
+"id": "GEN-PHARMA-AHT-D001",
+"subject": "PHARMA",
+"topic": "Antihypertensives",
+"lectureLabel": "Antihypertensives",
+"questionType": "MCQ",
+"stem": "ACE inhibitors are combined cautiously with spironolactone because of:",
+"choices": {
+"A": "Hyperkalemia",
+"B": "Hypercalcemia",
+"C": "Hyperuricemia",
+"D": "Hypokalemia"
+},
+"correctAnswer": "A",
+"correctAnswerText": "Hyperkalemia",
+"rationale": "Both reduce aldosterone effect and potassium excretion; together they can cause dangerous hyperkalemia, especially in renal impairment.",
+"choiceRationales": {
+"A": "Correct. The combination risks **<u>hyperkalemia</u>**.",
+"B": "Calcium is not significantly changed.",
+"C": "Uric acid is not the main concern.",
+"D": "Potassium rises, not falls."
+},
+"questionBankCategory": "GENERATED",
+"origin": "GENERATED",
+"generationSource": "Written by Claude, patterned on this concept's samplex questions",
+"bookTitle": "Katzung's Basic & Clinical Pharmacology",
+"bookEdition": "16e",
+"bookChapter": "Ch. 11 Antihypertensive Agents"
 }
 ],
 "ACE inhibitors vs ARBs: bradykinin, chymase and complete blockade": [
@@ -19055,6 +19519,35 @@
 "B": "Correct. Chymase and other tissue enzymes convert angiotensin I to II without ACE, so levels can rise again.",
 "C": "Renin production increases on ACE inhibitors because negative feedback is lost.",
 "D": "ARBs block the AT1 receptor and do not block chymase."
+},
+"questionBankCategory": "GENERATED",
+"origin": "GENERATED",
+"generationSource": "Written by Claude, patterned on this concept's samplex questions",
+"bookTitle": "Katzung's Basic & Clinical Pharmacology",
+"bookEdition": "16e",
+"bookChapter": "Ch. 11 Antihypertensive Agents"
+},
+{
+"id": "GEN-PHARMA-AHT-D002",
+"subject": "PHARMA",
+"topic": "Antihypertensives",
+"lectureLabel": "Antihypertensives",
+"questionType": "MCQ",
+"stem": "ARBs block the effects of angiotensin II made by chymase because they:",
+"choices": {
+"A": "Raise bradykinin",
+"B": "Inhibit chymase",
+"C": "Block the AT1 receptor itself",
+"D": "Inhibit renin"
+},
+"correctAnswer": "C",
+"correctAnswerText": "Block the AT1 receptor itself",
+"rationale": "Some angiotensin II is formed by non-ACE enzymes such as chymase; ARBs block AT1 receptors regardless of where angiotensin II comes from.",
+"choiceRationales": {
+"A": "ARBs do not raise bradykinin.",
+"B": "ARBs do not inhibit chymase.",
+"C": "Correct. ARBs block the **<u>AT1 receptor</u>**.",
+"D": "Aliskiren inhibits renin."
 },
 "questionBankCategory": "GENERATED",
 "origin": "GENERATED",
@@ -19124,6 +19617,35 @@
 "bookTitle": "Katzung's Basic & Clinical Pharmacology",
 "bookEdition": "16e",
 "bookChapter": "Ch. 11 Antihypertensive Agents"
+},
+{
+"id": "GEN-PHARMA-AHT-D003",
+"subject": "PHARMA",
+"topic": "Antihypertensives",
+"lectureLabel": "Antihypertensives",
+"questionType": "MCQ",
+"stem": "ACE inhibitors and ARBs are contraindicated in pregnancy because they cause:",
+"choices": {
+"A": "Tooth discoloration",
+"B": "Neural tube defects",
+"C": "Gray baby syndrome",
+"D": "Fetal renal damage and oligohydramnios"
+},
+"correctAnswer": "D",
+"correctAnswerText": "Fetal renal damage and oligohydramnios",
+"rationale": "In the second and third trimesters RAS blockade causes fetal renal failure, oligohydramnios, skull hypoplasia and death.",
+"choiceRationales": {
+"A": "Tooth discoloration is linked to tetracyclines.",
+"B": "Neural tube defects are linked to valproate.",
+"C": "Gray baby syndrome is linked to chloramphenicol.",
+"D": "Correct. They cause **<u>fetal renal damage</u>**."
+},
+"questionBankCategory": "GENERATED",
+"origin": "GENERATED",
+"generationSource": "Written by Claude, patterned on this concept's samplex questions",
+"bookTitle": "Katzung's Basic & Clinical Pharmacology",
+"bookEdition": "16e",
+"bookChapter": "Ch. 11 Antihypertensive Agents"
 }
 ],
 "RAS blockers in diabetic kidney disease and proteinuria": [
@@ -19148,6 +19670,35 @@
 "B": "ACE inhibitors do not lower blood glucose; their benefit is through glomerular hemodynamics.",
 "C": "Correct. Efferent dilation lowers glomerular pressure, which reduces proteinuria and slows kidney damage.",
 "D": "Blocking aldosterone receptors is how spironolactone and finerenone work."
+},
+"questionBankCategory": "GENERATED",
+"origin": "GENERATED",
+"generationSource": "Written by Claude, patterned on this concept's samplex questions",
+"bookTitle": "Katzung's Basic & Clinical Pharmacology",
+"bookEdition": "16e",
+"bookChapter": "Ch. 11 Antihypertensive Agents"
+},
+{
+"id": "GEN-PHARMA-AHT-D004",
+"subject": "PHARMA",
+"topic": "Antihypertensives",
+"lectureLabel": "Antihypertensives",
+"questionType": "MCQ",
+"stem": "In diabetic kidney disease with albuminuria, ACE inhibitors protect the kidney by:",
+"choices": {
+"A": "Constricting the afferent arteriole",
+"B": "Increasing proteinuria",
+"C": "Raising glomerular pressure",
+"D": "Dilating the efferent arteriole"
+},
+"correctAnswer": "D",
+"correctAnswerText": "Dilating the efferent arteriole",
+"rationale": "Angiotensin II constricts the efferent arteriole; blocking it lowers glomerular pressure and proteinuria, slowing nephropathy.",
+"choiceRationales": {
+"A": "The afferent arteriole is not constricted.",
+"B": "They reduce proteinuria.",
+"C": "They lower glomerular pressure.",
+"D": "Correct. They **<u>dilate the efferent arteriole</u>**."
 },
 "questionBankCategory": "GENERATED",
 "origin": "GENERATED",
@@ -19246,6 +19797,35 @@
 "bookTitle": "Katzung's Basic & Clinical Pharmacology",
 "bookEdition": "16e",
 "bookChapter": "Ch. 11 Antihypertensive Agents"
+},
+{
+"id": "GEN-PHARMA-AHT-D005",
+"subject": "PHARMA",
+"topic": "Antihypertensives",
+"lectureLabel": "Antihypertensives",
+"questionType": "MCQ",
+"stem": "Which beta blocker also blocks alpha-1 receptors?",
+"choices": {
+"A": "Carvedilol",
+"B": "Atenolol",
+"C": "Bisoprolol",
+"D": "Metoprolol"
+},
+"correctAnswer": "A",
+"correctAnswerText": "Carvedilol",
+"rationale": "Carvedilol and labetalol block beta and alpha-1 receptors, adding vasodilation; nebivolol vasodilates through nitric oxide.",
+"choiceRationales": {
+"A": "Correct. **<u>Carvedilol</u>** also blocks alpha-1.",
+"B": "Atenolol is beta-1 selective.",
+"C": "Bisoprolol is beta-1 selective.",
+"D": "Metoprolol is beta-1 selective."
+},
+"questionBankCategory": "GENERATED",
+"origin": "GENERATED",
+"generationSource": "Written by Claude, patterned on this concept's samplex questions",
+"bookTitle": "Katzung's Basic & Clinical Pharmacology",
+"bookEdition": "16e",
+"bookChapter": "Ch. 11 Antihypertensive Agents"
 }
 ],
 "Beta-blocker or non-DHP CCB: bradycardia and AV block": [
@@ -19337,6 +19917,35 @@
 "bookTitle": "Katzung's Basic & Clinical Pharmacology",
 "bookEdition": "16e",
 "bookChapter": "Ch. 11 Antihypertensive Agents"
+},
+{
+"id": "GEN-PHARMA-AHT-D006",
+"subject": "PHARMA",
+"topic": "Antihypertensives",
+"lectureLabel": "Antihypertensives",
+"questionType": "MCQ",
+"stem": "A common adverse effect of amlodipine is:",
+"choices": {
+"A": "Ankle edema",
+"B": "Constipation",
+"C": "Dry cough",
+"D": "Bradycardia"
+},
+"correctAnswer": "A",
+"correctAnswerText": "Ankle edema",
+"rationale": "Dihydropyridines dilate arterioles more than venules, raising capillary pressure and causing ankle edema; verapamil causes constipation and bradycardia.",
+"choiceRationales": {
+"A": "Correct. DHPs cause **<u>ankle edema</u>**.",
+"B": "Constipation is typical of verapamil.",
+"C": "Dry cough is typical of ACE inhibitors.",
+"D": "Bradycardia is typical of non-DHPs."
+},
+"questionBankCategory": "GENERATED",
+"origin": "GENERATED",
+"generationSource": "Written by Claude, patterned on this concept's samplex questions",
+"bookTitle": "Katzung's Basic & Clinical Pharmacology",
+"bookEdition": "16e",
+"bookChapter": "Ch. 11 Antihypertensive Agents"
 }
 ],
 "Reflex tachycardia and adding a beta-blocker to a vasodilator": [
@@ -19361,6 +19970,35 @@
 "B": "They do not prevent hydralazine-induced lupus, which depends on dose and acetylator status.",
 "C": "These drugs do not change how hydralazine is absorbed.",
 "D": "Correct. The beta blocker blunts reflex tachycardia and the diuretic counters salt and water retention."
+},
+"questionBankCategory": "GENERATED",
+"origin": "GENERATED",
+"generationSource": "Written by Claude, patterned on this concept's samplex questions",
+"bookTitle": "Katzung's Basic & Clinical Pharmacology",
+"bookEdition": "16e",
+"bookChapter": "Ch. 11 Antihypertensive Agents"
+},
+{
+"id": "GEN-PHARMA-AHT-D007",
+"subject": "PHARMA",
+"topic": "Antihypertensives",
+"lectureLabel": "Antihypertensives",
+"questionType": "MCQ",
+"stem": "A beta blocker is added to hydralazine to:",
+"choices": {
+"A": "Increase vasodilation",
+"B": "Prevent reflex tachycardia",
+"C": "Lower potassium",
+"D": "Prevent lupus"
+},
+"correctAnswer": "B",
+"correctAnswerText": "Prevent reflex tachycardia",
+"rationale": "Direct vasodilators trigger baroreflex tachycardia and renin release; beta blockers and diuretics counter these.",
+"choiceRationales": {
+"A": "It does not increase vasodilation.",
+"B": "Correct. It prevents **<u>reflex tachycardia</u>**.",
+"C": "It is not added to lower potassium.",
+"D": "It does not prevent drug-induced lupus."
 },
 "questionBankCategory": "GENERATED",
 "origin": "GENERATED",
@@ -19428,6 +20066,35 @@
 "bookTitle": "Katzung's Basic & Clinical Pharmacology",
 "bookEdition": "16e",
 "bookChapter": "Ch. 11 Antihypertensive Agents"
+},
+{
+"id": "GEN-PHARMA-AHT-D008",
+"subject": "PHARMA",
+"topic": "Antihypertensives",
+"lectureLabel": "Antihypertensives",
+"questionType": "MCQ",
+"stem": "Minoxidil applied topically is used for:",
+"choices": {
+"A": "Acne",
+"B": "Hair loss",
+"C": "Psoriasis",
+"D": "Eczema"
+},
+"correctAnswer": "B",
+"correctAnswerText": "Hair loss",
+"rationale": "Minoxidil opens potassium channels; its side effect of hypertrichosis is used topically to treat androgenetic alopecia.",
+"choiceRationales": {
+"A": "It is not used for acne.",
+"B": "Correct. Topical minoxidil treats **<u>hair loss</u>**.",
+"C": "It is not used for psoriasis.",
+"D": "It is not used for eczema."
+},
+"questionBankCategory": "GENERATED",
+"origin": "GENERATED",
+"generationSource": "Written by Claude, patterned on this concept's samplex questions",
+"bookTitle": "Katzung's Basic & Clinical Pharmacology",
+"bookEdition": "16e",
+"bookChapter": "Ch. 11 Antihypertensive Agents"
 }
 ],
 "Hypertensive emergencies, aortic dissection and nitroprusside": [
@@ -19488,6 +20155,35 @@
 "bookTitle": "Katzung's Basic & Clinical Pharmacology",
 "bookEdition": "16e",
 "bookChapter": "Ch. 11 Antihypertensive Agents"
+},
+{
+"id": "GEN-PHARMA-AHT-D009",
+"subject": "PHARMA",
+"topic": "Antihypertensives",
+"lectureLabel": "Antihypertensives",
+"questionType": "MCQ",
+"stem": "Prolonged nitroprusside infusion can cause:",
+"choices": {
+"A": "Bronchospasm",
+"B": "Cyanide toxicity",
+"C": "Hyperkalemia",
+"D": "Hypoglycemia"
+},
+"correctAnswer": "B",
+"correctAnswerText": "Cyanide toxicity",
+"rationale": "Nitroprusside releases cyanide, which is converted to thiocyanate; long or high-dose infusions risk cyanide and thiocyanate toxicity.",
+"choiceRationales": {
+"A": "Bronchospasm is not typical.",
+"B": "Correct. It can cause **<u>cyanide toxicity</u>**.",
+"C": "Hyperkalemia is not typical.",
+"D": "Hypoglycemia is not typical."
+},
+"questionBankCategory": "GENERATED",
+"origin": "GENERATED",
+"generationSource": "Written by Claude, patterned on this concept's samplex questions",
+"bookTitle": "Katzung's Basic & Clinical Pharmacology",
+"bookEdition": "16e",
+"bookChapter": "Ch. 11 Antihypertensive Agents"
 }
 ],
 "Hypertension in pregnancy": [
@@ -19512,6 +20208,35 @@
 "B": "Renin inhibitors act on the same system and are also contraindicated in pregnancy.",
 "C": "ARBs are contraindicated in pregnancy for the same fetal kidney risks.",
 "D": "ACE inhibitors are contraindicated in pregnancy because they harm fetal kidneys."
+},
+"questionBankCategory": "GENERATED",
+"origin": "GENERATED",
+"generationSource": "Written by Claude, patterned on this concept's samplex questions",
+"bookTitle": "Katzung's Basic & Clinical Pharmacology",
+"bookEdition": "16e",
+"bookChapter": "Ch. 11 Antihypertensive Agents"
+},
+{
+"id": "GEN-PHARMA-AHT-D010",
+"subject": "PHARMA",
+"topic": "Antihypertensives",
+"lectureLabel": "Antihypertensives",
+"questionType": "MCQ",
+"stem": "Which antihypertensive is safe in pregnancy?",
+"choices": {
+"A": "Labetalol",
+"B": "Losartan",
+"C": "Aliskiren",
+"D": "Enalapril"
+},
+"correctAnswer": "A",
+"correctAnswerText": "Labetalol",
+"rationale": "Labetalol, nifedipine and methyldopa are preferred in pregnancy; RAS blockers are contraindicated.",
+"choiceRationales": {
+"A": "Correct. **<u>Labetalol</u>** is safe in pregnancy.",
+"B": "ARBs are fetotoxic.",
+"C": "Renin inhibitors are fetotoxic.",
+"D": "ACE inhibitors are fetotoxic."
 },
 "questionBankCategory": "GENERATED",
 "origin": "GENERATED",
@@ -19574,6 +20299,35 @@
 "B": "Atenolol does not help BPH.",
 "C": "Amlodipine does not help BPH.",
 "D": "Thiazides may worsen urinary frequency."
+},
+"questionBankCategory": "GENERATED",
+"origin": "GENERATED",
+"generationSource": "Written by Claude, patterned on this concept's samplex questions",
+"bookTitle": "Katzung's Basic & Clinical Pharmacology",
+"bookEdition": "16e",
+"bookChapter": "Ch. 11 Antihypertensive Agents"
+},
+{
+"id": "GEN-PHARMA-AHT-D011",
+"subject": "PHARMA",
+"topic": "Antihypertensives",
+"lectureLabel": "Antihypertensives",
+"questionType": "MCQ",
+"stem": "Prazosin's first dose is taken at bedtime to avoid:",
+"choices": {
+"A": "Rebound hypertension",
+"B": "Hyperkalemia",
+"C": "First-dose syncope",
+"D": "Bronchospasm"
+},
+"correctAnswer": "C",
+"correctAnswerText": "First-dose syncope",
+"rationale": "The first dose of an alpha-1 blocker can cause marked orthostatic hypotension and fainting, so it is started low and at bedtime.",
+"choiceRationales": {
+"A": "Rebound is linked to clonidine withdrawal.",
+"B": "Hyperkalemia is not typical.",
+"C": "Correct. It avoids **<u>first-dose syncope</u>**.",
+"D": "Bronchospasm is not typical."
 },
 "questionBankCategory": "GENERATED",
 "origin": "GENERATED",
