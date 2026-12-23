@@ -2719,6 +2719,14 @@
     }
     idx = Math.min(Math.max(0, at), Math.max(0, view.length - 1));
   }
+  /* SBR Next: the next unanswered question later in this concept; when none
+     is left, the next concept at its first unanswered one (or its finished
+     card). Prev and the number grid still go anywhere. */
+  function sbNextAfter(i) {
+    var cl = S.tab === 'sbr' && view[i] && view[i].cl; if (!cl) return i + 1;
+    for (var k = i + 1; k < view.length && view[k].cl === cl; k++) if (!visibleRecorded(view[k])) return k;
+    return k < view.length ? sbNextIn(k) : k;
+  }
   function sbNextIn(i) {
     var cl = view[i] && view[i].cl; if (!cl) return i;
     var a = i, b = i;
@@ -4278,7 +4286,7 @@ function comparisonBoxes(parts, neutralFace) {
     var ok = !show && checkTyped(q, v);
     S.ans[q.id] = { p: v, ok: ok }; record(q, ok); queueAttempt(q, v, ok, shownAt); soft();
   }
-  function go(d) { cancelTopicResume(); if (asking) return; var g=sxmActive(), gs=g&&g.rows?null:sxgActive(), n=g&&g.rows ? (d<0?g.p[0]-1:g.p[3]+1) : gs ? (d<0?gs.a-1:gs.b+1) : idx+d; if (n >= view.length && view.length) { closeRound(); S.pos[posKey()] = view[idx].id; askAgain(); return; } if (n < 0 || n >= view.length) return; idx = n; shownAt = Date.now(); soft(); touch(); $('#sxCard').scrollIntoView({ block: 'nearest' }); }
+  function go(d) { cancelTopicResume(); if (asking) return; var g=sxmActive(), gs=g&&g.rows?null:sxgActive(), n=g&&g.rows ? (d<0?g.p[0]-1:g.p[3]+1) : gs ? (d<0?gs.a-1:gs.b+1) : d>0 ? sbNextAfter(idx) : idx+d; if (n >= view.length && view.length) { closeRound(); S.pos[posKey()] = view[idx].id; askAgain(); return; } if (n < 0 || n >= view.length) return; idx = n; shownAt = Date.now(); soft(); touch(); $('#sxCard').scrollIntoView({ block: 'nearest' }); }
   function hint() { cancelTopicResume(); var q = view[idx]; if (asking || !q || S.ans[q.id] || sxIdentification(q)) return; S.hint[q.id] = Math.min(2, (S.hint[q.id] || 0) + 1); soft(); }
 
   /* ---------- page shell ---------- */
