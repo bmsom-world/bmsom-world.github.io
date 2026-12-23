@@ -7,7 +7,7 @@
   'use strict';
   if (window.__bmsomLessonNotes) return;
   window.__bmsomLessonNotes = true;
-  var VER = '39';
+  var VER = '40';
   var BASE = '/lesson-notes/';
   var IDX = {}, LES = {}, SRCH = {};
   /* Katzung 16e chapters for each lesson (Drive file ids) */
@@ -1076,9 +1076,11 @@
     var g2 = document.getElementById('homeSubjectGrid'); if (!g2 || !g2.parentNode) return;
     var c2 = g2.querySelectorAll('.studySubjectCard[data-subject]'); if (!c2.length) return;
     addCss();
-    var SEM1 = /^(OB|NEURO|PREV|PREVMED|MPPRC|PEDIA|CP)$/i, list = [];
+    var SEM1 = /^(OB|NEURO|PREV|PREVMED|MPPRC|PEDIA|CP)$/i, list = [], y3n = {}, seenC = {};
+    document.querySelectorAll('#year3 .year3Card .studySubjectCode').forEach(function (e) { y3n[e.textContent.trim().toLowerCase()] = 1; });
     [].forEach.call(c2, function (card) {
       var name = (card.querySelector('.studySubjectCode') || card).textContent.trim(), code = (card.getAttribute('data-subject') || '').toUpperCase();
+      if (y3n[name.toLowerCase()] || seenC[code]) return; seenC[code] = 1;
       var k = TIPKEYS.filter(function (x) { return x[0].test(name) || x[0].test(code); })[0];
       list.push({ code: code, name: name, u: unitsOf(card, code), card: card, grp: SEM1.test(code) ? 'sem1' : 'now', tip: k ? 'y2-' + k[1] : '' });
     });
