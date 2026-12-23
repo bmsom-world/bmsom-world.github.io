@@ -1347,6 +1347,8 @@
     if (/^(?:an )?increase in 2$/.test(t)) return 'up';
     if (/^(?:a )?decrease in 2$/.test(t)) return 'down';
     if (/^(?:there is )?no change(?: occurs| in 2)?$/.test(t)) return 'none';
+    /* "Increase/decrease in item 1 will not increase/decrease item 2" */
+    if (/^increase\s*\/\s*decrease in 1 (?:will|does) not (?:increase\s*\/\s*decrease|affect|change) 2$/.test(t)) return 'none';
     if (/^increase$/.test(t)) return 'up';
     if (/^decrease$/.test(t)) return 'down';
     var one = '(?:1|i|first|a)', two = '(?:2|ii|second|b)';
@@ -1385,7 +1387,8 @@
     s = s.replace(/^\s*\d{1,3}\s*(?:[-–]\s*\d{1,3})?\s*[.)]\s*/, '').replace(QC_LEAD, '').replace(QC_LEAD, '');
     /* the stock VR question with bracketed markers: "how does an increase in (1) affect (2)?" */
     s = s.replace(/\bhow does an? (?:increase|change|rise) in (?:item\s*)?\(\s*1\s*\) (?:affect|change|influence) (?:item\s*)?\(\s*2\s*\)\s*\??/ig, ' ')
-      .replace(/\bwhat happens to (?:item\s*)?\(\s*2\s*\) (?:when|if|as) (?:item\s*)?\(\s*1\s*\) (?:increases|rises)\s*\??/ig, ' ').replace(/\s+/g, ' ').trim();
+      .replace(/\bwhat happens to (?:item\s*)?\(\s*2\s*\) (?:when|if|as) (?:item\s*)?\(\s*1\s*\) (?:increases|rises)\s*\??/ig, ' ')
+      .replace(/\b(?:if|when|as) (?:item\s*)?\(\s*1\s*\) (?:increases|rises),? what happens to (?:item\s*)?\(\s*2\s*\)\s*\??/ig, ' ').replace(/\s+/g, ' ').trim();
     /* answer-key legends: "(A = 1>2, B = 2>1, C = equal)", "Shade A: 1>2, …", "WRITE A if 1>2 …" */
     s = s.replace(/\((?:[^()]*\b[a-d]\s*(?:=|:|if)\s*[^()]*){2,}\)\s*:?\s*/ig, ' ');
     s = s.replace(/^(?:shade|write|choose|mark)\b[^]*?(?:cannot be determined|1\s*=\s*2|equal|no (?:effect|relationship|change))\s*[.,;:]?\s*/i, '');
