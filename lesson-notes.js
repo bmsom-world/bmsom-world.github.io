@@ -7,7 +7,7 @@
   'use strict';
   if (window.__bmsomLessonNotes) return;
   window.__bmsomLessonNotes = true;
-  var VER = '41';
+  var VER = '42';
   var BASE = '/lesson-notes/';
   var IDX = {}, LES = {}, SRCH = {};
   /* Katzung 16e chapters for each lesson (Drive file ids) */
@@ -279,6 +279,12 @@
     '#savedProgressHome,.nrCont{display:none!important}',
     '#lnHome .lnArt{box-shadow:none!important;border:0!important;border-radius:0!important;max-width:none!important}#lnHome .lnHead{border-radius:0!important;box-shadow:none!important}#lnHome .lnToc{border-radius:0!important}',
     '#home .homeHeader{margin-bottom:0!important}#home .homeHeader+*:empty{display:none!important}',
+    '#lnHome .lnHost .lnHead,#lnHome .lnBookHead{display:none!important}',
+    '#lnHome .lnxChips{flex-wrap:nowrap!important;overflow-x:auto;padding-bottom:3px;scrollbar-width:thin}#lnHome .lnxChip{flex:none;white-space:nowrap}#lnHome .lnxRow{padding:5px 0;align-items:center}#lnHome .lnxLab{padding-top:0}',
+    '#lnHome .lnBookTabs{flex-wrap:nowrap!important;overflow-x:auto;gap:6px;margin:0 0 10px;padding:8px 10px;background:var(--p);border:1px solid var(--line);border-radius:6px;scrollbar-width:thin}',
+    '#lnHome .lnBookTab,#lnHome .lnBookOpen{flex:none;white-space:nowrap;border:1px solid var(--line)!important;border-radius:4px!important;background:var(--p2)!important;color:var(--ink)!important;font:700 12.5px Arial,Helvetica,sans-serif!important;padding:6px 11px!important;min-height:32px;width:auto}',
+    '#lnHome .lnBookTab.on{background:var(--lbg)!important;border-color:var(--lbd)!important;color:var(--lfg)!important}#lnHome .lnBookOpen{margin-left:auto;display:inline-flex;align-items:center}',
+    '#lnHome .lnxPill small{white-space:normal}',
     '.lnHomeTH{display:flex;align-items:baseline;gap:12px;margin:18px 0 8px;padding-bottom:8px;border-bottom:1px solid rgba(231,192,120,.35)}.lnHomeTH span{font:500 clamp(22px,2.4vw,30px)/1.2 "Cinzel",Georgia,serif;color:#f5e8cf}.lnHomeTH small{font:600 12px "DM Sans",Arial,sans-serif;color:#a9a698;letter-spacing:.06em}',
     '.lnOpenCard{display:flex;align-items:center;justify-content:space-between;gap:12px;background:#fff;color:#111;border:1px solid #80c5c5;border-left:5px solid #008b8b;border-radius:10px;padding:12px 14px}.lnOpenCard b{display:block;font:700 16px/1.3 Poppins,Arial,sans-serif;color:#006d6d}.lnOpenCard span{font-size:13px;color:#555}',
     '.lnOpenCard .lnOpenNotes{background:#008b8b!important;color:#fff!important;border-color:#008b8b!important}',
@@ -458,6 +464,8 @@
   /* Robbins 10e chapters for each Patho lesson (own study notes only, no book file) */
   var PBOOK = {"cell":[[2,"Cell Injury, Cell Death, and Adaptations"]],"hemo":[[4,"Hemodynamic Disorders, Thromboembolism, and Shock"]],"inflam":[[3,"Inflammation and Repair"]],"immune":[[6,"Diseases of the Immune System"]],"neo":[[7,"Neoplasia"]],"gen":[[5,"Genetic Disorders"],[10,"Diseases of Infancy and Childhood"]],"hn":[[16,"Head and Neck"]],"inf":[[8,"Infectious Diseases"]],"cns":[[28,"The Central Nervous System"],[27,"Peripheral Nerves and Skeletal Muscles"]],"pulmo":[[15,"The Lung"]],"cardio":[[12,"The Heart"],[11,"Blood Vessels"]],"env":[[9,"Environmental and Nutritional Diseases"]],"bone":[[26,"Bones, Joints, and Soft Tissue Tumors"]],"heme":[[14,"Red Blood Cell and Bleeding Disorders"],[13,"White Blood Cells, Lymph Nodes, Spleen, and Thymus"]],"gi1":[[17,"The Gastrointestinal Tract"]],"gi2":[[18,"Liver and Gallbladder"],[19,"The Pancreas"]],"breast":[[23,"The Breast"]],"fgt":[[22,"The Female Genital Tract"]],"renal":[[20,"The Kidney"]],"mgt":[[21,"The Lower Urinary Tract and Male Genital System"]],"endo":[[24,"The Endocrine System"]]};
   var BOOKNAME = { PHARMA: 'Katzung', PATHO: 'Robbins' };
+  var KSHORT = { 2: 'Receptors & PD', 3: 'PK/PD & Dosing', 4: 'Drug Metabolism', 5: 'Pharmacogenomics', 6: 'Autonomic Basics', 7: 'Cholinergic Agonists', 8: 'Cholinergic Blockers', 9: 'Adrenergic Agonists', 10: 'Adrenergic Blockers', 11: 'Antihypertensives', 12: 'Vasodilators & Angina', 13: 'Heart Failure', 14: 'Antiarrhythmics', 15: 'Diuretics', 16: 'Histamine & Serotonin', 17: 'Vasoactive Peptides', 18: 'Eicosanoids', 20: 'Asthma & COPD', 22: 'Sedative-Hypnotics', 24: 'Antiseizure', 25: 'General Anesthetics', 26: 'Local Anesthetics', 28: 'Parkinsonism', 29: 'Antipsychotics & Lithium', 30: 'Antidepressants', 31: 'Opioids', 34: 'Coagulation', 35: 'Dyslipidemia', 36: 'NSAIDs, DMARDs & Gout', 38: 'Thyroid', 39: 'Corticosteroids', 40: 'Gonadal Hormones', 41: 'Diabetes Drugs', 42: 'Bone Minerals', 43: 'Beta-Lactams', 44: 'Tetracyclines & Macrolides', 45: 'Aminoglycosides', 46: 'Sulfonamides & Quinolones', 47: 'Antimycobacterials', 48: 'Antifungals', 49: 'Antivirals', 50: 'Other Antimicrobials', 51: 'Antimicrobial Use', 52: 'Antiprotozoals', 53: 'Antihelminthics', 54: 'Cancer Chemotherapy', 56: 'Toxicology Basics', 57: 'Heavy Metals', 58: 'Poisoned Patient', 59: 'Perinatal & Pediatric', 60: 'Geriatric', 61: 'Dermatologic', 62: 'GI Drugs', 66: 'Prescribing' };
+  function chShort(subj, c) { if (subj === 'PHARMA' && KSHORT[c[0]]) return KSHORT[c[0]]; var t = String(c[1] || ''); return t.length > 30 ? t.slice(0, 28).replace(/\s+\S*$/, '') + '\u2026' : t; }
   function bookOf(L) {
     var subj = L.subject || 'PHARMA', map = subj === 'PHARMA' ? BOOK : subj === 'PATHO' ? PBOOK : null;
     if (!map) return [];
@@ -475,7 +483,7 @@
       var art = box.querySelector('.lnBookArt');
       art.innerHTML = '<p class="lnBookWait">Loading\u2026</p>';
       getLesson(L.subject || 'PHARMA', 'book/ch' + chs[i][0]).then(function (B) {
-        var ctr, html = '<div class="lnBookHead">Chapter ' + chs[i][0] + ' \u00b7 ' + esc(B.title) + '<small>' + (chs[i][2] ? 'Study notes for this ' + bn + ' chapter. Tap Book PDF to read the book itself.' : 'Our own study notes on what this ' + bn + ' chapter covers.') + '</small></div>';
+        var ctr, html = '<div class="lnBookHead">Chapter ' + chs[i][0] + ' \u00b7 ' + esc(B.title) + '</div>';
         (B.sections || []).forEach(function (s) {
           var lvl = Math.min(4, s.l || 1), tag = lvl === 1 ? 'h3 class="lnH1"' : 'h4 class="lnH2"'; ctr = { n: 0 };
           html += '<section class="lnSec lnL' + lvl + '" id="s-' + esc(s.id) + '"><' + tag + '><span class="lnNum">' + esc(s.n) + '</span>' + esc(s.t) + '</' + tag.split(' ')[0] + '>' +
@@ -491,7 +499,7 @@
       var on = !root.classList.contains('lnBookOn');
       if (on && !box) {
         box = document.createElement('div'); box.className = 'lnBook';
-        box.innerHTML = '<div class="lnBookTabs">' + chs.map(function (c, k) { return '<button type="button" class="lnBookTab" data-i="' + k + '">Ch ' + c[0] + ' \u00b7 ' + esc(c[1]) + '</button>'; }).join('') +
+        box.innerHTML = '<div class="lnBookTabs">' + chs.map(function (c, k) { return '<button type="button" class="lnBookTab" data-i="' + k + '" title="' + esc(c[1]) + '">Ch ' + c[0] + ' \u00b7 ' + esc(chShort(L.subject || 'PHARMA', c)) + '</button>'; }).join('') +
           '<a class="lnBookOpen" target="_blank" rel="noopener">Book PDF \u2197</a></div><article class="lnArt lnBookArt"></article>';
         box.querySelector('.lnBookTabs').onclick = function (e) { var t = e.target.closest('.lnBookTab'); if (t) show(+t.getAttribute('data-i')); };
         root.querySelector('.lnBody').appendChild(box); show(0);
@@ -864,6 +872,8 @@
         var host = pg.querySelector('.lnHost');
         renderInto(host, L, null);
         host.classList.remove('lnRoot');
+        var meta = [L.lecturer, L.date, L.batch ? L.batch + ' trans' : ''].filter(Boolean).join(' \u00b7 ');
+        var pl = pg.querySelector('.lnxPill small'); if (pl && meta && !L.combined) pl.textContent = (one ? one.title : L.title) + ' \u00b7 ' + meta;
         pg.querySelector('.lnxToc').onclick = function () { var t = host.querySelector('.lnTocBtn'); if (t) t.click(); };
         var tabs = pg.querySelectorAll('.lnxTab');
         function mode() { return host.classList.contains('lnBookOn') ? 'book' : host.classList.contains('lnHYOn') ? 'hy' : 'notes'; }
@@ -1232,10 +1242,17 @@
       var vh = window.innerHeight, h = nav.offsetHeight, pr = ph.getBoundingClientRect(), cr = card.getBoundingClientRect();
       var pin = pr.top + h > vh - 2 && cr.top < vh - h - 60 && cr.width > 0;
       if (pin) {
-        nav.classList.add('lnNavPin'); ph.style.height = h + 'px';
-        nav.style.left = cr.left + 'px'; nav.style.width = cr.width + 'px';
+        nav.classList.add('lnNavPin'); ph.style.height = h + 'px'; nav.style.width = cr.width + 'px';
+        if (!nav.style.left) { nav.style.left = cr.left + 'px'; nav.style.bottom = '0px'; }
+        /* a parent with a transform makes "fixed" relative to that parent: measure and correct so the bar sits on the screen's bottom edge */
+        for (var k = 0; k < 2; k++) {
+          var r = nav.getBoundingClientRect();
+          var b0 = parseFloat(nav.style.bottom) || 0, l0 = parseFloat(nav.style.left) || 0;
+          if (Math.abs(r.bottom - vh) > 1) nav.style.bottom = (b0 + r.bottom - vh) + 'px';
+          if (Math.abs(r.left - cr.left) > 1) nav.style.left = (l0 - (r.left - cr.left)) + 'px';
+        }
       } else if (nav.classList.contains('lnNavPin')) {
-        nav.classList.remove('lnNavPin'); ph.style.height = '0px'; nav.style.left = ''; nav.style.width = '';
+        nav.classList.remove('lnNavPin'); ph.style.height = '0px'; nav.style.left = ''; nav.style.width = ''; nav.style.bottom = '';
       }
     });
   }
