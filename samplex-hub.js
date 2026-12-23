@@ -1844,7 +1844,8 @@
     var el=$('#sxSync');if(!el||!mounted)return;
     var status=histStatus[syncKey(SUBJ)],who=owner();
     var known=D.filter(function(q){return S.h[q.id]&&S.h[q.id].n;}).length.toLocaleString();
-    el.textContent=!who?'Sign in to sync responses':status==='loading'?'Syncing saved responses… · '+known+' known':status==='error'?'Sync delayed · '+known+' retained · Retry':status==='ready'?(known+' saved questions · Refresh'):'Waiting for response sync…';
+    el.textContent=!who?'Sign in to sync responses':status==='loading'?'Checking account history… · '+known+' known':status==='error'?'History sync delayed · '+known+' known here · Retry':status==='ready'?(known+' known question'+(known==='1'?'':'s')+' · Refresh history'):'Waiting for response sync…';
+    el.title=who?'Known questions include local responses and returned account history. This count does not confirm that every answer reached your account.':'Guest responses are separate from account response sync.';
     el.disabled=!who||status==='loading';
   }
   function answerPick(q,raw){
@@ -1925,6 +1926,7 @@
     });
     setOutbox(SUBJ, list,stateOwner);
     persistActive();
+    showPending();
     flushSoon();
   }
 
@@ -2008,24 +2010,33 @@
     }).commitSamplexHubRound(payload(subj, batch));
   }
 
-  /* Small "n answers saving" note in the hub, so unsent answers are visible
-     instead of silently waiting. */
+  /* Queue status describes outstanding client requests, not confirmed account
+     writes. Even when the queue empties, check account history separately. */
+  function sxPendingMessage(n, sendingNow, retryDelay, offline) {
+    if (!n) return '';
+    var count = n + ' answer' + (n === 1 ? '' : 's');
+    if (offline) return count + ' queued · offline';
+    if (sendingNow) return count + ' awaiting sync · sending…';
+    return count + (retryDelay ? ' awaiting sync · retrying' : ' queued for sync');
+  }
   function showPending() {
     var n = 0; pendingSubjects().forEach(function (s) { n += outbox(s).length; });
     var el = document.getElementById('sxSavePending'), inl = document.getElementById('sxSaveNote');
-    var msg = n ? (sending ? 'Saving ' : 'Waiting to save ') + n + ' answer' + (n === 1 ? '' : 's') + '…' : '';
+    var msg = sxPendingMessage(n, sending, retryMs, typeof navigator !== 'undefined' && navigator.onLine === false);
+    var help = 'Outstanding requests on this browser. Tap to retry; account storage is not confirmed here.';
     /* Inside the hub the status sits in the "Jump to a question" row, so it
        never covers a question. The floating note is only for pages without
        the hub, as a small top-right note. */
-    if (inl) { inl.hidden = !n; inl.textContent = msg; inl.classList.toggle('s-wait', !sending); }
+    if (inl) { inl.hidden = !n; inl.textContent = msg; inl.title = help; inl.classList.toggle('s-wait', !sending); }
     if (!n || inl) { if (el) el.remove(); return; }
     if (!el) {
       el = document.createElement('div'); el.id = 'sxSavePending';
       el.style.cssText = 'position:fixed;right:10px;top:calc(10px + env(safe-area-inset-top,0px));z-index:9999;padding:3px 9px;border-radius:999px;font:600 11px/1.4 system-ui,sans-serif;background:rgba(42,35,64,.92);color:#ffd479;border:1px solid #6b5a2a;cursor:pointer;opacity:.9';
-      el.title = 'Tap to retry now';
+      el.setAttribute('aria-live','polite');
       el.onclick = function () { retryMs = 0; flush(); };
       document.body.appendChild(el);
     }
+    el.title = help;
     el.textContent = msg.replace('answer', 'samplex answer');
   }
 
@@ -2244,7 +2255,7 @@
     if (S.tab !== 'rep' && rxReady() && RX.sets.length) h += askBtn('repeats', '🔁 Repeats only', RX.sets.length.toLocaleString() + ' asked in 2+ batches');
     if (at < 0) h += askBtn('review', '👀 Review answers', 'Look back at this round');
     if (S.mode) h += askBtn('all', '📚 All questions', 'Leave ' + MODE_NAME[S.mode].toLowerCase());
-    h += '</div><p role="status">' + (!who ? 'Saved on this device only. Sign in to continue on your other devices.' : st === 'error' ? 'Could not reach your account. Your progress is safe on this device and will sync later.' : st === 'ready' ? 'Saved to your account. A new round keeps your past scores.' : 'Checking your other devices…') + '</p></div>';
+    h += '</div><p role="status">' + (!who ? 'Guest progress is separate from account sync. Sign in for account responses.' : st === 'error' ? 'Round sync delayed. Keep this tab open until it reconnects.' : st === 'ready' ? 'Account answer history has a separate sync status. A new round keeps your past scores.' : 'Checking account round history…') + '</p></div>';
     el.innerHTML = h;
   }
   function askPick(go) {
@@ -3955,7 +3966,7 @@ function comparisonBoxes(parts, neutralFace) {
       '<div class="sxFiltBar"><button class="sxBtn sxFiltT" id="sxFiltToggle" aria-controls="sxFilters" aria-expanded="true">Filters<b id="sxFiltN"></b></button></div>' +
       '<div class="sxFilters" id="sxFilters"><div class="sxLoad" id="sxLoad" style="margin:0">Loading questions…</div></div>' +
       '<section class="sxCard" id="sxCard" aria-live="polite"></section>' +
-      '<section class="sxGridBox"><div class="sxGh"><span>Jump to a question</span><button type="button" class="sxSaveNote" id="sxSaveNote" title="Tap to retry now" hidden></button><span id="sxGstat"></span></div><div class="sxGrid" id="sxGrid"></div><div class="sxGpage" id="sxGpage"></div></section>' +
+      '<section class="sxGridBox"><div class="sxGh"><span>Jump to a question</span><button type="button" class="sxSaveNote" id="sxSaveNote" title="Tap to retry outstanding sync requests" aria-live="polite" hidden></button><span id="sxGstat"></span></div><div class="sxGrid" id="sxGrid"></div><div class="sxGpage" id="sxGpage"></div></section>' +
       '<section class="sxLegend"><div class="sxKeys"><b style="color:var(--ink)">Shortcuts:</b> <kbd>A</kbd>–<kbd>E</kbd> answer · <kbd>←</kbd> <kbd>→</kbd> previous / next · <kbd>H</kbd> hint · <kbd>S</kbd> star · True/False: <kbd>A</kbd> = True, <kbd>B</kbd> = False</div>' +
       '<div>When you are signed in, answers, stars and your current round sync across your devices.</div></section>';
     return sec;
