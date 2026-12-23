@@ -1766,7 +1766,7 @@
       if(local){S=Object.assign(S,local);hadLocal=true;}
       else {var legacy=JSON.parse(localStorage.getItem(STORE_KEY+SUBJ)||'null');if(legacy){S.f=Object.assign(blankState().f,legacy.f||{});S.tab=legacy.tab||'year';S.qx=legacy.qx||'';}}
     }catch(e){}
-    S=normalizeState(S);
+    S=normalizeState(S);liveArm();
     var state=S;state._recovering=true;
     progressGet('state:'+code).then(function(raw){
       delete state._recovering;if(!raw||S!==state||SUBJ!==subject||stateOwner!==who)return;
@@ -1781,7 +1781,43 @@
     if(who)restorePending(who);
     roundPull(true);
   }
+  /* An SBR round that was open when the page reloaded comes back on the
+     same question, with the page scrolled to it. The marker lives on this
+     device only and is cleared once the round ends or the start screen shows. */
+  var LIVE_KEY='sxLive:', liveResume=null, liveScrollT=[];
+  function liveKey(){return LIVE_KEY+stateKey(SUBJ,stateOwner);}
+  function liveArm(){
+    liveResume=null;
+    try{var m=JSON.parse(localStorage.getItem(liveKey())||'null');
+      if(m&&m.id&&m.k&&Date.now()-(Number(m.t)||0)<14*864e5)liveResume={k:m.k,id:m.id,subj:SUBJ,state:S};}catch(_){}
+  }
+  function liveCancel(){liveResume=null;liveScrollT.forEach(clearTimeout);liveScrollT=[];}
+  function liveTry(){
+    var r=liveResume;if(!r)return;
+    if(r.state!==S||r.subj!==SUBJ){liveResume=null;return;}
+    if(S.tab!=='sbr'||posKey()!==r.k)return;
+    for(var i=0;i<view.length;i++)if(view[i].id===r.id){
+      idx=i;asking=false;shownAt=Date.now();S.pos[posKey()]=r.id;liveResume=null;liveScrollSoon();return;
+    }
+  }
+  function liveScrollSoon(){
+    liveScrollT.forEach(clearTimeout);liveScrollT=[];
+    var stop=function(){liveScrollT.forEach(clearTimeout);liveScrollT=[];
+      ['wheel','touchstart','keydown'].forEach(function(ev){window.removeEventListener(ev,stop,true);});};
+    ['wheel','touchstart','keydown'].forEach(function(ev){window.addEventListener(ev,stop,true);});
+    [60,500,1200,2500].forEach(function(ms){liveScrollT.push(setTimeout(function(){
+      var c=$('#sxCard');if(c&&!asking)c.scrollIntoView({block:'start'});},ms));});
+    liveScrollT.push(setTimeout(stop,2600));
+  }
+  function liveMark(){
+    if(liveResume||!SUBJ||!S)return;
+    try{
+      if(!asking&&S.tab==='sbr'&&view[idx]&&!reviewing())localStorage.setItem(liveKey(),JSON.stringify({k:posKey(),id:view[idx].id,t:Date.now()}));
+      else localStorage.removeItem(liveKey());
+    }catch(_){}
+  }
   function save() {
+    liveMark();
     var code=stateKey(SUBJ,stateOwner),state=S;
     clearTimeout(saveT[code]);
     saveT[code]=setTimeout(function(){persistState(code,state);delete saveT[code];},250);
@@ -3903,6 +3939,7 @@ function comparisonBoxes(parts, neutralFace) {
     var previousId = view[idx] && view[idx].id;
     gridPage = -1;
     computeView();
+    liveTry();
     if (typeof resumeTopic === 'string' && resumeTopic && (!S.mode || S.mode === 'unfinished') && S.tab !== 'stats' && S.tab !== 'trend' &&
         S.f.more.indexOf('Wrong') < 0 && S.f.more.indexOf('Missed 2+') < 0) {
       idx = nextUnansweredInTopic(view, idx, resumeTopic);
@@ -4226,7 +4263,7 @@ function comparisonBoxes(parts, neutralFace) {
     if (!mounted) return;
     var t = e.target.closest && e.target.closest('#sxHub button');
     if (!t) return;
-    if (t.id !== 'sxSync') cancelTopicResume();
+    if (t.id !== 'sxSync') { cancelTopicResume(); liveCancel(); }
     if (t.dataset.ask) { askPick(t.dataset.ask); return; }
     if (t.id === 'sxSaveNote') { retryMs = 0; flush(); return; }
     if (t.dataset.pad) { padAct(t.dataset.pad); return; }
