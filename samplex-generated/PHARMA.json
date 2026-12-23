@@ -484,10 +484,10 @@
 },
 "correctAnswer": "B",
 "correctAnswerText": "5 L/h",
-"rationale": "At steady state, rate in = rate out, so CL = dosing rate ÷ Css = 20 mg/h ÷ 4 mg/L = 5 L/h.",
+"rationale": "At steady state, rate in = rate out, so \\(CL = \\frac{\\text{dosing rate}}{C_{ss}} = \\frac{20 \\ \\text{mg/h}}{4 \\ \\text{mg/L}} = 5 \\ \\text{L/h}\\).",
 "choiceRationales": {
 "A": "This has no basis in the clearance equation.",
-"B": "Correct. 20 ÷ 4 = 5 L/h.",
+"B": "Correct. \\(20 \\div 4 = 5 \\ \\text{L/h}\\).",
 "C": "This multiplies the two values instead of dividing.",
 "D": "This divides Css by the rate, which is inverted."
 },
@@ -512,7 +512,7 @@
 },
 "correctAnswer": "C",
 "correctAnswerText": "An increase in 1 will decrease 2",
-"rationale": "Css = dosing rate ÷ clearance, so a higher clearance gives a lower steady-state concentration.",
+"rationale": "\\(C_{ss} = \\frac{\\text{dosing rate}}{\\text{clearance}}\\), so a higher clearance gives a lower steady-state concentration.",
 "choiceRationales": {
 "A": "A higher clearance removes more drug, which lowers Css.",
 "B": "Css equals dosing rate divided by clearance, so it cannot stay the same when clearance changes.",
@@ -540,7 +540,7 @@
 },
 "correctAnswer": "B",
 "correctAnswerText": "Doubles it",
-"rationale": "With linear kinetics Css is proportional to dosing rate (Css = rate ÷ CL), so doubling the rate doubles Css.",
+"rationale": "With linear kinetics Css is proportional to dosing rate (\\(C_{ss} = \\frac{\\text{rate}}{CL}\\)), so doubling the rate doubles Css.",
 "choiceRationales": {
 "A": "Halving follows from halving the rate.",
 "B": "Correct. Css rises in proportion to dosing rate.",
@@ -571,11 +571,11 @@
 },
 "correctAnswer": "C",
 "correctAnswerText": "About 7 hours",
-"rationale": "t½ = 0.693 × Vd ÷ CL = 0.693 × 100 ÷ 10 = 6.9 hours.",
+"rationale": "\\(t_{1/2} = \\frac{0.693 \\times V_d}{CL} = \\frac{0.693 \\times 100}{10} = 6.9 \\ \\text{hours}\\).",
 "choiceRationales": {
 "A": "70 hours puts the decimal in the wrong place.",
 "B": "10 hours is Vd ÷ CL without the 0.693 factor.",
-"C": "Correct. 0.693 × 100 ÷ 10 ≈ 7 hours.",
+"C": "Correct. \\(0.693 \\times 100 \\div 10 \\approx 7 \\ \\text{hours}\\).",
 "D": "1 hour comes from dividing clearance by Vd, which inverts the equation."
 },
 "questionBankCategory": "GENERATED",
@@ -600,7 +600,7 @@
 },
 "correctAnswer": "B",
 "correctAnswerText": "4 hours",
-"rationale": "80 → 40 → 20 → 10 is three half-lives. 12 hours ÷ 3 = 4 hours.",
+"rationale": "80 → 40 → 20 → 10 is three half-lives. \\(12 \\ \\text{hours} \\div 3 = 4 \\ \\text{hours}\\).",
 "choiceRationales": {
 "A": "6 hours gives only two halvings in 12 hours, ending at 20 mg/L.",
 "B": "Correct. 80 to 40 to 20 to 10 is three halvings in 12 hours, so 4 hours each.",
@@ -631,7 +631,7 @@
 },
 "correctAnswer": "C",
 "correctAnswerText": "It is unchanged",
-"rationale": "t½ = 0.693 × Vd ÷ CL. Halving both leaves the ratio, and so the half-life, the same. Css would still rise because clearance fell.",
+"rationale": "\\(t_{1/2} = \\frac{0.693 \\times V_d}{CL}\\). Halving both leaves the ratio, and so the half-life, the same. Css would still rise because clearance fell.",
 "choiceRationales": {
 "A": "Half-life halves only if Vd alone halves.",
 "B": "Half-life doubles only if clearance alone halves.",
@@ -659,7 +659,7 @@
 },
 "correctAnswer": "B",
 "correctAnswerText": "An increase in 1 will decrease 2",
-"rationale": "Half-life is inversely related to clearance (t½ = 0.693 × Vd ÷ CL).",
+"rationale": "Half-life is inversely related to clearance (\\(t_{1/2} = \\frac{0.693 \\times V_d}{CL}\\)).",
 "choiceRationales": {
 "A": "Half-life depends directly on clearance.",
 "B": "Correct. Raising clearance lowers half-life.",
@@ -686,7 +686,7 @@
 },
 "correctAnswer": "B",
 "correctAnswerText": "An increase in 1 will have no change in 2",
-"rationale": "Css = dosing rate ÷ clearance, which has no Vd term. A larger Vd lengthens the half-life, so steady state takes longer to reach, but the final level is the same.",
+"rationale": "\\(C_{ss} = \\frac{\\text{dosing rate}}{\\text{clearance}}\\), which has no Vd term. A larger Vd lengthens the half-life, so steady state takes longer to reach, but the final level is the same.",
 "choiceRationales": {
 "A": "Vd affects how long steady state takes, not the level.",
 "B": "Correct. Css depends on dosing rate and clearance only.",
@@ -805,7 +805,7 @@
 "correctAnswerText": "200 mg",
 "rationale": "Loading dose = target concentration × Vd ÷ F = 5 mg/L × 40 L = 200 mg (F = 1 for IV).",
 "choiceRationales": {
-"A": "Correct. 5 × 40 = 200 mg.",
+"A": "Correct. \\(5 \\times 40 = 200 \\ \\text{mg}\\).",
 "B": "0.125 mg comes from dividing the target by Vd.",
 "C": "8 mg comes from dividing Vd by the target concentration.",
 "D": "45 mg comes from adding the two values instead of multiplying."
@@ -831,7 +831,7 @@
 },
 "correctAnswer": "A",
 "correctAnswerText": "An increase in 1 will increase 2",
-"rationale": "Loading dose = target concentration × Vd ÷ F, so a larger Vd needs a larger loading dose.",
+"rationale": "\\(\\text{Loading dose} = \\frac{\\text{target concentration} \\times V_d}{F}\\), so a larger Vd needs a larger loading dose.",
 "choiceRationales": {
 "A": "Correct. More volume to fill means a bigger loading dose.",
 "B": "Vd is the main term in the loading dose equation.",
@@ -861,12 +861,12 @@
 },
 "correctAnswer": "D",
 "correctAnswerText": "288 mg",
-"rationale": "Maintenance rate = CL × Css = 12 mg/h. Over 12 hours that is 144 mg, and dividing by F (0.5) gives 288 mg per dose.",
+"rationale": "\\(\\text{Maintenance rate} = CL \\times C_{ss} = 12 \\ \\text{mg/h}\\). Over 12 hours that is 144 mg, and dividing by F (0.5) gives 288 mg per dose.",
 "choiceRationales": {
 "A": "This leaves out the correction for bioavailability.",
 "B": "This is the hourly rate divided by F, not the dose for 12 hours.",
 "C": "This uses a 6-hour interval and leaves out F.",
-"D": "Correct. 6 × 2 × 12 ÷ 0.5 = 288 mg."
+"D": "Correct. \\(6 \\times 2 \\times 12 \\div 0.5 = 288 \\ \\text{mg}\\)."
 },
 "questionBankCategory": "GENERATED",
 "origin": "GENERATED",
@@ -889,7 +889,7 @@
 },
 "correctAnswer": "C",
 "correctAnswerText": "An increase in 1 will increase 2",
-"rationale": "Maintenance dosing rate = CL × target Css ÷ F, so a higher clearance needs a higher maintenance dose.",
+"rationale": "\\(\\text{Maintenance dosing rate} = \\frac{CL \\times \\text{target} \\ C_{ss}}{F}\\), so a higher clearance needs a higher maintenance dose.",
 "choiceRationales": {
 "A": "A higher clearance needs more drug, not less.",
 "B": "Clearance is the main term in the maintenance dose equation.",
@@ -948,7 +948,7 @@
 },
 "correctAnswer": "D",
 "correctAnswerText": "20%",
-"rationale": "F = fraction absorbed × (1 − extraction ratio) = 1 × (1 − 0.8) = 0.2.",
+"rationale": "F = fraction absorbed × \\(( 1 - \\text{extraction ratio} ) = 1 \\times ( 1 - 0.8 ) = 0.2\\).",
 "choiceRationales": {
 "A": "Bioavailability would be 100% only with no first-pass loss.",
 "B": "80% is the fraction removed by the liver, not the fraction that gets through.",
@@ -1035,7 +1035,7 @@
 },
 "correctAnswer": "D",
 "correctAnswerText": "Area under the curve (AUC)",
-"rationale": "F = AUC(oral) ÷ AUC(IV) for the same dose, because AUC reflects the total amount that reached the circulation.",
+"rationale": "\\(F = \\frac{AUC ( \\text{oral} )}{AUC ( IV )}\\) for the same dose, because AUC reflects the total amount that reached the circulation.",
 "choiceRationales": {
 "A": "Tmax reflects the rate of absorption, not how much drug was absorbed.",
 "B": "Half-life is a property of elimination and is the same whatever the route.",
@@ -1186,11 +1186,11 @@
 },
 "correctAnswer": "C",
 "correctAnswerText": "20 mg/L",
-"rationale": "C0 = dose ÷ Vd = 500 mg ÷ 25 L = 20 mg/L.",
+"rationale": "\\(C_0 = \\frac{\\text{dose}}{V_d} = \\frac{500 \\ \\text{mg}}{25 \\ \\text{L}} = 20 \\ \\text{mg/L}\\).",
 "choiceRationales": {
 "A": "0.05 mg/L comes from dividing Vd by the dose.",
 "B": "525 mg/L comes from adding the two values.",
-"C": "Correct. 500 ÷ 25 = 20 mg/L.",
+"C": "Correct. \\(500 \\div 25 = 20 \\ \\text{mg/L}\\).",
 "D": "12,500 comes from multiplying dose by Vd instead of dividing."
 },
 "questionBankCategory": "GENERATED",
@@ -1595,7 +1595,7 @@
 "topic": "Pharmacodynamics",
 "lectureLabel": "Pharmacodynamics",
 "questionType": "MCQ",
-"stem": "Drug A has TD50 = 300 mg and ED50 = 100 mg. Drug B has TD50 = 800 mg and ED50 = 200 mg. Which is safer by therapeutic index?",
+"stem": "Drug A has \\(TD_{50} = 300 \\ \\text{mg}\\) and \\(ED_{50} = 100 \\ \\text{mg}\\). Drug B has \\(TD_{50} = 800 \\ \\text{mg}\\) and \\(ED_{50} = 200 \\ \\text{mg}\\). Which is safer by therapeutic index?",
 "choices": {
 "A": "Drug A (TI = 3)",
 "B": "Drug B (TI = 4)",
@@ -1604,10 +1604,10 @@
 },
 "correctAnswer": "B",
 "correctAnswerText": "Drug B (TI = 4)",
-"rationale": "TI = TD50 ÷ ED50. Drug A = 3, Drug B = 4, so B has the wider margin.",
+"rationale": "\\(TI = \\frac{TD_{50}}{ED_{50}}\\). Drug A = 3, Drug B = 4, so B has the wider margin.",
 "choiceRationales": {
-"A": "A's TI is 300 ÷ 100 = 3, smaller than B's 4, so A has the narrower margin.",
-"B": "Correct. 800 ÷ 200 = 4 is larger than 300 ÷ 100 = 3.",
+"A": "A's TI is \\(300 \\div 100 = 3\\), smaller than B's 4, so A has the narrower margin.",
+"B": "Correct. \\(800 \\div 200 = 4\\) is larger than \\(300 \\div 100 = 3\\).",
 "C": "TD50 and ED50 are all that is needed to calculate the TI.",
 "D": "The TIs are 3 and 4, so the two drugs are not equally safe."
 },
@@ -1718,10 +1718,10 @@
 },
 "correctAnswer": "B",
 "correctAnswerText": "20",
-"rationale": "TI = TD50 ÷ ED50 = 400 ÷ 20 = 20. A larger TI means a wider margin of safety.",
+"rationale": "\\(TI = \\frac{TD_{50}}{ED_{50}} = \\frac{400}{20} = 20\\). A larger TI means a wider margin of safety.",
 "choiceRationales": {
 "A": "0.05 comes from dividing ED50 by TD50, which inverts the ratio.",
-"B": "Correct. 400 ÷ 20 = 20.",
+"B": "Correct. \\(400 \\div 20 = 20\\).",
 "C": "380 comes from subtracting instead of dividing.",
 "D": "8,000 comes from multiplying instead of dividing."
 },
@@ -1752,7 +1752,7 @@
 "rationale": "If maximal response is reached with only some receptors occupied, a smaller concentration than that needed for 50% occupancy (Kd) gives 50% of the maximal effect. So EC50 < Kd.",
 "choiceRationales": {
 "A": "Bmax of zero means no receptors at all.",
-"B": "EC50 = Kd means the response tracks occupancy, with no spares.",
+"B": "\\(EC_{50} = K_d\\) means the response tracks occupancy, with no spares.",
 "C": "Correct. Spare receptors make EC50 smaller than Kd.",
 "D": "EC50 > Kd does not describe spare receptors."
 },
@@ -10130,7 +10130,7 @@
 "rationale": "Hydrocortisone 20 mg ≈ prednisone 5 mg (prednisone is 4 times as potent), so 100 mg ≈ 25 mg.",
 "choiceRationales": {
 "A": "This ignores the potency difference.",
-"B": "Correct. 100 ÷ 4 = 25 mg.",
+"B": "Correct. \\(100 \\div 4 = 25 \\ \\text{mg}\\).",
 "C": "This is too low.",
 "D": "This would be about the dexamethasone equivalent."
 },
@@ -10159,7 +10159,7 @@
 "rationale": "Prednisone 5 mg ≈ dexamethasone 0.75 mg, so 50 mg ≈ 7.5 mg.",
 "choiceRationales": {
 "A": "This is too high.",
-"B": "Correct. 50 × 0.15 = 7.5 mg.",
+"B": "Correct. \\(50 \\times 0.15 = 7.5 \\ \\text{mg}\\).",
 "C": "Dexamethasone is more potent.",
 "D": "This is too low."
 },
