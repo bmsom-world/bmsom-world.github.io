@@ -1752,7 +1752,7 @@
     var code=stateKey(SUBJ,stateOwner);clearTimeout(saveT[code]);delete saveT[code];persistState(code,S);
   }
   function loadState() {
-    S=blankState();stateOwner=owner();asking=true;viewKey=null;
+    cancelTopicResume();S=blankState();stateOwner=owner();asking=true;viewKey=null;
     var who=stateOwner,subject=SUBJ,code=stateKey(subject,who),hadLocal=false;
     try {
       var local=JSON.parse(localStorage.getItem(code)||'null');
@@ -1769,7 +1769,7 @@
         state.h=mergeHistory(state.h,backup.h);
         Object.keys(backup.ans||{}).forEach(function(id){var x=backup.ans[id],old=state.ans[id];if(!x||Number(state.reopened[id]||0)>=(Number(x.at)||1))return;if(!old||Number(x.at||0)>Number(old.at||0))state.ans[id]=x;});
       }
-      if(mounted&&mounted.subj===subject&&D.length){hydrateHistory();all();syncLabel();}
+      if(mounted&&mounted.subj===subject&&D.length){hydrateHistory();all(delayedTopicResume());syncLabel();}
     });
     if(who)restorePending(who);
     roundPull(true);
@@ -1832,7 +1832,7 @@
         if((mem&&mem.at>=saved.at)||(localExists&&(!localStamp||localStamp>=saved.at)))return;
         outMemory[key]=saved;
       });
-      if(owner()===who){if(mounted&&S&&stateOwner===who){var pendingState={h:{}};replayPendingHistory(pendingState,SUBJ,who);S.h=mergeHistory(S.h,pendingState.h);hydrateHistory();if(D.length)all();}showPending();flushSoon(500);}
+      if(owner()===who){if(mounted&&S&&stateOwner===who){var pendingState={h:{}};replayPendingHistory(pendingState,SUBJ,who);S.h=mergeHistory(S.h,pendingState.h);hydrateHistory();if(D.length)all(delayedTopicResume());}showPending();flushSoon(500);}
     });
   }
 
@@ -1891,7 +1891,7 @@
       state.h=mergeHistory(serverState.h,state.h);hydrateHistory();
       persistState(stateKey(subj,who),state);
       if(!histOnce[key]){histOnce[key]=1;behind=null;}
-      histStatus[key]='ready';if(D.length)all();syncLabel();
+      histStatus[key]='ready';if(D.length)all(delayedTopicResume());syncLabel();
     }).withFailureHandler(failed).getSamplexHubHistory({subject:subj,authToken:token()});
   }
   function hydrateHistory(){
@@ -2164,7 +2164,7 @@
         adopted = true;
       }
     }
-    if (adopted) asking = true;
+    if (adopted) { cancelTopicResume(); asking = true; }
     save();
   }
   function roundStatus(slot, status) { slot.status = status; if (asking && mounted && mounted.subj === slot.subj && D.length) renderCard(); }
@@ -2177,7 +2177,7 @@
     run.withSuccessHandler(function (res) {
       slot.busy = false; slot.pulled = true;
       slot.doc = roundMerge(slot.doc, roundUnpack(res && res.data)); slot.status = 'ready';
-      if (S === state) { roundApply(slot); if (slot.grouped !== state) { slot.grouped = state; behind = null; } if (mounted && D.length) all(); }
+      if (S === state) { roundApply(slot); if (slot.grouped !== state) { slot.grouped = state; behind = null; } if (mounted && D.length) all(delayedTopicResume()); }
       if (state.rDirty || slot.again || (!slot.doc && touchOf(state))) { slot.again = false; roundPush(slot, 500); }
     }).withFailureHandler(function (err) {
       slot.busy = false; slot.at = Date.now() - 100000;
@@ -2208,6 +2208,7 @@
   }
   /* The student did something: this device now holds the newest round. */
   function touch() {
+    cancelTopicResume();
     if (!S) return; S.touch = S.rDirty = Date.now();
     var who = owner(); if (!who || stateOwner !== who) return;
     var slot = roundSlot(SUBJ, who); slot.state = S; slot.first = slot.first || Date.now();
@@ -3863,7 +3864,21 @@ function comparisonBoxes(parts, neutralFace) {
   }
   /* When the current card was first shown, so an attempt can carry a response
      time comparable to the one the lesson quiz records. */
-  var shownAt = Date.now();
+  var shownAt = Date.now(), topicResume = null;
+  // Only an explicit topic opening can arm a delayed-history resume.
+  // Any deliberate study interaction cancels it; it is never persisted.
+  function cancelTopicResume() { topicResume = null; }
+  function delayedTopicResume() {
+    var r = topicResume, q = view[idx];
+    if (!r || r.state !== S || r.owner !== owner() || r.owner !== stateOwner ||
+        r.subject !== SUBJ || r.key !== posKey() || !q || q.id !== r.id ||
+        q.tp !== r.topic || reviewing() || (S.mode && S.mode !== 'unfinished')) {
+      cancelTopicResume(); return null;
+    }
+    if (!visibleRecorded(q)) return null;
+    cancelTopicResume();
+    return view.some(function (item) { return item.tp === r.topic && !visibleRecorded(item); }) ? r.topic : null;
+  }
   function all(resumeTopic) {
     var previousId = view[idx] && view[idx].id;
     gridPage = -1;
@@ -3878,6 +3893,14 @@ function comparisonBoxes(parts, neutralFace) {
         if (view[idx].tp === resumeTopic && !visibleRecorded(view[idx])) asking = false;
       }
     }
+    if (resumeTopic) {
+      cancelTopicResume();
+      var candidate = view[idx];
+      if (candidate && candidate.tp === resumeTopic && !visibleRecorded(candidate) && !reviewing() &&
+          (!S.mode || S.mode === 'unfinished') && S.tab !== 'stats' && S.tab !== 'trend') {
+        topicResume = { state: S, owner: stateOwner, subject: SUBJ, key: posKey(), topic: resumeTopic, id: candidate.id };
+      }
+    }
     /* A filter whose questions are all answered asks what to do next. */
     if (freshView && view.length && S.tab !== 'stats' && S.tab !== 'trend' && !reviewing() && nextOpen() < 0) asking = true;
     renderFilters(); renderCard(); renderGrid(); scoreView(); save();
@@ -3888,6 +3911,7 @@ function comparisonBoxes(parts, neutralFace) {
      Mastery is "latest attempt correct"; first-attempt accuracy is kept
      separately so retesting cannot flatter the original score. */
   function record(q, ok) {
+    cancelTopicResume();
     var h = S.h[q.id] || (S.h[q.id] = { n: 0, w: 0, f: 0, l: 0 });
     if (!h.n) h.f = ok ? 1 : 0;
     h.n++; if (!ok) h.w++; h.l = ok ? 1 : 0;
@@ -3908,8 +3932,8 @@ function comparisonBoxes(parts, neutralFace) {
     var ok = !show && checkTyped(q, v);
     S.ans[q.id] = { p: v, ok: ok }; record(q, ok); queueAttempt(q, v, ok, shownAt); soft();
   }
-  function go(d) { if (asking) return; var g=sxmActive(), gs=g&&g.rows?null:sxgActive(), n=g&&g.rows ? (d<0?g.p[0]-1:g.p[3]+1) : gs ? (d<0?gs.a-1:gs.b+1) : idx+d; if (n >= view.length && view.length) { closeRound(); S.pos[posKey()] = view[idx].id; askAgain(); return; } if (n < 0 || n >= view.length) return; idx = n; shownAt = Date.now(); soft(); touch(); $('#sxCard').scrollIntoView({ block: 'nearest' }); }
-  function hint() { var q = view[idx]; if (asking || !q || S.ans[q.id] || sxIdentification(q)) return; S.hint[q.id] = Math.min(2, (S.hint[q.id] || 0) + 1); soft(); }
+  function go(d) { cancelTopicResume(); if (asking) return; var g=sxmActive(), gs=g&&g.rows?null:sxgActive(), n=g&&g.rows ? (d<0?g.p[0]-1:g.p[3]+1) : gs ? (d<0?gs.a-1:gs.b+1) : idx+d; if (n >= view.length && view.length) { closeRound(); S.pos[posKey()] = view[idx].id; askAgain(); return; } if (n < 0 || n >= view.length) return; idx = n; shownAt = Date.now(); soft(); touch(); $('#sxCard').scrollIntoView({ block: 'nearest' }); }
+  function hint() { cancelTopicResume(); var q = view[idx]; if (asking || !q || S.ans[q.id] || sxIdentification(q)) return; S.hint[q.id] = Math.min(2, (S.hint[q.id] || 0) + 1); soft(); }
 
   /* ---------- page shell ---------- */
   var PREPPED = {};
@@ -4047,13 +4071,14 @@ function comparisonBoxes(parts, neutralFace) {
         $('#sxFilters').innerHTML = '<div class="sxEmpty">' + (year3Subject(subj) ? 'No published Samplex questions were returned for this Year 3 subject. Check again after its question bank is published.' : 'No questions have reached this device yet. The first time you open a subject, its question bank can take a minute to download.') + '<br><button class="sxBtn" id="sxRetry">Try again</button></div>';
         return;
       }
-      all();
+      all(delayedTopicResume());
       if (!partial) { applyPending(); rxStart(subj, D); }
   }
   /* Switching subject inside the hub: keep the panel where it is, swap the
      data. Each subject keeps its own saved answers and filters. */
   var pinned = '', pinnedPage = '';
   function switchSubject(code) {
+    cancelTopicResume();
     code = String(code || '').trim();
     if (!code || !mounted || code === SUBJ) return;
     if (mounted.home) { if (!!year3Subject(SUBJ) !== !!year3Subject(code)) return; }
@@ -4079,6 +4104,7 @@ function comparisonBoxes(parts, neutralFace) {
   }
 
   function closeHub(silent) {
+    cancelTopicResume();
     if (!mounted) return;
     persistActive();
     ++loadGeneration; loading = false;
@@ -4180,6 +4206,7 @@ function comparisonBoxes(parts, neutralFace) {
     if (!mounted) return;
     var t = e.target.closest && e.target.closest('#sxHub button');
     if (!t) return;
+    if (t.id !== 'sxSync') cancelTopicResume();
     if (t.dataset.ask) { askPick(t.dataset.ask); return; }
     if (t.id === 'sxSaveNote') { retryMs = 0; flush(); return; }
     if (t.dataset.pad) { padAct(t.dataset.pad); return; }
@@ -4264,6 +4291,7 @@ function comparisonBoxes(parts, neutralFace) {
   });
   document.addEventListener('change', function (e) {
     if (!mounted || !e.target || (e.target.id !== 'sxClPick' && e.target.id !== 'sxLesPick')) return;
+    cancelTopicResume();
     var pid = e.target.id;
     idx = +e.target.value || 0; asking = false; shownAt = Date.now(); soft(); touch();
     var b = $('#' + pid); if (b) b.focus();
@@ -4271,10 +4299,12 @@ function comparisonBoxes(parts, neutralFace) {
   var qxT = 0;
   document.addEventListener('input', function (e) {
     if (!mounted || !e.target) return;
+    if (e.target.closest && e.target.closest('#sxHub')) cancelTopicResume();
     if (e.target.id === 'sxQx') { clearTimeout(qxT); var v = e.target.value; qxT = setTimeout(function () { S.qx = v.trim(); touch(); all(); }, 250); }
   });
   document.addEventListener('change', function (e) {
     if (!mounted || !e.target) return;
+    if (e.target.closest && e.target.closest('#sxHub')) cancelTopicResume();
     if(e.target.dataset&&e.target.dataset.sxmPick!=null&&e.target.closest('#sxHub')){var g=sxmActive(),i=+e.target.dataset.sxmPick,v=e.target.value,q=g&&g.rows&&g.rows[i];if(!q||S.ans[q.id])return;var picks=sxmPending(g);if(!v)delete g.draft[q.id];else if(g.ls.indexOf(v)>=0&&(!picks.used.has(v)||picks.accepted[q.id]===v))g.draft[q.id]=v;renderCard();var s=$('#sxmPick'+i);if(s)s.focus({preventScroll:true});return;}
     if (e.target.id === 'sxEx') { S.f.as = e.target.value ? [e.target.value] : []; touch(); all(); }
     if (e.target.id === 'sxSubj') { switchSubject(e.target.value); }
