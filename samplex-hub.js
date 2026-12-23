@@ -1948,7 +1948,7 @@
   /* Subjects with concept groups open in SBR mode; the other modes stay one tap away. */
   var SBR_FRONT = { PHARMA: 1, PATHO: 1 }, sbrOpen = false;
   function normalizeState(st) {
-    st.f=Object.assign(blankState().f,st.f||{});st.h=normalHistory(st.h);st.ans=st.ans||{};st.reopened=st.reopened||{};st.hint=st.hint||{};st.star=st.star||{};st.starT=st.starT||{};st.fl=st.fl||{};st.pos=st.pos||{};
+    st.f=Object.assign(blankState().f,st.f||{});st.h=normalHistory(st.h);st.ans=st.ans||{};st.reopened=st.reopened||{};st.hint=st.hint||{};st.star=st.star||{};st.starT=st.starT||{};st.fl=st.fl||{};if(Array.isArray(st.f.more))st.f.more=st.f.more.map(function(m){return m==='Flagged'?'COTE':m;});st.pos=st.pos||{};
     if(!st.ord){st.ord=1;st.shuffle=0;} /* rounds used to be left shuffled; the default is newest batch first */
     // Legacy versions persisted an undated reopen flag forever, hiding verified
     // history on later visits. Keep only deliberate, timestamped retest flags.
@@ -2529,7 +2529,7 @@
   }
   function flagCount() { var all = flagStore(), n = 0; Object.keys(all).forEach(function (k) { n += Object.keys(all[k] || {}).length; }); return n; }
   function flagText() {
-    var all = flagStore(), rows = ['Subject\tQuestion ID\tFlagged at\tBatch\tTopic\tNote\tQuestion'];
+    var all = flagStore(), rows = ['Subject\tQuestion ID\tCOTE at\tBatch\tTopic\tNote\tQuestion'];
     Object.keys(all).sort().forEach(function (sj) {
       Object.keys(all[sj]).sort(function (a, b) { return all[sj][a].t - all[sj][b].t; }).forEach(function (id) {
         var f = all[sj][id], cl = function (v) { return String(v == null ? '' : v).replace(/[\t\r\n]+/g, ' ').trim(); };
@@ -2543,8 +2543,8 @@
     if (!open) { pn.hidden = true; pn.innerHTML = ''; return; }
     var n = flagCount();
     pn.hidden = false;
-    pn.innerHTML = '<p><strong>' + n + ' flagged question' + (n === 1 ? '' : 's') + '</strong> on this device, every subject. Copy them and paste them in your chat so they get fixed.</p>' +
-      '<textarea id="sxFlagsText" readonly aria-label="Flagged questions">' + esc(flagText()) + '</textarea>' +
+    pn.innerHTML = '<p><strong>' + n + ' COTE question' + (n === 1 ? '' : 's') + '</strong> on this device, every subject. Copy them and paste them in your chat so they get fixed.</p>' +
+      '<textarea id="sxFlagsText" readonly aria-label="COTE questions">' + esc(flagText()) + '</textarea>' +
       '<div class="sxFlagAct" style="display:flex;gap:6px;margin-top:8px"><button class="sxBtn" id="sxFlagsCopy">Copy</button><button class="sxBtn" id="sxFlagsClose">Close</button></div>';
   }
 
@@ -2611,7 +2611,7 @@
         var m = f.more[i];
         if (m === 'High-yield ★' && !q.hy) return false;
         if (m === 'Starred' && !S.star[q.id]) return false;
-        if (m === 'Flagged' && !flagOn(q.id)) return false;
+        if (m === 'COTE' && !flagOn(q.id)) return false;
         /* Answered and wrong mean answered anywhere, not just in this view:
            S.h carries the shared record, so a question done from a lesson
            samplex button is not offered again here as unanswered. */
@@ -2660,7 +2660,7 @@
      the next unanswered question. The order then holds still until the next
      change, so nothing moves mid-round. */
   var stay = {}, viewKey = null, behind = null, freshView = false;
-  function reviewing() { return S.f.more.some(function (m) { return m === 'Wrong' || m === 'Missed 2+' || m === 'Starred' || m === 'Flagged'; }); }
+  function reviewing() { return S.f.more.some(function (m) { return m === 'Wrong' || m === 'Missed 2+' || m === 'Starred' || m === 'COTE'; }); }
   function computeView() {
     var key = posKey(), here = view[idx];
     freshView = key !== viewKey;
@@ -2800,8 +2800,8 @@
       '</div></div>';
   }
   function moreRow() {
-    var opts = ['High-yield ★', 'Starred', 'Flagged', 'Unanswered', 'Wrong', 'Missed 2+'];
-    var counts = { 'High-yield ★': 0, Starred: 0, Flagged: 0, Unanswered: 0, Wrong: 0, 'Missed 2+': 0 };
+    var opts = ['High-yield ★', 'Starred', 'COTE', 'Unanswered', 'Wrong', 'Missed 2+'];
+    var counts = { 'High-yield ★': 0, Starred: 0, COTE: 0, Unanswered: 0, Wrong: 0, 'Missed 2+': 0 };
     var setSeen = {};
     D.forEach(function (q) {
       if (!pass(q, 'more')) return;
@@ -2809,7 +2809,7 @@
       var a = S.ans[q.id], h = grpH(q);
       if (q.hy) counts['High-yield ★']++;
       if (S.star[q.id]) counts.Starred++;
-      if (flagOn(q.id)) counts.Flagged++;
+      if (flagOn(q.id)) counts.COTE++;
       if (!everAnswered(q)) counts.Unanswered++;
       if(grpLatest(q)&&!grpLatest(q).ok)counts.Wrong++;
       if (h && h.w >= 2) counts['Missed 2+']++;
@@ -3038,7 +3038,7 @@
     $('#sxScore').innerHTML = !a&&owner()&&historyStatus!=='ready' ? '<small>'+(historyStatus==='error'?'Saved responses not fully synced · Retry':'Checking saved responses…')+'</small>' : c + ' / ' + a + ' correct<small>' + a + ' of ' + view.length + ' answered</small>';
     var gs = $('#sxGstat'); if (gs) gs.textContent = a + ' answered · ' + (a ? Math.round(100 * c / a) : 0) + '%';
     $('#sxShuffle').classList.toggle('s-on', !!S.shuffle);
-    var fb = $('#sxFlagsBtn'); if (fb) { var fc = flagCount(); fb.hidden = !fc; fb.textContent = '⚑ Flags (' + fc + ')'; }
+    var fb = $('#sxFlagsBtn'); if (fb) { var fc = flagCount(); fb.hidden = !fc; fb.textContent = '⚑ COTE (' + fc + ')'; }
     [['sxMistakes', 'mistakes'], ['sxUnfinished', 'unfinished'], ['sxDues', 'dues']].forEach(function (b) {
       var el = $('#' + b[0]); if (el) el.classList.toggle('s-on', S.mode === b[1]);
     });
@@ -4115,11 +4115,11 @@ function comparisonBoxes(parts, neutralFace) {
       (!q.gen && q.sf && q.sf !== 'Source not recorded' && q.sf.toLowerCase() !== String(q.ex || '').toLowerCase() ? '<span class="sxTag s-sf" title="Source file: ' + esc(String(q.raw.sourceTitle || q.sf)) + '">\uD83D\uDCC4 ' + esc(q.sf.length > 38 ? q.sf.slice(0, 36) + '…' : q.sf) + '</span>' : '') +
       (q.hy ? '<span class="sxTag s-hy">★ High-yield</span>' : '') +
       '<button class="sxStar ' + (S.star[q.id] ? 's-on' : '') + '" id="sxStarBtn" aria-pressed="' + !!S.star[q.id] + '">' + (S.star[q.id] ? '★ Starred' : '☆ Star') + '</button>' +
-      '<button class="sxFlag ' + (flagOn(q.id) ? 's-on' : '') + '" id="sxFlagBtn" aria-pressed="' + flagOn(q.id) + '" title="Mark this question for fixing">' + (flagOn(q.id) ? '⚑ Flagged' : '⚑ Flag mistake') + '</button></div>' +
-      (flagEdit === q.id && flagOn(q.id) ? '<div class="sxFlagBox"><label for="sxFlagNote">Flagged for fixing. What looks wrong? (optional)</label>' +
+      '<button class="sxFlag ' + (flagOn(q.id) ? 's-on' : '') + '" id="sxFlagBtn" aria-pressed="' + flagOn(q.id) + '" title="COTE: mark this question for fixing">' + (flagOn(q.id) ? '⚑ COTE ✓' : '⚑ COTE') + '</button></div>' +
+      (flagEdit === q.id && flagOn(q.id) ? '<div class="sxFlagBox"><label for="sxFlagNote">COTE. What looks wrong? (optional)</label>' +
         '<textarea id="sxFlagNote" maxlength="300" placeholder="Wrong key, typo, missing text, rationale…">' + esc(S.fl[q.id].n || '') + '</textarea>' +
         '<div class="sxFlagAct"><button class="sxBtn" id="sxFlagSave">Save</button><button class="sxBtn" id="sxFlagDel">Remove flag</button></div></div>'
-       : flagOn(q.id) ? '<p class="sxFlagShow">⚑ Flagged for fixing' + (S.fl[q.id].n ? ': ' + esc(S.fl[q.id].n) : '') + '</p>' : '') +
+       : flagOn(q.id) ? '<p class="sxFlagShow">⚑ COTE' + (S.fl[q.id].n ? ': ' + esc(S.fl[q.id].n) : '') + '</p>' : '') +
       (qcs ? qcHead(q, qcs, x) : comparison ? comparisonBoxes(comparison,questionFace)+'<div class="sxQ"><span class="sxN">'+(idx+1)+'.</span>'+(comparison.prompt?questionFace(comparison.prompt,x):'<span class="sxSrOnly">Compare the displayed items.</span>')+'</div>' : caseBox ? sxCaseHeader(caseBox)+'<div class="sxQ"><span class="sxN">' + (idx + 1) + '.</span>' + questionFace(caseBox.prompt,x) + '</div>' : priorBox ? sxPriorHeader(priorBox,!!x)+'<div class="sxQ"><span class="sxN">'+(idx+1)+'.</span>'+questionFace(priorBox.followup,x)+'</div>' : cx ? sxcHead(cx,q)+'<div class="sxQ"><span class="sxN">'+(idx+1)+'.</span>'+questionFace(untangleOptions(sxTFClean(sxSimpleTFStem(printedMatchingStem(cx.prompt),simpleTF),!!tfl),r.choices,q.letters),x)+'</div>' : (function(){var m=sxmKnown(q,true), text=m?sxmCase(r.stem,m.directions,m.caseFoldDirections):r.stem, show=m&&text!==String(r.stem||"");return (show?sxmBox("Instructions",m.directions,x)+sxmBox("Shared case",m.sharedCaseText,x):"")+'<div class="sxQ"><span class="sxN">' + (idx + 1) + '.</span>' + questionFace(show?text:untangleOptions(sxTFClean(sxSimpleTFStem(printedMatchingStem(r.stem),simpleTF),!!tfl),r.choices,q.letters), x) + '</div>';})()) +
       (q.fig.length ? '<div class="sxFig">' + q.fig.map(function (f) { return img(f, 'Question figure'); }).join('') + '</div>' : '');
     if (q.open) {
@@ -4356,7 +4356,7 @@ function comparisonBoxes(parts, neutralFace) {
       '<div class="sxHead"><div class="sxHL"><div class="sxTitle" role="heading" aria-level="2">Samplex Hub · ' + esc(subjectName()) + '</div><p id="sxSub">Loading…</p><button class="sxBtn" id="sxSync" aria-live="polite">Waiting for response sync…</button>' + subjectSwitcher() + '</div><div class="sxBand">' + esc(SUBJ) + '</div></div>' +
       '<div class="sxBar"><div class="sxPill" id="sxScore">0 / 0 correct</div><div class="sxBtns">' +
       '<button class="sxBtn" id="sxRounds" title="Continue, new round, mistakes only and more">🔁 Change round</button>' +
-      '<button class="sxBtn" id="sxShuffle">🔀 Shuffle</button><button class="sxBtn" id="sxToLessons">Lessons ↓</button><button class="sxBtn" id="sxFlagsBtn" hidden>⚑ Flags</button></div></div>' +
+      '<button class="sxBtn" id="sxShuffle">🔀 Shuffle</button><button class="sxBtn" id="sxToLessons">Lessons ↓</button><button class="sxBtn" id="sxFlagsBtn" hidden>⚑ COTE</button></div></div>' +
       '<div class="sxFlagsPanel" id="sxFlagsPanel" hidden></div>' +
       '<div class="sxTabs" role="tablist"><button class="sxTab s-front" role="tab" data-tab="sbr">🧠 SBR mode</button><button class="sxTab" role="tab" data-tab="year">📅 By batch</button><button class="sxTab" role="tab" data-tab="type">🧩 By question type</button><button class="sxTab" role="tab" data-tab="exam">📝 By assessment</button><button class="sxTab" role="tab" data-tab="case">🩺 Case analysis</button><button class="sxTab" role="tab" data-tab="rep">🔁 Repeats only</button><button class="sxTab" role="tab" data-tab="trend">📈 Exam trends</button><button class="sxTab" role="tab" data-tab="stats">📊 Progress</button></div>' +
       '<div class="sxFiltBar"><button class="sxBtn sxFiltT" id="sxFiltToggle" aria-controls="sxFilters" aria-expanded="true">Filters<b id="sxFiltN"></b></button></div>' +
