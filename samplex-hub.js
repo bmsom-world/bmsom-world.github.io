@@ -1899,6 +1899,7 @@
      lands late renames the questions already on screen, instead of leaving the
      raw topics up for the whole visit. */
   function seedLessons(subj) {
+    try { seedConceptLessons(subj); } catch (e) {}
     if (lesLoaded[subj]) return Promise.resolve();
     var run = window.google && window.google.script && window.google.script.run;
     if (!run) return Promise.resolve();
@@ -1943,7 +1944,23 @@
     if (id && names[id]) return id;
     var c = [q && q.lessonLabel, q && q.topic, q && q.lectureLabel];
     for (var i = 0; i < c.length; i++) { var k = alKey(c[i]); if (k && aliases[k]) return aliases[k]; }
+    /* A question with no lesson of its own (old exams, scans) takes the
+       lesson its concept is filed under, so it shows under that lesson's
+       shifting and not the shifting of the exam it came from. */
+    var cl = (CONLES[subj] || {})[String(q && q.id || '')];
+    if (cl) { var ck = alKey(cl); if (ck && aliases[ck]) return aliases[ck]; }
     return '';
+  }
+  var CONLES = {};
+  function seedConceptLessons(subj) {
+    if (CONLES[subj]) return;
+    CONLES[subj] = {};
+    sbLoad(subj, function (data) {
+      var m = {}, L = (data && data.lessons) || {};
+      Object.keys(L).forEach(function (lesson) { (L[lesson] || []).forEach(function (c) { (c.ids || []).forEach(function (id) { if (!m[id]) m[id] = lesson; }); }); });
+      CONLES[subj] = m;
+      if (Object.keys(m).length) relabel(subj);
+    });
   }
   function lessonName(q, subj) {
     subj = subj || SUBJ;
