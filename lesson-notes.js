@@ -7,7 +7,7 @@
   'use strict';
   if (window.__bmsomLessonNotes) return;
   window.__bmsomLessonNotes = true;
-  var VER = '13';
+  var VER = '14';
   var BASE = '/lesson-notes/';
   var IDX = {}, LES = {}, SRCH = {};
   /* Katzung 16e chapters for each lesson (Drive file ids) */
@@ -438,7 +438,7 @@
         (s.b || []).map(function (b) { return blockHtml(b, s.id, ctr, s._slug ? BASE + L.subject + '/img/' + s._slug + '/' : imgBase); }).join('') + '</section>';
     });
     var meta = [L.lecturer, L.date, L.batch ? 'Batch ' + L.batch + ' trans' : ''].filter(Boolean).join(' \u00b7 ');
-    return '<div class="lnHead"><h2>' + esc(L.title) + '</h2><div class="lnMeta">' + esc(meta) + '</div></div>' +
+    return '<div class="lnHead"><h2 class="lnTitle" style="color:#111!important;-webkit-text-fill-color:#111!important;opacity:1!important;background:none!important;text-shadow:none!important">' + esc(L.title) + '</h2><div class="lnMeta">' + esc(meta) + '</div></div>' +
       '<div class="lnBar"><button type="button" class="lnBtn lnTocBtn">\u2630 Contents</button>' +
       (bookOf(L).length ? '<button type="button" class="lnBtn lnBookBtn" aria-pressed="false" title="Read the matching Katzung chapter">\ud83d\udcd5 Book</button>' : '') +
       '<button type="button" class="lnBtn lnHYBtn" aria-pressed="false" title="Show only the parts asked in 2029 or 2028 or stressed in lecture">\u2605 High yield</button>' +
@@ -677,7 +677,7 @@
     Promise.all([getIdx(subj), getMarks(subj)]).then(function (r) {
       if (!pageOpen) return;
       var host = pg.querySelector('.lnHost');
-      host.innerHTML = '<div class="lnHub"><div class="lnHead"><h2>Trans Hub</h2><div class="lnMeta">' + Object.keys(r[0].lessons || {}).length + ' lecture notes \u00b7 tap a lesson to read it, or tick two or more to read them together</div></div>' + hubBody(subj, r[0], r[1], false) + '</div>';
+      host.innerHTML = '<div class="lnHub"><div class="lnHead"><h2 style="color:#006d6d!important;-webkit-text-fill-color:#006d6d!important;opacity:1!important">Trans Hub</h2><div class="lnMeta">' + Object.keys(r[0].lessons || {}).length + ' lecture notes \u00b7 tap a lesson to read it, or tick two or more to read them together</div></div>' + hubBody(subj, r[0], r[1], false) + '</div>';
       wireHub(host, subj);
     });
   }
