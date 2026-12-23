@@ -7,7 +7,7 @@
   'use strict';
   if (window.__bmsomLessonNotes) return;
   window.__bmsomLessonNotes = true;
-  var VER = '22';
+  var VER = '23';
   var BASE = '/lesson-notes/';
   var IDX = {}, LES = {}, SRCH = {};
   /* Katzung 16e chapters for each lesson (Drive file ids) */
@@ -653,7 +653,25 @@
       var host = pg.querySelector('.lnHost');
       renderInto(host, L, pg);
       host.classList.remove('lnRoot');
-      requestAnimationFrame(function () { goUnit(pg, unit); });
+      var saved = {}; try { saved = JSON.parse(localStorage.getItem('bmsomNotesAt:' + subj + '/' + slug) || '{}'); } catch (e) {}
+      requestAnimationFrame(function () {
+        if (saved.book) { var bb = pg.querySelector('.lnBookBtn'); if (bb) { bb.click(); var tab = pg.querySelectorAll('.lnBookTab')[saved.ch || 0]; if (tab) tab.click(); } }
+        else goUnit(pg, unit || saved.sec);
+        if (!unit && saved.y && !saved.sec) pg.scrollTop = saved.y;
+      });
+      var lastSave = 0;
+      function remember() {
+        var now = Date.now(); if (now - lastSave < 400 || !pageOpen) return; lastSave = now;
+        var root = pg.querySelector('.lnHost') || pg, book = root.classList.contains('lnBookOn') || !!pg.querySelector('.lnBookOn');
+        var sec = '', secs = pg.querySelectorAll(book ? '.lnBookArt .lnSec' : '.lnBody > .lnArt .lnSec');
+        for (var i = 0; i < secs.length; i++) { if (secs[i].getBoundingClientRect().top > 150) break; sec = secs[i].getAttribute('data-sec') || secs[i].id.replace(/^s-/, ''); }
+        var tabs = [].slice.call(pg.querySelectorAll('.lnBookTab')), ch = Math.max(0, tabs.findIndex(function (t) { return t.classList.contains('on'); }));
+        var st = { sec: book ? '' : sec, book: book ? 1 : 0, ch: ch, y: pg.scrollTop };
+        try { localStorage.setItem('bmsomNotesAt:' + subj + '/' + slug, JSON.stringify(st)); localStorage.setItem('bmsomNotesLast', subj + '/' + slug); } catch (e) {}
+        if (!book && sec) { try { history.replaceState(history.state, '', '#notes/' + subj + '/' + slug + '/' + encodeURIComponent(sec)); } catch (e) {} }
+      }
+      pg.addEventListener('scroll', remember, { passive: true });
+      pg.addEventListener('click', function () { setTimeout(remember, 50); });
     }).catch(function () { pg.querySelector('.lnTT').textContent = 'These notes could not load. Check your connection and try again.'; });
   }
   /* one lesson, or several joined with + (shown one after another as one set of notes) */
