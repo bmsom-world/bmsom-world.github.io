@@ -3271,7 +3271,17 @@
     var list = (r.referenceImages || []).filter(function (im) { return im && im.fileId && !im.choiceLetter; });
     if (!list.length) return '';
     var rx = list.filter(function (im) { return String(im.imageType || '') === 'RX_ANSWER_KEY'; }).map(function (im) { return im.fileId; });
-    var t = sxRefPick(list, SX_REF_ORDER.trans), b = sxRefPick(list, SX_REF_ORDER.book);
+    /* Leave out a page that a choice's own cutout already shows: the same
+       file, or a full page of the same source page. */
+    var cutIds = Object.keys(q.cut || {}).map(function (l) { return q.cut[l]; });
+    var meta = {}; (r.referenceImages || []).forEach(function (im) { if (im && im.fileId) meta[im.fileId] = im; });
+    var cutPages = cutIds.map(function (f) { var m = meta[f]; return m ? String(m.sourceId || '') + '|' + String(m.page || '') : ''; }).filter(function (k) { return k && k.slice(-1) !== '|'; });
+    var free = list.filter(function (im) {
+      if (cutIds.indexOf(im.fileId) >= 0 || rx.indexOf(im.fileId) >= 0) return false;
+      var pg = String(im.sourceId || '') + '|' + String(im.page || '');
+      return !(/SOURCE_PAGE$/.test(String(im.imageType || '')) && cutPages.indexOf(pg) >= 0);
+    });
+    var t = sxRefPick(free, SX_REF_ORDER.trans), b = sxRefPick(free, SX_REF_ORDER.book);
     if (b === t) b = '';
     var h = '';
     if (rx.length) h += '<figure class="sxRefRx"><figcaption>Original answer key</figcaption>' + rx.slice(0, 2).map(function (f) { return img(f, 'Original prescription answer key'); }).join('') + '</figure>';
