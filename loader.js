@@ -47,10 +47,10 @@
       '<script src="/music.js" defer><\/script>' +
       '<script src="/microbiology-reviewer-link.js?v=samplex" defer><\/script>' +
       '<script src="/samplex-repeat-evidence.js?v=1" defer><\/script>' +
-      '<script src="/samplex-hub.js?v=99" defer><\/script>' +
+      '<script src="/samplex-hub.js?v=100" defer><\/script>' +
       '<script src="/year3-hub.js?v=12" defer><\/script>' +
       '<script src="/bmsom-study-tips.js?v=2" defer><\/script>' +
-      '<script src="/usmle-hub.js?v=37" defer><\/script>' +
+      '<script src="/usmle-hub.js?v=38" defer><\/script>' +
       '<script src="/practice-bank.js?v=2" defer><\/script>' +
       '<script src="/notes-reader.js?v=5" defer><\/script>' +
       '<script src="/speed.js?v=1" defer><\/script>' +
