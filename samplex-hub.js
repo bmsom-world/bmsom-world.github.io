@@ -1339,9 +1339,21 @@
     return '';
   }
   var QC_LEAD = /^\s*(?:\d{1,3}\s*[.)]\s*)?(?:quantitative\s+(?:comparisons?|relationships?|analysis)|variation\s+relationships?|relationship|qc|vr)\b\s*(?:q\s*\d+\s*[.:]?)?\s*(?:[:—–-]\s*)?/i;
+  /* Keep short subscripts when the stem is flattened to plain text: C<sub>ss</sub> → Cₛₛ */
+  var QC_SUB = { 0: '₀', 1: '₁', 2: '₂', 3: '₃', 4: '₄', 5: '₅', 6: '₆', 7: '₇', 8: '₈', 9: '₉', a: 'ₐ', e: 'ₑ', h: 'ₕ', i: 'ᵢ', j: 'ⱼ', k: 'ₖ', l: 'ₗ', m: 'ₘ', n: 'ₙ', o: 'ₒ', p: 'ₚ', r: 'ᵣ', s: 'ₛ', t: 'ₜ', u: 'ᵤ', v: 'ᵥ', x: 'ₓ', '+': '₊', '-': '₋' };
+  function qcKeepSub(stem) {
+    return String(stem == null ? '' : stem).replace(/<sub>\s*([^<]{1,6}?)\s*<\/sub>/gi, function (m, t) {
+      var o = t.toLowerCase().split('').map(function (ch) { return QC_SUB[ch]; });
+      return o.every(Boolean) ? o.join('') : '_' + t;
+    });
+  }
   function qcStem(stem, kind) {
+    stem = qcKeepSub(stem);
     var s = qcPlain(stem);
     s = s.replace(/^\s*\d{1,3}\s*(?:[-–]\s*\d{1,3})?\s*[.)]\s*/, '').replace(QC_LEAD, '').replace(QC_LEAD, '');
+    /* the stock VR question with bracketed markers: "how does an increase in (1) affect (2)?" */
+    s = s.replace(/\bhow does an? (?:increase|change|rise) in (?:item\s*)?\(\s*1\s*\) (?:affect|change|influence) (?:item\s*)?\(\s*2\s*\)\s*\??/ig, ' ')
+      .replace(/\bwhat happens to (?:item\s*)?\(\s*2\s*\) (?:when|if|as) (?:item\s*)?\(\s*1\s*\) (?:increases|rises)\s*\??/ig, ' ').replace(/\s+/g, ' ').trim();
     /* answer-key legends: "(A = 1>2, B = 2>1, C = equal)", "Shade A: 1>2, …", "WRITE A if 1>2 …" */
     s = s.replace(/\((?:[^()]*\b[a-d]\s*(?:=|:|if)\s*[^()]*){2,}\)\s*:?\s*/ig, ' ');
     s = s.replace(/^(?:shade|write|choose|mark)\b[^]*?(?:cannot be determined|1\s*=\s*2|equal|no (?:effect|relationship|change))\s*[.,;:]?\s*/i, '');
@@ -1469,6 +1481,8 @@
     if (kind && rel[q.key]) {
       var st = qcStem(r.stem, kind);
       if (st) out = { kind: kind, rel: rel, by: by, prompt: st.prompt, item1: st.item1, item2: st.item2 };
+      /* a VR item whose stem can't be split into (1) and (2) still keeps one rationale */
+      else if (kind === 'vr') q.vrLike = true;
     }
     if (QC_CACHE) QC_CACHE.set(q, out);
     return out;
@@ -4042,6 +4056,7 @@ function comparisonBoxes(parts, neutralFace) {
             rt = clean !== rt ? clean : withoutComparisonChoiceHeading(rt, l, r.choices[l], r);
           }
           var cutList = ratioPlan ? ratioPlan.cuts[l] || [] : (q.cut[l] ? [q.cut[l]] : []);
+          if (q.vrLike && plain(ratioPlan ? ratioPlan.main : mainRatio)) { rt = ''; cutList = []; }
           if (plain(rt) || cutList.length) {
             if (show) rt = RM(rt);
             why = '<div class="sxWhy rBlocks">' + (tied ? '<div class="s-h"><strong>Choices '+esc(tied.map(L).sort().join(', '))+'</strong></div>' : '') + (tf && plain(rt) ? '<div class="s-h"><strong>Additional explanation' + (simpleTF ? '' : ': ' + rich(r.choices[l])) + '</strong></div>' : '') + rationaleRich(rt || '') +
