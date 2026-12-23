@@ -7,7 +7,7 @@
   'use strict';
   if (window.__bmsomLessonNotes) return;
   window.__bmsomLessonNotes = true;
-  var VER = '10';
+  var VER = '11';
   var BASE = '/lesson-notes/';
   var IDX = {}, LES = {}, SRCH = {};
   /* Katzung 16e chapters for each lesson (Drive file ids) */
@@ -180,6 +180,7 @@
     '.lnRoot .lnArt ul{list-style:disc}.lnRoot .lnArt ul ul{list-style:circle}.lnRoot .lnArt ul ul ul{list-style:square}',
     '.lnRoot .lnArt li::marker,.lnRoot .lnArt ul ul>li::marker,.lnRoot .lnArt ul ul ul>li::marker{color:#111}',
     '#sxHub .lnRoot strong,#sxHub .lnRoot em,#lnPage .lnRoot strong,.lnRoot .lnArt strong,.lnRoot .lnArt em{color:inherit!important}',
+    '#sxHub .lnRoot .lnTbl th{background:#80c5c5!important;color:#000!important;border:1px solid #444!important}#sxHub .lnRoot .lnTbl caption.lnTCap{background:#008b8b!important;color:#fff!important}#sxHub .lnRoot .lnTbl td{background:#fff}#sxHub .lnRoot .lnTbl td.lnC0,#sxHub .lnRoot .lnTbl td[rowspan]{background:#e6f3f3}#sxHub .lnRoot .lnTbl td.lnRowH{background:#80c5c5}',
     '#sxHub .lnRoot.lnEx,#sxHub .lnRoot .lnTbl td{color:#111}#sxHub .lnRoot .lnTbl th,#sxHub .lnRoot .lnTbl td.lnC0,#sxHub .lnRoot .lnTbl td.lnRowH{color:#000!important}',
     '.lnRoot .lnArt li>strong,.lnRoot .lnArt p>strong{background:none;padding:0}',
     '.lnC-r{color:#990000}.lnC-g{color:#38761d}.lnC-t{color:#008b8b}.lnC-b{color:#1155cc}.lnC-o{color:#b45f06}.lnC-p{color:#741b47}',
