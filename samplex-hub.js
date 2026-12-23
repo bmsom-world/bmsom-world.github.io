@@ -1334,8 +1334,8 @@
     var flip = qcFlipped(q, x), it = qcItems(q, spec, x);
     var h = '<div class="sxQcHead"><span class="sxN">' + (idx + 1) + '.</span><span class="sxQcK">' + (spec.kind === 'qc' ? 'QC' : 'VR') + '</span>' +
       (spec.prompt ? '<span class="sxQcP">' + rich(spec.prompt) + '</span>' : '') + '</div>';
-    h += '<div class="sxQcBoxes"><div class="sxQcBox"><span class="sxQcN">1</span><span>' + rich(it[0]) + '</span></div>' +
-      '<div class="sxQcBox"><span class="sxQcN">2</span><span>' + rich(it[1]) + '</span></div></div>';
+    h += '<div class="sxQcBoxes"><div class="sxQcBox"><span class="sxQcN">(1)</span><span>' + rich(it[0]) + '</span></div>' +
+      '<div class="sxQcBox"><span class="sxQcN">(2)</span><span>' + rich(it[1]) + '</span></div></div>';
     h += '<p class="sxQcLeg">' + qcLegend(q, spec, x) + '</p>';
     if (flip) h += '<p class="sxNote">' + (spec.kind === 'qc' ? '(1) and (2) are swapped this round.' : 'Asked as a decrease this round.') + '</p>';
     return h;
@@ -1355,7 +1355,7 @@
       return '<button class="sxOpt sxQcL' + cl + '" data-l="' + b.letter + '"' + (x ? ' disabled' : '') + ' aria-label="' + String.fromCharCode(65 + k) + ': ' + esc(QC_SHOW[b.shown]) + '">' + String.fromCharCode(65 + k) + '</button>';
     }).join('') + '</div>';
     if (!x) return h;
-    h += '<div class="sxFb ' + (x.ok ? 's-ok' : 's-bad') + '"><div class="sxVd">' + (x.ok ? '✔ Correct' : '✘ Not quite.') + '</div><div class="sxAns">' + qcAnswerText(q, spec, x) + '</div></div>';
+    h += '<span class="sxSrOnly">' + (x.ok ? 'Correct. ' : 'Incorrect. ') + '</span><div class="sxAns">Answer: ' + qcAnswerText(q, spec, x) + '</div>';
     var why = function (l, label) {
       var t = ratioPlan ? ratioPlan.texts[l] : r.choiceRationales && r.choiceRationales[l];
       var title = ratioPlan && ratioPlan.labels[l] ? 'Shared explanation' : label;
