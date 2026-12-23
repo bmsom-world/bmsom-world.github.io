@@ -151,6 +151,10 @@
     '#sxHub .rBlocks ul,#sxHub .rBlocks ol{margin:.25em 0 .7em;padding-inline-start:1.55em}',
     '#sxHub .rBlocks li+li{margin-top:.28em}',
     '#sxHub .rBlocks .rTable{max-width:100%;overflow-x:auto;margin:.5em 0 .7em}',
+    '#sxHub .sxStemTable{max-width:100%;overflow-x:auto;margin:.5em 0 .6em;text-align:start}',
+    '#sxHub .sxStemTable table{border-collapse:collapse;width:max-content;min-width:60%}',
+    '#sxHub .sxStemTable th,#sxHub .sxStemTable td{padding:.35em .6em;border:1px solid var(--line);text-align:start;vertical-align:top}',
+    '#sxHub .sxStemTable th{font-weight:700;background:var(--p2);color:var(--ink)}',
     '#sxHub .rBlocks table{border-collapse:collapse;width:max-content;min-width:100%;max-width:none}',
     '#sxHub .rBlocks th,#sxHub .rBlocks td{padding:.35em .6em;border:1px solid var(--line);text-align:start;vertical-align:top;white-space:normal;max-width:18rem}',
     '#sxHub .rBlocks th{font-weight:700;background:var(--p2);color:var(--ink)}',
@@ -413,7 +417,34 @@
   }
   // Keep question wording and semantic typography; omit authored answer cues.
   // Unknown/attributed HTML remains escaped just like the feedback renderer.
+  /* A markdown table inside a stem ("| Drug | ED50 | TD50 |" over "| --- |")
+     shows as a real table; the words around it keep the usual stem face. */
   function questionFace(value, answered) {
+    var src = String(value == null ? '' : value).replace(/\r\n?/g, '\n').replace(/<br\s*\/?>/gi, '\n');
+    if (src.indexOf('|') < 0 || !/\n\s*\|?\s*:?-{3,}/.test(src)) return questionFaceText(value, answered);
+    var lines = src.split('\n'), out = [], buf = [], i = 0;
+    function cells(line) { var t = line.trim(); return t.indexOf('|') < 0 ? [] : t.replace(/^\|/, '').replace(/\|$/, '').split('|').map(function (c) { return c.trim(); }); }
+    function cols(at) {
+      if (at + 1 >= lines.length) return 0;
+      var h = cells(lines[at]), r = cells(lines[at + 1]);
+      return h.length > 1 && r.length === h.length && r.every(function (c) { return /^:?-{3,}:?$/.test(c); }) ? h.length : 0;
+    }
+    function flush() { var t = buf.join('\n').replace(/^\n+|\n+$/g, ''); if (t.trim()) out.push(questionFaceText(t, answered)); buf = []; }
+    function cell(c) { return questionFaceText(c, answered); }
+    while (i < lines.length) {
+      var w = cols(i);
+      if (!w) { buf.push(lines[i++]); continue; }
+      flush();
+      var head = cells(lines[i]), rows = [];
+      i += 2;
+      while (i < lines.length && cells(lines[i]).length === w && !cols(i)) { rows.push('<tr>' + cells(lines[i]).map(function (c) { return '<td>' + cell(c) + '</td>'; }).join('') + '</tr>'); i++; }
+      out.push('<div class="rTable sxStemTable" tabindex="0" role="region" aria-label="Question table"><table><thead><tr>' +
+        head.map(function (c) { return '<th scope="col">' + cell(c) + '</th>'; }).join('') + '</tr></thead><tbody>' + rows.join('') + '</tbody></table></div>');
+    }
+    flush();
+    return out.join('');
+  }
+  function questionFaceText(value, answered) {
     value = reflow(value);
     if (answered) return rich(value);
     return esc(value)
@@ -3267,7 +3298,7 @@
   }
   function sxmBox(label,value,answered) {
     if(!value)return '';
-    return '<section class="sxXp rBlocks" aria-label="'+esc(label)+'"><strong>'+esc(label)+'</strong><p style="white-space:pre-wrap">'+(answered?esc(reflow(value)):questionFace(value,false))+'</p></section>';
+    return '<section class="sxXp rBlocks" aria-label="'+esc(label)+'"><strong>'+esc(label)+'</strong><div style="white-space:pre-wrap;margin:0 0 .65em">'+(answered?esc(reflow(value)):questionFace(value,false))+'</div></section>';
   }
   function sxmActive() {
     var q = view[idx], id = q && q.id;
