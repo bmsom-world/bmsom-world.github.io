@@ -9012,6 +9012,35 @@
 "bookTitle": "Katzung's Basic & Clinical Pharmacology",
 "bookEdition": "16e",
 "bookChapter": "Ch. 36 Nonsteroidal Anti-Inflammatory Drugs, Disease-Modifying Antirheumatic Drugs, Nonopioid Analgesics, & Drugs Used in Gout"
+},
+{
+"id": "GEN-PHARMA-NSA-D001",
+"subject": "PHARMA",
+"topic": "NSAIDs, Analgesia and Anesthesia",
+"lectureLabel": "NSAIDs, Analgesia and Anesthesia",
+"questionType": "MCQ",
+"stem": "Why does low-dose aspirin spare vascular prostacyclin more than platelet thromboxane?",
+"choices": {
+"A": "Platelets lack COX-1",
+"B": "Endothelium can make new COX",
+"C": "Aspirin blocks only COX-2",
+"D": "Prostacyclin needs no COX"
+},
+"correctAnswer": "B",
+"correctAnswerText": "Endothelium can make new COX",
+"rationale": "Aspirin irreversibly acetylates COX in both, but nucleated endothelial cells resynthesize COX within hours while anucleate platelets cannot, so thromboxane stays suppressed.",
+"choiceRationales": {
+"A": "Platelets use COX-1 to make thromboxane A2.",
+"B": "Correct. **<u>Endothelial cells resynthesize COX</u>**; platelets cannot.",
+"C": "Aspirin mainly blocks COX-1.",
+"D": "Prostacyclin synthesis needs COX."
+},
+"questionBankCategory": "GENERATED",
+"origin": "GENERATED",
+"generationSource": "Written by Claude, patterned on this concept's samplex questions",
+"bookTitle": "Katzung's Basic & Clinical Pharmacology",
+"bookEdition": "16e",
+"bookChapter": "Ch. 36 Nonsteroidal Anti-Inflammatory Drugs, DMARDs, Nonopioid Analgesics, & Drugs Used in Gout"
 }
 ],
 "Reye syndrome and aspirin in children": [
@@ -9072,6 +9101,35 @@
 "bookTitle": "Katzung's Basic & Clinical Pharmacology",
 "bookEdition": "16e",
 "bookChapter": "Ch. 36 Nonsteroidal Anti-Inflammatory Drugs, Disease-Modifying Antirheumatic Drugs, Nonopioid Analgesics, & Drugs Used in Gout"
+},
+{
+"id": "GEN-PHARMA-NSA-D002",
+"subject": "PHARMA",
+"topic": "NSAIDs, Analgesia and Anesthesia",
+"lectureLabel": "NSAIDs, Analgesia and Anesthesia",
+"questionType": "MCQ",
+"stem": "In which child is aspirin still indicated despite the Reye syndrome risk?",
+"choices": {
+"A": "Kawasaki disease",
+"B": "Varicella fever",
+"C": "Teething pain",
+"D": "Influenza fever"
+},
+"correctAnswer": "A",
+"correctAnswerText": "Kawasaki disease",
+"rationale": "Aspirin is avoided in children with viral illness because of Reye syndrome, but it is used in Kawasaki disease with IV immunoglobulin to reduce coronary complications.",
+"choiceRationales": {
+"A": "Correct. **<u>Kawasaki disease</u>** is an accepted pediatric indication.",
+"B": "Varicella raises the Reye syndrome risk.",
+"C": "Paracetamol or ibuprofen are used instead.",
+"D": "Influenza raises the Reye syndrome risk."
+},
+"questionBankCategory": "GENERATED",
+"origin": "GENERATED",
+"generationSource": "Written by Claude, patterned on this concept's samplex questions",
+"bookTitle": "Katzung's Basic & Clinical Pharmacology",
+"bookEdition": "16e",
+"bookChapter": "Ch. 36 Nonsteroidal Anti-Inflammatory Drugs, DMARDs, Nonopioid Analgesics, & Drugs Used in Gout"
 }
 ],
 "Salicylate toxicity and its treatment": [
@@ -9132,6 +9190,64 @@
 "bookTitle": "Katzung's Basic & Clinical Pharmacology",
 "bookEdition": "16e",
 "bookChapter": "Ch. 36 Nonsteroidal Anti-Inflammatory Drugs, Disease-Modifying Antirheumatic Drugs, Nonopioid Analgesics, & Drugs Used in Gout"
+},
+{
+"id": "GEN-PHARMA-NSA-D003",
+"subject": "PHARMA",
+"topic": "NSAIDs, Analgesia and Anesthesia",
+"lectureLabel": "NSAIDs, Analgesia and Anesthesia",
+"questionType": "MCQ",
+"stem": "Severe salicylate poisoning is managed by:",
+"choices": {
+"A": "Urine alkalinization with bicarbonate",
+"B": "Urine acidification with ammonium",
+"C": "Flumazenil",
+"D": "N-acetylcysteine"
+},
+"correctAnswer": "A",
+"correctAnswerText": "Urine alkalinization with bicarbonate",
+"rationale": "Salicylic acid is a weak acid; alkaline urine traps the ionized form and speeds renal excretion. Hemodialysis is used for severe cases.",
+"choiceRationales": {
+"A": "Correct. **<u>Alkaline diuresis</u>** traps ionized salicylate.",
+"B": "Acidification would increase reabsorption.",
+"C": "Flumazenil reverses benzodiazepines.",
+"D": "NAC treats paracetamol poisoning."
+},
+"questionBankCategory": "GENERATED",
+"origin": "GENERATED",
+"generationSource": "Written by Claude, patterned on this concept's samplex questions",
+"bookTitle": "Katzung's Basic & Clinical Pharmacology",
+"bookEdition": "16e",
+"bookChapter": "Ch. 36 Nonsteroidal Anti-Inflammatory Drugs, DMARDs, Nonopioid Analgesics, & Drugs Used in Gout"
+},
+{
+"id": "GEN-PHARMA-NSA-D004",
+"subject": "PHARMA",
+"topic": "NSAIDs, Analgesia and Anesthesia",
+"lectureLabel": "NSAIDs, Analgesia and Anesthesia",
+"questionType": "MCQ",
+"stem": "The early acid-base disorder in adult salicylate poisoning is:",
+"choices": {
+"A": "No acid-base change",
+"B": "Metabolic alkalosis",
+"C": "Respiratory acidosis",
+"D": "Respiratory alkalosis"
+},
+"correctAnswer": "D",
+"correctAnswerText": "Respiratory alkalosis",
+"rationale": "Salicylates directly stimulate the respiratory center, causing early respiratory alkalosis; this is followed by an anion gap metabolic acidosis.",
+"choiceRationales": {
+"A": "Acid-base changes are typical.",
+"B": "Metabolic acidosis, not alkalosis, follows.",
+"C": "Respiratory acidosis is a late, preterminal finding.",
+"D": "Correct. Early **<u>respiratory alkalosis</u>** comes from respiratory center stimulation."
+},
+"questionBankCategory": "GENERATED",
+"origin": "GENERATED",
+"generationSource": "Written by Claude, patterned on this concept's samplex questions",
+"bookTitle": "Katzung's Basic & Clinical Pharmacology",
+"bookEdition": "16e",
+"bookChapter": "Ch. 36 Nonsteroidal Anti-Inflammatory Drugs, DMARDs, Nonopioid Analgesics, & Drugs Used in Gout"
 }
 ],
 "Paracetamol: no anti-inflammatory effect and overdose (NAPQI, NAC)": [
@@ -9192,6 +9308,64 @@
 "bookTitle": "Katzung's Basic & Clinical Pharmacology",
 "bookEdition": "16e",
 "bookChapter": "Ch. 36 Nonsteroidal Anti-Inflammatory Drugs, Disease-Modifying Antirheumatic Drugs, Nonopioid Analgesics, & Drugs Used in Gout"
+},
+{
+"id": "GEN-PHARMA-NSA-D005",
+"subject": "PHARMA",
+"topic": "NSAIDs, Analgesia and Anesthesia",
+"lectureLabel": "NSAIDs, Analgesia and Anesthesia",
+"questionType": "MCQ",
+"stem": "Paracetamol differs from NSAIDs because it:",
+"choices": {
+"A": "Causes Reye syndrome",
+"B": "Inhibits platelets",
+"C": "Causes gastric ulcers",
+"D": "Has weak anti-inflammatory action"
+},
+"correctAnswer": "D",
+"correctAnswerText": "Has weak anti-inflammatory action",
+"rationale": "Paracetamol is analgesic and antipyretic but weakly anti-inflammatory, probably because peroxides at inflamed sites block its COX action. It spares the stomach and platelets.",
+"choiceRationales": {
+"A": "Reye syndrome is linked to aspirin.",
+"B": "It does not inhibit platelets.",
+"C": "It does not cause gastric ulcers at usual doses.",
+"D": "Correct. It has **<u>weak anti-inflammatory</u>** action."
+},
+"questionBankCategory": "GENERATED",
+"origin": "GENERATED",
+"generationSource": "Written by Claude, patterned on this concept's samplex questions",
+"bookTitle": "Katzung's Basic & Clinical Pharmacology",
+"bookEdition": "16e",
+"bookChapter": "Ch. 36 Nonsteroidal Anti-Inflammatory Drugs, DMARDs, Nonopioid Analgesics, & Drugs Used in Gout"
+},
+{
+"id": "GEN-PHARMA-NSA-D006",
+"subject": "PHARMA",
+"topic": "NSAIDs, Analgesia and Anesthesia",
+"lectureLabel": "NSAIDs, Analgesia and Anesthesia",
+"questionType": "MCQ",
+"stem": "N-acetylcysteine protects the liver in paracetamol overdose by:",
+"choices": {
+"A": "Binding paracetamol in the gut",
+"B": "Raising urine pH",
+"C": "Replenishing glutathione",
+"D": "Inducing CYP2E1"
+},
+"correctAnswer": "C",
+"correctAnswerText": "Replenishing glutathione",
+"rationale": "NAC supplies cysteine for glutathione, which conjugates the toxic metabolite NAPQI. It works best within 8–10 hours of ingestion.",
+"choiceRationales": {
+"A": "Activated charcoal binds drug in the gut.",
+"B": "Urine pH does not affect paracetamol toxicity.",
+"C": "Correct. NAC **<u>replenishes glutathione</u>** to detoxify NAPQI.",
+"D": "Inducing CYP2E1 would increase NAPQI."
+},
+"questionBankCategory": "GENERATED",
+"origin": "GENERATED",
+"generationSource": "Written by Claude, patterned on this concept's samplex questions",
+"bookTitle": "Katzung's Basic & Clinical Pharmacology",
+"bookEdition": "16e",
+"bookChapter": "Ch. 36 Nonsteroidal Anti-Inflammatory Drugs, DMARDs, Nonopioid Analgesics, & Drugs Used in Gout"
 }
 ],
 "COX-2 selective inhibitors: GI sparing, CV risk, no platelet effect": [
@@ -9252,6 +9426,35 @@
 "bookTitle": "Katzung's Basic & Clinical Pharmacology",
 "bookEdition": "16e",
 "bookChapter": "Ch. 36 Nonsteroidal Anti-Inflammatory Drugs, Disease-Modifying Antirheumatic Drugs, Nonopioid Analgesics, & Drugs Used in Gout"
+},
+{
+"id": "GEN-PHARMA-NSA-D007",
+"subject": "PHARMA",
+"topic": "NSAIDs, Analgesia and Anesthesia",
+"lectureLabel": "NSAIDs, Analgesia and Anesthesia",
+"questionType": "MCQ",
+"stem": "A patient with peptic ulcer disease needs an NSAID for arthritis. The best choice is:",
+"choices": {
+"A": "Ketorolac",
+"B": "Piroxicam",
+"C": "Indomethacin",
+"D": "Celecoxib"
+},
+"correctAnswer": "D",
+"correctAnswerText": "Celecoxib",
+"rationale": "COX-2 selective inhibitors cause fewer gastric ulcers because they spare COX-1-made protective prostaglandins, though cardiovascular risk must be weighed.",
+"choiceRationales": {
+"A": "Ketorolac has a high GI bleeding risk.",
+"B": "Piroxicam has a high GI bleeding risk.",
+"C": "Indomethacin is a potent nonselective NSAID.",
+"D": "Correct. **<u>Celecoxib</u>** spares gastric COX-1."
+},
+"questionBankCategory": "GENERATED",
+"origin": "GENERATED",
+"generationSource": "Written by Claude, patterned on this concept's samplex questions",
+"bookTitle": "Katzung's Basic & Clinical Pharmacology",
+"bookEdition": "16e",
+"bookChapter": "Ch. 36 Nonsteroidal Anti-Inflammatory Drugs, DMARDs, Nonopioid Analgesics, & Drugs Used in Gout"
 }
 ],
 "NSAID adverse effects: GI bleeding and kidney injury": [
@@ -9312,6 +9515,35 @@
 "bookTitle": "Katzung's Basic & Clinical Pharmacology",
 "bookEdition": "16e",
 "bookChapter": "Ch. 36 Nonsteroidal Anti-Inflammatory Drugs, Disease-Modifying Antirheumatic Drugs, Nonopioid Analgesics, & Drugs Used in Gout"
+},
+{
+"id": "GEN-PHARMA-NSA-D008",
+"subject": "PHARMA",
+"topic": "NSAIDs, Analgesia and Anesthesia",
+"lectureLabel": "NSAIDs, Analgesia and Anesthesia",
+"questionType": "MCQ",
+"stem": "NSAIDs can precipitate acute kidney injury mainly by:",
+"choices": {
+"A": "Increasing renin release",
+"B": "Direct tubular necrosis",
+"C": "Blocking renal vasodilator prostaglandins",
+"D": "Blocking ADH"
+},
+"correctAnswer": "C",
+"correctAnswerText": "Blocking renal vasodilator prostaglandins",
+"rationale": "In volume depletion, heart failure or cirrhosis, renal blood flow depends on vasodilator prostaglandins. NSAIDs remove them, constricting the afferent arteriole.",
+"choiceRationales": {
+"A": "NSAIDs tend to reduce renin.",
+"B": "Prerenal ischemia, not direct necrosis, is the main mechanism.",
+"C": "Correct. They remove **<u>vasodilator prostaglandins</u>**.",
+"D": "They do not block ADH."
+},
+"questionBankCategory": "GENERATED",
+"origin": "GENERATED",
+"generationSource": "Written by Claude, patterned on this concept's samplex questions",
+"bookTitle": "Katzung's Basic & Clinical Pharmacology",
+"bookEdition": "16e",
+"bookChapter": "Ch. 36 Nonsteroidal Anti-Inflammatory Drugs, DMARDs, Nonopioid Analgesics, & Drugs Used in Gout"
 }
 ],
 "Specific NSAIDs: ketorolac, piroxicam, nabumetone, mefenamic acid, sulindac": [
@@ -9372,6 +9604,64 @@
 "bookTitle": "Katzung's Basic & Clinical Pharmacology",
 "bookEdition": "16e",
 "bookChapter": "Ch. 36 Nonsteroidal Anti-Inflammatory Drugs, Disease-Modifying Antirheumatic Drugs, Nonopioid Analgesics, & Drugs Used in Gout"
+},
+{
+"id": "GEN-PHARMA-NSA-D009",
+"subject": "PHARMA",
+"topic": "NSAIDs, Analgesia and Anesthesia",
+"lectureLabel": "NSAIDs, Analgesia and Anesthesia",
+"questionType": "MCQ",
+"stem": "Which NSAID is a prodrug that is relatively kidney-sparing?",
+"choices": {
+"A": "Ketorolac",
+"B": "Indomethacin",
+"C": "Mefenamic acid",
+"D": "Sulindac"
+},
+"correctAnswer": "D",
+"correctAnswerText": "Sulindac",
+"rationale": "Sulindac is converted to an active sulfide in the liver and is reconverted to the inactive form in the kidney, so it may affect renal prostaglandins less.",
+"choiceRationales": {
+"A": "Ketorolac is active as given and can harm the kidney.",
+"B": "Indomethacin strongly reduces renal blood flow.",
+"C": "Mefenamic acid is not a renal-sparing prodrug.",
+"D": "Correct. **<u>Sulindac</u>** is a relatively kidney-sparing prodrug."
+},
+"questionBankCategory": "GENERATED",
+"origin": "GENERATED",
+"generationSource": "Written by Claude, patterned on this concept's samplex questions",
+"bookTitle": "Katzung's Basic & Clinical Pharmacology",
+"bookEdition": "16e",
+"bookChapter": "Ch. 36 Nonsteroidal Anti-Inflammatory Drugs, DMARDs, Nonopioid Analgesics, & Drugs Used in Gout"
+},
+{
+"id": "GEN-PHARMA-NSA-D010",
+"subject": "PHARMA",
+"topic": "NSAIDs, Analgesia and Anesthesia",
+"lectureLabel": "NSAIDs, Analgesia and Anesthesia",
+"questionType": "MCQ",
+"stem": "Ketorolac use is limited to 5 days because of:",
+"choices": {
+"A": "Respiratory depression",
+"B": "GI bleeding and kidney injury",
+"C": "Hepatic necrosis",
+"D": "Opioid dependence"
+},
+"correctAnswer": "B",
+"correctAnswerText": "GI bleeding and kidney injury",
+"rationale": "Ketorolac is a potent parenteral NSAID analgesic, but longer use sharply raises the risk of GI bleeding and renal failure.",
+"choiceRationales": {
+"A": "It does not depress breathing.",
+"B": "Correct. **<u>GI bleeding and renal injury</u>** limit its duration.",
+"C": "Hepatic necrosis is not the limiting toxicity.",
+"D": "Ketorolac is not an opioid."
+},
+"questionBankCategory": "GENERATED",
+"origin": "GENERATED",
+"generationSource": "Written by Claude, patterned on this concept's samplex questions",
+"bookTitle": "Katzung's Basic & Clinical Pharmacology",
+"bookEdition": "16e",
+"bookChapter": "Ch. 36 Nonsteroidal Anti-Inflammatory Drugs, DMARDs, Nonopioid Analgesics, & Drugs Used in Gout"
 }
 ],
 "Ibuprofen–aspirin interaction": [
@@ -9492,6 +9782,35 @@
 "bookTitle": "Katzung's Basic & Clinical Pharmacology",
 "bookEdition": "16e",
 "bookChapter": "Ch. 36 Nonsteroidal Anti-Inflammatory Drugs, Disease-Modifying Antirheumatic Drugs, Nonopioid Analgesics, & Drugs Used in Gout"
+},
+{
+"id": "GEN-PHARMA-NSA-D011",
+"subject": "PHARMA",
+"topic": "NSAIDs, Analgesia and Anesthesia",
+"lectureLabel": "NSAIDs, Analgesia and Anesthesia",
+"questionType": "MCQ",
+"stem": "Indomethacin closes a patent ductus arteriosus by:",
+"choices": {
+"A": "Blocking beta receptors",
+"B": "Increasing nitric oxide",
+"C": "Increasing prostaglandin E1",
+"D": "Reducing prostaglandin E2"
+},
+"correctAnswer": "D",
+"correctAnswerText": "Reducing prostaglandin E2",
+"rationale": "The ductus is kept open by PGE2 and PGI2. COX inhibition with indomethacin or ibuprofen lowers these, allowing closure in preterm infants.",
+"choiceRationales": {
+"A": "Beta blockade does not close the ductus.",
+"B": "Nitric oxide would relax the ductus.",
+"C": "PGE1 keeps the ductus open.",
+"D": "Correct. Lower **<u>PGE2</u>** lets the ductus close."
+},
+"questionBankCategory": "GENERATED",
+"origin": "GENERATED",
+"generationSource": "Written by Claude, patterned on this concept's samplex questions",
+"bookTitle": "Katzung's Basic & Clinical Pharmacology",
+"bookEdition": "16e",
+"bookChapter": "Ch. 36 Nonsteroidal Anti-Inflammatory Drugs, DMARDs, Nonopioid Analgesics, & Drugs Used in Gout"
 }
 ],
 "Opioid receptors and mechanisms": [
@@ -9670,6 +9989,35 @@
 "bookTitle": "Katzung's Basic & Clinical Pharmacology",
 "bookEdition": "16e",
 "bookChapter": "Ch. 31 Opioid Agonists & Antagonists"
+},
+{
+"id": "GEN-PHARMA-NSA-D012",
+"subject": "PHARMA",
+"topic": "NSAIDs, Analgesia and Anesthesia",
+"lectureLabel": "NSAIDs, Analgesia and Anesthesia",
+"questionType": "MCQ",
+"stem": "Tramadol can cause seizures and serotonin syndrome because it:",
+"choices": {
+"A": "Is a kappa antagonist",
+"B": "Is a full mu agonist",
+"C": "Blocks GABA receptors",
+"D": "Also inhibits serotonin and NE reuptake"
+},
+"correctAnswer": "D",
+"correctAnswerText": "Also inhibits serotonin and NE reuptake",
+"rationale": "Tramadol is a weak mu agonist that also blocks serotonin and norepinephrine reuptake, lowering the seizure threshold and causing serotonin syndrome with SSRIs or MAOIs.",
+"choiceRationales": {
+"A": "It is not a kappa antagonist.",
+"B": "It is a weak mu agonist.",
+"C": "It does not block GABA receptors.",
+"D": "Correct. Its **<u>reuptake inhibition</u>** adds serotonergic risk."
+},
+"questionBankCategory": "GENERATED",
+"origin": "GENERATED",
+"generationSource": "Written by Claude, patterned on this concept's samplex questions",
+"bookTitle": "Katzung's Basic & Clinical Pharmacology",
+"bookEdition": "16e",
+"bookChapter": "Ch. 31 Opioid Agonists & Antagonists"
 }
 ],
 "Naloxone and opioid antagonism": [
@@ -9723,6 +10071,35 @@
 "B": "It has a strong effect in dependence.",
 "C": "It has no euphoric effect.",
 "D": "It reverses sedation."
+},
+"questionBankCategory": "GENERATED",
+"origin": "GENERATED",
+"generationSource": "Written by Claude, patterned on this concept's samplex questions",
+"bookTitle": "Katzung's Basic & Clinical Pharmacology",
+"bookEdition": "16e",
+"bookChapter": "Ch. 31 Opioid Agonists & Antagonists"
+},
+{
+"id": "GEN-PHARMA-NSA-D013",
+"subject": "PHARMA",
+"topic": "NSAIDs, Analgesia and Anesthesia",
+"lectureLabel": "NSAIDs, Analgesia and Anesthesia",
+"questionType": "MCQ",
+"stem": "After naloxone reverses a heroin overdose, the patient must be observed because:",
+"choices": {
+"A": "Naloxone's action is shorter",
+"B": "Naloxone causes seizures",
+"C": "Naloxone is a partial agonist",
+"D": "Naloxone causes hypotension"
+},
+"correctAnswer": "A",
+"correctAnswerText": "Naloxone's action is shorter",
+"rationale": "Naloxone acts for 1–2 hours, often less than the opioid taken, so respiratory depression can return and repeat doses or an infusion may be needed.",
+"choiceRationales": {
+"A": "Correct. Naloxone's **<u>short duration</u>** can let depression return.",
+"B": "Seizures are not typical of naloxone.",
+"C": "Naloxone is a pure antagonist.",
+"D": "Hypotension is not the main concern."
 },
 "questionBankCategory": "GENERATED",
 "origin": "GENERATED",
@@ -9879,6 +10256,64 @@
 "bookTitle": "Katzung's Basic & Clinical Pharmacology",
 "bookEdition": "16e",
 "bookChapter": "Ch. 26 Local Anesthetics"
+},
+{
+"id": "GEN-PHARMA-NSA-D014",
+"subject": "PHARMA",
+"topic": "NSAIDs, Analgesia and Anesthesia",
+"lectureLabel": "NSAIDs, Analgesia and Anesthesia",
+"questionType": "MCQ",
+"stem": "Which local anesthetic is most cardiotoxic if injected IV by mistake?",
+"choices": {
+"A": "Procaine",
+"B": "Lidocaine",
+"C": "Chloroprocaine",
+"D": "Bupivacaine"
+},
+"correctAnswer": "D",
+"correctAnswerText": "Bupivacaine",
+"rationale": "Bupivacaine binds cardiac sodium channels tightly and dissociates slowly, causing hard-to-treat arrhythmias and arrest. Lipid emulsion is used for rescue.",
+"choiceRationales": {
+"A": "Procaine is a short-acting ester with low cardiotoxicity.",
+"B": "Lidocaine is less cardiotoxic and is even an antiarrhythmic.",
+"C": "Chloroprocaine is very short-acting.",
+"D": "Correct. **<u>Bupivacaine</u>** is the most cardiotoxic."
+},
+"questionBankCategory": "GENERATED",
+"origin": "GENERATED",
+"generationSource": "Written by Claude, patterned on this concept's samplex questions",
+"bookTitle": "Katzung's Basic & Clinical Pharmacology",
+"bookEdition": "16e",
+"bookChapter": "Ch. 26 Local Anesthetics"
+},
+{
+"id": "GEN-PHARMA-NSA-D015",
+"subject": "PHARMA",
+"topic": "NSAIDs, Analgesia and Anesthesia",
+"lectureLabel": "NSAIDs, Analgesia and Anesthesia",
+"questionType": "MCQ",
+"stem": "Epinephrine is added to lidocaine to:",
+"choices": {
+"A": "Prevent allergic reactions",
+"B": "Increase systemic absorption",
+"C": "Prolong the block and reduce toxicity",
+"D": "Speed the onset of block"
+},
+"correctAnswer": "C",
+"correctAnswerText": "Prolong the block and reduce toxicity",
+"rationale": "Epinephrine constricts local vessels, slowing absorption, so the anesthetic stays at the nerve longer and peak blood levels fall. It is avoided in end-arterial areas such as digits.",
+"choiceRationales": {
+"A": "It does not prevent allergy.",
+"B": "It reduces systemic absorption.",
+"C": "Correct. Vasoconstriction **<u>prolongs the block</u>** and lowers toxicity.",
+"D": "Onset depends mainly on pKa."
+},
+"questionBankCategory": "GENERATED",
+"origin": "GENERATED",
+"generationSource": "Written by Claude, patterned on this concept's samplex questions",
+"bookTitle": "Katzung's Basic & Clinical Pharmacology",
+"bookEdition": "16e",
+"bookChapter": "Ch. 26 Local Anesthetics"
 }
 ],
 "Inhaled anesthetics: MAC and speed of induction": [
@@ -9930,6 +10365,64 @@
 "A": "Correct. The lower MAC is more potent.",
 "B": "A MAC over 100% is very weak.",
 "C": "Their potencies differ greatly."
+},
+"questionBankCategory": "GENERATED",
+"origin": "GENERATED",
+"generationSource": "Written by Claude, patterned on this concept's samplex questions",
+"bookTitle": "Katzung's Basic & Clinical Pharmacology",
+"bookEdition": "16e",
+"bookChapter": "Ch. 25 General Anesthetics"
+},
+{
+"id": "GEN-PHARMA-NSA-D016",
+"subject": "PHARMA",
+"topic": "NSAIDs, Analgesia and Anesthesia",
+"lectureLabel": "NSAIDs, Analgesia and Anesthesia",
+"questionType": "MCQ",
+"stem": "An inhaled anesthetic with LOW blood solubility will have:",
+"choices": {
+"A": "Slower induction",
+"B": "More hepatotoxicity",
+"C": "Faster induction and recovery",
+"D": "Higher potency"
+},
+"correctAnswer": "C",
+"correctAnswerText": "Faster induction and recovery",
+"rationale": "Low blood:gas partition coefficient (desflurane, nitrous oxide, sevoflurane) means alveolar and brain levels rise quickly, so induction and recovery are fast. Potency relates to lipid solubility and MAC.",
+"choiceRationales": {
+"A": "High blood solubility slows induction.",
+"B": "Hepatotoxicity is linked to halothane metabolism.",
+"C": "Correct. Low **<u>blood solubility</u>** gives fast induction and recovery.",
+"D": "Potency depends on lipid solubility (MAC)."
+},
+"questionBankCategory": "GENERATED",
+"origin": "GENERATED",
+"generationSource": "Written by Claude, patterned on this concept's samplex questions",
+"bookTitle": "Katzung's Basic & Clinical Pharmacology",
+"bookEdition": "16e",
+"bookChapter": "Ch. 25 General Anesthetics"
+},
+{
+"id": "GEN-PHARMA-NSA-D017",
+"subject": "PHARMA",
+"topic": "NSAIDs, Analgesia and Anesthesia",
+"lectureLabel": "NSAIDs, Analgesia and Anesthesia",
+"questionType": "MCQ",
+"stem": "A LOWER minimum alveolar concentration (MAC) means the anesthetic is:",
+"choices": {
+"A": "More potent",
+"B": "Faster in onset",
+"C": "Less potent",
+"D": "Less lipid-soluble"
+},
+"correctAnswer": "A",
+"correctAnswerText": "More potent",
+"rationale": "MAC is the alveolar concentration that prevents movement to incision in 50% of patients; the lower the MAC, the more potent the drug.",
+"choiceRationales": {
+"A": "Correct. A lower **<u>MAC</u>** means greater potency.",
+"B": "Onset depends on blood solubility.",
+"C": "Less potent drugs have a higher MAC.",
+"D": "Lower MAC goes with higher lipid solubility."
 },
 "questionBankCategory": "GENERATED",
 "origin": "GENERATED",
@@ -9990,6 +10483,64 @@
 "B": "Ketamine has emergence reactions.",
 "C": "Correct. Propofol gives rapid recovery.",
 "D": "Diazepam has a long half-life."
+},
+"questionBankCategory": "GENERATED",
+"origin": "GENERATED",
+"generationSource": "Written by Claude, patterned on this concept's samplex questions",
+"bookTitle": "Katzung's Basic & Clinical Pharmacology",
+"bookEdition": "16e",
+"bookChapter": "Ch. 25 General Anesthetics"
+},
+{
+"id": "GEN-PHARMA-NSA-D018",
+"subject": "PHARMA",
+"topic": "NSAIDs, Analgesia and Anesthesia",
+"lectureLabel": "NSAIDs, Analgesia and Anesthesia",
+"questionType": "MCQ",
+"stem": "Ketamine is useful for induction in a hypotensive trauma patient because it:",
+"choices": {
+"A": "Strongly depresses breathing",
+"B": "Relaxes airway reflexes fully",
+"C": "Stimulates sympathetic outflow",
+"D": "Lowers heart rate"
+},
+"correctAnswer": "C",
+"correctAnswerText": "Stimulates sympathetic outflow",
+"rationale": "Ketamine, an NMDA antagonist, raises heart rate and blood pressure through sympathetic stimulation and preserves breathing, though it can cause emergence hallucinations.",
+"choiceRationales": {
+"A": "It preserves breathing better than most agents.",
+"B": "Airway reflexes are relatively preserved.",
+"C": "Correct. Ketamine **<u>stimulates the sympathetic system</u>**.",
+"D": "It raises heart rate."
+},
+"questionBankCategory": "GENERATED",
+"origin": "GENERATED",
+"generationSource": "Written by Claude, patterned on this concept's samplex questions",
+"bookTitle": "Katzung's Basic & Clinical Pharmacology",
+"bookEdition": "16e",
+"bookChapter": "Ch. 25 General Anesthetics"
+},
+{
+"id": "GEN-PHARMA-NSA-D019",
+"subject": "PHARMA",
+"topic": "NSAIDs, Analgesia and Anesthesia",
+"lectureLabel": "NSAIDs, Analgesia and Anesthesia",
+"questionType": "MCQ",
+"stem": "Propofol is popular for day surgery because of:",
+"choices": {
+"A": "Rapid, clear-headed recovery",
+"B": "Long duration",
+"C": "Strong analgesia",
+"D": "Raised blood pressure"
+},
+"correctAnswer": "A",
+"correctAnswerText": "Rapid, clear-headed recovery",
+"rationale": "Propofol acts at GABA-A receptors, has rapid redistribution and clearance, and patients wake quickly with little nausea. It has no analgesic action and lowers blood pressure.",
+"choiceRationales": {
+"A": "Correct. Propofol gives a **<u>rapid, clear-headed recovery</u>**.",
+"B": "It is short-acting.",
+"C": "Propofol has no analgesic action.",
+"D": "It lowers blood pressure."
 },
 "questionBankCategory": "GENERATED",
 "origin": "GENERATED",
@@ -10115,6 +10666,64 @@
 "bookTitle": "Katzung's Basic & Clinical Pharmacology",
 "bookEdition": "16e",
 "bookChapter": "Ch. 27 Skeletal Muscle Relaxants"
+},
+{
+"id": "GEN-PHARMA-NSA-D020",
+"subject": "PHARMA",
+"topic": "NSAIDs, Analgesia and Anesthesia",
+"lectureLabel": "NSAIDs, Analgesia and Anesthesia",
+"questionType": "MCQ",
+"stem": "Malignant hyperthermia is treated with:",
+"choices": {
+"A": "Neostigmine",
+"B": "Baclofen",
+"C": "Succinylcholine",
+"D": "Dantrolene"
+},
+"correctAnswer": "D",
+"correctAnswerText": "Dantrolene",
+"rationale": "Dantrolene blocks RyR1 calcium release from the sarcoplasmic reticulum, stopping the muscle hypermetabolism of malignant hyperthermia.",
+"choiceRationales": {
+"A": "Neostigmine reverses nondepolarizing blockers.",
+"B": "Baclofen acts on GABA-B in the spinal cord.",
+"C": "Succinylcholine triggers malignant hyperthermia.",
+"D": "Correct. **<u>Dantrolene</u>** blocks RyR1 calcium release."
+},
+"questionBankCategory": "GENERATED",
+"origin": "GENERATED",
+"generationSource": "Written by Claude, patterned on this concept's samplex questions",
+"bookTitle": "Katzung's Basic & Clinical Pharmacology",
+"bookEdition": "16e",
+"bookChapter": "Ch. 27 Skeletal Muscle Relaxants"
+},
+{
+"id": "GEN-PHARMA-NSA-D021",
+"subject": "PHARMA",
+"topic": "NSAIDs, Analgesia and Anesthesia",
+"lectureLabel": "NSAIDs, Analgesia and Anesthesia",
+"questionType": "MCQ",
+"stem": "Succinylcholine is avoided in a patient with recent major burns because it can cause:",
+"choices": {
+"A": "Severe hyperkalemia",
+"B": "Hypoglycemia",
+"C": "Bradykinin angioedema",
+"D": "Bronchospasm"
+},
+"correctAnswer": "A",
+"correctAnswerText": "Severe hyperkalemia",
+"rationale": "After burns, crush injury or denervation, extra-junctional nicotinic receptors spread over muscle, and succinylcholine depolarization releases large amounts of potassium.",
+"choiceRationales": {
+"A": "Correct. It can cause **<u>life-threatening hyperkalemia</u>**.",
+"B": "Hypoglycemia is not the concern.",
+"C": "Angioedema is not linked to succinylcholine.",
+"D": "Bronchospasm is not the main concern."
+},
+"questionBankCategory": "GENERATED",
+"origin": "GENERATED",
+"generationSource": "Written by Claude, patterned on this concept's samplex questions",
+"bookTitle": "Katzung's Basic & Clinical Pharmacology",
+"bookEdition": "16e",
+"bookChapter": "Ch. 27 Skeletal Muscle Relaxants"
 }
 ],
 "Spasmolytics: baclofen, diazepam, botulinum": [
@@ -10175,6 +10784,66 @@
 "bookTitle": "Katzung's Basic & Clinical Pharmacology",
 "bookEdition": "16e",
 "bookChapter": "Ch. 27 Skeletal Muscle Relaxants"
+},
+{
+"id": "GEN-PHARMA-NSA-D022",
+"subject": "PHARMA",
+"topic": "NSAIDs, Analgesia and Anesthesia",
+"lectureLabel": "NSAIDs, Analgesia and Anesthesia",
+"questionType": "MCQ",
+"stem": "Baclofen relieves spasticity by acting on:",
+"choices": {
+"A": "GABA-B receptors in the spinal cord",
+"B": "Nicotinic receptors",
+"C": "RyR1 in muscle",
+"D": "GABA-A receptors in the brain"
+},
+"correctAnswer": "A",
+"correctAnswerText": "GABA-B receptors in the spinal cord",
+"rationale": "Baclofen is a GABA-B agonist that reduces excitatory transmitter release in the spinal cord. Abrupt withdrawal can cause seizures and hallucinations.",
+"choiceRationales": {
+"A": "Correct. Baclofen is a spinal **<u>GABA-B agonist</u>**.",
+"B": "Neuromuscular blockers act on nicotinic receptors.",
+"C": "Dantrolene acts on RyR1.",
+"D": "Benzodiazepines act on GABA-A."
+},
+"questionBankCategory": "GENERATED",
+"origin": "GENERATED",
+"generationSource": "Written by Claude, patterned on this concept's samplex questions",
+"bookTitle": "Katzung's Basic & Clinical Pharmacology",
+"bookEdition": "16e",
+"bookChapter": "Ch. 27 Skeletal Muscle Relaxants"
+}
+],
+"Benzodiazepines in anesthesia: midazolam and flumazenil reversal": [
+{
+"id": "GEN-PHARMA-NSA-D023",
+"subject": "PHARMA",
+"topic": "NSAIDs, Analgesia and Anesthesia",
+"lectureLabel": "NSAIDs, Analgesia and Anesthesia",
+"questionType": "MCQ",
+"stem": "Flumazenil reverses midazolam sedation by:",
+"choices": {
+"A": "Speeding benzodiazepine metabolism",
+"B": "Activating GABA-A receptors",
+"C": "Blocking opioid receptors",
+"D": "Blocking the benzodiazepine site"
+},
+"correctAnswer": "D",
+"correctAnswerText": "Blocking the benzodiazepine site",
+"rationale": "Flumazenil is a competitive antagonist at the benzodiazepine site of the GABA-A receptor. It is short-acting and can precipitate seizures in dependent patients.",
+"choiceRationales": {
+"A": "It does not change metabolism.",
+"B": "It blocks, not activates, the site.",
+"C": "Naloxone blocks opioid receptors.",
+"D": "Correct. Flumazenil is a **<u>competitive benzodiazepine-site antagonist</u>**."
+},
+"questionBankCategory": "GENERATED",
+"origin": "GENERATED",
+"generationSource": "Written by Claude, patterned on this concept's samplex questions",
+"bookTitle": "Katzung's Basic & Clinical Pharmacology",
+"bookEdition": "16e",
+"bookChapter": "Ch. 22 Sedative-Hypnotic Drugs"
 }
 ]
 },
