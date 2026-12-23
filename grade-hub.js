@@ -365,7 +365,13 @@
     if (code && list.some(function (s) { return s.code === code; })) S.cur = code;
     if (!S.cur) {
       var keep = ''; try { keep = localStorage.getItem(LS + 'last') || ''; } catch (e) {}
-      S.cur = list.some(function (s) { return s.code === keep; }) ? keep : (list[0] ? list[0].code : '');
+      if (!list.some(function (s) { return s.code === keep; })) {
+        // Start on a subject that already has grades, else one whose weights are known.
+        keep = '';
+        list.forEach(function (s) { var l = readLocal(s.code); if (!keep && l && hasScores(l)) keep = s.code; });
+        list.forEach(function (s) { if (!keep && !calc(freshRec(s.code)).errors.length) keep = s.code; });
+      }
+      S.cur = keep || (list[0] ? list[0].code : '');
     }
     list.forEach(function (s) { if (!S.recs[s.code]) { var l = readLocal(s.code); if (l && l.groups) S.recs[s.code] = l; } });
     buildBody();
@@ -569,7 +575,8 @@
     }
     set('ghNeed', need); set('ghNeedSub', needSub);
     var bar = $('ghBar'); if (bar) { var w = c.valid ? Math.max(0, Math.min(100, c.completed)) : 0; bar.firstChild.style.width = w + '%'; bar.setAttribute('aria-valuenow', short(w)); }
-    set('ghWarn', c.errors.length ? c.errors.slice(0, 2).join(' · ') : (c.provisional ? 'Categories with blank scores use only the scores typed so far.' : ''));
+    var noWeights = rec.groups.every(function (g) { return g.parts.every(function (p) { return vstr(p.weight).trim() === ''; }); });
+    set('ghWarn', noWeights ? 'The official weights for this subject are not known yet. Tap "Edit weights & names" and type them from your syllabus.' : c.errors.length ? c.errors.slice(0, 2).join(' · ') : (c.provisional ? 'Categories with blank scores use only the scores typed so far.' : ''));
     rec.groups.forEach(function (g, gi) {
       var gv = $('ghG_' + gi); if (gv) gv.textContent = c.gv[gi] != null ? short(c.gv[gi]) + '% so far' : '';
       g.parts.forEach(function (p, pi) {
