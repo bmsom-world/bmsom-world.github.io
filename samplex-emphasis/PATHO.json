@@ -28,8 +28,17 @@
 ]
 },
 {
-"id": "hemo-6-2.4",
+"id": "hemo-6-2.3",
 "text": "Hypovolemic Shock External Fluid Loss Hemorrhage Diarrhea Dehydration Decreased blood volume → Decreased venous return → Decreased cardiac output",
+"qids": [],
+"has2029": false,
+"gen": [
+"GEN-PATHO-EMP-003"
+]
+},
+{
+"id": "hemo-6-2.4",
+"text": "Hypovolemic Shock Internal Fluid Loss Endotoxemia Burns Trauma Anaphylaxis Internal fluid loss is part of the inflammatory cause of shock and is not much talked about in hypovolemic shock Increased vascular permeability → Interstitial fluid accumulation → Decreased intravascular fluid / blood volume → Decreased venous return → Decreased cardiac output",
 "qids": [
 "PTL-TGC-B2024-Q051",
 "PTL-SCSS_S1_SE_C-CE1-Q051"
@@ -53,7 +62,7 @@
 },
 {
 "id": "hemo-6-2.6",
-"text": "Hypovolemic Shock Internal Fluid Loss Endotoxemia Burns Trauma Anaphylaxis Internal fluid loss is part of the inflammatory cause of shock and is not much talked about in hypovolemic shock Increased vascular permeability → Interstitial fluid accumulation → Decreased intravascular fluid / blood volume → Decreased venous return → Decreased cardiac output",
+"text": "Cardiogenic Shock Myocardial Damage E.g. Cardiac infarct",
 "qids": [
 "PTL-TGC-B2026-Q023",
 "PTL-SCSS_S1_SE_A-CE1-Q023"
@@ -65,27 +74,19 @@
 },
 {
 "id": "hemo-6-2.7",
-"text": "Cardiogenic Shock Myocardial Damage E.g. Cardiac infarct",
+"text": "Cardiogenic Shock Outflow Obstruction E.g. Pulmonary embolism",
 "qids": [
 "PTL-SCSS-CE1_ARCHIVE_B-P1356-Q017",
 "PTL-TGC-B2028-SETB-Q100"
 ],
 "has2029": false,
 "gen": [
-"GEN-PATHO-EMP-005"
-]
-},
-{
-"id": "hemo-6-2.8",
-"text": "Cardiogenic Shock Outflow Obstruction E.g. Pulmonary embolism",
-"qids": [],
-"has2029": false,
-"gen": [
+"GEN-PATHO-EMP-005",
 "GEN-PATHO-EMP-006"
 ]
 },
 {
-"id": "hemo-6-2.9",
+"id": "hemo-6-2.8",
 "text": "Cardiogenic Shock Outflow Obstruction E.g. Pulmonary embolism",
 "qids": [],
 "has2029": false,
@@ -119,32 +120,8 @@
 ]
 },
 {
-"id": "inflam-5-3.18",
-"text": "1. 2. 3. 4. 5. Sentinel cells in tissues (macrophages, dendritic cells, and other cell types) recognize microbes and damaged cells and liberate mediators, which trigger the vascular and cellular reactions of inflammation. RECOGNITION of noxious agent of leukocytes and plasma proteins",
-"qids": [
-"PTL-TGC-B2024-Q037",
-"PTL-SCSS_S1_SE_C-CE1-Q037",
-"PTL-SF-B2026-CE2-Q01"
-],
-"has2029": false,
-"gen": [
-"GEN-PATHO-EMP-009"
-]
-},
-{
-"id": "inflam-5-3.19",
-"text": "1. 2. 3. 4. 5. Sentinel cells in tissues (macrophages, dendritic cells, and other cell types) recognize microbes and damaged cells and liberate mediators, which trigger the vascular and cellular reactions of inflammation. RECRUITMENT of noxious agent of leukocytes and plasma proteins",
-"qids": [
-"PTL-SF-B2026-CE2-Q01"
-],
-"has2029": false,
-"gen": [
-"GEN-PATHO-EMP-009"
-]
-},
-{
-"id": "inflam-5-3.20",
-"text": "1. 2. 3. 4. 5. Sentinel cells in tissues (macrophages, dendritic cells, and other cell types) recognize microbes and damaged cells and liberate mediators, which trigger the vascular and cellular reactions of inflammation. into the tissues REMOVAL of the stimulus for inflammation REGULATION of the response to heal damaged tissue REPAIR of noxious agent of leukocytes and plasma proteins",
+"id": "inflam-5-3.24",
+"text": "Sentinel cells in tissues (macrophages, dendritic cells and other cell types) recognize microbes and damaged cells and liberate mediators, which trigger the vascular and cellular reactions of inflammation",
 "qids": [
 "PTL-SF-B2026-CE2-Q01"
 ],
@@ -181,8 +158,8 @@
 ]
 },
 {
-"id": "neo-5-1-1-5.9",
-"text": "Defects in G1-S checkpoints are the more important ones in",
+"id": "neo-5-1-1-5.2",
+"text": "Defects in G1-S checkpoints are the more important ones in cancer since they do not only lead to dysregulated growth but also impair DNA repair CDK-cyclin complexes phosphorylate crucial target proteins that drive cells forward through the cell cycle Mutations are observed in lymphoid tumors , melanomas, sarcomas, and glioblastomas MAJOR CANCER-ASSOCIATED MUTATIONS THAT AFFECT G1/S CHECKPOINT (Rob",
 "qids": [],
 "has2029": false,
 "gen": [
@@ -190,7 +167,7 @@
 ]
 },
 {
-"id": "neo-5-1-1-5.30",
+"id": "neo-5-1-1-5.3",
 "text": "Fig 38. Role of RB in regulated G1-S Checkpoint Left side: Hypophosphorylated RB RB is activated BINDS to E2F transcription factor → RB-E2F complex RB-E2F complex binds to DNA leading to inhibition of transcription of genes for the S phase of the cell cycle Right side: Hyperphosphorylated RB RB is inactivated RELEASES E2F transcription factor Leads to activation of transcription of S phase genes H",
 "qids": [
 "PTL-SF-B2026-CE3-Q11",
@@ -208,7 +185,7 @@
 "points": [
 {
 "id": "hn-1-4-1.2",
-"text": "Fig 15. Gross appearance of oral manifestation of hairy leukoplakia. Gross characteristics: White, confluent patches of fluffy (“hairy”), hyperkeratotic thickenings Almost always situated on the lateral border of the tongue Resembles oral candidiasis but this CANNOT be scraped",
+"text": "Fig 15. Gross appearance of oral manifestation of hairy leukoplakia. Gross characteristics: White, confluent patches of fluffy (“hairy”), hyperkeratotic thickenings Almost always situated on the lateral border of the tongue Resembles oral candidiasis but this CANNOT be scraped off",
 "qids": [
 "PTL-SF-B2026-S2EX2-HN-Q22",
 "PTL-TGC20261031-2026-B-Q022",
@@ -480,7 +457,7 @@
 "label": "Bone, Joint, and Soft Tissue Pathology",
 "points": [
 {
-"id": "bone-1-1-3-1.15",
+"id": "bone-1-1-3-1.14",
 "text": "proliferating chondrocytes activates the PTH receptor to maintain chondrocyte proliferation. Wnt growth factor (✤ expressed in the growth plate-proliferating zone): Bind receptors Frizzled and LRP5/6 to active Beta-catenin signaling Induces both proliferation and differentiation Bone morphogenic proteins (BMPs) , members of the TGF-β family, are expressed at various stages of chondrocyte developme",
 "qids": [],
 "has2029": false,
@@ -507,7 +484,7 @@
 ]
 },
 {
-"id": "bone-3.5",
+"id": "bone-3.4",
 "text": "Hallmark: mosaic pattern of lamellar bone (seen in the osteosclerotic phase) Jigsaw-like pattern: produced by unusually prominent cement lines These cement lines join haphazardly oriented units of lamellar bones",
 "qids": [],
 "has2029": false,
@@ -561,7 +538,7 @@
 ]
 },
 {
-"id": "bone-7-2.45",
+"id": "bone-7-2.56",
 "text": "Indolent behavior Amplification of 12q13-q15 Key gene: MDM2 Molecular: t(12,16) - FUS-DDIT3 fusion Behavior Intermediate grade Relatively more aggressive course compared to well-differentiated liposarcoma Molecular: complex karyotype Very aggressive behavior Frequently metastasizes WELL-DIFFERENTIATED LIPOSARCOMA Adipocytes with scattered atypical spindle cells in the thick fibrous stroma Atypical",
 "qids": [],
 "has2029": false,
@@ -575,7 +552,7 @@
 "label": "GI 1",
 "points": [
 {
-"id": "gi1-1-5.14",
+"id": "gi1-1-5.13",
 "text": "RULE OF 2’s Occurs in approximately 2% of the population Generally present within 2 feet (60cm) of the ileocecal valve Approximately 2 inches (5cm) long Male:female ratio of 2:1 Most often symptomatic by age 2 (although only ~4% are symptomatic)",
 "qids": [],
 "has2029": false,
@@ -584,7 +561,7 @@
 ]
 },
 {
-"id": "gi1-5-4.8",
+"id": "gi1-5-4.7",
 "text": "TYPES OF COLONIC POLYPS (Robbins & Cotran Pathologic Basis of Disease, 10e, p. 807-808) Hyperplastic Polyps Benign epithelial proliferation often discovered at ages 60–70 NO malignant potential Most commonly found in the left colon Usually 5mm in diameter Smooth nodular protrusions of the mucosa composed of mature goblet and absorptive cells with a serrated surface architecture Hallmark: Serration",
 "qids": [],
 "has2029": false,
@@ -635,7 +612,7 @@
 "label": "Renal Pathology",
 "points": [
 {
-"id": "renal-3-5.44",
+"id": "renal-3-5.41",
 "text": "Collapsing variant 50% ESRD in 6 months (worst prognosis)",
 "qids": [],
 "has2029": false,

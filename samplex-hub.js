@@ -872,7 +872,7 @@
   /* Lecture emphasis: points a lecturer stressed ("Do not forget" lists and
      emphasized points in the YL2 docs), mapped to the questions that test
      them. Published as samplex-emphasis/<SUBJECT>.json; loaded once. */
-  var EMP_FILE_VER = '1', EMPF = {};
+  var EMP_FILE_VER = '2', EMPF = {};
   function empLoad(subj) {
     var f = EMPF[subj];
     if (f) return f.map;
@@ -1126,7 +1126,7 @@
      questions, live in samplex-generated/<SUBJECT>.json, apart from the
      question banks. They appear only in SBR mode, only when the student turns
      them on, and after that concept's samplex questions. */
-  var GEN_FILE_VER = '4', GENF = {};
+  var GEN_FILE_VER = '5', GENF = {};
   function genLoad(subj, done) {
     var f = GENF[subj];
     if (f && f.data !== undefined) return done(f.data);
