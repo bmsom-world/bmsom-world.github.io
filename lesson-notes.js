@@ -7,7 +7,7 @@
   'use strict';
   if (window.__bmsomLessonNotes) return;
   window.__bmsomLessonNotes = true;
-  var VER = '8';
+  var VER = '9';
   var BASE = '/lesson-notes/';
   var IDX = {}, LES = {}, SRCH = {};
 
@@ -48,6 +48,8 @@
     '.lnToc a.on{background:#3a2c1c;color:#ffe3ad!important}',
     '.lnArt{min-width:0}',
     '.lnSec{scroll-margin-top:70px}',
+    '.lnHYOn .lnArt .lnSec:not(.lnHasHY){display:none}.lnHYOn .lnArt .lnU:not(.lnMarked){display:none}.lnHYOn .lnArt .lnSec>p:not(.lnU),.lnHYOn .lnArt .lnSec>.lnCap{display:none}',
+    '.lnRoot .lnBar .lnHYBtn[aria-pressed="true"],.lnHYBtn[aria-pressed="true"]{background:#008b8b!important;color:#fff!important;border-color:#008b8b!important}',
     '.lnArt h3.lnH1{font:700 19px/1.3 Georgia,serif;color:#f6e3bd!important;margin:26px 0 10px;padding:10px 14px;background:linear-gradient(90deg,#3b2a1f,transparent);border-left:4px solid var(--ln-gold);border-radius:8px}',
     '.lnArt h4.lnH2{font:700 16.5px/1.35 system-ui,sans-serif;color:var(--ln-teal)!important;margin:20px 0 8px;padding-bottom:4px;border-bottom:1px solid var(--ln-line)}',
     '.lnArt h5.lnH3{font:700 15px/1.35 system-ui,sans-serif;color:var(--ln-rose)!important;margin:16px 0 6px}',
@@ -175,6 +177,9 @@
     '.lnRoot .lnTbl td.lnC0{background:#e6f3f3;color:#000;text-align:center;font-weight:700;vertical-align:middle}',
     '.lnRoot .lnTbl td[rowspan]{background:#e6f3f3}',
     '.lnRoot .lnTbl td.lnRowH{background:#80c5c5;color:#000;text-align:center}',
+    '.lnRoot .lnTbl td.lnRowF{background:#fff;text-align:left}.lnRoot .lnTbl td.lnRowF>.lnCellP:first-child{text-align:center;font-weight:700}',
+    '.lnRoot .lnTbl caption.lnTCap{caption-side:top;background:#008b8b;color:#fff;font:700 14px/1.35 Poppins,Arial,sans-serif;padding:7px 10px;text-align:center;text-transform:uppercase;border:1px solid #444;border-bottom:0}',
+    '.lnRoot .lnBox ul,.lnRoot .lnBox li,.lnRoot .lnTbl td ul,.lnRoot .lnTbl td li{text-align:left}',
     '.lnRoot .lnFig img{background:#fff;border-radius:2px}','.lnRoot .lnFig img[src*="/d-"]{max-width:min(100%,760px)}',
     '.lnRoot .lnFig figcaption,.lnRoot .lnCap{color:#222;font-size:12.5px}',
     '.lnRoot .lnEq{background:#fff}',
@@ -230,8 +235,15 @@
   function longSplit(t, lim) { return String(t || '').length > (lim || 200) ? sentences(t) : [t]; }
 
   /* ---------- render ---------- */
+  /* an empty bullet is dropped; if it held sub-bullets, they take its place */
+  function flatItems(items) {
+    var flat = [];
+    (items || []).forEach(function (it) { var e = !plain(it.x || '').replace(/[\s\u25cf\u25cb\u25a0\u2022\u25aa]/g, ''); if (e && (it.k || []).length) flat = flat.concat(flatItems(it.k)); else if (!e) flat.push(it); });
+    return flat;
+  }
   function ulHtml(items, top, sec, ctr) {
     var h = '<ul>';
+    items = flatItems(items);
     items.forEach(function (it) {
       var attr = '';
       if (top) { var u = sec + '.' + (ctr.n++); attr = ' class="lnU" id="u-' + u + '" data-u="' + u + '"'; }
@@ -246,6 +258,23 @@
     var h = '', stack = [];
     cell = cell || [];
     function closeTo(l) { while (stack.length > l) { h += '</li></ul>'; stack.pop(); } }
+    /* a plain line beside bullets is a bullet too, unless it is a label (ends with a colon, bold or all caps) */
+    var hasB = cell.some(function (p) { return p[0] > 0; });
+    cell = cell.map(function (p) {
+      if (!hasB || p[0]) return p;
+      var t = String(p[1]).trim(), pt = plain(t).trim();
+      if (/:$/.test(pt) || /^\*\*[\s\S]*\*\*$/.test(t) || (pt === pt.toUpperCase() && /[A-Z]/.test(pt))) return p;
+      return [1, p[1]];
+    });
+    cell = cell.filter(function (p) { return plain(String(p[1] || '')).replace(/[\s\u25cf\u25cb\u25a0\u2022\u25aa]/g, ''); });
+    /* close up skipped levels (a level-3 line right under a level-1 line becomes level 2) */
+    var lvs = [];
+    cell = cell.map(function (p) {
+      if (!p[0]) { lvs = []; return p; }
+      while (lvs.length && lvs[lvs.length - 1] >= p[0]) lvs.pop();
+      lvs.push(p[0]);
+      return [lvs.length, p[1]];
+    });
     cell.forEach(function (p) {
       var lv = p[0], tx = rich(p[1]);
       if (!lv) { closeTo(0); var cs = longSplit(p[1], 140); h += cs.length > 1 ? '<ul class="lnCellL">' + cs.map(function (x) { return '<li>' + rich(x) + '</li>'; }).join('') + '</ul>' : '<div class="lnCellP">' + tx + '</div>'; return; }
@@ -259,6 +288,14 @@
   function tableHtml(b, sec, ctr) {
     var rows = b.r || [];
     var ncol = rows.reduce(function (m, r) { return Math.max(m, r.length); }, 0);
+    /* a first row with one bold cell is the table's title: show it across the top, then read the header from the next row */
+    if (ncol > 1 && rows.length > 2 && !(b.rs || []).some(function (x) { return x[0] === 0; })) {
+      var f0 = rows[0].filter(function (c) { return c && c.length; });
+      if (f0.length === 1 && isBoldCell(f0[0])) {
+        var inner = tableHtml({ t: 'tbl', r: rows.slice(1), rs: (b.rs || []).map(function (x) { return [x[0] - 1, x[1], x[2]]; }), c: b.c }, sec, ctr);
+        return inner.replace(/(<table class="[^"]*">)/, '$1<caption class="lnTCap">' + f0[0].map(function (p) { return rich(String(p[1]).replace(/^\*\*|\*\*$/g, '')); }).join('<br>') + '</caption>');
+      }
+    }
     var rs = {}; (b.rs || []).forEach(function (x) { rs[x[0] + ',' + x[1]] = x[2]; });
     if (ncol <= 1) {
       var h = '<div class="lnBox lnU" id="u-' + sec + '.' + ctr.n + '" data-u="' + sec + '.' + (ctr.n++) + '">';
@@ -282,7 +319,12 @@
       var u = sec + '.' + (ctr.n++);
       var live = r.filter(function (c) { return c !== null; });
       var filled = live.filter(function (c) { return c.length; });
-      if (live.length === r.length && filled.length === 1 && r.length > 1 && ((r[0] && r[0].length) || isBoldCell(filled[0]))) {
+      var only = filled.length === 1 ? filled[0] : null, simple = only && only.every(function (p) { return !p[0]; }) && plain(only.map(function (p) { return p[1]; }).join(' ')).length <= 90;
+      if (live.length === r.length && only && r.length > 1 && !simple && r[0] === only) {
+        out += '<tr class="lnU" id="u-' + u + '" data-u="' + u + '"><td colspan="' + ncol + '" class="lnRowF">' + cellHtml(only) + '</td></tr>';
+        return;
+      }
+      if (live.length === r.length && only && r.length > 1 && simple && ((r[0] && r[0].length) || isBoldCell(only))) {
         out += '<tr class="lnU" id="u-' + u + '" data-u="' + u + '"><td colspan="' + ncol + '" class="lnRowH">' + cellHtml(filled[0]) + '</td></tr>';
         return;
       }
@@ -328,6 +370,7 @@
     var meta = [L.lecturer, L.date, L.batch ? 'Batch ' + L.batch + ' trans' : ''].filter(Boolean).join(' \u00b7 ');
     return '<div class="lnHead"><h2>' + esc(L.title) + '</h2><div class="lnMeta">' + esc(meta) + '</div></div>' +
       '<div class="lnBar"><button type="button" class="lnBtn lnTocBtn">\u2630 Contents</button>' +
+      '<button type="button" class="lnBtn lnHYBtn" aria-pressed="false" title="Show only the parts asked in 2029 or 2028 or stressed in lecture">\u2605 High yield</button>' +
       '<button type="button" class="lnBtn lnFindBtn" title="Search these notes" aria-label="Search these notes">\ud83d\udd0e</button>' +
       '<label class="lnFind"><input type="search" placeholder="Find in these notes" aria-label="Find in these notes"><span class="lnCnt"></span><button type="button" class="lnFindX" aria-label="Close search">\u2715</button></label>' +
       '<button type="button" class="lnBtn lnPrev" title="Previous match">\u2191</button><button type="button" class="lnBtn lnNext" title="Next match">\u2193</button>' +
@@ -356,6 +399,14 @@
   function wire(root, scroller) {
     var toc = root.querySelector('.lnToc'), art = root.querySelector('.lnArt');
     root.querySelector('.lnTocBtn').onclick = function () { toc.hidden = !toc.hidden; if (!toc.hidden) toc.scrollIntoView({ block: 'nearest' }); };
+    var hyB = root.querySelector('.lnHYBtn');
+    function setHY(on) {
+      root.classList.toggle('lnHYOn', on); hyB.setAttribute('aria-pressed', on ? 'true' : 'false');
+      hyB.textContent = on ? '\u2605 High yield only' : '\u2605 High yield';
+      try { localStorage.setItem('bmsomNotesHY', on ? '1' : ''); } catch (e) {}
+    }
+    hyB.onclick = function () { setHY(!root.classList.contains('lnHYOn')); };
+    try { if (localStorage.getItem('bmsomNotesHY')) setHY(true); } catch (e) {}
     root.querySelector('.lnTopBtn').onclick = function () { root.scrollIntoView({ block: 'start', behavior: 'smooth' }); };
     toc.addEventListener('click', function (e) {
       var a = e.target.closest('a[data-go]'); if (!a) return; e.preventDefault();
@@ -454,6 +505,7 @@
         var sid = u.split('.')[0];
         secHit[sid] = secHit[sid] || [0, 0, 0]; secHit[sid][0] += m[0]; secHit[sid][1] += m[1]; secHit[sid][2] += m[2];
       });
+      host.querySelectorAll('.lnSec').forEach(function (sec) { if (sec.querySelector('.lnMarked')) sec.classList.add('lnHasHY'); });
       Object.keys(secHit).forEach(function (sid) {
         var a = host.querySelector('.lnToc a[data-go="' + sid.replace(/"/g, '') + '"]'); if (!a) return;
         var m = secHit[sid];
@@ -590,13 +642,17 @@
       var ctr = 0, head = s.t;
       function flat(items) { return items.map(function (it) { return plain(it.x) + ' ' + flat(it.k || []); }).join(' '); }
       (s.b || []).forEach(function (b) {
-        if (b.t === 'ul') (b.it || []).forEach(function (it) { out.push({ u: s.id + '.' + (ctr++), sec: s, it: it, text: plain(it.x) + ' ' + flat(it.k || []) }); });
+        if (b.t === 'ul') flatItems(b.it).forEach(function (it) { out.push({ u: s.id + '.' + (ctr++), sec: s, it: it, text: plain(it.x) + ' ' + flat(it.k || []) }); });
         else if (b.t === 'p' || b.t === 'lab' || b.t === 'note') out.push({ u: s.id + '.' + (ctr++), sec: s, b: b, text: plain(b.x) });
         else if (b.t === 'fig') out.push({ u: s.id + '.' + (ctr++), sec: s, b: b, text: plain(b.c) });
         else if (b.t === 'tbl') {
           var ncol = (b.r || []).reduce(function (m, r) { return Math.max(m, r.length); }, 0);
-          var rows = b.r || [];
+          var rows = b.r || [], rsl = b.rs || [];
           var ctext = function (c) { return (c || []).map(function (p) { return plain(p[1]); }).join(' '); };
+          if (ncol > 1 && rows.length > 2 && !rsl.some(function (x) { return x[0] === 0; })) {
+            var f0 = rows[0].filter(function (c) { return c && c.length; });
+            if (f0.length === 1 && isBoldCell(f0[0])) { rows = rows.slice(1); b = { t: 'tbl', r: rows, rs: rsl.map(function (x) { return [x[0] - 1, x[1], x[2]]; }) }; }
+          }
           var headRow = ncol > 1 && rows.length > 1 && !(b.rs || []).some(function (x) { return x[0] === 0; }) && rows[0].every(function (c) { return c && (!c.length || isBoldCell(c)); }) && rows[0].some(function (c) { return c && c.length; });
           var hdr = headRow ? rows[0].map(ctext).join(' ') : '';
           if (ncol <= 1) { out.push({ u: s.id + '.' + (ctr++), sec: s, b: b, text: rows.map(function (r) { return ctext(r[0]); }).join(' ') }); return; }
