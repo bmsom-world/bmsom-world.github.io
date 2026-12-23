@@ -7,7 +7,7 @@
   'use strict';
   if (window.__bmsomLessonNotes) return;
   window.__bmsomLessonNotes = true;
-  var VER = '36';
+  var VER = '37';
   var BASE = '/lesson-notes/';
   var IDX = {}, LES = {}, SRCH = {};
   /* Katzung 16e chapters for each lesson (Drive file ids) */
@@ -1109,7 +1109,7 @@
     { k: 'gr', l: '\ud83d\udcca Grade Hub', q: ['#bmsomGradeHub'] },
     { k: 'us', l: '\ud83e\ude7a USMLE', q: ['#usmleHeader', '#home .usHubHome', '.usHubHome'] },
     { k: 'y3', l: '\ud83c\udf93 Year 3', q: ['#year3'] },
-    { k: 'kr', l: '\u2728 Krillion', q: ['#home .krLaunchWrap', '.krLaunchWrap'] }
+    { k: 'kr', l: '\u2728 Other', q: ['#home .krLaunchWrap', '.krLaunchWrap', '#photoCollageHome'] }
   ];
   function tabEls(t) { var out = []; t.q.forEach(function (q) { document.querySelectorAll(q).forEach(function (e) { if (out.indexOf(e) < 0) out.push(e); }); }); return out; }
   function curTab() { var k = ''; try { k = localStorage.getItem('bmsomHomeTab') || ''; } catch (e) {} return k || 'tr'; }
@@ -1147,6 +1147,8 @@
     TABS.forEach(function (t) { if (t.k === k) show = tabEls(t); });
     var at = bar;
     show.forEach(function (e) { if (e.compareDocumentPosition(bar) & Node.DOCUMENT_POSITION_FOLLOWING && !e.contains(bar)) { at.after(e); at = e; } });
+    var krW = document.querySelector('#home .krLaunchWrap') || document.querySelector('.krLaunchWrap'), mem = document.getElementById('photoCollageHome');
+    if (krW && mem && krW.nextElementSibling !== mem) krW.after(mem);
     var y3 = document.getElementById('year3');
     TABS.forEach(function (t) { tabEls(t).forEach(function (e) {
       var vis = show.indexOf(e) >= 0 || (k === 'sx' && e === y3 && show.some(function (x) { return y3.contains(x); }));
