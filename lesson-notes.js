@@ -7,7 +7,7 @@
   'use strict';
   if (window.__bmsomLessonNotes) return;
   window.__bmsomLessonNotes = true;
-  var VER = '35';
+  var VER = '36';
   var BASE = '/lesson-notes/';
   var IDX = {}, LES = {}, SRCH = {};
   /* Katzung 16e chapters for each lesson (Drive file ids) */
@@ -254,6 +254,30 @@
     '#sxHub .sxNav.lnNavPin{position:fixed!important;bottom:0;z-index:2147400000;margin:0!important;padding:8px 12px calc(8px + env(safe-area-inset-bottom))!important;box-sizing:border-box;background:rgba(16,20,52,.96);-webkit-backdrop-filter:blur(8px);backdrop-filter:blur(8px);border-top:1px solid rgba(140,160,255,.35);border-radius:12px 12px 0 0;box-shadow:0 -6px 18px rgba(0,0,0,.45)}.lnNavPh{height:0}',
     ':where(#lnTabs,#lnHome,#lnPage,.lnRoot,.lnHeroBtns) button{width:auto}',
     '.lnFindBtn,.lnFind,.lnBar .lnPrev,.lnBar .lnNext{display:none!important}',
+    '#lnHome{--p:#ffffff;--p2:#f6f8fb;--ink:#111827;--mute:#44566c;--line:#d8e0e9;--line2:#9fb3d2;--blue:#2a6db0;--blue2:#34539b;--navy:#0f2f57;--lbg:#e8efff;--lbd:#b9cdf0;--lfg:#2a4f8f;position:static!important;inset:auto!important;z-index:auto!important;height:auto!important;min-height:0!important;max-height:none!important;overflow:visible!important;background:transparent!important;padding:0!important;margin:0 0 16px!important;border-radius:0!important;color:var(--ink);font:15px/1.5 Arial,Helvetica,sans-serif}',
+    'body.darkMode #lnHome{--p:#15143c;--p2:#191b20;--ink:#edefff;--mute:#b8bdc8;--line:#454367;--line2:#454367;--blue:#73a8ff;--blue2:#73a8ff;--navy:#0a092d;--lbg:rgba(77,141,255,.16);--lbd:rgba(77,141,255,.28);--lfg:#73a8ff}',
+    '#lnHome button{font-family:Arial,Helvetica,sans-serif}#lnHome button:focus-visible,#lnHome select:focus-visible{outline:2px solid var(--blue);outline-offset:2px}',
+    '#lnHome .lnxHead{display:grid;grid-template-columns:minmax(0,1fr) auto;border:1px solid var(--line);background:var(--p);border-radius:6px;overflow:hidden}',
+    '#lnHome .lnxHL{padding:14px 16px}#lnHome .lnxTitle{margin:0;font:700 clamp(18px,2.6vw,23px)/1.2 Arial,Helvetica,sans-serif!important;color:var(--ink)!important;-webkit-text-fill-color:currentColor;letter-spacing:-.2px;text-transform:none}#lnHome .lnxHL p{margin:4px 0 0;color:var(--mute);font-size:12.5px}',
+    '#lnHome .lnxHRow{display:flex;flex-wrap:wrap;align-items:center;gap:8px;margin-top:10px}#lnHome .lnxSubj{display:flex;align-items:center;gap:8px;font:700 13px Arial,sans-serif;color:var(--ink)}#lnHome .lnxSubj select{min-width:220px;max-width:100%;background:var(--p);border:1px solid var(--line);color:var(--ink);border-radius:4px;padding:8px 10px;font:500 14px Arial,Helvetica,sans-serif;min-height:40px}',
+    '#lnHome .lnxBand{background:linear-gradient(135deg,var(--navy),var(--blue2));color:#fff;font:900 clamp(20px,4vw,30px)/1 Arial,Helvetica,sans-serif;letter-spacing:.04em;display:grid;place-items:center;padding:0 20px;min-width:118px}',
+    '#lnHome .lnxBar{display:flex;flex-wrap:wrap;gap:8px;align-items:center;justify-content:space-between;margin:9px 0 0}#lnHome .lnxBtns{display:flex;flex-wrap:wrap;gap:8px}',
+    '#lnHome .lnxPill{background:var(--lbg);border:1px solid var(--lbd);color:var(--lfg);border-radius:4px;padding:7px 13px;font-weight:700;font-size:13.5px}#lnHome .lnxPill small{font-weight:500;opacity:.85;margin-left:8px;color:var(--mute);font-size:12.5px}',
+    '#lnHome .lnxBtn{border:1px solid var(--line);background:var(--p);color:var(--ink);border-radius:4px;padding:8px 13px;font-weight:700;font-size:13px;min-height:38px;cursor:pointer;width:auto}#lnHome .lnxBtn:hover{border-color:var(--blue);color:var(--blue)}#lnHome .lnxBtn b{margin-left:6px;color:var(--lfg)}',
+    '#lnHome .lnxTabs{display:flex;gap:6px;margin:12px 0 9px;flex-wrap:wrap}#lnHome .lnxTab{display:block;flex:1 1 140px;border:1px solid var(--line);background:var(--p);border-radius:4px 4px 0 0;padding:9px 11px;font:700 13.5px Arial,Helvetica,sans-serif;color:var(--mute);min-height:42px;cursor:pointer}',
+    '#lnHome .lnxTab[aria-selected=true]{background:var(--lbg);border-color:var(--lbd);color:var(--lfg);box-shadow:inset 0 -3px 0 var(--blue)}',
+    '#lnHome .lnxFiltBar{display:flex;align-items:center;gap:8px;margin:0 0 6px}#lnHome .lnxFilters{background:var(--p);border:1px solid var(--line);border-radius:6px;padding:6px 12px;margin:0 0 12px}#lnHome .lnxFilters[hidden]{display:none!important}',
+    '#lnHome .lnxRow{display:flex;gap:10px;align-items:flex-start;padding:6px 0}#lnHome .lnxRow+.lnxRow{border-top:1px dashed var(--line)}#lnHome .lnxLab{flex:none;width:64px;font:700 10.5px Arial,Helvetica,sans-serif;color:var(--mute);padding-top:8px;letter-spacing:.06em;text-transform:uppercase}',
+    '#lnHome .lnxChips{display:flex;flex-wrap:wrap;gap:6px;flex:1}#lnHome .lnxChip{line-height:1.3;border:1px solid var(--line);border-radius:4px;padding:5px 10px;font-size:12px;font-weight:700;background:var(--p2);color:var(--ink);min-height:30px;cursor:pointer;width:auto}#lnHome .lnxChip b{font-weight:700;margin-left:6px;color:var(--mute)}#lnHome .lnxChip.s-on{background:var(--lbg);border-color:var(--lbd);color:var(--lfg)}#lnHome .lnxChip.s-on b{color:var(--lfg)}',
+    '#lnHome .lnxCard{background:var(--p);border:1px solid var(--line);border-radius:6px;margin:12px 0;padding:22px}#lnHome .lnNone{color:var(--ink);text-align:center}',
+    '#lnHome .lnHost{margin:0}#lnHome .lnHost .lnBar{display:none!important}#lnHome .lnToc{top:70px!important;max-height:calc(100vh - 84px)!important}#lnHome .lnSec{scroll-margin-top:80px}',
+    '#lnHome .lnxNav{display:flex;align-items:center;justify-content:space-between;gap:10px;margin:14px 0 12px}#lnHome .lnxNb{border:1px solid var(--blue2);background:var(--blue2);color:#fff;border-radius:4px;padding:9px 18px;font-weight:700;min-height:42px;cursor:pointer;width:auto}#lnHome .lnxNb:disabled{opacity:.35;cursor:default}#lnHome .lnxCtr{font-weight:700;color:var(--mute);font-size:13.5px}',
+    '#lnHome .lnxNav.lnNavPin{position:fixed!important;bottom:0;z-index:2147400000;margin:0!important;padding:8px 12px calc(8px + env(safe-area-inset-bottom))!important;box-sizing:border-box;background:rgba(16,20,52,.96);-webkit-backdrop-filter:blur(8px);backdrop-filter:blur(8px);border-top:1px solid rgba(140,160,255,.35);border-radius:12px 12px 0 0;box-shadow:0 -6px 18px rgba(0,0,0,.45)}#lnHome .lnxNav.lnNavPin .lnxCtr{color:#dfe6ff}',
+    '#lnHome .lnxGridBox{background:var(--p);border:1px solid var(--line);border-radius:6px;padding:11px}#lnHome .lnxGh{display:flex;justify-content:space-between;font-size:12.5px;color:var(--mute);font-weight:700;margin-bottom:8px}',
+    '#lnHome .lnxGrid{display:grid;grid-template-columns:repeat(auto-fill,minmax(40px,1fr));gap:5px}#lnHome .lnxSq{width:100%;padding:0;text-align:center;border:1px solid var(--line);background:var(--p2);border-radius:3px;height:34px;font-size:12px;font-weight:700;color:var(--mute);cursor:pointer}#lnHome .lnxSq.s-seen{background:#2f855a;border-color:#2f855a;color:#fff}#lnHome .lnxSq.s-cur{outline:2px solid var(--blue);outline-offset:1px}',
+    '@media(max-width:640px){#lnHome .lnxHead{grid-template-columns:1fr}#lnHome .lnxBand{order:-1;padding:9px;min-width:0}#lnHome .lnxChips{flex-wrap:nowrap;overflow-x:auto;padding-bottom:4px}#lnHome .lnxChip{flex:none;white-space:nowrap}#lnHome .lnxLab{width:52px}}',
+    '#savedProgressHome,.nrCont{display:none!important}',
+    '#lnHome .lnArt{box-shadow:none!important;border:0!important;border-radius:0!important;max-width:none!important}#lnHome .lnHead{border-radius:0!important;box-shadow:none!important}#lnHome .lnToc{border-radius:0!important}',
     '.lnHomeTH{display:flex;align-items:baseline;gap:12px;margin:18px 0 8px;padding-bottom:8px;border-bottom:1px solid rgba(231,192,120,.35)}.lnHomeTH span{font:500 clamp(22px,2.4vw,30px)/1.2 "Cinzel",Georgia,serif;color:#f5e8cf}.lnHomeTH small{font:600 12px "DM Sans",Arial,sans-serif;color:#a9a698;letter-spacing:.06em}',
     '.lnOpenCard{display:flex;align-items:center;justify-content:space-between;gap:12px;background:#fff;color:#111;border:1px solid #80c5c5;border-left:5px solid #008b8b;border-radius:10px;padding:12px 14px}.lnOpenCard b{display:block;font:700 16px/1.3 Poppins,Arial,sans-serif;color:#006d6d}.lnOpenCard span{font-size:13px;color:#555}',
     '.lnOpenCard .lnOpenNotes{background:#008b8b!important;color:#fff!important;border-color:#008b8b!important}',
@@ -592,10 +616,11 @@
   function sIV(el, o) {
     o = o || {}; var box = el && el.closest && el.closest('#lnHome');
     if (!box) { el.scrollIntoView(o); return; }
-    var r = el.getBoundingClientRect(), b = box.getBoundingClientRect(), off = r.top - b.top + box.scrollTop;
-    var y = o.block === 'center' ? off - (box.clientHeight - r.height) / 2 : off - (el === box ? 0 : 110);
-    if (o.block === 'nearest' && r.top >= b.top && r.bottom <= b.bottom) return;
-    box.scrollTo({ top: Math.max(0, y), behavior: o.behavior || 'auto' });
+    if (!box.offsetParent) return;
+    var r = el.getBoundingClientRect();
+    if (o.block === 'nearest' && r.top >= 70 && r.bottom <= window.innerHeight) return;
+    var y = window.scrollY + r.top - (o.block === 'center' ? (window.innerHeight - r.height) / 2 : 76);
+    window.scrollTo({ top: Math.max(0, y), behavior: o.behavior || 'auto' });
   }
   function goUnit(root, unit) {
     if (!unit) return;
@@ -654,6 +679,7 @@
   var lessonCtx = null;
   function openPage(subj, slug, unit, push, box) {
     addCss();
+    if (box) { homeOpen(subj, slug, unit, box); return; }
     var home = !!box, pg = box || document.getElementById('lnPage');
     if (!home && !pg) {
       pg = document.createElement('div'); pg.id = 'lnPage'; pg.className = 'lnRoot';
@@ -758,6 +784,120 @@
       pg.addEventListener('scroll', remember, { passive: true });
       pg.addEventListener('click', function () { setTimeout(remember, 50); });
     }).catch(function () { if (live()) pg.querySelector('.lnTT').textContent = 'These notes could not load. Check your connection and try again.'; });
+  }
+  /* home Trans Hub: laid out like the Samplex Hub, and it scrolls with the page itself */
+  function homeOpen(subj, slug, unit, pg) {
+    var gen = pg._lnGen = (pg._lnGen || 0) + 1;
+    function live() { return pg._lnGen === gen && pg.isConnected; }
+    var y3 = /^Y3:/.test(subj), x = HOME.filter(function (h) { return h.code === subj; })[0] || { name: labOf(subj), code: subj };
+    (y3 ? Promise.resolve({ lessons: {} }) : getIdx(subj)).then(function (idx) {
+      if (!live()) return;
+      var les = idx.lessons || {}, by = {}, ord = { 1: '1st', 2: '2nd', 3: '3rd', 4: '4th' }, list = [];
+      Object.keys(les).forEach(function (id) { var v = les[id]; (by[v.shifting || '?'] = by[v.shifting || '?'] || []).push(v); });
+      Object.keys(by).sort().forEach(function (sh) { by[sh].forEach(function (v) { list.push(v); }); });
+      var cur = slug ? slug.split('+') : [];
+      function vsOf(v) { return versionsOf(v).map(function (q) { return q.s; }); }
+      function posOf(sl) { for (var i = 0; i < list.length; i++) if (vsOf(list[i]).indexOf(sl) >= 0) return i; return -1; }
+      var at = cur.length ? posOf(cur[0]) : -1, one = cur.length === 1 && at >= 0 ? list[at] : null;
+      var nOld = list.filter(function (v) { return versionsOf(v).length > 1; }).length;
+      var hasBook = !y3 && list.some(function (v) { return (BOOK[v.slug] || []).length; });
+      var stats = list.length ? [list.length + ' lessons', nOld ? nOld + ' with older trans' : '', hasBook ? 'book study notes' : ''].filter(Boolean).join(' \u00b7 ') : 'No notes yet';
+      var opts = { now: 'Year 2', sem1: 'Sem 1 \u00b7 done', y3: 'Year 3' }, sel = '';
+      ['now', 'sem1', 'y3'].forEach(function (g) {
+        var xs = HOME.filter(function (h) { return h.grp === g; }); if (!xs.length) return;
+        sel += '<optgroup label="' + opts[g] + '">' + xs.map(function (h) { return '<option value="' + esc(h.code) + '"' + (h.code === subj ? ' selected' : '') + '>' + esc(h.name) + '</option>'; }).join('') + '</optgroup>';
+      });
+      var fOpen = true; try { fOpen = localStorage.getItem('bmsomTHFilt') !== '0'; } catch (e) {}
+      var rows = '';
+      Object.keys(by).sort().forEach(function (sh) {
+        rows += '<div class="lnxRow"><span class="lnxLab">' + (ord[sh] || sh) + ' shift</span><div class="lnxChips">' + by[sh].map(function (v) {
+          var n = list.indexOf(v) + 1, vs = vsOf(v), on = cur.filter(function (c) { return vs.indexOf(c) >= 0; })[0], k = on ? cur.indexOf(on) + 1 : 0;
+          return '<button type="button" class="lnxChip' + (on ? ' s-on' : '') + '" data-s="' + esc(on || v.slug) + '">' + esc(v.title) + '<b>' + (k && cur.length > 1 ? '#' + k : n) + '</b></button>';
+        }).join('') + '</div></div>';
+      });
+      if (one && versionsOf(one).length > 1) rows += '<div class="lnxRow"><span class="lnxLab">Version</span><div class="lnxChips">' + versionsOf(one).map(function (q) { return '<button type="button" class="lnxChip lnxVer' + (q.s === cur[0] ? ' s-on' : '') + '" data-v="' + esc(q.s) + '">' + esc(q.k) + '</button>'; }).join('') + '</div></div>';
+      var nOn = cur.length > 1 ? cur.length : (one && cur[0] !== versionsOf(one)[0].s ? 1 : 0);
+      var title = cur.length > 1 ? cur.length + ' lessons together' : one ? one.title : '';
+      pg.innerHTML =
+        '<div class="lnxHead"><div class="lnxHL"><h2 class="lnxTitle">Trans Hub \u00b7 ' + esc(x.name) + '</h2><p>' + esc(stats) + '</p>' +
+          '<div class="lnxHRow"><label class="lnxSubj"><span>Subject</span><select aria-label="Subject">' + sel + '</select></label>' +
+          (x.tip ? '<button type="button" class="lnxBtn lnxTip">\ud83d\udca1 Study tips</button>' : '') + '</div></div>' +
+          '<div class="lnxBand">' + esc(y3 ? 'YEAR 3' : (x.code || '').replace(/^Y3:/, '').slice(0, 7)) + '</div></div>' +
+        (list.length ? '<div class="lnxBar"><span class="lnxPill">' + (at >= 0 ? 'Lesson ' + (at + 1) + ' of ' + list.length : list.length + ' lessons') + (title ? '<small>' + esc(title) + '</small>' : '') + '</span>' +
+          '<span class="lnxBtns"><button type="button" class="lnxBtn lnxToc">\u2630 Contents</button><button type="button" class="lnxBtn lnxJump">Lessons \u2193</button></span></div>' +
+          '<div class="lnxTabs" role="tablist"><button type="button" role="tab" class="lnxTab s-front" data-m="notes">\ud83d\udcd6 Trans notes</button>' +
+          (hasBook ? '<button type="button" role="tab" class="lnxTab" data-m="book">\ud83d\udcd5 Book study notes</button>' : '') +
+          '<button type="button" role="tab" class="lnxTab" data-m="hy">\u2605 High yield only</button></div>' +
+          '<div class="lnxFiltBar"><button type="button" class="lnxBtn lnxFT" aria-expanded="' + fOpen + '">' + (fOpen ? 'Hide filters' : 'Show filters') + (nOn ? '<b>' + nOn + ' on</b>' : '') + '</button></div>' +
+          '<div class="lnxFilters"' + (fOpen ? '' : ' hidden') + '>' + rows + '</div>' : '') +
+        '<div class="lnHost"></div>' +
+        (list.length ? '<div class="lnxNav"><button type="button" class="lnxNb" data-d="-1"' + (at > 0 ? '' : ' disabled') + '>\u2190 Prev</button><span class="lnxCtr">' + (at >= 0 ? 'Lesson ' + (at + 1) + ' of ' + list.length : '') + '</span><button type="button" class="lnxNb" data-d="1"' + (at >= 0 && at < list.length - 1 ? '' : ' disabled') + '>Next \u2192</button></div>' +
+          '<div class="lnxGridBox"><div class="lnxGh"><span>Jump to a lesson</span><span class="lnxSeen"></span></div><div class="lnxGrid">' + list.map(function (v, i) {
+            var seen = false; try { seen = vsOf(v).some(function (q) { return !!localStorage.getItem('bmsomNotesAt:' + subj + '/' + q); }); } catch (e) {}
+            var on = vsOf(v).some(function (q) { return cur.indexOf(q) >= 0; });
+            return '<button type="button" class="lnxSq' + (seen ? ' s-seen' : '') + (on ? ' s-cur' : '') + '" data-s="' + esc(v.slug) + '" title="' + esc(v.title) + '">' + (i + 1) + '</button>';
+          }).join('') + '</div></div>' : '');
+      var seenN = pg.querySelectorAll('.lnxSq.s-seen').length; var sn = pg.querySelector('.lnxSeen'); if (sn) sn.textContent = seenN + ' opened';
+      var go = function (s2) { homeOpen(subj, s2, '', pg); try { sIV(pg, { block: 'start' }); } catch (e) {} };
+      pg.querySelector('.lnxSubj select').onchange = function () { homeShow(this.value); };
+      var tipB = pg.querySelector('.lnxTip'); if (tipB) tipB.onclick = function () { openTips(x.tip); };
+      if (!list.length) {
+        pg.querySelector('.lnHost').innerHTML = '<div class="lnxCard lnNone"><p>No notes for ' + esc(x.name) + ' yet.</p>' + (x.card ? '<button type="button" class="lnxBtn lnNoneGo">Open ' + esc(x.name) + ' \u2197</button>' : '') + '</div>';
+        var og = pg.querySelector('.lnNoneGo'); if (og) og.onclick = function () { x.card.click(); };
+        return;
+      }
+      pg.querySelector('.lnxFT').onclick = function () { try { localStorage.setItem('bmsomTHFilt', fOpen ? '0' : '1'); } catch (e) {} homeOpen(subj, slug, unit, pg); };
+      pg.querySelector('.lnxFilters').onclick = function (e) {
+        var c = e.target.closest('.lnxChip'); if (!c) return;
+        if (c.hasAttribute('data-v')) { if (c.getAttribute('data-v') !== slug) go(c.getAttribute('data-v')); return; }
+        var s2 = c.getAttribute('data-s'), l2 = cur.slice(), i = l2.indexOf(s2);
+        if (i >= 0) l2.splice(i, 1); else l2.push(s2);
+        if (l2.length) homeOpen(subj, l2.join('+'), '', pg);
+      };
+      pg.querySelector('.lnxNav').onclick = function (e) { var b = e.target.closest('.lnxNb'); if (!b || b.disabled) return; var t = list[at + (+b.getAttribute('data-d'))]; if (t) go(versionsOf(t)[0].s); };
+      pg.querySelector('.lnxGrid').onclick = function (e) { var b = e.target.closest('.lnxSq'); if (b) go(b.getAttribute('data-s')); };
+      pg.querySelector('.lnxJump').onclick = function () { sIV(pg.querySelector('.lnxGridBox'), { block: 'center', behavior: 'smooth' }); };
+      if (!slug) return;
+      loadLessons(subj, slug).then(function (L) {
+        if (!live()) return;
+        var host = pg.querySelector('.lnHost');
+        renderInto(host, L, null);
+        host.classList.remove('lnRoot');
+        pg.querySelector('.lnxToc').onclick = function () { var t = host.querySelector('.lnTocBtn'); if (t) t.click(); };
+        var tabs = pg.querySelectorAll('.lnxTab');
+        function mode() { return host.classList.contains('lnBookOn') ? 'book' : host.classList.contains('lnHYOn') ? 'hy' : 'notes'; }
+        function paint() { var m = mode(); tabs.forEach(function (t) { t.setAttribute('aria-selected', String(t.getAttribute('data-m') === m)); }); }
+        pg.querySelector('.lnxTabs').onclick = function (e) {
+          var t = e.target.closest('.lnxTab'); if (!t) return; var m = t.getAttribute('data-m');
+          var bk = host.querySelector('.lnBookBtn'), hy = host.querySelector('.lnHYBtn');
+          if ((m === 'book') !== host.classList.contains('lnBookOn') && bk) bk.click();
+          if ((m === 'hy') !== host.classList.contains('lnHYOn') && hy) hy.click();
+          paint(); setTimeout(remember, 60);
+        };
+        paint();
+        var saved = {}; try { saved = JSON.parse(localStorage.getItem('bmsomNotesAt:' + subj + '/' + slug) || '{}'); } catch (e) {}
+        requestAnimationFrame(function () {
+          if (!pg.offsetParent) return;
+          if (saved.book) { var bb = host.querySelector('.lnBookBtn'); if (bb) { bb.click(); var tab = host.querySelectorAll('.lnBookTab')[saved.ch || 0]; if (tab) tab.click(); paint(); } }
+          else if (unit || saved.sec) goUnit(host, unit || saved.sec);
+          else if (saved.y) window.scrollTo(0, Math.max(0, pg.getBoundingClientRect().top + window.scrollY + saved.y));
+        });
+        var lastSave = 0;
+        function remember() {
+          var now = Date.now(); if (now - lastSave < 400 || !live() || !pg.offsetParent) return; lastSave = now;
+          var book = host.classList.contains('lnBookOn');
+          var sec = '', secs = host.querySelectorAll(book ? '.lnBookArt .lnSec' : '.lnBody > .lnArt .lnSec');
+          for (var i = 0; i < secs.length; i++) { if (secs[i].getBoundingClientRect().top > 150) break; sec = secs[i].getAttribute('data-sec') || secs[i].id.replace(/^s-/, ''); }
+          var tb = [].slice.call(host.querySelectorAll('.lnBookTab')), ch = Math.max(0, tb.findIndex(function (t) { return t.classList.contains('on'); }));
+          var st = { sec: book ? '' : sec, book: book ? 1 : 0, ch: ch, y: Math.round(window.scrollY - (pg.getBoundingClientRect().top + window.scrollY)) };
+          try { localStorage.setItem('bmsomNotesAt:' + subj + '/' + slug, JSON.stringify(st)); localStorage.setItem('bmsomNotesLast', subj + '/' + slug); localStorage.setItem('bmsomNotesLast:' + subj, slug); } catch (e) {}
+          cloudSave(subj);
+        }
+        if (pg._lnScroll) window.removeEventListener('scroll', pg._lnScroll);
+        pg._lnScroll = remember; window.addEventListener('scroll', remember, { passive: true });
+        host.addEventListener('click', function () { setTimeout(remember, 50); });
+      }).catch(function () { if (live()) pg.querySelector('.lnHost').innerHTML = '<div class="lnxCard lnNone"><p>These notes could not load. Check your connection and try again.</p></div>'; });
+    });
   }
   /* one lesson, or several joined with + (shown one after another as one set of notes) */
   function loadLessons(subj, slug) {
@@ -1063,7 +1203,7 @@
   }
   /* Samplex question view: Prev / Next stay at the bottom of the screen while the answer, ratios and notes below it are open */
   function pinNav() {
-    document.querySelectorAll('#sxHub .sxNav').forEach(function (nav) {
+    document.querySelectorAll('#sxHub .sxNav, #lnHome .lnxNav').forEach(function (nav) {
       var card = nav.parentElement; if (!card) return;
       var ph = nav.previousElementSibling;
       if (!ph || !ph.classList.contains('lnNavPh')) { ph = document.createElement('div'); ph.className = 'lnNavPh'; nav.before(ph); }
