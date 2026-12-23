@@ -7,7 +7,7 @@
   'use strict';
   if (window.__bmsomLessonNotes) return;
   window.__bmsomLessonNotes = true;
-  var VER = '4';
+  var VER = '5';
   var BASE = '/lesson-notes/';
   var IDX = {}, LES = {}, SRCH = {};
 
