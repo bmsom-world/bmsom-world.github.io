@@ -159,7 +159,7 @@
     '#sxHub .sxXp{margin-top:10px;font-size:14px;background:var(--p2);border:1px solid var(--line);border-radius:6px;padding:10px 12px;color:var(--ink)}',
     '#sxHub .sxXp summary{cursor:pointer;font-weight:700;color:var(--blue)}',
     '#sxHub .sxOl{margin:10px 0 8px;border:1px solid var(--line);border-radius:6px;background:var(--p);overflow:hidden}#sxHub .sxOlTog{display:flex;justify-content:space-between;width:100%;text-align:left;background:none;border:0;padding:9px 12px;font:700 13px Arial,Helvetica,sans-serif;color:var(--ink);cursor:pointer}#sxHub .sxOlL,#sxHub .sxOlCs{list-style:none;margin:0;padding:0}#sxHub .sxOlL{max-height:42vh;overflow:auto;-webkit-overflow-scrolling:touch;border-top:1px solid var(--line)}#sxHub .sxOlLi+.sxOlLi{border-top:1px solid var(--line)}#sxHub .sxOlLes,#sxHub .sxOlC{display:flex;align-items:center;gap:8px;width:100%;background:none;border:0;text-align:left;font:inherit;color:var(--ink);cursor:pointer;min-height:40px}#sxHub .sxOlLes{padding:7px 12px;font-weight:700;font-size:14px}#sxHub .sxOlLi.s-cur>.sxOlLes{color:var(--blue)}#sxHub .sxOlCar{flex:none;width:1em;color:var(--mute)}#sxHub .sxOlC{padding:5px 12px 5px 34px;font-size:13px;color:var(--mute);border-left:3px solid transparent}#sxHub .sxOlC.s-cur{color:var(--ink);font-weight:700;background:var(--p2);border-left-color:var(--blue)}#sxHub .sxOlC.s-done .sxOlP{color:var(--okln);font-weight:700}#sxHub .sxOlC.s-part .sxOlP{color:var(--blue)}#sxHub .sxOlN{flex:none;min-width:1.7em;color:var(--mute);font-weight:700}#sxHub .sxOlT{flex:1;min-width:0}#sxHub .sxOlP{flex:none;font-size:12px;color:var(--mute)}#sxHub .sxOlBar{flex:none;width:56px;height:5px;border-radius:3px;background:var(--line);overflow:hidden;display:block}#sxHub .sxOlBar b{display:block;height:100%;background:var(--blue)}#sxHub .sxOlGrp{padding:7px 12px 2px 34px;font:700 10.5px Arial,Helvetica,sans-serif;letter-spacing:.05em;text-transform:uppercase;color:var(--mute)}' +
-    '#sxHub .sxOlLes,#sxHub .sxOlC{flex-wrap:wrap;row-gap:4px}#sxHub .sxOlLes .sxOlBar,#sxHub .sxOlC .sxOlBar{order:9;flex:1 0 100%;width:auto;height:5px;margin:0 0 2px calc(1.7em + 8px)}#sxHub .sxOlLes .sxOlBar{margin-left:calc(2.7em + 16px);height:7px}#sxHub .sxOlBar.s-prog b{background:var(--blue)}#sxHub .sxOlBar.s-fix b{background:#e0a030}#sxHub .sxOlBar.s-ok b{background:#2fb36f}#sxHub .sxOlC.s-fixme .sxOlP{color:#d08a14;font-weight:700}#sxHub .sxOlC.s-done .sxOlP{color:#2fb36f}' +
+    '#sxHub .sxOlLes,#sxHub .sxOlC{flex-wrap:wrap;row-gap:4px}#sxHub .sxOlLes .sxOlBar,#sxHub .sxOlC .sxOlBar{order:9;flex:0 0 calc(100% - 1.7em - 8px);width:auto;height:5px;margin:0 0 2px calc(1.7em + 8px)}#sxHub .sxOlLes .sxOlBar{flex-basis:calc(100% - 2.7em - 16px);margin-left:calc(2.7em + 16px);height:7px}#sxHub .sxOlBar.s-prog b{background:var(--blue)}#sxHub .sxOlBar.s-fix b{background:#e0a030}#sxHub .sxOlBar.s-ok b{background:#2fb36f}#sxHub .sxOlC.s-fixme .sxOlP{color:#d08a14;font-weight:700}#sxHub .sxOlC.s-done .sxOlP{color:#2fb36f}' +
     '#sxHub .sxOlKey{display:flex;flex-wrap:wrap;gap:4px 12px;padding:0 12px 8px;font:600 11px Arial,Helvetica,sans-serif;color:var(--mute)}#sxHub .sxOlKey span{display:inline-flex;align-items:center;gap:5px}#sxHub .sxOlKey i{display:inline-block;width:14px;height:6px;border-radius:3px}#sxHub .sxOlKey .s-prog{background:var(--blue)}#sxHub .sxOlKey .s-fix{background:#e0a030}#sxHub .sxOlKey .s-ok{background:#2fb36f}#sxHub .sxOl.s-shut .sxOlKey{display:none}' +
     '#sxHub .katex{font-size:1.08em;color:inherit}#sxHub .katex-display{margin:.5em 0;overflow-x:auto;overflow-y:hidden;max-width:100%;padding:2px 0;-webkit-overflow-scrolling:touch}#sxHub .katex-display>.katex{white-space:nowrap}',
     '#sxHub .sxOpts.s-tf{display:flex;flex-wrap:wrap;gap:8px}#sxHub .sxOpts.s-tf>.sxBlock{flex:1 1 40%;min-width:0;margin:0}#sxHub .sxOpts.s-tf.s-done>.sxBlock{flex-basis:100%}#sxHub .sxOpts.s-tf .s-L{display:none}#sxHub .sxOpts.s-tf .sxOpt{justify-content:center;text-align:center;font-weight:700;min-height:48px}',
@@ -243,6 +243,7 @@
     '#sxHub .sxRepD{margin:-2px 0 10px;font-size:12.5px;color:var(--mute)}#sxHub .sxRepD summary{cursor:pointer;font-weight:700;color:var(--gold,#c9a84a)}#sxHub .sxRepD ul{margin:6px 0 0;padding-left:18px}#sxHub .sxRepD li{margin:2px 0}#sxHub .sxRepD li.s-me{font-weight:700;color:var(--ink)}',
     '#sxHub .sxCard{container-type:inline-size}#sxHub .sxSbWrap{display:flex;flex-direction:column}#sxHub .sxSbMain{min-width:0}#sxHub .sxSbSide .sxOl{margin:0 0 12px}#sxHub .sxOl.s-shut .sxOlL{display:none}#sxHub .sxSbSide .sxOlLes .sxOlT{white-space:normal}@container (min-width:640px){#sxHub .sxSbWrap{display:grid;grid-template-columns:clamp(230px,32%,340px) minmax(0,1fr);grid-template-areas:"side main";gap:16px;align-items:stretch}#sxHub .sxSbMain{grid-area:main}#sxHub .sxSbSide{grid-area:side;min-width:0}#sxHub .sxSbSide .sxOl{position:sticky;top:10px;margin:0;display:flex;flex-direction:column;max-height:calc(100vh - 20px);max-height:calc(100dvh - 20px)}#sxHub .sxSbSide .sxOl.s-shut .sxOlL,#sxHub .sxSbSide .sxOlL{display:block;max-height:none;flex:1 1 auto;min-height:0}#sxHub .sxSbSide .sxOlTog{pointer-events:none;cursor:default}#sxHub .sxSbSide .sxOlCaret{display:none}#sxHub .sxSbSide .sxOlLes{font-size:13px;padding:7px 10px}#sxHub .sxSbSide .sxOlC{padding:5px 10px 5px 26px;font-size:12.5px}#sxHub .sxSbSide .sxOl.s-shut .sxOlKey{display:flex}#sxHub .sxSbSide .sxOlKey{padding:0 10px 8px}#sxHub .sxSbSide .sxOlT{overflow-wrap:anywhere}#sxHub .sxSbSide .sxOlGrp{padding-left:26px}}',
     '#sxHub .sxCl{border:1px solid var(--line);background:var(--p2);border-radius:8px;padding:12px 14px;margin:0 0 12px}#sxHub .sxClTop{display:flex;flex-wrap:wrap;gap:4px 12px;align-items:baseline;justify-content:space-between}#sxHub .sxClLes{font-weight:700;color:var(--gold,#c9a84a);font-size:14px}#sxHub .sxClMeta,#sxHub .sxClSub{font-size:12px;color:var(--mute)}#sxHub .sxClName{font-weight:700;font-size:16px;line-height:1.35;color:var(--ink);margin:4px 0 8px}#sxHub .sxClProg{height:5px;border-radius:3px;background:var(--line);overflow:hidden;margin:0 0 5px}#sxHub .sxClProg i{display:block;height:100%;background:var(--okln,#45c97a)}',
+    '#sxHub .sxCr{margin:4px 0 10px;padding:10px 12px;border:1px solid var(--line);border-radius:6px;background:var(--p2)}#sxHub .sxCrHd{font-weight:700;margin-bottom:6px}#sxHub .sxCrGo{display:flex;flex-wrap:wrap;gap:8px;margin-top:8px}#sxHub .sxCrPast{display:flex;flex-wrap:wrap;gap:4px 10px;align-items:center;font-size:12.5px;color:var(--mute);margin:4px 0}#sxHub .sxCrR{padding:1px 7px;border-radius:10px;border:1px solid var(--line);white-space:nowrap}#sxHub .sxCrR.s-ok{color:#2fb36f;border-color:#2fb36f}' +
     '#sxHub .sxClDots{display:flex;flex-wrap:wrap;gap:5px;margin:9px 0}#sxHub .sxClDots .sxSq{width:34px;flex:0 0 34px}#sxHub .sxClNav{display:flex;flex-wrap:wrap;gap:8px;align-items:flex-end}#sxHub .sxClSel{display:flex;flex-direction:column;gap:2px;flex:1 1 14rem;min-width:0;font-size:11px;font-weight:700;color:var(--mute);text-transform:uppercase;letter-spacing:.04em}#sxHub .sxClSel select{width:100%;min-width:0;max-width:100%;padding:7px;border:1px solid var(--line);border-radius:5px;background:var(--p);color:var(--ink);font:inherit;font-size:13px;font-weight:400;text-transform:none;letter-spacing:normal}#sxHub .sxClBtns{display:flex;gap:6px;flex:1 1 100%}#sxHub .sxClBtns .sxBtn{flex:1 1 0}',
     '#sxHub .sxQcHead{display:flex;flex-wrap:wrap;gap:8px;align-items:baseline;margin:6px 0 8px}#sxHub .sxQcK{font-size:11px;font-weight:800;letter-spacing:.06em;border:1px solid var(--line);border-radius:4px;padding:2px 6px;color:var(--mute)}#sxHub .sxQcP{font-size:16px;font-weight:700;color:var(--ink)}#sxHub .sxQcCond{margin:0 0 8px;color:var(--mute);font-size:13.5px}',
     '#sxHub .sxQcBoxes{display:grid;grid-template-columns:1fr 1fr;gap:10px;margin:0 0 12px}#sxHub .sxQcBox{border:1px solid var(--line);border-radius:8px;padding:12px 14px;background:var(--p2);font-size:15px;color:var(--ink);display:flex;gap:10px;align-items:baseline;min-width:0;overflow-wrap:anywhere}#sxHub .sxQcN{flex:0 0 auto;display:inline-grid;place-items:center;width:24px;height:24px;border-radius:50%;background:var(--blue);color:#fff;font-weight:800;font-size:12px}',
@@ -1039,7 +1040,7 @@
           var head = '';
           if (multi && groups[j] !== last) { last = groups[j]; head = '<li class="sxOlGrp" aria-hidden="true">' + esc(groups[j] || 'Other') + '</li>'; }
           var cur = e.c === c, all = e.done >= e.n;
-          return head + '<li><button type="button" class="sxOlC' + (cur ? ' s-cur' : '') + (all && !e.bad ? ' s-done' : all ? ' s-fixme' : e.done ? ' s-part' : '') + '" data-clgo="' + e.at + '"' + (cur ? ' aria-current="true"' : '') + '><span class="sxOlN">' + (j + 1) + '.</span><span class="sxOlT">' + esc(e.c.label) + '</span><span class="sxOlP">' + (all && !e.bad ? '✔ ' : '') + e.done + '/' + e.n + '</span>' + sbMBar(e.done, e.n, e.bad) + '</button></li>';
+          return head + '<li><button type="button" class="sxOlC' + (cur ? ' s-cur' : '') + (all && !e.bad ? ' s-done' : all ? ' s-fixme' : e.done ? ' s-part' : '') + '" data-clgo="' + e.at + '"' + (cur ? ' aria-current="true"' : '') + '><span class="sxOlN">' + (j + 1) + '.</span><span class="sxOlT">' + esc(e.c.label) + '</span><span class="sxOlP">' + (all && !e.bad ? '✔ ' : '') + e.done + '/' + e.n + (S.cr && S.cr[e.c.id] && S.cr[e.c.id].length ? ' <small title="Rounds finished">· ' + S.cr[e.c.id].length + (S.cr[e.c.id].length === 1 ? ' round' : ' rounds') + '</small>' : '') + '</span>' + sbMBar(e.done, e.n, e.bad) + '</button></li>';
         }).join('') + '</ol>';
       }
       return row + '</li>';
@@ -1058,6 +1059,49 @@
     if (!list || !cur || !list.clientHeight) return;
     var top = cur.getBoundingClientRect().top - list.getBoundingClientRect().top + list.scrollTop;
     if (top < list.scrollTop || top > list.scrollTop + list.clientHeight - 40) list.scrollTop = Math.max(0, top - 60);
+  }
+  /* Rounds per concept. Each time every question in a concept has an
+     answer, the round's score is kept in S.cr (on this device). A new round
+     clears the concept's answers; a mistakes-only round clears just the
+     questions whose latest answer was wrong. Older attempts stay in history. */
+  function crState() { S.cr = S.cr || {}; S.cra = S.cra || {}; }
+  function crHtml(c, from, to) {
+    crState();
+    var n = 0, done = 0, ok = 0, bad = 0;
+    for (var j = from; j <= to; j++) { n++; var r = visibleRecorded(view[j]); if (r) { done++; if (r.ok) ok++; else bad++; } }
+    var cid = c.id, act = S.cra[cid] || null, list = S.cr[cid] || [];
+    if (n && done >= n && !(act && act.logged)) {
+      var rec = { t: Date.now(), n: n, ok: ok, k: act ? act.k : 'r' };
+      if (act && act.k === 'm' && act.ids) {
+        var redo = 0, fixed = 0;
+        for (var m = from; m <= to; m++) if (act.ids.indexOf(view[m].id) >= 0) { redo++; var rr = visibleRecorded(view[m]); if (rr && rr.ok) fixed++; }
+        rec.rn = redo; rec.rok = fixed;
+      }
+      list = S.cr[cid] = list.concat([rec]).slice(-30);
+      S.cra[cid] = { k: rec.k, t: act ? act.t : 0, logged: true };
+      act = S.cra[cid];
+    }
+    var past = list.length ? '<div class="sxCrPast"><b>Your rounds:</b> ' + list.map(function (x, i) {
+      return '<span class="sxCrR' + (x.ok >= x.n ? ' s-ok' : '') + '">' + (i + 1) + '. ' + (x.k === 'm' ? 'Mistakes ' + (x.rok || 0) + '/' + (x.rn || 0) + ' fixed' : x.ok + '/' + x.n) + '</span>';
+    }).join('') + '</div>' : '';
+    if (!(n && done >= n)) return past;
+    return '<div class="sxCr" role="group" aria-label="Concept finished"><div class="sxCrHd">' + (bad ? '✔ Concept finished: ' + ok + ' of ' + n + ' right now' : '🏆 Concept mastered: all ' + n + ' right') + '</div>' + past +
+      '<div class="sxCrGo">' + (bad ? '<button type="button" class="sxBtn s-main" data-crmis="' + esc(cid) + '">❌ Mistakes only (' + bad + ')</button>' : '') +
+      '<button type="button" class="sxBtn" data-crnew="' + esc(cid) + '">🔁 New round of this concept</button></div></div>';
+  }
+  function crStart(cid, onlyWrong) {
+    crState();
+    var now = Date.now(), ids = [], first = null;
+    view.forEach(function (q) {
+      if (!q.cl || q.cl.id !== cid) return;
+      if (onlyWrong) { var r = visibleRecorded(q); if (!r || r.ok) return; }
+      ids.push(q.id); reopenQuestion(q.id, now); if (!first) first = q.id;
+    });
+    if (!first) return;
+    S.cra[cid] = { k: onlyWrong ? 'm' : 'r', t: now, ids: onlyWrong ? ids : null, logged: false };
+    S.pos[posKey()] = first; liveCancel(); asking = false; shownAt = now; touch(); all();
+    for (var i = 0; i < view.length; i++) if (view[i].id === first) { idx = i; soft(); break; }
+    $('#sxCard').scrollIntoView({ block: 'start' });
   }
   function sbBar(q) {
     var c = q.cl; if (!c) return '';
@@ -1087,6 +1131,7 @@
       dots += '<button class="sxSq' + (view[j].gen ? ' s-gen' : '') + (r ? (r.ok ? ' s-ok' : ' s-bad') : '') + (j === idx ? ' s-cur' : '') + '" data-i="' + j + '" aria-label="Question ' + (j - from + 1) + ' of this concept' + (view[j].gen ? ', generated' : '') + '">' + (j - from + 1) + '</button>';
     }
     var nGen = 0; for (var g2 = from; g2 <= to; g2++) if (view[g2].gen) nGen++;
+    var crBox = crHtml(c, from, to);
     var genAll = (SB.gen || []).length, genHere = 0;
     (SB.gen || []).forEach(function (x) { if (x.cl === c) genHere++; });
     var pct = L.total ? Math.round(100 * L.done / L.total) : 0;
@@ -1096,7 +1141,7 @@
       '<div class="sxClName">' + esc(c.label) + '</div>' +
       '<div class="sxClProg" title="' + L.done + ' of ' + L.total + ' answered in ' + esc(L.short) + '"><i style="width:' + pct + '%"></i></div>' +
       '<div class="sxClSub">Question ' + (idx - from + 1) + ' of ' + (to - from + 1) + ' in this concept' + (nGen ? ' (' + (to - from + 1 - nGen) + ' samplex, <span class="sxGenTxt">' + nGen + ' generated</span>)' : '') + ' · ' + L.done + ' of ' + L.total + ' answered in this lesson</div>' +
-      '<div class="sxClDots">' + dots + '</div>' +
+      '<div class="sxClDots">' + dots + '</div>' + crBox +
       (genAll ? '<div class="sxGenRow"><button type="button" class="sxBtn sxGenBtn' + (S.gen ? ' s-on' : '') + '" data-gen="1" aria-pressed="' + (S.gen ? 'true' : 'false') + '">' + (S.gen ? '✓ Generated questions included' : '➕ Include generated questions') + '</button><span>' + (genHere ? genHere + ' for this concept · ' : 'None for this concept yet · ') + genAll + ' in all, added after the samplex ones</span></div>' : '') +
       '<div class="sxClNav">' +
       '<div class="sxClBtns"><button type="button" class="sxBtn" data-clgo="' + (at > 0 ? all[at - 1].at : '') + '"' + (at > 0 ? '' : ' disabled') + '>◀ Previous concept</button>' +
@@ -4339,6 +4384,7 @@ function comparisonBoxes(parts, neutralFace) {
     if (t.dataset.gen) { S.gen = !S.gen; var keep = view[idx]; touch(); all(); if (keep && view.indexOf(keep) >= 0) { idx = view.indexOf(keep); soft(); } return; }
     if (t.dataset.sbol) { sbOutline = !sbOutline; try { localStorage.setItem('sxSbOutlineM', sbOutline ? '1' : '0'); } catch (e2) {} soft(); var tg = $('.sxOlTog'); if (tg) tg.focus({ preventScroll: true }); return; }
     if (t.dataset.sbles != null) { var lk = +t.dataset.sbles, isOpen = $('[data-sbles="' + lk + '"]').getAttribute('aria-expanded') === 'true'; sbOpen[lk] = !isOpen; soft(); var lb = $('[data-sbles="' + lk + '"]'); if (lb) lb.focus({ preventScroll: true }); return; }
+    if (t.dataset.crnew || t.dataset.crmis) { crStart(t.dataset.crnew || t.dataset.crmis, !!t.dataset.crmis); return; }
     if (t.dataset.clgo) { idx = +t.dataset.clgo; asking = false; shownAt = Date.now(); soft(); touch(); $('#sxCard').scrollIntoView({ block: 'nearest' }); return; }
     if (t.classList.contains('sxTab')) { S.tab = t.dataset.tab; touch(); all(); return; }
     if (t.dataset.more) { chipOpen[t.dataset.more] = !chipOpen[t.dataset.more]; renderFilters(); return; }
