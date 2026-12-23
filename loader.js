@@ -52,7 +52,7 @@
       '<script src="/bmsom-study-tips.js?v=2" defer><\/script>' +
       '<script src="/usmle-hub.js?v=39" defer><\/script>' +
       '<script src="/practice-bank.js?v=2" defer><\/script>' +
-      '<script src="/notes-reader.js?v=5" defer><\/script>' +
+      '<script src="/notes-reader.js?v=6" defer><\/script>' +
       '<script src="/speed.js?v=1" defer><\/script>' +
       '<script src="/ui-fixes.js?v=7" defer><\/script>' +
       '<script src="/owner-lock.js?v=1" defer><\/script>' +
