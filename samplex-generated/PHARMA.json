@@ -4047,7 +4047,7 @@
 "topic": "Autonomic Nervous System",
 "lectureLabel": "Autonomic Nervous System",
 "questionType": "MCQ",
-"stem": "Atropine is contraindicated in an elderly man with:",
+"stem": "**<u>Atropine</u>** is contraindicated in an elderly man with:",
 "choices": {
 "A": "Bronchorrhea",
 "B": "Benign prostatic hyperplasia",
@@ -5117,16 +5117,16 @@
 "choices": {
 "A": "Sweating",
 "B": "Confusion",
-"C": "Tremor and tachycardia",
+"C": "Tremor",
 "D": "Hunger"
 },
 "correctAnswer": "C",
-"correctAnswerText": "Tremor and tachycardia",
+"correctAnswerText": "Tremor",
 "rationale": "Tremor and tachycardia are beta-mediated, so beta blockers hide them; sweating is cholinergic sympathetic and remains.",
 "choiceRationales": {
 "A": "**<u>Sweating</u>** is cholinergic and persists.",
 "B": "**<u>Confusion</u>** is neuroglycopenic.",
-"C": "Correct. Beta blockade hides **<u>tremor and palpitations</u>**.",
+"C": "Correct. Beta blockade hides **<u>tremor</u>** and tachycardia.",
 "D": "**<u>Hunger</u>** is not beta-mediated."
 },
 "questionBankCategory": "GENERATED",
