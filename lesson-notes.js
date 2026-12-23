@@ -7,7 +7,7 @@
   'use strict';
   if (window.__bmsomLessonNotes) return;
   window.__bmsomLessonNotes = true;
-  var VER = '32';
+  var VER = '33';
   var BASE = '/lesson-notes/';
   var IDX = {}, LES = {}, SRCH = {};
   /* Katzung 16e chapters for each lesson (Drive file ids) */
@@ -247,6 +247,10 @@
     '#lnTabs .lnTabArr{flex:0 0 auto;width:38px;height:38px;border-radius:50%;border:1px solid rgba(231,192,120,.45);background:transparent;color:#f5e8cf;font:700 20px/1 system-ui,sans-serif;cursor:pointer;padding:0}#lnTabs .lnTabArr:disabled{opacity:.3;cursor:default}',
     '#lnTabs .lnTabList{flex:1;display:flex;gap:6px;overflow-x:auto;scrollbar-width:none;justify-content:center}#lnTabs .lnTabList::-webkit-scrollbar{display:none}',
     '#lnTabs .lnTabB{flex:0 0 auto;border:1px solid transparent;background:transparent;color:#d9d2c3;border-radius:19px;padding:8px 14px;font:600 14px/1.2 system-ui,sans-serif;cursor:pointer;white-space:nowrap}#lnTabs .lnTabB.on{background:#f5e8cf;color:#1b2330;border-color:#f5e8cf}',
+    '#home .homeHeader.lnHeroRel{position:relative}.lnHeroBtns{position:absolute;right:12px;bottom:10px;z-index:40;display:flex;align-items:center;gap:6px;flex-wrap:nowrap;justify-content:flex-end}',
+    '.lnHeroBtns #bmsomAccountButton.lnAcctTop{margin:0!important;padding:4px 10px!important;font-size:12px!important;line-height:1.3!important;min-height:0!important;border-radius:14px!important;box-shadow:0 2px 8px rgba(0,0,0,.45)!important}',
+    '.lnHeroBtns #bmFriendsSlot{margin:0!important;width:auto!important;flex:0 0 auto;display:flex!important;align-items:center}.lnHeroBtns #mmFriendsControls{display:flex!important;align-items:center;gap:6px;line-height:1.2!important;margin:0!important;padding:0!important;min-height:0!important;height:auto!important}.lnHeroBtns #bmFriendsSlot button,.lnHeroBtns #bmFriendsSlot a{font-size:11.5px!important;padding:4px 10px!important;min-height:0!important;line-height:1.3!important;border-radius:14px!important}',
+    '.lnSticker{position:absolute;left:clamp(8px,1.4vw,18px);top:clamp(8px,1.4vw,16px);width:clamp(54px,7vw,96px);height:auto;z-index:40;transform:rotate(-8deg);filter:drop-shadow(0 4px 10px rgba(0,0,0,.65));pointer-events:none}',
     '.lnHomeTH{display:flex;align-items:baseline;gap:12px;margin:18px 0 8px;padding-bottom:8px;border-bottom:1px solid rgba(231,192,120,.35)}.lnHomeTH span{font:500 clamp(22px,2.4vw,30px)/1.2 "Cinzel",Georgia,serif;color:#f5e8cf}.lnHomeTH small{font:600 12px "DM Sans",Arial,sans-serif;color:#a9a698;letter-spacing:.06em}',
     '.lnOpenCard{display:flex;align-items:center;justify-content:space-between;gap:12px;background:#fff;color:#111;border:1px solid #80c5c5;border-left:5px solid #008b8b;border-radius:10px;padding:12px 14px}.lnOpenCard b{display:block;font:700 16px/1.3 Poppins,Arial,sans-serif;color:#006d6d}.lnOpenCard span{font-size:13px;color:#555}',
     '.lnOpenCard .lnOpenNotes{background:#008b8b!important;color:#fff!important;border-color:#008b8b!important}',
@@ -1024,11 +1028,22 @@
   /* the account button sits in the top header, in place of "Signed in as" */
   function syncAccount() {
     var btn = document.getElementById('bmsomAccountButton'), st = document.getElementById('status');
-    if (!btn || !st || !st.parentNode) return;
-    if (btn.previousElementSibling === st) return;
+    var hero = document.querySelector('#home .homeHeader'), bb = document.querySelector('.brandBar');
+    if (!btn) return;
+    addCss();
     var old = btn.parentNode;
-    addCss(); st.after(btn); btn.classList.add('lnAcctTop'); st.classList.add('lnAcctHid');
-    if (old && old !== st.parentNode && !old.textContent.trim() && !old.querySelector('button,a,img,input')) old.classList.add('lnAcctHid');
+    btn.classList.add('lnAcctTop'); if (st) st.classList.add('lnAcctHid');
+    if (hero) {
+      /* the top bar goes away: its sticker sits on the banner, account and friends in the banner's lower right */
+      hero.classList.add('lnHeroRel');
+      var wrap = hero.querySelector('.lnHeroBtns');
+      if (!wrap) { wrap = document.createElement('div'); wrap.className = 'lnHeroBtns'; hero.appendChild(wrap); }
+      if (btn.parentNode !== wrap) wrap.insertBefore(btn, wrap.firstChild);
+      var lg = bb && bb.querySelector('.brandLogo');
+      if (lg && !hero.querySelector('.lnSticker')) { var im = document.createElement('img'); im.className = 'lnSticker'; im.src = lg.src; im.alt = lg.alt || ''; im.setAttribute('aria-hidden', 'true'); hero.appendChild(im); }
+      if (bb) bb.classList.add('lnAcctHid');
+    } else if (st && st.parentNode && btn.previousElementSibling !== st) st.after(btn);
+    if (old && old !== btn.parentNode && old.classList && !old.classList.contains('lnHeroBtns') && !old.textContent.trim() && !old.querySelector('button,a,img,input')) old.classList.add('lnAcctHid');
   }
   setInterval(function () { syncHomeList(); syncHomeOrder(); syncAccount(); syncTabs(); }, 1500);
   /* keep side lists pinned while the page scrolls, even where a parent stops position:sticky */
