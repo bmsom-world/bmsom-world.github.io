@@ -7,7 +7,7 @@
   'use strict';
   if (window.__bmsomLessonNotes) return;
   window.__bmsomLessonNotes = true;
-  var VER = '20';
+  var VER = '21';
   var BASE = '/lesson-notes/';
   var IDX = {}, LES = {}, SRCH = {};
   /* Katzung 16e chapters for each lesson (Drive file ids) */
@@ -964,11 +964,14 @@
   function addLinks() {
     var card = document.getElementById('sxCard'); if (!card) return;
     var lid = card.getAttribute('data-lid') || '', subj = subjOf(lid) || (card.getAttribute('data-subj') || '').toUpperCase();
-    if (!subj || !lid) return;
+    var tp = (card.getAttribute('data-tp') || '').trim();
+    if (!subj || (!lid && !tp)) return;
     var targets = card.querySelectorAll('.sxWhy:not([data-ln]), .sxXp:not([data-ln]), .sxRat:not([data-ln])');
     if (!targets.length) return;
     targets.forEach(function (t) { t.setAttribute('data-ln', '1'); });
     getIdx(subj).then(function (idx) {
+      /* questions with no lesson id are matched to their lesson by topic name */
+      if (!(idx.lessons && idx.lessons[lid]) && tp && idx.topics) lid = idx.topics[tp] || '';
       var info = idx.lessons && idx.lessons[lid]; if (!info) return;
       searcher(subj, info.slug).then(function (S) {
         addCss();
