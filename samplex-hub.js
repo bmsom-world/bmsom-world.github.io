@@ -158,6 +158,7 @@
     '#sxHub .sxAns{font-weight:700;margin-top:6px;color:var(--ink)}',
     '#sxHub .sxRat{margin-top:8px;font-size:14px;color:var(--ink)}#sxHub .sxRat .s-h{font-weight:700;color:var(--mute);margin-right:6px}',
     '#sxHub .sxXp{margin-top:10px;font-size:14px;background:var(--p2);border:1px solid var(--line);border-radius:6px;padding:10px 12px;color:var(--ink)}',
+    '#sxHub .sxVrA{border-left:4px solid var(--okln);padding:12px 14px;line-height:1.55}#sxHub .sxVrA.s-bad{border-left-color:var(--badln)}#sxHub .sxVrA .sxVrAns{margin:0 0 8px;font-weight:700;color:var(--ink);text-align:left}#sxHub .sxVrA .sxVrT{margin:0}#sxHub .sxVrA .sxVrT+.sxVrT{margin-top:8px}#sxHub .sxVrA .sxVrT p{margin:0}#sxHub .sxVrA .sxVrT p+p{margin-top:6px}',
     '#sxHub .sxXp summary{cursor:pointer;font-weight:700;color:var(--blue)}',
     '#sxHub .sxOl{margin:10px 0 8px;border:1px solid var(--line);border-radius:6px;background:var(--p);overflow:hidden}#sxHub .sxOlTog{display:flex;justify-content:space-between;width:100%;text-align:left;background:none;border:0;padding:9px 12px;font:700 13px Arial,Helvetica,sans-serif;color:var(--ink);cursor:pointer}#sxHub .sxOlL,#sxHub .sxOlCs{list-style:none;margin:0;padding:0}#sxHub .sxOlL{max-height:42vh;overflow:auto;-webkit-overflow-scrolling:touch;border-top:1px solid var(--line)}#sxHub .sxOlLi+.sxOlLi{border-top:1px solid var(--line)}#sxHub .sxOlLes,#sxHub .sxOlC{display:flex;align-items:center;gap:8px;width:100%;background:none;border:0;text-align:left;font:inherit;color:var(--ink);cursor:pointer;min-height:40px}#sxHub .sxOlLes{padding:7px 12px;font-weight:700;font-size:14px}#sxHub .sxOlLi.s-cur>.sxOlLes{color:var(--blue)}#sxHub .sxOlCar{flex:none;width:1em;color:var(--mute)}#sxHub .sxOlC{padding:5px 12px 5px 34px;font-size:13px;color:var(--mute);border-left:3px solid transparent}#sxHub .sxOlC.s-cur{color:var(--ink);font-weight:700;background:var(--p2);border-left-color:var(--blue)}#sxHub .sxOlC.s-done .sxOlP{color:var(--okln);font-weight:700}#sxHub .sxOlC.s-part .sxOlP{color:var(--blue)}#sxHub .sxOlN{flex:none;min-width:1.7em;color:var(--mute);font-weight:700}#sxHub .sxOlT{flex:1;min-width:0}#sxHub .sxOlP{flex:none;font-size:12px;color:var(--mute)}#sxHub .sxOlBar{flex:none;width:56px;height:5px;border-radius:3px;background:var(--line);overflow:hidden;display:block}#sxHub .sxOlBar b{display:block;height:100%;background:var(--blue)}#sxHub .sxOlGrp{padding:7px 12px 2px 34px;font:700 10.5px Arial,Helvetica,sans-serif;letter-spacing:.05em;text-transform:uppercase;color:var(--mute)}' +
     '#sxHub .sxOlLes,#sxHub .sxOlC{flex-wrap:wrap;row-gap:4px}#sxHub .sxOlLes .sxOlBar,#sxHub .sxOlC .sxOlBar{order:9;flex:0 0 calc(100% - 1.7em - 8px);width:auto;height:5px;margin:0 0 2px calc(1.7em + 8px)}#sxHub .sxOlLes .sxOlBar{flex-basis:calc(100% - 2.7em - 16px);margin-left:calc(2.7em + 16px);height:7px}#sxHub .sxOlBar.s-prog b{background:var(--blue)}#sxHub .sxOlBar.s-fix b{background:#e0a030}#sxHub .sxOlBar.s-ok b{background:#2fb36f}#sxHub .sxOlC.s-fixme .sxOlP{color:#d08a14;font-weight:700}#sxHub .sxOlC.s-done .sxOlP{color:#2fb36f}' +
@@ -864,12 +865,16 @@
         set.members.forEach(function (q) { q.rs = set; q.rc = rxLabelN(set.n); });
         sets.push(set);
       });
-      sets.sort(function (u, v) { return v.n - u.n || v.members.length - u.members.length || v.top - u.top; });
+      var sortSets = function () { sets.sort(function (u, v) { return v.n - u.n || v.members.length - u.members.length || v.top - u.top; }); };
+      if (REPF[subj] && REPF[subj].data !== undefined) rxCopies(subj, list, sets);
+      else repLoad(subj, function () { if (RX.sets !== sets) return; rxCopies(subj, list, sets); sortSets(); if (mounted && mounted.subj === subj && SUBJ === subj && !asking && view.length) { computeView(); soft(); } });
+      sortSets();
       RX.sets = sets; RX.ready = true; RXC[key] = RX;
       sbStart(subj, list, key);
       if (!mounted || mounted.subj !== subj || SUBJ !== subj) return;
       if (S.tab === 'rep' || S.tab === 'trend') all(); else if (!asking && view.length) { computeView(); soft(); }
     }
+    repLoad(subj, function () {});
     (function slice() {
       if (RX.job !== job) return;
       var t0 = Date.now();
@@ -882,6 +887,45 @@
       }
       setTimeout(slice, 0);
     })();
+  }
+  /* Retired copies of a question from another batch are not cards, but the
+     samplex sheet lists them in samplex-repeats/<SUBJECT>.json so their batch
+     years still count toward that question's repeats. */
+  var REPF = {};
+  function repLoad(subj, done) {
+    var f = REPF[subj];
+    if (f && f.data !== undefined) return done(f.data);
+    if (f) { f.wait.push(done); return; }
+    f = REPF[subj] = { wait: [done] };
+    var fin = function (d) { f.data = d; f.wait.splice(0).forEach(function (cb) { cb(d); }); };
+    try {
+      fetch('samplex-repeats/' + encodeURIComponent(subj) + '.json?v=1', { cache: 'no-cache' })
+        .then(function (r) { return r.ok ? r.json() : null; }).then(fin, function () { fin(null); });
+    } catch (e) { fin(null); }
+  }
+  function rxCopies(subj, list, sets) {
+    var f = REPF[subj], d = f && f.data;
+    if (!d || !d.copies) return;
+    var byId = {};
+    list.forEach(function (q) { byId[q.id] = q; });
+    Object.keys(d.copies).forEach(function (id) {
+      var q = byId[id], cs = d.copies[id];
+      if (!q || q.gen || !Array.isArray(cs) || !cs.length) return;
+      var labels = {}, add = function (y) { if (y) labels[y[2]] = y; };
+      var set = q.rs;
+      if (set) set.yrs.forEach(function (l) { add(rxYears(l)); });
+      else add(rxYears(q.raw.batchYear) || rxYears(q.raw.samplexBatch) || rxYears(q.raw.sourceYearBatch));
+      cs.forEach(function (c) { add(rxYears(c && c.batchYear)); });
+      var yrs = Object.keys(labels).sort(function (u, v) { return labels[u][1] - labels[v][1] || labels[u][0] - labels[v][0]; });
+      if (yrs.length < 2) return;
+      if (!set) {
+        set = { id: 'rx' + sets.length, members: (q.dm || [q]).slice(), yrs: yrs, n: yrs.length, top: -1 };
+        sets.push(set);
+      }
+      set.yrs = yrs; set.n = yrs.length;
+      set.top = Math.max.apply(null, yrs.map(function (l) { return labels[l][1]; }));
+      set.members.forEach(function (m) { m.rs = set; m.rc = rxLabelN(set.n); });
+    });
   }
   /* The copy shown for a repeat set: the newest batch among those in view. */
   function rxBetter(a, b) { return a.ry !== b.ry ? a.ry > b.ry : a.o < b.o; }
@@ -977,9 +1021,10 @@
           var mem = [], seenG = {}, tps = {};
           (c.ids || []).forEach(function (id) { var q = byId[id]; if (!q || q.cl) return; mem.push(q); tps[q.tp] = (tps[q.tp] || 0) + 1; seenG[q.dg || q.id] = 1; });
           var n = Object.keys(seenG).length;
-          if (n < 2) return;
+          var uncl = /^unclassified$/i.test(String(c.n || '').trim());
+          if (n < (uncl ? 1 : 2)) return;
           var tp = Object.keys(tps).sort(function (u, v) { return tps[v] - tps[u]; })[0];
-          var cl = { tp: tp, label: String(c.n || ''), n: n, lesson: lesson, short: String((data.short && data.short[lesson]) || lesson) };
+          var cl = { tp: tp, label: String(c.n || ''), n: n, uncl: uncl, lesson: lesson, short: String((data.short && data.short[lesson]) || lesson) };
           mem.forEach(function (q) { q.cl = cl; });
           /* every copy of a placed question (the same question asked in other
              batches) joins its concept too, so repeats are never left out */
@@ -991,7 +1036,7 @@
          then the biggest concepts first within each lesson. */
       var LO = Object.keys((data && data.lessons) || {});
       var lo = function (c) { var k = LO.indexOf(c.lesson); return k < 0 ? 999 : k; };
-      clusters.sort(function (u, v) { return lo(u) - lo(v) || (u.lesson < v.lesson ? -1 : u.lesson > v.lesson ? 1 : 0) || v.n - u.n || (u.label < v.label ? -1 : 1); });
+      clusters.sort(function (u, v) { return lo(u) - lo(v) || (u.lesson < v.lesson ? -1 : u.lesson > v.lesson ? 1 : 0) || (u.uncl ? 1 : 0) - (v.uncl ? 1 : 0) || v.n - u.n || (u.label < v.label ? -1 : 1); });
       clusters.forEach(function (c, k) { c.id = 'cl' + k; c.k = k; });
       SB.clusters = clusters; SB.ready = true; SB.none = !clusters.length; SBC[key] = SB;
       if (mounted && mounted.subj === subj && SUBJ === subj && S.tab === 'sbr') all();
@@ -1462,13 +1507,22 @@
   function sxDisplayedChoiceLetters(q, x) {
     return [q.key].concat(x && !x.ok && x.p !== q.key ? [x.p] : []).filter(function(l) { return q.letters.indexOf(l) >= 0; });
   }
+  var vrPend = null;
   function qcBody(q, spec, x, ratioPlan) {
+    vrPend = null;
     var r = q.raw, list = qcButtonsList(q, spec, x);
     var h = '<div class="sxQcOpts" role="group" aria-label="Answer">' + list.map(function (b, k) {
       var cl = x ? (b.letter === q.key ? ' s-ok' : b.letter === x.p ? ' s-bad' : ' s-dim') : '';
       return '<button class="sxOpt sxQcL' + cl + '" data-l="' + b.letter + '"' + (x ? ' disabled' : '') + ' aria-label="' + String.fromCharCode(65 + k) + ': ' + esc(QC_SHOW[b.shown]) + '">' + String.fromCharCode(65 + k) + '</button>';
     }).join('') + '</div>';
     if (!x) return h;
+    if (spec.kind === 'vr') {
+      /* VR: the answer line, its rationale and the explanation are drawn
+         later as one panel (see vrPanel), so nothing more goes here. */
+      var kt = ratioPlan ? ratioPlan.texts[q.key] : r.choiceRationales && r.choiceRationales[q.key];
+      vrPend = { ans: qcAnswerText(q, spec, x), why: kt || '' };
+      return h + '<span class="sxSrOnly">' + (x.ok ? 'Correct. ' : 'Incorrect. ') + '</span>';
+    }
     h += '<span class="sxSrOnly">' + (x.ok ? 'Correct. ' : 'Incorrect. ') + '</span><div class="sxAns">Answer: ' + qcAnswerText(q, spec, x) + '</div>';
     var why = function (l, label) {
       var t = ratioPlan ? ratioPlan.texts[l] : r.choiceRationales && r.choiceRationales[l];
@@ -2532,11 +2586,11 @@
       view.forEach(function (q) { var b = pick[q.dg]; if (!b || rxPick(q, b)) pick[q.dg] = q; });
       view = view.filter(function (q) { return pick[q.dg] === q; });
       view.forEach(function (q) { per[q.cl.id] = (per[q.cl.id] || 0) + 1; });
-      view = view.filter(function (q) { return per[q.cl.id] >= 2; });
+      view = view.filter(function (q) { return per[q.cl.id] >= 2 || q.cl.uncl; });
       if (S.gen && SB.gen && SB.gen.length && SB.subj === SUBJ) {
         var more = S.f.more || [];
         SB.gen.forEach(function (q) {
-          if (!per[q.cl.id] || per[q.cl.id] < 2) return;
+          if (!per[q.cl.id] || (per[q.cl.id] < 2 && !q.cl.uncl)) return;
           var x = visibleRecorded(q);
           if (more.indexOf('Unanswered') >= 0 && x && !stay[q.id]) return;
           if (more.indexOf('Wrong') >= 0 && !(x && !x.ok)) return;
@@ -4031,7 +4085,16 @@ function comparisonBoxes(parts, neutralFace) {
       var diag = !q.open && (worked || plain(mainRatio) || (tf && rImgs.length)) ? teachingDiagram(q) : '';
       var showRImgs = rImgs.length && (tf || tfl || plain(mainRatio).length > 40);
       var tfFig = tfl && typeof tfCuts !== 'undefined' && tfCuts.length ? '<div class="sxFig">' + tfCuts.map(function (c) { return img(c, 'Reference from the trans'); }).join('') + '</div>' : '';
-      if (!q.open && (worked || plain(ratioDisplay) || showRImgs || diag || tfFig)) {
+      if (qcs && qcs.kind === 'vr' && vrPend) {
+        /* one smooth panel: answer, then a single rationale (the choice note
+           and the explanation, the second left out when it says the same) */
+        var vw = plain(vrPend.why), vm = plain(ratioDisplay);
+        html += '<section class="sxXp sxVrA rBlocks ' + (x.ok ? 's-ok' : 's-bad') + '" aria-label="Answer and rationale"><p class="sxVrAns">Answer: ' + vrPend.ans + '</p>' +
+          (vw ? '<div class="sxVrT">' + rationaleRich(vrPend.why) + '</div>' : '') +
+          (vm && vm !== vw ? '<div class="sxVrT">' + sxOptInEquationLines(ratioDisplay, q, x, function (value) { return sxWorkedRationale(value, worked); }) + '</div>' : '') +
+          (showRImgs ? '<div class="sxFig">' + rImgs.map(function (f) { return img(f, 'Rationale figure'); }).join('') + '</div>' : '') + diag + '</section>';
+        vrPend = null;
+      } else if (!q.open && (worked || plain(ratioDisplay) || showRImgs || diag || tfFig)) {
         var ratioLabel = worked ? 'Worked solution' : tf || tfl ? 'Explanation' : 'Full rationale';
         html += '<section class="sxXp rBlocks" aria-label="' + ratioLabel + '">' + (worked || tf || tfl ? '<div class="s-h"><strong>' + ratioLabel + '</strong></div>' : '') + sxOptInEquationLines(ratioDisplay, q, x, function(value){return sxWorkedRationale(value, worked);}) + (showRImgs ? '<div class="sxFig">' + rImgs.map(function (f) { return img(f, 'Rationale figure'); }).join('') + '</div>' : '') + tfFig + diag + '</section>';
       }
