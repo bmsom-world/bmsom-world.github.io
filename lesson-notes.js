@@ -7,7 +7,7 @@
   'use strict';
   if (window.__bmsomLessonNotes) return;
   window.__bmsomLessonNotes = true;
-  var VER = '19';
+  var VER = '20';
   var BASE = '/lesson-notes/';
   var IDX = {}, LES = {}, SRCH = {};
   /* Katzung 16e chapters for each lesson (Drive file ids) */
@@ -158,7 +158,7 @@
     /* ---- trans look (Dino Notes): white page, Arial body, teal Poppins headings ---- */
     '.lnRoot{--ln-ink:#111;--ln-mute:#555;--ln-line:#9aa;--ln-teal:#008b8b;--ln-bar:#80c5c5;--ln-soft:#e6f3f3;color:#111;font:400 15.5px/1.55 Arial,"Helvetica Neue",Helvetica,sans-serif}',
     '.lnRoot .lnHead{position:relative;overflow:hidden;background:#fff;border:0;border-bottom:4px solid #008b8b;border-radius:10px 10px 0 0;padding:16px 120px 14px 18px;margin:0}',
-    '.lnRoot .lnHead::after{content:"PHA";position:absolute;right:0;top:0;bottom:0;width:150px;display:flex;align-items:center;justify-content:flex-end;padding-right:16px;font:800 34px/1 Poppins,Arial,sans-serif;color:#fff;background:linear-gradient(90deg,rgba(0,139,139,0),#008b8b 70%)}',
+    '.lnRoot .lnHead::after{content:attr(data-abbr);position:absolute;right:0;top:0;bottom:0;width:150px;display:flex;align-items:center;justify-content:flex-end;padding-right:16px;font:800 34px/1 Poppins,Arial,sans-serif;color:#fff;background:linear-gradient(90deg,rgba(0,139,139,0),#008b8b 70%)}',
     '.lnRoot .lnHead::before{content:attr(data-lab);display:block;font:700 12.5px/1.2 Poppins,Arial,sans-serif;letter-spacing:.4px;color:#008b8b;margin-bottom:2px}',
     '.lnRoot .lnHead h2{font:700 clamp(20px,3.4vw,27px)/1.2 Poppins,Arial,sans-serif!important;color:#111!important;letter-spacing:0;margin:0 0 4px}',
     '.lnRoot .lnHead .lnMeta{font:500 13px/1.3 Poppins,Arial,sans-serif;color:#222}',
@@ -400,7 +400,8 @@
       default: return '';
     }
   }
-  var SUBJ_LAB = { PHARMA: 'PHARMACOTHERAPEUTICS', PATHO: 'PATHOLOGY' };
+  var SUBJ_LAB = { PHARMA: 'PHARMACOTHERAPEUTICS', PATHO: 'PATHOLOGY' }, SUBJ_ABBR = { PHARMA: 'PHA', PATHO: 'PTL' };
+  function abbrOf(subj) { return SUBJ_ABBR[subj] || String(subj || '').slice(0, 3); }
   function labOf(subj) { return SUBJ_LAB[subj] || String(subj || ''); }
   function bookOf(L) {
     if ((L.subject || 'PHARMA') !== 'PHARMA') return [];
@@ -455,7 +456,7 @@
         (s.b || []).map(function (b) { return blockHtml(b, s.id, ctr, s._slug ? BASE + L.subject + '/img/' + s._slug + '/' : imgBase); }).join('') + '</section>';
     });
     var meta = [L.lecturer, L.date, L.batch ? 'Batch ' + L.batch + ' trans' : ''].filter(Boolean).join(' \u00b7 ');
-    return '<div class="lnHead" data-lab="' + esc(labOf(L.subject || 'PHARMA')) + '"><h2 class="lnTitle" style="color:#111!important;-webkit-text-fill-color:#111!important;opacity:1!important;background:none!important;text-shadow:none!important">' + esc(L.title) + '</h2><div class="lnMeta">' + esc(meta) + '</div></div>' +
+    return '<div class="lnHead" data-lab="' + esc(labOf(L.subject || 'PHARMA')) + '" data-abbr="' + esc(abbrOf(L.subject || 'PHARMA')) + '"><h2 class="lnTitle" style="color:#111!important;-webkit-text-fill-color:#111!important;opacity:1!important;background:none!important;text-shadow:none!important">' + esc(L.title) + '</h2><div class="lnMeta">' + esc(meta) + '</div></div>' +
       '<div class="lnBar"><button type="button" class="lnBtn lnTocBtn">\u2630 Contents</button>' +
       (bookOf(L).length ? '<button type="button" class="lnBtn lnBookBtn" aria-pressed="false" title="Read the matching Katzung chapter">\ud83d\udcd5 Book</button>' : '') +
       '<button type="button" class="lnBtn lnHYBtn" aria-pressed="false" title="Show only the parts asked in 2029 or 2028 or stressed in lecture">\u2605 High yield</button>' +
@@ -707,7 +708,7 @@
     Promise.all([getIdx(subj), getMarks(subj)]).then(function (r) {
       if (!pageOpen) return;
       var host = pg.querySelector('.lnHost');
-      host.innerHTML = '<div class="lnHub"><div class="lnHead" data-lab="' + esc(labOf(subj)) + '"><h2 style="color:#006d6d!important;-webkit-text-fill-color:#006d6d!important;opacity:1!important">Trans Hub</h2><div class="lnMeta">' + Object.keys(r[0].lessons || {}).length + ' lecture notes \u00b7 tap a lesson to read it, or tick two or more to read them together</div></div>' + hubBody(subj, r[0], r[1], false) + '</div>';
+      host.innerHTML = '<div class="lnHub"><div class="lnHead" data-lab="' + esc(labOf(subj)) + '" data-abbr="' + esc(abbrOf(subj)) + '"><h2 style="color:#006d6d!important;-webkit-text-fill-color:#006d6d!important;opacity:1!important">Trans Hub</h2><div class="lnMeta">' + Object.keys(r[0].lessons || {}).length + ' lecture notes \u00b7 tap a lesson to read it, or tick two or more to read them together</div></div>' + hubBody(subj, r[0], r[1], false) + '</div>';
       wireHub(host, subj);
     });
   }
