@@ -161,6 +161,7 @@
     '#sxHub .rBlocks th{font-weight:700;background:var(--p2);color:var(--ink)}',
     '#sxHub .rBlocks>p:last-child,#sxHub .rBlocks>ul:last-child,#sxHub .rBlocks>ol:last-child,#sxHub .rBlocks>.rTable:last-child{margin-bottom:0}',
     '#sxHub .sxWhy .s-h{font-weight:700;margin-right:6px}',
+    '#sxHub .sxLead{margin:4px 0 12px;padding:10px 14px 12px;border:1px solid var(--line);border-left:4px solid var(--blue);border-radius:10px;background:var(--p2);color:var(--ink);text-align:left}#sxHub .sxLeadH{font:700 11.5px/1.3 Arial,Helvetica,sans-serif;letter-spacing:.05em;text-transform:uppercase;color:var(--blue);margin:0 0 5px}#sxHub .sxLeadT{font:400 15px/1.55 Arial,Helvetica,sans-serif}',
     '#sxHub .sxQcWhy{margin:10px 0 0;border-radius:12px;border-left-width:4px;padding:12px 16px}',
     '#sxHub .sxBlock.s-key .sxWhy{border-left-color:var(--okln);background:var(--okrb);color:var(--okrt)}',
     '#sxHub .sxBlock.s-pick .sxWhy{border-left-color:var(--badln);background:var(--badrb);color:var(--badrt)}',
@@ -3519,9 +3520,33 @@
     var remainder = sxmCase(r.stem,hit.directions,hit.caseFoldDirections);
     return remainder!==String(r.stem||'') && sxmNorm(remainder) ? hit : null;
   }
+  /* Dec 25: a case vignette or an instruction line printed before the question
+     ("Case 1: …", "For numbers 22-23: …", "Directions: …") sits in its own box,
+     and the question itself follows it. */
+  var SX_LEAD_RE = /^\s*(?:\d{1,3}\s*[.)]\s*)?((?:case|situation|scenario|vignette)(?:\s*(?:no\.?\s*)?\d+)?(?:\s*\([^)]{1,60}\))?|for\s+(?:items?|nos?\.?|numbers?|questions?)\s*#?\d+\s*(?:-|–|—|to|and|&|,)\s*#?\d+|directions?|instructions?|refer to the previous (?:item|question))\s*[:.—–-]\s*/i;
+  function sxLeadParts(stem) {
+    var s = String(stem || '').replace(/\r\n?/g, '\n').replace(/<br\s*\/?>/gi, '\n');
+    if (/\n\s*\|?\s*:?-{3,}/.test(s)) return null;
+    var m = SX_LEAD_RE.exec(s); if (!m) return null;
+    var label = m[1].replace(/\s+/g, ' ').trim(), body = s.slice(m[0].length).trim(), lead = '', ask = '';
+    var cut = body.lastIndexOf('\n');
+    if (cut > 0) { lead = body.slice(0, cut).trim(); ask = body.slice(cut + 1).trim(); }
+    else {
+      var re = /[.!]\s+(?=[A-Z(])/g, k, at = -1;
+      while ((k = re.exec(body))) if (body.length - (k.index + 1) >= 12) at = k.index + 1;
+      if (at > 0) { lead = body.slice(0, at).trim(); ask = body.slice(at).trim(); }
+    }
+    if (plain(lead).length < 20 || plain(ask).length < 6) return null;
+    var title = /^refer/i.test(label) ? 'From the previous item' : /^for\s/i.test(label) ? label.replace(/^for\s+(?:items?|nos?\.?|numbers?|questions?)/i, 'For numbers').replace(/\s*(?:-|–|—)\s*/, '–') : label.charAt(0).toUpperCase() + label.slice(1).toLowerCase().replace(/\(([^)]*)\)/, function (a) { return a; });
+    if (/^case/i.test(label)) title = 'Case' + label.replace(/^case/i, '');
+    return { title: title, lead: lead, ask: ask };
+  }
+  function sxLeadBox(lp, answered) {
+    return '<section class="sxLead" aria-label="' + esc(lp.title) + '"><div class="sxLeadH">' + esc(lp.title) + '</div><div class="sxLeadT">' + questionFace(lp.lead, answered) + '</div></section>';
+  }
   function sxmBox(label,value,answered) {
     if(!value)return '';
-    return '<section class="sxXp rBlocks" aria-label="'+esc(label)+'"><strong>'+esc(label)+'</strong><div style="white-space:pre-wrap;margin:0 0 .65em">'+(answered&&!/\n\s*\|?\s*:?-{3,}\s*\|/.test(String(value).replace(/<br\s*\/?>/gi,'\n'))?esc(reflow(value)):questionFace(value,false))+'</div></section>';
+    return '<section class="sxLead rBlocks" aria-label="'+esc(label)+'"><div class="sxLeadH">'+esc(label)+'</div><div class="sxLeadT" style="white-space:pre-wrap">'+(answered&&!/\n\s*\|?\s*:?-{3,}\s*\|/.test(String(value).replace(/<br\s*\/?>/gi,'\n'))?esc(reflow(value)):questionFace(value,false))+'</div></section>';
   }
   function sxmActive() {
     var q = view[idx], id = q && q.id;
@@ -4389,7 +4414,7 @@ function comparisonBoxes(parts, neutralFace) {
         '<textarea id="sxFlagNote" maxlength="300" placeholder="Wrong key, typo, missing text, rationale…">' + esc(S.fl[q.id].n || '') + '</textarea>' +
         '<div class="sxFlagAct"><button class="sxBtn" id="sxFlagSave">Save</button><button class="sxBtn" id="sxFlagDel">Remove flag</button></div></div>'
        : flagOn(q.id) ? '<p class="sxFlagShow">⚑ COTE' + (S.fl[q.id].n ? ': ' + esc(S.fl[q.id].n) : '') + '</p>' : '') +
-      (qcs ? qcHead(q, qcs, x) : comparison ? comparisonBoxes(comparison,questionFace)+'<div class="sxQ"><span class="sxN">'+(idx+1)+'.</span>'+(comparison.prompt?questionFace(comparison.prompt,x):'<span class="sxSrOnly">Compare the displayed items.</span>')+'</div>' : caseBox ? sxCaseHeader(caseBox)+'<div class="sxQ"><span class="sxN">' + (idx + 1) + '.</span>' + questionFace(caseBox.prompt,x) + '</div>' : priorBox ? sxPriorHeader(priorBox,!!x)+'<div class="sxQ"><span class="sxN">'+(idx+1)+'.</span>'+questionFace(priorBox.followup,x)+'</div>' : cx ? sxcHead(cx,q)+'<div class="sxQ"><span class="sxN">'+(idx+1)+'.</span>'+questionFace(untangleOptions(sxTFClean(sxSimpleTFStem(printedMatchingStem(cx.prompt),simpleTF),!!tfl),r.choices,q.letters),x)+'</div>' : (function(){var m=sxmKnown(q,true), text=m?sxmCase(r.stem,m.directions,m.caseFoldDirections):r.stem, show=m&&text!==String(r.stem||"");return (show?sxmBox("Instructions",m.directions,x)+sxmBox("Shared case",m.sharedCaseText,x):"")+'<div class="sxQ"><span class="sxN">' + (idx + 1) + '.</span>' + questionFace(show?text:untangleOptions(sxTFClean(sxSimpleTFStem(printedMatchingStem(r.stem),simpleTF),!!tfl),r.choices,q.letters), x) + '</div>';})()) +
+      (qcs ? qcHead(q, qcs, x) : comparison ? comparisonBoxes(comparison,questionFace)+'<div class="sxQ"><span class="sxN">'+(idx+1)+'.</span>'+(comparison.prompt?questionFace(comparison.prompt,x):'<span class="sxSrOnly">Compare the displayed items.</span>')+'</div>' : caseBox ? sxCaseHeader(caseBox)+'<div class="sxQ"><span class="sxN">' + (idx + 1) + '.</span>' + questionFace(caseBox.prompt,x) + '</div>' : priorBox ? sxPriorHeader(priorBox,!!x)+'<div class="sxQ"><span class="sxN">'+(idx+1)+'.</span>'+questionFace(priorBox.followup,x)+'</div>' : cx ? sxcHead(cx,q)+'<div class="sxQ"><span class="sxN">'+(idx+1)+'.</span>'+questionFace(untangleOptions(sxTFClean(sxSimpleTFStem(printedMatchingStem(cx.prompt),simpleTF),!!tfl),r.choices,q.letters),x)+'</div>' : (function(){var m=sxmKnown(q,true), text=m?sxmCase(r.stem,m.directions,m.caseFoldDirections):r.stem, show=m&&text!==String(r.stem||"");var lp=show?null:sxLeadParts(r.stem);return (show?sxmBox("Instructions",m.directions,x)+sxmBox("Shared case",m.sharedCaseText,x):lp?sxLeadBox(lp,x):"")+'<div class="sxQ"><span class="sxN">' + (idx + 1) + '.</span>' + questionFace(show?text:untangleOptions(sxTFClean(sxSimpleTFStem(printedMatchingStem(lp?lp.ask:r.stem),simpleTF),!!tfl),r.choices,q.letters), x) + '</div>';})()) +
       (q.fig.length ? '<div class="sxFig">' + q.fig.map(function (f) { return img(f, 'Question figure'); }).join('') + '</div>' : '');
     if (q.open) {
       if (!x && idOpen) {
