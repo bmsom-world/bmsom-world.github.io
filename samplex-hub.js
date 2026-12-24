@@ -165,7 +165,7 @@
     '#sxHub .sxBlock.s-pick .sxWhy{border-left-color:var(--badln);background:var(--badrb);color:var(--badrt)}',
     '#sxHub .sxCut{margin-top:8px}',
     '#sxHub .sxIdRow{display:flex;gap:8px;flex-wrap:wrap}',
-    '#sxHub .sxHints{margin-top:12px;display:flex;flex-wrap:wrap;gap:8px;align-items:flex-start}',
+    '#sxHub .sxHints{margin-top:12px;display:flex;flex-wrap:wrap;gap:8px;align-items:flex-start}#sxHub .sxHints+.sxPad{margin-top:10px}',
     '#sxHub .sxHint{flex:1 1 100%;background:var(--p2);border-left:4px solid var(--blue);border-radius:0 8px 8px 0;padding:9px 13px;font-size:14px;color:var(--ink)}',
     '#sxHub .sxHint b{color:var(--blue)}',
     '#sxHub .sxFb{margin-top:13px;border-radius:6px;padding:11px 14px;border:1px solid}',
@@ -1397,10 +1397,13 @@
   function padId(q) { return q ? String(q.id) : ''; }
   function padLoad(id) { try { return JSON.parse(localStorage.getItem(PAD_KEY + id) || 'null') || { h: 260, s: [] }; } catch (e) { return { h: 260, s: [] }; } }
   function padSave(id, d) { try { if (!d.s.length && d.h <= 260) localStorage.removeItem(PAD_KEY + id); else localStorage.setItem(PAD_KEY + id, JSON.stringify(d)); } catch (e) {} }
-  function padHtml(q) {
+  function padHtml(q, part) {
     var id = padId(q); if (!id) return '';
     var d = padLoad(id), note = (S.notes && S.notes[id]) || '', has = d.s.length || note;
-    var btn = '<div class="sxPadBar"><button type="button" class="sxBtn sxPadT' + (S.padOn ? ' s-on' : '') + '" data-pad="toggle" aria-expanded="' + (S.padOn ? 'true' : 'false') + '">✏️ Scratchpad' + (has && !S.padOn ? ' · has work' : '') + '</button></div>';
+    var tb = '<button type="button" class="sxBtn sxPadT' + (S.padOn ? ' s-on' : '') + '" data-pad="toggle" aria-expanded="' + (S.padOn ? 'true' : 'false') + '">✏️ Scratchpad' + (has && !S.padOn ? ' · has work' : '') + '</button>';
+    /* part 'btn': the toggle alone, for the row beside the Hint button; part 'pad': the drawing area alone */
+    if (part === 'btn') return tb;
+    var btn = part === 'pad' ? '' : '<div class="sxPadBar"><button type="button" class="sxBtn sxPadT' + (S.padOn ? ' s-on' : '') + '" data-pad="toggle" aria-expanded="' + (S.padOn ? 'true' : 'false') + '">✏️ Scratchpad' + (has && !S.padOn ? ' · has work' : '') + '</button></div>';
     if (!S.padOn) return btn;
     return btn + '<div class="sxPad" data-padid="' + esc(id) + '">' +
       '<div class="sxPadTools" role="toolbar" aria-label="Scratchpad tools">' +
@@ -4422,6 +4425,7 @@ function comparisonBoxes(parts, neutralFace) {
     }
     html += '<div class="sxHints">';
     if (!x && !idOpen && h < 2) html += '<button class="sxBtn" id="sxHintBtn">💡 Hint ' + (h + 1) + '</button>';
+    html += padHtml(view[idx], 'btn');
     if (h >= 1 && (!idOpen || x)) {
       var where = [lessonName(r), r.lecturer ? 'Lecturer: ' + r.lecturer : ''].filter(Boolean).join(' · ');
       html += '<div class="sxHint"><b>Hint 1 · Where to look:</b> ' + esc(where || 'This lesson’s trans') + '</div>';
@@ -4435,6 +4439,7 @@ function comparisonBoxes(parts, neutralFace) {
       } else html += '<div class="sxHint"><b>Hint 2 · Clue:</b> check what the question is asking you to decide.</div>';
     }
     html += '</div>';
+    html += padHtml(view[idx], 'pad');
     if (x) {
       var selfGraded = idOpen && x.selfGrade === true;
       var showFeedbackBox = !selfGraded && !qcs && q.open;
@@ -4485,7 +4490,6 @@ function comparisonBoxes(parts, neutralFace) {
       }
     }
     if (x) html += sxEmpNote(q, SUBJ);
-    html += padHtml(view[idx]);
     html += '<div class="sxNav"><button class="sxNb" id="sxPrev" ' + (idx ? '' : 'disabled') + '>← Prev</button><span class="sxCtr">' + (idx + 1) + ' of ' + view.length + '</span><button class="sxNb" id="sxNext" >' + (idx < view.length - 1 ? 'Next →' : 'Finish ✓') + '</button></div>';
     if(mg&&mg.solo) html='<p class="sxNote"><button type="button" class="sxBtn" data-sxm-grouped="1">Return to grouped matching</button></p>'+html;
     if(mg&&mg.reason) html='<p class="sxNote">'+esc(mg.reason)+'</p>'+html;
