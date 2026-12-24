@@ -29258,12 +29258,12 @@
 },
 "correctAnswer": "A",
 "correctAnswerText": "Co-trimoxazole",
-"rationale": "Co-trimoxazole, doxycycline, clindamycin and linezolid are oral options for community MRSA; beta-lactams other than ceftaroline do not work.",
+"rationale": "Co-trimoxazole, doxycycline, clindamycin (if susceptible) and linezolid are oral options for MRSA skin infection in appropriate patients. Conventional oral beta-lactams listed here do not reliably treat MRSA; specialized IV anti-MRSA cephalosporins include ceftaroline and ceftobiprole.",
 "choiceRationales": {
 "A": "**<u>Co-trimoxazole</u>**: Co-trimoxazole is an oral option for community MRSA, with doxycycline, clindamycin and linezolid.",
-"B": "**<u>Flucloxacillin</u>**, **<u>Amoxicillin</u>** and **<u>Penicillin V</u>**: β-lactams other than ceftaroline do not work against MRSA.",
-"C": "**<u>Flucloxacillin</u>**, **<u>Amoxicillin</u>** and **<u>Penicillin V</u>**: β-lactams other than ceftaroline do not work against MRSA.",
-"D": "**<u>Flucloxacillin</u>**, **<u>Amoxicillin</u>** and **<u>Penicillin V</u>**: β-lactams other than ceftaroline do not work against MRSA."
+"B": "Flucloxacillin, amoxicillin and penicillin V lack reliable MRSA activity.",
+"C": "Flucloxacillin, amoxicillin and penicillin V lack reliable MRSA activity.",
+"D": "Flucloxacillin, amoxicillin and penicillin V lack reliable MRSA activity."
 },
 "questionBankCategory": "GENERATED",
 "origin": "GENERATED",
@@ -29287,11 +29287,11 @@
 },
 "correctAnswer": "D",
 "correctAnswerText": "Ceftaroline",
-"rationale": "Ceftaroline binds the altered PBP2a of MRSA; others do not.",
+"rationale": "Ceftaroline has affinity for the altered PBP2a and is the active drug among the listed alternatives. Ceftobiprole, not among these options, is another anti-MRSA cephalosporin.",
 "choiceRationales": {
-"A": "Ceftriaxone, cefazolin and nafcillin do not bind **<u>PBP2a</u>**.",
-"B": "Ceftriaxone, cefazolin and nafcillin do not bind **<u>PBP2a</u>**.",
-"C": "Ceftriaxone, cefazolin and nafcillin do not bind **<u>PBP2a</u>**.",
+"A": "Ceftriaxone, cefazolin and nafcillin do not adequately inhibit **<u>PBP2a</u>**.",
+"B": "Ceftriaxone, cefazolin and nafcillin do not adequately inhibit **<u>PBP2a</u>**.",
+"C": "Ceftriaxone, cefazolin and nafcillin do not adequately inhibit **<u>PBP2a</u>**.",
 "D": "**<u>Ceftaroline</u>** binds PBP2a."
 },
 "questionBankCategory": "GENERATED",
@@ -29319,10 +29319,10 @@
 },
 "correctAnswer": "A",
 "correctAnswerText": "Histamine release",
-"rationale": "Slowing the infusion and giving an antihistamine prevents it; it is not a true allergy.",
+"rationale": "Vancomycin infusion reaction is usually a rate-related, non-IgE-mediated histamine reaction. Slower infusion reduces its likelihood, and antihistamines can help in selected cases. True vancomycin anaphylaxis can also occur; severe symptoms require urgent evaluation and treatment.",
 "choiceRationales": {
-"A": "**<u>Histamine release</u>**: Rapid infusion triggers direct, non-IgE histamine release; slowing it prevents the reaction.",
-"B": "**<u>An IgE-mediated drug allergy</u>**: It is not a true IgE allergy.",
+"A": "Rapid infusion can induce **<u>non-IgE histamine release</u>**; reducing the infusion rate lowers risk.",
+"B": "The typical infusion reaction is non-IgE-mediated, distinct from true vancomycin anaphylaxis.",
 "C": "**<u>Acute liver toxicity from the drug</u>** and **<u>Acute kidney injury from the drug</u>**: Organ toxicity does not cause the infusion flushing.",
 "D": "**<u>Acute liver toxicity from the drug</u>** and **<u>Acute kidney injury from the drug</u>**: Organ toxicity does not cause the infusion flushing."
 },
@@ -29981,7 +29981,7 @@
 },
 "correctAnswer": "D",
 "correctAnswerText": "Pneumocystis",
-"rationale": "In HIV with low CD4 counts and other immunosuppressed patients, co-trimoxazole prevents Pneumocystis pneumonia and toxoplasmosis.",
+"rationale": "TMP-SMX is preferred for PCP prophylaxis when indicated by CD4 count, ART status and viral suppression; it also prevents toxoplasma encephalitis in Toxoplasma-IgG-positive adults with CD4 below 100 cells/mm³.",
 "choiceRationales": {
 "A": "It does not cover **<u>Pseudomonas</u>**.",
 "B": "It does not prevent **<u>candidiasis</u>**.",
@@ -30010,10 +30010,10 @@
 },
 "correctAnswer": "B",
 "correctAnswerText": "Co-trimoxazole",
-"rationale": "TMP-SMX blocks two steps of folate synthesis; it is also used for PCP prophylaxis when CD4 is below 200.",
+"rationale": "TMP-SMX inhibits two sequential folate-pathway steps and is preferred for PCP treatment. Primary PCP prophylaxis is indicated below CD4 200 cells/mm³ in adults not on ART or initiating ART; in adults established on ART it is indicated below 100 regardless of viral load, or at 100–200 with sustained detectable HIV RNA.",
 "choiceRationales": {
 "A": "**<u>Doxycycline</u>**, **<u>Amoxicillin</u>**: These antibacterials have no useful activity against Pneumocystis.",
-"B": "**<u>Co-trimoxazole</u>**: Co-trimoxazole is first-line for treatment and prophylaxis of Pneumocystis pneumonia.",
+"B": "Co-trimoxazole is preferred for PCP treatment and for prophylaxis when indicated.",
 "C": "**<u>Doxycycline</u>**, **<u>Amoxicillin</u>**: These antibacterials have no useful activity against Pneumocystis.",
 "D": "**<u>Amphotericin B</u>**: Pneumocystis lacks ergosterol, so amphotericin B does not work."
 },
@@ -30134,12 +30134,12 @@
 },
 "correctAnswer": "B",
 "correctAnswerText": "Enterococcus",
-"rationale": "Listeria, atypicals, MRSA (except ceftaroline) and enterococci are cephalosporin gaps.",
+"rationale": "Enterococci are intrinsically resistant to conventional cephalosporins. Several cephalosporins have activity against selected susceptible E. coli, H. influenzae and pneumococci; coverage depends on the agent and isolate. Ceftaroline and ceftobiprole are exceptions to the usual MRSA coverage gap.",
 "choiceRationales": {
-"A": "**<u>E. coli</u>** is usually covered.",
-"B": "**<u>Enterococci</u>** are not covered.",
-"C": "**<u>H. influenzae</u>** is covered.",
-"D": "**<u>Pneumococcus</u>** is covered."
+"A": "Some cephalosporins cover susceptible E. coli.",
+"B": "Enterococci are intrinsically resistant to conventional cephalosporins.",
+"C": "Some cephalosporins cover susceptible H. influenzae.",
+"D": "Some cephalosporins cover susceptible pneumococci."
 },
 "questionBankCategory": "GENERATED",
 "origin": "GENERATED",
@@ -30519,7 +30519,7 @@
 "topic": "Specific Antimicrobials",
 "lectureLabel": "Specific Antimicrobials",
 "questionType": "MCQ",
-"stem": "Which cephalosporin is a common single-dose **<u>surgical prophylaxis</u>** for clean procedures such as cholecystectomy?",
+"stem": "Which cephalosporin is a common single-dose **<u>surgical prophylaxis</u>** when prophylaxis is indicated for biliary procedures such as open cholecystectomy?",
 "choices": {
 "A": "Cefazolin",
 "B": "Ceftaroline",
@@ -30528,9 +30528,9 @@
 },
 "correctAnswer": "A",
 "correctAnswerText": "Cefazolin",
-"rationale": "Cefazolin covers skin flora (staphylococci, streptococci) and is given within 60 minutes before incision; cefoxitin is used when anaerobes are expected (bowel).",
+"rationale": "Cefazolin is commonly given before incision for open biliary surgery and selected high-risk laparoscopic cholecystectomies. Low-risk elective laparoscopic cholecystectomy typically needs no antibiotic prophylaxis. Procedures entering the biliary tract are not classified as clean simply because they are elective.",
 "choiceRationales": {
-"A": "**<u>Cefazolin</u>** is the usual prophylactic agent.",
+"A": "Cefazolin is commonly used when biliary surgical prophylaxis is indicated.",
 "B": "Ceftaroline is reserved for **<u>MRSA</u>** infections.",
 "C": "Ceftazidime and cefepime are **<u>broad antipseudomonal</u>** drugs reserved for treatment.",
 "D": "Ceftazidime and cefepime are **<u>broad antipseudomonal</u>** drugs reserved for treatment."
@@ -30649,11 +30649,11 @@
 },
 "correctAnswer": "A",
 "correctAnswerText": "1 > 2",
-"rationale": "Linezolid is nearly 100% bioavailable orally; oral vancomycin is not absorbed (used only for C. difficile in the gut).",
+"rationale": "Linezolid has nearly complete oral bioavailability. Oral vancomycin is usually poorly absorbed and acts mainly within the bowel, although clinically important systemic absorption can occur with marked colitis or renal insufficiency.",
 "choiceRationales": {
-"A": "**<u>Linezolid</u>** is almost completely absorbed, so item 1 is greater.",
-"B": "Oral vancomycin is **<u>not absorbed</u>**.",
-"C": "Oral vancomycin is **<u>not absorbed</u>**."
+"A": "Linezolid is nearly completely absorbed; its expected oral bioavailability is greater.",
+"B": "Oral vancomycin is usually poorly absorbed.",
+"C": "Oral vancomycin is usually poorly absorbed."
 },
 "questionBankCategory": "GENERATED",
 "origin": "GENERATED",
