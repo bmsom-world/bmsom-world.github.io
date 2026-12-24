@@ -1252,6 +1252,39 @@
     return h + '</div>';
   }
   var sbSide = '';
+  /* Redraw a card by changing only what differs. Replacing the whole card made Safari blank it for a frame,
+     dropped the notes excerpt, links and math that load after a redraw (they flashed off and back on), and
+     reloaded pictures. Each node remembers the markup it came from; an unchanged node is left as it is,
+     with whatever was added to it later. */
+  function sxSrc(n) { return n.nodeType === 1 ? n.outerHTML : n.nodeType === 3 || n.nodeType === 8 ? n.nodeValue : ''; }
+  function sxAttrs(o, n) {
+    var i, a;
+    for (i = o.attributes.length - 1; i >= 0; i--) { a = o.attributes[i].name; if (!n.hasAttribute(a)) o.removeAttribute(a); }
+    for (i = 0; i < n.attributes.length; i++) { a = n.attributes[i]; if (o.getAttribute(a.name) !== a.value) o.setAttribute(a.name, a.value); }
+  }
+  function sxMorphKids(op, np) {
+    var kids = Array.prototype.slice.call(np.childNodes), i, n, o, src;
+    for (i = 0; i < kids.length; i++) {
+      n = kids[i]; o = op.childNodes[i]; src = sxSrc(n);
+      if (o && o.__sxSrc === src) continue;
+      if (o && o.nodeType === n.nodeType && (n.nodeType === 3 || n.nodeType === 8)) { if (o.nodeValue !== n.nodeValue) o.nodeValue = n.nodeValue; o.__sxSrc = src; continue; }
+      if (o && o.nodeType === 1 && n.nodeType === 1 && o.tagName === n.tagName && !/^(CANVAS|TEXTAREA|INPUT|SELECT|IFRAME|VIDEO|AUDIO)$/.test(n.tagName) &&
+          !(n.tagName === 'IMG' && o.getAttribute('src') !== n.getAttribute('src'))) {
+        sxAttrs(o, n); sxMorphKids(o, n); o.__sxSrc = src; continue;
+      }
+      n.__sxSrc = src;
+      if (o) op.replaceChild(n, o); else op.appendChild(n);
+    }
+    while (op.childNodes.length > kids.length) op.removeChild(op.lastChild);
+  }
+  function sxPaint(el, html) {
+    if (!el) return;
+    if (el.__sxHtml === html && el.__sxN === el.childNodes.length && el.__sxF === el.firstChild) return;
+    var t = document.createElement('div');
+    t.innerHTML = html;
+    try { sxMorphKids(el, t); } catch (e) { el.innerHTML = html; }
+    el.__sxHtml = html; el.__sxN = el.childNodes.length; el.__sxF = el.firstChild;
+  }
   function sbWrap(html) {
     var side = S.tab === 'sbr' ? sbSide : '';
     sbSide = '';
@@ -1403,6 +1436,9 @@
     if (!cv) return;
     var id = box.getAttribute('data-padid'), d = padLoad(id), cur = null;
     padDraw(cv, d);
+    /* a card redraw can keep this canvas; then only its saved strokes and id are refreshed */
+    if (cv.__pm) { cv.__pm.id = id; cv.__pm.d = d; if (padPencil) cv.style.touchAction = 'pan-y'; return; }
+    var pm = cv.__pm = { id: id, d: d };
     if (padPencil) cv.style.touchAction = 'pan-y';
     function pt(e) { var b = cv.getBoundingClientRect(); return [Math.round((e.clientX - b.left) / b.width * 1000), Math.round(e.clientY - b.top)]; }
     cv.addEventListener('pointerdown', function (e) {
@@ -1420,13 +1456,14 @@
       c.lineCap = 'round'; c.lineJoin = 'round';
       padStroke(c, { p: cur.p.slice(-6 - 2 * evs.length), e: cur.e }, w);
     });
-    var end = function () { if (!cur) return; d.s.push(cur); cur = null; padSave(id, d); padDraw(cv, d); };
+    var end = function () { if (!cur) return; pm.d.s.push(cur); cur = null; padSave(pm.id, pm.d); padDraw(cv, pm.d); };
     cv.addEventListener('pointerup', end); cv.addEventListener('pointercancel', end);
     cv.addEventListener('touchstart', function (e) { if (!padPencil || (e.touches[0] && e.touches[0].touchType === 'stylus')) e.preventDefault(); }, { passive: false });
     var note = box.querySelector('#sxPadNote');
     if (note) note.addEventListener('input', function () {
       var v = note.value; S.notes = S.notes || {};
-      if (v.trim()) S.notes[id] = v.slice(0, 4000); else delete S.notes[id];
+      var nid = (note.closest('.sxPad') || box).getAttribute('data-padid') || pm.id;
+      if (v.trim()) S.notes[nid] = v.slice(0, 4000); else delete S.notes[nid];
       clearTimeout(padNoteT); padNoteT = setTimeout(touch, 700);
     });
   }
@@ -3277,10 +3314,10 @@
     var pages = Math.max(1, Math.ceil(view.length / GRID_PAGE));
     if (gridPage < 0 || gridPage >= pages) gridPage = Math.floor(idx / GRID_PAGE);
     var from = gridPage * GRID_PAGE, to = Math.min(view.length, from + GRID_PAGE);
-    g.innerHTML = view.slice(from, to).map(function (q, k) {
+    sxPaint(g, view.slice(from, to).map(function (q, k) {
       var i = from + k, x = visibleRecorded(q);
       return '<button class="sxSq ' + (q.gen ? 's-gen ' : '') + (x ? (x.ok ? 's-ok' : 's-bad') : '') + (S.star[q.id] ? ' s-st' : '') + (flagOn(q.id) ? ' s-fl' : '') + (i === idx ? ' s-cur' : '') + '" data-i="' + i + '" title="' + esc(q.yr + ' · ' + q.tp + sxRepeatGridLabel(q, SUBJ)) + '">' + (i + 1) + '</button>';
-    }).join('');
+    }).join(''));
     var gp = $('#sxGpage');
     if (gp) gp.innerHTML = pages > 1
       ? '<button class="sxBtn" data-gp="-1"' + (gridPage ? '' : ' disabled') + ' aria-label="Earlier questions">‹</button><span>' + (from + 1) + '–' + to + ' of ' + view.length + '</span><button class="sxBtn" data-gp="1"' + (gridPage < pages - 1 ? '' : ' disabled') + ' aria-label="Later questions">›</button>'
@@ -3732,7 +3769,7 @@
     html += '</section>';
     html += padHtml(view[g.a]);
     html += '<div class="sxNav"><button class="sxNb" id="sxPrev"' + (g.a === 0 ? ' disabled' : '') + '>← Prev</button><span class="sxCtr">' + (g.a + 1) + '–' + (g.b + 1) + ' of ' + view.length + '</span><button class="sxNb" id="sxNext">' + (g.b === view.length - 1 ? 'Finish ✓' : 'Next →') + '</button></div>';
-    el.innerHTML = sbWrap(html); padMount(); sbOlScroll();
+    sxPaint(el, sbWrap(html)); padMount(); sbOlScroll();
   }
   var sxgDraft = {};
   function sxgCheck() {
@@ -4450,7 +4487,7 @@ function comparisonBoxes(parts, neutralFace) {
     html += '<div class="sxNav"><button class="sxNb" id="sxPrev" ' + (idx ? '' : 'disabled') + '>← Prev</button><span class="sxCtr">' + (idx + 1) + ' of ' + view.length + '</span><button class="sxNb" id="sxNext" >' + (idx < view.length - 1 ? 'Next →' : 'Finish ✓') + '</button></div>';
     if(mg&&mg.solo) html='<p class="sxNote"><button type="button" class="sxBtn" data-sxm-grouped="1">Return to grouped matching</button></p>'+html;
     if(mg&&mg.reason) html='<p class="sxNote">'+esc(mg.reason)+'</p>'+html;
-    el.innerHTML = sbWrap(html); padMount(); sbOlScroll();
+    sxPaint(el, sbWrap(html)); padMount(); sbOlScroll();
     var inp = $('#sxIdIn'); if (inp && document.activeElement && document.activeElement.closest && document.activeElement.closest('#sxHub')) inp.focus({ preventScroll: true });
   }
   /* When the current card was first shown, so an attempt can carry a response

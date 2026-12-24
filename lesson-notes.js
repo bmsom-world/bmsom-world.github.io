@@ -297,7 +297,7 @@
     '.lnHeroBtns #bmsomAccountButton.lnAcctTop{margin:0!important;padding:4px 10px!important;font-size:12px!important;line-height:1.3!important;min-height:0!important;border-radius:14px!important;box-shadow:0 2px 8px rgba(0,0,0,.45)!important}',
     '.lnHeroBtns #bmFriendsSlot{margin:0!important;width:auto!important;flex:0 0 auto;display:flex!important;align-items:center}.lnHeroBtns #mmFriendsControls{display:flex!important;align-items:center;gap:6px;line-height:1.2!important;margin:0!important;padding:0!important;min-height:0!important;height:auto!important}.lnHeroBtns #bmFriendsSlot button,.lnHeroBtns #bmFriendsSlot a{font-size:11.5px!important;padding:4px 10px!important;min-height:0!important;line-height:1.3!important;border-radius:14px!important}',
     '.lnSticker{position:absolute;left:clamp(8px,1.4vw,18px);top:clamp(8px,1.4vw,16px);width:clamp(54px,7vw,96px);height:auto;z-index:40;transform:rotate(-8deg);filter:drop-shadow(0 4px 10px rgba(0,0,0,.65));pointer-events:none}',
-    '#sxHub .sxNav.lnNavPin{position:fixed!important;bottom:0;z-index:2147400000;margin:0!important;padding:8px 12px calc(8px + env(safe-area-inset-bottom))!important;box-sizing:border-box;background:rgba(16,20,52,.96);-webkit-backdrop-filter:blur(8px);backdrop-filter:blur(8px);border-top:1px solid rgba(140,160,255,.35);border-radius:12px 12px 0 0;box-shadow:0 -6px 18px rgba(0,0,0,.45)}.lnNavPh{height:0}',
+    '#sxHub .sxNav{position:-webkit-sticky!important;position:sticky!important;bottom:0;z-index:60;margin-top:14px;padding:8px 12px calc(8px + env(safe-area-inset-bottom));box-sizing:border-box;border-top:1px solid transparent;border-radius:12px 12px 0 0;-webkit-transform:translateZ(0);transform:translateZ(0)}#sxHub .sxNav.lnNavPin{background:rgba(16,20,52,.97);border-top-color:rgba(140,160,255,.35);box-shadow:0 -6px 18px rgba(0,0,0,.45)}.lnNavPh{height:0}',
     ':where(#lnTabs,#lnHome,#lnPage,.lnRoot,.lnHeroBtns) button{width:auto}',
     '#lnHome .lnxTab[hidden],#lnHome .lnHost[hidden]{display:none!important}',
     '.lnTabsBox{background:#fff;color:#1d2530;border-radius:6px;padding:14px;font:400 13.5px/1.45 Arial,Helvetica,sans-serif}.lnTabsBox[hidden]{display:none}.lnTLes+.lnTLes{margin-top:26px}',
@@ -1387,15 +1387,15 @@
   }
   /* home page split into screens: one section shows at a time, picked from the tab bar or its arrows */
   var TABS = [
-    { k: 'tr', l: '\ud83d\udcda Transes', q: ['#lnHome'] },
     { k: 'sx', l: '\ud83e\uddea Samplex', q: ['#sxHub.sxHubHome', '.sxYearBar'] },
+    { k: 'tr', l: '\ud83d\udcda Transes', q: ['#lnHome'] },
     { k: 'gr', l: '\ud83d\udcca Grade Calculator', q: ['#bmsomGradeHub'] },
     { k: 'us', l: '\ud83e\ude7a USMLE', q: ['#usmleHeader', '#home .usHubHome', '.usHubHome'] },
     { k: 'y3', l: '\ud83c\udf93 Year 3', q: ['#year3'] },
     { k: 'kr', l: '\u2728 Other', q: ['#home .krLaunchWrap', '.krLaunchWrap', '#photoCollageHome'] }
   ];
   function tabEls(t) { var out = []; t.q.forEach(function (q) { document.querySelectorAll(q).forEach(function (e) { if (out.indexOf(e) < 0) out.push(e); }); }); return out; }
-  function curTab() { var k = ''; try { k = localStorage.getItem('bmsomHomeTab') || ''; } catch (e) {} return k || 'tr'; }
+  function curTab() { var k = ''; try { k = localStorage.getItem('bmsomHomeTab') || ''; } catch (e) {} return k || 'sx'; }
   function syncTabs(go) {
     var g2 = document.getElementById('homeSubjectGrid'), box = document.getElementById('lnHome');
     if (!g2 || !g2.parentNode || !box) return;
@@ -1513,7 +1513,9 @@
       /* Transes: the bar is sticky (CSS), so the browser keeps it on the bottom edge by itself. Moving a fixed bar
          by measuring went wrong on iPad Safari: the bar slid off screen while scrolling and the up arrow, which
          sits above it, drifted up the page. Here we only note whether it is stuck, for the arrow and the list. */
-      if (nav.closest('#lnHome')) {
+      /* the Samplex bar is sticky too now: a fixed bar had to be measured and re-pinned after every redraw,
+         so it vanished for a moment each time the card changed */
+      if (nav.closest('#lnHome') || nav.closest('#sxHub')) {
         if (ph.style.height !== '0px') ph.style.height = '0px';
         if (nav.style.left || nav.style.width || nav.style.bottom) { nav.style.left = ''; nav.style.width = ''; nav.style.bottom = ''; }
         var nr = nav.getBoundingClientRect(), vh0 = window.innerHeight;
