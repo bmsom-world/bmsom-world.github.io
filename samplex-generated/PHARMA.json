@@ -27406,12 +27406,12 @@
 },
 "correctAnswer": "D",
 "correctAnswerText": "Lacks iodine-related thyroid effects",
-"rationale": "Dronedarone lacks iodine, so thyroid effects are absent; it carries hepatotoxicity and a shorter half-life.",
+"rationale": "Dronedarone is noniodinated and avoids amiodarone's iodine-related thyroid burden. Thyroid adverse events were less frequent, not necessarily impossible, in the DIONYSOS trial (PMID 20384650). Dronedarone has a much shorter half-life and can still cause serious liver injury (MULTAQ US label).",
 "choiceRationales": {
 "A": "**<u>Causes more corneal deposits</u>**: Corneal deposits are typical of amiodarone.",
 "B": "**<u>Causes blue-gray skin discoloration more often</u>**: Blue-gray skin is an amiodarone effect.",
 "C": "**<u>Has a longer elimination half-life</u>**: Dronedarone has a much shorter half-life.",
-"D": "**<u>Lacks iodine-related thyroid effects</u>**: Dronedarone lacks iodine, so thyroid effects are absent, though it can cause liver toxicity."
+"D": "**<u>Lacks iodine-related thyroid effects</u>**: Dronedarone contains no iodine, so it avoids the iodine-mediated mechanism of amiodarone thyroid toxicity. Overall thyroid adverse events are less frequent, not necessarily absent. Hepatotoxicity remains possible."
 },
 "questionBankCategory": "GENERATED",
 "origin": "GENERATED",
@@ -27431,7 +27431,7 @@
 "topic": "Anti-Arrythmic Drugs",
 "lectureLabel": "Anti-Arrythmic Drugs",
 "questionType": "MCQ",
-"stem": "The treatment of choice for **<u>torsades de pointes</u>** is:",
+"stem": "Which drug is used to suppress recurrent **<u>torsades de pointes</u>** due to a prolonged QT interval?",
 "choices": {
 "A": "IV amiodarone loading dose",
 "B": "IV magnesium sulfate",
@@ -27440,9 +27440,9 @@
 },
 "correctAnswer": "B",
 "correctAnswerText": "IV magnesium sulfate",
-"rationale": "Magnesium suppresses early afterdepolarizations; QT-prolonging drugs are stopped.",
+"rationale": "IV magnesium sulfate can suppress recurrent torsades even without hypomagnesemia; withdraw QT-prolonging drugs and correct potassium abnormalities. Sustained polymorphic VT requires immediate unsynchronized shock; magnesium must not delay defibrillation (2025 AHA Adult ALS).",
 "choiceRationales": {
-"B": "**<u>IV magnesium sulfate</u>**: Magnesium suppresses early afterdepolarizations.",
+"B": "**<u>IV magnesium sulfate</u>**: Magnesium helps suppress recurrent torsades related to a long QT, including with normal serum magnesium. Sustained polymorphic VT requires immediate defibrillation.",
 "A": "**<u>IV amiodarone loading dose</u>**, **<u>IV procainamide</u>** and **<u>IV sotalol</u>**: These prolong QT and can worsen torsades.",
 "C": "**<u>IV amiodarone loading dose</u>**, **<u>IV procainamide</u>** and **<u>IV sotalol</u>**: These prolong QT and can worsen torsades.",
 "D": "**<u>IV amiodarone loading dose</u>**, **<u>IV procainamide</u>** and **<u>IV sotalol</u>**: These prolong QT and can worsen torsades."
@@ -27492,7 +27492,7 @@
 "topic": "Anti-Arrythmic Drugs",
 "lectureLabel": "Anti-Arrythmic Drugs",
 "questionType": "MCQ",
-"stem": "A patient develops torsades de pointes; serum magnesium is **<u>normal</u>**. What is given?",
+"stem": "A patient has recurrent torsades de pointes with prolonged QT between episodes; serum magnesium is **<u>normal</u>**. Which medication is used to suppress recurrences?",
 "choices": {
 "A": "IV procainamide",
 "B": "Oral sotalol",
@@ -27501,12 +27501,12 @@
 },
 "correctAnswer": "D",
 "correctAnswerText": "IV magnesium sulfate",
-"rationale": "IV magnesium (about 1–2 g) stops torsades even when serum Mg is normal; QT-prolonging drugs are stopped and potassium corrected.",
+"rationale": "IV magnesium sulfate may suppress recurrent torsades even when serum magnesium is normal. Stop QT-prolonging agents and correct electrolyte disturbances. For sustained polymorphic VT, immediate unsynchronized shock is required (2025 AHA Adult ALS).",
 "choiceRationales": {
 "A": "Procainamide **<u>prolongs the QT</u>** and worsens torsades.",
 "B": "Sotalol is a K⁺ blocker that **<u>causes torsades</u>**.",
 "C": "A normal level does not rule out benefit; **<u>magnesium is still given</u>**.",
-"D": "**<u>Magnesium sulfate</u>** works regardless of the serum level."
+"D": "**<u>Magnesium sulfate</u>** is used to suppress recurrent long-QT torsades even if measured serum magnesium is normal; do not delay defibrillation for sustained polymorphic VT."
 },
 "questionBankCategory": "GENERATED",
 "origin": "GENERATED",
@@ -27612,7 +27612,7 @@
 "topic": "Anti-Arrythmic Drugs",
 "lectureLabel": "Anti-Arrythmic Drugs",
 "questionType": "MCQ",
-"stem": "What is the drug of choice to convert **<u>paroxysmal supraventricular tachycardia</u>** to sinus rhythm?",
+"stem": "A hemodynamically stable adult with regular narrow-complex **<u>paroxysmal supraventricular tachycardia</u>** remains tachycardic after vagal maneuvers. Which drug is preferred for acute conversion?",
 "choices": {
 "A": "Digoxin",
 "B": "Lidocaine",
@@ -27621,11 +27621,11 @@
 },
 "correctAnswer": "C",
 "correctAnswerText": "Adenosine",
-"rationale": "Rapid IV adenosine transiently blocks the AV node, breaking AV-nodal reentry; its half-life is seconds.",
+"rationale": "IV adenosine briefly blocks AV-nodal conduction and terminates AV-node-dependent reentry. For stable regular narrow-complex tachycardia, vagal maneuvers precede adenosine; unstable tachycardia requires prompt synchronized cardioversion (2025 AHA Adult ALS).",
 "choiceRationales": {
 "A": "Digoxin works too slowly and is not used for **<u>acute conversion</u>**.",
 "B": "Lidocaine acts **<u>only on the ventricles</u>**.",
-"C": "**<u>Adenosine</u>** is first-line for PSVT conversion.",
+"C": "**<u>Adenosine</u>** is appropriate for this stable regular narrow-complex tachycardia after vagal maneuvers fail.",
 "D": "Amiodarone is for ventricular arrhythmias and AF, not first-line **<u>PSVT</u>** conversion."
 },
 "questionBankCategory": "GENERATED",
@@ -35567,7 +35567,7 @@
 "topic": "GI Drugs & Pharmaconutrition",
 "lectureLabel": "GI Drugs & Pharmaconutrition",
 "questionType": "MCQ",
-"stem": "A standard **<u>H. pylori</u>** regimen combines a PPI with:",
+"stem": "For an adult with **<u>H. pylori</u>** infection confirmed susceptible to clarithromycin and no penicillin allergy, classic PPI-based clarithromycin triple therapy combines the PPI with:",
 "choices": {
 "A": "Clarithromycin and amoxicillin",
 "B": "An H2 blocker given on its own",
@@ -35576,9 +35576,9 @@
 },
 "correctAnswer": "A",
 "correctAnswerText": "Clarithromycin and amoxicillin",
-"rationale": "Bismuth quadruple therapy is used where clarithromycin resistance is high.",
+"rationale": "Classic clarithromycin triple therapy uses a PPI, clarithromycin and amoxicillin. Under the 2024 ACG guideline it is not empiric first-line therapy when susceptibility is unknown; optimized bismuth quadruple therapy for 14 days is preferred in that setting. Choose regimens according to susceptibility, treatment history and local guidance.",
 "choiceRationales": {
-"A": "Standard triple therapy is a PPI with **<u>clarithromycin</u>** and amoxicillin, or metronidazole if allergic.",
+"A": "With confirmed clarithromycin susceptibility and no penicillin allergy, classic **<u>clarithromycin</u>** triple therapy combines the PPI, clarithromycin and amoxicillin. Do not presume susceptibility or substitute metronidazole automatically in penicillin allergy.",
 "B": "An H2 blocker adds acid suppression but does not eradicate **<u>H. pylori</u>** without antibiotics.",
 "C": "**<u>Misoprostol</u>** protects against NSAID ulcers but has no role in H. pylori eradication.",
 "D": "**<u>Sucralfate</u>** does not kill H. pylori, so it cannot replace the antibiotics."
@@ -37153,7 +37153,7 @@
 "topic": "Thyroid Hormones, Anti-Thyroid & Anti-Osteoporosis Agents",
 "lectureLabel": "Thyroid Hormones, Anti-Thyroid & Anti-Osteoporosis Agents",
 "questionType": "MCQ",
-"stem": "Which **<u>vitamin D</u>** form is used in **<u>chronic kidney disease</u>**?",
+"stem": "Which **<u>vitamin D</u>** form bypasses impaired renal 1-alpha hydroxylation and may be selected for severe, progressive secondary hyperparathyroidism in advanced adult **<u>chronic kidney disease</u>**?",
 "choices": {
 "A": "Ergocalciferol only",
 "B": "25-hydroxyvitamin D only",
@@ -37162,11 +37162,11 @@
 },
 "correctAnswer": "C",
 "correctAnswerText": "Calcitriol",
-"rationale": "Failing kidneys cannot perform 1-alpha hydroxylation.",
+"rationale": "Calcitriol is active 1,25-dihydroxyvitamin D and bypasses reduced renal activation. KDIGO CKD-MBD advises against routine calcitriol use in adults with nondialysis CKD G3a–G5; it may be reserved for severe progressive hyperparathyroidism in G4–G5. Correct nutritional vitamin D deficiency when present.",
 "choiceRationales": {
 "A": "Needs renal **<u>activation</u>**.",
 "B": "Needs renal **<u>activation</u>**.",
-"C": "**<u>Calcitriol</u>** is already active.",
+"C": "**<u>Calcitriol</u>** is already active and bypasses impaired renal activation; it is selected for appropriate CKD-MBD indications, not routine supplementation for every patient with CKD.",
 "D": "Needs renal **<u>activation</u>**."
 },
 "questionBankCategory": "GENERATED",
@@ -37696,7 +37696,7 @@
 "topic": "Pancreatic Hormones and Anti-Diabetic Drugs",
 "lectureLabel": "Pancreatic Hormones and Anti-Diabetic Drugs",
 "questionType": "MCQ",
-"stem": "Which **<u>insulin</u>** is given by IV infusion in diabetic **<u>ketoacidosis</u>**?",
+"stem": "In an adult with severe diabetic **<u>ketoacidosis</u>**, which listed **<u>insulin</u>** is standard for continuous IV infusion?",
 "choices": {
 "A": "Insulin glargine",
 "B": "Regular insulin",
@@ -37705,10 +37705,10 @@
 },
 "correctAnswer": "B",
 "correctAnswerText": "Regular insulin",
-"rationale": "Regular insulin is the only form routinely given IV; potassium must be monitored.",
+"rationale": "Continuous IV regular insulin is standard treatment in severe adult DKA with fluids and electrolyte management. Some rapid-acting analog formulations are also approved for IV use, and subcutaneous rapid-acting insulin can be used in selected uncomplicated mild or moderate adult DKA (2024 international consensus).",
 "choiceRationales": {
 "A": "Glargine is a long-acting **<u>basal insulin</u>** given subcutaneously, not IV.",
-"B": "**<u>Regular insulin</u>** is the one given as a continuous IV infusion in DKA.",
+"B": "**<u>Regular insulin</u>** is the standard continuous IV insulin in severe DKA among these choices. Certain rapid-acting analog formulations may also be given IV.",
 "C": "Detemir is a long-acting **<u>basal insulin</u>** given subcutaneously, not IV.",
 "D": "NPH is a suspension that must not be given IV."
 },
@@ -37725,7 +37725,7 @@
 "topic": "Pancreatic Hormones and Anti-Diabetic Drugs",
 "lectureLabel": "Pancreatic Hormones and Anti-Diabetic Drugs",
 "questionType": "MCQ",
-"stem": "Which insulin is given by **<u>IV infusion</u>** in diabetic ketoacidosis?",
+"stem": "Which listed insulin is standard for continuous **<u>IV infusion</u>** in severe adult diabetic ketoacidosis?",
 "choices": {
 "A": "NPH insulin",
 "B": "Regular insulin",
@@ -37734,10 +37734,10 @@
 },
 "correctAnswer": "B",
 "correctAnswerText": "Regular insulin",
-"rationale": "Only soluble insulins (regular, and rapid analogs) can be given IV; regular insulin is standard in DKA.",
+"rationale": "IV regular insulin is standard for severe adult DKA. Certain rapid-acting analog formulations also have approved IV administration; selected uncomplicated mild or moderate DKA can be treated with close monitoring and subcutaneous rapid-acting analogs (2024 international consensus).",
 "choiceRationales": {
 "A": "**<u>NPH insulin</u>**, **<u>Insulin glargine</u>**, **<u>Insulin degludec</u>**: This intermediate- or long-acting insulin is not given IV.",
-"B": "**<u>Regular insulin</u>**: Regular insulin is soluble and is the standard IV insulin in DKA.",
+"B": "**<u>Regular insulin</u>** is the standard IV insulin in severe adult DKA among these listed preparations; selected rapid-acting analogs also permit IV administration.",
 "C": "**<u>NPH insulin</u>**, **<u>Insulin glargine</u>**, **<u>Insulin degludec</u>**: This intermediate- or long-acting insulin is not given IV.",
 "D": "**<u>NPH insulin</u>**, **<u>Insulin glargine</u>**, **<u>Insulin degludec</u>**: This intermediate- or long-acting insulin is not given IV."
 },
