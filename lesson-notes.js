@@ -7,7 +7,7 @@
   'use strict';
   if (window.__bmsomLessonNotes) return;
   window.__bmsomLessonNotes = true;
-  var VER = '54';
+  var VER = '73';
   var BASE = '/lesson-notes/';
   var IDX = {}, LES = {}, SRCH = {};
   /* Katzung 16e chapters for each lesson (Drive file ids) */
@@ -884,7 +884,7 @@
         var sec = '', secs = pg.querySelectorAll(book ? '.lnBookArt .lnSec' : '.lnBody > .lnArt .lnSec');
         for (var i = 0; i < secs.length; i++) { if (secs[i].getBoundingClientRect().top > 150) break; sec = secs[i].getAttribute('data-sec') || secs[i].id.replace(/^s-/, ''); }
         var tabs = [].slice.call(pg.querySelectorAll('.lnBookTab')), ch = Math.max(0, tabs.findIndex(function (t) { return t.classList.contains('on'); }));
-        var st = { sec: book || tOn ? '' : sec, book: book && !tOn ? 1 : 0, tbl: tOn ? 1 : 0, ch: ch, y: pg.scrollTop };
+        var st = { sec: book ? '' : sec, book: book ? 1 : 0, ch: ch, y: pg.scrollTop };
         try { localStorage.setItem('bmsomNotesAt:' + subj + '/' + slug, JSON.stringify(st)); localStorage.setItem('bmsomNotesLast', subj + '/' + slug); localStorage.setItem('bmsomNotesLast:' + subj, slug); } catch (e) {}
         cloudSave(subj);
         if (!book && sec && !home) { try { history.replaceState(history.state, '', '#notes/' + subj + '/' + slug + '/' + encodeURIComponent(sec)); } catch (e) {} }
