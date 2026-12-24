@@ -1412,9 +1412,8 @@
     var b = '', y = '';
     try { b = localStorage.getItem('bmsomSxBank') || ''; y = localStorage.getItem('bmsom-samplex-hub-year') || ''; } catch (e) {}
     if (b === 'us') return 'us';
-    /* Year 3 is switched off for now (its saved answers stay on the device): a hub left on Year 3 goes back to Year 2 */
-    if (y === '3' && window.bmsomOpenHomeSamplex && !sxBank.moving) { sxBank.moving = 1; setTimeout(function () { window.bmsomOpenHomeSamplex('2'); sxBank.moving = 0; }, 0); }
-    return 'y2';
+    /* Year 3 is back in the Bank picker (its own screen and banner button stay off) */
+    return y === '3' ? 'y3' : 'y2';
   }
   function setBank(b) {
     try { localStorage.setItem('bmsomSxBank', b); } catch (e) {}
@@ -1459,7 +1458,7 @@
         var lab = hl.querySelector('.lnBank');
         if (!lab) {
           lab = document.createElement('label'); lab.className = d[1] + ' lnBank';
-          lab.innerHTML = '<span>Bank</span><select aria-label="Question bank"><option value="y2">Year 2</option><option value="us">USMLE</option></select>';
+          lab.innerHTML = '<span>Bank</span><select aria-label="Question bank"><option value="y2">Year 2</option><option value="y3">Year 3</option><option value="us">USMLE</option></select>';
           lab.querySelector('select').addEventListener('change', function (e) { setBank(e.target.value); });
           var subj = hl.querySelector(d[2]);
           if (subj) subj.before(lab); else hl.appendChild(lab);
