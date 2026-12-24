@@ -3466,6 +3466,23 @@
     var rest=value.slice(n).replace(/^[ \t]+/,'');
     return /\S/.test(rest)?rest:value;
   }
+  /* Dec 25: a choice's own explanation shows under that choice, so a lead-in that only
+     repeats the choice ("**<u>Aspirin</u>**: limits …", "IV nitroglycerin — …") is dropped
+     and the explanation starts with its own first word, capitalized. */
+  function sxNoChoiceLead(value, choice) {
+    if (typeof value !== 'string' || !value) return value;
+    var c = plain(choice).toLowerCase().replace(/\s+/g, ' ').replace(/[.;,]+$/, '').trim();
+    if (!c || /^(?:true|false)$/.test(c)) return value;
+    var m = /^\s*((?:\*\*|__|<(?:u|b|strong|em|i)>)*)([^:\n<>*_—–]{2,90}?)((?:\*\*|__|<\/(?:u|b|strong|em|i)>)*)\s*(?::|\s[—–]\s)\s*/.exec(value);
+    if (!m) return value;
+    var lead = plain(m[2]).toLowerCase().replace(/\s+/g, ' ').trim();
+    if (!lead || lead.split(' ').length > 9) return value;
+    var esc2 = lead.replace(/[.*+?^${}()|[\]\\]/g, '\\$&');
+    if (!(lead === c || new RegExp('(?:^|\\W)' + esc2 + '(?:\\W|$)').test(c) || (lead.length >= 4 && c.indexOf(lead) === 0) || (c.length >= 4 && lead.indexOf(c) === 0))) return value;
+    var rest = value.slice(m[0].length);
+    if (!plain(rest).trim()) return value;
+    return rest.replace(/^((?:\s|\*\*|__|<\/?(?:u|b|strong|em|i)>)*)([a-z])/, function (a, pre, ch) { return pre + ch.toUpperCase(); });
+  }
   function withoutRepeatedChoiceHeading(value, letter, choice) {
     if (typeof value !== 'string' || !/^[A-J]$/.test(letter)) return value;
     var canon = choiceRatioLabelKey(choice);
@@ -3601,6 +3618,7 @@
         var why=plain(ratioPlan.main)||fullImgs.length?'<div class="sxXp rBlocks">'+rationaleRich(ratioPlan.main||'')+fullImgs.map(function(f){return img(f,'Rationale figure');}).join('')+'</div>':'';
         g.ls.forEach(function(l){
           var rt=ratioPlan.texts[l], tied=ratioPlan.labels[l], cl=ratioPlan.cuts[l]||[];
+          if(!tied)rt=sxNoChoiceLead(rt,r.choices&&r.choices[l]);
           if(plain(rt)||cl.length)why+='<div class="sxWhy rBlocks"><strong>'+(tied?'Choices '+esc(tied.join(', ')):l+'.')+'</strong> '+rationaleRich(rt||'')+cl.map(function(c){return '<div class="sxCut">'+img(c,'Reference for choice '+l)+'</div>';}).join('')+'</div>';
         });
         return card+'<p>'+n+'. '+stem+'</p><p class="sxMatchOutcome"><strong>'+(x.ok?'Correct':'Incorrect')+'</strong> · Your answer: '+esc(x.p)+'; correct answer: '+esc(v.key+'. '+g.m.bank[g.ls.indexOf(v.key)])+'</p>'+why+'</div>';
@@ -4448,6 +4466,7 @@ function comparisonBoxes(parts, neutralFace) {
             var clean = withoutRepeatedChoiceHeading(rt, l, r.choices[l]);
             rt = clean !== rt ? clean : withoutComparisonChoiceHeading(rt, l, r.choices[l], r);
           }
+          if (!tied && q.ty !== 'True or False') rt = sxNoChoiceLead(rt, r.choices[l]);
           var cutList = ratioPlan ? ratioPlan.cuts[l] || [] : (q.cut[l] ? [q.cut[l]] : []);
           if (q.vrLike && plain(ratioPlan ? ratioPlan.main : mainRatio)) { rt = ''; cutList = []; }
           if (plain(rt) || cutList.length) {
