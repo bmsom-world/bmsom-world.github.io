@@ -7,7 +7,7 @@
   'use strict';
   if (window.__bmsomLessonNotes) return;
   window.__bmsomLessonNotes = true;
-  var VER = '73';
+  var VER = '74';
   var BASE = '/lesson-notes/';
   var IDX = {}, LES = {}, SRCH = {};
   /* Katzung 16e chapters for each lesson (Drive file ids) */
@@ -1424,7 +1424,25 @@
       if (y !== want && window.bmsomOpenHomeSamplex) window.bmsomOpenHomeSamplex(want);
     }
     syncTabs('sx'); syncBank();
-    setTimeout(function () { syncTabs('sx'); syncBank(); scrollToScreen('sx'); }, 60);
+    setTimeout(function () { syncTabs('sx'); syncBank(); fixGaps(); scrollToScreen('sx'); }, 60);
+  }
+  /* even spacing that does not depend on which stylesheet won: Samplex sits 10px under the banner, and the Bank picker has the same label gap as Subject */
+  function fixGaps() {
+    try {
+      var hb = document.querySelector('#home .homeHeader');
+      var hub = [].filter.call(document.querySelectorAll('#sxHub.sxHubHome,#usHub.usHubHome'), function (h) { return h.offsetParent !== null; })[0];
+      if (hb && hub) {
+        var cur = parseFloat(getComputedStyle(hub).marginTop) || 0;
+        var d = hub.getBoundingClientRect().top - hb.getBoundingClientRect().bottom;
+        if (d > -40 && d < 200 && Math.abs(d - 10) > 1) hub.style.setProperty('margin-top', Math.max(-80, Math.round(cur - (d - 10))) + 'px', 'important');
+      }
+      var g = function (l) { var a = l && l.querySelector('span'), e = l && l.querySelector('select'); if (!a || !e || !e.offsetParent) return null; var ra = a.getBoundingClientRect(), re = e.getBoundingClientRect(); return Math.abs(ra.top - re.top) > 40 ? null : re.left - ra.right; };
+      document.querySelectorAll('.sxHL .lnBank,.usHL .lnBank').forEach(function (lab) {
+        var sub = lab.parentNode.querySelector('.sxSwap:not(.lnBank),.usSwap:not(.lnBank)');
+        var gb = g(lab), gs = g(sub); if (gb == null) return; if (gs == null || gs < 8 || gs > 30) gs = 12;
+        if (Math.abs(gb - gs) > 1) { var sel = lab.querySelector('select'), cm = parseFloat(getComputedStyle(sel).marginLeft) || 0; sel.style.setProperty('margin-left', Math.max(0, Math.round(cm + gs - gb)) + 'px', 'important'); }
+      });
+    } catch (e) {}
   }
   function syncBank() {
     var cur = sxBank();
@@ -1580,7 +1598,7 @@
   }
   /* runs often while the page is drawing so the new home is in place before anything old shows, then settles to every 1.5 s */
   function homeTick() {
-    try { syncHomeList(); syncHomeOrder(); syncAccount(); syncTabs(); syncBank(); } catch (e) {}
+    try { syncHomeList(); syncHomeOrder(); syncAccount(); syncTabs(); syncBank(); fixGaps(); } catch (e) {}
     var h = document.getElementById('home');
     if (document.getElementById('lnTabs') || !h || h.classList.contains('hidden')) document.documentElement.classList.add('lnReady');
   }
@@ -1611,7 +1629,7 @@
   }
   if (window.visualViewport) {
     ['resize', 'scroll'].forEach(function (ev) { window.visualViewport.addEventListener(ev, function () { vvFix(); }, { passive: true }); });
-    window.addEventListener('resize', vvFix); window.addEventListener('orientationchange', function () { setTimeout(vvFix, 300); });
+    window.addEventListener('resize', vvFix); window.addEventListener('resize', function () { setTimeout(fixGaps, 120); }); window.addEventListener('orientationchange', function () { setTimeout(vvFix, 300); });
     setInterval(vvFix, 1000); vvFix();
   }
   function pinNav() {
