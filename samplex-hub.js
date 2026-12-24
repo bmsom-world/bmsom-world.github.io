@@ -2179,7 +2179,7 @@
     if(r.state!==S||r.subj!==SUBJ){liveResume=null;return;}
     if(S.tab!=='sbr'||posKey()!==r.k)return;
     for(var i=0;i<view.length;i++)if(view[i].id===r.id){
-      idx=i;asking=false;shownAt=Date.now();S.pos[posKey()]=r.id;liveResume=null;liveScrollSoon();return;
+      idx=i;asking=false;shownAt=Date.now();S.pos[posKey()]=r.id;liveResume=null;if(!window.performance||performance.now()<25000)liveScrollSoon();return;
     }
   }
   function liveScrollSoon(){
@@ -4498,23 +4498,80 @@ function comparisonBoxes(parts, neutralFace) {
     renderFilters(); renderCard(); renderGrid(); scoreView(); save();
   }
   function soft() { gridPage = -1; renderCard(); renderGrid(); scoreView(); save(); }
-  /* Answering redraws the card, the grid and the side list. On iPad Safari (no scroll anchoring) the
-     redraw briefly changed heights and the page slid up a little. Keep the question card where it was on
-     screen, and stop correcting as soon as the reader scrolls themselves. */
-  function keepPlace(fn) {
-    var c = $('#sxCard'), t0 = c ? c.getBoundingClientRect().top : null;
-    fn();
-    if (t0 == null) return;
-    var want = null;
-    function fix() {
-      if (want != null && Math.abs(window.scrollY - want) > 2) return;
-      var c2 = $('#sxCard'); if (!c2) return;
-      var d = c2.getBoundingClientRect().top - t0;
-      if (Math.abs(d) > 1) window.scrollBy(0, d);
-      want = window.scrollY;
+  /* Dec 24: keeping your place. iPad Safari has no scroll anchoring, so whenever something above what you
+     are reading changes height (the card redrawn after an answer, a notes excerpt or picture arriving late,
+     a sync note), the page slid. We remember one thing on screen (the button you tapped, or whatever sits a
+     third of the way down) and put it back where it was. Scrolls the site makes on purpose (Next, jumping to
+     a question) and your own scrolling are left alone. */
+  var rawScrollBy = window.scrollBy.bind(window), progAt = 0, userAt = 0, tapEl = null, tapAt = 0;
+  (function () {
+    var E = Element.prototype, siv = E.scrollIntoView;
+    E.scrollIntoView = function () { progAt = Date.now(); return siv.apply(this, arguments); };
+    ['scrollTo', 'scrollBy', 'scroll'].forEach(function (k) { var f = window[k]; if (typeof f === 'function') window[k] = function () { progAt = Date.now(); return f.apply(window, arguments); }; });
+    ['touchstart', 'touchmove', 'wheel'].forEach(function (ev) { window.addEventListener(ev, function () { userAt = Date.now(); }, { passive: true, capture: true }); });
+    window.addEventListener('pointerdown', function (e) { var t = e.target && e.target.closest && e.target.closest('#sxHub button, #sxHub [role="button"], #sxHub label, #sxHub input'); if (t) { tapEl = t; tapAt = Date.now(); } }, true);
+  })();
+  function ancKey(el) { return { id: el.id || '', tag: el.tagName, txt: String(el.textContent || '').replace(/\s+/g, ' ').trim().slice(0, 80) }; }
+  function ancFind(a) {
+    if (a.el && a.el.isConnected) return a.el;
+    var k = a.key, hub = document.getElementById('sxHub'); if (!hub) return null;
+    if (k.id) { var byId = document.getElementById(k.id); if (byId) return byId; }
+    if (!k.txt) return null;
+    var best = null, bd = 1e9;
+    hub.querySelectorAll(k.tag).forEach(function (el) {
+      if (String(el.textContent || '').replace(/\s+/g, ' ').trim().slice(0, 80) !== k.txt) return;
+      var d = Math.abs(el.getBoundingClientRect().top - a.top); if (d < bd) { bd = d; best = el; }
+    });
+    return best;
+  }
+  function ancPick(useTap) {
+    var hub = document.getElementById('sxHub'); if (!hub || !hub.getClientRects().length) return null;
+    var el = useTap && tapEl && tapEl.isConnected && Date.now() - tapAt < 1500 ? tapEl : null;
+    if (!el) {
+      var hr = hub.getBoundingClientRect(); if (hr.bottom < 0 || hr.top > innerHeight) return null;
+      el = document.elementFromPoint(Math.round(Math.min(innerWidth - 8, Math.max(8, hr.left + hr.width * 0.6))), Math.round(innerHeight * 0.35));
+      if (!el || !hub.contains(el)) return null;
+      while (el.parentElement && el !== hub && el.getBoundingClientRect().height < 18) el = el.parentElement;
     }
+    return { el: el, top: el.getBoundingClientRect().top, key: ancKey(el) };
+  }
+  function ancFix(a) {
+    var el = ancFind(a); if (!el) return false;
+    var d = el.getBoundingClientRect().top - a.top;
+    if (Math.abs(d) > 1 && Math.abs(d) < innerHeight * 3) rawScrollBy(0, d);
+    a.el = el; a.top = el.getBoundingClientRect().top; return true;
+  }
+  function keepPlace(fn) {
+    var a = ancPick(true);
+    fn();
+    if (!a) return;
+    var want = null;
+    function fix() { if (want != null && Math.abs(window.scrollY - want) > 2) return; if (Date.now() - progAt < 60) return; ancFix(a); want = window.scrollY; keepA = a; }
     fix(); requestAnimationFrame(fix); setTimeout(fix, 150); setTimeout(fix, 450);
   }
+  /* the same for changes nobody tapped for (late pictures, notes excerpts, sync notes): only where the
+     browser does not do it itself */
+  var keepA = null, anchorOn = !(window.CSS && CSS.supports && CSS.supports('overflow-anchor', 'auto')) || /[?&]anchor=1/.test(location.search);
+  if (anchorOn) (function () {
+    var ro = null, mo = null, hubSeen = null, pickT = 0;
+    function guard() {
+      var now = Date.now();
+      if (now - progAt < 600 || now - userAt < 350) { keepA = null; return; }
+      if (!keepA) return;
+      ancFix(keepA);
+    }
+    function repick() { clearTimeout(pickT); pickT = setTimeout(function () { keepA = ancPick(false); }, 160); }
+    window.addEventListener('scroll', function () { if (Date.now() - progAt > 120) userAt = Math.max(userAt, Date.now() - 200); repick(); }, { passive: true });
+    setInterval(function () {
+      var hub = document.getElementById('sxHub');
+      if (hub === hubSeen) { if (!keepA) keepA = ancPick(false); return; }
+      hubSeen = hub; if (ro) ro.disconnect(); if (mo) mo.disconnect();
+      if (!hub) return;
+      if (window.ResizeObserver) { ro = new ResizeObserver(guard); ro.observe(hub); }
+      mo = new MutationObserver(guard); mo.observe(hub, { childList: true, subtree: true });
+      keepA = ancPick(false);
+    }, 700);
+  })();
   /* Every attempt is folded into a small per-question record:
      n attempts, w wrong answers, f first attempt correct, l latest correct.
      Mastery is "latest attempt correct"; first-attempt accuracy is kept
