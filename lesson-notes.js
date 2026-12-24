@@ -1606,7 +1606,7 @@
   }
   window.addEventListener('popstate', function () {
     var h = parseHash(location.hash);
-    if (h) openPage(h.subj, h.slug, h.unit, false); else if (pageOpen) closePage();
+    if (h) { if (!openInTranses(h.subj, h.slug, h.unit)) openPage(h.subj, h.slug, h.unit, false); } else if (pageOpen) closePage();
   });
   /* Dec 24: a notes link opens that lesson and section on the Transes page itself. A small button brings you
      back to where you were (for example the question you were on). The old full-page view stays only as a
@@ -1899,7 +1899,7 @@
       var tries = 0, t = setInterval(function () { if (watchLessons() || ++tries > 120) clearInterval(t); }, 500);
     }
     var h = parseHash(location.hash);
-    if (h) setTimeout(function () { if (!openInTranses(h.subj, h.slug, h.unit)) openPage(h.subj, h.slug, h.unit, false); }, 1500);
+    if (h) { var hTry = 0, hT = setInterval(function () { if (openInTranses(h.subj, h.slug, h.unit)) clearInterval(hT); else if (++hTry > 24) { clearInterval(hT); openPage(h.subj, h.slug, h.unit, false); } }, 500); }
   }
   if (document.readyState === 'loading') document.addEventListener('DOMContentLoaded', boot); else boot();
 })();
