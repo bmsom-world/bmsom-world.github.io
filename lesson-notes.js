@@ -195,6 +195,7 @@
     '.lnDots{display:inline-flex;gap:3px;margin-left:6px;vertical-align:1px}.lnDots i{width:7px;height:7px;border-radius:50%;display:inline-block}.lnDots .d29{background:#e8590c}.lnDots .d28{background:#1098ad}.lnDots .dE{background:#d9a400}',
     '.lnEx{margin:0 0 10px;padding:10px 14px 12px;background:var(--ln-card);border:1px solid #3d5163;border-left:4px solid var(--ln-teal);border-radius:10px;text-align:left;font:400 14.5px/1.55 system-ui,-apple-system,Segoe UI,Roboto,sans-serif}',
     '.lnEx .lnExH{font:700 12.5px/1.35 system-ui,sans-serif;color:var(--ln-teal);margin:0 0 6px;letter-spacing:.2px}',
+    '.lnEx.lnChoiceEx{margin:8px 0 4px;padding:8px 12px 10px;font-size:14px}',
     '.lnEx .lnExSub{font-weight:700;color:var(--ln-rose);margin:8px 0 2px;font-size:13.5px}',
     '.lnEx .lnArt>ul{margin:2px 0 4px}',
     '.lnEx .lnTbl{min-width:0}',
@@ -1944,6 +1945,7 @@
       searcher(subj, info.slug).then(function (S) {
         addCss();
         var stem = (card.querySelector('.sxQ') || {}).textContent || '';
+        var cutJobs = [];
         targets.forEach(function (t) {
           if (!t.isConnected || t.querySelector('.lnLink')) return;
           if (t.classList.contains('sxXp') && fullRatio(t) && excerptInto(t, card, stem, S, subj, info)) return;
@@ -1962,6 +1964,9 @@
             })[0] || null : null;
           }
           if (!hit || hit.sc < 4 || hit.hit < 3) return;
+          /* Dec 25: a choice's trans picture cutout gives way to the matching part of the notes,
+             unless the full explanation already covers that part (done after all targets, below). */
+          if (opt && t.classList.contains('sxWhy') && t.querySelector('.sxCut')) cutJobs.push({ t: t, hit: hit, q: q, own: toks(opt.textContent).filter(function (w) { return w.length > 3; }) });
           var a = document.createElement('a');
           a.className = 'lnLink';
           a.href = '#notes/' + subj + '/' + info.slug + '/' + encodeURIComponent(hit.u.u);
@@ -1970,8 +1975,38 @@
           var row = document.createElement('span'); row.className = 'lnLinkRow'; row.appendChild(a);
           t.appendChild(row);
         });
+        cutJobs.forEach(function (j) { choiceExcerpt(j, card, S, info); });
       });
     });
+  }
+  /* Is this notes part already explained by the question's full explanation? */
+  function mainCovers(card, u) {
+    var main = card.querySelector('.sxXp, .sxRat'); if (!main) return false;
+    var mt = toks(main.textContent || ''), have = {};
+    mt.forEach(function (w) { have[w] = 1; });
+    var ut = toks(u.text).filter(function (w) { return w.length > 3; });
+    if (!ut.length) return false;
+    var seen = {}, n = 0, k = 0;
+    ut.forEach(function (w) { if (seen[w]) return; seen[w] = 1; n++; if (have[w]) k++; });
+    return k / n >= 0.6;
+  }
+  function choiceExcerpt(j, card, S, info) {
+    var t = j.t; if (!t.isConnected || t.querySelector('.lnEx')) return;
+    var top = j.hit.sc, sec = j.hit.u.sec;
+    var picks = S.rank(j.q).filter(function (h) {
+      if (h.u.sec !== sec || h.sc < top * 0.6) return false;
+      var ut = toks(h.u.text + ' ' + h.u.sec.t);
+      return j.own.some(function (w) { return ut.indexOf(w) >= 0; });
+    }).slice(0, 2).map(function (h) { return h.u; }).sort(function (a, b) { return a.i - b.i; });
+    if (!picks.length) picks = [j.hit.u];
+    if (picks.every(function (u) { return mainCovers(card, u); })) return;
+    var body = unitsHtml(S.L, picks); if (!body) return;
+    var ex = document.createElement('div');
+    ex.className = 'lnEx lnRoot lnChoiceEx';
+    ex.innerHTML = '<div class="lnExH">\ud83d\udcd6 ' + esc(S.L.title) + ' \u203a ' + esc((sec.n ? sec.n + ' ' : '') + titleCase(sec.t)) + '</div><div class="lnArt">' + body + '</div>';
+    var cuts = t.querySelectorAll('.sxCut');
+    cuts[0].parentNode.insertBefore(ex, cuts[0]);
+    Array.prototype.forEach.call(cuts, function (c) { c.parentNode.removeChild(c); });
   }
   function fullRatio(t) {
     var lab = (t.getAttribute('aria-label') || '') + ' ' + ((t.querySelector('.s-h') || {}).textContent || '');
