@@ -26380,7 +26380,7 @@
 },
 "correctAnswer": "C",
 "correctAnswerText": "Sensitizing troponin C",
-"rationale": "As a calcium sensitizer, levosimendan strengthens contraction without the arrhythmia risk of raising cell calcium; it also opens K⁺ channels to vasodilate.",
+"rationale": "Levosimendan sensitizes troponin C to calcium and opens ATP-sensitive potassium channels, producing inotropy and vasodilation. Arrhythmias, including ventricular tachycardia, and hypotension can still occur (Medsafe Simdax data sheet).",
 "choiceRationales": {
 "A": "**<u>Stimulating β1 receptors</u>**: β1 stimulation is dobutamine.",
 "B": "**<u>Opening L-type calcium channels</u>**: Levosimendan does not open L-type calcium channels.",
@@ -26533,7 +26533,7 @@
 },
 "correctAnswer": "B",
 "correctAnswerText": "ACE inhibitor",
-"rationale": "Lecture rule: asymptomatic LV systolic dysfunction without MI → ACE inhibitor; with a history of MI → β-blocker.",
+"rationale": "An ACE inhibitor is the best listed option. For asymptomatic LVEF ≤40%, ACE inhibitors and beta blockers are both recommended to help prevent symptomatic HF; a prior MI also strengthens the indications for evidence-based beta blockers and secondary prevention. This is not an either/or treatment rule (2022 AHA/ACC/HFSA guideline, stage B).",
 "choiceRationales": {
 "A": "A loop diuretic treats **<u>congestion</u>**, which this patient does not have.",
 "B": "An **<u>ACE inhibitor</u>** slows progression and remodeling in asymptomatic dysfunction.",
@@ -26930,7 +26930,7 @@
 "topic": "Drugs for Heart Failure",
 "lectureLabel": "Drugs for Heart Failure",
 "questionType": "MCQ",
-"stem": "A patient with HFrEF still has a resting sinus heart rate of 82/min on the maximum tolerated β-blocker. Which drug lowers heart rate **<u>without affecting BP</u>** or contractility?",
+"stem": "An adult with stable symptomatic HFrEF (LVEF 30%) still has a resting sinus heart rate of 82/min on the maximum tolerated β-blocker. Which drug lowers sinus heart rate without directly depressing myocardial contractility?",
 "choices": {
 "A": "Verapamil",
 "B": "Milrinone",
@@ -26939,12 +26939,12 @@
 },
 "correctAnswer": "D",
 "correctAnswerText": "Ivabradine",
-"rationale": "Ivabradine blocks the SA-node funny (If) current, slowing the heart with no effect on BP or inotropy.",
+"rationale": "Ivabradine selectively inhibits the SA-node funny (If) current and slows sinus rate without direct negative inotropy. Blood pressure may change; it is not guaranteed to stay unchanged (US prescribing information).",
 "choiceRationales": {
 "A": "**<u>Verapamil</u>**: Verapamil lowers contractility and BP and is avoided in HFrEF.",
 "B": "**<u>Milrinone</u>**: Milrinone raises contractility and lowers BP.",
 "C": "**<u>Amiodarone</u>**: Amiodarone slows the rate but can also lower BP and contractility.",
-"D": "**<u>Ivabradine</u>**: Ivabradine blocks the SA-node funny current, slowing the heart without changing BP or inotropy."
+"D": "Ivabradine slows SA-node pacemaking without directly reducing myocardial contractility."
 },
 "questionBankCategory": "GENERATED",
 "origin": "GENERATED",
@@ -37304,7 +37304,7 @@
 "topic": "Pancreatic Hormones and Anti-Diabetic Drugs",
 "lectureLabel": "Pancreatic Hormones and Anti-Diabetic Drugs",
 "questionType": "MCQ",
-"stem": "**<u>Glucose</u>** enters the **<u>pancreatic</u>** beta cell mainly through:",
+"stem": "In the classic rodent model, **<u>glucose</u>** enters the **<u>pancreatic</u>** beta cell mainly through:",
 "choices": {
 "A": "SGLT2",
 "B": "GLUT1 only",
@@ -37313,12 +37313,12 @@
 },
 "correctAnswer": "D",
 "correctAnswerText": "GLUT2",
-"rationale": "GLUT2 lets the beta cell sense blood glucose.",
+"rationale": "GLUT2 predominates in rodent pancreatic beta cells. In adult human beta cells, GLUT1 is predominant; GLUT2 is expressed in a smaller subset and can also contribute to glucose sensing (Diabetes 2024, PMID 38775784). This species distinction matters.",
 "choiceRationales": {
 "A": "**<u>SGLT2</u>** is in the kidney.",
-"B": "Not the main beta-cell **<u>transporter</u>**.",
+"B": "GLUT1 predominates in adult human beta cells, with other transporters also contributing; it is not the main transporter in the classic rodent model.",
 "C": "GLUT4 is insulin-responsive in **<u>muscle</u>** and fat.",
-"D": "**<u>GLUT2</u>** is the beta-cell sensor."
+"D": "GLUT2 is the principal glucose transporter in the classic rodent beta-cell model."
 },
 "questionBankCategory": "GENERATED",
 "origin": "GENERATED",
@@ -37362,7 +37362,7 @@
 "topic": "Pancreatic Hormones and Anti-Diabetic Drugs",
 "lectureLabel": "Pancreatic Hormones and Anti-Diabetic Drugs",
 "questionType": "MCQ",
-"stem": "Which glucose transporter lets pancreatic **<u>beta cells</u>** sense blood glucose?",
+"stem": "In the classic rodent model, which glucose transporter lets pancreatic **<u>beta cells</u>** sense blood glucose?",
 "choices": {
 "A": "GLUT2",
 "B": "SGLT2",
@@ -37371,11 +37371,11 @@
 },
 "correctAnswer": "A",
 "correctAnswerText": "GLUT2",
-"rationale": "GLUT2 is a high-capacity, low-affinity transporter in beta cells and liver; GLUT4 is the insulin-responsive transporter in muscle and fat.",
+"rationale": "GLUT2 is the predominant transporter in rodent beta cells. In adult human beta cells, GLUT1 predominates and GLUT2 is expressed in a smaller subset; both contribute to glucose sensing. GLUT4 is the insulin-responsive transporter in muscle and fat (Diabetes 2024, PMID 38775784).",
 "choiceRationales": {
-"A": "**<u>GLUT2</u>** is the beta-cell glucose sensor.",
+"A": "GLUT2 is the principal transporter in the classic rodent beta-cell model.",
 "B": "SGLT2 reabsorbs glucose in the **<u>proximal tubule</u>**.",
-"C": "GLUT1 mediates basal uptake in **<u>red cells and brain</u>**.",
+"C": "GLUT1 mediates basal uptake in many tissues, including red cells and brain, and predominates in adult human beta cells. It is not the classic rodent answer.",
 "D": "GLUT4 moves to the membrane in **<u>muscle and fat</u>** in response to insulin."
 },
 "questionBankCategory": "GENERATED",
