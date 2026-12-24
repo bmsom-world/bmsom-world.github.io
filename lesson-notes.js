@@ -93,7 +93,8 @@
     /* the "N save finishing…" note: saves finish on their own in the background within a few minutes, so show it only when one has failed, and small */
     '#bmsomSyncPill:not(.sp-failed){display:none!important}#bmsomSyncPill.sp-failed{font-size:11px!important;padding:4px 10px!important;gap:6px!important;opacity:.92}',
     /* the walking crew stepped over the pinned Prev / Next bar and covered Next: walk on top of the bar instead */
-    '.mmWalker.walking{bottom:calc(var(--ln-nav-h,0px) + 2px + env(safe-area-inset-bottom,0px))!important}',
+    /* the walking crew sets its own position inline, so lift it with the separate translate property, which adds to its transform */
+    '.mmWalker{translate:0 calc(-1 * var(--ln-nav-h,0px))}',
     '.lnBookOn .lnBody>.lnArt,.lnBookOn .lnToc,.lnBookOn .lnHYBtn,.lnBookOn .lnFindBtn,.lnBookOn .lnTocBtn{display:none!important}.lnBookOn .lnBody{display:block!important}.lnBook{display:none}.lnBookOn .lnBook{display:block}',
     '.lnBookTabs{display:flex;flex-wrap:wrap;gap:6px;align-items:center;margin:0 0 8px}.lnBookTab{appearance:none;border:1px solid #80c5c5;background:#fff;color:#006d6d;border-radius:16px;padding:5px 11px;font:600 12.5px Arial,sans-serif;cursor:pointer}.lnBookTab.on{background:#008b8b;color:#fff;border-color:#008b8b}',
     '.lnBookOpen{margin-left:auto;font:600 12.5px Arial,sans-serif;background:#fff;color:#006d6d!important;border:1px solid #80c5c5;border-radius:16px;padding:5px 11px;text-decoration:none!important}.lnBookF{display:block;width:100%;height:calc(100vh - 210px);min-height:480px;border:0;border-radius:8px;background:#fff}',
