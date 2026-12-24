@@ -90,6 +90,7 @@
     '.lnArt{min-width:0}',
     '.lnSec{scroll-margin-top:70px}',
     '.lnEndMatter{display:none!important}',
+    '.lnOrig{display:none!important}',
     /* the "N save finishing…" note: saves finish on their own in the background within a few minutes, so show it only when one has failed, and small */
     '#bmsomSyncPill:not(.sp-failed){display:none!important}#bmsomSyncPill.sp-failed{font-size:11px!important;padding:4px 10px!important;gap:6px!important;opacity:.92}',
     /* the walking crew stepped over the pinned Prev / Next bar and covered Next: walk on top of the bar instead */
@@ -1878,10 +1879,9 @@
     a.href = '#notes/' + subj + '/' + info.slug + '/' + encodeURIComponent(r[0].u.u);
     a.innerHTML = '<span>Read this in the full notes</span> \u203a';
     var row = document.createElement('span'); row.className = 'lnLinkRow'; row.appendChild(a); ex.appendChild(row);
-    var orig = document.createElement('details'); orig.className = 'lnOrig'; orig.innerHTML = '<summary>Original explanation</summary>';
-    var moved = 0;
-    Array.prototype.slice.call(t.childNodes).forEach(function (n) { if (!keepNode(n)) { if (n.nodeType === 1 || String(n.textContent || '').trim()) { orig.appendChild(n); moved++; } else t.removeChild(n); } });
-    if (moved) ex.appendChild(orig);
+    /* Dec 24: the old "Original explanation" dropdown repeated the notes excerpt, so the original text is
+       dropped once an excerpt is shown. Pictures (the book page image, figures) are kept. */
+    Array.prototype.slice.call(t.childNodes).forEach(function (n) { if (!keepNode(n)) t.removeChild(n); });
     var ans = t.querySelector('.sxVrAns');
     if (ans && ans.parentNode === t) t.insertBefore(ex, ans.nextSibling); else t.insertBefore(ex, t.firstChild);
     t.classList.add('lnHasEx');
