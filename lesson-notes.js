@@ -1237,9 +1237,13 @@
     if (bar.nextElementSibling !== anchor) anchor.parentNode.insertBefore(bar, anchor);
     /* sit close under the banner, whatever empty space the page leaves there */
     var hero = document.querySelector('#home .homeHeader');
+    /* Only while the bar is in its own place. Once the page is scrolled the bar sticks to the top of the
+       screen and the banner has scrolled away, so the gap read then was thousands of pixels: the old code
+       turned that into a huge negative margin every 1.5 s and the whole page jumped up and down. */
     if (hero && hero.offsetParent && bar.offsetParent) {
-      var cur = parseFloat(bar.style.marginTop) || 6, gap = bar.getBoundingClientRect().top - hero.getBoundingClientRect().bottom;
-      if (Math.abs(gap - 8) > 2) bar.style.setProperty('margin-top', Math.min(6, cur - (gap - 8)) + 'px', 'important');
+      var cur = parseFloat(bar.style.marginTop) || 6, br = bar.getBoundingClientRect(), hb = hero.getBoundingClientRect().bottom, gap = br.top - hb;
+      if (br.top > 1 && hb > 0 && Math.abs(gap - 8) > 2) bar.style.setProperty('margin-top', Math.max(-160, Math.min(6, cur - (gap - 8))) + 'px', 'important');
+      else if (cur < -160) bar.style.setProperty('margin-top', '6px', 'important');
     }
     var keyNow = avail.map(function (t) { return t.k; }).join(',') + '|' + k;
     if (bar.dataset.key !== keyNow) {
@@ -1362,6 +1366,37 @@
   window.addEventListener('resize', topBtn);
   window.addEventListener('resize', pinNav);
   setInterval(pinNav, 400);
+  /* Wide screens (iPad landscape, Stage Manager): the side contents list sticks while reading.
+     It used a fixed top, so it slid over the tab bar and the banner when those stay at the top.
+     Measure what is pinned at the top of the screen above the list and start the list below it,
+     and stop it above a pinned Prev / Next bar. */
+  function isPinned(el) {
+    for (; el && el !== document.body && el !== document.documentElement; el = el.parentElement) {
+      var p = getComputedStyle(el).position; if (p === 'fixed' || p === 'sticky') return true;
+    }
+    return false;
+  }
+  function fitToc() {
+    document.querySelectorAll('#lnHome .lnToc, #lnPage .lnToc').forEach(function (toc) {
+      if (!toc.offsetParent || window.innerWidth < 980) { if (toc.style.top) { toc.style.removeProperty('top'); toc.style.removeProperty('max-height'); } return; }
+      var r = toc.getBoundingClientRect(), x = Math.min(window.innerWidth - 2, Math.max(2, r.left + 12)), top = 8;
+      for (var y = 2; y < window.innerHeight * 0.6; y += 8) {
+        var els = document.elementsFromPoint(x, y), hit = null;
+        for (var i = 0; i < els.length; i++) { if (!toc.contains(els[i])) { hit = els[i]; break; } }
+        if (!hit || !isPinned(hit)) break;
+        top = y + 8;
+      }
+      var bot = window.innerHeight;
+      document.querySelectorAll('.lnNavPin').forEach(function (n) { if (!n.getClientRects().length) return; var nr = n.getBoundingClientRect(); if (nr.top < bot && nr.bottom > 0) bot = nr.top; });
+      var mh = Math.max(160, bot - top - 10);
+      if (toc.style.top !== top + 'px') toc.style.setProperty('top', top + 'px', 'important');
+      if (toc.style.maxHeight !== mh + 'px') toc.style.setProperty('max-height', mh + 'px', 'important');
+    });
+  }
+  var tocFrame = 0;
+  window.addEventListener('scroll', function () { if (!tocFrame) tocFrame = requestAnimationFrame(function () { tocFrame = 0; fitToc(); }); }, { passive: true, capture: true });
+  window.addEventListener('resize', fitToc);
+  setInterval(fitToc, 1000);
   window.addEventListener('scroll', pinSides, { passive: true, capture: true });
   window.addEventListener('resize', pinSides);
   function closePage() {
