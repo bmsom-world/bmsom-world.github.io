@@ -89,6 +89,7 @@
     '.lnToc a.on{background:#3a2c1c;color:#ffe3ad!important}',
     '.lnArt{min-width:0}',
     '.lnSec{scroll-margin-top:70px}',
+    '.lnEndMatter{display:none!important}',
     '.lnBookOn .lnBody>.lnArt,.lnBookOn .lnToc,.lnBookOn .lnHYBtn,.lnBookOn .lnFindBtn,.lnBookOn .lnTocBtn{display:none!important}.lnBookOn .lnBody{display:block!important}.lnBook{display:none}.lnBookOn .lnBook{display:block}',
     '.lnBookTabs{display:flex;flex-wrap:wrap;gap:6px;align-items:center;margin:0 0 8px}.lnBookTab{appearance:none;border:1px solid #80c5c5;background:#fff;color:#006d6d;border-radius:16px;padding:5px 11px;font:600 12.5px Arial,sans-serif;cursor:pointer}.lnBookTab.on{background:#008b8b;color:#fff;border-color:#008b8b}',
     '.lnBookOpen{margin-left:auto;font:600 12.5px Arial,sans-serif;background:#fff;color:#006d6d!important;border:1px solid #80c5c5;border-radius:16px;padding:5px 11px;text-decoration:none!important}.lnBookF{display:block;width:100%;height:calc(100vh - 210px);min-height:480px;border:0;border-radius:8px;background:#fff}',
@@ -558,6 +559,21 @@
       b.textContent = on ? '\ud83d\udcd6 Back to trans' : '\ud83d\udcd5 Book';
     };
   }
+  /* 2026-12-24: the trans team's References, Leader/Editor initials and Freedom Wall at the end of a lesson
+     stay in the files but are not shown. Blocks are still rendered (inside a hidden box) so the numbering
+     of later marked units does not shift; hiding stops at the next real heading, such as an Appendix. */
+  var END_START = /^(references?|freedom\s*wall)\b/i, END_PART = /^(references?|freedom\s*wall|leaders?|editors?)\b/i;
+  function endMatter(bs, one) {
+    var out = '', hide = '', on = false;
+    bs.forEach(function (b) {
+      var lab = b && b.t === 'lab' ? String(b.x || '').replace(/[*_]/g, '').trim() : null;
+      if (!on && lab !== null && END_START.test(lab)) on = true;
+      else if (on && lab !== null && !END_PART.test(lab)) { out += '<div class="lnEndMatter" hidden>' + hide + '</div>'; hide = ''; on = false; }
+      if (on) hide += one(b); else out += one(b);
+    });
+    if (hide) out += '<div class="lnEndMatter" hidden>' + hide + '</div>';
+    return out;
+  }
   function lessonHtml(L) {
     var imgBase = BASE + L.subject + '/img/' + L.slug + '/';
     var toc = '', art = '';
@@ -568,7 +584,7 @@
       var ctr = { n: 0 };
       art += '<section class="lnSec lnL' + lvl + '" id="s-' + esc(s.id) + '" data-sec="' + esc(s.id) + '">' +
         (s.id === 'intro' && s.t === 'Overview' ? '' : '<' + tag + '>' + (s.n ? '<span class="lnNum">' + esc(s.n) + '</span>' : '') + esc(titleCase(s.t)) + '</' + tag.split(' ')[0] + '>') +
-        (s.b || []).map(function (b) { return blockHtml(b, s.id, ctr, s._slug ? BASE + L.subject + '/img/' + s._slug + '/' : imgBase); }).join('') + '</section>';
+        endMatter(s.b || [], function (b) { return blockHtml(b, s.id, ctr, s._slug ? BASE + L.subject + '/img/' + s._slug + '/' : imgBase); }) + '</section>';
     });
     var meta = [L.lecturer, L.date, L.batch ? 'Batch ' + L.batch + ' trans' : ''].filter(Boolean).join(' \u00b7 ');
     return '<div class="lnHead" data-lab="' + esc(labOf(L.subject || 'PHARMA')) + '" data-abbr="' + esc(abbrOf(L.subject || 'PHARMA')) + '"><h2 class="lnTitle" style="color:#111!important;-webkit-text-fill-color:#111!important;opacity:1!important;background:none!important;text-shadow:none!important">' + esc(L.title) + '</h2><div class="lnMeta">' + esc(meta) + '</div></div>' +
