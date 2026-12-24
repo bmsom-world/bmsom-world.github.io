@@ -30826,7 +30826,7 @@
 "topic": "Anti-Mycobacterials, Anti-Fungals",
 "lectureLabel": "Anti-Mycobacterials, Anti-Fungals",
 "questionType": "MCQ",
-"stem": "TB is always treated with **<u>multiple drugs</u>** because:",
+"stem": "Why is established active TB disease treated with **<u>multiple drugs</u>**?",
 "choices": {
 "A": "The drugs must be absorbed together",
 "B": "A single drug causes too many side effects",
@@ -30835,12 +30835,12 @@
 },
 "correctAnswer": "D",
 "correctAnswerText": "Spontaneous resistant mutants exist",
-"rationale": "A second drug kills mutants resistant to the first.",
+"rationale": "Active TB requires combination therapy to reduce selection of resistant organisms within a large bacillary population. Latent TB infection is different and can be treated with selected single-drug regimens.",
 "choiceRationales": {
 "A": "**<u>The drugs must be absorbed together</u>**: TB drugs do not need to be absorbed together.",
 "B": "**<u>A single drug causes too many side effects</u>**: Combinations are used to prevent resistance, not to reduce side effects.",
-"C": "**<u>It shortens therapy to about one week</u>**: TB therapy still lasts at least 6 months.",
-"D": "**<u>Spontaneous resistant mutants exist</u>**: Large bacillary populations contain resistant mutants that a single drug would select."
+"C": "Active TB therapy usually takes months; selected eligible adults can receive a 4-month regimen, not one week.",
+"D": "Large bacillary populations may contain spontaneously resistant mutants, which single-agent treatment can select."
 },
 "questionBankCategory": "GENERATED",
 "origin": "GENERATED",
@@ -30855,7 +30855,7 @@
 "topic": "Anti-Mycobacterials, Anti-Fungals",
 "lectureLabel": "Anti-Mycobacterials, Anti-Fungals",
 "questionType": "MCQ",
-"stem": "Why is TB always treated with **<u>several drugs</u>** together?",
+"stem": "Why is active TB disease treated with **<u>several drugs</u>** together?",
 "choices": {
 "A": "Mainly to improve absorption",
 "B": "Because single drugs are never bactericidal",
@@ -30864,7 +30864,7 @@
 },
 "correctAnswer": "D",
 "correctAnswerText": "To prevent selection of resistant mutants",
-"rationale": "Large bacillary loads contain spontaneous mutants resistant to any single drug; fixed-dose combinations improve adherence, not absorption.",
+"rationale": "Combining effective drugs in active TB reduces emergence of resistance. Some latent TB regimens use a single drug; they must not be used for untreated active disease.",
 "choiceRationales": {
 "A": "Combination does not aim at **<u>absorption</u>**.",
 "B": "Isoniazid and rifampicin are **<u>bactericidal</u>** alone.",
@@ -31157,7 +31157,7 @@
 "topic": "Anti-Mycobacterials, Anti-Fungals",
 "lectureLabel": "Anti-Mycobacterials, Anti-Fungals",
 "questionType": "MCQ",
-"stem": "Why is rifabutin preferred over **<u>rifampicin</u>** in HIV patients on **<u>protease inhibitors</u>**?",
+"stem": "Why can rifabutin replace **<u>rifampicin</u>** in selected adults with TB and HIV taking ritonavir-boosted **<u>protease inhibitors</u>**?",
 "choices": {
 "A": "It is cheaper in most settings",
 "B": "It is more potent against TB",
@@ -31166,11 +31166,11 @@
 },
 "correctAnswer": "C",
 "correctAnswerText": "It is a weaker CYP3A4 inducer",
-"rationale": "Rifampicin lowers protease inhibitor levels too much.",
+"rationale": "Rifampicin strongly induces CYP3A4 and can markedly reduce protease-inhibitor exposure. Rifabutin has weaker induction and may be used with selected boosted regimens, but the protease inhibitor can increase rifabutin exposure; dose adjustment and interaction monitoring are required.",
 "choiceRationales": {
 "A": "**<u>It is cheaper in most settings</u>**: Cost is not the reason for the switch.",
 "B": "**<u>It is more potent against TB</u>**: Rifabutin is not more potent against TB.",
-"C": "**<u>It is a weaker CYP3A4 inducer</u>**: Rifabutin induces CYP3A4 less, so protease inhibitor levels stay adequate.",
+"C": "Rifabutin is a weaker CYP3A4 inducer, but dose adjustment and monitoring may still be required.",
 "D": "**<u>It has no hepatotoxic effects</u>**: Rifabutin can still cause hepatotoxicity and other effects."
 },
 "questionBankCategory": "GENERATED",
@@ -31215,7 +31215,7 @@
 "topic": "Anti-Mycobacterials, Anti-Fungals",
 "lectureLabel": "Anti-Mycobacterials, Anti-Fungals",
 "questionType": "MCQ",
-"stem": "Rifampicin causes antiretroviral failure in HIV patients mainly by:",
+"stem": "Rifampicin can reduce the effectiveness of susceptible antiretroviral regimens in adults with HIV mainly by:",
 "choices": {
 "A": "Inhibiting viral reverse transcriptase",
 "B": "Inducing CYP450 enzymes",
@@ -31224,12 +31224,12 @@
 },
 "correctAnswer": "B",
 "correctAnswerText": "Inducing CYP450 enzymes",
-"rationale": "Rifampicin is a strong CYP3A4 inducer; rifabutin is a weaker inducer and is substituted with protease inhibitors.",
+"rationale": "Rifampicin induces drug-metabolizing enzymes including CYP3A4 and transport pathways, lowering exposure to susceptible antiretrovirals. Some combinations require dose adjustment, substitution with rifabutin, or avoidance; the specific ARV regimen determines management.",
 "choiceRationales": {
 "A": "**<u>Inhibiting viral reverse transcriptase</u>**: Rifampicin has no action on viral reverse transcriptase.",
-"B": "**<u>Inducing CYP450 enzymes</u>**: Rifampicin induces CYP3A4 and lowers antiretroviral levels.",
-"C": "**<u>Blocking ART absorption</u>**, **<u>Increasing ART renal excretion</u>**: The interaction is through metabolism, not absorption or renal excretion.",
-"D": "**<u>Blocking ART absorption</u>**, **<u>Increasing ART renal excretion</u>**: The interaction is through metabolism, not absorption or renal excretion."
+"B": "Rifampicin induces drug-metabolizing enzymes, lowering exposure to susceptible antiretrovirals.",
+"C": "The principal mechanism among these choices is enzyme induction.",
+"D": "The principal mechanism among these choices is enzyme induction."
 },
 "questionBankCategory": "GENERATED",
 "origin": "GENERATED",
@@ -31337,7 +31337,7 @@
 "topic": "Anti-Mycobacterials, Anti-Fungals",
 "lectureLabel": "Anti-Mycobacterials, Anti-Fungals",
 "questionType": "MCQ",
-"stem": "Which first-line TB drugs are **<u>hepatotoxic</u>**?",
+"stem": "Which three first-line TB drugs are the major causes of drug-induced **<u>hepatotoxicity</u>**?",
 "choices": {
 "A": "None of the first-line TB drugs",
 "B": "Ethambutol and streptomycin only",
@@ -31346,12 +31346,12 @@
 },
 "correctAnswer": "D",
 "correctAnswerText": "Isoniazid, rifampicin and PZA",
-"rationale": "Ethambutol is not hepatotoxic and can be continued during an LFT flare.",
+"rationale": "Isoniazid, rifampicin and pyrazinamide are the major hepatotoxic first-line drugs. Ethambutol is less often associated with liver injury, although rare serious hepatotoxicity is reported in its prescribing information. Suspected significant drug-induced hepatitis requires prompt evaluation; do not continue an ineffective single-agent TB regimen.",
 "choiceRationales": {
 "A": "**<u>None of the first-line TB drugs</u>**: Three first-line drugs are hepatotoxic.",
-"B": "**<u>Ethambutol and streptomycin only</u>**, **<u>Ethambutol alone, at high doses</u>**: Ethambutol is not hepatotoxic and is continued during a liver flare.",
-"C": "**<u>Ethambutol and streptomycin only</u>**, **<u>Ethambutol alone, at high doses</u>**: Ethambutol is not hepatotoxic and is continued during a liver flare.",
-"D": "**<u>Isoniazid, rifampicin and PZA</u>**: Isoniazid, rifampicin and pyrazinamide are the hepatotoxic first-line drugs."
+"B": "Ethambutol is less commonly hepatotoxic, and streptomycin is mainly associated with ototoxicity and renal injury.",
+"C": "Ethambutol may rarely cause liver injury but is not the main hepatotoxic component of standard HRZE.",
+"D": "Isoniazid, rifampicin and pyrazinamide are the main hepatotoxic first-line agents."
 },
 "questionBankCategory": "GENERATED",
 "origin": "GENERATED",
@@ -31375,11 +31375,11 @@
 },
 "correctAnswer": "C",
 "correctAnswerText": "Ethambutol",
-"rationale": "Isoniazid, rifampicin and pyrazinamide are hepatotoxic; in severe injury, ethambutol (with streptomycin or a fluoroquinolone) can be continued while others are stopped and reintroduced one at a time.",
+"rationale": "Among these first-line drugs, ethambutol is least commonly associated with clinically significant hepatic injury, but the risk is not zero. For suspected major drug-induced hepatitis, the hepatotoxic drugs require urgent clinician review and interruption when indicated, with a TB specialist directing a safe multidrug interim regimen and reintroduction.",
 "choiceRationales": {
 "A": "Isoniazid, rifampicin and pyrazinamide are all **<u>hepatotoxic</u>**.",
 "B": "Isoniazid, rifampicin and pyrazinamide are all **<u>hepatotoxic</u>**.",
-"C": "**<u>Ethambutol</u>** is not hepatotoxic.",
+"C": "Ethambutol is less likely to cause liver injury than the other options, but rare severe liver toxicity has been reported.",
 "D": "Isoniazid, rifampicin and pyrazinamide are all **<u>hepatotoxic</u>**."
 },
 "questionBankCategory": "GENERATED",
@@ -31877,7 +31877,7 @@
 "topic": "Anti-Mycobacterials, Anti-Fungals",
 "lectureLabel": "Anti-Mycobacterials, Anti-Fungals",
 "questionType": "MCQ",
-"stem": "Which azole is **<u>contraindicated</u>** in heart failure because of negative inotropic effects?",
+"stem": "Which azole is **<u>contraindicated for onychomycosis</u>** in patients with ventricular dysfunction or a history of heart failure because of negative inotropic effects?",
 "choices": {
 "A": "Voriconazole",
 "B": "Posaconazole",
@@ -31886,12 +31886,12 @@
 },
 "correctAnswer": "D",
 "correctAnswerText": "Itraconazole",
-"rationale": "Itraconazole carries a heart-failure warning; voriconazole causes visual disturbances and hallucinations; fluconazole can prolong QT.",
+"rationale": "Itraconazole has negative inotropic effects and carries a boxed warning. It should not be used for onychomycosis in patients with ventricular dysfunction or a history of heart failure. For other indications in ventricular dysfunction, use only if benefit clearly outweighs risk.",
 "choiceRationales": {
 "A": "Voriconazole is noted for **<u>visual</u>** and CNS effects.",
 "B": "Posaconazole is not noted for **<u>negative inotropy</u>**.",
 "C": "Fluconazole's main concern is **<u>QT and CYP</u>** interactions.",
-"D": "**<u>Itraconazole</u>** can worsen heart failure."
+"D": "Itraconazole can worsen heart failure; the onychomycosis contraindication applies to ventricular dysfunction and a history of CHF."
 },
 "questionBankCategory": "GENERATED",
 "origin": "GENERATED",
@@ -32222,9 +32222,9 @@
 },
 "correctAnswer": "A",
 "correctAnswerText": "A macrolide plus ethambutol",
-"rationale": "Macrolides are the core of MAC therapy; rifabutin is often added.",
+"rationale": "A macrolide and ethambutol form the backbone of susceptible MAC therapy. Pulmonary MAC usually requires at least three drugs, commonly including a rifamycin. Disseminated MAC in adults with HIV is treated with at least two drugs, with additional drugs for severe disease or high risk of resistance; check susceptibility and interaction risks.",
 "choiceRationales": {
-"A": "MAC is treated with **<u>clarithromycin</u>** or azithromycin plus ethambutol, often with a rifamycin.",
+"A": "Macrolide plus ethambutol is the key backbone, not necessarily the complete treatment regimen.",
 "B": "Mycobacterium avium complex is naturally resistant to **<u>isoniazid</u>**.",
 "C": "Penicillin has no activity against mycobacteria, which have a waxy **<u>mycolic acid</u>** wall.",
 "D": "**<u>Fluconazole</u>** is an antifungal with no effect on mycobacteria, and rifampicin alone breeds resistance."
