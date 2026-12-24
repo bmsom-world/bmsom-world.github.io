@@ -509,7 +509,7 @@
       default: return '';
     }
   }
-  var SUBJ_LAB = { PHARMA: 'PHARMACOTHERAPEUTICS', PATHO: 'PATHOLOGY' }, SUBJ_ABBR = { PHARMA: 'PHA', PATHO: 'PTL' };
+  var SUBJ_LAB = { PHARMA: 'PHARMACOTHERAPEUTICS', PATHO: 'PATHOLOGY', MED1: 'MEDICINE I', MCB: 'MICROBIOLOGY', SURG: 'SURGERY', PARA: 'PARASITOLOGY', BEHMED: 'BEHAVIORAL MEDICINE', 'CLIN EPI': 'CLINICAL EPIDEMIOLOGY', ETH: 'MEDICAL ETHICS', ANES: 'ANESTHESIOLOGY' }, SUBJ_ABBR = { PHARMA: 'PHA', PATHO: 'PTL', MED1: 'MED', MCB: 'MCB', SURG: 'SUR', PARA: 'PAR', BEHMED: 'BEH', 'CLIN EPI': 'EPI', ETH: 'ETH', ANES: 'ANE' };
   function abbrOf(subj) { return SUBJ_ABBR[subj] || String(subj || '').slice(0, 3); }
   function labOf(subj) { return SUBJ_LAB[subj] || String(subj || ''); }
   /* Robbins 10e chapters for each Patho lesson (own study notes only, no book file) */
