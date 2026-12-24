@@ -78,7 +78,7 @@
     '#sxHub .sxHead{display:grid;grid-template-columns:minmax(0,1fr) auto;border:1px solid var(--line);background:var(--p);border-radius:6px;overflow:hidden}',
     '#sxHub .sxHL{padding:14px 16px}',
     '#sxHub .sxHL .sxTitle{margin:0;font:700 clamp(18px,2.6vw,23px)/1.2 Arial,Helvetica,sans-serif;color:var(--ink);letter-spacing:-.2px}',
-    '#sxHub .sxHL p{margin:4px 0 0;color:var(--mute);font-size:12.5px}',
+    '#sxHub .sxHL p{margin:4px 0 0;color:var(--mute);font-size:12.5px}#sxSync{margin:8px 14px 0 0!important;white-space:nowrap}.sxHL .sxSwap{margin-top:8px}',
     '#sxHub .sxBand{background:linear-gradient(135deg,var(--navy),var(--blue2));color:#fff;font:900 clamp(20px,4vw,30px)/1 Arial,Helvetica,sans-serif;letter-spacing:.04em;display:grid;place-items:center;padding:0 20px;min-width:118px}',
     '#sxHub .sxBar{display:flex;flex-wrap:wrap;gap:8px;align-items:center;justify-content:space-between;margin:9px 0 0;height:auto;overflow:visible}',
     '#sxHub .sxBar .sxBtns{display:flex;flex-wrap:wrap;gap:8px}',
@@ -2319,8 +2319,10 @@
     var el=$('#sxSync');if(!el||!mounted)return;
     var status=histStatus[syncKey(SUBJ)],who=owner();
     var known=D.filter(function(q){return S.h[q.id]&&S.h[q.id].n;}).length.toLocaleString();
-    el.textContent=!who?'Sign in to sync responses':status==='loading'?'Checking account history… · '+known+' known':status==='error'?'History sync delayed · '+known+' known here · Retry':status==='ready'?(known+' known question'+(known==='1'?'':'s')+' · Refresh history'):'Waiting for response sync…';
-    el.title=who?'Known questions include local responses and returned account history. This count does not confirm that every answer reached your account.':'Guest responses are separate from account response sync.';
+    /* a plain refresh button; the count of known questions moves to its tooltip */
+    el.textContent=!who?'Sign in to sync':status==='loading'?'\u21bb Checking…':status==='error'?'\u21bb Retry':status==='ready'?'\u21bb Refresh':'\u21bb Syncing…';
+    el.title=who?(status==='error'?'History sync delayed. ':'Refresh your answer history. ')+known+' known question'+(known==='1'?'':'s')+' on this device and account.':'Guest responses are separate from account response sync.';
+    el.setAttribute('aria-label',el.title);
     el.disabled=!who||status==='loading';
   }
   function answerPick(q,raw){
