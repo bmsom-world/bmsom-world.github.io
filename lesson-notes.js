@@ -388,6 +388,8 @@
     ':is(#lnPage,#lnHome) .lnTop .lnBack{background:#fff!important;color:#006d6d!important;border:1px solid #80c5c5!important}',
     '.lnRoot.lnEx{background:#fff;color:#111;border:1px solid #80c5c5;border-left:4px solid #008b8b;border-radius:6px}',
     '.lnRoot.lnEx .lnExH{color:#006d6d;font-family:Poppins,Arial,sans-serif}',
+    'a.lnExH{display:block;text-decoration:none!important;cursor:pointer}a.lnExH:hover,a.lnExH:active{text-decoration:underline!important}',
+    '.sxWhy .lnLinkRow .lnLink,.sxXp .lnLinkRow .lnLink,.sxRat .lnLinkRow .lnLink{border:0;background:none;padding:0;margin:6px 0 0;border-radius:0;color:#5fd3c5!important;font:700 12.5px/1.35 system-ui,sans-serif!important}.sxWhy .lnLinkRow .lnLink:hover{text-decoration:underline!important}',
     '.lnRoot.lnEx .lnArt{box-shadow:none;padding:0;background:none}',
     '.lnRoot.lnEx .lnOrig{color:#444}',
     '@media(max-width:640px){.lnRoot .lnTbl.lnStack td[data-th]::before{color:#006d6d}.lnRoot .lnTbl.lnStack td.lnC0{background:#80c5c5;text-align:left}.lnRoot .lnHead{padding-right:90px}.lnRoot .lnHead::after{width:100px;font-size:24px}}'
@@ -2016,6 +2018,7 @@
               if (!h || h.sc < 4 || h.hit < 2) return;
               j.hit = h;
               if (!choiceExcerpt(j, card, S2, { slug: slugs[0] })) return;
+              return;
               var a = document.createElement('a');
               a.className = 'lnLink';
               a.href = '#notes/' + subj + '/' + slugs[0] + '/' + encodeURIComponent(h.u.u);
@@ -2072,7 +2075,9 @@
     var ex = document.createElement('div');
     ex.className = 'lnEx lnRoot lnChoiceEx';
     ex.setAttribute('data-sec', secKey);
-    ex.innerHTML = '<div class="lnExH">\ud83d\udcd6 ' + esc(S.L.title) + ' \u203a ' + esc((sec.n ? sec.n + ' ' : '') + titleCase(sec.t)) + '</div><div class="lnArt">' + body + '</div>';
+    ex.innerHTML = '<a class="lnExH" href="#notes/' + S.L.subject + '/' + (info.slug || S.L.slug) + '/' + encodeURIComponent(picks[0].u) + '" title="Open this part of the full notes">\ud83d\udcd6 ' + esc(S.L.title) + ' \u203a ' + esc((sec.n ? sec.n + ' ' : '') + titleCase(sec.t)) + ' \u203a</a><div class="lnArt">' + body + '</div>';
+    /* its own header is the link now, so the separate notes pill under this choice goes */
+    Array.prototype.forEach.call(t.querySelectorAll('.lnLinkRow'), function (r) { r.parentNode.removeChild(r); });
     excerptMarks(ex, S.L, [j.hit.u], j.q + ' ' + j.own.join(' ') + ' ' + j.own.join(' '));
     cuts[0].parentNode.insertBefore(ex, cuts[0]);
     Array.prototype.forEach.call(cuts, function (c) { c.parentNode.removeChild(c); });
@@ -2153,13 +2158,9 @@
     ex.className = 'lnEx lnRoot';
     var hitU = r.filter(function (h) { return h.u.sec === sec && h.sc >= top * 0.85; }).slice(0, 2).map(function (h) { return h.u; });
     ex.setAttribute('data-sec', (sec.n || '') + '|' + sec.t);
-    ex.innerHTML = '<div class="lnExH">\ud83d\udcd6 ' + esc(L.title) + ' \u203a ' + esc((sec.n ? sec.n + ' ' : '') + titleCase(sec.t)) + '</div><div class="lnArt">' + body + '</div>';
+    /* Dec 25: the header itself opens the full notes at this section (no separate link row). */
+    ex.innerHTML = '<a class="lnExH" href="#notes/' + subj + '/' + info.slug + '/' + encodeURIComponent(r[0].u.u) + '" title="Open this part of the full notes">\ud83d\udcd6 ' + esc(L.title) + ' \u203a ' + esc((sec.n ? sec.n + ' ' : '') + titleCase(sec.t)) + ' \u203a</a><div class="lnArt">' + body + '</div>';
     excerptMarks(ex, L, hitU, stem + ' ' + (key ? key.textContent : '') + ' ' + own);
-    var a = document.createElement('a');
-    a.className = 'lnLink';
-    a.href = '#notes/' + subj + '/' + info.slug + '/' + encodeURIComponent(r[0].u.u);
-    a.innerHTML = '<span>Read this in the full notes</span> \u203a';
-    var row = document.createElement('span'); row.className = 'lnLinkRow'; row.appendChild(a); ex.appendChild(row);
     /* Dec 24: the old "Original explanation" dropdown repeated the notes excerpt, so the original text is
        dropped once an excerpt is shown. Pictures (the book page image, figures) are kept. */
     Array.prototype.slice.call(t.childNodes).forEach(function (n) { if (!keepNode(n)) t.removeChild(n); });
