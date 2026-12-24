@@ -169,6 +169,7 @@
     '.lnFig figcaption,.lnCap{font-size:12.5px;color:var(--ln-mute);margin-top:6px;line-height:1.4}',
     '.lnEq{display:block;margin:8px 0;max-width:min(100%,520px);height:auto;background:#fff;border-radius:8px;padding:4px}',
     '.lnU.lnFlash{animation:lnFlash 2.6s ease-out}',
+    '.lnRoot .lnHit{background:#fff3b0!important;box-shadow:inset 4px 0 0 #f0a500;border-radius:4px;padding-left:6px}.lnRoot tr.lnHit>td,.lnRoot tr.lnHit>th{background:#fff3b0!important}.lnRoot tr.lnHit{box-shadow:inset 4px 0 0 #f0a500}.lnRoot li.lnHit::marker{color:#c47f00}',
     '@keyframes lnFlash{0%,35%{background:rgba(229,189,115,.32);box-shadow:0 0 0 3px rgba(229,189,115,.32)}100%{background:transparent;box-shadow:none}}',
     '.lnEmpty{color:var(--ln-mute);padding:16px}',
     '::highlight(lnFind){background:#ffd166;color:#111}',
@@ -747,6 +748,8 @@
     if (!el) return;
     sIV(el, { block: 'center' });
     el.classList.remove('lnFlash'); void el.offsetWidth; el.classList.add('lnFlash');
+    Array.prototype.forEach.call(root.querySelectorAll('.lnHit'), function (h) { h.classList.remove('lnHit'); });
+    el.classList.add('lnHit');
   }
   function renderInto(host, L, scroller) {
     addCss();
@@ -2059,6 +2062,7 @@
     ex.className = 'lnEx lnRoot lnChoiceEx';
     ex.setAttribute('data-sec', secKey);
     ex.innerHTML = '<div class="lnExH">\ud83d\udcd6 ' + esc(S.L.title) + ' \u203a ' + esc((sec.n ? sec.n + ' ' : '') + titleCase(sec.t)) + '</div><div class="lnArt">' + body + '</div>';
+    excerptMarks(ex, S.L, [j.hit.u]);
     cuts[0].parentNode.insertBefore(ex, cuts[0]);
     Array.prototype.forEach.call(cuts, function (c) { c.parentNode.removeChild(c); });
     return true;
@@ -2067,7 +2071,24 @@
     var lab = (t.getAttribute('aria-label') || '') + ' ' + ((t.querySelector('.s-h') || {}).textContent || '');
     return !/worked solution/i.test(lab);
   }
-  function noIds(h) { return h.replace(/ id="u-[^"]*"/g, '').replace(/ data-u="[^"]*"/g, ''); }
+  function noIds(h) { return h.replace(/ id="u-([^"]*)"/g, ' data-mu="$1"').replace(/ data-u="[^"]*"/g, ''); }
+  /* Dec 25: inside an explanation's notes excerpt, the part that explains the answer is
+     highlighted, and every line keeps its 29 / 28 / lecture marks, as in the notes themselves. */
+  function excerptMarks(ex, L, hits) {
+    var hit = {}; (hits || []).forEach(function (u) { if (u && u.u) hit[u.u] = 1; });
+    Array.prototype.forEach.call(ex.querySelectorAll('[data-mu]'), function (el) {
+      if (hit[el.getAttribute('data-mu')]) el.classList.add('lnHit');
+    });
+    getMarks(L.subject).then(function (all) {
+      var mk = {}; (L.slugs || [L.slug]).forEach(function (sl) { var m = all[sl] || {}; Object.keys(m).forEach(function (k) { mk[k] = m[k]; }); });
+      Array.prototype.forEach.call(ex.querySelectorAll('[data-mu]'), function (el) {
+        var m = mk[el.getAttribute('data-mu')]; if (!m) return; var b = badge(m); if (!b || el.querySelector('.lnMks')) return;
+        el.classList.add('lnMarked'); if (m[0]) el.classList.add('lnT29'); else if (m[1]) el.classList.add('lnT28'); if (m[2]) el.classList.add('lnTE');
+        var tgt = el.tagName === 'TR' ? el.querySelector('td') : el.tagName === 'FIGURE' ? (el.querySelector('figcaption') || el) : el.tagName === 'UL' ? el.querySelector('li') : el;
+        if (tgt) tgt.insertAdjacentHTML('afterbegin', b);
+      });
+    });
+  }
   function unitHtml(L, u) {
     var imgBase = BASE + L.subject + '/img/' + L.slug + '/', ctr = { n: 0 };
     if (u.it) return noIds(ulHtml([u.it], true, 'x', ctr));
@@ -2111,8 +2132,10 @@
     if (!body) return false;
     var ex = document.createElement('div');
     ex.className = 'lnEx lnRoot';
+    var hitU = r.filter(function (h) { return h.u.sec === sec && h.sc >= top * 0.85; }).slice(0, 2).map(function (h) { return h.u; });
     ex.setAttribute('data-sec', (sec.n || '') + '|' + sec.t);
     ex.innerHTML = '<div class="lnExH">\ud83d\udcd6 ' + esc(L.title) + ' \u203a ' + esc((sec.n ? sec.n + ' ' : '') + titleCase(sec.t)) + '</div><div class="lnArt">' + body + '</div>';
+    excerptMarks(ex, L, hitU);
     var a = document.createElement('a');
     a.className = 'lnLink';
     a.href = '#notes/' + subj + '/' + info.slug + '/' + encodeURIComponent(r[0].u.u);
