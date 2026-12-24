@@ -161,6 +161,7 @@
     '#sxHub .rBlocks th{font-weight:700;background:var(--p2);color:var(--ink)}',
     '#sxHub .rBlocks>p:last-child,#sxHub .rBlocks>ul:last-child,#sxHub .rBlocks>ol:last-child,#sxHub .rBlocks>.rTable:last-child{margin-bottom:0}',
     '#sxHub .sxWhy .s-h{font-weight:700;margin-right:6px}',
+    '#sxHub .sxQcWhy{margin:10px 0 0;border-radius:12px;border-left-width:4px;padding:12px 16px}',
     '#sxHub .sxBlock.s-key .sxWhy{border-left-color:var(--okln);background:var(--okrb);color:var(--okrt)}',
     '#sxHub .sxBlock.s-pick .sxWhy{border-left-color:var(--badln);background:var(--badrb);color:var(--badrt)}',
     '#sxHub .sxCut{margin-top:8px}',
@@ -1626,9 +1627,9 @@
       .replace(/^\s*sec(?:tion)?\s+\w+\s+quiz\b\s*[:.]?/i, '')
       .replace(/^\s*\d{1,3}\s*[.)]\s*/, '').replace(/\s+\d{1,3}\s*[.)]\s+/g, ' ')
       .replace(/^\s*(?:quantitatively\s+)?compare\s+/i, '').replace(/\s*[:,]\s*compare\b.*$/i, '')
-      .replace(/\s+(?:for|of|in|between)\s*$/i, '').replace(/\s+/g, ' ');
+      .replace(/\s+(?:for|of|in|between|with)\s*$/i, '').replace(/\s+/g, ' ');
     item1 = String(item1).replace(/\s+(?:versus|vs\.?)\s+\w+\s*$/i, '');
-    var tidy = function (v) { return String(v || '').replace(/^\s*1\s*[<>=]\s*2\s+/, '').replace(/\s*[;.,:?]+\s*$/, '').replace(/^\s*[;.,:]+\s*/, '').trim(); };
+    var tidy = function (v) { return String(v || '').replace(/^\s*1\s*[<>=]\s*2\s+/, '').replace(/(?:\s*,)?\s+(?:and|or|vs\.?|versus|compared (?:with|to))\s*$/i, '').replace(/\s*[;.,:?]+\s*$/, '').replace(/^\s*[;.,:]+\s*/, '').trim(); };
     item1 = tidy(item1); item2 = tidy(item2); prompt = tidy(prompt).replace(/\s*(?:compare|quantitatively compare)\s*$/i, '');
     /* "(1) GLP-1 agonist versus (2) DPP-4 inhibitor for risk of infection" */
     var fm; if (!prompt && (fm = /^(.{2,40}?)\s+(?:for|regarding|in terms of|with respect to)\s+(.{3,})$/i.exec(item2))) { item2 = fm[1]; prompt = fm[2]; }
@@ -1735,6 +1736,7 @@
   function sxDisplayedChoiceLetters(q, x) {
     return [q.key].concat(x && !x.ok && x.p !== q.key ? [x.p] : []).filter(function(l) { return q.letters.indexOf(l) >= 0; });
   }
+  var QC_RAT_LEAD = /^\s*(?:\*\*)?(?:<u>)?\s*(?:if\s+)?(?:\(?\s*(?:1|i|item\s*1)\s*\)?\s*(?:[<>=]|is\s+(?:greater|less|more|lower|higher)\s+than|and\s+\(?2\)?\s+are\s+equal)\s*\(?\s*(?:2|ii|item\s*2)?\s*\)?|equal|cannot be (?:compared|determined)|can[’']?t tell|they cannot be compared)\s*(?:<\/u>)?\s*(?:\*\*)?\s*[:.—–-]\s*(?:\*\*\s*\*\*)?/i;
   var vrPend = null;
   function qcBody(q, spec, x, ratioPlan) {
     vrPend = null;
@@ -1752,14 +1754,12 @@
       return h + '<span class="sxSrOnly">' + (x.ok ? 'Correct. ' : 'Incorrect. ') + '</span>';
     }
     h += '<span class="sxSrOnly">' + (x.ok ? 'Correct. ' : 'Incorrect. ') + '</span><div class="sxAns">Answer: ' + qcAnswerText(q, spec, x) + '</div>';
-    var why = function (l, label) {
-      var t = ratioPlan ? ratioPlan.texts[l] : r.choiceRationales && r.choiceRationales[l];
-      var title = ratioPlan && ratioPlan.labels[l] ? 'Shared explanation' : label;
-      return plain(t) ? '<div class="sxWhy rBlocks"><div class="s-h"><strong>' + title + '</strong></div>' + rationaleRich(t) + '</div>' : '';
-    };
-    h += why(q.key, 'Why');
-    /* VR items keep one rationale: the wrong pick's note only restates it. */
-    if (spec.kind !== 'vr' && !x.ok && x.p && x.p !== q.key) h += why(x.p, 'Your pick');
+    /* One rationale, no header: the key's explanation only. Its leading
+       "1 > 2:" / "Equal:" label is dropped, because the answer line above
+       already names the two items in the order shown this round. */
+    var t = ratioPlan ? ratioPlan.texts[q.key] : r.choiceRationales && r.choiceRationales[q.key];
+    t = String(t || '').replace(QC_RAT_LEAD, '');
+    if (plain(t)) h += '<div class="sxWhy sxQcWhy rBlocks">' + rationaleRich(t) + '</div>';
     return h;
   }
 
