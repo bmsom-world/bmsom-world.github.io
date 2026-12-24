@@ -1976,7 +1976,11 @@
           }
           /* Dec 25: a choice's trans picture cutout gives way to the matching part of the notes,
              or simply goes when the full explanation already covers that part (done after all targets, below). */
-          if (opt && t.classList.contains('sxWhy') && t.querySelector('.sxCut')) cutJobs.push({ t: t, hit: hit, q: q, own: toks(opt.textContent).filter(function (w) { return w.length > 3; }) });
+          if (opt && t.classList.contains('sxWhy') && t.querySelector('.sxCut')) {
+            var ownW = toks(opt.textContent).filter(function (w) { return w.length > 3; });
+            var ch = choiceHit(S, q, ownW);
+            cutJobs.push({ t: t, hit: ch && ch.sc >= 4 ? ch : hit, q: q, own: ownW });
+          }
           var a = document.createElement('a');
           a.className = 'lnLink';
           a.href = '#notes/' + subj + '/' + info.slug + '/' + encodeURIComponent(hit.u.u);
@@ -1992,10 +1996,7 @@
             j.own.forEach(function (w) { (T[w] || []).forEach(function (sl) { if (sl !== info.slug && slugs.indexOf(sl) < 0) slugs.push(sl); }); });
             if (!slugs.length) return;
             searcher(subj, slugs[0]).then(function (S2) {
-              var h = S2.rank(j.q).filter(function (x) {
-                var ut = toks(x.u.text + ' ' + x.u.sec.t);
-                return j.own.some(function (w) { return ut.indexOf(w) >= 0; });
-              })[0];
+              var h = choiceHit(S2, j.q, j.own);
               if (!h || h.sc < 4 || h.hit < 2) return;
               j.hit = h;
               if (!choiceExcerpt(j, card, S2, { slug: slugs[0] })) return;
@@ -2012,6 +2013,14 @@
       });
     });
   }
+  /* Best notes part for one choice: a section titled with the choice's own word first
+     (5.3.1 HYDRALAZINE over a list that only names it), else any part that names it. */
+  function choiceHit(S, q, own) {
+    var r = S.rank(q + ' ' + own.join(' ') + ' ' + own.join(' '));
+    var titled = r.filter(function (h) { var st = toks(h.u.sec.t); return own.some(function (w) { return st.indexOf(w) >= 0; }); })[0];
+    if (titled) return titled;
+    return r.filter(function (h) { var ut = toks(h.u.text + ' ' + h.u.sec.t); return own.some(function (w) { return ut.indexOf(w) >= 0; }); })[0] || null;
+  }
   /* Is this notes part already explained by the question's full explanation? */
   function mainCovers(card, u) {
     var main = card.querySelector('.sxXp, .sxRat'); if (!main) return false;
@@ -2026,7 +2035,9 @@
   function choiceExcerpt(j, card, S, info) {
     var t = j.t; if (!t.isConnected || t.querySelector('.lnEx')) return false;
     var top = j.hit.sc, sec = j.hit.u.sec;
-    var picks = S.rank(j.q).filter(function (h) {
+    var inSec = S.units.filter(function (u) { return u.sec === sec; });
+    var secLen = inSec.reduce(function (n, u) { return n + u.text.length; }, 0);
+    var picks = secLen <= 900 ? inSec : S.rank(j.q).filter(function (h) {
       if (h.u.sec !== sec || h.sc < top * 0.6) return false;
       var ut = toks(h.u.text + ' ' + h.u.sec.t);
       return j.own.some(function (w) { return ut.indexOf(w) >= 0; });
