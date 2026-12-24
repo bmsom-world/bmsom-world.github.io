@@ -299,6 +299,7 @@
     '.lnSticker{position:absolute;left:clamp(8px,1.4vw,18px);top:clamp(8px,1.4vw,16px);width:clamp(54px,7vw,96px);height:auto;z-index:40;transform:rotate(-8deg);filter:drop-shadow(0 4px 10px rgba(0,0,0,.65));pointer-events:none}',
     '#sxHub .sxNav{position:-webkit-sticky!important;position:sticky!important;bottom:0;z-index:60;margin-top:14px;padding:8px 12px calc(8px + env(safe-area-inset-bottom));box-sizing:border-box;border-top:1px solid transparent;border-radius:12px 12px 0 0;-webkit-transform:translateZ(0);transform:translateZ(0)}#sxHub .sxNav.lnNavPin{background:rgba(16,20,52,.97);border-top-color:rgba(140,160,255,.35);box-shadow:0 -6px 18px rgba(0,0,0,.45)}.lnNavPh{height:0}',
     ':where(#lnTabs,#lnHome,#lnPage,.lnRoot,.lnHeroBtns) button{width:auto}',
+    '.lnHeroBtns .lnHeroTab{margin:0;font:600 11.5px/1.3 inherit;padding:4px 10px;min-height:0;border-radius:14px;border:1px solid rgba(255,215,140,.55);background:rgba(20,16,30,.78);color:#f6e7c1;cursor:pointer;box-shadow:0 2px 8px rgba(0,0,0,.45);white-space:nowrap}.lnHeroBtns .lnHeroTab.on{background:#f6e7c1;color:#1b1530}.lnHeroBtns .lnHeroTab[hidden]{display:none}#sxHub .lnBank,#usHub .lnBank{margin-right:14px}#year3.lnSxOnly .lnY3Sx{display:none!important}#lnTabs{display:none!important}',
     '#lnHome .lnxTab[hidden],#lnHome .lnHost[hidden]{display:none!important}',
     '.lnTabsBox{background:#fff;color:#1d2530;border-radius:6px;padding:14px;font:400 13.5px/1.45 Arial,Helvetica,sans-serif}.lnTabsBox[hidden]{display:none}.lnTLes+.lnTLes{margin-top:26px}',
     '.lnTBan{display:flex;justify-content:space-between;align-items:baseline;gap:10px;flex-wrap:wrap;background:#0e8a83;color:#fff;padding:7px 12px;font-size:16px;letter-spacing:.2px}.lnTBan b{text-transform:uppercase}.lnTBan i{font-size:12px;opacity:.9}',
@@ -1387,29 +1388,107 @@
   }
   /* home page split into screens: one section shows at a time, picked from the tab bar or its arrows */
   var TABS = [
-    { k: 'sx', l: '\ud83e\uddea Samplex', q: ['#sxHub.sxHubHome', '.sxYearBar'] },
-    { k: 'tr', l: '\ud83d\udcda Transes', q: ['#lnHome'] },
-    { k: 'gr', l: '\ud83d\udcca Grade Calculator', q: ['#bmsomGradeHub'] },
-    { k: 'us', l: '\ud83e\ude7a USMLE', q: ['#usmleHeader', '#home .usHubHome', '.usHubHome'] },
-    { k: 'y3', l: '\ud83c\udf93 Year 3', q: ['#year3'] },
-    { k: 'kr', l: '\u2728 Other', q: ['#home .krLaunchWrap', '.krLaunchWrap', '#photoCollageHome'] }
+    { k: 'sx', l: '\ud83e\uddea Samplex', q: function () { return sxBank() === 'us' ? ['#home .usHubHome', '.usHubHome'] : ['#sxHub.sxHubHome']; } },
+    /* Transes opens only from note links (a full page with a way back), so it has no button in the bar */
+    { k: 'tr', l: '\ud83d\udcda Transes', link: true, q: ['#lnHome'] },
+    { k: 'y3', l: '\ud83c\udf93 Year 3', hl: '\ud83c\udf93 Year 3', hero: true, q: ['#year3'] },
+    /* these two open from small buttons on the banner, beside Friends */
+    { k: 'gr', l: '\ud83d\udcca Grade Calculator', hl: '\ud83d\udcca Grades', hero: true, q: ['#bmsomGradeHub'] },
+    { k: 'kr', l: '\u2728 Other', hl: '\u2728 Other', hero: true, q: ['#home .krLaunchWrap', '.krLaunchWrap', '#photoCollageHome'] },
+    /* everything a Samplex bank can show; hidden unless the current screen shows it */
+    { k: '_pool', hide: true, q: ['#usmleHeader', '#home .usHubHome', '.usHubHome', '#sxHub.sxHubHome', '.sxYearBar:not(.lnY3Sx)'] }
   ];
-  function tabEls(t) { var out = []; t.q.forEach(function (q) { document.querySelectorAll(q).forEach(function (e) { if (out.indexOf(e) < 0) out.push(e); }); }); return out; }
-  function curTab() { var k = ''; try { k = localStorage.getItem('bmsomHomeTab') || ''; } catch (e) {} return k || 'sx'; }
+  function tabEls(t) { var out = [], qs = typeof t.q === 'function' ? t.q() : t.q; qs.forEach(function (q) { document.querySelectorAll(q).forEach(function (e) { if (out.indexOf(e) < 0) out.push(e); }); }); return out; }
+  /* a reload never lands on Transes, which has no bar button: it opens from note links only */
+  try { if (localStorage.getItem('bmsomHomeTab') === 'tr') localStorage.setItem('bmsomHomeTab', 'sx'); } catch (e) {}
+  function curTab() {
+    var k = ''; try { k = localStorage.getItem('bmsomHomeTab') || ''; } catch (e) {}
+    /* the USMLE tab is now a bank inside Samplex */
+    if (k === 'us') { try { localStorage.setItem('bmsomSxBank', 'us'); localStorage.setItem('bmsomHomeTab', 'sx'); } catch (e) {} k = 'sx'; }
+    return k || 'sx';
+  }
+  /* One Samplex hub with a bank picker beside Subject: Year 2, Year 3 or USMLE. Year 2 and Year 3 are the same
+     hub on the year it already remembers; USMLE is its own hub. Each keeps its own saved answers, stars and COTE. */
+  function sxBank() {
+    var b = '', y = '';
+    try { b = localStorage.getItem('bmsomSxBank') || ''; y = localStorage.getItem('bmsom-samplex-hub-year') || ''; } catch (e) {}
+    if (b === 'us') return 'us';
+    return y === '3' ? 'y3' : 'y2';
+  }
+  function setBank(b) {
+    try { localStorage.setItem('bmsomSxBank', b); } catch (e) {}
+    if (b !== 'us') {
+      var want = b === 'y3' ? '3' : '2', y = '';
+      try { y = localStorage.getItem('bmsom-samplex-hub-year') || '2'; } catch (e) {}
+      if (y !== want && window.bmsomOpenHomeSamplex) window.bmsomOpenHomeSamplex(want);
+    }
+    syncTabs('sx'); syncBank();
+    setTimeout(function () { syncTabs('sx'); syncBank(); scrollToScreen('sx'); }, 60);
+  }
+  function syncBank() {
+    var cur = sxBank();
+    [['#sxHub.sxHubHome .sxHL', 'sxSwap', '.sxSwap:not(.lnBank)'], ['#usHub.usHubHome .usHL', 'usSwap', '.usSwap:not(.lnBank)']].forEach(function (d) {
+      document.querySelectorAll(d[0]).forEach(function (hl) {
+        var lab = hl.querySelector('.lnBank');
+        if (!lab) {
+          lab = document.createElement('label'); lab.className = d[1] + ' lnBank';
+          lab.innerHTML = '<span>Bank</span><select aria-label="Question bank"><option value="y2">Year 2</option><option value="y3">Year 3</option><option value="us">USMLE</option></select>';
+          lab.querySelector('select').addEventListener('change', function (e) { setBank(e.target.value); });
+          var subj = hl.querySelector(d[2]);
+          if (subj) subj.before(lab); else hl.appendChild(lab);
+        }
+        var sel = lab.querySelector('select'); if (sel.value !== cur && document.activeElement !== sel) sel.value = cur;
+      });
+    });
+    /* the Year 3 screen keeps a way into its samplex, now in the Samplex tab */
+    var tools = document.querySelector('#year3 .year3Tools');
+    if (tools) {
+      var ln = document.querySelector('#year3 .lnY3Sx');
+      if (!ln) {
+        ln = document.createElement('button'); ln.type = 'button'; ln.className = 'sxYearBar lnY3Sx';
+        ln.innerHTML = '<span>Year 3 Samplex<small>Past exam questions for every Year 3 subject, in the Samplex tab</small></span><i>Open \u2197</i>';
+        ln.onclick = function () { setBank('y3'); };
+      }
+      if (tools.nextElementSibling !== ln) tools.after(ln);
+    }
+  }
+  /* The tab row under the banner is gone: Samplex is the page. Year 3, Grades and Other open from the
+     banner's small buttons, Transes from note links, and each of those has a Back to Samplex button. */
+  function scrollToScreen(k) {
+    var t = TABS.filter(function (x) { return x.k === k; })[0], el = t && tabEls(t).filter(function (e) { return e.offsetParent; })[0];
+    if (!el) return;
+    var r = el.getBoundingClientRect(); if (r.top < 0 || r.top > window.innerHeight * 0.6) window.scrollTo(0, window.scrollY + r.top - 8);
+  }
+  function goScreen(k) { syncTabs(k); setTimeout(function () { scrollToScreen(k); }, 40); }
+  function syncHeroTabs(k) {
+    var wrap = document.querySelector('#home .lnHeroBtns'); if (!wrap) return;
+    TABS.forEach(function (t) {
+      if (!t.hero) return;
+      var b = wrap.querySelector('.lnHeroTab[data-k="' + t.k + '"]'), has = tabEls(t).length > 0;
+      if (!b) {
+        b = document.createElement('button'); b.type = 'button'; b.className = 'lnHeroTab'; b.dataset.k = t.k; b.textContent = t.hl; b.setAttribute('aria-label', t.l.replace(/^\S+\s/, ''));
+        b.onclick = function () { goScreen(curTab() === t.k ? 'sx' : t.k); };
+      }
+      if (b.parentNode !== wrap || b.nextElementSibling && !b.nextElementSibling.classList.contains('lnHeroTab')) wrap.appendChild(b);
+      b.hidden = !has;
+      b.classList.toggle('on', t.k === k); b.setAttribute('aria-pressed', t.k === k ? 'true' : 'false');
+    });
+  }
   function syncTabs(go) {
     var g2 = document.getElementById('homeSubjectGrid'), box = document.getElementById('lnHome');
     if (!g2 || !g2.parentNode || !box) return;
     var y2h = [].filter.call(g2.parentNode.children, function (e) { return e.tagName === 'H3' && /year\s*2/i.test(e.textContent); })[0];
     var bar = document.getElementById('lnTabs');
-    var avail = TABS.filter(function (t) { return tabEls(t).length; });
-    var k = go || curTab(); if (!avail.some(function (t) { return t.k === k; })) k = avail[0].k;
+    var valid = TABS.filter(function (t) { return !t.hide && (t.k === 'sx' || tabEls(t).length); });
+    var avail = valid.filter(function (t) { return !t.hero && !t.link; });
+    var k = go || curTab(); if (!valid.some(function (t) { return t.k === k; })) k = 'sx';
     if (go) { try { localStorage.setItem('bmsomHomeTab', k); } catch (e) {} }
     if (!bar) {
       bar = document.createElement('nav'); bar.id = 'lnTabs'; bar.setAttribute('aria-label', 'Home sections');
       bar.innerHTML = '<button type="button" class="lnTabArr" data-d="-1" aria-label="Previous section">\u2039</button><div class="lnTabList"></div><button type="button" class="lnTabArr" data-d="1" aria-label="Next section">\u203a</button>';
       bar.onclick = function (e) {
         var b = e.target.closest('button'); if (!b) return;
-        var av = TABS.filter(function (t) { return tabEls(t).length; }), i = av.map(function (t) { return t.k; }).indexOf(curTab());
+        var av = TABS.filter(function (t) { return !t.hide && !t.hero && !t.link && tabEls(t).length; }), i = av.map(function (t) { return t.k; }).indexOf(curTab());
         var nk = b.hasAttribute('data-k') ? b.getAttribute('data-k') : (av[i + (+b.getAttribute('data-d'))] || {}).k;
         if (!nk) return;
         syncTabs(nk);
@@ -1450,6 +1529,10 @@
     if (y3) y3.classList.toggle('lnSxOnly', k === 'sx' && !y3.classList.contains('lnTabOff'));
     if (k === 'y3' && y3) { y3.classList.remove('lnTabOff'); y3.classList.remove('lnSxOnly'); }
     [y2h, g2.parentNode.querySelector('.lnHomeTH')].forEach(function (e) { if (e) e.classList.add('lnTabOff'); });
+    syncHeroTabs(k);
+    document.documentElement.classList.toggle('lnOnTr', k === 'tr');
+    if (k !== 'sx' && !document.getElementById('lnTransBack')) { var tb = document.createElement('button'); tb.type = 'button'; tb.id = 'lnTransBack'; tb.textContent = '\u2190 Back to Samplex'; tb.onclick = function () { tb.remove(); goScreen('sx'); }; document.body.appendChild(tb); }
+    if (k === 'sx') { var ob = document.getElementById('lnTransBack'); if (ob) ob.remove(); }
   }
   window.bmsomHomeTab = function (k) { syncTabs(k); };
   /* home order: Year 2 Trans Hub, USMLE, then Year 3 and Krillion */
@@ -1485,7 +1568,7 @@
   }
   /* runs often while the page is drawing so the new home is in place before anything old shows, then settles to every 1.5 s */
   function homeTick() {
-    try { syncHomeList(); syncHomeOrder(); syncAccount(); syncTabs(); } catch (e) {}
+    try { syncHomeList(); syncHomeOrder(); syncAccount(); syncTabs(); syncBank(); } catch (e) {}
     var h = document.getElementById('home');
     if (document.getElementById('lnTabs') || !h || h.classList.contains('hidden')) document.documentElement.classList.add('lnReady');
   }
