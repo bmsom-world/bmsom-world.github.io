@@ -95,6 +95,9 @@
     '.lnToc a.l3,.lnToc a.l4{padding-left:34px;color:var(--ln-mute)!important;font-size:12.5px}',
     '.lnToc a.on{background:#3a2c1c;color:#ffe3ad!important}',
     '.lnArt{min-width:0}',
+    /* Dec 25: the page never pans sideways on a tablet; anything wide scrolls inside its own box. */
+    'html{overflow-x:hidden}@supports(overflow-x:clip){html,body{overflow-x:clip}}body{max-width:100%}',
+    '.lnEx{max-width:100%;min-width:0;box-sizing:border-box}.lnEx .lnArt{max-width:100%;overflow-x:auto;-webkit-overflow-scrolling:touch;box-sizing:border-box}.lnEx .lnArt table{max-width:100%}.lnEx .lnArt img{max-width:100%;height:auto}.lnEx .lnArt td,.lnEx .lnArt th{word-break:break-word}',
     '.lnSec{scroll-margin-top:70px}',
     '.lnEndMatter{display:none!important}',
     '.lnOrig{display:none!important}',
