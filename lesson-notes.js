@@ -299,7 +299,7 @@
     '.lnSticker{position:absolute;left:clamp(8px,1.4vw,18px);top:clamp(8px,1.4vw,16px);width:clamp(54px,7vw,96px);height:auto;z-index:40;transform:rotate(-8deg);filter:drop-shadow(0 4px 10px rgba(0,0,0,.65));pointer-events:none}',
     '#sxHub .sxNav{position:-webkit-sticky!important;position:sticky!important;bottom:0;z-index:60;margin-top:14px;padding:8px 12px calc(8px + env(safe-area-inset-bottom));box-sizing:border-box;border-top:1px solid transparent;border-radius:12px 12px 0 0;-webkit-transform:translateZ(0);transform:translateZ(0)}#sxHub .sxNav.lnNavPin{background:rgba(16,20,52,.97);border-top-color:rgba(140,160,255,.35);box-shadow:0 -6px 18px rgba(0,0,0,.45)}.lnNavPh{height:0}',
     ':where(#lnTabs,#lnHome,#lnPage,.lnRoot,.lnHeroBtns) button{width:auto}',
-    '.lnHeroBtns .lnHeroTab{margin:0;font-size:11.5px!important;font-weight:600;line-height:1.3!important;padding:4px 10px!important;min-height:0;border-radius:14px;border:1px solid rgba(255,215,140,.55);background:rgba(20,16,30,.78);color:#f6e7c1;cursor:pointer;box-shadow:0 2px 8px rgba(0,0,0,.45);white-space:nowrap}.lnHeroBtns .lnHeroTab.on{background:#f6e7c1;color:#1b1530}.lnHeroBtns .lnHeroTab[hidden]{display:none}#sxHub .sxHL .sxSwap,#usHub .usHL .usSwap{display:inline-flex!important;align-items:center;gap:8px!important;margin:10px 20px 0 0!important;vertical-align:middle}#sxHub .sxHL #sxSync{margin:10px 20px 0 0!important;vertical-align:middle}#sxHub .sxHL .sxSwap select,#usHub .usHL .usSwap select{margin:0!important}#year3.lnSxOnly .lnY3Sx{display:none!important}#sxHub .sxNav{padding-top:3px!important;padding-bottom:calc(3px + env(safe-area-inset-bottom))!important;margin-top:10px!important}#sxHub .sxNav .sxNb,#usHub .usNb{padding:4px 14px!important;min-height:30px!important;font-size:13px!important}#usHub .usNav{margin-top:10px!important}#lnTabs{display:none!important}',
+    '.lnHeroBtns .lnHeroTab{margin:0;font-size:11px!important;font-weight:600;line-height:1.25!important;padding:3px 9px!important;min-height:0;border-radius:14px;border:1px solid rgba(255,215,140,.55);background:rgba(20,16,30,.78);color:#f6e7c1;cursor:pointer;box-shadow:0 2px 8px rgba(0,0,0,.45);white-space:nowrap}.lnHeroBtns .lnHeroTab.on{background:#f6e7c1;color:#1b1530}.lnHeroBtns .lnHeroTab[hidden]{display:none}.lnHeroBtns{gap:5px!important}.lnHeroBtns #bmsomAccountButton.lnAcctTop,.lnHeroBtns #bmFriendsSlot button,.lnHeroBtns #bmFriendsSlot a{font-size:11px!important;padding:3px 9px!important;line-height:1.25!important}#sxHub .sxHL .sxSwap,#usHub .usHL .usSwap{display:inline-flex!important;align-items:center;gap:8px!important;margin:10px 20px 0 0!important;vertical-align:middle}#sxHub .sxHL #sxSync{margin:10px 20px 0 0!important;vertical-align:middle}#sxHub .sxHL .sxSwap select,#usHub .usHL .usSwap select{margin:0!important}#year3.lnSxOnly .lnY3Sx{display:none!important}#sxHub .sxNav{padding-top:3px!important;padding-bottom:calc(3px + env(safe-area-inset-bottom))!important;margin-top:10px!important}#sxHub .sxNav .sxNb,#usHub .usNb{padding:4px 14px!important;min-height:30px!important;font-size:13px!important}#usHub .usNav{margin-top:10px!important}#lnTabs{display:none!important}',
     '#lnHome .lnxTab[hidden],#lnHome .lnHost[hidden]{display:none!important}',
     '.lnTabsBox{background:#fff;color:#1d2530;border-radius:6px;padding:14px;font:400 13.5px/1.45 Arial,Helvetica,sans-serif}.lnTabsBox[hidden]{display:none}.lnTLes+.lnTLes{margin-top:26px}',
     '.lnTBan{display:flex;justify-content:space-between;align-items:baseline;gap:10px;flex-wrap:wrap;background:#0e8a83;color:#fff;padding:7px 12px;font-size:16px;letter-spacing:.2px}.lnTBan b{text-transform:uppercase}.lnTBan i{font-size:12px;opacity:.9}',
@@ -1391,12 +1391,11 @@
     { k: 'sx', l: '\ud83e\uddea Samplex', q: function () { return sxBank() === 'us' ? ['#home .usHubHome', '.usHubHome'] : ['#sxHub.sxHubHome']; } },
     /* Transes opens only from note links (a full page with a way back), so it has no button in the bar */
     { k: 'tr', l: '\ud83d\udcda Transes', link: true, q: ['#lnHome'] },
-    { k: 'y3', l: '\ud83c\udf93 Year 3', hl: '\ud83c\udf93 Year 3', hero: true, q: ['#year3'] },
     /* these two open from small buttons on the banner, beside Friends */
     { k: 'gr', l: '\ud83d\udcca Grade Calculator', hl: '\ud83d\udcca Grades', hero: true, q: ['#bmsomGradeHub'] },
     { k: 'kr', l: '\u2728 Other', hl: '\u2728 Other', hero: true, q: ['#home .krLaunchWrap', '.krLaunchWrap', '#photoCollageHome'] },
     /* everything a Samplex bank can show; hidden unless the current screen shows it */
-    { k: '_pool', hide: true, q: ['#usmleHeader', '#home .usHubHome', '.usHubHome', '#sxHub.sxHubHome', '.sxYearBar:not(.lnY3Sx)'] }
+    { k: '_pool', hide: true, q: ['#year3', '#usmleHeader', '#home .usHubHome', '.usHubHome', '#sxHub.sxHubHome', '.sxYearBar:not(.lnY3Sx)'] }
   ];
   function tabEls(t) { var out = [], qs = typeof t.q === 'function' ? t.q() : t.q; qs.forEach(function (q) { document.querySelectorAll(q).forEach(function (e) { if (out.indexOf(e) < 0) out.push(e); }); }); return out; }
   /* a reload never lands on Transes, which has no bar button: it opens from note links only */
@@ -1413,7 +1412,9 @@
     var b = '', y = '';
     try { b = localStorage.getItem('bmsomSxBank') || ''; y = localStorage.getItem('bmsom-samplex-hub-year') || ''; } catch (e) {}
     if (b === 'us') return 'us';
-    return y === '3' ? 'y3' : 'y2';
+    /* Year 3 is switched off for now (its saved answers stay on the device): a hub left on Year 3 goes back to Year 2 */
+    if (y === '3' && window.bmsomOpenHomeSamplex && !sxBank.moving) { sxBank.moving = 1; setTimeout(function () { window.bmsomOpenHomeSamplex('2'); sxBank.moving = 0; }, 0); }
+    return 'y2';
   }
   function setBank(b) {
     try { localStorage.setItem('bmsomSxBank', b); } catch (e) {}
@@ -1432,7 +1433,7 @@
         var lab = hl.querySelector('.lnBank');
         if (!lab) {
           lab = document.createElement('label'); lab.className = d[1] + ' lnBank';
-          lab.innerHTML = '<span>Bank</span><select aria-label="Question bank"><option value="y2">Year 2</option><option value="y3">Year 3</option><option value="us">USMLE</option></select>';
+          lab.innerHTML = '<span>Bank</span><select aria-label="Question bank"><option value="y2">Year 2</option><option value="us">USMLE</option></select>';
           lab.querySelector('select').addEventListener('change', function (e) { setBank(e.target.value); });
           var subj = hl.querySelector(d[2]);
           if (subj) subj.before(lab); else hl.appendChild(lab);
@@ -1441,7 +1442,7 @@
       });
     });
     /* the Year 3 screen keeps a way into its samplex, now in the Samplex tab */
-    var tools = document.querySelector('#year3 .year3Tools');
+    var tools = null; /* Year 3 is off for now */
     if (tools) {
       var ln = document.querySelector('#year3 .lnY3Sx');
       if (!ln) {
