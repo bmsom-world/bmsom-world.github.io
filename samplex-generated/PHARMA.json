@@ -33103,9 +33103,9 @@
 },
 "correctAnswer": "A",
 "correctAnswerText": "Liver hypnozoites",
-"rationale": "Blood schizonticides do not kill hypnozoites; primaquine does.",
+"rationale": "Relapse arises when dormant hepatic hypnozoites awaken. Drugs that clear the symptomatic blood infection alone do not eliminate this reservoir; adults may need an anti-relapse drug after quantitative G6PD assessment.",
 "choiceRationales": {
-"A": "**<u>Liver hypnozoites</u>**: Dormant liver hypnozoites reactivate months later and need primaquine.",
+"A": "Reactivation of the latent hepatic forms causes a true relapse. Primaquine or, in eligible settings, tafenoquine can target these forms.",
 "B": "**<u>Reinfection only</u>**: Reinfection is not relapse.",
 "C": "**<u>Resistant blood forms</u>**: Resistant blood forms cause recrudescence, not relapse.",
 "D": "**<u>Gametocytes in blood</u>**: Gametocytes transmit infection to mosquitoes and do not cause relapse."
@@ -33132,12 +33132,12 @@
 },
 "correctAnswer": "D",
 "correctAnswerText": "Primaquine",
-"rationale": "Primaquine and tafenoquine are tissue schizonticides that eradicate hypnozoites, preventing relapse; the others act on blood stages.",
+"rationale": "Primaquine acts against P. vivax hypnozoites and is the correct choice here. Tafenoquine is another anti-relapse option for eligible adults. Both require quantitative G6PD evaluation because of the risk of oxidative hemolysis.",
 "choiceRationales": {
 "A": "**<u>Artesunate</u>** acts on blood stages.",
 "B": "**<u>Mefloquine</u>** acts on blood stages.",
 "C": "**<u>Chloroquine</u>** acts on blood stages.",
-"D": "**<u>Primaquine</u>** kills hypnozoites."
+"D": "Primaquine targets liver hypnozoites; evaluate quantitative G6PD activity before its radical-cure regimen."
 },
 "questionBankCategory": "GENERATED",
 "origin": "GENERATED",
@@ -33154,7 +33154,7 @@
 "topic": "Antimalarials, Antiprotozoals, Antihelmintics",
 "lectureLabel": "Antimalarials, Antiprotozoals, Antihelmintics",
 "questionType": "MCQ",
-"stem": "Before giving **<u>primaquine</u>**, which test is required?",
+"stem": "Before starting a **<u>primaquine radical-cure regimen</u>** for adult vivax malaria, which test is required?",
 "choices": {
 "A": "Hearing test",
 "B": "HLA-B*5801",
@@ -33163,12 +33163,12 @@
 },
 "correctAnswer": "D",
 "correctAnswerText": "G6PD activity",
-"rationale": "Primaquine causes hemolysis in G6PD deficiency.",
+"rationale": "Quantitative measurement of G6PD activity helps determine whether primaquine radical cure can be given safely. Oxidative hemolysis is a serious risk when enzyme activity is reduced.",
 "choiceRationales": {
 "A": "Hearing tests matter for **<u>aminoglycosides</u>**; primaquine does not cause ototoxicity.",
 "B": "HLA-B*5801 is screened before **<u>allopurinol</u>**, not before primaquine.",
 "C": "Kidney function is not the main concern with **<u>primaquine</u>**; hemolysis in G6PD deficiency is.",
-"D": "**<u>Primaquine</u>** causes hemolysis in G6PD deficiency, so G6PD activity must be checked first."
+"D": "Quantitative G6PD activity guides selection of a safe anti-relapse regimen."
 },
 "questionBankCategory": "GENERATED",
 "origin": "GENERATED",
@@ -33190,10 +33190,10 @@
 },
 "correctAnswer": "B",
 "correctAnswerText": "False",
-"rationale": "Primaquine (and tafenoquine) cause oxidative hemolysis in G6PD deficiency, so G6PD testing is required first; primaquine kills liver hypnozoites.",
+"rationale": "False. Primaquine can trigger oxidative hemolysis in adults with G6PD deficiency; standard daily radical cure is not presumed safe. Quantitative G6PD testing is required; selected intermediate-deficiency patients may receive a specialist-directed weekly regimen with close monitoring. Tafenoquine requires normal activity under CDC guidance.",
 "choiceRationales": {
-"A": "The statement is false, so \"True\" does not fit; the reason is under \"False\".",
-"B": "Primaquine causes **<u>hemolysis in G6PD deficiency</u>**; testing is needed first."
+"A": "Oxidative hemolysis remains a concern in G6PD deficiency.",
+"B": "Quantitative G6PD activity determines appropriate anti-relapse therapy; standard daily primaquine is not safe by default in deficiency."
 },
 "questionBankCategory": "GENERATED",
 "origin": "GENERATED",
@@ -33420,7 +33420,7 @@
 "topic": "Antimalarials, Antiprotozoals, Antihelmintics",
 "lectureLabel": "Antimalarials, Antiprotozoals, Antihelmintics",
 "questionType": "MCQ",
-"stem": "**<u>Artemisinins</u>** are always combined with a partner drug because:",
+"stem": "Why do **<u>oral artemisinin-based combination therapies</u>** use a longer-acting partner drug?",
 "choices": {
 "A": "A short half-life lets parasites regrow",
 "B": "They are not absorbed when taken orally",
@@ -33429,9 +33429,9 @@
 },
 "correctAnswer": "A",
 "correctAnswerText": "A short half-life lets parasites regrow",
-"rationale": "The partner drug (e.g. lumefantrine) clears remaining parasites.",
+"rationale": "Artemisinin derivatives clear parasites rapidly but have brief exposure; the longer-acting partner treats remaining parasites and reduces recrudescence. Initial IV artesunate for severe malaria is followed by an effective complete oral regimen, rather than requiring simultaneous partner administration.",
 "choiceRationales": {
-"A": "**<u>Artemisinins</u>** clear parasites fast but last only hours, so a long-acting partner kills the rest.",
+"A": "Short exposure leaves risk of residual parasites and recrudescence. A longer-lived partner drug helps clear the residual infection.",
 "B": "Artemether and **<u>artesunate</u>** are given orally in combination tablets and are well absorbed.",
 "C": "They kill blood-stage parasites very quickly, which is their main strength.",
 "D": "**<u>Artemisinins</u>** are well tolerated; the partner drug is for parasites left behind, not for toxicity."
@@ -33458,10 +33458,10 @@
 },
 "correctAnswer": "B",
 "correctAnswerText": "IV artesunate",
-"rationale": "IV artesunate clears parasites quickly and lowers mortality compared with quinine; oral ACT follows once the patient can swallow.",
+"rationale": "IV artesunate is first-line initial treatment of severe malaria irrespective of Plasmodium species, including falciparum. Reassess parasitemia after the initial IV doses; when the parasite density has fallen sufficiently and oral medication is tolerated, a full oral treatment regimen is required. Monitor for post-artesunate delayed hemolysis.",
 "choiceRationales": {
 "A": "**<u>Chloroquine</u>** resistance is common.",
-"B": "**<u>IV artesunate</u>** is first-line.",
+"B": "IV artesunate is preferred for severe infection; completion with a full oral antimalarial course is necessary.",
 "C": "**<u>Primaquine</u>** is a tissue schizonticide.",
 "D": "**<u>Doxycycline</u>** is too slow alone."
 },
@@ -33690,7 +33690,7 @@
 "topic": "Antimalarials, Antiprotozoals, Antihelmintics",
 "lectureLabel": "Antimalarials, Antiprotozoals, Antihelmintics",
 "questionType": "MCQ",
-"stem": "Which antibiotic is combined with quinine for severe falciparum malaria in a **<u>non-pregnant</u>** adult?",
+"stem": "Which listed antibiotic can be paired with oral quinine as an alternative regimen for **<u>uncomplicated falciparum malaria in an adult</u>**?",
 "choices": {
 "A": "Ceftriaxone",
 "B": "Amoxicillin",
@@ -33699,12 +33699,12 @@
 },
 "correctAnswer": "D",
 "correctAnswerText": "Doxycycline",
-"rationale": "Doxycycline (or clindamycin in pregnancy and children) is the partner to quinine; doxycycline is avoided in pregnancy.",
+"rationale": "Quinine plus doxycycline is an alternative combination when preferred oral regimens are unsuitable or unavailable. Severe malaria requires prompt parenteral treatment, preferably IV artesunate, not oral quinine plus doxycycline as initial definitive therapy.",
 "choiceRationales": {
 "A": "Amoxicillin, ceftriaxone and vancomycin have **<u>no antimalarial</u>** activity.",
 "B": "Amoxicillin, ceftriaxone and vancomycin have **<u>no antimalarial</u>** activity.",
 "C": "Amoxicillin, ceftriaxone and vancomycin have **<u>no antimalarial</u>** activity.",
-"D": "**<u>Doxycycline</u>** is the usual partner."
+"D": "Doxycycline can partner oral quinine for uncomplicated infection; doxycycline alone is too slow for effective treatment."
 },
 "questionBankCategory": "GENERATED",
 "origin": "GENERATED",
@@ -33722,7 +33722,7 @@
 "topic": "Antimalarials, Antiprotozoals, Antihelmintics",
 "lectureLabel": "Antimalarials, Antiprotozoals, Antihelmintics",
 "questionType": "MCQ",
-"stem": "Uncomplicated vivax **<u>malaria</u>** in a G6PD-normal patient is treated with:",
+"stem": "Which listed regimen treats **<u>uncomplicated chloroquine-sensitive P. vivax malaria</u>** in an adult eligible for primaquine radical cure following normal quantitative G6PD testing?",
 "choices": {
 "A": "Primaquine alone for 14 days",
 "B": "Doxycycline alone for 7 days",
@@ -33731,12 +33731,12 @@
 },
 "correctAnswer": "D",
 "correctAnswerText": "Chloroquine plus primaquine",
-"rationale": "Chloroquine or an ACT clears the blood; primaquine prevents relapse.",
+"rationale": "Chloroquine can clear a susceptible acute P. vivax infection, followed by primaquine to target dormant hepatic forms. In regions with chloroquine-resistant vivax, choose an effective alternative acute regimen appropriate to local resistance; use anti-relapse treatment only when eligible.",
 "choiceRationales": {
 "A": "**<u>Primaquine</u>** is weak against blood stages, so used alone it would not clear the acute attack.",
 "B": "**<u>Doxycycline</u>** acts slowly and is used only as a partner drug or for prophylaxis, never alone.",
 "C": "Vivax **<u>malaria</u>** can be severe and relapses, so it always needs treatment.",
-"D": "A blood schizonticide clears the attack and primaquine kills liver **<u>hypnozoites</u>** to prevent relapse."
+"D": "Chloroquine clears susceptible blood-stage parasites and primaquine targets hepatic hypnozoites in eligible adults."
 },
 "questionBankCategory": "GENERATED",
 "origin": "GENERATED",
