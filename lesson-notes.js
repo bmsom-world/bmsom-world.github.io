@@ -2062,7 +2062,7 @@
     ex.className = 'lnEx lnRoot lnChoiceEx';
     ex.setAttribute('data-sec', secKey);
     ex.innerHTML = '<div class="lnExH">\ud83d\udcd6 ' + esc(S.L.title) + ' \u203a ' + esc((sec.n ? sec.n + ' ' : '') + titleCase(sec.t)) + '</div><div class="lnArt">' + body + '</div>';
-    excerptMarks(ex, S.L, [j.hit.u]);
+    excerptMarks(ex, S.L, [j.hit.u], j.q + ' ' + j.own.join(' ') + ' ' + j.own.join(' '));
     cuts[0].parentNode.insertBefore(ex, cuts[0]);
     Array.prototype.forEach.call(cuts, function (c) { c.parentNode.removeChild(c); });
     return true;
@@ -2074,11 +2074,19 @@
   function noIds(h) { return h.replace(/ id="u-([^"]*)"/g, ' data-mu="$1"').replace(/ data-u="[^"]*"/g, ''); }
   /* Dec 25: inside an explanation's notes excerpt, the part that explains the answer is
      highlighted, and every line keeps its 29 / 28 / lecture marks, as in the notes themselves. */
-  function excerptMarks(ex, L, hits) {
-    var hit = {}; (hits || []).forEach(function (u) { if (u && u.u) hit[u.u] = 1; });
-    Array.prototype.forEach.call(ex.querySelectorAll('[data-mu]'), function (el) {
-      if (hit[el.getAttribute('data-mu')]) el.classList.add('lnHit');
+  function excerptMarks(ex, L, hits, query) {
+    /* the line(s) that explain it: the excerpt's smallest pieces (a bullet, a table cell,
+       a label) that share the most words with the question and its explanation */
+    var want = {}; toks(query).forEach(function (w) { if (w.length > 3) want[w] = 1; });
+    var leaves = Array.prototype.filter.call(ex.querySelectorAll('.lnArt li, .lnArt td, .lnArt th, .lnArt .lnLab, .lnArt .lnNote, .lnArt p'), function (el) {
+      return !el.querySelector('li, td, th, p');
     });
+    var scored = leaves.map(function (el) {
+      var seen = {}, n = 0, ws = toks(el.textContent);
+      ws.forEach(function (w) { if (want[w] && !seen[w]) { seen[w] = 1; n++; } });
+      return { el: el, n: n, s: n / Math.sqrt(Math.max(4, ws.length)) };
+    }).filter(function (x) { return x.n >= 2; }).sort(function (a, b) { return b.s - a.s; });
+    if (scored.length) scored.filter(function (x) { return x.s >= scored[0].s * 0.75; }).slice(0, 3).forEach(function (x) { x.el.classList.add('lnHit'); });
     getMarks(L.subject).then(function (all) {
       var mk = {}; (L.slugs || [L.slug]).forEach(function (sl) { var m = all[sl] || {}; Object.keys(m).forEach(function (k) { mk[k] = m[k]; }); });
       Array.prototype.forEach.call(ex.querySelectorAll('[data-mu]'), function (el) {
@@ -2135,7 +2143,7 @@
     var hitU = r.filter(function (h) { return h.u.sec === sec && h.sc >= top * 0.85; }).slice(0, 2).map(function (h) { return h.u; });
     ex.setAttribute('data-sec', (sec.n || '') + '|' + sec.t);
     ex.innerHTML = '<div class="lnExH">\ud83d\udcd6 ' + esc(L.title) + ' \u203a ' + esc((sec.n ? sec.n + ' ' : '') + titleCase(sec.t)) + '</div><div class="lnArt">' + body + '</div>';
-    excerptMarks(ex, L, hitU);
+    excerptMarks(ex, L, hitU, stem + ' ' + (key ? key.textContent : '') + ' ' + own);
     var a = document.createElement('a');
     a.className = 'lnLink';
     a.href = '#notes/' + subj + '/' + info.slug + '/' + encodeURIComponent(r[0].u.u);
