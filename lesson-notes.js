@@ -7,7 +7,7 @@
   'use strict';
   if (window.__bmsomLessonNotes) return;
   window.__bmsomLessonNotes = true;
-  var VER = '74';
+  var VER = '75';
   var BASE = '/lesson-notes/';
   var IDX = {}, LES = {}, SRCH = {};
   /* Katzung 16e chapters for each lesson (Drive file ids) */
@@ -1436,11 +1436,19 @@
         var d = hub.getBoundingClientRect().top - hb.getBoundingClientRect().bottom;
         if (d > -40 && d < 200 && Math.abs(d - 10) > 1) hub.style.setProperty('margin-top', Math.max(-80, Math.round(cur - (d - 10))) + 'px', 'important');
       }
-      var g = function (l) { var a = l && l.querySelector('span'), e = l && l.querySelector('select'); if (!a || !e || !e.offsetParent) return null; var ra = a.getBoundingClientRect(), re = e.getBoundingClientRect(); return Math.abs(ra.top - re.top) > 40 ? null : re.left - ra.right; };
-      document.querySelectorAll('.sxHL .lnBank,.usHL .lnBank').forEach(function (lab) {
-        var sub = lab.parentNode.querySelector('.sxSwap:not(.lnBank),.usSwap:not(.lnBank)');
-        var gb = g(lab), gs = g(sub); if (gb == null) return; if (gs == null || gs < 8 || gs > 30) gs = 12;
-        if (Math.abs(gb - gs) > 1) { var sel = lab.querySelector('select'), cm = parseFloat(getComputedStyle(sel).marginLeft) || 0; sel.style.setProperty('margin-left', Math.max(0, Math.round(cm + gs - gb)) + 'px', 'important'); }
+      var tr = function (sel) {
+        var l = sel.previousElementSibling, r = document.createRange();
+        if (l) r.selectNodeContents(l); else { var t = sel.parentNode.firstChild; if (!t || t === sel) return null; r.selectNode(t); }
+        var b = r.getBoundingClientRect(); return b.width ? b.right : null;
+      };
+      [].forEach.call(document.querySelectorAll('select[aria-label="Question bank"]'), function (bs) {
+        if (!bs.offsetParent) return;
+        var hd = bs.closest('.sxHL,.usHL') || bs.parentNode.parentNode;
+        var ss = [].filter.call(hd.querySelectorAll('select'), function (x) { return x !== bs && x.offsetParent; })[0];
+        var rb = tr(bs); if (rb == null) return;
+        var gb = bs.getBoundingClientRect().left - rb, gs = 18;
+        if (ss) { var rs = tr(ss); if (rs != null) { var v = ss.getBoundingClientRect().left - rs; if (v >= 8 && v <= 30) gs = v; } }
+        if (Math.abs(gb - gs) > 1) { var cm = parseFloat(getComputedStyle(bs).marginLeft) || 0; bs.style.setProperty('margin-left', Math.max(0, Math.round(cm + gs - gb)) + 'px', 'important'); }
       });
     } catch (e) {}
   }
