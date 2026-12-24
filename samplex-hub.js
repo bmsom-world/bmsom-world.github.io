@@ -4036,7 +4036,7 @@ function sxIDGrade(ok) {
   var picked = ok ? sxIdentificationKey(q) : ''; // Existing exact-answer / shown-answer wire values.
   S.ans[q.id] = { p: picked, ok: ok, selfGrade: true };
   sxIDForget(q.id);
-  record(q, ok); queueAttempt(q, picked, ok, shownAt); soft();
+  record(q, ok); queueAttempt(q, picked, ok, shownAt); keepPlace(soft);
   var next = $('#sxNext'); if (next && !next.disabled) next.focus({ preventScroll: true });
 }
 
@@ -4495,6 +4495,23 @@ function comparisonBoxes(parts, neutralFace) {
     renderFilters(); renderCard(); renderGrid(); scoreView(); save();
   }
   function soft() { gridPage = -1; renderCard(); renderGrid(); scoreView(); save(); }
+  /* Answering redraws the card, the grid and the side list. On iPad Safari (no scroll anchoring) the
+     redraw briefly changed heights and the page slid up a little. Keep the question card where it was on
+     screen, and stop correcting as soon as the reader scrolls themselves. */
+  function keepPlace(fn) {
+    var c = $('#sxCard'), t0 = c ? c.getBoundingClientRect().top : null;
+    fn();
+    if (t0 == null) return;
+    var want = null;
+    function fix() {
+      if (want != null && Math.abs(window.scrollY - want) > 2) return;
+      var c2 = $('#sxCard'); if (!c2) return;
+      var d = c2.getBoundingClientRect().top - t0;
+      if (Math.abs(d) > 1) window.scrollBy(0, d);
+      want = window.scrollY;
+    }
+    fix(); requestAnimationFrame(fix); setTimeout(fix, 150); setTimeout(fix, 450);
+  }
   /* Every attempt is folded into a small per-question record:
      n attempts, w wrong answers, f first attempt correct, l latest correct.
      Mastery is "latest attempt correct"; first-attempt accuracy is kept
@@ -4512,14 +4529,14 @@ function comparisonBoxes(parts, neutralFace) {
   function answer(l) {
     var q = view[idx]; if (asking || !q || sxModifiedErgotamine(q) || S.ans[q.id] || q.open || q.letters.indexOf(l) < 0) return;
     var ok = l === q.key;
-    S.ans[q.id] = { p: l, ok: ok }; record(q, ok); queueAttempt(q, l, ok, shownAt); soft();
+    S.ans[q.id] = { p: l, ok: ok }; record(q, ok); queueAttempt(q, l, ok, shownAt); keepPlace(soft);
   }
   function answerTyped(show) {
     var q = view[idx]; if (!q || sxModifiedErgotamine(q) || S.ans[q.id] || !q.open || sxIdentification(q)) return;
     var v = show ? '' : (($('#sxIdIn') || {}).value || '').trim();
     if (!show && !v) return;
     var ok = !show && checkTyped(q, v);
-    S.ans[q.id] = { p: v, ok: ok }; record(q, ok); queueAttempt(q, v, ok, shownAt); soft();
+    S.ans[q.id] = { p: v, ok: ok }; record(q, ok); queueAttempt(q, v, ok, shownAt); keepPlace(soft);
   }
   function go(d) { cancelTopicResume(); if (asking) return; var g=sxmActive(), gs=g&&g.rows?null:sxgActive(), n=g&&g.rows ? (d<0?g.p[0]-1:g.p[3]+1) : gs ? (d<0?gs.a-1:gs.b+1) : d>0 ? sbNextAfter(idx) : idx+d; if (n >= view.length && view.length) { closeRound(); S.pos[posKey()] = view[idx].id; askAgain(); return; } if (n < 0 || n >= view.length) return; idx = n; shownAt = Date.now(); soft(); touch(); $('#sxCard').scrollIntoView({ block: 'nearest' }); }
   function hint() { cancelTopicResume(); var q = view[idx]; if (asking || !q || S.ans[q.id] || sxIdentification(q)) return; S.hint[q.id] = Math.min(2, (S.hint[q.id] || 0) + 1); soft(); }
@@ -4835,7 +4852,7 @@ function comparisonBoxes(parts, neutralFace) {
     if(t.dataset.sxmStar!=null){var g=sxmActive(),q=g&&g.rows&&g.rows[+t.dataset.sxmStar];if(q){toggleStar(q);var sel='[data-sxm-star="'+(+t.dataset.sxmStar)+'"]';soft();var b=$(sel);if(b)b.focus();}return;}
     if(t.dataset.sxcGo!=null){var ci=+t.dataset.sxcGo;if(ci>=0&&ci<view.length&&ci!==idx){idx=ci;asking=false;shownAt=Date.now();soft();touch();var cb=$('.sxcItem.s-cur');if(cb)cb.focus({preventScroll:true});}return;}
     if(t.dataset.sxgCheck){sxgCheck();return;}
-    if(t.dataset.sxgPick!=null){sxgAnswer(+t.dataset.sxgPick,t.dataset.l);return;}
+    if(t.dataset.sxgPick!=null){keepPlace(function(){sxgAnswer(+t.dataset.sxgPick,t.dataset.l);});return;}
     if(t.dataset.sxgStar!=null){var gs=sxgActive(),gq=gs&&gs.rows[+t.dataset.sxgStar];if(gq){toggleStar(gq);soft();var sb=$('[data-sxg-star="'+(+t.dataset.sxgStar)+'"]');if(sb)sb.focus();}return;}
     if (t.classList.contains('sxOpt')) { answer(t.dataset.l); return; }
     if (t.classList.contains('sxSq')) { idx = +t.dataset.i; asking=false; shownAt=Date.now();soft();touch();var g=sxmActive(),gs=g&&g.rows?null:sxgActive(),a=g&&g.rows?$('#sxmItem'+(g.m.start+g.p.indexOf(idx))):gs&&$('#sxgRow'+(idx-gs.a));if(a){a.focus({preventScroll:true});a.scrollIntoView({block:'nearest'});}else $('#sxCard').scrollIntoView({block:'nearest',behavior:'smooth'});return; }
@@ -4951,7 +4968,7 @@ function comparisonBoxes(parts, neutralFace) {
     var title = $('#topicListTitle');
     if (title) obs.observe(title, { childList: true, characterData: true, subtree: true });
     syncEntry();
-    setInterval(function () { syncEntry(); syncHome(); refreshHistory(false); }, 1500);
+    setInterval(function () { if (document.hidden) return; syncEntry(); syncHome(); refreshHistory(false); }, 1500);
     syncHome();
   }
   if (document.readyState === 'loading') document.addEventListener('DOMContentLoaded', start); else start();

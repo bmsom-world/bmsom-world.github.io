@@ -1107,7 +1107,7 @@
       openPage(subj, slug, '', true);
     });
   }
-  setInterval(syncSubjectHub, 1500);
+  setInterval(function () { if (!document.hidden) syncSubjectHub(); }, 1500);
   /* home page: the subject cards become the Trans Hub list, each with a tips button */
   var TIPKEYS = [[/clinical pathology|^cp$/i, 'clin-path'], [/clinical epi/i, 'epi'], [/medical ethics|^eth$/i, 'ethics'], [/anesthesiology|^anes$/i, 'anes'], [/behavioral|^behmed$/i, 'behmed'], [/microbiology|^mcb$/i, 'micro'], [/parasitology|^para$/i, 'parasito'], [/conference|mpprc/i, 'mpprc'], [/pharmac|^pharma$/i, 'pharma'], [/neuro/i, 'neuro'], [/obstetrics|^ob$/i, 'ob'], [/pediatrics|^pedia$/i, 'pedia'], [/preventive|^prevmed$/i, 'prevmed'], [/surgery|^surg$/i, 'surgery'], [/pathology|^patho$/i, 'pathology'], [/medicine|^med$/i, 'medicine']];
   function openTips(id) { var a = document.createElement('a'); a.href = '/study-tips.html#' + id; a.hidden = true; document.body.appendChild(a); a.click(); a.remove(); }
@@ -1309,7 +1309,7 @@
     if (document.getElementById('lnTabs') || !h || h.classList.contains('hidden')) document.documentElement.classList.add('lnReady');
   }
   var fastT = setInterval(homeTick, 120);
-  setTimeout(function () { clearInterval(fastT); setInterval(homeTick, 1500); }, 8000);
+  setTimeout(function () { clearInterval(fastT); setInterval(function () { if (!document.hidden) homeTick(); }, 1500); }, 8000);
   /* keep side lists pinned while the page scrolls, even where a parent stops position:sticky */
   function pinSides() {
     document.querySelectorAll('#sxHub .sxSbSide').forEach(function (side) {
@@ -1332,7 +1332,7 @@
       var vh = window.innerHeight, h = nav.offsetHeight, pr = ph.getBoundingClientRect(), cr = card.getBoundingClientRect();
       var pin = pr.top + h > vh - 2 && cr.top < vh - h - 60 && cr.width > 0;
       if (pin) {
-        nav.classList.add('lnNavPin'); ph.style.height = h + 'px'; nav.style.width = cr.width + 'px';
+        nav.classList.add('lnNavPin'); if (ph.style.height !== h + 'px') ph.style.height = h + 'px'; if (nav.style.width !== cr.width + 'px') nav.style.width = cr.width + 'px';
         if (!nav.style.left) { nav.style.left = cr.left + 'px'; nav.style.bottom = '0px'; }
         /* a parent with a transform makes "fixed" relative to that parent: measure and correct so the bar sits on the screen's bottom edge */
         for (var k = 0; k < 2; k++) {
@@ -1346,7 +1346,6 @@
       }
     });
   }
-  window.addEventListener('scroll', pinNav, { passive: true, capture: true });
   /* round "back to top" button on every screen once the page is scrolled down; it sits just above a pinned Prev/Next bar */
   function topBtn() {
     var b = document.getElementById('lnTopBtn');
@@ -1373,11 +1372,6 @@
       if (pill.style.bottom !== pb + 'px') { pill.style.setProperty('bottom', pb + 'px', 'important'); pill.style.setProperty('top', 'auto', 'important'); }
     }
   }
-  setInterval(topBtn, 700);
-  window.addEventListener('scroll', function () { requestAnimationFrame(topBtn); }, { passive: true, capture: true });
-  window.addEventListener('resize', topBtn);
-  window.addEventListener('resize', pinNav);
-  setInterval(pinNav, 400);
   /* Wide screens (iPad landscape, Stage Manager): the side contents list sticks while reading.
      It used a fixed top, so it slid over the tab bar and the banner when those stay at the top.
      Measure what is pinned at the top of the screen above the list and start the list below it,
@@ -1408,12 +1402,19 @@
       if (toc.style.maxHeight !== mh + 'px') toc.style.setProperty('max-height', mh + 'px', 'important');
     });
   }
-  var tocFrame = 0;
-  window.addEventListener('scroll', function () { if (!tocFrame) tocFrame = requestAnimationFrame(function () { tocFrame = 0; fitToc(); }); }, { passive: true, capture: true });
-  window.addEventListener('resize', fitToc);
-  setInterval(fitToc, 1000);
-  window.addEventListener('scroll', pinSides, { passive: true, capture: true });
-  window.addEventListener('resize', pinSides);
+  /* One scroll handler for all of the above, at most once per frame. Each of them used to run on every
+     scroll event (and pinNav and pinSides synchronously), measuring and moving boxes mid-scroll on very
+     long pages, which made iPad scrolling stutter. The contents list is re-measured at most every 250 ms. */
+  var lnFrame = 0, lnTocAt = 0;
+  function lnTick() {
+    lnFrame = 0; if (document.hidden) return;
+    try { pinNav(); pinSides(); topBtn(); } catch (e) {}
+    var n = Date.now(); if (n - lnTocAt > 250) { lnTocAt = n; try { fitToc(); } catch (e) {} }
+  }
+  function lnOnScroll() { if (!lnFrame) lnFrame = requestAnimationFrame(lnTick); }
+  window.addEventListener('scroll', lnOnScroll, { passive: true, capture: true });
+  window.addEventListener('resize', lnOnScroll);
+  setInterval(function () { if (!document.hidden) { lnTocAt = 0; lnOnScroll(); } }, 800);
   function closePage() {
     var pg = document.getElementById('lnPage'); if (!pg) return;
     pageOpen = false; pg.hidden = true; pg.innerHTML = '';

@@ -2112,7 +2112,7 @@
   }
   function start() {
     mountUsmle();
-    setInterval(mountUsmle, 1500);
+    setInterval(function () { if (!document.hidden) mountUsmle(); }, 1500);
   }
   if (document.readyState === 'loading') document.addEventListener('DOMContentLoaded', start); else start();
 })();

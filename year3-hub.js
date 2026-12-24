@@ -160,5 +160,5 @@ document.addEventListener('click',e=>{
 window.addEventListener('hashchange',syncHistory);
 window.addEventListener('popstate',syncHistory);
 if(document.readyState==='loading')document.addEventListener('DOMContentLoaded',mount,{once:true});else mount();
-setInterval(mount,800);
+setInterval(()=>{if(!document.hidden)mount();},800);
 })();
