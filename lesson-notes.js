@@ -2001,6 +2001,11 @@
         /* Dec 25: a choice keeps no slide picture. Once its notes section is in (or none fits), any
            picture still left under a choice's own explanation is dropped. */
         var dropLeft = function () {
+          /* a choice or explanation with its notes excerpt in place keeps no separate notes pill */
+          Array.prototype.forEach.call(card.querySelectorAll('.lnEx'), function (ex) {
+            var w = ex.closest('.sxWhy, .sxXp, .sxRat'); if (!w) return;
+            Array.prototype.forEach.call(w.querySelectorAll('.lnLinkRow'), function (r) { r.parentNode.removeChild(r); });
+          });
           Array.prototype.forEach.call(card.querySelectorAll('.sxBlock .sxWhy .sxCut, .sxGRow .sxWhy .sxCut'), function (c) {
             var w = c.closest('.sxWhy'); c.parentNode.removeChild(c);
             if (w && !w.textContent.trim() && !w.querySelector('img, .lnEx')) w.parentNode.removeChild(w);
@@ -2035,12 +2040,25 @@
   }
   /* Best notes part for one choice: a section titled with the choice's own word first
      (5.3.1 HYDRALAZINE over a list that only names it), else any part that names it. */
+  /* Dec 25: common short forms in explanations, so "COX-1" finds a section that says cyclooxygenase */
+  var SYN = { cox: 'cyclooxygenase', asa: 'aspirin', txa2: 'thromboxane', ldl: 'lipoprotein', hdl: 'lipoprotein', ace: 'angiotensin', arb: 'angiotensin', ccb: 'calcium', pde: 'phosphodiesterase', lmwh: 'heparin', ufh: 'heparin', nsaid: 'antiinflammatory' };
   function choiceHit(S, q, own) {
-    var r = S.rank(q + ' ' + own.join(' ') + ' ' + own.join(' '));
-    var titled = r.filter(function (h) { var st = toks(h.u.sec.t); return own.some(function (w) { return st.indexOf(w) >= 0; }); })[0];
-    if (titled) return titled;
+    var qq = q + ' ' + own.join(' ') + ' ' + own.join(' ');
+    var qt = toks(qq), have = {};
+    qt.forEach(function (w) { have[w] = 1; var k = w.replace(/[0-9]+$/, ''); if (SYN[k] && !have[SYN[k]]) { qq += ' ' + SYN[k]; have[SYN[k]] = 1; } });
+    var r = S.rank(qq);
+    /* a section titled with the choice's own word, the closest title first:
+       5.2 ASPIRIN over 5.2.1 MECHANISMS OF ASPIRIN RESISTANCE when the question is not about resistance */
+    var fit = function (h) { var extra = toks(h.u.sec.t).filter(function (w) { return w.length > 3 && !have[w]; }).length; return h.sc / (1 + extra); };
+    var isTitled = function (sec) { var st = toks(sec.t); return own.some(function (w) { return st.indexOf(w) >= 0; }); };
+    var titled = r.filter(function (h) { return isTitled(h.u.sec); }), got = {};
+    titled.forEach(function (h) { got[h.u.sec.id] = 1; });
+    /* a section named for the choice counts even when its lines share few other words */
+    S.units.forEach(function (u) { if (!got[u.sec.id] && isTitled(u.sec)) { got[u.sec.id] = 1; titled.push({ sc: 4, hit: 2, u: u }); } });
+    if (titled.length) return titled.slice().sort(function (a, b) { return fit(b) - fit(a); })[0];
     return r.filter(function (h) { var ut = toks(h.u.text + ' ' + h.u.sec.t); return own.some(function (w) { return ut.indexOf(w) >= 0; }); })[0] || null;
   }
+
   /* Is this notes part already explained by the question's full explanation? */
   function mainCovers(card, u) {
     var main = card.querySelector('.sxXp, .sxRat'); if (!main) return false;
