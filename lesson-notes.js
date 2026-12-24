@@ -22,6 +22,13 @@
     return LES[k] || (LES[k] = fetch(BASE + k + '.json?v=' + VER, { cache: 'no-cache' })
       .then(function (r) { if (!r.ok) throw 0; return r.json(); }).catch(function (e) { delete LES[k]; throw e; }));
   }
+  /* section-title words -> lessons (lesson-notes/<SUBJ>/terms.json): finds the notes for a choice
+     that belongs to another lesson, e.g. hydralazine under an antiplatelet question */
+  var TERMS = {};
+  function getTerms(subj) {
+    return TERMS[subj] || (TERMS[subj] = fetch(BASE + subj + '/terms.json?v=' + VER, { cache: 'no-cache' })
+      .then(function (r) { return r.ok ? r.json() : {}; }).catch(function () { return {}; }));
+  }
   /* drug tables per lesson: lesson-notes/<SUBJ>/tables/<slug>.json, listed in tables/index.json */
   var TIDX = {}, TLES = {};
   function getTIdx(subj) {
@@ -1945,7 +1952,7 @@
       searcher(subj, info.slug).then(function (S) {
         addCss();
         var stem = (card.querySelector('.sxQ') || {}).textContent || '';
-        var cutJobs = [];
+        var cutJobs = [], farJobs = [];
         targets.forEach(function (t) {
           if (!t.isConnected || t.querySelector('.lnLink')) return;
           if (t.classList.contains('sxXp') && fullRatio(t) && excerptInto(t, card, stem, S, subj, info)) return;
@@ -1963,7 +1970,10 @@
               return own.some(function (w) { return ut.indexOf(w) >= 0; });
             })[0] || null : null;
           }
-          if (!hit || hit.sc < 4 || hit.hit < 3) return;
+          if (!hit || hit.sc < 4 || hit.hit < 3) {
+            if (opt && t.classList.contains('sxWhy') && t.querySelector('.sxCut')) farJobs.push({ t: t, q: q, own: toks(opt.textContent).filter(function (w) { return w.length > 4; }) });
+            return;
+          }
           /* Dec 25: a choice's trans picture cutout gives way to the matching part of the notes,
              or simply goes when the full explanation already covers that part (done after all targets, below). */
           if (opt && t.classList.contains('sxWhy') && t.querySelector('.sxCut')) cutJobs.push({ t: t, hit: hit, q: q, own: toks(opt.textContent).filter(function (w) { return w.length > 3; }) });
@@ -1976,6 +1986,29 @@
           t.appendChild(row);
         });
         cutJobs.forEach(function (j) { choiceExcerpt(j, card, S, info); });
+        if (farJobs.length) getTerms(subj).then(function (T) {
+          farJobs.forEach(function (j) {
+            var slugs = [];
+            j.own.forEach(function (w) { (T[w] || []).forEach(function (sl) { if (sl !== info.slug && slugs.indexOf(sl) < 0) slugs.push(sl); }); });
+            if (!slugs.length) return;
+            searcher(subj, slugs[0]).then(function (S2) {
+              var h = S2.rank(j.q).filter(function (x) {
+                var ut = toks(x.u.text + ' ' + x.u.sec.t);
+                return j.own.some(function (w) { return ut.indexOf(w) >= 0; });
+              })[0];
+              if (!h || h.sc < 4 || h.hit < 2) return;
+              j.hit = h;
+              if (!choiceExcerpt(j, card, S2, { slug: slugs[0] })) return;
+              var a = document.createElement('a');
+              a.className = 'lnLink';
+              a.href = '#notes/' + subj + '/' + slugs[0] + '/' + encodeURIComponent(h.u.u);
+              a.innerHTML = '\ud83d\udcd6 <span>Notes: ' + esc(S2.L.title) + ' \u203a ' + esc(titleCase(h.u.sec.t)) + '</span> \u203a';
+              a.title = 'Open this part of the ' + S2.L.title + ' lecture notes';
+              var row = document.createElement('span'); row.className = 'lnLinkRow'; row.appendChild(a);
+              j.t.appendChild(row);
+            }).catch(function () {});
+          });
+        });
       });
     });
   }
@@ -1991,7 +2024,7 @@
     return k / n >= 0.6;
   }
   function choiceExcerpt(j, card, S, info) {
-    var t = j.t; if (!t.isConnected || t.querySelector('.lnEx')) return;
+    var t = j.t; if (!t.isConnected || t.querySelector('.lnEx')) return false;
     var top = j.hit.sc, sec = j.hit.u.sec;
     var picks = S.rank(j.q).filter(function (h) {
       if (h.u.sec !== sec || h.sc < top * 0.6) return false;
@@ -2001,13 +2034,15 @@
     if (!picks.length) picks = [j.hit.u];
     var cuts = t.querySelectorAll('.sxCut');
     /* Already explained by the full explanation above: the picture only repeats it, so it goes. */
-    if (picks.every(function (u) { return mainCovers(card, u); })) { Array.prototype.forEach.call(cuts, function (c) { c.parentNode.removeChild(c); }); return; }
-    var body = unitsHtml(S.L, picks); if (!body) return;
+    if (!cuts.length) return false;
+    if (picks.every(function (u) { return mainCovers(card, u); })) { Array.prototype.forEach.call(cuts, function (c) { c.parentNode.removeChild(c); }); return false; }
+    var body = unitsHtml(S.L, picks); if (!body) return false;
     var ex = document.createElement('div');
     ex.className = 'lnEx lnRoot lnChoiceEx';
     ex.innerHTML = '<div class="lnExH">\ud83d\udcd6 ' + esc(S.L.title) + ' \u203a ' + esc((sec.n ? sec.n + ' ' : '') + titleCase(sec.t)) + '</div><div class="lnArt">' + body + '</div>';
     cuts[0].parentNode.insertBefore(ex, cuts[0]);
     Array.prototype.forEach.call(cuts, function (c) { c.parentNode.removeChild(c); });
+    return true;
   }
   function fullRatio(t) {
     var lab = (t.getAttribute('aria-label') || '') + ' ' + ((t.querySelector('.s-h') || {}).textContent || '');
