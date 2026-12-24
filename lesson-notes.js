@@ -1952,6 +1952,16 @@
           var q = (block === t ? '' : block.textContent) + ' ' + t.textContent;
           if (t.classList.contains('sxXp') || t.classList.contains('sxRat')) q = stem + ' ' + t.textContent;
           var hit = S.best(q);
+          /* Dec 25: a choice's own explanation links only to notes that name that choice.
+             Stem words alone (heart rate, BP) could pull in another drug's section. */
+          var opt = block !== t && block.querySelector('.sxOpt span:not(.s-L)');
+          if (opt) {
+            var own = toks(opt.textContent).filter(function (w) { return w.length > 3; });
+            hit = own.length ? S.rank(q).filter(function (h) {
+              var ut = toks(h.u.text + ' ' + h.u.sec.t);
+              return own.some(function (w) { return ut.indexOf(w) >= 0; });
+            })[0] || null : null;
+          }
           if (!hit || hit.sc < 4 || hit.hit < 3) return;
           var a = document.createElement('a');
           a.className = 'lnLink';
