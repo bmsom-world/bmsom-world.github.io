@@ -95,7 +95,7 @@
     '#bmsomSyncPill:not(.sp-failed){display:none!important}#bmsomSyncPill.sp-failed{font-size:11px!important;padding:4px 10px!important;gap:6px!important;opacity:.92}',
     /* the walking crew stepped over the pinned Prev / Next bar and covered Next: walk on top of the bar instead */
     /* the walking crew sets its own position inline, so lift it with the separate translate property, which adds to its transform */
-    '.mmWalker{translate:0 calc(-1 * var(--ln-nav-h,0px))}',
+    '.mmWalker{translate:0 calc(var(--ln-vv-dy,0px) - var(--ln-nav-h,0px))}',
     '.lnBookOn .lnBody>.lnArt,.lnBookOn .lnToc,.lnBookOn .lnHYBtn,.lnBookOn .lnFindBtn,.lnBookOn .lnTocBtn{display:none!important}.lnBookOn .lnBody{display:block!important}.lnBook{display:none}.lnBookOn .lnBook{display:block}',
     '.lnBookTabs{display:flex;flex-wrap:wrap;gap:6px;align-items:center;margin:0 0 8px}.lnBookTab{appearance:none;border:1px solid #80c5c5;background:#fff;color:#006d6d;border-radius:16px;padding:5px 11px;font:600 12.5px Arial,sans-serif;cursor:pointer}.lnBookTab.on{background:#008b8b;color:#fff;border-color:#008b8b}',
     '.lnBookOpen{margin-left:auto;font:600 12.5px Arial,sans-serif;background:#fff;color:#006d6d!important;border:1px solid #80c5c5;border-radius:16px;padding:5px 11px;text-decoration:none!important}.lnBookF{display:block;width:100%;height:calc(100vh - 210px);min-height:480px;border:0;border-radius:8px;background:#fff}',
@@ -297,9 +297,9 @@
     '.lnHeroBtns #bmsomAccountButton.lnAcctTop{margin:0!important;padding:4px 10px!important;font-size:12px!important;line-height:1.3!important;min-height:0!important;border-radius:14px!important;box-shadow:0 2px 8px rgba(0,0,0,.45)!important}',
     '.lnHeroBtns #bmFriendsSlot{margin:0!important;width:auto!important;flex:0 0 auto;display:flex!important;align-items:center}.lnHeroBtns #mmFriendsControls{display:flex!important;align-items:center;gap:6px;line-height:1.2!important;margin:0!important;padding:0!important;min-height:0!important;height:auto!important}.lnHeroBtns #bmFriendsSlot button,.lnHeroBtns #bmFriendsSlot a{font-size:11.5px!important;padding:4px 10px!important;min-height:0!important;line-height:1.3!important;border-radius:14px!important}',
     '.lnSticker{position:absolute;left:clamp(8px,1.4vw,18px);top:clamp(8px,1.4vw,16px);width:clamp(54px,7vw,96px);height:auto;z-index:40;transform:rotate(-8deg);filter:drop-shadow(0 4px 10px rgba(0,0,0,.65));pointer-events:none}',
-    '#sxHub .sxNav{position:-webkit-sticky!important;position:sticky!important;bottom:0;z-index:60;margin-top:14px;padding:8px 12px calc(8px + env(safe-area-inset-bottom));box-sizing:border-box;border-top:1px solid transparent;border-radius:12px 12px 0 0;-webkit-transform:translateZ(0);transform:translateZ(0)}#sxHub .sxNav.lnNavPin{background:rgba(16,20,52,.97);border-top-color:rgba(140,160,255,.35);box-shadow:0 -6px 18px rgba(0,0,0,.45)}.lnNavPh{height:0}',
+    '#sxHub .sxNav{position:-webkit-sticky!important;position:sticky!important;bottom:0;z-index:60;margin-top:14px;padding:8px 12px calc(8px + env(safe-area-inset-bottom));box-sizing:border-box;border-top:1px solid transparent;border-radius:12px 12px 0 0;-webkit-transform:translateZ(0);transform:translateZ(0)}#sxHub .sxNav.lnNavPin,#lnHome .lnxNav.lnNavPin{-webkit-transform:translate3d(0,var(--ln-vv-dy,0px),0)!important;transform:translate3d(0,var(--ln-vv-dy,0px),0)!important}#lnTopBtn,#lnTransBack,#bmw-radio .bmw-launch{translate:0 var(--ln-vv-dy,0px)}#sxHub .sxNav.lnNavPin{background:rgba(16,20,52,.97);border-top-color:rgba(140,160,255,.35);box-shadow:0 -6px 18px rgba(0,0,0,.45)}.lnNavPh{height:0}',
     ':where(#lnTabs,#lnHome,#lnPage,.lnRoot,.lnHeroBtns) button{width:auto}',
-    '.lnHeroBtns .lnHeroTab{margin:0;font-size:11px!important;font-weight:600;line-height:1.25!important;padding:3px 9px!important;min-height:0;border-radius:14px;border:1px solid rgba(255,215,140,.55);background:rgba(20,16,30,.78);color:#f6e7c1;cursor:pointer;box-shadow:0 2px 8px rgba(0,0,0,.45);white-space:nowrap}.lnHeroBtns .lnHeroTab.on{background:#f6e7c1;color:#1b1530}.lnHeroBtns .lnHeroTab[hidden]{display:none}.lnHeroBtns{gap:5px!important}.lnHeroBtns #bmsomAccountButton.lnAcctTop,.lnHeroBtns #bmFriendsSlot button,.lnHeroBtns #bmFriendsSlot a{font-size:11px!important;padding:3px 9px!important;line-height:1.25!important}#sxHub .sxHL .sxSwap,#usHub .usHL .usSwap{display:inline-flex!important;align-items:center;gap:8px!important;margin:10px 20px 0 0!important;vertical-align:middle}#sxHub .sxHL #sxSync{margin:10px 20px 0 0!important;vertical-align:middle}#sxHub .sxHL .sxSwap select,#usHub .usHL .usSwap select{margin:0!important}#year3.lnSxOnly .lnY3Sx{display:none!important}#sxHub .sxNav{padding-top:3px!important;padding-bottom:calc(3px + env(safe-area-inset-bottom))!important;margin-top:10px!important}#sxHub .sxNav .sxNb,#usHub .usNb{padding:4px 14px!important;min-height:30px!important;font-size:13px!important}#usHub .usNav{margin-top:10px!important}#lnTabs{display:none!important}',
+    '.lnHeroBtns .lnHeroTab{margin:0;font-size:11px!important;font-weight:600;line-height:1.25!important;padding:3px 9px!important;min-height:0;border-radius:14px;border:1px solid rgba(255,215,140,.55);background:rgba(20,16,30,.78);color:#f6e7c1;cursor:pointer;box-shadow:0 2px 8px rgba(0,0,0,.45);white-space:nowrap}.lnHeroBtns .lnHeroTab.on{background:#f6e7c1;color:#1b1530}.lnHeroBtns .lnHeroTab[hidden]{display:none}.lnHeroBtns{gap:5px!important}.lnHeroBtns #bmsomAccountButton.lnAcctTop,.lnHeroBtns #bmFriendsSlot button,.lnHeroBtns #bmFriendsSlot a{font-size:11px!important;padding:3px 9px!important;line-height:1.25!important}#sxHub .sxHL .sxSwap,#usHub .usHL .usSwap{display:inline-flex!important;align-items:center;gap:8px!important;margin:10px 20px 0 0!important;vertical-align:middle}#sxHub .sxHL #sxSync{margin:10px 20px 0 0!important;vertical-align:middle}#sxHub .sxHL .sxSwap select,#usHub .usHL .usSwap select{margin:0!important}#sxHub .sxTitle .lnUnits{display:inline-block;margin-left:10px;padding:2px 9px;border-radius:999px;border:1px solid var(--line,#454367);font-size:12px;font-weight:600;vertical-align:middle;color:var(--mute,#aab)}#year3.lnSxOnly .lnY3Sx{display:none!important}#sxHub .sxNav{padding-top:3px!important;padding-bottom:calc(3px + env(safe-area-inset-bottom))!important;margin-top:10px!important}#sxHub .sxNav .sxNb,#usHub .usNb{padding:4px 14px!important;min-height:30px!important;font-size:13px!important}#usHub .usNav{margin-top:10px!important}#lnTabs{display:none!important}',
     '#lnHome .lnxTab[hidden],#lnHome .lnHost[hidden]{display:none!important}',
     '.lnTabsBox{background:#fff;color:#1d2530;border-radius:6px;padding:14px;font:400 13.5px/1.45 Arial,Helvetica,sans-serif}.lnTabsBox[hidden]{display:none}.lnTLes+.lnTLes{margin-top:26px}',
     '.lnTBan{display:flex;justify-content:space-between;align-items:baseline;gap:10px;flex-wrap:wrap;background:#0e8a83;color:#fff;padding:7px 12px;font-size:16px;letter-spacing:.2px}.lnTBan b{text-transform:uppercase}.lnTBan i{font-size:12px;opacity:.9}',
@@ -1441,6 +1441,17 @@
         var sel = lab.querySelector('select'); if (sel.value !== cur && document.activeElement !== sel) sel.value = cur;
       });
     });
+    /* units beside the subject: in the title and in the Subject picker */
+    var uf = window.bmsomSubjectUnits, ut = function (u) { return u + (u === 1 ? ' unit' : ' units'); };
+    if (uf) document.querySelectorAll('#sxHub.sxHubHome').forEach(function (hub) {
+      var sel = hub.querySelector('#sxSubj'), ti = hub.querySelector('.sxHL .sxTitle');
+      if (sel) [].forEach.call(sel.options, function (o) { var u = uf(o.value); if (u && !o.dataset.u) { o.dataset.u = '1'; o.textContent = o.textContent + ' \u00b7 ' + ut(u); } });
+      if (ti && sel) {
+        var u = uf(sel.value), sp = ti.querySelector('.lnUnits');
+        if (!u) { if (sp) sp.remove(); }
+        else { if (!sp) { sp = document.createElement('span'); sp.className = 'lnUnits'; ti.appendChild(sp); } if (sp.textContent !== ut(u)) sp.textContent = ut(u); }
+      }
+    });
     /* the Year 3 screen keeps a way into its samplex, now in the Samplex tab */
     var tools = null; /* Year 3 is off for now */
     if (tools) {
@@ -1588,6 +1599,21 @@
     });
   }
   /* Samplex question view: Prev / Next stay at the bottom of the screen while the answer, ratios and notes below it are open */
+  /* iPad Safari can report a screen bottom that is higher than the real one (after a window resize in
+     Stage Manager, the keyboard, a toolbar change or zoom). Everything pinned to the bottom then floats
+     mid-page. The visual viewport still knows the real bottom: shift the bottom bars by the difference. */
+  var vvDy = 0;
+  function vvFix() {
+    var vv = window.visualViewport; if (!vv) return;
+    var d = Math.round(vv.offsetTop + vv.height - window.innerHeight);
+    if (Math.abs(d) < 2) d = 0;
+    if (d !== vvDy) { vvDy = d; document.documentElement.style.setProperty('--ln-vv-dy', d + 'px'); }
+  }
+  if (window.visualViewport) {
+    ['resize', 'scroll'].forEach(function (ev) { window.visualViewport.addEventListener(ev, function () { vvFix(); }, { passive: true }); });
+    window.addEventListener('resize', vvFix); window.addEventListener('orientationchange', function () { setTimeout(vvFix, 300); });
+    setInterval(vvFix, 1000); vvFix();
+  }
   function pinNav() {
     document.querySelectorAll('#sxHub .sxNav, #lnHome .lnxNav').forEach(function (nav) {
       var card = nav.parentElement; if (!card) return;

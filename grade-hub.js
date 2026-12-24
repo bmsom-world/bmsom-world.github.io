@@ -78,6 +78,8 @@
     return list;
   }
   function subj(code) { var l = subjects(); for (var i = 0; i < l.length; i++) if (l[i].code === code) return l[i]; return { code: code, name: code, units: null }; }
+  /* the Samplex Hub shows a subject's units beside its name; null when none are on record */
+  window.bmsomSubjectUnits = function (code) { try { var u = subj(String(code || '').toUpperCase()).units; return u > 0 ? u : null; } catch (e) { return null; } };
 
   /* ---------- records ---------- */
   function freshGroups(code) {
