@@ -43665,7 +43665,7 @@
 },
 "correctAnswer": "D",
 "correctAnswerText": "Activating toll-like receptor 7",
-"rationale": "It stimulates local interferon and immune responses.",
+"rationale": "Imiquimod activates TLR7 on immune cells and promotes local cytokine signaling, including interferon. It has no direct antiviral action; the precise way it clears external genital warts remains unestablished (US prescribing information, section 12).",
 "choiceRationales": {
 "A": "**<u>Inhibiting calcineurin in T cells</u>**: Inhibiting calcineurin is the action of tacrolimus and pimecrolimus.",
 "B": "**<u>Dissolving keratin in the wart</u>**: Dissolving keratin is the action of salicylic acid.",
@@ -43694,7 +43694,7 @@
 },
 "correctAnswer": "C",
 "correctAnswerText": "Activating toll-like receptor 7",
-"rationale": "Imiquimod is an immune response modifier; tacrolimus and pimecrolimus inhibit calcineurin via FKBP; ciclopirox disrupts fungal membrane transport.",
+"rationale": "Imiquimod is a TLR7 agonist that induces local immune responses, rather than acting directly on the virus. The exact mechanism of external genital wart clearance is not established (US prescribing information, section 12).",
 "choiceRationales": {
 "A": "**<u>Blocking ergosterol synthesis</u>**: Blocking ergosterol synthesis is the action of azole antifungals.",
 "B": "**<u>Inhibiting viral DNA polymerase directly</u>**: Imiquimod has no direct antiviral action.",
