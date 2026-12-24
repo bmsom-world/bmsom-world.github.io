@@ -15808,7 +15808,7 @@
 "topic": "Respiratory Drugs",
 "lectureLabel": "Respiratory Drugs",
 "questionType": "MCQ",
-"stem": "Why can **<u>formoterol</u>**, unlike **<u>salmeterol</u>**, be used as a reliever?",
+"stem": "Why can **<u>formoterol</u>**, unlike **<u>salmeterol</u>**, be used as the bronchodilator component of an ICS-containing asthma reliever?",
 "choices": {
 "A": "It acts fast and also lasts long",
 "B": "It is a beta-2 receptor antagonist",
@@ -15817,9 +15817,9 @@
 },
 "correctAnswer": "A",
 "correctAnswerText": "It acts fast and also lasts long",
-"rationale": "Formoterol acts within minutes. Salmeterol has a slow onset and is not used for relief.",
+"rationale": "Formoterol acts rapidly and lasts long enough for prescribed ICS-formoterol reliever regimens. Formoterol alone is not recommended as an asthma reliever; salmeterol has slower onset and is not a rescue drug (GINA 2026).",
 "choiceRationales": {
-"A": "Formoterol has a fast onset like **<u>salbutamol</u>** plus a long duration, so it can relieve symptoms.",
+"A": "Its rapid onset and long action allow symptom relief when combined with an inhaled corticosteroid in an appropriate asthma reliever regimen.",
 "B": "**<u>Formoterol</u>** is a beta-2 agonist, not an antagonist.",
 "C": "Formoterol is **<u>long acting</u>**, not shorter than salbutamol.",
 "D": "Formoterol is not an **<u>antimuscarinic</u>**."
@@ -19964,7 +19964,7 @@
 "topic": "Anti-Gout",
 "lectureLabel": "Anti-Gout",
 "questionType": "MCQ",
-"stem": "Which drug should NOT be started during an acute **<u>gout</u>** flare?",
+"stem": "Which listed drug lowers urate long-term but does not directly relieve inflammation during an acute **<u>gout</u>** flare?",
 "choices": {
 "A": "Naproxen at full anti-inflammatory dose",
 "B": "Low-dose oral colchicine",
@@ -19973,11 +19973,11 @@
 },
 "correctAnswer": "C",
 "correctAnswerText": "Allopurinol, if not already taken",
-"rationale": "Starting urate-lowering therapy during a flare can shift urate and prolong the attack. Existing allopurinol is continued.",
+"rationale": "Allopurinol lowers urate over time but is not an acute anti-inflammatory treatment. ACR 2020 conditionally supports starting indicated urate-lowering therapy during a treated flare, with appropriate anti-inflammatory prophylaxis. Continue existing therapy when appropriate.",
 "choiceRationales": {
 "A": "NSAIDs such as **<u>naproxen</u>** are first-line for an acute flare when there is no contraindication.",
 "B": "Low-dose **<u>colchicine</u>** started early is an effective treatment for an acute gout flare.",
-"C": "Starting **<u>allopurinol</u>** mid-flare can prolong it; begin once the flare settles, with flare prophylaxis.",
+"C": "Allopurinol lowers urate but does not directly treat acute inflammation. It can be started during a treated flare if urate-lowering therapy is indicated.",
 "D": "A short steroid course is a good option for a flare, especially when NSAIDs or **<u>colchicine</u>** are unsafe."
 },
 "questionBankCategory": "GENERATED",
@@ -20060,12 +20060,12 @@
 },
 "correctAnswer": "C",
 "correctAnswerText": "Colchicine",
-"rationale": "Colchicine or steroids are used when NSAIDs are unsafe; urate-lowering drugs are not started during a flare.",
+"rationale": "Colchicine or glucocorticoids can treat the acute flare when NSAIDs are unsafe. Allopurinol and probenecid lower urate but do not relieve acute inflammation; indicated urate-lowering therapy can be initiated during a treated flare (ACR 2020).",
 "choiceRationales": {
 "A": "Indomethacin raises **<u>GI bleeding</u>** risk.",
-"B": "Starting urate-lowering drugs during a flare can **<u>prolong the attack</u>**.",
+"B": "Allopurinol lowers urate over time but does not directly treat acute inflammation.",
 "C": "**<u>Colchicine</u>** avoids NSAID GI bleeding risk.",
-"D": "Starting urate-lowering drugs during a flare can **<u>prolong the attack</u>**."
+"D": "Probenecid increases urate excretion but is not an acute anti-inflammatory treatment."
 },
 "questionBankCategory": "GENERATED",
 "origin": "GENERATED",
@@ -20353,7 +20353,7 @@
 "topic": "Anti-Gout",
 "lectureLabel": "Anti-Gout",
 "questionType": "MCQ",
-"stem": "Starting **<u>allopurinol</u>** in the middle of an acute **<u>gout</u>** flare can:",
+"stem": "What was the traditional concern that led clinicians to delay starting **<u>allopurinol</u>** during an acute **<u>gout</u>** flare?",
 "choices": {
 "A": "Stop the attack at once",
 "B": "Cause hypouricemia only",
@@ -20362,11 +20362,11 @@
 },
 "correctAnswer": "C",
 "correctAnswerText": "Prolong or worsen the attack",
-"rationale": "A sudden fall in urate mobilizes crystals and can prolong the flare, so urate-lowering therapy is usually started after the attack with prophylactic colchicine or NSAID.",
+"rationale": "The historical concern was that changing urate might worsen or prolong the flare. Current ACR 2020 guidance conditionally supports initiating indicated urate-lowering therapy during a treated flare; trials do not establish that it meaningfully prolongs the attack. Provide appropriate flare treatment and prophylaxis.",
 "choiceRationales": {
 "A": "It does not relieve **<u>inflammation</u>**.",
 "B": "The main concern is crystal mobilization.",
-"C": "It can **<u>prolong the flare</u>**.",
+"C": "This is the traditional concern, not a universal current contraindication: ACR permits starting indicated therapy during a treated flare.",
 "D": "Tophi dissolve over months."
 },
 "questionBankCategory": "GENERATED",
@@ -20594,7 +20594,7 @@
 "topic": "Anti-Gout",
 "lectureLabel": "Anti-Gout",
 "questionType": "MCQ",
-"stem": "Why should **<u>allopurinol</u>** doses be reduced in a patient on **<u>azathioprine</u>**?",
+"stem": "Why must **<u>azathioprine</u>** doses be reduced when **<u>allopurinol</u>** is added?",
 "choices": {
 "A": "It causes hyperkalemia with azathioprine",
 "B": "The two drugs compete for kidney excretion",
@@ -20603,7 +20603,7 @@
 },
 "correctAnswer": "D",
 "correctAnswerText": "It blocks breakdown of 6-mercaptopurine",
-"rationale": "6-Mercaptopurine is broken down by xanthine oxidase. Blocking it raises levels and causes bone marrow suppression.",
+"rationale": "Allopurinol inhibits xanthine oxidase, reducing breakdown of azathioprine's metabolite 6-mercaptopurine and increasing potentially severe myelosuppression. If combination treatment is appropriate, it is the thiopurine dose that requires substantial reduction and specialist monitoring (US prescribing information), not the allopurinol dose on account of this interaction.",
 "choiceRationales": {
 "A": "**<u>Hyperkalemia</u>** is not the problem with this combination.",
 "B": "The interaction is metabolic through **<u>xanthine oxidase</u>**, not renal competition.",
@@ -20983,7 +20983,7 @@
 "topic": "Diuretics",
 "lectureLabel": "Diuretics",
 "questionType": "MCQ",
-"stem": "In **<u>hypercalcemia</u>**, **<u>furosemide</u>** is given:",
+"stem": "If selected to manage fluid overload during treatment of **<u>hypercalcemia</u>**, when should **<u>furosemide</u>** be given relative to hydration?",
 "choices": {
 "A": "Before any IV fluids",
 "B": "After saline rehydration",
@@ -20992,9 +20992,9 @@
 },
 "correctAnswer": "B",
 "correctAnswerText": "After saline rehydration",
-"rationale": "Volume depletion increases proximal calcium reabsorption, so saline comes first; thiazides would reduce calcium loss.",
+"rationale": "Correct volume depletion first. Loop diuretics are not routine calcium-lowering therapy, but may be used judiciously if fluid overload develops during saline treatment. Thiazides decrease urinary calcium excretion (Endocrine Society hypercalcemia of malignancy guidance).",
 "choiceRationales": {
-"B": "**<u>After saline rehydration</u>**: Saline restores volume first, then furosemide increases calcium excretion.",
+"B": "Restore intravascular volume first. Furosemide may be considered for fluid overload; although it increases urinary calcium excretion, routine use for calcium lowering is not required.",
 "D": "**<u>Together with a thiazide diuretic</u>**: Thiazides reduce calcium excretion and worsen hypercalcemia.",
 "A": "**<u>Before any IV fluids</u>** and **<u>In place of saline</u>**: Without prior volume repletion, proximal calcium reabsorption rises and hypercalcemia worsens.",
 "C": "**<u>Before any IV fluids</u>** and **<u>In place of saline</u>**: Without prior volume repletion, proximal calcium reabsorption rises and hypercalcemia worsens."
@@ -21012,7 +21012,7 @@
 "topic": "Diuretics",
 "lectureLabel": "Diuretics",
 "questionType": "MCQ",
-"stem": "Which diuretic plus **<u>saline</u>** is used to treat **<u>hypercalcemia</u>**?",
+"stem": "During **<u>saline</u>** treatment of **<u>hypercalcemia</u>**, which listed diuretic may be selected if volume overload develops and also increases urinary calcium excretion?",
 "choices": {
 "A": "Spironolactone",
 "B": "Hydrochlorothiazide",
@@ -21021,12 +21021,12 @@
 },
 "correctAnswer": "D",
 "correctAnswerText": "Furosemide",
-"rationale": "Loop diuretics reduce paracellular calcium reabsorption in the TAL, increasing calcium excretion; saline is given first to restore volume. Thiazides raise serum calcium.",
+"rationale": "Furosemide inhibits NKCC2, decreasing the driving force for paracellular calcium reabsorption in the thick ascending limb. Restore volume first; loop diuretics are reserved for suitable fluid-overload management, not routine calcium lowering. Thiazides reduce calcium excretion.",
 "choiceRationales": {
 "A": "**<u>Spironolactone</u>** has little calcium effect.",
 "B": "**<u>Thiazides</u>** decrease calcium excretion.",
 "C": "**<u>Amiloride</u>** has little calcium effect.",
-"D": "Loop diuretics **<u>increase calcium excretion</u>**."
+"D": "Furosemide increases urinary calcium excretion and can manage fluid overload after volume repletion. It is not routine hypercalcemia therapy."
 },
 "questionBankCategory": "GENERATED",
 "origin": "GENERATED",
@@ -21041,7 +21041,7 @@
 "topic": "Diuretics",
 "lectureLabel": "Diuretics",
 "questionType": "MCQ",
-"stem": "Severe hypercalcemia is treated with saline and which diuretic?",
+"stem": "During saline treatment of severe hypercalcemia, which listed diuretic may be selected for fluid overload and also increases urinary calcium excretion?",
 "choices": {
 "A": "Furosemide",
 "B": "Hydrochlorothiazide",
@@ -21050,9 +21050,9 @@
 },
 "correctAnswer": "A",
 "correctAnswerText": "Furosemide",
-"rationale": "Loop diuretics block NKCC2 and abolish the lumen-positive voltage that drives Ca²⁺ reabsorption, increasing calcium excretion; saline prevents volume depletion.",
+"rationale": "Loop diuretics inhibit NKCC2 and reduce the lumen-positive potential driving calcium reabsorption. Correct volume depletion first; furosemide may be used for fluid overload, not routinely for lowering serum calcium.",
 "choiceRationales": {
-"A": "**<u>Furosemide</u>** increases calcium excretion.",
+"A": "Furosemide increases urinary calcium excretion; after adequate hydration it may be used if clinically indicated to manage fluid overload, not routinely to lower calcium.",
 "B": "Thiazides **<u>reduce</u>** calcium excretion.",
 "C": "Spironolactone and acetazolamide do not raise **<u>calcium excretion</u>** usefully.",
 "D": "Spironolactone and acetazolamide do not raise **<u>calcium excretion</u>** usefully."
