@@ -906,9 +906,10 @@
       function vsOf(v) { return versionsOf(v).map(function (q) { return q.s; }); }
       function posOf(sl) { for (var i = 0; i < list.length; i++) if (vsOf(list[i]).indexOf(sl) >= 0) return i; return -1; }
       var at = cur.length ? posOf(cur[0]) : -1, one = cur.length === 1 && at >= 0 ? list[at] : null;
-      var nOld = list.filter(function (v) { return versionsOf(v).length > 1; }).length;
+      var isTr = function (q) { return /trans/i.test(q.k); };
+      var nOld = list.filter(function (v) { return versionsOf(v).filter(isTr).length > 1; }).length, nMoo = list.filter(function (v) { return versionsOf(v).some(function (q) { return /moo\s?deng/i.test(q.k); }); }).length;
       var hasBook = !y3 && list.some(function (v) { return (BOOK[v.slug] || []).length; });
-      var stats = list.length ? [list.length + ' lessons', nOld ? nOld + ' with older trans' : '', hasBook ? 'book study notes' : ''].filter(Boolean).join(' \u00b7 ') : 'No notes yet';
+      var stats = list.length ? [list.length + ' lessons', nOld ? nOld + ' with older trans' : '', nMoo ? nMoo + ' with Moodeng notes' : '', hasBook ? 'book study notes' : ''].filter(Boolean).join(' \u00b7 ') : 'No notes yet';
       var opts = { now: 'Year 2', sem1: 'Sem 1 \u00b7 done', y3: 'Year 3' }, sel = '';
       ['now', 'sem1'].forEach(function (g) {
         var xs = HOME.filter(function (h) { return h.grp === g; }); if (!xs.length) return;
@@ -927,7 +928,7 @@
       if (!cur.length) fOpen = true;
       var bkL = y3 || !cur.length ? [] : bookOf({ subject: subj, slug: cur[0], slugs: cur });
       var res = '';
-      if (one) res = versionsOf(one).map(function (q, i, a) { return '<button type="button" role="tab" class="lnxTab" data-m="notes" data-v="' + esc(q.s) + '">\ud83d\udcd6 ' + esc(a.length > 1 ? q.k : 'Trans notes') + '</button>'; }).join('');
+      if (one) res = versionsOf(one).map(function (q, i, a) { return '<button type="button" role="tab" class="lnxTab" data-m="notes" data-v="' + esc(q.s) + '">' + (/moo\s?deng/i.test(q.k) ? '\ud83e\udd9b ' : /trans/i.test(q.k) ? '\ud83d\udcd6 ' : '\ud83d\udcdd ') + esc(a.length > 1 ? q.k : 'Trans notes') + '</button>'; }).join('');
       else if (cur.length) res = '<button type="button" role="tab" class="lnxTab" data-m="notes">\ud83d\udcd6 Trans notes</button>';
       if (cur.length) res += (bkL.length ? '<button type="button" role="tab" class="lnxTab" data-m="book">\ud83d\udcd5 Book notes' + (bkL.length > 1 ? ' <b>' + bkL.length + ' ch</b>' : '') + '</button>' : '') +
         '<button type="button" role="tab" class="lnxTab lnxTabH" data-m="hy" hidden>\u2605 High yield</button>' +
@@ -1077,7 +1078,7 @@
     var box = pg.querySelector('.lnxSide'), btn = pg.querySelector('.lnxSideB'), pick = pg.querySelector('.lnxPick');
     if (!box || !btn || !pick) return null;
     var R = [];
-    if (one) versionsOf(one).forEach(function (q, i, a) { R.push({ k: 't:' + q.s, lab: a.length > 1 ? q.k : 'Trans', tag: a.length > 1 ? 'T' + (q.k.match(/20(\d\d)/) || ['', ''])[1] : 'T', s: q.s }); });
+    if (one) versionsOf(one).forEach(function (q, i, a) { R.push({ k: 't:' + q.s, lab: a.length > 1 ? q.k : 'Trans', tag: /moo\s?deng/i.test(q.k) ? 'M' : a.length > 1 ? 'T' + (q.k.match(/20(\d\d)/) || ['', ''])[1] : 'T', s: q.s }); });
     else cur.forEach(function (c, i) { R.push({ k: 't:' + c, lab: 'Trans ' + (i + 1), tag: 'T' + (i + 1), s: c }); });
     bkL.forEach(function (c) { R.push({ k: 'b:' + c[0], lab: 'Book ch ' + c[0], tag: 'B' + c[0], ch: c }); });
     var skey = 'bmsomSideSel:' + subj + '/' + slug, sel = [];
