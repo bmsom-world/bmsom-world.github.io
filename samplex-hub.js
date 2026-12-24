@@ -2424,8 +2424,11 @@
     sending = true; showPending();
     /* A reply that never comes (a dropped connection on iPad) used to leave
        "Saving…" up for good. After 30 seconds the batch is treated as not
-       sent and retried; the commit id makes a late duplicate harmless. */
-    var live = true, stuck = setTimeout(function () { if (!live) return; live = false; sending = false; retryMs = Math.min(60000, retryMs ? retryMs * 2 : 5000); showPending(); flushSoon(retryMs); }, 30000);
+       sent and retried; the commit id makes a late duplicate harmless.
+       Dec 24: the server often needs 45 to 80 seconds for a round (it waits for
+       the shared save lock), so a 30 second limit gave up on saves that were
+       about to succeed and kept "awaiting sync · retrying" up. Wait 150 s. */
+    var live = true, stuck = setTimeout(function () { if (!live) return; live = false; sending = false; retryMs = Math.min(60000, retryMs ? retryMs * 2 : 5000); showPending(); flushSoon(retryMs); }, 150000);
     var done = function () { var was = live; live = false; clearTimeout(stuck); return was; };
     run.withSuccessHandler(function (result) {
       if (!done() && sending) return;

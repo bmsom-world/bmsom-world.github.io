@@ -90,6 +90,8 @@
     '.lnArt{min-width:0}',
     '.lnSec{scroll-margin-top:70px}',
     '.lnEndMatter{display:none!important}',
+    /* the "N save finishing…" note: saves finish on their own in the background within a few minutes, so show it only when one has failed, and small */
+    '#bmsomSyncPill:not(.sp-failed){display:none!important}#bmsomSyncPill.sp-failed{font-size:11px!important;padding:4px 10px!important;gap:6px!important;opacity:.92}',
     /* the walking crew stepped over the pinned Prev / Next bar and covered Next: walk on top of the bar instead */
     '.mmWalker.walking{bottom:calc(var(--ln-nav-h,0px) + 2px + env(safe-area-inset-bottom,0px))!important}',
     '.lnBookOn .lnBody>.lnArt,.lnBookOn .lnToc,.lnBookOn .lnHYBtn,.lnBookOn .lnFindBtn,.lnBookOn .lnTocBtn{display:none!important}.lnBookOn .lnBody{display:block!important}.lnBook{display:none}.lnBookOn .lnBook{display:block}',
