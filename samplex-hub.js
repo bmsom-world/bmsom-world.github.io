@@ -162,6 +162,10 @@
     '#sxHub .rBlocks>p:last-child,#sxHub .rBlocks>ul:last-child,#sxHub .rBlocks>ol:last-child,#sxHub .rBlocks>.rTable:last-child{margin-bottom:0}',
     '#sxHub .sxWhy .s-h{font-weight:700;margin-right:6px}',
     '#sxHub .sxLead{margin:4px 0 12px;padding:10px 14px 12px;border:1px solid var(--line);border-left:4px solid var(--blue);border-radius:10px;background:var(--p2);color:var(--ink);text-align:left}#sxHub .sxLeadH{font:700 11.5px/1.3 Arial,Helvetica,sans-serif;letter-spacing:.05em;text-transform:uppercase;color:var(--blue);margin:0 0 5px}#sxHub .sxLeadT{font:400 15px/1.55 Arial,Helvetica,sans-serif}',
+    '#sxHub .sxXw{position:relative;display:block}#sxHub .sxXw>.sxOpt{padding-right:46px}#sxHub .sxXw.s-qc{display:inline-block}#sxHub .sxXw.s-qc>.sxOpt{padding-right:18px}',
+    '#sxHub .sxX{position:absolute;right:8px;top:50%;transform:translateY(-50%);width:30px;height:30px;min-height:0;padding:0;border-radius:50%;border:1px solid var(--line);background:var(--p);color:var(--mute);font:700 13px/1 Arial,Helvetica,sans-serif;cursor:pointer;opacity:.75;z-index:2}#sxHub .sxX:hover,#sxHub .sxX.s-on{opacity:1;color:#e5484d;border-color:#e5484d}',
+    '#sxHub .sxXw.s-qc>.sxX{top:-8px;right:-8px;transform:none;width:22px;height:22px;font-size:10px}',
+    '#sxHub .sxOpt.s-x{opacity:.45;text-decoration:line-through;text-decoration-thickness:2px}#sxHub .sxOpt.s-x .s-L{text-decoration:line-through}',
     '#sxHub .sxQcWhy{margin:10px 0 0;border-radius:12px;border-left-width:4px;padding:12px 16px}',
     '#sxHub .sxBlock.s-key .sxWhy{border-left-color:var(--okln);background:var(--okrb);color:var(--okrt)}',
     '#sxHub .sxBlock.s-pick .sxWhy{border-left-color:var(--badln);background:var(--badrb);color:var(--badrt)}',
@@ -4575,6 +4579,37 @@ function comparisonBoxes(parts, neutralFace) {
     renderFilters(); renderCard(); renderGrid(); scoreView(); save();
   }
   function soft() { gridPage = -1; renderCard(); renderGrid(); scoreView(); save(); }
+  /* Dec 25: cross out a choice before answering. A small ✕ beside each choice strikes it
+     through; tapping the ✕ or the crossed choice brings it back. Crossing out never answers,
+     and the marks last only for this visit. */
+  var ELIM = {};
+  function sxElimDecorate() {
+    var card = $('#sxCard'), q = view[idx]; if (!card || !q || !q.id) return;
+    var st = ELIM[q.id] || {};
+    Array.prototype.forEach.call(card.querySelectorAll('.sxOpt[data-l]'), function (b) {
+      var l = b.dataset.l, on = !b.disabled && !!st[l];
+      b.classList.toggle('s-x', on);
+      var w = b.parentNode && b.parentNode.classList.contains('sxXw') ? b.parentNode : null;
+      if (b.disabled) { if (w) { var ox = w.querySelector('.sxX'); if (ox) ox.parentNode.removeChild(ox); } return; }
+      if (!w) {
+        w = document.createElement(b.classList.contains('sxQcL') ? 'span' : 'div');
+        w.className = 'sxXw' + (b.classList.contains('sxQcL') ? ' s-qc' : '');
+        b.parentNode.insertBefore(w, b); w.appendChild(b);
+      }
+      var x = w.querySelector('.sxX');
+      if (!x) { x = document.createElement('button'); x.type = 'button'; x.className = 'sxX'; x.dataset.x = l; x.textContent = '\u2715'; w.appendChild(x); }
+      x.classList.toggle('s-on', on); x.setAttribute('aria-pressed', on ? 'true' : 'false');
+      x.setAttribute('aria-label', (on ? 'Bring back choice ' : 'Cross out choice ') + (b.querySelector('.s-L') ? b.querySelector('.s-L').textContent : l));
+      x.title = on ? 'Bring back' : 'Cross out';
+    });
+  }
+  function sxElimToggle(l) {
+    var q = view[idx]; if (!q || !q.id) return;
+    var st = ELIM[q.id] || (ELIM[q.id] = {}); st[l] = !st[l];
+    sxElimDecorate();
+  }
+  var sxRenderCard0 = renderCard;
+  renderCard = function () { var out = sxRenderCard0.apply(this, arguments); try { sxElimDecorate(); } catch (e) {} return out; };
   /* Dec 24: keeping your place. iPad Safari has no scroll anchoring, so whenever something above what you
      are reading changes height (the card redrawn after an answer, a notes excerpt or picture arriving late,
      a sync note), the page slid. We remember one thing on screen (the button you tapped, or whatever sits a
@@ -4991,6 +5026,8 @@ function comparisonBoxes(parts, neutralFace) {
     if(t.dataset.sxgCheck){sxgCheck();return;}
     if(t.dataset.sxgPick!=null){keepPlace(function(){sxgAnswer(+t.dataset.sxgPick,t.dataset.l);});return;}
     if(t.dataset.sxgStar!=null){var gs=sxgActive(),gq=gs&&gs.rows[+t.dataset.sxgStar];if(gq){toggleStar(gq);soft();var sb=$('[data-sxg-star="'+(+t.dataset.sxgStar)+'"]');if(sb)sb.focus();}return;}
+    if (t.classList.contains('sxX')) { sxElimToggle(t.dataset.x); return; }
+    if (t.classList.contains('sxOpt') && t.classList.contains('s-x')) { sxElimToggle(t.dataset.l); return; }
     if (t.classList.contains('sxOpt')) { answer(t.dataset.l); return; }
     if (t.classList.contains('sxSq')) { idx = +t.dataset.i; asking=false; shownAt=Date.now();soft();touch();var g=sxmActive(),gs=g&&g.rows?null:sxgActive(),a=g&&g.rows?$('#sxmItem'+(g.m.start+g.p.indexOf(idx))):gs&&$('#sxgRow'+(idx-gs.a));if(a){a.focus({preventScroll:true});a.scrollIntoView({block:'nearest'});}else $('#sxCard').scrollIntoView({block:'nearest',behavior:'smooth'});return; }
     switch (t.id) {
