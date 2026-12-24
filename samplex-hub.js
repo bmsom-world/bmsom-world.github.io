@@ -1377,12 +1377,12 @@
     var pct = L.total ? Math.round(100 * L.done / L.total) : 0;
     sbSide = sbOutlineHtml(lessons, L, c);
     return '<div class="sxCl" role="group" aria-label="Concept">' +
-      '<div class="sxClTop"><span class="sxClLes"><span class="sxClK">Lesson ' + (li + 1) + '</span>' + esc(L.short) + '</span><span class="sxClMeta">Lesson ' + (li + 1) + ' of ' + lessons.length + ' · concept ' + (ci + 1) + ' of ' + L.list.length + '</span></div>' +
+      '<div class="sxClTop"><span class="sxClLes"><span class="sxClK">Lesson ' + (li + 1) + '</span>' + esc(L.short) + '</span></div>' +
       '<div class="sxClName"><span class="sxClK">Concept ' + (li + 1) + '.' + (ci + 1) + '</span>' + esc(c.label) + (curE ? sbHyChips(curE) : '') + '</div>' +
       '<div class="sxClProg" title="' + L.done + ' of ' + L.total + ' answered in ' + esc(L.short) + '"><i style="width:' + pct + '%"></i></div>' +
-      '<div class="sxClSub">Question ' + (idx - from + 1) + ' of ' + (to - from + 1) + ' in this concept' + (nGen ? ' (' + (to - from + 1 - nGen) + ' samplex, <span class="sxGenTxt">' + nGen + ' generated</span>)' : '') + ' · ' + L.done + ' of ' + L.total + ' answered in this lesson</div>' +
+      /* counters (question x of y, answered in lesson) dropped: the dots and the side panel show both */
       '<div class="sxClDots">' + dots + '</div>' + '' + crBox +
-      (genAll ? '<div class="sxGenRow"><button type="button" class="sxBtn sxGenBtn' + (S.gen ? ' s-on' : '') + '" data-gen="1" aria-pressed="' + (S.gen ? 'true' : 'false') + '">' + (S.gen ? '✓ Generated questions included' : '➕ Include generated questions') + '</button><span>' + (genHere ? genHere + ' for this concept · ' : 'None for this concept yet · ') + genAll + ' in all, added after the samplex ones</span></div>' : '') +
+      (genAll ? '<div class="sxGenRow"><button type="button" class="sxBtn sxGenBtn' + (S.gen ? ' s-on' : '') + '" data-gen="1" aria-pressed="' + (S.gen ? 'true' : 'false') + '">' + (S.gen ? '✓ Generated questions included' : '➕ Include generated questions') + '</button></div>' : '') +
       '<div class="sxClNav">' +
       '<div class="sxClBtns"><button type="button" class="sxBtn" data-clgo="' + (at > 0 ? all[at - 1].at : '') + '"' + (at > 0 ? '' : ' disabled') + '>◀ Previous concept</button>' +
       '<button type="button" class="sxBtn" data-clgo="' + (at < all.length - 1 ? all[at + 1].at : '') + '"' + (at < all.length - 1 ? '' : ' disabled') + '>Next concept ▶</button></div></div></div>';
@@ -3582,7 +3582,7 @@
       html+='<p role="status">'+(pending.open.length-Object.keys(pending.accepted).length)+' cases remaining to select</p><button type="button" class="sxNb" data-sxm-check="1"'+(pending.complete?'':' disabled')+'>Check answers</button>';
       if(g.done) html+=' <button type="button" class="sxBtn" data-sxm-solo="1">Answer individually</button><p>Saved answers stay locked. Use each option at most once across the remaining picks only.</p>';
     }
-    html+='<div class="sxNav"><button class="sxNb" id="sxPrev"'+(g.p[0]===0?' disabled':'')+'>← Prev</button><span class="sxCtr">'+(g.p[0]+1)+'–'+(g.p[3]+1)+' of '+view.length+'</span><button class="sxNb" id="sxNext"'+'>'+(g.p[3]===view.length-1?'Finish ✓':'Next →')+'</button></div></section>';
+    html+='<div class="sxNav"><button class="sxNb" id="sxPrev"'+(g.p[0]===0?' disabled':'')+'>← Prev</button><span class="sxCtr"></span><button class="sxNb" id="sxNext"'+'>'+(g.p[3]===view.length-1?'Finish ✓':'Next →')+'</button></div></section>';
     el.innerHTML=html;
   }
   function sxmDiscardInView() {
@@ -3611,11 +3611,20 @@
      row still saves as its own question. */
   var SXG_MAX = 15;
   function sxgBank(q) {
-    if (!q || !q.raw || q.open || (q.ty !== 'Matching' && !sxcBankSet(q)) || !q.letters || q.letters.length < 2 || q.letters.indexOf(q.key) < 0) return '';
+    if (!q || !q.raw || q.open || (q.ty !== 'Matching' && !sxcBankSet(q) && !sxgMatchLike(q)) || !q.letters || q.letters.length < 2 || q.letters.indexOf(q.key) < 0) return '';
     if (sxModifiedErgotamine(q) || sxmKnown(q, false) || sxQC(q)) return '';
     var r = q.raw, src = String(r.sourceId || r.sourceTitle || r.sourceFile || '').trim();
     if (!src) return '';
     return src + '\u0001' + q.letters.map(function (l) { return l + '=' + sxmNorm(r.choices[l]).toLowerCase(); }).join('\u0001');
+  }
+  /* Matching items that the sheet typed as Multiple Choice: the stem says "Matching", or the shared
+     answers are the usual "X / Y / Both / None" list. They still group only with mates from the same
+     source that carry the exact same answer list. */
+  function sxgMatchLike(q) {
+    var st = sxBare(String(q.raw.stem || '')).trim();
+    if (/^matching\b/i.test(st)) return true;
+    var vals = (q.letters || []).map(function (l) { return sxmNorm(q.raw.choices[l]).toLowerCase().replace(/[.\s]+$/, ''); });
+    return vals.length >= 3 && vals.indexOf('both') >= 0 && (vals.indexOf('none') >= 0 || vals.indexOf('neither') >= 0);
   }
   function sxgActive() {
     if (asking || ['stats', 'trend'].indexOf(S.tab) >= 0 || !view.length) return null;
@@ -3773,7 +3782,7 @@
     }
     html += '</section>';
     html += padHtml(view[g.a]);
-    html += '<div class="sxNav"><button class="sxNb" id="sxPrev"' + (g.a === 0 ? ' disabled' : '') + '>← Prev</button><span class="sxCtr">' + (g.a + 1) + '–' + (g.b + 1) + ' of ' + view.length + '</span><button class="sxNb" id="sxNext">' + (g.b === view.length - 1 ? 'Finish ✓' : 'Next →') + '</button></div>';
+    html += '<div class="sxNav"><button class="sxNb" id="sxPrev"' + (g.a === 0 ? ' disabled' : '') + '>← Prev</button><span class="sxCtr"></span><button class="sxNb" id="sxNext">' + (g.b === view.length - 1 ? 'Finish ✓' : 'Next →') + '</button></div>';
     sxPaint(el, sbWrap(html)); padMount(); sbOlScroll();
   }
   var sxgDraft = {};
@@ -4291,7 +4300,7 @@ function comparisonBoxes(parts, neutralFace) {
     });
     html+='</div>';
     if(picked)html+='<section class="sxXp rBlocks" aria-label="Explanation"><p><strong>Answer: True.</strong> Ergotamine activates 5‑HT1B/1D receptors; it does not block them. The wording was changed for this study version. Your earlier attempt is unchanged.</p><p><a href="https://www.guidetopharmacology.org/GRAC/LigandDisplayForward?ligandId=149&amp;tab=biology" rel="noreferrer" target="_blank">IUPHAR/BPS Guide to Pharmacology</a></p></section>';
-    html+='<div class="sxNav"><button class="sxNb" id="sxPrev" '+(idx?'':'disabled')+'>← Prev</button><span class="sxCtr">'+(idx+1)+' of '+view.length+'</span><button class="sxNb" id="sxNext" '+(idx<view.length-1?'':'disabled')+'>Next →</button></div>';
+    html+='<div class="sxNav"><button class="sxNb" id="sxPrev" '+(idx?'':'disabled')+'>← Prev</button><span class="sxCtr"></span><button class="sxNb" id="sxNext" '+(idx<view.length-1?'':'disabled')+'>Next →</button></div>';
     el.innerHTML=html;
     Array.prototype.forEach.call(el.querySelectorAll('[data-sx-modified-tf]'),function(b){b.addEventListener('click',function(e){e.stopPropagation();sxModifiedErgotaminePick=b.getAttribute('data-sx-modified-tf');sxRenderModifiedErgotamine(el);});});
   }
@@ -4490,7 +4499,7 @@ function comparisonBoxes(parts, neutralFace) {
       }
     }
     if (x) html += sxEmpNote(q, SUBJ);
-    html += '<div class="sxNav"><button class="sxNb" id="sxPrev" ' + (idx ? '' : 'disabled') + '>← Prev</button><span class="sxCtr">' + (idx + 1) + ' of ' + view.length + '</span><button class="sxNb" id="sxNext" >' + (idx < view.length - 1 ? 'Next →' : 'Finish ✓') + '</button></div>';
+    html += '<div class="sxNav"><button class="sxNb" id="sxPrev" ' + (idx ? '' : 'disabled') + '>← Prev</button><span class="sxCtr"></span><button class="sxNb" id="sxNext" >' + (idx < view.length - 1 ? 'Next →' : 'Finish ✓') + '</button></div>';
     if(mg&&mg.solo) html='<p class="sxNote"><button type="button" class="sxBtn" data-sxm-grouped="1">Return to grouped matching</button></p>'+html;
     if(mg&&mg.reason) html='<p class="sxNote">'+esc(mg.reason)+'</p>'+html;
     sxPaint(el, sbWrap(html)); padMount(); sbOlScroll();
