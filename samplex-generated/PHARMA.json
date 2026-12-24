@@ -28435,7 +28435,7 @@
 "topic": "Generalities of Antibiotic Therapy",
 "lectureLabel": "Generalities of Antibiotic Therapy",
 "questionType": "MCQ",
-"stem": "Which **<u>antibiotic</u>** is mainly eliminated in bile and needs **<u>no renal adjustment</u>**?",
+"stem": "Which **<u>antibiotic</u>** has dual biliary and renal elimination and usually needs **<u>no renal dose adjustment</u>** at doses up to 2 g/day?",
 "choices": {
 "A": "Vancomycin",
 "B": "Piperacillin",
@@ -28444,9 +28444,9 @@
 },
 "correctAnswer": "D",
 "correctAnswerText": "Ceftriaxone",
-"rationale": "Ceftriaxone has dual biliary and renal elimination; it can cause biliary sludge.",
+"rationale": "Ceftriaxone has substantial elimination through both urine and bile, so isolated renal impairment usually does not require dose adjustment at doses up to 2 g/day. It may cause biliary sludge.",
 "choiceRationales": {
-"D": "**<u>Ceftriaxone</u>**: Ceftriaxone has dual biliary and renal elimination and can cause biliary sludge.",
+"D": "**<u>Ceftriaxone</u>**: Dual renal and biliary elimination means isolated renal impairment usually does not require adjustment at doses up to 2 g/day.",
 "A": "**<u>Vancomycin</u>**, **<u>Piperacillin</u>** and **<u>Gentamicin</u>**: These are mainly renally cleared and need dose adjustment.",
 "B": "**<u>Vancomycin</u>**, **<u>Piperacillin</u>** and **<u>Gentamicin</u>**: These are mainly renally cleared and need dose adjustment.",
 "C": "**<u>Vancomycin</u>**, **<u>Piperacillin</u>** and **<u>Gentamicin</u>**: These are mainly renally cleared and need dose adjustment."
@@ -28493,7 +28493,7 @@
 "topic": "Generalities of Antibiotic Therapy",
 "lectureLabel": "Generalities of Antibiotic Therapy",
 "questionType": "MCQ",
-"stem": "Which antibiotic **<u>does not need dose adjustment</u>** in renal failure because of dual biliary and renal excretion?",
+"stem": "Which antibiotic usually **<u>does not need dose adjustment</u>** in isolated renal impairment at doses up to 2 g/day because of dual biliary and renal excretion?",
 "choices": {
 "A": "Ceftriaxone",
 "B": "Vancomycin",
@@ -28502,9 +28502,9 @@
 },
 "correctAnswer": "A",
 "correctAnswerText": "Ceftriaxone",
-"rationale": "Ceftriaxone is largely excreted in bile; most other β-lactams, aminoglycosides and vancomycin need renal dosing.",
+"rationale": "Ceftriaxone is eliminated in both urine and bile; approximately one-third to two-thirds is excreted unchanged in urine. Most other listed drugs depend predominantly on renal clearance.",
 "choiceRationales": {
-"A": "**<u>Ceftriaxone</u>**: Ceftriaxone is largely excreted in bile.",
+"A": "**<u>Ceftriaxone</u>**: Substantial renal and biliary elimination allows usual dosing up to 2 g/day in isolated renal impairment.",
 "B": "**<u>Vancomycin</u>**, **<u>Levofloxacin</u>** and **<u>Gentamicin</u>**: These are mainly renally cleared and need renal dosing.",
 "C": "**<u>Vancomycin</u>**, **<u>Levofloxacin</u>** and **<u>Gentamicin</u>**: These are mainly renally cleared and need renal dosing.",
 "D": "**<u>Vancomycin</u>**, **<u>Levofloxacin</u>** and **<u>Gentamicin</u>**: These are mainly renally cleared and need renal dosing."
@@ -29612,7 +29612,7 @@
 "topic": "Specific Antimicrobials",
 "lectureLabel": "Specific Antimicrobials",
 "questionType": "MCQ",
-"stem": "**<u>Doxycycline</u>** should be taken with water and not with milk or **<u>antacids</u>** because:",
+"stem": "Why should a patient taking **<u>doxycycline</u>** separate it from **<u>antacids</u>** containing calcium or magnesium?",
 "choices": {
 "A": "Antacids make it toxic to the liver",
 "B": "Divalent cations chelate it",
@@ -29621,10 +29621,10 @@
 },
 "correctAnswer": "B",
 "correctAnswerText": "Divalent cations chelate it",
-"rationale": "Taking it upright with water also reduces esophageal ulcers.",
+"rationale": "Polyvalent cations in antacids can form poorly absorbed complexes with doxycycline. Take with plenty of water and follow formulation-specific directions to reduce esophageal irritation; ordinary food or milk need not be universally prohibited.",
 "choiceRationales": {
 "A": "**<u>Antacids make it toxic to the liver</u>**: Antacids do not make doxycycline hepatotoxic.",
-"B": "**<u>Divalent cations chelate it</u>**: Calcium, magnesium and aluminum bind doxycycline and block absorption.",
+"B": "**<u>Divalent cations chelate it</u>**: Calcium and magnesium, as well as trivalent aluminum, can form complexes that decrease absorption.",
 "C": "**<u>Milk speeds up its kidney excretion</u>**: Milk does not speed its excretion.",
 "D": "**<u>Stomach acid breaks the drug down</u>**: Doxycycline is acid-stable."
 },
@@ -29853,7 +29853,7 @@
 "topic": "Specific Antimicrobials",
 "lectureLabel": "Specific Antimicrobials",
 "questionType": "MCQ",
-"stem": "Which **<u>antibiotic</u>** is first-line for non-severe **<u>C. difficile</u>** infection in current guidelines?",
+"stem": "Which listed **<u>antibiotic</u>** is an acceptable initial treatment for non-severe **<u>C. difficile</u>** infection in adults when fidaxomicin is unavailable?",
 "choices": {
 "A": "Intravenous vancomycin",
 "B": "Oral ciprofloxacin",
@@ -29862,11 +29862,11 @@
 },
 "correctAnswer": "C",
 "correctAnswerText": "Oral vancomycin",
-"rationale": "Oral vancomycin stays in the gut; IV vancomycin does not reach the colon.",
+"rationale": "Oral vancomycin delivers active drug to the colon; IV vancomycin alone is not effective treatment for colonic CDI. IDSA/SHEA conditionally prefers fidaxomicin for an initial episode, with oral vancomycin an acceptable alternative when resources limit fidaxomicin use.",
 "choiceRationales": {
 "A": "IV **<u>vancomycin</u>** does not reach the colon in useful amounts.",
 "B": "**<u>Fluoroquinolones</u>** raise the risk of C. difficile.",
-"C": "**<u>Oral vancomycin</u>** or fidaxomicin is first-line for non-severe C. difficile.",
+"C": "**<u>Oral vancomycin</u>** is an acceptable initial treatment; fidaxomicin is preferred when feasible.",
 "D": "**<u>Clindamycin</u>** is a common cause of C. difficile infection."
 },
 "questionBankCategory": "GENERATED",
@@ -29891,12 +29891,12 @@
 },
 "correctAnswer": "B",
 "correctAnswerText": "Clindamycin",
-"rationale": "Clindamycin, fluoroquinolones and broad-spectrum cephalosporins carry the highest risk; metronidazole and oral vancomycin treat C. difficile.",
+"rationale": "Clindamycin is strongly associated with C. difficile infection. Fluoroquinolones and broad-spectrum cephalosporins also increase risk. Fidaxomicin or oral vancomycin are preferred treatment options; metronidazole is reserved for selected circumstances.",
 "choiceRationales": {
 "A": "**<u>Nitrofurantoin</u>** has low risk.",
 "B": "**<u>Clindamycin</u>** carries a high C. difficile risk.",
 "C": "**<u>Doxycycline</u>** has low risk.",
-"D": "**<u>Metronidazole</u>** treats C. difficile."
+"D": "**<u>Metronidazole</u>** is a fallback for non-severe initial CDI if preferred oral therapies are unavailable."
 },
 "questionBankCategory": "GENERATED",
 "origin": "GENERATED",
@@ -31488,7 +31488,7 @@
 "topic": "Anti-Mycobacterials, Anti-Fungals",
 "lectureLabel": "Anti-Mycobacterials, Anti-Fungals",
 "questionType": "MCQ",
-"stem": "Standard treatment for drug-sensitive **<u>pulmonary TB</u>** is:",
+"stem": "Which listed regimen is the conventional six-month treatment for drug-sensitive **<u>pulmonary TB</u>** in adults?",
 "choices": {
 "A": "2 months HRZE then 4 months HR",
 "B": "6 months of isoniazid alone",
@@ -31497,9 +31497,9 @@
 },
 "correctAnswer": "A",
 "correctAnswerText": "2 months HRZE then 4 months HR",
-"rationale": "The intensive phase kills most bacilli; the continuation phase sterilizes.",
+"rationale": "The conventional six-month regimen consists of two months of HRZE followed by four months of HR. Eligible patients may receive a distinct four-month rifapentine–moxifloxacin regimen where available and appropriate; regimen choice depends on eligibility and drug susceptibility.",
 "choiceRationales": {
-"A": "**<u>2 months HRZE then 4 months HR</u>**: The standard regimen is a 2-month HRZE intensive phase then 4 months of HR.",
+"A": "**<u>2 months HRZE then 4 months HR</u>**: This is the conventional six-month rifampicin-based regimen.",
 "B": "**<u>6 months of isoniazid alone</u>**: Isoniazid alone is used for latent TB, not active disease.",
 "C": "**<u>2 weeks of rifampicin</u>**: Two weeks of a single drug is far too short and breeds resistance.",
 "D": "**<u>12 months of streptomycin and INH</u>**: This old regimen is not the standard for drug-sensitive TB."
@@ -31546,7 +31546,7 @@
 "topic": "Anti-Mycobacterials, Anti-Fungals",
 "lectureLabel": "Anti-Mycobacterials, Anti-Fungals",
 "questionType": "MCQ",
-"stem": "What is the standard regimen for **<u>drug-susceptible pulmonary TB</u>** in adults?",
+"stem": "What is the conventional six-month regimen for **<u>drug-susceptible pulmonary TB</u>** in adults?",
 "choices": {
 "A": "9H alone",
 "B": "2HR/4HRZE",
@@ -31555,12 +31555,12 @@
 },
 "correctAnswer": "D",
 "correctAnswerText": "2HRZE/4HR",
-"rationale": "Intensive phase of 2 months HRZE, then 4 months HR continuation; underdosing (wrong weight band) promotes resistance.",
+"rationale": "Two months HRZE are followed by four months HR. A distinct four-month rifapentine–moxifloxacin regimen is also recommended for eligible patients in appropriate settings. Proper dosing and adherence remain essential.",
 "choiceRationales": {
 "A": "Isoniazid alone is for **<u>latent</u>** TB, not disease.",
 "B": "The phases are **<u>reversed</u>**.",
 "C": "Six months of four drugs is **<u>unnecessary</u>** for susceptible TB.",
-"D": "**<u>2HRZE/4HR</u>** is the standard six-month regimen."
+"D": "**<u>2HRZE/4HR</u>** is the conventional six-month regimen."
 },
 "questionBankCategory": "GENERATED",
 "origin": "GENERATED",
@@ -32398,7 +32398,7 @@
 "topic": "Antivirals",
 "lectureLabel": "Antivirals",
 "questionType": "MCQ",
-"stem": "Which CMV drug does not need viral kinase **<u>activation</u>** and works **<u>against</u>** TK-deficient strains?",
+"stem": "Which CMV drug does not need viral kinase **<u>activation</u>** and may retain activity against ganciclovir-resistant strains with an isolated UL97 mutation?",
 "choices": {
 "A": "Valganciclovir",
 "B": "Ganciclovir",
@@ -32407,12 +32407,12 @@
 },
 "correctAnswer": "D",
 "correctAnswerText": "Foscarnet",
-"rationale": "Foscarnet directly inhibits viral DNA polymerase; it causes nephrotoxicity and electrolyte loss.",
+"rationale": "Foscarnet directly inhibits viral DNA polymerase without phosphorylation, so isolated UL97-mediated ganciclovir resistance does not itself prevent foscarnet activity. UL54 polymerase mutations can confer cross-resistance. Important adverse effects are nephrotoxicity and electrolyte disturbances.",
 "choiceRationales": {
 "A": "**<u>Valganciclovir</u>** is an oral prodrug of ganciclovir and needs the same UL97 activation.",
-"B": "**<u>Ganciclovir</u>** needs the CMV UL97 kinase for its first phosphate, so UL97 mutants resist it.",
-"C": "Acyclovir needs viral **<u>thymidine kinase</u>**, so TK-deficient strains resist it.",
-"D": "**<u>Foscarnet</u>** binds viral DNA polymerase directly, so it works even when the viral kinase is mutated."
+"B": "**<u>Ganciclovir</u>** needs initial phosphorylation by CMV UL97; some UL97 mutations reduce activation and confer resistance.",
+"C": "Acyclovir requires viral thymidine kinase for effective activation against HSV and is not standard CMV therapy.",
+"D": "**<u>Foscarnet</u>** directly inhibits viral DNA polymerase; resistance due solely to loss of ganciclovir phosphorylation does not prevent its activity, but susceptibility may be reduced by UL54 mutations."
 },
 "questionBankCategory": "GENERATED",
 "origin": "GENERATED",
