@@ -1382,8 +1382,11 @@
      It used a fixed top, so it slid over the tab bar and the banner when those stay at the top.
      Measure what is pinned at the top of the screen above the list and start the list below it,
      and stop it above a pinned Prev / Next bar. */
-  function isPinned(el) {
+  /* pinned over the list: a fixed or sticky box that does not also hold the list
+     (the full-page lesson view is itself a fixed layer, and that must not count) */
+  function isPinned(el, toc) {
     for (; el && el !== document.body && el !== document.documentElement; el = el.parentElement) {
+      if (el.contains(toc)) return false;
       var p = getComputedStyle(el).position; if (p === 'fixed' || p === 'sticky') return true;
     }
     return false;
@@ -1395,7 +1398,7 @@
       for (var y = 2; y < window.innerHeight * 0.6; y += 8) {
         var els = document.elementsFromPoint(x, y), hit = null;
         for (var i = 0; i < els.length; i++) { if (!toc.contains(els[i])) { hit = els[i]; break; } }
-        if (!hit || !isPinned(hit)) break;
+        if (!hit || !isPinned(hit, toc)) break;
         top = y + 8;
       }
       var bot = window.innerHeight;

@@ -48,7 +48,7 @@
       '<script src="/microbiology-reviewer-link.js?v=samplex" defer><\/script>' +
       '<script src="/samplex-repeat-evidence.js?v=2" defer><\/script>' +
       '<script src="/samplex-hub.js?v=138" defer><\/script>' +
-      '<script src="/lesson-notes.js?v=54" defer><\/script>' +
+      '<script src="/lesson-notes.js?v=55" defer><\/script>' +
       '<script src="/year3-hub.js?v=12" defer><\/script>' +
       '<script src="/bmsom-study-tips.js?v=2" defer><\/script>' +
       '<script src="/usmle-hub.js?v=40" defer><\/script>' +
