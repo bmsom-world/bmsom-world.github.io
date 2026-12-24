@@ -1965,7 +1965,7 @@
           }
           if (!hit || hit.sc < 4 || hit.hit < 3) return;
           /* Dec 25: a choice's trans picture cutout gives way to the matching part of the notes,
-             unless the full explanation already covers that part (done after all targets, below). */
+             or simply goes when the full explanation already covers that part (done after all targets, below). */
           if (opt && t.classList.contains('sxWhy') && t.querySelector('.sxCut')) cutJobs.push({ t: t, hit: hit, q: q, own: toks(opt.textContent).filter(function (w) { return w.length > 3; }) });
           var a = document.createElement('a');
           a.className = 'lnLink';
@@ -1999,12 +1999,13 @@
       return j.own.some(function (w) { return ut.indexOf(w) >= 0; });
     }).slice(0, 2).map(function (h) { return h.u; }).sort(function (a, b) { return a.i - b.i; });
     if (!picks.length) picks = [j.hit.u];
-    if (picks.every(function (u) { return mainCovers(card, u); })) return;
+    var cuts = t.querySelectorAll('.sxCut');
+    /* Already explained by the full explanation above: the picture only repeats it, so it goes. */
+    if (picks.every(function (u) { return mainCovers(card, u); })) { Array.prototype.forEach.call(cuts, function (c) { c.parentNode.removeChild(c); }); return; }
     var body = unitsHtml(S.L, picks); if (!body) return;
     var ex = document.createElement('div');
     ex.className = 'lnEx lnRoot lnChoiceEx';
     ex.innerHTML = '<div class="lnExH">\ud83d\udcd6 ' + esc(S.L.title) + ' \u203a ' + esc((sec.n ? sec.n + ' ' : '') + titleCase(sec.t)) + '</div><div class="lnArt">' + body + '</div>';
-    var cuts = t.querySelectorAll('.sxCut');
     cuts[0].parentNode.insertBefore(ex, cuts[0]);
     Array.prototype.forEach.call(cuts, function (c) { c.parentNode.removeChild(c); });
   }
