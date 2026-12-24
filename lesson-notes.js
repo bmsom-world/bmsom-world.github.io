@@ -2046,10 +2046,15 @@
     var cuts = t.querySelectorAll('.sxCut');
     /* Already explained by the full explanation above: the picture only repeats it, so it goes. */
     if (!cuts.length) return false;
-    if (picks.every(function (u) { return mainCovers(card, u); })) { Array.prototype.forEach.call(cuts, function (c) { c.parentNode.removeChild(c); }); return false; }
+    /* Dec 25: the same notes section is shown once per card, so a choice whose section is
+       already shown (in the full explanation or under another choice) gets no second copy. */
+    var secKey = (sec.n || '') + '|' + sec.t;
+    var dup = Array.prototype.some.call(card.querySelectorAll('.lnEx[data-sec]'), function (e) { return e.getAttribute('data-sec') === secKey; });
+    if (dup || picks.every(function (u) { return mainCovers(card, u); })) { Array.prototype.forEach.call(cuts, function (c) { c.parentNode.removeChild(c); }); return false; }
     var body = unitsHtml(S.L, picks); if (!body) return false;
     var ex = document.createElement('div');
     ex.className = 'lnEx lnRoot lnChoiceEx';
+    ex.setAttribute('data-sec', secKey);
     ex.innerHTML = '<div class="lnExH">\ud83d\udcd6 ' + esc(S.L.title) + ' \u203a ' + esc((sec.n ? sec.n + ' ' : '') + titleCase(sec.t)) + '</div><div class="lnArt">' + body + '</div>';
     cuts[0].parentNode.insertBefore(ex, cuts[0]);
     Array.prototype.forEach.call(cuts, function (c) { c.parentNode.removeChild(c); });
@@ -2103,6 +2108,7 @@
     if (!body) return false;
     var ex = document.createElement('div');
     ex.className = 'lnEx lnRoot';
+    ex.setAttribute('data-sec', (sec.n || '') + '|' + sec.t);
     ex.innerHTML = '<div class="lnExH">\ud83d\udcd6 ' + esc(L.title) + ' \u203a ' + esc((sec.n ? sec.n + ' ' : '') + titleCase(sec.t)) + '</div><div class="lnArt">' + body + '</div>';
     var a = document.createElement('a');
     a.className = 'lnLink';
