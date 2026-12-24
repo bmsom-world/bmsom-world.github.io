@@ -343,7 +343,7 @@
     '#lnHome .lnxUTocH{font-weight:700;font-size:11px;letter-spacing:.06em;text-transform:uppercase;color:#006d6d;padding:4px 8px 6px;border-bottom:1px solid #e3e8ea;margin-bottom:4px}',
     '#lnHome .lnxUToc a{display:flex;align-items:baseline;gap:4px;padding:5px 8px;border-radius:4px;color:#111!important;text-decoration:none!important;font-weight:700}#lnHome .lnxUToc a:hover{background:#e7f4f4}#lnHome .lnxUToc a.l2{padding-left:18px;font-weight:400}#lnHome .lnxUToc a.l3{padding-left:28px;font-weight:400;font-size:12.5px;color:#333!important}',
     '#lnHome .lnxTags{margin-left:auto;display:inline-flex;gap:2px;flex:none}#lnHome .lnxTagc{display:inline-block;font:700 9.5px/15px Arial,Helvetica,sans-serif;padding:0 4px;border-radius:3px;background:#e3f1f1;color:#006d6d;margin-right:4px}#lnHome .lnxTags .lnxTagc{margin:0}',
-    '#lnHome .lnxCols{display:flex;gap:10px;overflow-x:auto;min-width:0}#lnHome .lnxCol{flex:1 1 0;min-width:300px;background:#fff;color:#111;border:1px solid #cfd8dc;border-radius:6px;display:flex;flex-direction:column;overflow:hidden}',
+    '#lnHome .lnxCols{display:flex;gap:10px;overflow-x:auto;min-width:0}#lnHome .lnxCol{flex:1 1 0;min-width:240px;background:#fff;color:#111;border:1px solid #cfd8dc;border-radius:6px;display:flex;flex-direction:column;overflow:hidden}',
     '#lnHome .lnxColH{font:700 12.5px Arial,Helvetica,sans-serif;padding:7px 10px;border-bottom:1px solid #dde4e6;background:#eef7f7;color:#006d6d;white-space:nowrap;overflow:hidden;text-overflow:ellipsis}',
     '#lnHome .lnxColB{overflow:auto;-webkit-overflow-scrolling:touch;overscroll-behavior:contain;height:calc(100vh - 190px);min-height:320px}#lnHome .lnxColB .lnBar,#lnHome .lnxColB .lnToc,#lnHome .lnxColB .lnHead{display:none!important}#lnHome .lnxColB .lnBody{display:block!important}#lnHome .lnxColB .lnArt{padding:10px 14px!important}',
     /* side by side: type scales with the column, so two or three narrow columns still read cleanly */
@@ -1035,7 +1035,7 @@
         requestAnimationFrame(function () {
           if (!pg.offsetParent) return;
           if (unit) { if (host.classList.contains('lnHYOn')) { var hyb = host.querySelector('.lnHYBtn'); if (hyb) { host.classList.remove('lnHYOn'); hyb.setAttribute('aria-pressed', 'false'); hyb.textContent = '\u2605 High yield'; } } goUnit(host, unit); }
-          else if (side && side.on) side.set(true);
+          else if (side && sideOn) side.set(true);
           else if (saved.tbl) { tReady.then(function (have) { if (have && live()) { showTables(true); paint(); if (saved.y) setTimeout(function () { window.scrollTo(0, Math.max(0, pg.getBoundingClientRect().top + window.scrollY + saved.y)); }, 300); } }); }
           else if (saved.book) { var bb = host.querySelector('.lnBookBtn'); if (bb) { bb.click(); var tab = host.querySelectorAll('.lnBookTab')[saved.ch || 0]; if (tab) tab.click(); paint(); } }
           else if (saved.sec) goUnit(host, saved.sec);
