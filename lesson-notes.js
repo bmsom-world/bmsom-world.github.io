@@ -90,6 +90,8 @@
     '.lnArt{min-width:0}',
     '.lnSec{scroll-margin-top:70px}',
     '.lnEndMatter{display:none!important}',
+    /* the walking crew stepped over the pinned Prev / Next bar and covered Next: walk on top of the bar instead */
+    '.mmWalker.walking{bottom:calc(var(--ln-nav-h,0px) + 2px + env(safe-area-inset-bottom,0px))!important}',
     '.lnBookOn .lnBody>.lnArt,.lnBookOn .lnToc,.lnBookOn .lnHYBtn,.lnBookOn .lnFindBtn,.lnBookOn .lnTocBtn{display:none!important}.lnBookOn .lnBody{display:block!important}.lnBook{display:none}.lnBookOn .lnBook{display:block}',
     '.lnBookTabs{display:flex;flex-wrap:wrap;gap:6px;align-items:center;margin:0 0 8px}.lnBookTab{appearance:none;border:1px solid #80c5c5;background:#fff;color:#006d6d;border-radius:16px;padding:5px 11px;font:600 12.5px Arial,sans-serif;cursor:pointer}.lnBookTab.on{background:#008b8b;color:#fff;border-color:#008b8b}',
     '.lnBookOpen{margin-left:auto;font:600 12.5px Arial,sans-serif;background:#fff;color:#006d6d!important;border:1px solid #80c5c5;border-radius:16px;padding:5px 11px;text-decoration:none!important}.lnBookF{display:block;width:100%;height:calc(100vh - 210px);min-height:480px;border:0;border-radius:8px;background:#fff}',
@@ -1361,7 +1363,17 @@
     document.querySelectorAll('.lnNavPin').forEach(function (n) { if (!n.getClientRects().length) return; var r = n.getBoundingClientRect(); if (r.top < vh && r.bottom > 0) bot = Math.max(bot, vh - r.top + 10); });
     b.classList.toggle('on', show);
     b.style.bottom = bot + 'px'; b.style.top = 'auto';
+    /* the "N save finishing…" note sat on top of the Next button: keep it above a pinned Prev / Next bar
+       (and above the back to top button when that shows) */
+    var navH = bot > 16 ? Math.round(bot - 10) : 0;
+    if (document.documentElement.style.getPropertyValue('--ln-nav-h') !== navH + 'px') document.documentElement.style.setProperty('--ln-nav-h', navH + 'px');
+    var pill = document.getElementById('bmsomSyncPill');
+    if (pill) {
+      var pb = (navH ? navH + 8 : 14) + (show ? 58 : 0);
+      if (pill.style.bottom !== pb + 'px') { pill.style.setProperty('bottom', pb + 'px', 'important'); pill.style.setProperty('top', 'auto', 'important'); }
+    }
   }
+  setInterval(topBtn, 700);
   window.addEventListener('scroll', function () { requestAnimationFrame(topBtn); }, { passive: true, capture: true });
   window.addEventListener('resize', topBtn);
   window.addEventListener('resize', pinNav);
