@@ -1996,12 +1996,22 @@
           t.appendChild(row);
         });
         cutJobs.forEach(function (j) { choiceExcerpt(j, card, S, info); });
-        if (farJobs.length) getTerms(subj).then(function (T) {
+        /* Dec 25: a choice keeps no slide picture. Once its notes section is in (or none fits), any
+           picture still left under a choice's own explanation is dropped. */
+        var dropLeft = function () {
+          Array.prototype.forEach.call(card.querySelectorAll('.sxBlock .sxWhy .sxCut, .sxGRow .sxWhy .sxCut'), function (c) {
+            var w = c.closest('.sxWhy'); c.parentNode.removeChild(c);
+            if (w && !w.textContent.trim() && !w.querySelector('img, .lnEx')) w.parentNode.removeChild(w);
+          });
+        };
+        if (!farJobs.length) dropLeft();
+        else getTerms(subj).then(function (T) {
+          var waits = [];
           farJobs.forEach(function (j) {
             var slugs = [];
             j.own.forEach(function (w) { (T[w] || []).forEach(function (sl) { if (sl !== info.slug && slugs.indexOf(sl) < 0) slugs.push(sl); }); });
             if (!slugs.length) return;
-            searcher(subj, slugs[0]).then(function (S2) {
+            waits.push(searcher(subj, slugs[0]).then(function (S2) {
               var h = choiceHit(S2, j.q, j.own);
               if (!h || h.sc < 4 || h.hit < 2) return;
               j.hit = h;
@@ -2013,9 +2023,10 @@
               a.title = 'Open this part of the ' + S2.L.title + ' lecture notes';
               var row = document.createElement('span'); row.className = 'lnLinkRow'; row.appendChild(a);
               j.t.appendChild(row);
-            }).catch(function () {});
+            }).catch(function () {}));
           });
-        });
+          Promise.all(waits).then(dropLeft, dropLeft);
+        }, dropLeft);
       });
     });
   }
