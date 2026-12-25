@@ -2108,6 +2108,8 @@
      (5.3.1 HYDRALAZINE over a list that only names it), else any part that names it. */
   /* Dec 25: common short forms in explanations, so "COX-1" finds a section that says cyclooxygenase */
   var SYN = { cox: 'cyclooxygenase', asa: 'aspirin', txa2: 'thromboxane', ldl: 'lipoprotein', hdl: 'lipoprotein', ace: 'angiotensin', arb: 'angiotensin', ccb: 'calcium', pde: 'phosphodiesterase', lmwh: 'heparin', ufh: 'heparin', nsaid: 'antiinflammatory' };
+  var TITLE_GEN = {}; ('acid fatty oxidation receptor channel inhibitor inhibition blocker blockade agonist antagonist synthesis mechanism action therapy treatment level type class factor system function metabolism disease enzyme protein hormone cell membrane pathway increase decrease stimulate inhibit block release uptake secretion production activity response dose acute chronic oral sodium calcium potassium chloride glucose lipid')
+    .split(' ').forEach(function (w) { TITLE_GEN[w] = 1; });
   function choiceHit(S, q, own) {
     var qq = q + ' ' + own.join(' ') + ' ' + own.join(' ');
     var qt = toks(qq), have = {};
@@ -2116,7 +2118,9 @@
     /* a section titled with the choice's own word, the closest title first:
        5.2 ASPIRIN over 5.2.1 MECHANISMS OF ASPIRIN RESISTANCE when the question is not about resistance */
     var fit = function (h) { var extra = toks(h.u.sec.t).filter(function (w) { return w.length > 3 && !have[w]; }).length; return h.sc / (1 + extra); };
-    var isTitled = function (sec) { var st = toks(sec.t); return own.some(function (w) { return st.indexOf(w) >= 0; }); };
+    /* Dec 25: a generic word (acid, receptor, oxidation...) does not make a title the choice's own:
+       "Stimulates fatty acid oxidation" was sent to 8.4 NIACIN (NICOTINIC ACID). */
+    var isTitled = function (sec) { var st = toks(sec.t); return own.some(function (w) { return !TITLE_GEN[w] && st.indexOf(w) >= 0; }); };
     var titled = r.filter(function (h) { return isTitled(h.u.sec); }), got = {};
     titled.forEach(function (h) { got[h.u.sec.id] = 1; });
     /* a section named for the choice counts even when its lines share few other words */
