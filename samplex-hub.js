@@ -2104,6 +2104,10 @@
     return String(q && (q.topic || q.lectureLabel) || '').trim() || 'Unsorted';
   }
 
+  function sxStorageLabel(subj) {
+    var label=typeof window.bmsomQCacheStorageLabelFor_==='function' && window.bmsomQCacheStorageLabelFor_(subj);
+    return label==='device storage unavailable' ? label : 'device storage full';
+  }
   function streamQuotaSubject(subj,onProgress,onPartial,isCurrent) {
     var ids=Object.create(null), by=Object.create(null), count=0, expected=0, displayed=0;
     function result(complete,error) {
@@ -4924,8 +4928,8 @@ function comparisonBoxes(parts, neutralFace) {
       var partialN = 0, lastPreview=null;
       return loadSubject(subj, function (n,volatile) {
         if (!current()) return;
-        var l = $('#sxLoad'); if (volatile) {mount.quotaStream=true;mount.quotaRawN=n;var sb=$('#sxSub');if(sb && partialN) sb.textContent=sb.textContent.replace(/ · (?:still downloading, more questions will appear|checking for updates|loading directly \(device storage full[^)]*\))$/,'')+' · loading directly (device storage full: '+n.toLocaleString()+' records checked)';}
-        if (l) l.textContent = volatile ? 'Device storage is full. Loading questions directly… '+n.toLocaleString()+' so far.' : n ? 'Downloading the question bank… ' + n.toLocaleString() + ' so far. Questions appear as soon as the first part arrives.' : 'Loading questions…';
+        var l = $('#sxLoad'); if (volatile) {mount.quotaStream=true;mount.quotaRawN=n;var sb=$('#sxSub');if(sb && partialN) sb.textContent=sb.textContent.replace(/ · (?:still downloading, more questions will appear|checking for updates|loading directly \(device storage (?:full|unavailable)[^)]*\))$/,'')+' · loading directly ('+sxStorageLabel(subj)+': '+n.toLocaleString()+' records checked)';}
+        if (l) l.textContent = volatile ? (sxStorageLabel(subj)==='device storage unavailable'?'Device storage is unavailable.':'Device storage is full.')+' Loading questions directly… '+n.toLocaleString()+' so far.' : n ? 'Downloading the question bank… ' + n.toLocaleString() + ' so far. Questions appear as soon as the first part arrives.' : 'Loading questions…';
         else if (!volatile && partialN && mounted && mounted.subj === subj) { var sb = $('#sxSub'); if (sb && !/still downloading|checking for updates/.test(sb.textContent)) sb.textContent += ' · still downloading, more questions will appear'; }
       }, function (rows) {
         var p = rows.prepared ? rows : rows.filter(isSamplex).map(function (q,i) { return prep(q,i,subj); });
@@ -4975,7 +4979,7 @@ function comparisonBoxes(parts, neutralFace) {
       if (owner()) { roundApply(roundSlot(subj, owner())); roundPull(false); }
       var yrs = YRO.filter(function (y) { return yearRank(y) > 0; });
       if (/sxdbg/.test(location.search) && window.__sxDbg) setTimeout(function () { var sb = $('#sxSub'); if (sb) sb.textContent += ' | dbg ' + JSON.stringify(window.__sxDbg); }, 50);
-      $('#sxSub').textContent = D.length ? (D.length.toLocaleString() + ' questions · ' + TPO.length + ' lessons · ' + EXO.length + ' assessments' + (yrs.length ? ' · Batches ' + yearRank(yrs[yrs.length - 1]) + '–' + yearRank(yrs[0]) : '') + (partial ? (partial==='quota-stream' ? ' · loading directly (device storage full: '+(mounted.quotaRawN||0).toLocaleString()+' records checked)' : warmCopy(subj, D.length) ? ' · checking for updates' : ' · still downloading, more questions will appear') : '')) : 'No questions loaded yet.';
+      $('#sxSub').textContent = D.length ? (D.length.toLocaleString() + ' questions · ' + TPO.length + ' lessons · ' + EXO.length + ' assessments' + (yrs.length ? ' · Batches ' + yearRank(yrs[yrs.length - 1]) + '–' + yearRank(yrs[0]) : '') + (partial ? (partial==='quota-stream' ? ' · loading directly ('+sxStorageLabel(subj)+': '+(mounted.quotaRawN||0).toLocaleString()+' records checked)' : warmCopy(subj, D.length) ? ' · checking for updates' : ' · still downloading, more questions will appear') : '')) : 'No questions loaded yet.';
       if(partial==='quota-partial' && D.length) { var notice=$('#sxSub'); notice.textContent=notice.textContent.replace(/ · (?:still downloading, more questions will appear|checking for updates)$/,'')+' · Partial bank (download interrupted) '; var retry=document.createElement('button');retry.className='sxBtn';retry.id='sxRetry';retry.textContent='Try again';notice.appendChild(retry); }
       if (!D.length) {
         $('#sxFilters').hidden = false;

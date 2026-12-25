@@ -11,6 +11,23 @@
   var W = window, CONC = 8, TRIES = 4;
   var quota = Object.create(null);
   function quotaFor(subject) { var hit=quota[subject]; return !!hit && hit.key===W.bmsomQCacheMetaKey_(subject) && W.bmsomCanReadPackedQuiz_(); }
+  function storageLabelFor(subject) { return quotaFor(subject) && quota[subject].label==='device storage unavailable' ? 'device storage unavailable' : 'device storage full'; }
+  /* Only exceptions raised by the local IndexedDB write itself qualify here,
+     not server requests, unpacking, authorization, or programming errors. */
+  function cacheWrite(subject,key,store,fn) {
+    return Promise.resolve().then(function(){return W.bmsomQCacheTx_(store,'readwrite',fn);}).catch(function(err) {
+      var name=String(err&&err.name||'');
+      var quotaError=name==='QuotaExceededError';
+      /* An aborted transaction or invalid input is not evidence that storage is unavailable. */
+      var domException=!!err && Object.prototype.toString.call(err)==='[object DOMException]';
+      var localDomException=domException && !/^(?:AbortError|DataError|DataCloneError|ConstraintError|ReadOnlyError|TransactionInactiveError|InvalidAccessError|NotFoundError|SyntaxError)$/.test(name);
+      var eligible=(quotaError||localDomException) && key===W.bmsomQCacheMetaKey_(subject) && W.bmsomCanReadPackedQuiz_();
+      if(quotaError || domException) console.warn('question cache storage write failed',subject,store,'name='+(name||'DOMException'),'code='+String(err.code==null?'unknown':err.code),eligible?'direct fallback':'no fallback');
+      if (!eligible) throw err;
+      quota[subject]={key:key,label:quotaError?'device storage full':'device storage unavailable'};
+      var marked=new Error('Device question storage unavailable'); marked.bmsomCacheUnavailable=true; throw marked;
+    });
+  }
   function ready() {
     return typeof W.bmsomQCacheSync_ === 'function' && typeof W.bmsomQCacheMetaKey_ === 'function' &&
       typeof W.bmsomQCacheReadyFile_ === 'function' && typeof W.bmsomQCacheTx_ === 'function' &&
@@ -51,7 +68,7 @@
           var todo = []; for (var i = 0; i < man.blocks; i++) if (!seen[i]) todo.push(i);
           var failed = 0, saveT = 0;
           function saveMeta() {
-            return W.bmsomQCacheTx_('meta', 'readwrite', function (s) {
+            return cacheWrite(subject,key,'meta',function(s) {
               s.put({ file: man.file, complete: false, at: Date.now(), done: done.slice() }, key);
             });
           }
@@ -61,11 +78,11 @@
             if (i == null) return Promise.resolve();
             return block(subject, man.file, i, 0).then(function (b) {
               if (quotaFor(subject)) return;
-              return W.bmsomQCacheTx_('q', 'readwrite', function (s) {
+              return cacheWrite(subject,key,'q',function(s) {
                 (b.questions || []).forEach(function (q) { s.put({ f: man.file, q: q }, subject + '|' + q.id); });
               }).then(function () {
                 done.push(i);
-                clearTimeout(saveT); saveT = setTimeout(function () { saveMeta().catch(function (err) { if (err && err.name === 'QuotaExceededError') quota[subject]={key:key}; console.warn('question cache checkpoint',subject,err); }); }, 400);
+                clearTimeout(saveT); saveT = setTimeout(function () { saveMeta().catch(function (err) { if (!(err && err.bmsomCacheUnavailable)) console.warn('question cache checkpoint',subject,err); }); }, 400);
               });
             }, function (err) {
               failed++; console.warn('question cache block', subject, i, err);
@@ -73,9 +90,8 @@
                  server is down: stop and resume on the next visit. */
               if (failed >= 6) todo.length = 0;
             }).catch(function(err) {
-              if (!(err && err.name==='QuotaExceededError')) throw err;
-              if (!quotaFor(subject)) console.warn('question cache sync',subject,err);
-              quota[subject]={key:key};todo.length=0;clearTimeout(saveT);
+              if (!(err && err.bmsomCacheUnavailable)) throw err;
+              todo.length=0;clearTimeout(saveT);
             }).then(worker);
           }
           W.bmsomQCacheMem_[key] = '';
@@ -86,13 +102,13 @@
             clearTimeout(saveT);
             if (quotaFor(subject)) return;
             if (failed || done.length < man.blocks) return saveMeta();
-            return W.bmsomQCacheTx_('meta', 'readwrite', function (s) {
+            return cacheWrite(subject,key,'meta',function(s) {
               s.put({ file: man.file, complete: true, at: Date.now(), count: man.count }, key);
             }).then(function () { W.bmsomQCacheMem_[key] = man.file; return prune(subject, man.file); });
           });
         });
       });
-    }).catch(function (err) { if (err && err.name === 'QuotaExceededError') quota[subject]={key:key}; console.warn('question cache sync', subject, err); })
+    }).catch(function (err) { if (!(err && err.bmsomCacheUnavailable)) console.warn('question cache sync', subject, err); })
       .then(function () { busy[subject] = false; });
   }
   /* Storage exhaustion is not a bank failure. The existing authorized block route
@@ -151,6 +167,7 @@
     sync.__fast = true;
     W.bmsomQCacheSync_ = sync;
     W.bmsomQCacheQuotaFor_ = quotaFor;
+    W.bmsomQCacheStorageLabelFor_ = storageLabelFor;
     W.bmsomQCacheReadVolatile_ = volatileRead;
     return true;
   }
