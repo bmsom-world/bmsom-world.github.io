@@ -1684,17 +1684,25 @@
     if (!f) {
       f = document.createElement('div'); f.id = 'lnFloatNav'; f.className = 'sxNav';
       f.innerHTML = '<button type="button" class="sxNb" data-go="sxPrev"></button><span class="sxCtr"></span><button type="button" class="sxNb" data-go="sxNext"></button>';
-      f.addEventListener('click', function (e) { var b = e.target.closest('button[data-go]'); if (!b) return; var r = document.getElementById(b.getAttribute('data-go')); if (r && !r.disabled) r.click(); });
+      f.addEventListener('click', function (e) { var b = e.target.closest('button[data-go]'); if (!b) return; var nv = f.__nav, r = nv && nv.querySelector('[id="' + b.getAttribute('data-go') + '"]'); if (r && !r.disabled) r.click(); });
       document.body.appendChild(f);
     }
-    var p = document.getElementById('sxPrev'), n = document.getElementById('sxNext'), bs = f.querySelectorAll('button');
+    f.__nav = nav; var p = nav.querySelector('[id="sxPrev"]'), n = nav.querySelector('[id="sxNext"]'), bs = f.querySelectorAll('button');
     [[bs[0], p], [bs[1], n]].forEach(function (x) { var src = x[1]; if (!src) { x[0].style.visibility = 'hidden'; return; } x[0].style.visibility = ''; if (x[0].textContent !== src.textContent) x[0].textContent = src.textContent; if (x[0].disabled !== src.disabled) x[0].disabled = src.disabled; });
     var c = nav.querySelector('.sxCtr'), fc = f.querySelector('.sxCtr'); if (c && fc.textContent !== c.textContent) fc.textContent = c.textContent;
     var l = Math.round(cr.left) + 'px', w = Math.round(cr.width) + 'px';
     if (f.style.left !== l) f.style.left = l; if (f.style.width !== w) f.style.width = w;
     if (!on) f.classList.add('on');
   }
+  var floatSeen = false;
   function pinNav() {
+    floatSeen = false;
+    try { pinNav0(); } finally {
+      /* no Samplex bar on screen any more (another bank, subject or page): take the floating copy down */
+      var f = document.getElementById('lnFloatNav'); if (f && !floatSeen && f.classList.contains('on')) f.classList.remove('on');
+    }
+  }
+  function pinNav0() {
     document.querySelectorAll('#sxHub .sxNav, #lnHome .lnxNav').forEach(function (nav) {
       var card = nav.parentElement; if (!card) return;
       if (nav.offsetParent) freeSticky(nav);
@@ -1716,7 +1724,7 @@
            box is below the screen (reading the filters above it), a copy of the bar is shown on the bottom edge.
            The copy lives directly in the page body, so no box around the hub can carry it away, and its buttons
            press the real Prev / Next. It hands over at the moment the box's top meets the bottom edge. */
-        if (nav.closest('#sxHub') && card) floatNav(nav, card, vh0);
+        if (nav.closest('#sxHub') && card && nav.offsetParent) { floatSeen = true; floatNav(nav, card, vh0); }
         var stuck = nr.height > 0 && nt < vh0 && nb > vh0 - (was ? 8 : 3);
         if (stuck !== was) nav.classList.toggle('lnNavPin', stuck);
         return;
