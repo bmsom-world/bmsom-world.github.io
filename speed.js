@@ -8,7 +8,7 @@
    It stores exactly what the page stores, so the page reads it unchanged. */
 (function () {
   'use strict';
-  var W = window, CONC = 6, TRIES = 4;
+  var W = window, CONC = 8, TRIES = 4;
   function ready() {
     return typeof W.bmsomQCacheSync_ === 'function' && typeof W.bmsomQCacheMetaKey_ === 'function' &&
       typeof W.bmsomQCacheReadyFile_ === 'function' && typeof W.bmsomQCacheTx_ === 'function' &&

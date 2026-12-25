@@ -1655,9 +1655,27 @@
     window.addEventListener('resize', vvFix); window.addEventListener('resize', function () { setTimeout(fixGaps, 120); }); window.addEventListener('orientationchange', function () { setTimeout(vvFix, 300); });
     setInterval(vvFix, 1000); vvFix();
   }
+  /* Dec 25: a sticky bar only sticks inside the nearest box that clips or scrolls. Any box around the hub
+     with overflow hidden (or overflow-x hidden alone, which makes the box scroll vertically) quietly took
+     the bar's pinning away, so Prev / Next sat under the question again. Such boxes are switched to
+     overflow clip, which still cuts off anything wide (no sideways page slide) but lets the bar stick.
+     A box that really scrolls its own content is left as it is. */
+  function freeSticky(nav) {
+    var now = Date.now(); if (nav.__lnFree && now - nav.__lnFree < 4000) return; nav.__lnFree = now;
+    for (var el = nav.parentElement; el && el !== document.documentElement; el = el.parentElement) {
+      var cs = getComputedStyle(el), ox = cs.overflowX, oy = cs.overflowY;
+      if ((ox === 'visible' || ox === 'clip') && (oy === 'visible' || oy === 'clip')) continue;
+      if ((oy === 'auto' || oy === 'scroll') && el.scrollHeight > el.clientHeight + 2 && el.clientHeight < window.innerHeight * 0.95) continue;
+      if (el === document.body && document.scrollingElement === document.body) continue;
+      el.style.setProperty('overflow-x', ox === 'visible' ? 'visible' : 'clip', 'important');
+      el.style.setProperty('overflow-y', oy === 'hidden' || oy === 'clip' ? 'clip' : 'visible', 'important');
+      (window.__lnFreed = window.__lnFreed || []).push((el.id ? '#' + el.id : el.tagName.toLowerCase()) + (typeof el.className === 'string' && el.className ? '.' + el.className.trim().split(/\s+/).join('.') : '') + ' ' + ox + '/' + oy);
+    }
+  }
   function pinNav() {
     document.querySelectorAll('#sxHub .sxNav, #lnHome .lnxNav').forEach(function (nav) {
       var card = nav.parentElement; if (!card) return;
+      if (nav.offsetParent) freeSticky(nav);
       var ph = nav.previousElementSibling;
       if (!ph || !ph.classList.contains('lnNavPh')) { ph = document.createElement('div'); ph.className = 'lnNavPh'; nav.before(ph); }
       if (!nav.offsetParent && !nav.classList.contains('lnNavPin')) return;

@@ -47,15 +47,15 @@
       '<script src="/music.js" defer><\/script>' +
       '<script src="/microbiology-reviewer-link.js?v=samplex" defer><\/script>' +
       '<script src="/samplex-repeat-evidence.js?v=2" defer><\/script>' +
-      '<script src="/samplex-hub.js?v=152" defer><\/script>' +
-      '<script src="/lesson-notes.js?v=90" defer><\/script>' +
+      '<script src="/samplex-hub.js?v=153" defer><\/script>' +
+      '<script src="/lesson-notes.js?v=91" defer><\/script>' +
       '<script src="/year3-hub.js?v=13" defer><\/script>' +
       '<script src="/bmsom-study-tips.js?v=3" defer><\/script>' +
       '<script src="/usmle-hub.js?v=41" defer><\/script>' +
       '<script src="/grade-hub.js?v=7" defer><\/script>' +
       '<script src="/practice-bank.js?v=2" defer><\/script>' +
       '<script src="/notes-reader.js?v=7" defer><\/script>' +
-      '<script src="/speed.js?v=1" defer><\/script>' +
+      '<script src="/speed.js?v=2" defer><\/script>' +
       '<script src="/ui-fixes.js?v=8" defer><\/script>' +
       '<script src="/owner-lock.js?v=1" defer><\/script>' +
       '<style>#home .samplexTrends .samplexTrendHelp{display:none}#home .homeSubjects>h3,#bmsomRecentLessons,#bmsomFinalsOpen,#savedProgressHome,.nrCont,.bmsomYear2Guide,#home #bmsomGradeLedger,#year3 .year3Tools a.year3Guide[href$="#year-3"]{display:none!important}#homeSubjectGrid{display:block!important;height:0!important;min-height:0!important;overflow:hidden!important;margin:0!important;padding:0!important;border:0!important;opacity:0;pointer-events:none}html:not(.lnReady) #home>:not(.homeHeader){visibility:hidden}html:not(.lnReady) .brandBar{visibility:hidden}</style>' +

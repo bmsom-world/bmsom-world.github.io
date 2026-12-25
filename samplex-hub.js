@@ -4394,9 +4394,9 @@ function comparisonBoxes(parts, neutralFace) {
     if (S.tab === 'trend') { $('#sxCard').innerHTML = renderTrends(); return; }
     var el = $('#sxCard');
     if (!view.length) {
-      if (S.tab === 'sbr') { el.innerHTML = '<div class="sxEmpty">' + (!sbReady() ? (loading ? 'SBR mode opens once the whole question bank has downloaded.' : 'Loading the concept groups…') : SB.none ? 'The concept groups for this subject are still being written. Pharmacology lessons come first.' : 'No concept in this view has two or more questions. Tap “All” in a row to widen the filters.') + '</div>'; return; }
+      if (S.tab === 'sbr') { el.innerHTML = '<div class="sxEmpty">' + (!sbReady() ? (loading && !warmCopy(SUBJ, D.length) ? 'SBR opens when the rest of the questions arrive.' : 'Grouping the questions into concepts… SBR opens in a moment.') : SB.none ? 'The concept groups for this subject are still being written. Pharmacology lessons come first.' : 'No concept in this view has two or more questions. Tap “All” in a row to widen the filters.') + '</div>'; return; }
       el.innerHTML = '<div class="sxEmpty">' + (S.tab !== 'rep' ? 'No questions match these filters. Tap “All” in a row to widen them.'
-        : !rxReady() ? (loading ? 'The repeats show once the whole question bank has downloaded.' : 'Finding the questions asked in more than one batch…')
+        : !rxReady() ? (loading && !warmCopy(SUBJ, D.length) ? 'The repeats show when the rest of the questions arrive.' : 'Finding the questions asked in more than one batch…')
         : 'No question in this view was asked in two different batches. Tap “All” in a row to widen the filters.') + '</div>';
       return;
     }
@@ -4820,7 +4820,7 @@ function comparisonBoxes(parts, neutralFace) {
       return loadSubject(subj, function (n) {
         if (!current()) return;
         var l = $('#sxLoad'); if (l) l.textContent = n ? 'Downloading the question bank… ' + n.toLocaleString() + ' so far. Questions appear as soon as the first part arrives.' : 'Loading questions…';
-        else if (partialN && mounted && mounted.subj === subj) { var sb = $('#sxSub'); if (sb && !/still downloading/.test(sb.textContent)) sb.textContent += ' · still downloading, more questions will appear'; }
+        else if (partialN && mounted && mounted.subj === subj) { var sb = $('#sxSub'); if (sb && !/still downloading|checking for updates/.test(sb.textContent)) sb.textContent += ' · still downloading, more questions will appear'; }
       }, function (rows) {
         var p = rows.filter(isSamplex).map(function (q,i) { return prep(q,i,subj); });
         if (!p.length || !current()) return;
@@ -4863,14 +4863,26 @@ function comparisonBoxes(parts, neutralFace) {
       behind = null; hydrateHistory(); seedHistory(subj);
       if (owner()) { roundApply(roundSlot(subj, owner())); roundPull(false); }
       var yrs = YRO.filter(function (y) { return yearRank(y) > 0; });
-      $('#sxSub').textContent = D.length ? (D.length.toLocaleString() + ' questions · ' + TPO.length + ' lessons · ' + EXO.length + ' assessments' + (yrs.length ? ' · Batches ' + yearRank(yrs[yrs.length - 1]) + '–' + yearRank(yrs[0]) : '') + (partial ? ' · still downloading, more questions will appear' : '')) : 'No questions loaded yet.';
+      $('#sxSub').textContent = D.length ? (D.length.toLocaleString() + ' questions · ' + TPO.length + ' lessons · ' + EXO.length + ' assessments' + (yrs.length ? ' · Batches ' + yearRank(yrs[yrs.length - 1]) + '–' + yearRank(yrs[0]) : '') + (partial ? (warmCopy(subj, D.length) ? ' · checking for updates' : ' · still downloading, more questions will appear') : '')) : 'No questions loaded yet.';
       if (!D.length) {
         $('#sxFilters').hidden = false;
         $('#sxFilters').innerHTML = '<div class="sxEmpty">' + (year3Subject(subj) ? 'No published Samplex questions were returned for this Year 3 subject. Check again after its question bank is published.' : 'No questions have reached this device yet. The first time you open a subject, its question bank can take a minute to download.') + '<br><button class="sxBtn" id="sxRetry">Try again</button></div>';
         return;
       }
       all(delayedTopicResume());
-      if (!partial) { applyPending(); rxStart(subj, D); }
+      if (!partial) {
+        applyPending(); rxStart(subj, D);
+        try { localStorage.setItem('sxFullN:' + subj, String(D.length)); } catch (e) {}
+      } else if (warmCopy(subj, D.length)) {
+        /* A saved copy is already on this device and only a newer edition is
+           downloading: open repeats and SBR on the saved copy right away; the
+           new edition replaces it when it lands. */
+        rxStart(subj, D);
+      }
+  }
+  function warmCopy(subj, n) {
+    var full = 0; try { full = +(localStorage.getItem('sxFullN:' + subj) || 0); } catch (e) {}
+    return n >= 1500 && (full ? n >= 0.85 * full : n >= 6000);
   }
   /* Switching subject inside the hub: keep the panel where it is, swap the
      data. Each subject keeps its own saved answers and filters. */
