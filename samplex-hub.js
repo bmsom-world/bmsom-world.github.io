@@ -1520,7 +1520,8 @@
     if (named) return named[1];
     if (/^(?:an )?increase in 2$/.test(t)) return 'up';
     if (/^(?:a )?decrease in 2$/.test(t)) return 'down';
-    if (/^(?:there is )?no change(?: occurs| in 2)?$/.test(t)) return 'none';
+    if (/^(?:there is )?no change(?: occurs| in 2)?$/.test(t) || /^no (?:effect|change) (?:on|in) 2$/.test(t) || /^no relation$/.test(t)) return 'none';
+    if (/^1 (?:is )?not related (?:to|with) 2$/.test(t)) return 'nr';
     /* "Increase/decrease in item 1 will not increase/decrease item 2" */
     if (/^increase\s*\/\s*decrease in 1 (?:will|does) not (?:increase\s*\/\s*decrease|affect|change) 2$/.test(t)) return 'none';
     if (/^increase$/.test(t)) return 'up';
@@ -1534,7 +1535,7 @@
     if (/^(?:increase\s*\/\s*)?direct(?: relationship)?$/.test(t)) return 'up';
     if (/^(?:decrease\s*\/\s*)?(?:inverse|indirect)(?:\s*\/\s*indirect)?(?: relationship)?$/.test(t)) return 'down';
     if (/^no (?:consistent )?(?:relationship|effect|change)(?:\s*\/\s*no (?:relationship|effect|change))?$/.test(t)) return 'none';
-    var vr = /^(?:an )?(?:increase in 1|increasing 1|1 increases?)\b(.*)$/.exec(t) || /^(no change in 2)$/.exec(t);
+    var vr = /^(?:an? )?(?:increase in 1|increasing 1|1 increases?)\b(.*)$/.exec(t) || /^(no change in 2)$/.exec(t);
     if (vr) {
       var rest = vr[1];
       if (/no (?:change|effect)|not (?:change|affect)|unchanged|does not|no relationship/.test(rest)) return 'none';
@@ -1546,7 +1547,7 @@
     if (/^no (?:consistent )?(?:relationship|effect|change)$/.test(t) || /1 (?:has|will have) no (?:effect|change|relationship)/.test(t) || /increase in 1 (?:will have no change in|does not change|has no effect on) 2$/.test(t) || /^1 has no effect ?\/? ?relationship (?:to|on|with) 2$/.test(t)) return 'none';
     return '';
   }
-  var QC_LEAD = /^\s*(?:\d{1,3}\s*[.)]\s*)?(?:quantitative\s+(?:comparisons?|relationships?|analysis)|variation\s+relationships?|variable\s+relationships?|inverse,?\s*direct,?\s*or\s+no\s+relationship|relationship|qc|vr)\b\s*(?:q\s*\d+\s*[.:]?)?\s*(?:[:—–-]\s*)?/i;
+  var QC_LEAD = /^\s*(?:\d{1,3}\s*[.)]\s*)?(?:(?:quantitative\s+(?:comparisons?|relationships?|analysis)|variation\s+relationships?|variable\s+relationships?|inverse,?\s*direct,?\s*or\s+no\s+relationship|relationship|qc|vr)\b\.?|q\.\s*c\.?|v\.\s*r\.?)\s*(?:q\s*\d+\s*[.:]?)?\s*(?:[:—–-]\s*)?/i;
   /* Keep short subscripts when the stem is flattened to plain text: C<sub>ss</sub> → Cₛₛ */
   var QC_SUB = { 0: '₀', 1: '₁', 2: '₂', 3: '₃', 4: '₄', 5: '₅', 6: '₆', 7: '₇', 8: '₈', 9: '₉', a: 'ₐ', e: 'ₑ', h: 'ₕ', i: 'ᵢ', j: 'ⱼ', k: 'ₖ', l: 'ₗ', m: 'ₘ', n: 'ₙ', o: 'ₒ', p: 'ₚ', r: 'ᵣ', s: 'ₛ', t: 'ₜ', u: 'ᵤ', v: 'ᵥ', x: 'ₓ', '+': '₊', '-': '₋' };
   function qcKeepSub(stem) {
@@ -1563,9 +1564,15 @@
     s = s.replace(/\bhow does an? (?:increase|change|rise) in (?:item\s*)?\(\s*1\s*\) (?:affect|change|influence) (?:item\s*)?\(\s*2\s*\)\s*\??/ig, ' ')
       .replace(/\bwhat happens to (?:item\s*)?\(\s*2\s*\) (?:when|if|as) (?:item\s*)?\(\s*1\s*\) (?:increases|rises)\s*\??/ig, ' ')
       .replace(/\b(?:if|when|as) (?:item\s*)?\(\s*1\s*\) (?:increases|rises),? what happens to (?:item\s*)?\(\s*2\s*\)\s*\??/ig, ' ').replace(/\s+/g, ' ').trim();
+    /* Dec 25: legends spelled out in words: "Write A if an increase in 1 is followed by an increase in 2. B if …", "D if 1 is not related to 2" */
+    s = s.replace(/(?:\b(?:write|shade|mark|choose)\s+)?\b[a-d]\s+if\s+(?:an?\s+)?increase\s+in\s+1\b.*?\b2\b\s*[.,;]?/ig, ' ')
+      .replace(/(?:\b(?:write|shade|mark|choose)\s+)?\b[a-d]\s+if\s+1\s+(?:is\s+)?not\s+related\s+(?:to|with)\s+2\b\s*[.,;]?/ig, ' ')
+      .replace(/\bcompare the expected effects of the two drugs on the indicated parameter\.?/ig, ' ').replace(/\s+/g, ' ').trim();
     /* answer-key legends: "(A = 1>2, B = 2>1, C = equal)", "Shade A: 1>2, …", "WRITE A if 1>2 …" */
     s = s.replace(/\((?:[^()]*\b[a-d]\s*(?:=|:|if)\s*[^()]*){2,}\)\s*:?\s*/ig, ' ');
-    s = s.replace(/^(?:shade|write|choose|mark)\b[^]*?(?:cannot be determined|1\s*=\s*2|equal|no (?:effect|relationship|change))\s*[.,;:]?\s*/i, '');
+    s = s.replace(/^(?:shade|write|choose|mark)\b[^]*?(?:cannot be determined|1\s*=\s*2|equal|no (?:effect|relation(?:ship)?|change))\s*[.,;:]?\s*/i, '');
+    /* "1. Lipid solubility; 2. Potency" and "1 dose → 2 level of block" */
+    s = s.replace(/^\s*1\s*[.)]\s+(.+?)\s*[;,]?\s+2\s*[.)]\s+(.+)$/, '(1) $1 (2) $2').replace(/^\s*1\s+(.+?)\s*(?:→|->)\s*2\s+(.+?)\s*:?\s*$/, '(1) $1 (2) $2');
     /* Answer legends anywhere in the stem: "A. If 1>2 B. If 1<2 C. If 1=2", "Choose A if (1) > (2), …" */
     s = s.replace(/\b(?:choose|write|shade|mark)\b[^.]*?\(\s*1\s*\)\s*[<>=]\s*\(\s*2\s*\)[^.]*\.?/ig, ' ')
       .replace(/(?:^|\s)[a-d]\s*[.:)=-]?\s*(?:if\s+)?(?:item\s*(?:no\.?\s*)?#?\s*)?[12]\s*(?:>|<|=|is greater than|is less than|is equal (?:to|than))\s*(?:item\s*(?:no\.?\s*)?#?\s*)?[12]\b\s*[,;.]?(?:\s*(?:and|or)\b)?/ig, ' ')
@@ -1604,7 +1611,7 @@
     /* "Vd (1) : t½ (2)" */
     if ((mm = /^\s*((?:(?!\(\s*[12]\s*\)).){1,70}?)\s*\(\s*1\s*\)\s*[:;,]\s*((?:(?!\(\s*[12]\s*\)).){1,70}?)\s*\(\s*2\s*\)\s*\.?$/.exec(s))) return qcDone('', mm[1], mm[2], kind);
     /* "X: Y" pair alone */
-    if ((mm = /^\s*([^:()]{1,40}?)\s*:\s*([^:()]{1,40}?)\s*$/.exec(s))) return qcDone('', mm[1], mm[2], kind);
+    if ((mm = /^\s*:?\s*([^:()]{1,90}?)\s*:\s*([^:()]{1,90}?)\s*$/.exec(s))) return qcDone('', mm[1], mm[2], kind);
     /* "(1) X and (2) Y, how does …" */
     if ((mm = /^(.*?)\(\s*1\s*\)\s*(.+?)\s+and\s+\(\s*2\s*\)\s*(.+?),\s*(.+)$/i.exec(s)) && mm[3].length <= 60) return qcDone(mm[1] + ' ' + mm[4].replace(/how does increasing \(1\) affect \(2\)/i, ''), mm[2], mm[3], kind);
     var m, item1, item2, prompt;
@@ -1642,7 +1649,7 @@
       .replace(/\s+(?:for|of|in|between|with)\s*$/i, '').replace(/\s+/g, ' ');
     item1 = String(item1).replace(/\s+(?:versus|vs\.?)\s+\w+\s*$/i, '');
     var tidy = function (v) { return String(v || '').replace(/^\s*1\s*[<>=]\s*2\s+/, '').replace(/(?:\s*,)?\s+(?:and|or|vs\.?|versus|compared (?:with|to))\s*$/i, '').replace(/\s*[;.,:?]+\s*$/, '').replace(/^\s*[;.,:]+\s*/, '').trim(); };
-    item1 = tidy(item1); item2 = tidy(item2); prompt = tidy(prompt).replace(/\s*(?:compare|quantitatively compare)\s*$/i, '');
+    item1 = tidy(item1); item2 = tidy(item2); prompt = tidy(prompt).replace(/\s*(?:compare|quantitatively compare)\s*$/i, '').replace(/^(?:and|or)\s+/i, '');
     /* "(1) GLP-1 agonist versus (2) DPP-4 inhibitor for risk of infection" */
     var fm; if (!prompt && (fm = /^(.{2,40}?)\s+(?:for|regarding|in terms of|with respect to)\s+(.{3,})$/i.exec(item2))) { item2 = fm[1]; prompt = fm[2]; }
     if (kind === 'vr') {
@@ -1682,12 +1689,13 @@
   function sxQC2(q) {
     if (q.letters.length !== 2 || q.letters[0] !== 'A' || q.letters[1] !== 'B' || (q.key !== 'A' && q.key !== 'B')) return null;
     var st = qcPlain(q.raw.stem);
-    if (!/^\s*(?:\d{1,3}\s*[.)]\s*)?(?:quantitative\s+comparisons?|qc)\b/i.test(st)) return null;
+    if (!/^\s*(?:\d{1,3}\s*[.)]\s*)?(?:(?:quantitative\s+comparisons?|qc)\b|q\.\s*c\.?)/i.test(st)) return null;
     var a = qcPlain(q.raw.choices.A), b = qcPlain(q.raw.choices.B);
     if (!a || !b || a.length > 80 || b.length > 80 || /^(?:true|false|yes|no)$/i.test(a)) return null;
     var pr = st.replace(QC_LEAD, '').replace(/^\(\s*choose[^)]*\)\s*/i, '').replace(/^[\s:—–-]+/, '').replace(/[\s:]+$/, '');
     pr = pr.charAt(0).toUpperCase() + pr.slice(1);
-    return { kind: 'qc', two: true, rel: { A: '>', B: '<' }, by: { '>': 'A', '<': 'B' }, prompt: pr, item1: a, item2: b };
+    /* Dec 25: shown in the full QC layout: (1) > (2), (1) < (2), equal, can't tell; the source key stays A or B */
+    return { kind: 'qc', two: true, rel: { A: '>', B: '<', C: '=', D: '?' }, by: { '>': 'A', '<': 'B', '=': 'C', '?': 'D' }, prompt: pr, item1: a, item2: b };
   }
   function sxQC(q) {
     if (!q || q.open || !q.raw || !q.letters) return null;
@@ -4752,7 +4760,8 @@ function comparisonBoxes(parts, neutralFace) {
     touch();
   }
   function answer(l) {
-    var q = view[idx]; if (asking || !q || sxModifiedErgotamine(q) || S.ans[q.id] || q.open || q.letters.indexOf(l) < 0) return;
+    var q = view[idx]; if (asking || !q || sxModifiedErgotamine(q) || S.ans[q.id] || q.open) return;
+    if (q.letters.indexOf(l) < 0) { var qs2 = sxQC(q); if (!(qs2 && qs2.two && (l === 'C' || l === 'D'))) return; }
     var ok = l === q.key;
     S.ans[q.id] = { p: l, ok: ok }; record(q, ok); queueAttempt(q, l, ok, shownAt); keepPlace(soft);
   }
