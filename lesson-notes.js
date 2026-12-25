@@ -2050,7 +2050,14 @@
             })[0] || null : null;
           }
           if (!hit || hit.sc < 4 || hit.hit < 3) {
-            if (opt && t.classList.contains('sxWhy')) farJobs.push({ t: t, q: q, own: toks(opt.textContent).filter(function (w) { return w.length > 4; }) });
+            if (opt && t.classList.contains('sxWhy')) {
+              /* Dec 25: every choice gets its notes part. Before looking in other lessons, take
+                 this lesson's part that names the choice even when it shares fewer words. */
+              var ownN = toks(opt.textContent).filter(function (w) { return w.length > 3; });
+              var near = ownN.length ? choiceHit(S, q, ownN) : null;
+              if (near && near.sc >= 3) { cutJobs.push({ t: t, hit: near, q: q, own: ownN }); return; }
+              farJobs.push({ t: t, q: q, own: toks(opt.textContent).filter(function (w) { return w.length > 3; }) });
+            }
             return;
           }
           /* Dec 25: a choice's trans picture cutout gives way to the matching part of the notes,
@@ -2167,7 +2174,9 @@
     /* a matching item is its own question: compare only with that item's other notes */
     var scope = t.closest('.sxGRow') || card;
     var dup = Array.prototype.some.call(scope.querySelectorAll('.lnEx[data-units]'), function (e) { return e.getAttribute('data-units') === unitKey; });
-    if (dup || picks.every(function (u) { return mainCovers(scope, u); })) { Array.prototype.forEach.call(cuts, function (c) { c.parentNode.removeChild(c); }); return false; }
+    /* Dec 25 (later): every choice keeps its own notes part, even when another choice or the
+       full explanation shows the same lines; only an excerpt already under this very choice is skipped. */
+    void dup;
     var body = unitsHtml(S.L, picks); if (!body) return false;
     var ex = document.createElement('div');
     ex.className = 'lnEx lnRoot lnChoiceEx';
