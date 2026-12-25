@@ -1387,6 +1387,10 @@
       var by = sxBatchYrs(x); if (by[2029]) { E.y29++; L.y29 = (L.y29 || 0) + 1; } if (by[2028]) { E.y28++; L.y28 = (L.y28 || 0) + 1; } if (sxEmp(x)) { E.emp++; L.emp = (L.emp || 0) + 1; }
       if (!x.gen && x.tp) seen[k.id].tps[x.tp] = (seen[k.id].tps[x.tp] || 0) + 1;
     });
+    /* Lessons run in shifting order (1st to 4th), so the side list's shift
+       headings and the lesson numbers on the card agree. */
+    lessons.forEach(function (L, i) { L.o = i; var b = '', n = 0; Object.keys(L.shc || {}).forEach(function (t) { if (L.shc[t] > n) { n = L.shc[t]; b = t; } }); L.shk = parseInt(b, 10) || 9; });
+    lessons.sort(function (a, b) { return a.shk - b.shk || a.o - b.o; });
     var all = []; lessons.forEach(function (L) { L.list.forEach(function (e) { all.push(e); }); });
     var at = 0; all.forEach(function (e, k) { if (e.c === c) at = k; });
     var L = byL[c.lesson], li = lessons.indexOf(L), ci = 0;
