@@ -2093,6 +2093,7 @@
       if(error)rows.loadFailure=error;
       return rows;
     }
+    onProgress(0,true);
     return window.bmsomQCacheReadVolatile_(subj,function(rows,man){
       expected=Number(man.count);
       rows.forEach(function(q) {
@@ -4895,23 +4896,24 @@ function comparisonBoxes(parts, neutralFace) {
     var generation = ++loadGeneration, mount = mounted;
     var current = function () { return generation === loadGeneration && mounted === mount && mount && mount.subj === subj; };
     loading = true;
-    if(mount){mount.quotaPartial=false;mount.quotaStream=false;}
+    if(mount){mount.quotaPartial=false;mount.quotaStream=false;mount.quotaRawN=0;}
     /* Let the lesson list paint first; the hub fills itself in a moment. */
     var idle = window.requestIdleCallback || function (f) { return setTimeout(f, 60); };
     new Promise(function (go) { idle(function () { go(); }, { timeout: 600 }); }).then(function () {
       if (!current()) return [];
       if (PREPPED[subj]) return PREPPED[subj];
-      var partialN = 0;
+      var partialN = 0, lastPreview=null;
       return loadSubject(subj, function (n,volatile) {
         if (!current()) return;
-        var l = $('#sxLoad'); if (l) l.textContent = volatile ? 'Device storage is full. Loading questions directly… '+n.toLocaleString()+' so far.' : n ? 'Downloading the question bank… ' + n.toLocaleString() + ' so far. Questions appear as soon as the first part arrives.' : 'Loading questions…';
-        else if (partialN && mounted && mounted.subj === subj) { var sb = $('#sxSub'); if (sb && !/still downloading|checking for updates/.test(sb.textContent)) sb.textContent += ' · still downloading, more questions will appear'; }
+        var l = $('#sxLoad'); if (volatile) {mount.quotaStream=true;mount.quotaRawN=n;var sb=$('#sxSub');if(sb && partialN) sb.textContent=sb.textContent.replace(/ · (?:still downloading, more questions will appear|checking for updates|loading directly \(device storage full[^)]*\))$/,'')+' · loading directly (device storage full: '+n.toLocaleString()+' records checked)';}
+        if (l) l.textContent = volatile ? 'Device storage is full. Loading questions directly… '+n.toLocaleString()+' so far.' : n ? 'Downloading the question bank… ' + n.toLocaleString() + ' so far. Questions appear as soon as the first part arrives.' : 'Loading questions…';
+        else if (!volatile && partialN && mounted && mounted.subj === subj) { var sb = $('#sxSub'); if (sb && !/still downloading|checking for updates/.test(sb.textContent)) sb.textContent += ' · still downloading, more questions will appear'; }
       }, function (rows) {
         var p = rows.prepared ? rows : rows.filter(isSamplex).map(function (q,i) { return prep(q,i,subj); });
         if (!p.length || !current() || (rows.volatile && p.length<partialN)) return;
         if(rows.volatile)mount.quotaStream=true;
-        partialN = p.length; show(subj,p,rows.volatile ? 'quota-stream' : true);
-      }, current).then(function (rows) { var p = rows.prepared ? rows : rows.filter(isSamplex).map(function (q,i) { return prep(q,i,subj); }); if (p.length && rows.complete !== false && !rows.volatile) PREPPED[subj] = p; return p; });
+        lastPreview=p;partialN = p.length; show(subj,p,rows.volatile ? 'quota-stream' : true);
+      }, current).then(function (rows) { var p = rows.prepared ? rows : rows.filter(isSamplex).map(function (q,i) { return prep(q,i,subj); }); if(rows.volatile && rows.complete===false && lastPreview && lastPreview.length>p.length){lastPreview.volatile=true;lastPreview.complete=false;lastPreview.loadFailure=rows.loadFailure;p=lastPreview;} if (p.length && rows.complete !== false && !rows.volatile) PREPPED[subj] = p; return p; });
     }).then(function (prepped) {
       if (!current()) return;
       loading = false;
@@ -4954,7 +4956,7 @@ function comparisonBoxes(parts, neutralFace) {
       if (owner()) { roundApply(roundSlot(subj, owner())); roundPull(false); }
       var yrs = YRO.filter(function (y) { return yearRank(y) > 0; });
       if (/sxdbg/.test(location.search) && window.__sxDbg) setTimeout(function () { var sb = $('#sxSub'); if (sb) sb.textContent += ' | dbg ' + JSON.stringify(window.__sxDbg); }, 50);
-      $('#sxSub').textContent = D.length ? (D.length.toLocaleString() + ' questions · ' + TPO.length + ' lessons · ' + EXO.length + ' assessments' + (yrs.length ? ' · Batches ' + yearRank(yrs[yrs.length - 1]) + '–' + yearRank(yrs[0]) : '') + (partial ? (partial==='quota-stream' ? ' · loading directly (device storage full)' : warmCopy(subj, D.length) ? ' · checking for updates' : ' · still downloading, more questions will appear') : '')) : 'No questions loaded yet.';
+      $('#sxSub').textContent = D.length ? (D.length.toLocaleString() + ' questions · ' + TPO.length + ' lessons · ' + EXO.length + ' assessments' + (yrs.length ? ' · Batches ' + yearRank(yrs[yrs.length - 1]) + '–' + yearRank(yrs[0]) : '') + (partial ? (partial==='quota-stream' ? ' · loading directly (device storage full: '+(mounted.quotaRawN||0).toLocaleString()+' records checked)' : warmCopy(subj, D.length) ? ' · checking for updates' : ' · still downloading, more questions will appear') : '')) : 'No questions loaded yet.';
       if(partial==='quota-partial' && D.length) { var notice=$('#sxSub'); notice.textContent=notice.textContent.replace(/ · (?:still downloading, more questions will appear|checking for updates)$/,'')+' · Partial bank (download interrupted) '; var retry=document.createElement('button');retry.className='sxBtn';retry.id='sxRetry';retry.textContent='Try again';notice.appendChild(retry); }
       if (!D.length) {
         $('#sxFilters').hidden = false;

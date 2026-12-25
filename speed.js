@@ -102,15 +102,21 @@
     var key=W.bmsomQCacheMetaKey_(subject);
     function active() { return (!isCurrent || isCurrent()) && W.bmsomCanReadPackedQuiz_() && key===W.bmsomQCacheMetaKey_(subject); }
     if (!quotaFor(subject) || !active()) return Promise.reject(new Error('Question bank is no longer current'));
-    return rpc('getQuestionCacheManifest',[subject]).then(function(man) {
+    function boundedRpc(fn,args) {
+      return new Promise(function(resolve,reject){
+        var timer=setTimeout(function(){var error=new Error('Question bank request timed out');error.bmsomTimedOut=true;reject(error);},30000);
+        rpc(fn,args).then(function(value){clearTimeout(timer);resolve(value);},function(err){clearTimeout(timer);reject(err);});
+      });
+    }
+    return boundedRpc('getQuestionCacheManifest',[subject]).then(function(man) {
       if (!active()) return false;
       if (!man || !man.file || !Number.isSafeInteger(Number(man.blocks)) || Number(man.blocks)<1 || !Number.isSafeInteger(Number(man.count)) || Number(man.count)<1) throw new Error('Invalid question bank manifest');
       var i=0;
       function readCurrentBlock(index,attempt) {
         if (!active()) return Promise.resolve(null);
-        return rpc('getQuestionCacheBlock',[subject,man.file,index]).then(W.bmsomQCacheUnzip_).catch(function(err){
+        return boundedRpc('getQuestionCacheBlock',[subject,man.file,index]).then(W.bmsomQCacheUnzip_).catch(function(err){
           if (!active()) return null;
-          if (attempt+1>=TRIES) throw err;
+          if (err && err.bmsomTimedOut || attempt+1>=TRIES) throw err;
           return wait(800*Math.pow(2,attempt)+Math.random()*400).then(function(){return readCurrentBlock(index,attempt+1);});
         });
       }
