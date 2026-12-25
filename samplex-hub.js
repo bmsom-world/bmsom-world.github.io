@@ -2109,6 +2109,11 @@
     return label==='device storage unavailable' ? label : 'device storage full';
   }
   /* Direct retry state belongs only to this mounted subject/account, never to disk. */
+  function quotaTrace(reason,state) {
+    var count=state&&Number.isSafeInteger(state.count)&&state.count>=0?state.count:0;
+    var next=state&&Number.isSafeInteger(state.next)&&state.next>=0?state.next:0;
+    try { console.info('BMSOM direct checkpoint',reason,count,next); } catch(e) {}
+  }
   function quotaScope(subj) {
     try { return typeof window.bmsomQCacheMetaKey_==='function' && typeof window.bmsomCanReadPackedQuiz_==='function' &&
       window.bmsomCanReadPackedQuiz_() ? window.bmsomQCacheMetaKey_(subj) : ''; } catch(e) { return ''; }
@@ -2156,10 +2161,15 @@
         displayed=n;onPartial(result(false));
       }
     },directCurrent,state).then(function(done) {
-      if(!done)return result(false);
-      if(state.count!==state.expected){state.file=null;state.next=0;return result(false,'Question bank count mismatch');}
-      return result(true);
-    }).catch(function(err){return result(false,String(err&&err.message||'Could not load the entire question bank'));}).then(function(rows) {
+      if(!done){quotaTrace('stream-cancelled',state);return result(false);}
+      if(state.count!==state.expected){quotaTrace('stream-count-mismatch',state);state.file=null;state.next=0;return result(false,'Question bank count mismatch');}
+      quotaTrace('stream-complete',state);return result(true);
+    }).catch(function(err){
+      var message=String(err&&err.message||'');
+      quotaTrace(err&&err.bmsomTimedOut?'stream-timeout':message==='Question bank is no longer current'?'stream-scope-cancelled':
+        /^(?:Invalid question bank manifest|Invalid question bank block|Question id missing|Question bank count mismatch)$/.test(message)?'stream-integrity-failure':'stream-other-failure',state);
+      return result(false,String(err&&err.message||'Could not load the entire question bank'));
+    }).then(function(rows) {
       state.reset=null;state.started=null;return rows;
     });
   }
@@ -2503,7 +2513,7 @@
   }
   function refreshHistory(force){
     if(!mounted||!S)return;
-    if(stateOwner!==owner()){if(mounted.quotaResume){mounted.quotaResume.cancelled=true;mounted.quotaResume=null;}persistActive();loadState();if(D.length){hydrateHistory();all();}showPending();}
+    if(stateOwner!==owner()){if(mounted.quotaResume){quotaTrace('discard-owner-changed',mounted.quotaResume);mounted.quotaResume.cancelled=true;mounted.quotaResume=null;}persistActive();loadState();if(D.length){hydrateHistory();all();}showPending();}
     seedHistory(SUBJ,force);roundPull(force);
   }
   function reopenQuestion(id,at){S.reopened[id]=at||Date.now();delete S.ans[id];delete S.hint[id];sxIDForget(id);}
@@ -4946,6 +4956,9 @@ function comparisonBoxes(parts, neutralFace) {
     var current = function () { return generation === loadGeneration && mounted === mount && mount && mount.subj === subj; };
     loading = true;
     var scope=quotaScope(subj), who=owner(), previousPreview=null, checkpoint=mount&&mount.quotaResume;
+    if(mount&&mount.quotaPartial)quotaTrace(!checkpoint?'retry-no-checkpoint':checkpoint.cancelled?'retry-cancelled':
+      checkpoint.subject!==subj?'retry-subject-changed':checkpoint.owner!==who?'retry-owner-changed':
+      checkpoint.key&&checkpoint.key!==scope?'retry-scope-changed':'retry-retained',checkpoint);
     if(!checkpoint||checkpoint.cancelled||checkpoint.subject!==subj||checkpoint.owner!==who||checkpoint.key&&checkpoint.key!==scope) {
       if(checkpoint)checkpoint.cancelled=true;
       checkpoint={subject:subj,owner:who,key:scope};
@@ -4974,7 +4987,10 @@ function comparisonBoxes(parts, neutralFace) {
       loading = false;
       mount.quotaStream=false;
       mount.quotaPartial=!!(prepped.volatile && prepped.complete===false);
-      if(!mount.quotaPartial||checkpoint.cancelled||checkpoint.owner!==owner()||checkpoint.key!==quotaScope(subj)||!checkpoint.key)mount.quotaResume=null;
+      if(!mount.quotaPartial||checkpoint.cancelled||checkpoint.owner!==owner()||checkpoint.key!==quotaScope(subj)||!checkpoint.key){
+        if(mount.quotaPartial)quotaTrace(checkpoint.cancelled?'discard-cancelled':checkpoint.owner!==owner()?'discard-owner-changed':'discard-scope-changed',checkpoint);
+        mount.quotaResume=null;
+      }else quotaTrace('partial-checkpoint-retained',checkpoint);
       show(subj,prepped,mount.quotaPartial ? 'quota-partial' : false);
     }).catch(function () {
       if (!current()) return;

@@ -130,6 +130,11 @@
       var blocks=Number(man.blocks), total=Number(man.count), i=0;
       /* Resume only a successful in-memory prefix of the exact same authorized manifest. */
       if (checkpoint) {
+        var prior=Number.isSafeInteger(checkpoint.next)&&checkpoint.next>=0?checkpoint.next:0;
+        var reason=checkpoint.key!==key?'manifest-scope-changed':!checkpoint.file?'manifest-no-prefix':
+          checkpoint.file!==man.file?'manifest-file-changed':checkpoint.blocks!==blocks?'manifest-block-count-changed':
+          checkpoint.total!==total?'manifest-record-count-changed':
+          !Number.isSafeInteger(checkpoint.next)||checkpoint.next<0||checkpoint.next>blocks?'manifest-invalid-prefix':'manifest-matched';
         var same=checkpoint.key===key && checkpoint.file===man.file && checkpoint.blocks===blocks &&
           checkpoint.total===total && Number.isSafeInteger(checkpoint.next) && checkpoint.next>=0 && checkpoint.next<=blocks;
         if (!same) {
@@ -138,6 +143,7 @@
           checkpoint.total=total;checkpoint.next=0;
         }
         i=checkpoint.next;
+        try { console.info('BMSOM direct checkpoint',reason,prior,i); } catch(e) {}
         checkpoint.started(man);
       }
       function readCurrentBlock(index,attempt) {
