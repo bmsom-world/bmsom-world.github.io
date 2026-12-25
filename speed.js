@@ -114,7 +114,7 @@
   /* Storage exhaustion is not a bank failure. The existing authorized block route
      can be read one block at a time without writing anything to this browser.
      Validate current subject/account before every request and callback. */
-  function volatileRead(subject, onBlock, isCurrent) {
+  function volatileRead(subject, onBlock, isCurrent, checkpoint) {
     var key=W.bmsomQCacheMetaKey_(subject);
     function active() { return (!isCurrent || isCurrent()) && W.bmsomCanReadPackedQuiz_() && key===W.bmsomQCacheMetaKey_(subject); }
     if (!quotaFor(subject) || !active()) return Promise.reject(new Error('Question bank is no longer current'));
@@ -127,7 +127,19 @@
     return boundedRpc('getQuestionCacheManifest',[subject]).then(function(man) {
       if (!active()) return false;
       if (!man || !man.file || !Number.isSafeInteger(Number(man.blocks)) || Number(man.blocks)<1 || !Number.isSafeInteger(Number(man.count)) || Number(man.count)<1) throw new Error('Invalid question bank manifest');
-      var i=0;
+      var blocks=Number(man.blocks), total=Number(man.count), i=0;
+      /* Resume only a successful in-memory prefix of the exact same authorized manifest. */
+      if (checkpoint) {
+        var same=checkpoint.key===key && checkpoint.file===man.file && checkpoint.blocks===blocks &&
+          checkpoint.total===total && Number.isSafeInteger(checkpoint.next) && checkpoint.next>=0 && checkpoint.next<=blocks;
+        if (!same) {
+          checkpoint.reset();
+          checkpoint.key=key;checkpoint.file=man.file;checkpoint.blocks=blocks;
+          checkpoint.total=total;checkpoint.next=0;
+        }
+        i=checkpoint.next;
+        checkpoint.started(man);
+      }
       function readCurrentBlock(index,attempt) {
         if (!active()) return Promise.resolve(null);
         return boundedRpc('getQuestionCacheBlock',[subject,man.file,index]).then(W.bmsomQCacheUnzip_).catch(function(err){
@@ -138,11 +150,12 @@
       }
       function next() {
         if (!active()) return Promise.resolve(false);
-        if (i>=man.blocks) return Promise.resolve(true);
+        if (i>=blocks) return Promise.resolve(true);
         return readCurrentBlock(i++,0).then(function(b) {
           if (!active()) return false;
           if (!b || !Array.isArray(b.questions)) throw new Error('Invalid question bank block');
           onBlock(b.questions,man);
+          if(checkpoint)checkpoint.next=i;
           return next();
         });
       }

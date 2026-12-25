@@ -47,7 +47,7 @@
       '<script src="/music.js" defer><\/script>' +
       '<script src="/microbiology-reviewer-link.js?v=samplex" defer><\/script>' +
       '<script src="/samplex-repeat-evidence.js?v=2" defer><\/script>' +
-      '<script src="/samplex-hub.js?v=168" defer><\/script>' +
+      '<script src="/samplex-hub.js?v=169" defer><\/script>' +
       '<script src="/lesson-notes.js?v=101" defer><\/script>' +
       '<script src="/year3-hub.js?v=13" defer><\/script>' +
       '<script src="/bmsom-study-tips.js?v=3" defer><\/script>' +
@@ -55,7 +55,7 @@
       '<script src="/grade-hub.js?v=7" defer><\/script>' +
       '<script src="/practice-bank.js?v=2" defer><\/script>' +
       '<script src="/notes-reader.js?v=7" defer><\/script>' +
-      '<script src="/speed.js?v=7" defer><\/script>' +
+      '<script src="/speed.js?v=8" defer><\/script>' +
       '<script src="/ui-fixes.js?v=8" defer><\/script>' +
       '<script src="/owner-lock.js?v=1" defer><\/script>' +
       '<script src="/christmas.js?v=5" defer><\/script>' +
@@ -65,7 +65,7 @@
     if (checkForUpdate) {
       inject += '<script>addEventListener("load",function(){setTimeout(function(){' +
         'window.__bmsomCheckForUpdate&&window.__bmsomCheckForUpdate();},5000);});<\/script>' +
-        '<script src="loader.js?v=round-sync-66" data-role="updater"><\/script>';
+        '<script src="loader.js?v=round-sync-67" data-role="updater"><\/script>';
     }
     var out = /<head[^>]*>/i.test(html)
       ? html.replace(/<head[^>]*>/i, function (m) { return m + inject; })

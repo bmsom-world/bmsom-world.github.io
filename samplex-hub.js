@@ -2108,36 +2108,62 @@
     var label=typeof window.bmsomQCacheStorageLabelFor_==='function' && window.bmsomQCacheStorageLabelFor_(subj);
     return label==='device storage unavailable' ? label : 'device storage full';
   }
-  function streamQuotaSubject(subj,onProgress,onPartial,isCurrent) {
-    var ids=Object.create(null), by=Object.create(null), count=0, expected=0, displayed=0;
+  /* Direct retry state belongs only to this mounted subject/account, never to disk. */
+  function quotaScope(subj) {
+    try { return typeof window.bmsomQCacheMetaKey_==='function' && typeof window.bmsomCanReadPackedQuiz_==='function' &&
+      window.bmsomCanReadPackedQuiz_() ? window.bmsomQCacheMetaKey_(subj) : ''; } catch(e) { return ''; }
+  }
+  function streamQuotaSubject(subj,onProgress,onPartial,isCurrent,checkpoint) {
+    var state=checkpoint||{}, displayed=0;
+    if(state.owner===undefined)state.owner=owner();
+    if(!state.key)state.key=quotaScope(subj);
+    state.reset=function() {
+      state.ids=Object.create(null);state.by=Object.create(null);state.count=0;state.expected=0;state.next=0;
+    };
+    if(!state.ids||!state.by)state.reset();
+    function directCurrent() { return (!isCurrent||isCurrent()) && !state.cancelled && state.owner===owner(); }
+    function scoped() { return directCurrent() && state.key===quotaScope(subj) && !!state.key; }
     function result(complete,error) {
-      var rows=Object.keys(by).map(function(id){return by[id];});
-      rows.prepared=true; rows.volatile=true; rows.complete=complete;
+      var rows=scoped()?Object.keys(state.by).map(function(id){return state.by[id];}):[];
+      rows.prepared=true; rows.volatile=true; rows.complete=complete && scoped();
       if(error)rows.loadFailure=error;
       return rows;
     }
+    state.started=function(man) {
+      state.expected=Number(man.count);
+      onProgress(state.count,true);
+    };
     onProgress(0,true);
     return window.bmsomQCacheReadVolatile_(subj,function(rows,man){
-      expected=Number(man.count);
+      if(!scoped())throw new Error('Question bank is no longer current');
+      var expected=Number(man.count), staged=Object.create(null), count=state.count;
+      /* Validate and prepare the entire block before advancing the prefix.
+         A malformed block cannot partially change the retry checkpoint. */
       rows.forEach(function(q) {
         if(!q || q.id==null || !String(q.id).trim())throw new Error('Question id missing');
-        var id=String(q.id); if(!ids[id]) {ids[id]=true;count++;}
+        var id=String(q.id);if(!state.ids[id] && !Object.prototype.hasOwnProperty.call(staged,id))count++;
         if(count>expected)throw new Error('Question bank count mismatch');
-        if(!/^_/.test(String(q.sourceTable||'').trim()) && isSamplex(q)) by[id]=prep(q,count-1,subj);
-        else delete by[id];
+        staged[id]=!/^_/.test(String(q.sourceTable||'').trim()) && isSamplex(q) ? prep(q,count-1,subj) : null;
       });
+      Object.keys(staged).forEach(function(id){
+        state.ids[id]=true;
+        if(staged[id])state.by[id]=staged[id];else delete state.by[id];
+      });
+      state.count=count;state.expected=expected;
       onProgress(count,true);
-      var n=Object.keys(by).length;
+      var n=Object.keys(state.by).length;
       if(onPartial && n && (!displayed || n>=2.5*displayed)) {
         displayed=n;onPartial(result(false));
       }
-    },isCurrent).then(function(done) {
+    },directCurrent,state).then(function(done) {
       if(!done)return result(false);
-      if(count!==expected)return result(false,'Question bank count mismatch');
+      if(state.count!==state.expected){state.file=null;state.next=0;return result(false,'Question bank count mismatch');}
       return result(true);
-    }).catch(function(err){return result(false,String(err&&err.message||'Could not load the entire question bank'));});
+    }).catch(function(err){return result(false,String(err&&err.message||'Could not load the entire question bank'));}).then(function(rows) {
+      state.reset=null;state.started=null;return rows;
+    });
   }
-  function loadSubject(subj, onProgress, onPartial, isCurrent) {
+  function loadSubject(subj, onProgress, onPartial, isCurrent, checkpoint) {
     var manifest = year3Subject(subj) && typeof window.__bmsomCallServer === 'function' ?
       Promise.race([window.__bmsomCallServer('getQuestionCacheManifest', [subj]), new Promise(function (_, reject) { setTimeout(function () { reject(new Error('Question bank check timed out')); }, 15000); })]) : Promise.resolve(null);
     return manifest.then(function (man) {
@@ -2153,7 +2179,7 @@
           if (typeof window.bmsomQCacheQuotaFor_==='function' && window.bmsomQCacheQuotaFor_(subj) &&
               typeof window.bmsomQCacheReadVolatile_==='function') {
             ended=true;db.close();
-            resolve(streamQuotaSubject(subj,onProgress,onPartial,isCurrent));
+            resolve(streamQuotaSubject(subj,onProgress,onPartial,isCurrent,checkpoint));
             return;
           }
           Promise.all([countFor(db, subj), ready ? Promise.resolve(ready(subj)).catch(function () { return ''; }) : Promise.resolve(null)]).then(function (got) {
@@ -2477,7 +2503,7 @@
   }
   function refreshHistory(force){
     if(!mounted||!S)return;
-    if(stateOwner!==owner()){persistActive();loadState();if(D.length){hydrateHistory();all();}showPending();}
+    if(stateOwner!==owner()){if(mounted.quotaResume){mounted.quotaResume.cancelled=true;mounted.quotaResume=null;}persistActive();loadState();if(D.length){hydrateHistory();all();}showPending();}
     seedHistory(SUBJ,force);roundPull(force);
   }
   function reopenQuestion(id,at){S.reopened[id]=at||Date.now();delete S.ans[id];delete S.hint[id];sxIDForget(id);}
@@ -4492,9 +4518,9 @@ function comparisonBoxes(parts, neutralFace) {
     if (S.tab === 'trend') { $('#sxCard').innerHTML = renderTrends(); return; }
     var el = $('#sxCard');
     if (!view.length) {
-      if (S.tab === 'sbr') { el.innerHTML = '<div class="sxEmpty">' + (!sbReady() ? (loading && !warmCopy(SUBJ, D.length) ? 'SBR opens when the rest of the questions arrive.' : 'Grouping the questions into concepts… SBR opens in a moment.') : SB.none ? 'The concept groups for this subject are still being written. Pharmacology lessons come first.' : 'No concept in this view has two or more questions. Tap “All” in a row to widen the filters.') + '</div>'; return; }
+      if (S.tab === 'sbr') { el.innerHTML = '<div class="sxEmpty">' + (!sbReady() ? (mounted && mounted.quotaPartial && !warmCopy(SUBJ, D.length) ? 'The download was interrupted. Try again above to open SBR, or use By batch for the available questions.' : loading && !warmCopy(SUBJ, D.length) ? 'SBR opens when the rest of the questions arrive.' : 'Grouping the questions into concepts… SBR opens in a moment.') : SB.none ? 'The concept groups for this subject are still being written. Pharmacology lessons come first.' : 'No concept in this view has two or more questions. Tap “All” in a row to widen the filters.') + '</div>'; return; }
       el.innerHTML = '<div class="sxEmpty">' + (S.tab !== 'rep' ? 'No questions match these filters. Tap “All” in a row to widen them.'
-        : !rxReady() ? (loading && !warmCopy(SUBJ, D.length) ? 'The repeats show when the rest of the questions arrive.' : 'Finding the questions asked in more than one batch…')
+        : !rxReady() ? (mounted && mounted.quotaPartial && !warmCopy(SUBJ, D.length) ? 'The download was interrupted. Try again above to open repeats, or use By batch for the available questions.' : loading && !warmCopy(SUBJ, D.length) ? 'The repeats show when the rest of the questions arrive.' : 'Finding the questions asked in more than one batch…')
         : 'No question in this view was asked in two different batches. Tap “All” in a row to widen the filters.') + '</div>';
       return;
     }
@@ -4919,13 +4945,19 @@ function comparisonBoxes(parts, neutralFace) {
     var generation = ++loadGeneration, mount = mounted;
     var current = function () { return generation === loadGeneration && mounted === mount && mount && mount.subj === subj; };
     loading = true;
-    if(mount){mount.quotaPartial=false;mount.quotaStream=false;mount.quotaRawN=0;}
+    var scope=quotaScope(subj), who=owner(), previousPreview=null, checkpoint=mount&&mount.quotaResume;
+    if(!checkpoint||checkpoint.cancelled||checkpoint.subject!==subj||checkpoint.owner!==who||checkpoint.key&&checkpoint.key!==scope) {
+      if(checkpoint)checkpoint.cancelled=true;
+      checkpoint={subject:subj,owner:who,key:scope};
+    } else if(mount.quotaPartial && checkpoint.key===scope && !!scope && D.length)
+      previousPreview=D.slice();
+    if(mount){mount.quotaResume=checkpoint;mount.quotaPartial=false;mount.quotaStream=false;mount.quotaRawN=0;}
     /* Let the lesson list paint first; the hub fills itself in a moment. */
     var idle = window.requestIdleCallback || function (f) { return setTimeout(f, 60); };
     new Promise(function (go) { idle(function () { go(); }, { timeout: 600 }); }).then(function () {
       if (!current()) return [];
       if (PREPPED[subj]) return PREPPED[subj];
-      var partialN = 0, lastPreview=null;
+      var partialN = previousPreview?previousPreview.length:0, lastPreview=previousPreview;
       return loadSubject(subj, function (n,volatile) {
         if (!current()) return;
         var l = $('#sxLoad'); if (volatile) {mount.quotaStream=true;mount.quotaRawN=n;var sb=$('#sxSub');if(sb && partialN) sb.textContent=sb.textContent.replace(/ · (?:still downloading, more questions will appear|checking for updates|loading directly \(device storage (?:full|unavailable)[^)]*\))$/,'')+' · loading directly ('+sxStorageLabel(subj)+': '+n.toLocaleString()+' records checked)';}
@@ -4936,12 +4968,13 @@ function comparisonBoxes(parts, neutralFace) {
         if (!p.length || !current() || (rows.volatile && p.length<partialN)) return;
         if(rows.volatile)mount.quotaStream=true;
         lastPreview=p;partialN = p.length; show(subj,p,rows.volatile ? 'quota-stream' : true);
-      }, current).then(function (rows) { var p = rows.prepared ? rows : rows.filter(isSamplex).map(function (q,i) { return prep(q,i,subj); }); if(rows.volatile && rows.complete===false && lastPreview && lastPreview.length>p.length){lastPreview.volatile=true;lastPreview.complete=false;lastPreview.loadFailure=rows.loadFailure;p=lastPreview;} if (p.length && rows.complete !== false && !rows.volatile) PREPPED[subj] = p; return p; });
+      }, current, checkpoint).then(function (rows) { var p = rows.prepared ? rows : rows.filter(isSamplex).map(function (q,i) { return prep(q,i,subj); }); if(rows.volatile && rows.complete===false && !checkpoint.cancelled && checkpoint.owner===owner() && checkpoint.key===quotaScope(subj) && !!checkpoint.key && lastPreview && lastPreview.length>p.length){lastPreview.volatile=true;lastPreview.complete=false;lastPreview.loadFailure=rows.loadFailure;p=lastPreview;} if (p.length && rows.complete !== false && !rows.volatile) PREPPED[subj] = p; return p; });
     }).then(function (prepped) {
       if (!current()) return;
       loading = false;
       mount.quotaStream=false;
       mount.quotaPartial=!!(prepped.volatile && prepped.complete===false);
+      if(!mount.quotaPartial||checkpoint.cancelled||checkpoint.owner!==owner()||checkpoint.key!==quotaScope(subj)||!checkpoint.key)mount.quotaResume=null;
       show(subj,prepped,mount.quotaPartial ? 'quota-partial' : false);
     }).catch(function () {
       if (!current()) return;
@@ -5219,11 +5252,13 @@ function comparisonBoxes(parts, neutralFace) {
         break;
       case 'sxRetry':
         if (loading) break;
+        var wasPartial=mounted&&mounted.quotaPartial&&D.length;
         delete PREPPED[SUBJ];
         $('#sxFilters').hidden = false;
         $('#sxFilters').innerHTML = '<div class="sxLoad" id="sxLoad" style="margin:0">Loading questions…</div>';
-        $('#sxSub').textContent = 'Loading…';
+        $('#sxSub').textContent = wasPartial ? $('#sxSub').textContent.replace(/ · Partial bank \(download interrupted\).*$/,'') : 'Loading…';
         fillHub(SUBJ);
+        if(wasPartial && !view.length && (S.tab==='sbr'||S.tab==='rep'))renderCard();
         break;
       case 'sxToLessons': var tl = document.getElementById('topicList'); if (tl) tl.scrollIntoView({ block: 'start', behavior: 'smooth' }); break;
     }
