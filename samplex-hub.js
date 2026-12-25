@@ -1954,6 +1954,7 @@
         r.onsuccess = function () {
           var all = r.result || [], keep = all;
           if (file) { var cur = all.filter(function (x) { return x && x.f === file; }); if (cur.length >= 0.5 * all.length) keep = cur; }
+          try { var fs = {}; all.forEach(function (x) { var k = String(x && x.f || '?').slice(-8); fs[k] = (fs[k] || 0) + 1; }); window.__sxDbg = { subj: subj, all: all.length, keep: keep.length, file: String(file || '').slice(-8), by: fs }; } catch (e) {}
           res(keep.map(function (x) { return x && x.q; }).filter(function (q) { return q && !/^_/.test(String(q.sourceTable || '').trim()); }));
         };
         r.onerror = function () { res([]); };
@@ -4886,6 +4887,7 @@ function comparisonBoxes(parts, neutralFace) {
       behind = null; hydrateHistory(); seedHistory(subj);
       if (owner()) { roundApply(roundSlot(subj, owner())); roundPull(false); }
       var yrs = YRO.filter(function (y) { return yearRank(y) > 0; });
+      if (/sxdbg/.test(location.search) && window.__sxDbg) setTimeout(function () { var sb = $('#sxSub'); if (sb) sb.textContent += ' | dbg ' + JSON.stringify(window.__sxDbg); }, 50);
       $('#sxSub').textContent = D.length ? (D.length.toLocaleString() + ' questions · ' + TPO.length + ' lessons · ' + EXO.length + ' assessments' + (yrs.length ? ' · Batches ' + yearRank(yrs[yrs.length - 1]) + '–' + yearRank(yrs[0]) : '') + (partial ? (warmCopy(subj, D.length) ? ' · checking for updates' : ' · still downloading, more questions will appear') : '')) : 'No questions loaded yet.';
       if (!D.length) {
         $('#sxFilters').hidden = false;
