@@ -222,7 +222,7 @@
     '#sxHub .sxSq.s-ok{background:#2f855a;border-color:#2f855a;color:#fff}#sxHub .sxSq.s-bad{background:#c2414b;border-color:#c2414b;color:#fff}',
     '#sxHub .sxSq.s-st{box-shadow:inset 0 -3px 0 #e0a92a}',
     '#sxHub .sxSq.s-cur{outline:2px solid var(--blue);outline-offset:1px;color:var(--blue)}',
-    '#sxHub .sxPadBar{margin:12px 0 6px}#sxHub .sxPadT.s-on{border-color:var(--blue);color:var(--blue)}#sxHub .sxPad{border:1px solid var(--line);border-radius:8px;background:var(--p2);padding:8px;margin:0 0 12px}#sxHub .sxPadTools{display:flex;flex-wrap:wrap;gap:6px;margin:0 0 8px}#sxHub .sxPadTools .sxBtn.s-on{border-color:var(--blue);color:var(--blue)}#sxHub .sxPadTools .sxBtn,#sxHub .sxPadBar .sxBtn,#sxHub .sxHints .sxBtn,#sxHub #sxHintBtn{min-height:0;padding:4px 10px;font-size:12.5px;line-height:1.3;border-radius:6px}#sxHub .sxPadTools{gap:5px}#sxHub .sxPadCv{display:block;width:100%;background-color:#3b4049;background-image:linear-gradient(rgba(255,255,255,.11) 1px,transparent 1px),linear-gradient(90deg,rgba(255,255,255,.11) 1px,transparent 1px);background-size:20px 20px;background-position:-1px -1px;border:1px dashed var(--line);border-radius:6px;touch-action:none;cursor:crosshair}#sxHub .sxPadNote{display:block;width:100%;margin:8px 0 0;padding:8px;border:1px solid var(--line);border-radius:6px;background:#3b4049;color:#f3f5fa;font:14px/1.45 Arial,Helvetica,sans-serif;resize:vertical}',
+    '#sxHub .sxPadBar{margin:12px 0 6px}#sxHub .sxPadT.s-on{border-color:var(--blue);color:var(--blue)}#sxHub .sxPad{border:1px solid var(--line);border-radius:8px;background:var(--p2);padding:8px;margin:0 0 12px}#sxHub .sxPadTools{display:flex;flex-wrap:wrap;gap:6px;margin:0 0 8px}#sxHub .sxPadTools .sxBtn.s-on{border-color:var(--blue);color:var(--blue)}#sxHub .sxPadTools .sxBtn,#sxHub .sxPadBar .sxBtn,#sxHub .sxHints .sxBtn,#sxHub #sxHintBtn{min-height:0;padding:4px 10px;font-size:12.5px;line-height:1.3;border-radius:6px}#sxHub .sxPadTools{gap:5px}#sxHub .sxPadCv{display:block;width:100%;background-color:#2b2f36;background-image:linear-gradient(rgba(255,255,255,.11) 1px,transparent 1px),linear-gradient(90deg,rgba(255,255,255,.11) 1px,transparent 1px);background-size:20px 20px;background-position:-1px -1px;border:1px dashed var(--line);border-radius:6px;touch-action:none;cursor:crosshair}#sxHub .sxPadNote{display:block;width:100%;margin:8px 0 0;padding:8px;border:1px solid var(--line);border-radius:6px;background:#2b2f36;color:#f3f5fa;font:14px/1.45 Arial,Helvetica,sans-serif;resize:vertical}',
     '#sxHub .sxSq{position:relative}#sxHub .sxSq.s-y29::before,#sxHub .sxSq.s-y28::before{content:"";position:absolute;left:-1px;right:-1px;top:-1px;height:4px;border-radius:3px 3px 0 0;background:#e8590c}#sxHub .sxSq.s-y28::before{background:#1098ad}#sxHub .sxSq.s-y29.s-y28::before{background:linear-gradient(90deg,#e8590c 50%,#1098ad 50%)}#sxHub .sxSq.s-emp::after{content:"\\1F4CC";position:absolute;top:-9px;right:-7px;font-size:11px;line-height:1;pointer-events:none}',
     '#sxHub .sxHyC{display:inline-flex;gap:3px;flex:none;align-items:center}#sxHub .sxHyC b,#sxHub .sxOlKey b{display:inline-block;min-width:1.9em;text-align:center;font:700 10px/16px Arial,Helvetica,sans-serif;border-radius:8px;color:#fff;padding:0 4px}#sxHub .sxHyC b.s-29,#sxHub .sxOlKey b.s-29{background:#e8590c}#sxHub .sxHyC b.s-28,#sxHub .sxOlKey b.s-28{background:#1098ad}#sxHub .sxHyC b.s-emp,#sxHub .sxOlKey b.s-emp{background:none;min-width:0;padding:0;font-size:12px}#sxHub .sxClName .sxHyC{margin-left:8px;vertical-align:2px}#sxHub .sxClKey{display:flex;flex-wrap:wrap;gap:4px 12px;margin:-3px 0 9px;font:600 11px Arial,Helvetica,sans-serif;color:var(--mute)}#sxHub .sxClKey i{display:inline-block;width:14px;height:4px;border-radius:2px;margin-right:5px;vertical-align:middle}',
     '#sxHub .sxTag.s-y29{background:#e8590c;border-color:#e8590c;color:#fff}#sxHub .sxTag.s-y28{background:#1098ad;border-color:#1098ad;color:#fff}#sxHub .sxTag.s-emp{color:#b02a5b;border-color:#f0b3c8;background:#fdeef3}body.darkMode #sxHub .sxTag.s-emp{color:#ffb3cf;background:#3a1f2a;border-color:#7a3a55}#sxHub .sxEmpN{margin:12px 0 4px;padding:10px 12px;border:1px solid #f0b3c8;border-left:4px solid #d6336c;border-radius:6px;background:#fdf3f7;font-size:13.5px;color:var(--ink)}body.darkMode #sxHub .sxEmpN{background:#2d1a22;border-color:#7a3a55;border-left-color:#e0608f}#sxHub .sxEmpN ul{margin:6px 0 0;padding-left:18px}#sxHub .sxEmpN small{color:var(--mute);font-weight:700}',
@@ -1406,13 +1406,13 @@
   function padHtml(q, part) {
     var id = padId(q); if (!id) return '';
     var d = padLoad(id), note = (S.notes && S.notes[id]) || '', has = d.s.length || note;
-    var tb = '<button type="button" class="sxBtn sxPadT' + (S.padOn ? ' s-on' : '') + '" data-pad="toggle" aria-expanded="' + (S.padOn ? 'true' : 'false') + '">✏️ Scratchpad' + (has && !S.padOn ? ' · has work' : '') + '</button>';
+    var tb = '<button type="button" class="sxBtn sxPadT' + (S.padOn ? ' s-on' : '') + '" data-pad="toggle" aria-expanded="' + (S.padOn ? 'true' : 'false') + '">✏️ Scratch' + (has && !S.padOn ? ' · has work' : '') + '</button>';
     /* part 'btn': the toggle alone, for the row beside the Hint button; part 'pad': the drawing area alone */
     if (part === 'btn') return tb;
-    var btn = part === 'pad' ? '' : '<div class="sxPadBar"><button type="button" class="sxBtn sxPadT' + (S.padOn ? ' s-on' : '') + '" data-pad="toggle" aria-expanded="' + (S.padOn ? 'true' : 'false') + '">✏️ Scratchpad' + (has && !S.padOn ? ' · has work' : '') + '</button></div>';
+    var btn = part === 'pad' ? '' : '<div class="sxPadBar"><button type="button" class="sxBtn sxPadT' + (S.padOn ? ' s-on' : '') + '" data-pad="toggle" aria-expanded="' + (S.padOn ? 'true' : 'false') + '">✏️ Scratch' + (has && !S.padOn ? ' · has work' : '') + '</button></div>';
     if (!S.padOn) return btn;
     return btn + '<div class="sxPad" data-padid="' + esc(id) + '">' +
-      '<div class="sxPadTools" role="toolbar" aria-label="Scratchpad tools">' +
+      '<div class="sxPadTools" role="toolbar" aria-label="Scratch tools">' +
       '<button type="button" class="sxBtn' + (padTool === 'pen' ? ' s-on' : '') + '" data-pad="pen">✒️ Pen</button>' +
       '<button type="button" class="sxBtn' + (padTool === 'erase' ? ' s-on' : '') + '" data-pad="erase">🧽 Eraser</button>' +
       '<button type="button" class="sxBtn" data-pad="undo">↶ Undo</button>' +
@@ -4605,6 +4605,15 @@ function comparisonBoxes(parts, neutralFace) {
   function sxElimDecorate() {
     var card = $('#sxCard'), q = view[idx]; if (!card || !q || !q.id) return;
     var st = ELIM[q.id] || {};
+    /* Two-item questions (true or false, quantitative comparison, variation relationship)
+       get no cross-out: there is nothing to narrow down. */
+    var stem0 = String(q.raw && q.raw.stem || '').replace(/<[^>]*>|[*_]+/g, ' ');
+    if (/true or false|quantitative|variation|comparison/i.test(String(q.ty || '')) ||
+        /^\s*(?:TRUE OR FALSE|QUANTITATIVE COMPARISON|VARIATION RELATIONSHIP|VR\s*:|QC\s*:)/i.test(stem0) ||
+        (Array.isArray(q.letters) && q.letters.length <= 2) || card.querySelector('.sxQcL, .sxOpts.s-tf')) {
+      Array.prototype.forEach.call(card.querySelectorAll('.sxX'), function (x) { x.parentNode.removeChild(x); });
+      return;
+    }
     Array.prototype.forEach.call(card.querySelectorAll('.sxOpt[data-l]'), function (b) {
       var l = b.dataset.l, on = !b.disabled && !!st[l];
       b.classList.toggle('s-x', on);
