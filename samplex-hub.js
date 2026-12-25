@@ -1156,9 +1156,12 @@
     } catch (e) { fin(null); }
   }
   function sbStart(subj, list, key) {
-    if (SBC[key]) { SBC[key].job = ++SB.job; SB = SBC[key]; return; }
+    /* Reuse a finished grouping only for the very same question objects. The quick copy shown
+       from this device and the fresh download can have the same count but are different objects,
+       and only the objects that were grouped carry their concept. */
+    if (SBC[key] && SBC[key].list === list) { SBC[key].job = ++SB.job; SB = SBC[key]; return; }
     var job = ++SB.job;
-    SB = { subj: subj, key: key, ready: false, clusters: [], job: job, none: false, gen: [] };
+    SB = { subj: subj, key: key, ready: false, clusters: [], job: job, none: false, gen: [], list: list };
     sbLoad(subj, function (data) {
       if (SB.job !== job) return;
       var byId = {};
