@@ -33,7 +33,7 @@
   var css = [
     '#home .homeHeader.xmOn{position:relative}',
     '.xmLayer{position:absolute;inset:0;pointer-events:none;z-index:30;overflow:hidden;border-radius:inherit}',
-    '.xmHat{position:absolute;transform-origin:50% 81%;filter:drop-shadow(0 2px 3px rgba(0,0,0,.45))}',
+    '.xmHat{position:absolute;transform-origin:50% 90%;filter:drop-shadow(0 2px 3px rgba(0,0,0,.45))}',
     '.xmHat svg{display:block;width:100%;height:auto}',
     '.xmSnow{position:absolute;inset:0;width:100%;height:100%}',
     '.xmLights{position:absolute;left:0;right:0;top:0;height:18px;background:' +
@@ -83,11 +83,12 @@
     var Wr = Math.max(bw, bh / PHOTO.a), Hr = Wr * PHOTO.a;
     var left = ox + (bw - Wr) * PHOTO.px, top0 = oy + (bh - Hr) * PHOTO.py;
     HEADS.forEach(function (h, i) {
-      var el = hats[i], w = h[2] * Wr, hw = w * 1.5;
+      var el = hats[i], w = h[2] * Wr, hw = w * 1.3;
       var x = left + h[0] * Wr, top = top0 + Hr / 2 + h[1] * Wr;
       el.style.width = hw.toFixed(1) + 'px';
       el.style.left = (x - hw / 2 + w * 0.08).toFixed(1) + 'px';
-      el.style.top = (top + w * 0.3 - hw * 0.81).toFixed(1) + 'px';
+      /* the brim's bottom edge rests just into the top of the hair, so the face stays clear */
+      el.style.top = (top + w * 0.06 - hw * 0.90).toFixed(1) + 'px';
       el.style.transform = 'rotate(' + h[3] + 'deg)';
       el.style.display = (x < -w || x > W + w) ? 'none' : '';
     });
