@@ -3818,14 +3818,18 @@
         }).join('') + '</div>';
       if (x) {
         row += '<p class="sxGVerdict">' + (x.ok ? '✔ Correct · ' + esc(v.key) + '. ' + esc(plain(r.choices[v.key])) : '✘ You picked ' + esc(x.p) + '. Answer: ' + esc(v.key) + '. ' + esc(plain(r.choices[v.key]))) + '</p>';
-        var plan = sxChoiceRatioPlan(r, sxDisplayedChoiceLetters(v,x), null, v.key), main = plan ? plan.main : r.rationale;
-        var keyWhy = plan ? plan.texts[v.key] : r.choiceRationales && r.choiceRationales[v.key];
-        var pickWhy = !x.ok && (plan ? plan.texts[x.p] : r.choiceRationales && r.choiceRationales[x.p]);
-        /* One note per item: the answer by name and why, then (only when wrong) why the pick doesn't fit. */
-        var kWhy = sxgWhyText(keyWhy), pWhy = sxgWhyText(pickWhy);
-        var kName = plain(r.choices[v.key]) || v.key, pName = x.ok ? '' : (plain(r.choices[x.p]) || x.p);
-        var body = (kWhy ? '<div class="sxWhy rBlocks s-keyWhy"><strong>' + esc(kName) + '</strong>' + rationaleRich(kWhy) + '</div>' : '') +
-          (pWhy && plain(pWhy) !== plain(kWhy) ? '<div class="sxWhy rBlocks s-pickWhy"><strong>Why not ' + esc(pName) + '</strong>' + rationaleRich(pWhy) + '</div>' : '') +
+        var plan = sxChoiceRatioPlan(r, g.ls, null, v.key), main = plan ? plan.main : r.rationale;
+        /* Dec 25: the whole explanation, every choice's own reason, shown the same way whatever was
+           picked (no separate "Why not" card); each reason starts with its point, not the choice's name. */
+        var seenWhy = {}, body = g.ls.map(function (l) {
+          var t = plan ? plan.texts[l] : r.choiceRationales && r.choiceRationales[l], tied = plan && plan.labels && plan.labels[l];
+          t = sxgWhyText(t);
+          if (!t) return '';
+          if (!tied) { var cw = withoutRepeatedChoiceHeading(t, l, r.choices[l]); t = sxNoChoiceLead(cw, r.choices[l]); }
+          var k = plain(t).toLowerCase(); if (seenWhy[k]) return ''; seenWhy[k] = 1;
+          var nm = tied ? 'Choices ' + tied.slice().sort().join(', ') : l + ' \u00b7 ' + (plain(r.choices[l]) || l);
+          return '<div class="sxWhy rBlocks' + (l === v.key || (tied && tied.indexOf(v.key) >= 0) ? ' s-keyWhy' : '') + '"><strong class="sxWhyName">' + esc(nm) + '</strong>' + rationaleRich(t) + '</div>';
+        }).join('') +
           (plain(main) ? '<div class="sxXp rBlocks">' + rationaleRich(main) + '</div>' : '');
         if (body) row += '<details class="sxGWhy"' + (x.ok ? '' : ' open') + '><summary>Explanation</summary>' + body + '</details>';
       }

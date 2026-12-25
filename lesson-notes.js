@@ -1982,13 +1982,16 @@
         targets.forEach(function (t) {
           if (!t.isConnected || t.querySelector('.lnLink')) return;
           if (t.classList.contains('sxXp') && fullRatio(t) && excerptInto(t, card, stem, S, subj, info)) return;
-          var block = t.closest('.sxBlock, .sxGRow') || t;
+          /* a matching item's choice reasons carry their choice's name in their own header */
+          var nmEl = t.querySelector(':scope > .sxWhyName');
+          var block = nmEl ? t : (t.closest('.sxBlock, .sxGRow') || t);
           var q = (block === t ? '' : block.textContent) + ' ' + t.textContent;
+          if (nmEl) { var gi = t.closest('.sxGRow'); gi = gi && gi.querySelector('.sxGItem'); if (gi) q = gi.textContent + ' ' + q; }
           if (t.classList.contains('sxXp') || t.classList.contains('sxRat')) q = stem + ' ' + t.textContent;
           var hit = S.best(q);
           /* Dec 25: a choice's own explanation links only to notes that name that choice.
              Stem words alone (heart rate, BP) could pull in another drug's section. */
-          var opt = block !== t && block.querySelector('.sxOpt span:not(.s-L)');
+          var opt = nmEl ? { textContent: nmEl.textContent.replace(/^\s*(?:[A-J]\s*\u00b7|Choices\s+[A-J ,]+)\s*/, '') } : (block !== t && block.querySelector('.sxOpt span:not(.s-L)'));
           if (opt) {
             var own = toks(opt.textContent).filter(function (w) { return w.length > 3; });
             hit = own.length ? S.rank(q).filter(function (h) {
@@ -1997,15 +2000,18 @@
             })[0] || null : null;
           }
           if (!hit || hit.sc < 4 || hit.hit < 3) {
-            if (opt && t.classList.contains('sxWhy') && t.querySelector('.sxCut')) farJobs.push({ t: t, q: q, own: toks(opt.textContent).filter(function (w) { return w.length > 4; }) });
+            if (opt && t.classList.contains('sxWhy')) farJobs.push({ t: t, q: q, own: toks(opt.textContent).filter(function (w) { return w.length > 4; }) });
             return;
           }
           /* Dec 25: a choice's trans picture cutout gives way to the matching part of the notes,
              or simply goes when the full explanation already covers that part (done after all targets, below). */
-          if (opt && t.classList.contains('sxWhy') && t.querySelector('.sxCut')) {
+          /* Dec 25: every choice's own explanation gets the part of the notes that explains it,
+             with or without a trans picture; no separate notes pill under a choice. */
+          if (opt && t.classList.contains('sxWhy')) {
             var ownW = toks(opt.textContent).filter(function (w) { return w.length > 3; });
             var ch = choiceHit(S, q, ownW);
             cutJobs.push({ t: t, hit: ch && ch.sc >= 4 ? ch : hit, q: q, own: ownW });
+            return;
           }
           var a = document.createElement('a');
           a.className = 'lnLink';
@@ -2100,22 +2106,21 @@
     }).slice(0, 2).map(function (h) { return h.u; }).sort(function (a, b) { return a.i - b.i; });
     if (!picks.length) picks = [j.hit.u];
     var cuts = t.querySelectorAll('.sxCut');
-    /* Already explained by the full explanation above: the picture only repeats it, so it goes. */
-    if (!cuts.length) return false;
     /* Dec 25: the same notes section is shown once per card, so a choice whose section is
        already shown (in the full explanation or under another choice) gets no second copy. */
-    var secKey = (sec.n || '') + '|' + sec.t;
-    var dup = Array.prototype.some.call(card.querySelectorAll('.lnEx[data-sec]'), function (e) { return e.getAttribute('data-sec') === secKey; });
+    var secKey = (sec.n || '') + '|' + sec.t, unitKey = picks.map(function (u) { return u.u; }).join(',');
+    /* the very same lines are shown once per card; another part of the same section still shows */
+    var dup = Array.prototype.some.call(card.querySelectorAll('.lnEx[data-units]'), function (e) { return e.getAttribute('data-units') === unitKey; });
     if (dup || picks.every(function (u) { return mainCovers(card, u); })) { Array.prototype.forEach.call(cuts, function (c) { c.parentNode.removeChild(c); }); return false; }
     var body = unitsHtml(S.L, picks); if (!body) return false;
     var ex = document.createElement('div');
     ex.className = 'lnEx lnRoot lnChoiceEx';
-    ex.setAttribute('data-sec', secKey);
+    ex.setAttribute('data-sec', secKey); ex.setAttribute('data-units', unitKey);
     ex.innerHTML = '<a class="lnExH" href="#notes/' + S.L.subject + '/' + (info.slug || S.L.slug) + '/' + encodeURIComponent(picks[0].u) + '" title="Open this part of the full notes">\ud83d\udcd6 ' + esc(S.L.title) + ' \u203a ' + esc((sec.n ? sec.n + ' ' : '') + titleCase(sec.t)) + ' \u203a</a><div class="lnArt">' + body + '</div>';
     /* its own header is the link now, so the separate notes pill under this choice goes */
     Array.prototype.forEach.call(t.querySelectorAll('.lnLinkRow'), function (r) { r.parentNode.removeChild(r); });
     excerptMarks(ex, S.L, [j.hit.u], j.q + ' ' + j.own.join(' ') + ' ' + j.own.join(' '));
-    cuts[0].parentNode.insertBefore(ex, cuts[0]);
+    if (cuts.length) cuts[0].parentNode.insertBefore(ex, cuts[0]); else t.appendChild(ex);
     Array.prototype.forEach.call(cuts, function (c) { c.parentNode.removeChild(c); });
     return true;
   }
