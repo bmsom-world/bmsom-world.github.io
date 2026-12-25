@@ -25,21 +25,27 @@
         if (then) then();
       }, function () { if (then) then(); });
     }
+    /* Dec 25: a reload goes back to where you are; a notes address left over from an earlier notes link
+       (you have since gone back to the questions) no longer reopens the notes. */
+    function reloadHere() {
+      if (/^#notes\//.test(location.hash) && !document.getElementById('lnTransBack')) { try { history.replaceState(null, '', location.pathname + location.search); } catch (e) {} }
+      location.reload();
+    }
     function note() {
       if (!newer || document.getElementById('sxNewBuild')) return;
       var b = document.createElement('button'); b.id = 'sxNewBuild'; b.type = 'button';
       b.textContent = 'Samplex was updated. Tap to reload.';
       b.style.cssText = 'position:fixed;left:50%;top:calc(10px + env(safe-area-inset-top,0px));transform:translateX(-50%);z-index:2147483646;padding:7px 14px;border-radius:999px;border:1px solid #73a8ff;background:#15143c;color:#edefff;font:600 13px/1.3 system-ui,sans-serif;cursor:pointer;box-shadow:0 3px 14px rgba(0,0,0,.35)';
-      b.onclick = function () { location.reload(); };
+      b.onclick = reloadHere;
       document.body.appendChild(b);
     }
     document.addEventListener('visibilitychange', function () {
       if (document.hidden) { hidden = true; return; }
       if (!hidden) return; hidden = false;
-      if (newer) { location.reload(); return; }
-      last = 0; check(function () { if (newer) location.reload(); });
+      if (newer) { reloadHere(); return; }
+      last = 0; check(function () { if (newer) reloadHere(); });
     });
-    window.addEventListener('pageshow', function (e) { if (e.persisted) { last = 0; check(function () { if (newer) location.reload(); }); } });
+    window.addEventListener('pageshow', function (e) { if (e.persisted) { last = 0; check(function () { if (newer) reloadHere(); }); } });
     setInterval(function () { if (!document.hidden) check(note); }, 4 * 60000);
     setTimeout(function () { check(note); }, 20000);
   })();

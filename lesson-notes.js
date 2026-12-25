@@ -371,7 +371,7 @@
     '#lnHome .lnxNb{padding:4px 14px!important;min-height:30px!important;font-size:13px!important}#lnHome .lnxNav{margin:8px 0!important}#lnHome .lnxNav.lnNavPin{padding:4px 10px calc(4px + env(safe-area-inset-bottom))!important}#lnHome .lnxCtr{font-size:12.5px!important}',
     '#bmw-radio .bmw-launch{bottom:calc(var(--ln-nav-h,0px) + 12px + env(safe-area-inset-bottom,0px))!important;width:40px!important;height:40px!important}',
     '#lnTopBtn{bottom:calc(var(--ln-nav-h,0px) + 12px + env(safe-area-inset-bottom,0px))!important;top:auto!important}',
-    '#lnTransBack{position:fixed;left:12px;bottom:calc(var(--ln-nav-h,0px) + 12px + env(safe-area-inset-bottom,0px));z-index:2147400001;border:1px solid #80c5c5;background:#008b8b;color:#fff;border-radius:999px;padding:7px 14px;font:700 13px Arial,Helvetica,sans-serif;box-shadow:0 4px 14px rgba(0,0,0,.35);cursor:pointer}',
+    '#lnTransBack{position:fixed;left:76px;bottom:calc(var(--ln-nav-h,0px) + 12px + env(safe-area-inset-bottom,0px));z-index:2147400001;border:1px solid #80c5c5;background:#008b8b;color:#fff;border-radius:999px;padding:7px 14px;font:700 13px Arial,Helvetica,sans-serif;box-shadow:0 4px 14px rgba(0,0,0,.35);cursor:pointer}',
     '#savedProgressHome,.nrCont{display:none!important}',
     '#lnHome .lnArt{box-shadow:none!important;border:0!important;border-radius:0!important;max-width:none!important}#lnHome .lnHead{border-radius:0!important;box-shadow:none!important}#lnHome .lnToc{border-radius:0!important}',
     '#home .homeHeader{margin-bottom:0!important}#home .homeHeader+*:empty{display:none!important}',
@@ -1688,7 +1688,8 @@
         if (ph.style.height !== '0px') ph.style.height = '0px';
         if (nav.style.left || nav.style.width || nav.style.bottom) { nav.style.left = ''; nav.style.width = ''; nav.style.bottom = ''; }
         var nr = nav.getBoundingClientRect(), vh0 = window.innerHeight;
-        nav.classList.toggle('lnNavPin', nr.height > 0 && nr.bottom > vh0 - 3 && nr.top < vh0);
+        var was = nav.classList.contains('lnNavPin'), stuck = nr.height > 0 && nr.top < vh0 && nr.bottom > vh0 - (was ? 8 : 3);
+        if (stuck !== was) nav.classList.toggle('lnNavPin', stuck);
         return;
       }
       var vh = window.innerHeight, h = nav.offsetHeight, pr = ph.getBoundingClientRect(), cr = card.getBoundingClientRect();
@@ -1762,8 +1763,9 @@
       var ml = document.querySelector('#bmw-radio .bmw-launch');
       if (ml && ml.getClientRects().length) { var mr = ml.getBoundingClientRect(), tr = toc.getBoundingClientRect(); if (mr.right > tr.left && mr.left < tr.right && mr.top > top && mr.top < bot) bot = mr.top - 4; }
       var mh = Math.max(160, bot - top - 10);
-      if (toc.style.top !== top + 'px') toc.style.setProperty('top', top + 'px', 'important');
-      if (toc.style.maxHeight !== mh + 'px') toc.style.setProperty('max-height', mh + 'px', 'important');
+      var ot = parseFloat(toc.style.top), om = parseFloat(toc.style.maxHeight);
+      if (isNaN(ot) || Math.abs(ot - top) > 6) toc.style.setProperty('top', top + 'px', 'important');
+      if (isNaN(om) || Math.abs(om - mh) > 6) toc.style.setProperty('max-height', mh + 'px', 'important');
     });
   }
   /* One scroll handler for all of the above, at most once per frame. Each of them used to run on every
@@ -1773,12 +1775,15 @@
   function lnTick() {
     lnFrame = 0; if (document.hidden) return;
     try { pinNav(); pinSides(); topBtn(); } catch (e) {}
-    var n = Date.now(); if (n - lnTocAt > 250) { lnTocAt = n; try { fitToc(); } catch (e) {} }
+    var n = Date.now(); if (lnTocDirty && n - lnTocAt > 250) { lnTocAt = n; lnTocDirty = false; try { fitToc(); } catch (e) {} }
   }
   function lnOnScroll() { if (!lnFrame) lnFrame = requestAnimationFrame(lnTick); }
-  window.addEventListener('scroll', lnOnScroll, { passive: true, capture: true });
-  window.addEventListener('resize', lnOnScroll);
-  setInterval(function () { if (!document.hidden) { lnTocAt = 0; lnOnScroll(); } }, 800);
+  /* Dec 25: the contents list is re-measured only after a real scroll or resize (not on the 0.8 s timer),
+     and only moved when the change is more than a few pixels, so it no longer flickers while you read */
+  var lnTocDirty = true;
+  window.addEventListener('scroll', function () { lnTocDirty = true; lnOnScroll(); }, { passive: true, capture: true });
+  window.addEventListener('resize', function () { lnTocDirty = true; lnOnScroll(); });
+  setInterval(function () { if (document.hidden) return; var t0 = document.querySelector('#lnHome .lnToc, #lnPage .lnToc'); if (t0 && t0.offsetParent && !t0.style.top && window.innerWidth >= 980) lnTocDirty = true; lnOnScroll(); }, 800);
   function closePage() {
     var pg = document.getElementById('lnPage'); if (!pg) return;
     pageOpen = false; pg.hidden = true; pg.innerHTML = '';
@@ -1804,7 +1809,7 @@
     if (from !== 'tr') {
       if (!b) { b = document.createElement('button'); b.type = 'button'; b.id = 'lnTransBack'; document.body.appendChild(b); }
       b.textContent = from === 'sx' ? '\u2190 Back to the question' : '\u2190 Back';
-      b.onclick = function () { b.remove(); syncTabs(from); setTimeout(function () { window.scrollTo(0, y); }, 60); };
+      b.onclick = function () { b.remove(); if (/^#notes\//.test(location.hash)) { try { history.replaceState(history.state, '', location.pathname + location.search); } catch (er) {} } syncTabs(from); setTimeout(function () { window.scrollTo(0, y); }, 60); };
     } else if (b) b.remove();
     if (!unit) setTimeout(function () { try { sIV(homeBox, { block: 'start' }); } catch (e) {} }, 300);
     return true;
@@ -1812,7 +1817,7 @@
   document.addEventListener('click', function (e) { var t = e.target.closest && e.target.closest('#lnTabs .lnTabB'); if (t) { var b = document.getElementById('lnTransBack'); if (b) b.remove(); } }, true);
   window.bmsomOpenLessonNotes = function (subj, slug, unit) { if (!openInTranses(subj, slug, unit)) openPage(subj, slug, unit, true); };
   document.addEventListener('click', function (e) {
-    var a = e.target.closest && e.target.closest('a.lnLink, a[data-ln-href]');
+    var a = e.target.closest && e.target.closest('a.lnLink, a.lnExH, a[data-ln-href]');
     if (!a) return;
     var h = parseHash(a.getAttribute('href') || a.getAttribute('data-ln-href'));
     if (!h) return;
