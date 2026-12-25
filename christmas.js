@@ -19,7 +19,7 @@
     [0.6641, -0.0640, 0.0338, 12],
     [0.7097, -0.0542, 0.0328, -10],
     [0.7737, -0.0884, 0.0389, 9],
-    [0.5499, 0.0524, 0.0307, -16]
+    [0.3561, -0.0130, 0.0624, -16, 'o']   /* lying down: measured on his own overlay picture */
   ];
   var HAT = '<svg viewBox="0 0 100 100" xmlns="http://www.w3.org/2000/svg" aria-hidden="true">' +
     '<defs><linearGradient id="xmR" x1="0" y1="0" x2="1" y2="1"><stop offset="0" stop-color="#ef3b3b"/><stop offset="1" stop-color="#a50f1d"/></linearGradient>' +
@@ -74,17 +74,30 @@
     if (pick(getComputedStyle(hdr, '::before'), hdr)) return;
     pick(getComputedStyle(hdr, '::after'), hdr);
   }
+  /* where an object-fit:cover picture really draws its image, in the banner's own coordinates */
+  function mapImg(img) {
+    if (!img || !img.naturalWidth || !img.offsetParent) return null;
+    var hr = hdr.getBoundingClientRect(), r = img.getBoundingClientRect(), cs = getComputedStyle(img);
+    if (!r.width || !r.height) return null;
+    var a = img.naturalHeight / img.naturalWidth, Wr = Math.max(r.width, r.height / a), Hr = Wr * a;
+    var pos = (cs.objectPosition || '50% 50%').split(/\s+/), pc = function (v) { return /%$/.test(v || '') ? parseFloat(v) / 100 : 0.5; };
+    return { left: r.left - hr.left - hdr.clientLeft + (r.width - Wr) * pc(pos[0]), top: r.top - hr.top - hdr.clientTop + (r.height - Hr) * pc(pos[1]), Wr: Wr, Hr: Hr };
+  }
   function placeHats() {
     if (!hdr || !layer) return;
     var W = hdr.clientWidth, H = hdr.clientHeight;
     if (!W || !H) return;
     var ox = 0, oy = 0, bw = W, bh = H;
     if (PHOTO.el && PHOTO.el !== hdr) { var hr = hdr.getBoundingClientRect(), pr = PHOTO.el.getBoundingClientRect(); ox = pr.left - hr.left - hdr.clientLeft; oy = pr.top - hr.top - hdr.clientTop; bw = pr.width; bh = pr.height; }
-    var Wr = Math.max(bw, bh / PHOTO.a), Hr = Wr * PHOTO.a;
-    var left = ox + (bw - Wr) * PHOTO.px, top0 = oy + (bh - Hr) * PHOTO.py;
+    var Wr0 = Math.max(bw, bh / PHOTO.a), Hr0 = Wr0 * PHOTO.a;
+    var fallback = { left: ox + (bw - Wr0) * PHOTO.px, top: oy + (bh - Hr0) * PHOTO.py, Wr: Wr0, Hr: Hr0 };
+    var main = mapImg(hdr.querySelector('img.heroSchool:not(.bmsomDavidPortraitOverlay)')) || fallback;
+    var over = mapImg(hdr.querySelector('img.bmsomDavidPortraitOverlay'));
     HEADS.forEach(function (h, i) {
-      var el = hats[i], w = h[2] * Wr, hw = w * 1.3;
-      var x = left + h[0] * Wr, top = top0 + Hr / 2 + h[1] * Wr;
+      var el = hats[i], m = h[4] === 'o' ? over : main;
+      if (!m) { el.style.display = 'none'; return; }
+      var w = h[2] * m.Wr, hw = w * 1.3;
+      var x = m.left + h[0] * m.Wr, top = m.top + m.Hr / 2 + h[1] * m.Wr;
       el.style.width = hw.toFixed(1) + 'px';
       el.style.left = (x - hw / 2 + w * 0.08).toFixed(1) + 'px';
       /* the brim's bottom edge rests just into the top of the hair, so the face stays clear */
@@ -142,6 +155,7 @@
     hats = HEADS.map(function () { var d = document.createElement('div'); d.className = 'xmHat'; d.innerHTML = HAT; layer.appendChild(d); return d; });
     hdr.appendChild(layer);
     try { readPhoto(); } catch (e) {}
+    [].forEach.call(hdr.querySelectorAll('img'), function (im) { if (!im.complete) im.addEventListener('load', placeHats); });
     setTimeout(debugDump, 2500);
     if (!hdr.querySelector('.xmBadge')) { var b = document.createElement('div'); b.className = 'xmBadge'; b.textContent = '\uD83C\uDF84 Merry Christmas'; hdr.appendChild(b); }
     placeHats();
