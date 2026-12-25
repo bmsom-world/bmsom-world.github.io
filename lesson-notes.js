@@ -1647,7 +1647,11 @@
   function vvFix() {
     var vv = window.visualViewport; if (!vv) return;
     var d = Math.round(vv.offsetTop + vv.height - window.innerHeight);
-    if (Math.abs(d) < 2) d = 0;
+    /* Dec 25: only small, real gaps are corrected. While pinch-zoomed, while the keyboard is up (typing in
+       Find), or when the two heights disagree by a large amount for a moment (Safari toolbar animating),
+       the shift lifted Prev / Next to the middle of the screen and it flickered there. */
+    var ae = document.activeElement, typing = ae && /^(INPUT|TEXTAREA|SELECT)$/.test(ae.tagName);
+    if (Math.abs(d) < 2 || (vv.scale && Math.abs(vv.scale - 1) > 0.01) || typing || Math.abs(d) > window.innerHeight * 0.2) d = 0;
     if (d !== vvDy) { vvDy = d; document.documentElement.style.setProperty('--ln-vv-dy', d + 'px'); }
   }
   if (window.visualViewport) {
@@ -1688,7 +1692,9 @@
         if (ph.style.height !== '0px') ph.style.height = '0px';
         if (nav.style.left || nav.style.width || nav.style.bottom) { nav.style.left = ''; nav.style.width = ''; nav.style.bottom = ''; }
         var nr = nav.getBoundingClientRect(), vh0 = window.innerHeight;
-        var was = nav.classList.contains('lnNavPin'), stuck = nr.height > 0 && nr.top < vh0 && nr.bottom > vh0 - (was ? 8 : 3);
+        /* measure without the visual-viewport shift (it only applies while pinned), so pinning can't switch itself off and on */
+        var was = nav.classList.contains('lnNavPin'), sh = was ? vvDy : 0, nt = nr.top - sh, nb = nr.bottom - sh;
+        var stuck = nr.height > 0 && nt < vh0 && nb > vh0 - (was ? 8 : 3);
         if (stuck !== was) nav.classList.toggle('lnNavPin', stuck);
         return;
       }
