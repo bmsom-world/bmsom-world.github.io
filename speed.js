@@ -42,7 +42,7 @@
     rpc('getQuestionCacheManifest', [subject]).then(function (man) {
       if (!man || !man.file || !man.blocks) return;
       return W.bmsomQCacheReadyFile_(subject).then(function (have) {
-        if (have === man.file) return;
+        if (have === man.file) return prune(subject, man.file);
         return readMeta(key).then(function (rec) {
           var done = rec && rec.file === man.file && !rec.complete && Array.isArray(rec.done) ? rec.done.slice() : [];
           var seen = {}; done.forEach(function (i) { seen[i] = 1; });
