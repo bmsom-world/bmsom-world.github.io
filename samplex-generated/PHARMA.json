@@ -35668,12 +35668,12 @@
 },
 "correctAnswer": "D",
 "correctAnswerText": "Raising acetylcholine levels",
-"rationale": "Atropine should be available for bradycardia.",
+"rationale": "Neostigmine inhibits acetylcholinesterase, increasing acetylcholine at cholinergic synapses and promoting colonic motility. It is used in selected patients with acute colonic pseudo-obstruction after mechanical obstruction and complications have been excluded, typically when conservative measures are unsuccessful. Cardiorespiratory monitoring and immediately available atropine are necessary because bradycardia can occur.",
 "choiceRationales": {
 "A": "**<u>Blocking dopamine receptors in the gut</u>**: Dopamine blockade is how metoclopramide and domperidone act.",
 "B": "**<u>Stimulating motilin receptors</u>**: Motilin receptors are stimulated by erythromycin.",
 "C": "**<u>Blocking serotonin 5-HT3 receptors</u>**: 5-HT3 receptors are blocked by ondansetron.",
-"D": "**<u>Raising acetylcholine levels</u>**: Neostigmine inhibits cholinesterase, raising ACh to contract the colon."
+"D": "Acetylcholinesterase inhibition increases acetylcholine, stimulating colonic smooth muscle. Use requires close monitoring and exclusion of mechanical obstruction."
 },
 "questionBankCategory": "GENERATED",
 "origin": "GENERATED",
@@ -35697,10 +35697,10 @@
 },
 "correctAnswer": "B",
 "correctAnswerText": "It stays outside the brain",
-"rationale": "Domperidone acts on peripheral D2 receptors and the chemoreceptor trigger zone, which lies outside the barrier, so it spares the striatum.",
+"rationale": "Domperidone antagonizes D2 receptors but has much lower brain penetration than metoclopramide. It can act peripherally and at the area postrema while causing fewer striatal adverse effects. CNS exposure is not literally zero, and reduced extrapyramidal risk does not eliminate its clinically important QT/arrhythmia risk.",
 "choiceRationales": {
 "A": "Domperidone is a **<u>D2 antagonist</u>**; an agonist would not work as an antiemetic this way.",
-"B": "**<u>Domperidone</u>** barely crosses the blood–brain barrier, so it spares the basal ganglia.",
+"B": "Limited blood–brain barrier penetration reduces striatal D2 blockade and extrapyramidal effects; the effect is relative, not absence of all CNS exposure.",
 "C": "5-HT3 antagonism describes **<u>ondansetron</u>**.",
 "D": "**<u>Domperidone</u>** is taken orally; the route does not explain its milder neurologic effects."
 },
@@ -35726,12 +35726,12 @@
 },
 "correctAnswer": "A",
 "correctAnswerText": "Tardive dyskinesia",
-"rationale": "Prolonged striatal D2 blockade can cause tardive dyskinesia, which may be irreversible.",
+"rationale": "Tardive dyskinesia is a potentially irreversible movement disorder associated with cumulative metoclopramide exposure. Risk increases with dose and duration; the current US label advises avoiding treatment beyond 12 weeks except in the narrowly specified circumstances in the label. Accelerated gastric emptying can also change glucose control in diabetes.",
 "choiceRationales": {
-"A": "**<u>Tardive dyskinesia</u>** is a key risk.",
-"B": "**<u>Bradycardia</u>** is not a typical effect; its main risks are neurologic.",
-"C": "**<u>Metoclopramide</u>** has no effect on blood glucose.",
-"D": "**<u>Metoclopramide</u>** does not cause potassium loss."
+"A": "Cumulative central D2 blockade is linked to tardive dyskinesia; the risk increases with duration and dose.",
+"B": "Bradycardia is not the characteristic cumulative neurologic complication tested here.",
+"C": "Faster gastric emptying can affect postprandial glucose and insulin timing; severe hypoglycemia is not the characteristic cumulative adverse effect.",
+"D": "Potassium depletion is not the mechanism of the characteristic long-term movement disorder."
 },
 "questionBankCategory": "GENERATED",
 "origin": "GENERATED",
@@ -35958,11 +35958,11 @@
 },
 "correctAnswer": "C",
 "correctAnswerText": "Is a P-glycoprotein substrate",
-"rationale": "It acts on gut mu receptors.",
+"rationale": "Loperamide activates intestinal μ-opioid receptors, slowing propulsion and reducing fluid loss. Low systemic exposure and P-glycoprotein-mediated efflux at the blood–brain barrier limit central effects at recommended doses. Excess dosing or interactions can cause serious toxicity, particularly dangerous arrhythmias.",
 "choiceRationales": {
 "A": "**<u>Has no action on opioid receptors</u>**: Loperamide acts on gut mu-opioid receptors.",
 "B": "**<u>Blocks serotonin 5-HT3 receptors</u>**: 5-HT3 receptors are blocked by ondansetron.",
-"C": "**<u>Is a P-glycoprotein substrate</u>**: P-glycoprotein pumps loperamide out of the brain.",
+"C": "P-glycoprotein limits central penetration, explaining the predominantly peripheral action at recommended doses; this protection is not absolute.",
 "D": "**<u>Is a somatostatin analog</u>**: A somatostatin analog is octreotide."
 },
 "questionBankCategory": "GENERATED",
@@ -35987,12 +35987,12 @@
 },
 "correctAnswer": "C",
 "correctAnswerText": "Carcinoid syndrome",
-"rationale": "Octreotide, a somatostatin analog, inhibits secretion of hormones such as serotonin and VIP that cause secretory diarrhea.",
+"rationale": "Octreotide is a somatostatin analogue that can suppress hormone-mediated diarrhea and flushing in carcinoid syndrome. It is also used for VIPoma-associated watery diarrhea. Symptom control is not proof of eradication of the underlying tumor, and these drugs are not routine treatment for infectious or osmotic diarrhea.",
 "choiceRationales": {
-"A": "**<u>Lactose intolerance</u>**, **<u>Traveler's diarrhea</u>**, **<u>C. difficile infection</u>**: Octreotide is not used for this type of diarrhea.",
-"B": "**<u>Lactose intolerance</u>**, **<u>Traveler's diarrhea</u>**, **<u>C. difficile infection</u>**: Octreotide is not used for this type of diarrhea.",
-"C": "**<u>Carcinoid syndrome</u>**: Octreotide inhibits serotonin and VIP release from carcinoid and VIPoma tumors.",
-"D": "**<u>Lactose intolerance</u>**, **<u>Traveler's diarrhea</u>**, **<u>C. difficile infection</u>**: Octreotide is not used for this type of diarrhea."
+"A": "Lactose malabsorption primarily produces osmotic diarrhea; reducing the lactose load or using lactase addresses the mechanism.",
+"B": "Travel-associated infectious diarrhea is managed with hydration and pathogen/severity-directed treatment, not routine octreotide.",
+"C": "A somatostatin analogue suppresses mediator-driven secretion and can relieve carcinoid-associated diarrhea.",
+"D": "C. difficile diarrhea requires disease-specific evaluation and treatment; octreotide does not eliminate the infection."
 },
 "questionBankCategory": "GENERATED",
 "origin": "GENERATED",
@@ -36016,11 +36016,11 @@
 },
 "correctAnswer": "C",
 "correctAnswerText": "Is a P-glycoprotein substrate",
-"rationale": "Loperamide is a peripheral μ agonist; diphenoxylate crosses the BBB and is combined with atropine to deter abuse. Octreotide treats carcinoid diarrhea.",
+"rationale": "Loperamide acts chiefly at intestinal μ-opioid receptors. Limited systemic exposure and P-glycoprotein efflux reduce brain exposure at recommended doses. Excess dosing or interactions can increase serious adverse effects, including life-threatening arrhythmias. Diphenoxylate has more central opioid potential; octreotide instead treats selected secretory tumor syndromes.",
 "choiceRationales": {
 "A": "**<u>Is quickly excreted unchanged in urine</u>**: Loperamide is not cleared unchanged in urine.",
 "B": "**<u>Is not an opioid agonist</u>**: Loperamide is a peripheral mu-opioid agonist.",
-"C": "**<u>Is a P-glycoprotein substrate</u>**: P-glycoprotein keeps loperamide out of the brain.",
+"C": "P-glycoprotein-mediated efflux limits brain exposure; the peripheral selectivity is relative and does not make excessive dosing safe.",
 "D": "**<u>Acts only on 5-HT3 receptors</u>**: Loperamide acts on mu receptors, not 5-HT3."
 },
 "questionBankCategory": "GENERATED",
@@ -36108,12 +36108,12 @@
 },
 "correctAnswer": "D",
 "correctAnswerText": "Octreotide",
-"rationale": "Octreotide reduces splanchnic blood flow; non-selective beta blockers prevent rebleeding.",
+"rationale": "Octreotide reduces splanchnic blood flow and thereby lowers portal inflow in suspected acute variceal hemorrhage. It is an early adjunct to resuscitation, antibiotic prophylaxis and urgent endoscopic evaluation/hemostasis. Nonselective beta blockers have a separate role in prevention after stabilization, not emergency control during unstable active bleeding.",
 "choiceRationales": {
 "A": "**<u>PPIs</u>** do not lower portal pressure.",
 "B": "**<u>Lactulose</u>** treats encephalopathy.",
 "C": "Ursodiol dissolves **<u>gallstones</u>**.",
-"D": "**<u>Octreotide</u>** lowers portal pressure."
+"D": "Vasoactive splanchnic effects reduce portal inflow; octreotide is part of acute variceal management, not a substitute for definitive endoscopy."
 },
 "questionBankCategory": "GENERATED",
 "origin": "GENERATED",
@@ -36137,12 +36137,12 @@
 },
 "correctAnswer": "D",
 "correctAnswerText": "Octreotide",
-"rationale": "Octreotide reduces splanchnic blood flow and portal pressure; it is not used for peptic ulcer bleeding (PPIs are).",
+"rationale": "Octreotide decreases splanchnic blood flow and portal inflow, helping control acute variceal bleeding while urgent definitive evaluation proceeds. It is used with appropriate resuscitation, infection prophylaxis and endoscopic therapy. Acid suppression may be indicated for nonvariceal ulcer disease, but does not provide this portal hemodynamic effect.",
 "choiceRationales": {
 "A": "Misoprostol prevents **<u>NSAID ulcers</u>**.",
 "B": "PPIs treat **<u>peptic ulcer</u>** bleeding.",
 "C": "Sucralfate coats **<u>ulcers</u>**.",
-"D": "**<u>Octreotide</u>** lowers portal and splanchnic flow."
+"D": "Octreotide decreases portal inflow through splanchnic effects; combine it with the rest of acute variceal hemorrhage management."
 },
 "questionBankCategory": "GENERATED",
 "origin": "GENERATED",
