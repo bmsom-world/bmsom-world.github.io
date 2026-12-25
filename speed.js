@@ -79,12 +79,24 @@
             if (failed || done.length < man.blocks) return saveMeta();
             return W.bmsomQCacheTx_('meta', 'readwrite', function (s) {
               s.put({ file: man.file, complete: true, at: Date.now(), count: man.count }, key);
-            }).then(function () { W.bmsomQCacheMem_[key] = man.file; });
+            }).then(function () { W.bmsomQCacheMem_[key] = man.file; return prune(subject, man.file); });
           });
         });
       });
     }).catch(function (err) { console.warn('question cache sync', subject, err); })
       .then(function () { busy[subject] = false; });
+  }
+  /* Drop questions this browser kept from older banks whose ids no longer exist, so they stop
+     showing as extra copies. */
+  function prune(subject, file) {
+    return W.bmsomQCacheTx_('q', 'readwrite', function (s) {
+      var req = s.openCursor(IDBKeyRange.bound(subject + '|', subject + '|\uffff'));
+      req.onsuccess = function () {
+        var c = req.result; if (!c) return;
+        if (c.value && c.value.f && c.value.f !== file) c.delete();
+        c.continue();
+      };
+    }).catch(function () {});
   }
   function install() {
     if (!ready()) return false;

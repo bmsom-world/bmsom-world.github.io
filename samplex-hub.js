@@ -1944,11 +1944,18 @@
   }
   /* Rows read from a backup or helper tab (any table whose name starts with
      "_", such as _BACKUP_S2_SAMPLEX_20261127) are never shown. */
-  function readAll(db, subj) {
+  /* Dec 25: a question whose id changed (a restored original, a retired duplicate) left its old copy in
+     this browser's cache, so it showed twice and in its old wording. Once the newest bank is fully
+     saved, only questions from that bank are shown. */
+  function readAll(db, subj, file) {
     return new Promise(function (res) {
       try {
         var r = db.transaction('q').objectStore('q').getAll(range(subj));
-        r.onsuccess = function () { res((r.result || []).map(function (x) { return x && x.q; }).filter(function (q) { return q && !/^_/.test(String(q.sourceTable || '').trim()); })); };
+        r.onsuccess = function () {
+          var all = r.result || [], keep = all;
+          if (file) { var cur = all.filter(function (x) { return x && x.f === file; }); if (cur.length >= 0.5 * all.length) keep = cur; }
+          res(keep.map(function (x) { return x && x.q; }).filter(function (q) { return q && !/^_/.test(String(q.sourceTable || '').trim()); }));
+        };
         r.onerror = function () { res([]); };
       } catch (e) { res([]); }
     });
@@ -2080,7 +2087,7 @@
             var waited = Date.now() - t0;
             var settled = ready ? (!!done && n > 0 && same >= 1) : (n > 0 && same >= 5);
             if (settled || waited > 300000 || (!n && waited > 120000)) {
-              readAll(db, subj).then(function (rows) { db.close(); rows.complete = settled; resolve(rows); });
+              readAll(db, subj, settled && typeof done === 'string' ? done : '').then(function (rows) { db.close(); rows.complete = settled; resolve(rows); });
               return;
             }
             /* On a first visit the bank arrives in blocks over a minute or
