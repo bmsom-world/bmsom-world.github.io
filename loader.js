@@ -58,7 +58,7 @@
       '<script src="/speed.js?v=5" defer><\/script>' +
       '<script src="/ui-fixes.js?v=8" defer><\/script>' +
       '<script src="/owner-lock.js?v=1" defer><\/script>' +
-      '<script src="/christmas.js?v=3" defer><\/script>' +
+      '<script src="/christmas.js?v=4" defer><\/script>' +
       '<style>#home .samplexTrends .samplexTrendHelp{display:none}#home .homeSubjects>h3,#bmsomRecentLessons,#bmsomFinalsOpen,#savedProgressHome,.nrCont,.bmsomYear2Guide,#home #bmsomGradeLedger,#year3 .year3Tools a.year3Guide[href$="#year-3"]{display:none!important}#homeSubjectGrid{display:block!important;height:0!important;min-height:0!important;overflow:hidden!important;margin:0!important;padding:0!important;border:0!important;opacity:0;pointer-events:none}html:not(.lnReady) #home>:not(.homeHeader){visibility:hidden}html:not(.lnReady) .brandBar{visibility:hidden}</style>' +
       '<script>setTimeout(function(){document.documentElement.classList.add("lnReady")},6000);<\/script>' +
       '<script>window.__BMSOM_PAGE_HASH=' + JSON.stringify(hash) + ';<\/script>';

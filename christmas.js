@@ -115,6 +115,21 @@
   function loop() { raf = 0; if (!visible || document.hidden) return; drawSnow(); raf = requestAnimationFrame(loop); }
   function wake() { if (!still && !raf && visible && !document.hidden) raf = requestAnimationFrame(loop); }
 
+  /* ?xmdebug=1 lists what the banner is made of, to line the hats up */
+  function debugDump() {
+    if (!/[?&]xmdebug=1/.test(location.search) || !hdr) return;
+    var hr = hdr.getBoundingClientRect(), out = ['hdr ' + Math.round(hr.left) + ',' + Math.round(hr.top) + ' ' + Math.round(hr.width) + 'x' + Math.round(hr.height) + ' photo a=' + PHOTO.a.toFixed(3) + ' px=' + PHOTO.px + ' el=' + (PHOTO.el ? (PHOTO.el.tagName + '.' + PHOTO.el.className) : '-')];
+    [].forEach.call(hdr.querySelectorAll('*'), function (el) {
+      if (el.closest('.xmLayer')) return;
+      var cs = getComputedStyle(el), r = el.getBoundingClientRect();
+      var bg = /url\(/.test(cs.backgroundImage) ? ' bg:' + cs.backgroundSize + '/' + cs.backgroundPosition : '';
+      if (el.tagName === 'IMG' || el.tagName === 'CANVAS' || el.tagName === 'svg' || bg) out.push(el.tagName + '.' + String(el.className && el.className.baseVal != null ? el.className.baseVal : el.className).slice(0, 40) + ' ' + Math.round(r.left - hr.left) + ',' + Math.round(r.top - hr.top) + ' ' + Math.round(r.width) + 'x' + Math.round(r.height) + bg + (el.naturalWidth ? ' n=' + el.naturalWidth + 'x' + el.naturalHeight : '') + ' fit=' + cs.objectFit + '/' + cs.objectPosition);
+    });
+    ['::before', '::after'].forEach(function (ps) { var cs = getComputedStyle(hdr, ps); if (/url\(/.test(cs.backgroundImage)) out.push('hdr' + ps + ' bg:' + cs.backgroundSize + '/' + cs.backgroundPosition); });
+    var d = document.getElementById('xmDebug') || document.body.appendChild(Object.assign(document.createElement('pre'), { id: 'xmDebug' }));
+    d.style.cssText = 'position:fixed;left:0;bottom:0;z-index:2147483647;max-height:40vh;overflow:auto;background:#000;color:#0f0;font:11px monospace;margin:0;padding:6px;white-space:pre-wrap';
+    d.textContent = out.join('\n');
+  }
   function mount() {
     var h = document.querySelector('#home .homeHeader');
     if (!h) return false;
@@ -127,6 +142,7 @@
     hats = HEADS.map(function () { var d = document.createElement('div'); d.className = 'xmHat'; d.innerHTML = HAT; layer.appendChild(d); return d; });
     hdr.appendChild(layer);
     try { readPhoto(); } catch (e) {}
+    setTimeout(debugDump, 2500);
     if (!hdr.querySelector('.xmBadge')) { var b = document.createElement('div'); b.className = 'xmBadge'; b.textContent = '\uD83C\uDF84 Merry Christmas'; hdr.appendChild(b); }
     placeHats();
     if (window.ResizeObserver) new ResizeObserver(placeHats).observe(hdr);
