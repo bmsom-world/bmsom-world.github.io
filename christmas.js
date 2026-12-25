@@ -52,17 +52,44 @@
   var hdr, layer, hats = [], canvas, flakes = [], raf = 0, visible = true, still = false;
   try { still = window.matchMedia && matchMedia('(prefers-reduced-motion: reduce)').matches; } catch (e) {}
 
+  /* How the photo is drawn: background-size cover. Measured on the live site: height is about 0.326 of
+     the width, and it is anchored about two thirds from the left. Read from the page when possible. */
+  var PHOTO = { a: 0.326, px: 0.667, py: 0.5, el: null };
+  function readPhoto() {
+    var c = [hdr].concat([].slice.call(hdr.querySelectorAll('*'), 0, 60));
+    var pick = function (cs, el) {
+      var m = /url\(["']?([^"')]+)["']?\)/.exec(cs.backgroundImage || '');
+      if (!m || !/cover/.test(cs.backgroundSize || '')) return false;
+      var pos = (cs.backgroundPosition || '').split(',')[0].trim().split(/\s+/);
+      var pc = function (v, d) { if (!v) return d; if (/%$/.test(v)) return parseFloat(v) / 100; return { left: 0, top: 0, center: 0.5, right: 1, bottom: 1 }[v] != null ? { left: 0, top: 0, center: 0.5, right: 1, bottom: 1 }[v] : d; };
+      PHOTO.px = pc(pos[0], PHOTO.px); PHOTO.py = pc(pos[1], 0.5); PHOTO.el = el;
+      var im = new Image(); im.onload = function () { if (im.naturalWidth) { PHOTO.a = im.naturalHeight / im.naturalWidth; placeHats(); } }; im.src = m[1];
+      return true;
+    };
+    for (var i = 0; i < c.length; i++) {
+      var el = c[i]; if (el.closest && el.closest('.xmLayer')) continue;
+      if (el !== hdr && (el.clientWidth < hdr.clientWidth * 0.6 || el.clientHeight < hdr.clientHeight * 0.6)) continue;
+      if (pick(getComputedStyle(el), el)) return;
+    }
+    if (pick(getComputedStyle(hdr, '::before'), hdr)) return;
+    pick(getComputedStyle(hdr, '::after'), hdr);
+  }
   function placeHats() {
     if (!hdr || !layer) return;
     var W = hdr.clientWidth, H = hdr.clientHeight;
     if (!W || !H) return;
+    var ox = 0, oy = 0, bw = W, bh = H;
+    if (PHOTO.el && PHOTO.el !== hdr) { var hr = hdr.getBoundingClientRect(), pr = PHOTO.el.getBoundingClientRect(); ox = pr.left - hr.left - hdr.clientLeft; oy = pr.top - hr.top - hdr.clientTop; bw = pr.width; bh = pr.height; }
+    var Wr = Math.max(bw, bh / PHOTO.a), Hr = Wr * PHOTO.a;
+    var left = ox + (bw - Wr) * PHOTO.px, top0 = oy + (bh - Hr) * PHOTO.py;
     HEADS.forEach(function (h, i) {
-      var el = hats[i], w = h[2] * W, hw = w * 1.5;
-      var x = h[0] * W, top = H / 2 + h[1] * W;
+      var el = hats[i], w = h[2] * Wr, hw = w * 1.5;
+      var x = left + h[0] * Wr, top = top0 + Hr / 2 + h[1] * Wr;
       el.style.width = hw.toFixed(1) + 'px';
       el.style.left = (x - hw / 2 + w * 0.08).toFixed(1) + 'px';
-      el.style.top = (top + w * 0.22 - hw * 0.81).toFixed(1) + 'px';
+      el.style.top = (top + w * 0.3 - hw * 0.81).toFixed(1) + 'px';
       el.style.transform = 'rotate(' + h[3] + 'deg)';
+      el.style.display = (x < -w || x > W + w) ? 'none' : '';
     });
     if (canvas) {
       var r = window.devicePixelRatio || 1;
@@ -98,6 +125,7 @@
     var lights = document.createElement('div'); lights.className = 'xmLights'; layer.appendChild(lights);
     hats = HEADS.map(function () { var d = document.createElement('div'); d.className = 'xmHat'; d.innerHTML = HAT; layer.appendChild(d); return d; });
     hdr.appendChild(layer);
+    try { readPhoto(); } catch (e) {}
     if (!hdr.querySelector('.xmBadge')) { var b = document.createElement('div'); b.className = 'xmBadge'; b.textContent = '\uD83C\uDF84 Merry Christmas'; hdr.appendChild(b); }
     placeHats();
     if (window.ResizeObserver) new ResizeObserver(placeHats).observe(hdr);
