@@ -309,7 +309,7 @@
     '.lnHeroBtns #bmsomAccountButton.lnAcctTop{margin:0!important;padding:4px 10px!important;font-size:12px!important;line-height:1.3!important;min-height:0!important;border-radius:14px!important;box-shadow:0 2px 8px rgba(0,0,0,.45)!important}',
     '.lnHeroBtns #bmFriendsSlot{margin:0!important;width:auto!important;flex:0 0 auto;display:flex!important;align-items:center}.lnHeroBtns #mmFriendsControls{display:flex!important;align-items:center;gap:6px;line-height:1.2!important;margin:0!important;padding:0!important;min-height:0!important;height:auto!important}.lnHeroBtns #bmFriendsSlot button,.lnHeroBtns #bmFriendsSlot a{font-size:11.5px!important;padding:4px 10px!important;min-height:0!important;line-height:1.3!important;border-radius:14px!important}',
     '.lnSticker{position:absolute;left:clamp(8px,1.4vw,18px);top:clamp(8px,1.4vw,16px);width:clamp(54px,7vw,96px);height:auto;z-index:40;transform:rotate(-8deg);filter:drop-shadow(0 4px 10px rgba(0,0,0,.65));pointer-events:none}',
-    '#sxHub .sxNav{position:-webkit-sticky!important;position:sticky!important;bottom:0;z-index:60;margin-top:14px;padding:8px 12px calc(8px + env(safe-area-inset-bottom));box-sizing:border-box;border-top:1px solid transparent;border-radius:12px 12px 0 0;-webkit-transform:translateZ(0);transform:translateZ(0)}#sxHub .sxNav.lnNavPin,#lnHome .lnxNav.lnNavPin{-webkit-transform:translate3d(0,var(--ln-vv-dy,0px),0)!important;transform:translate3d(0,var(--ln-vv-dy,0px),0)!important}#lnTopBtn,#lnTransBack,#bmw-radio .bmw-launch{translate:0 var(--ln-vv-dy,0px)}#sxHub .sxNav.lnNavFloat{position:fixed!important;bottom:0!important;left:var(--ln-fl-l,0)!important;width:var(--ln-fl-w,100%)!important;margin:0!important}#sxHub .sxNav.lnNavPin{background:rgba(16,20,52,.97);border-top-color:rgba(140,160,255,.35);box-shadow:0 -6px 18px rgba(0,0,0,.45)}.lnNavPh{height:0}',
+    '#sxHub .sxNav{position:-webkit-sticky!important;position:sticky!important;bottom:0;z-index:60;margin-top:14px;padding:8px 12px calc(8px + env(safe-area-inset-bottom));box-sizing:border-box;border-top:1px solid transparent;border-radius:12px 12px 0 0;-webkit-transform:translateZ(0);transform:translateZ(0)}#sxHub .sxNav.lnNavPin,#lnHome .lnxNav.lnNavPin{-webkit-transform:translate3d(0,var(--ln-vv-dy,0px),0)!important;transform:translate3d(0,var(--ln-vv-dy,0px),0)!important}#lnTopBtn,#lnTransBack,#bmw-radio .bmw-launch{translate:0 var(--ln-vv-dy,0px)}#lnFloatNav{display:none;position:fixed;bottom:0;z-index:60;align-items:center;justify-content:space-between;gap:10px;box-sizing:border-box;padding:8px 12px calc(8px + env(safe-area-inset-bottom));background:rgba(16,20,52,.97);border-top:1px solid rgba(140,160,255,.35);border-radius:12px 12px 0 0;box-shadow:0 -6px 18px rgba(0,0,0,.45);-webkit-transform:translate3d(0,var(--ln-vv-dy,0px),0);transform:translate3d(0,var(--ln-vv-dy,0px),0)}#lnFloatNav.on{display:flex}#lnFloatNav .sxCtr{color:#dfe6ff;font-size:13px}#lnFloatNav .sxNb{border:1px solid #73a8ff;background:#73a8ff;color:#fff;border-radius:4px;padding:9px 18px;font-weight:700;min-height:42px;font:inherit;font-weight:700;cursor:pointer}#lnFloatNav .sxNb:disabled{opacity:.35;cursor:default}#sxHub .sxNav.lnNavPin{background:rgba(16,20,52,.97);border-top-color:rgba(140,160,255,.35);box-shadow:0 -6px 18px rgba(0,0,0,.45)}.lnNavPh{height:0}',
     ':where(#lnTabs,#lnHome,#lnPage,.lnRoot,.lnHeroBtns) button{width:auto}',
     '.lnHeroBtns .lnHeroTab{margin:0;font-size:11px!important;font-weight:600;line-height:1.25!important;padding:3px 9px!important;min-height:0;border-radius:14px;border:1px solid rgba(255,215,140,.55);background:rgba(20,16,30,.78);color:#f6e7c1;cursor:pointer;box-shadow:0 2px 8px rgba(0,0,0,.45);white-space:nowrap}.lnHeroBtns .lnHeroTab.on{background:#f6e7c1;color:#1b1530}.lnHeroBtns .lnHeroTab[hidden]{display:none}.lnHeroBtns{gap:5px!important}#lnTransBack{width:auto!important;max-width:calc(100vw - 90px);right:auto!important;white-space:nowrap}.lnHeroBtns #bmFriendsSlot button,.lnHeroBtns #bmFriendsSlot a{min-width:0!important;width:auto!important;height:auto!important;min-height:0!important}#home #sxHub.sxHubHome,#home #usHub.usHubHome{margin-top:12px!important}#home #usHub.usHubHome>nav:first-child{margin-bottom:8px}.lnHeroBtns #bmsomAccountButton.lnAcctTop,.lnHeroBtns #bmFriendsSlot button,.lnHeroBtns #bmFriendsSlot a{font-size:11px!important;padding:3px 9px!important;line-height:1.25!important}#sxHub .sxHL .sxSwap,#usHub .usHL .usSwap{display:inline-flex!important;align-items:center;gap:8px!important;margin:10px 20px 0 0!important;vertical-align:middle}#sxHub .sxHL #sxSync{margin:10px 20px 0 0!important;vertical-align:middle}#sxHub .sxHL .sxSwap select,#usHub .usHL .usSwap select{margin:0!important}#sxHub .sxHL .sxSwap>span,#usHub .usHL .usSwap>span{margin:0 10px 0 0!important;display:inline-block}#sxHub .sxTitle .lnUnits{display:inline-block;margin-left:10px;padding:2px 9px;border-radius:999px;border:1px solid var(--line,#454367);font-size:12px;font-weight:600;vertical-align:middle;color:var(--mute,#aab)}#year3.lnSxOnly .lnY3Sx{display:none!important}#sxHub .sxNav{padding-top:3px!important;padding-bottom:calc(3px + env(safe-area-inset-bottom))!important;margin-top:10px!important}#sxHub .sxNav .sxNb,#usHub .usNb{padding:4px 14px!important;min-height:30px!important;font-size:13px!important}#usHub .usNav{margin-top:10px!important}#lnTabs{display:none!important}',
     '#lnHome .lnxTab[hidden],#lnHome .lnHost[hidden]{display:none!important}',
@@ -1676,6 +1676,24 @@
       (window.__lnFreed = window.__lnFreed || []).push((el.id ? '#' + el.id : el.tagName.toLowerCase()) + (typeof el.className === 'string' && el.className ? '.' + el.className.trim().split(/\s+/).join('.') : '') + ' ' + ox + '/' + oy);
     }
   }
+  function floatNav(nav, card, vh0) {
+    var f = document.getElementById('lnFloatNav'), cr = card.getBoundingClientRect();
+    var on = f && f.classList.contains('on');
+    var want = nav.offsetParent && cr.width > 0 && cr.top > vh0 - (on ? 2 : 6) - (nav.offsetHeight || 50);
+    if (!want) { if (on) f.classList.remove('on'); return; }
+    if (!f) {
+      f = document.createElement('div'); f.id = 'lnFloatNav'; f.className = 'sxNav';
+      f.innerHTML = '<button type="button" class="sxNb" data-go="sxPrev"></button><span class="sxCtr"></span><button type="button" class="sxNb" data-go="sxNext"></button>';
+      f.addEventListener('click', function (e) { var b = e.target.closest('button[data-go]'); if (!b) return; var r = document.getElementById(b.getAttribute('data-go')); if (r && !r.disabled) r.click(); });
+      document.body.appendChild(f);
+    }
+    var p = document.getElementById('sxPrev'), n = document.getElementById('sxNext'), bs = f.querySelectorAll('button');
+    [[bs[0], p], [bs[1], n]].forEach(function (x) { var src = x[1]; if (!src) { x[0].style.visibility = 'hidden'; return; } x[0].style.visibility = ''; if (x[0].textContent !== src.textContent) x[0].textContent = src.textContent; if (x[0].disabled !== src.disabled) x[0].disabled = src.disabled; });
+    var c = nav.querySelector('.sxCtr'), fc = f.querySelector('.sxCtr'); if (c && fc.textContent !== c.textContent) fc.textContent = c.textContent;
+    var l = Math.round(cr.left) + 'px', w = Math.round(cr.width) + 'px';
+    if (f.style.left !== l) f.style.left = l; if (f.style.width !== w) f.style.width = w;
+    if (!on) f.classList.add('on');
+  }
   function pinNav() {
     document.querySelectorAll('#sxHub .sxNav, #lnHome .lnxNav').forEach(function (nav) {
       var card = nav.parentElement; if (!card) return;
@@ -1694,25 +1712,11 @@
         var nr = nav.getBoundingClientRect(), vh0 = window.innerHeight;
         /* measure without the visual-viewport shift (it only applies while pinned), so pinning can't switch itself off and on */
         var was = nav.classList.contains('lnNavPin'), sh = was ? vvDy : 0, nt = nr.top - sh, nb = nr.bottom - sh;
-        /* Dec 25: "it needs to follow me": a sticky bar can only stick while its question box is on screen, so
-           when the box is below the screen (reading the filters above it) the bar floats on the bottom edge
-           instead. The switch happens when the box's top meets the bottom edge, where both look the same. */
-        if (nav.closest('#sxHub') && card) {
-          var fl = nav.classList.contains('lnNavFloat'), ctop = card.getBoundingClientRect().top, cw = card.getBoundingClientRect();
-          var wantFl = !nav.__lnNoFloat && cw.width > 0 && ctop > vh0 - (fl ? 2 : 6) - (nav.offsetHeight || 50);
-          if (wantFl) {
-            var lw = Math.round(cw.left) + 'px', ww = Math.round(cw.width) + 'px';
-            if (nav.style.getPropertyValue('--ln-fl-l') !== lw) nav.style.setProperty('--ln-fl-l', lw);
-            if (nav.style.getPropertyValue('--ln-fl-w') !== ww) nav.style.setProperty('--ln-fl-w', ww);
-            if (!fl) {
-              nav.classList.add('lnNavFloat');
-              var fr = nav.getBoundingClientRect();
-              /* a box around the hub with a transform would carry a fixed bar away: then stay sticky */
-              if (Math.abs(fr.bottom - vh0) > 4) { nav.classList.remove('lnNavFloat'); nav.__lnNoFloat = 1; }
-            }
-            if (nav.classList.contains('lnNavFloat')) { if (!was) nav.classList.add('lnNavPin'); return; }
-          } else if (fl) { nav.classList.remove('lnNavFloat'); nr = nav.getBoundingClientRect(); nt = nr.top - (was ? vvDy : 0); nb = nr.bottom - (was ? vvDy : 0); }
-        }
+        /* Dec 25: "it needs to follow me": a sticky bar only sticks while its question box is on screen. When the
+           box is below the screen (reading the filters above it), a copy of the bar is shown on the bottom edge.
+           The copy lives directly in the page body, so no box around the hub can carry it away, and its buttons
+           press the real Prev / Next. It hands over at the moment the box's top meets the bottom edge. */
+        if (nav.closest('#sxHub') && card) floatNav(nav, card, vh0);
         var stuck = nr.height > 0 && nt < vh0 && nb > vh0 - (was ? 8 : 3);
         if (stuck !== was) nav.classList.toggle('lnNavPin', stuck);
         return;
