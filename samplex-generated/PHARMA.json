@@ -29423,6 +29423,35 @@
 "bookEdition": "16e",
 "bookChapter": "Ch. 43–46 Antibacterial Drugs",
 "highYieldBatch": true
+},
+{
+"id": "PHA-GEN-20261225-ABX-002",
+"subject": "PHARMA",
+"topic": "Specific Antimicrobials",
+"lectureLabel": "Specific Antimicrobials",
+"questionType": "MCQ",
+"stem": "An adult receives a prolonged course of linezolid for a documented susceptible infection. Which monitoring plan most directly addresses the recognized risk of treatment-related myelosuppression?",
+"choices": {
+"A": "Serial liver enzymes",
+"B": "Serial serum lipase",
+"C": "Serial audiometry",
+"D": "Serial complete blood counts"
+},
+"correctAnswer": "D",
+"correctAnswerText": "Serial complete blood counts",
+"rationale": "Linezolid can cause myelosuppression, including thrombocytopenia. The prescribing information recommends monitoring complete blood counts, especially during prolonged treatment.",
+"choiceRationales": {
+"A": "Hepatic monitoring does not directly detect myelosuppression.",
+"B": "Lipase evaluates pancreatic injury.",
+"C": "Audiometry evaluates hearing, not blood-cell suppression.",
+"D": "Complete blood counts detect anemia, thrombocytopenia and other cytopenias."
+},
+"questionBankCategory": "GENERATED",
+"origin": "GENERATED",
+"generationSource": "Independently authored original study practice. Clinical verification: FDA prescribing information via DailyMed — https://dailymed.nlm.nih.gov/dailymed/drugInfo.cfm?setid=6e70e63b-bfd5-478d-a8ee-8ba22c9efabd",
+"bookTitle": "",
+"bookEdition": "",
+"bookChapter": ""
 }
 ],
 "Aminoglycosides: 30S binding, concentration-dependent killing, oto/nephrotoxicity": [
@@ -29513,6 +29542,35 @@
 "bookEdition": "16e",
 "bookChapter": "Ch. 43–46 Antibacterial Drugs",
 "highYieldBatch": true
+},
+{
+"id": "PHA-GEN-20261225-ABX-004",
+"subject": "PHARMA",
+"topic": "Specific Antimicrobials",
+"lectureLabel": "Specific Antimicrobials",
+"questionType": "MCQ",
+"stem": "An adult receiving gentamicin develops rising serum creatinine and new tinnitus. Which pair of assessments most directly addresses the drug's characteristic toxicities?",
+"choices": {
+"A": "Renal function and auditory/vestibular assessment",
+"B": "Liver enzymes and bilirubin",
+"C": "Platelet count and coagulation tests",
+"D": "Thyroid function and glucose"
+},
+"correctAnswer": "A",
+"correctAnswerText": "Renal function and auditory/vestibular assessment",
+"rationale": "Gentamicin can injure renal function and the auditory or vestibular apparatus. The combination of renal decline and tinnitus is concerning for these established toxicities.",
+"choiceRationales": {
+"A": "Aminoglycosides can cause nephrotoxicity and cochlear or vestibular toxicity.",
+"B": "Liver tests do not directly address the characteristic kidney and eighth-nerve risks.",
+"C": "Hematologic/coagulation monitoring does not assess both characteristic toxicities.",
+"D": "Thyroid and glucose testing do not address the described kidney and hearing changes."
+},
+"questionBankCategory": "GENERATED",
+"origin": "GENERATED",
+"generationSource": "Independently authored original study practice. Clinical verification: FDA prescribing information via DailyMed — https://www.dailymed.nlm.nih.gov/dailymed/drugInfo.cfm?setid=84f6eb1c-a287-489a-8c3e-aa5954cf1992",
+"bookTitle": "",
+"bookEdition": "",
+"bookChapter": ""
 }
 ],
 "Macrolides: spectrum, interactions and QT prolongation": [
@@ -36363,6 +36421,35 @@
 "bookEdition": "16e",
 "bookChapter": "Ch. 38, 42 Thyroid & Bone Mineral Drugs",
 "highYieldBatch": true
+},
+{
+"id": "PHA-GEN-20261225-THY-001",
+"subject": "PHARMA",
+"topic": "Thyroid Hormones, Anti-Thyroid & Anti-Osteoporosis Agents",
+"lectureLabel": "Thyroid Hormones, Anti-Thyroid & Anti-Osteoporosis Agents",
+"questionType": "MCQ",
+"stem": "An adult who is stable on levothyroxine starts taking ferrous sulfate with the morning dose. Weeks later the TSH is elevated despite unchanged adherence. Which explanation best fits the medication timing?",
+"choices": {
+"A": "Increased thyroxine-binding globulin",
+"B": "Increased thyroid hormone synthesis",
+"C": "Reduced intestinal absorption of levothyroxine",
+"D": "Accelerated renal clearance of levothyroxine"
+},
+"correctAnswer": "C",
+"correctAnswerText": "Reduced intestinal absorption of levothyroxine",
+"rationale": "Ferrous sulfate can interfere with levothyroxine absorption, reducing its effect and allowing TSH to rise. The drug label advises separating interacting agents by at least four hours and reassessing replacement clinically.",
+"choiceRationales": {
+"A": "Altered binding does not explain the specific interaction with concurrent iron.",
+"B": "Increased thyroid synthesis would not explain reduced replacement effect.",
+"C": "Iron can interfere with gastrointestinal absorption of levothyroxine.",
+"D": "Renal elimination is not the mechanism of this interaction."
+},
+"questionBankCategory": "GENERATED",
+"origin": "GENERATED",
+"generationSource": "Independently authored original study practice. Clinical verification: FDA prescribing information via DailyMed — https://dailymed.nlm.nih.gov/dailymed/fda/fdaDrugXsl.cfm?setid=bc3c6830-ba68-4ba3-9896-a12d0ad0b275",
+"bookTitle": "",
+"bookEdition": "",
+"bookChapter": ""
 }
 ],
 "TBG binding and drugs that alter thyroid tests": [
@@ -36571,6 +36658,35 @@
 "bookEdition": "16e",
 "bookChapter": "Ch. 38, 42 Thyroid & Bone Mineral Drugs",
 "highYieldBatch": true
+},
+{
+"id": "PHA-GEN-20261225-THY-002",
+"subject": "PHARMA",
+"topic": "Thyroid Hormones, Anti-Thyroid & Anti-Osteoporosis Agents",
+"lectureLabel": "Thyroid Hormones, Anti-Thyroid & Anti-Osteoporosis Agents",
+"questionType": "MCQ",
+"stem": "A nonpregnant adult asks why propylthiouracil is usually not preferred for routine long-term Graves disease treatment when methimazole is suitable. Which toxicity is the particular boxed-warning concern with propylthiouracil?",
+"choices": {
+"A": "Severe hepatic injury",
+"B": "Irreversible ototoxicity",
+"C": "Interstitial pulmonary fibrosis",
+"D": "Retinal detachment"
+},
+"correctAnswer": "A",
+"correctAnswerText": "Severe hepatic injury",
+"rationale": "Propylthiouracil carries a boxed warning for severe liver injury, including acute liver failure. Methimazole is generally preferred for routine treatment when suitable; clinical circumstances can justify propylthiouracil, so the comparison is not an absolute restriction.",
+"choiceRationales": {
+"A": "Propylthiouracil has a boxed warning for severe liver injury and acute liver failure.",
+"B": "Ototoxicity is not the principal boxed-warning concern for propylthiouracil.",
+"C": "Pulmonary fibrosis is not the established boxed-warning toxicity of this drug.",
+"D": "Retinal detachment is not the recognized reason for restricting propylthiouracil use."
+},
+"questionBankCategory": "GENERATED",
+"origin": "GENERATED",
+"generationSource": "Independently authored original study practice. Clinical verification: FDA prescribing information via DailyMed — https://dailymed.nlm.nih.gov/dailymed/drugInfo.cfm?setid=a251e4cb-01f1-4fd8-bd30-362126b85073",
+"bookTitle": "",
+"bookEdition": "",
+"bookChapter": ""
 }
 ],
 "Thioamide adverse effects: agranulocytosis and rash": [
@@ -37026,6 +37142,35 @@
 "bookEdition": "16e",
 "bookChapter": "Ch. 38, 42 Thyroid & Bone Mineral Drugs",
 "highYieldBatch": true
+},
+{
+"id": "PHA-GEN-20261225-THY-003",
+"subject": "PHARMA",
+"topic": "Thyroid Hormones, Anti-Thyroid & Anti-Osteoporosis Agents",
+"lectureLabel": "Thyroid Hormones, Anti-Thyroid & Anti-Osteoporosis Agents",
+"questionType": "MCQ",
+"stem": "An adult with osteoporosis asks about stopping denosumab after several uneventful doses. Which outcome explains why a transition plan to another antiresorptive may be needed?",
+"choices": {
+"A": "Persistent bone retention of the drug prevents any rebound",
+"B": "Bone turnover remains suppressed indefinitely after the last dose",
+"C": "The main risk is a delayed increase in thyroid hormone synthesis",
+"D": "Rebound bone turnover with increased vertebral fracture risk"
+},
+"correctAnswer": "D",
+"correctAnswerText": "Rebound bone turnover with increased vertebral fracture risk",
+"rationale": "Denosumab suppresses osteoclast activity by inhibiting RANKL. Discontinuation may produce rebound bone turnover and vertebral fractures, so an appropriate transition plan should be discussed before stopping.",
+"choiceRationales": {
+"A": "Unlike bisphosphonates, denosumab does not provide a prolonged skeletal retention effect.",
+"B": "The antiresorptive action wanes after discontinuation.",
+"C": "Thyroid hormone synthesis is not the mechanism of the post-discontinuation effect.",
+"D": "Loss of reversible RANKL inhibition can lead to rebound bone resorption and vertebral fractures."
+},
+"questionBankCategory": "GENERATED",
+"origin": "GENERATED",
+"generationSource": "Independently authored original study practice. Clinical verification: FDA prescribing information via DailyMed — https://dailymed.nlm.nih.gov/dailymed/drugInfo.cfm?setid=49e5afe9-a0c7-40c4-af9f-f287a80c5c88",
+"bookTitle": "",
+"bookEdition": "",
+"bookChapter": ""
 }
 ],
 "Bone-forming agents: teriparatide, abaloparatide, romosozumab": [
