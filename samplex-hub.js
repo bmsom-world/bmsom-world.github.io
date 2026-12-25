@@ -670,9 +670,13 @@
   function isSamplex(q) {
     var cat = String(q && q.questionBankCategory || '').trim().toUpperCase();
     if (SAMPLEX_CAT[cat]) return true;
-    if (GENERATED_CAT[cat]) return false;
-    var tbl = String(q && q.sourceTable || '').trim().toUpperCase();
-    if (GENERATED_TABLE[tbl]) return false;
+    if (GENERATED_CAT[cat] || cat === 'GENERATED_PRACTICE') return false;
+    /* Dec 25: written practice and textbook question-bank items are not samplex, even when their
+       category is blank; the table name is matched with spaces too ("Generated Questions"). */
+    var org = String(q && q.origin || '').trim().toUpperCase();
+    if (org === 'GENERATED' || org === 'BOOK_QBANK' || org === 'TRANS_GENERATED') return false;
+    var tbl = String(q && q.sourceTable || '').trim().toUpperCase().replace(/[\s-]+/g, '_');
+    if (GENERATED_TABLE[tbl] && !/^ORIGINAL|^MODIFIED/.test(org)) return false;
     if (String(q && q.sbrFlag) === 'true' || q && q.sbrFlag === true) return false;
     return true;
   }
