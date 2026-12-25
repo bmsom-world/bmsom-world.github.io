@@ -35318,6 +35318,35 @@
 "bookTitle": "Katzung's Basic & Clinical Pharmacology",
 "bookEdition": "16e",
 "bookChapter": "Ch. 62 Drugs Used in the Treatment of Gastrointestinal Diseases"
+},
+{
+"id": "PHA-GEN-20261225-GI-003",
+"subject": "PHARMA",
+"topic": "GI Drugs & Pharmaconutrition",
+"lectureLabel": "GI Drugs & Pharmaconutrition",
+"questionType": "MCQ",
+"stem": "An adult receiving stable procainamide starts cimetidine. Procainamide exposure rises without a change in glomerular filtration. Which mechanism best explains the interaction?",
+"choices": {
+"A": "Competition for renal tubular secretion",
+"B": "Increased glomerular filtration",
+"C": "Induction of hepatic metabolism",
+"D": "Reduced intestinal absorption"
+},
+"correctAnswer": "A",
+"correctAnswerText": "Competition for renal tubular secretion",
+"rationale": "Cimetidine can compete for renal organic-cation tubular secretion, reducing procainamide clearance and increasing exposure. This pharmacokinetic interaction has been demonstrated in clinical studies; the magnitude varies and requires individualized medication review.",
+"choiceRationales": {
+"A": "Cimetidine can inhibit renal tubular secretion of procainamide, lowering renal clearance.",
+"B": "Increased glomerular filtration would tend to increase clearance, not explain this exposure rise.",
+"C": "Metabolic induction would generally lower exposure of a metabolized substrate.",
+"D": "Reduced absorption would tend to lower exposure, not increase it."
+},
+"questionBankCategory": "GENERATED",
+"origin": "GENERATED",
+"generationSource": "Independently authored original study practice. Clinical verification: Primary clinical pharmacokinetic studies via PubMed — https://pubmed.ncbi.nlm.nih.gov/2447687/ ; https://pubmed.ncbi.nlm.nih.gov/6204803/",
+"bookTitle": "",
+"bookEdition": "",
+"bookChapter": ""
 }
 ],
 "PPI vs H2 blocker: target pH and which to use": [
@@ -36088,6 +36117,31 @@
 "bookEdition": "16e",
 "bookChapter": "Ch. 62 Drugs Used in GI Diseases",
 "highYieldBatch": true
+},
+{
+"id": "PHA-GEN-20261225-GI-004",
+"subject": "PHARMA",
+"topic": "GI Drugs & Pharmaconutrition",
+"lectureLabel": "GI Drugs & Pharmaconutrition",
+"questionType": "TRUE_FALSE",
+"stem": "Loperamide is an appropriate stand-alone symptomatic treatment for an adult with acute diarrhea accompanied by visible blood and high fever.",
+"choices": {
+"A": "True",
+"B": "False"
+},
+"correctAnswer": "B",
+"correctAnswerText": "False",
+"rationale": "The loperamide prescribing information contraindicates use in acute dysentery characterized by blood in stool and high fever. Inflammatory or invasive diarrhea requires appropriate assessment and management, including attention to hydration and cause.",
+"choiceRationales": {
+"A": "Acute bloody, febrile diarrhea can reflect an invasive or inflammatory cause and is not a situation for stand-alone loperamide treatment.",
+"B": "Avoiding antimotility monotherapy and obtaining clinical assessment is appropriate in this context."
+},
+"questionBankCategory": "GENERATED",
+"origin": "GENERATED",
+"generationSource": "Independently authored original study practice. Clinical verification: FDA prescribing information via DailyMed — https://www.dailymed.nlm.nih.gov/dailymed/drugInfo.cfm?setid=d358a9c1-47fa-424c-8cc0-24010cfb7ee3",
+"bookTitle": "",
+"bookEdition": "",
+"bookChapter": ""
 }
 ],
 "IBS and ulcerative colitis": [
@@ -38441,6 +38495,35 @@
 "bookTitle": "Katzung's Basic & Clinical Pharmacology",
 "bookEdition": "16e",
 "bookChapter": "Ch. 41 Pancreatic Hormones & Antidiabetic Drugs"
+},
+{
+"id": "PHA-GEN-20261225-DM-002",
+"subject": "PHARMA",
+"topic": "Pancreatic Hormones and Anti-Diabetic Drugs",
+"lectureLabel": "Pancreatic Hormones and Anti-Diabetic Drugs",
+"questionType": "MCQ",
+"stem": "After starting acarbose, an adult reports postprandial abdominal bloating and excessive gas. Which mechanism best explains this adverse effect?",
+"choices": {
+"A": "Increased glucose uptake by skeletal muscle",
+"B": "Excess insulin causing hepatic lipogenesis",
+"C": "Undigested carbohydrates reaching the colon and undergoing fermentation",
+"D": "Inhibition of renal glucose reabsorption"
+},
+"correctAnswer": "C",
+"correctAnswerText": "Undigested carbohydrates reaching the colon and undergoing fermentation",
+"rationale": "Acarbose inhibits intestinal alpha-glucosidase enzymes, delaying carbohydrate hydrolysis. Carbohydrates reaching the colon are fermented by bacteria, explaining common gastrointestinal symptoms such as gas and bloating.",
+"choiceRationales": {
+"A": "Increased peripheral glucose uptake is not the cause of acarbose-related intestinal gas.",
+"B": "Acarbose does not directly stimulate insulin secretion or hepatic lipogenesis.",
+"C": "Delayed carbohydrate digestion allows more substrate to reach colonic bacteria, producing gas.",
+"D": "Renal glucose reabsorption is the target of SGLT2 inhibitors, not acarbose."
+},
+"questionBankCategory": "GENERATED",
+"origin": "GENERATED",
+"generationSource": "Independently authored original study practice. Clinical verification: FDA prescribing information via DailyMed — https://www.dailymed.nlm.nih.gov/dailymed/fda/fdaDrugXsl.cfm?setid=d1b627e1-d78d-47dd-93f5-2bf4998466ba",
+"bookTitle": "",
+"bookEdition": "",
+"bookChapter": ""
 }
 ],
 "GLP-1 receptor agonists: actions, weight loss and adverse effects": [
@@ -38529,6 +38612,35 @@
 "bookEdition": "16e",
 "bookChapter": "Ch. 41 Pancreatic Hormones & Antidiabetic Drugs",
 "highYieldBatch": true
+},
+{
+"id": "PHA-GEN-20261225-DM-003",
+"subject": "PHARMA",
+"topic": "Pancreatic Hormones and Anti-Diabetic Drugs",
+"lectureLabel": "Pancreatic Hormones and Anti-Diabetic Drugs",
+"questionType": "MCQ",
+"stem": "An adult with established severe gastroparesis is being evaluated for a new glucose-lowering medication. Which listed drug is specifically not recommended in this setting because it delays gastric emptying?",
+"choices": {
+"A": "Sitagliptin",
+"B": "Semaglutide",
+"C": "Empagliflozin",
+"D": "Pioglitazone"
+},
+"correctAnswer": "B",
+"correctAnswerText": "Semaglutide",
+"rationale": "Semaglutide delays gastric emptying, and its prescribing information states that use is not recommended in patients with severe gastroparesis. Selection of any alternative also depends on individual contraindications and comorbidities.",
+"choiceRationales": {
+"A": "Sitagliptin is a DPP-4 inhibitor and does not carry the same specific severe-gastroparesis recommendation in this comparison.",
+"B": "Semaglutide is a GLP-1 receptor agonist that delays gastric emptying and is not recommended in severe gastroparesis.",
+"C": "Empagliflozin acts through renal SGLT2 inhibition.",
+"D": "Pioglitazone acts through PPAR-gamma; it has different patient-specific risks."
+},
+"questionBankCategory": "GENERATED",
+"origin": "GENERATED",
+"generationSource": "Independently authored original study practice. Clinical verification: FDA prescribing information via DailyMed — https://dailymed.nlm.nih.gov/dailymed/drugInfo.cfm?setid=adec4fd2-6858-4c99-91d4-531f5f2a2d79",
+"bookTitle": "",
+"bookEdition": "",
+"bookChapter": ""
 }
 ],
 "DPP-4 inhibitors: incretin prolongation, renal dosing, low hypoglycemia": [
@@ -38711,6 +38823,35 @@
 "bookEdition": "16e",
 "bookChapter": "Ch. 41 Pancreatic Hormones & Antidiabetic Drugs",
 "highYieldBatch": true
+},
+{
+"id": "PHA-GEN-20261225-DM-001",
+"subject": "PHARMA",
+"topic": "Pancreatic Hormones and Anti-Diabetic Drugs",
+"lectureLabel": "Pancreatic Hormones and Anti-Diabetic Drugs",
+"questionType": "MCQ",
+"stem": "A patient taking empagliflozin is scheduled for elective surgery associated with prolonged fasting. How long before the procedure should the drug be withheld, if possible, according to its prescribing information?",
+"choices": {
+"A": "Only on the morning of surgery",
+"B": "At least 3 days beforehand",
+"C": "12 hours beforehand",
+"D": "Continue through the fasting period"
+},
+"correctAnswer": "B",
+"correctAnswerText": "At least 3 days beforehand",
+"rationale": "SGLT2 inhibitors can be associated with ketoacidosis despite modest blood glucose elevations, particularly with fasting or surgical stress. The empagliflozin label recommends withholding it for at least 3 days before surgery or procedures associated with prolonged fasting, if possible, and resuming when the patient is clinically stable and eating. This is a reference-label study question.",
+"choiceRationales": {
+"A": "Holding it only on the morning of surgery does not meet the label's recommended interval.",
+"B": "Withholding at least 3 days helps reduce perioperative ketoacidosis risk.",
+"C": "A 12-hour interval is shorter than the recommended precaution.",
+"D": "Continued use during prolonged fasting may increase ketoacidosis risk."
+},
+"questionBankCategory": "GENERATED",
+"origin": "GENERATED",
+"generationSource": "Independently authored original study practice. Clinical verification: FDA prescribing information via DailyMed — https://www.dailymed.nlm.nih.gov/dailymed/drugInfo.cfm?setid=faf3dd6a-9cd0-39c2-0d2e-232cb3f67565",
+"bookTitle": "",
+"bookEdition": "",
+"bookChapter": ""
 }
 ],
 "Comparing classes: HbA1c drop, weight and hypoglycemia risk": [
