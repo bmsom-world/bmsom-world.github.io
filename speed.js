@@ -9,6 +9,8 @@
 (function () {
   'use strict';
   var W = window, CONC = 8, TRIES = 4;
+  var quota = Object.create(null);
+  function quotaFor(subject) { var hit=quota[subject]; return !!hit && hit.key===W.bmsomQCacheMetaKey_(subject) && W.bmsomCanReadPackedQuiz_(); }
   function ready() {
     return typeof W.bmsomQCacheSync_ === 'function' && typeof W.bmsomQCacheMetaKey_ === 'function' &&
       typeof W.bmsomQCacheReadyFile_ === 'function' && typeof W.bmsomQCacheTx_ === 'function' &&
@@ -36,7 +38,7 @@
   function sync(subject) {
     subject = String(subject || '').toUpperCase();
     var busy = W.bmsomQCacheSyncing_;
-    if (!subject || busy[subject] || !W.bmsomCanReadPackedQuiz_()) return;
+    if (!subject || busy[subject] || !W.bmsomCanReadPackedQuiz_() || quotaFor(subject)) return;
     busy[subject] = true;
     var key = W.bmsomQCacheMetaKey_(subject);
     rpc('getQuestionCacheManifest', [subject]).then(function (man) {
@@ -54,20 +56,26 @@
             });
           }
           function worker() {
+            if (quotaFor(subject)) return Promise.resolve();
             var i = todo.shift();
             if (i == null) return Promise.resolve();
             return block(subject, man.file, i, 0).then(function (b) {
+              if (quotaFor(subject)) return;
               return W.bmsomQCacheTx_('q', 'readwrite', function (s) {
                 (b.questions || []).forEach(function (q) { s.put({ f: man.file, q: q }, subject + '|' + q.id); });
               }).then(function () {
                 done.push(i);
-                clearTimeout(saveT); saveT = setTimeout(saveMeta, 400);
+                clearTimeout(saveT); saveT = setTimeout(function () { saveMeta().catch(function (err) { if (err && err.name === 'QuotaExceededError') quota[subject]={key:key}; console.warn('question cache checkpoint',subject,err); }); }, 400);
               });
             }, function (err) {
               failed++; console.warn('question cache block', subject, i, err);
               /* Several blocks in a row failing means the connection or the
                  server is down: stop and resume on the next visit. */
               if (failed >= 6) todo.length = 0;
+            }).catch(function(err) {
+              if (!(err && err.name==='QuotaExceededError')) throw err;
+              if (!quotaFor(subject)) console.warn('question cache sync',subject,err);
+              quota[subject]={key:key};todo.length=0;clearTimeout(saveT);
             }).then(worker);
           }
           W.bmsomQCacheMem_[key] = '';
@@ -76,6 +84,7 @@
             return Promise.all(ws);
           }).then(function () {
             clearTimeout(saveT);
+            if (quotaFor(subject)) return;
             if (failed || done.length < man.blocks) return saveMeta();
             return W.bmsomQCacheTx_('meta', 'readwrite', function (s) {
               s.put({ file: man.file, complete: true, at: Date.now(), count: man.count }, key);
@@ -83,8 +92,40 @@
           });
         });
       });
-    }).catch(function (err) { console.warn('question cache sync', subject, err); })
+    }).catch(function (err) { if (err && err.name === 'QuotaExceededError') quota[subject]={key:key}; console.warn('question cache sync', subject, err); })
       .then(function () { busy[subject] = false; });
+  }
+  /* Storage exhaustion is not a bank failure. The existing authorized block route
+     can be read one block at a time without writing anything to this browser.
+     Validate current subject/account before every request and callback. */
+  function volatileRead(subject, onBlock, isCurrent) {
+    var key=W.bmsomQCacheMetaKey_(subject);
+    function active() { return (!isCurrent || isCurrent()) && W.bmsomCanReadPackedQuiz_() && key===W.bmsomQCacheMetaKey_(subject); }
+    if (!quotaFor(subject) || !active()) return Promise.reject(new Error('Question bank is no longer current'));
+    return rpc('getQuestionCacheManifest',[subject]).then(function(man) {
+      if (!active()) return false;
+      if (!man || !man.file || !Number.isSafeInteger(Number(man.blocks)) || Number(man.blocks)<1 || !Number.isSafeInteger(Number(man.count)) || Number(man.count)<1) throw new Error('Invalid question bank manifest');
+      var i=0;
+      function readCurrentBlock(index,attempt) {
+        if (!active()) return Promise.resolve(null);
+        return rpc('getQuestionCacheBlock',[subject,man.file,index]).then(W.bmsomQCacheUnzip_).catch(function(err){
+          if (!active()) return null;
+          if (attempt+1>=TRIES) throw err;
+          return wait(800*Math.pow(2,attempt)+Math.random()*400).then(function(){return readCurrentBlock(index,attempt+1);});
+        });
+      }
+      function next() {
+        if (!active()) return Promise.resolve(false);
+        if (i>=man.blocks) return Promise.resolve(true);
+        return readCurrentBlock(i++,0).then(function(b) {
+          if (!active()) return false;
+          if (!b || !Array.isArray(b.questions)) throw new Error('Invalid question bank block');
+          onBlock(b.questions,man);
+          return next();
+        });
+      }
+      return next();
+    });
   }
   /* Drop questions this browser kept from older banks whose ids no longer exist, so they stop
      showing as extra copies. */
@@ -103,6 +144,8 @@
     if (W.bmsomQCacheSync_.__fast) return true;
     sync.__fast = true;
     W.bmsomQCacheSync_ = sync;
+    W.bmsomQCacheQuotaFor_ = quotaFor;
+    W.bmsomQCacheReadVolatile_ = volatileRead;
     return true;
   }
   if (!install()) {

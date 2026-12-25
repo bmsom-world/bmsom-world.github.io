@@ -2085,6 +2085,34 @@
     return String(q && (q.topic || q.lectureLabel) || '').trim() || 'Unsorted';
   }
 
+  function streamQuotaSubject(subj,onProgress,onPartial,isCurrent) {
+    var ids=Object.create(null), by=Object.create(null), count=0, expected=0, displayed=0;
+    function result(complete,error) {
+      var rows=Object.keys(by).map(function(id){return by[id];});
+      rows.prepared=true; rows.volatile=true; rows.complete=complete;
+      if(error)rows.loadFailure=error;
+      return rows;
+    }
+    return window.bmsomQCacheReadVolatile_(subj,function(rows,man){
+      expected=Number(man.count);
+      rows.forEach(function(q) {
+        if(!q || q.id==null || !String(q.id).trim())throw new Error('Question id missing');
+        var id=String(q.id); if(!ids[id]) {ids[id]=true;count++;}
+        if(count>expected)throw new Error('Question bank count mismatch');
+        if(!/^_/.test(String(q.sourceTable||'').trim()) && isSamplex(q)) by[id]=prep(q,count-1,subj);
+        else delete by[id];
+      });
+      onProgress(count,true);
+      var n=Object.keys(by).length;
+      if(onPartial && n && (!displayed || n>=2.5*displayed)) {
+        displayed=n;onPartial(result(false));
+      }
+    },isCurrent).then(function(done) {
+      if(!done)return result(false);
+      if(count!==expected)return result(false,'Question bank count mismatch');
+      return result(true);
+    }).catch(function(err){return result(false,String(err&&err.message||'Could not load the entire question bank'));});
+  }
   function loadSubject(subj, onProgress, onPartial, isCurrent) {
     var manifest = year3Subject(subj) && typeof window.__bmsomCallServer === 'function' ?
       Promise.race([window.__bmsomCallServer('getQuestionCacheManifest', [subj]), new Promise(function (_, reject) { setTimeout(function () { reject(new Error('Question bank check timed out')); }, 15000); })]) : Promise.resolve(null);
@@ -2092,12 +2120,18 @@
       if (year3Subject(subj) && (!man || !man.file || !man.blocks || man.count === 0)) { var empty=[]; empty.complete=true; return empty; }
       return openDb().then(function (db) {
       try { if (typeof window.bmsomQCacheSync_ === 'function') window.bmsomQCacheSync_(subj); } catch (e) {}
-      var last = -1, same = 0, t0 = Date.now(), partialAt = 0;
+      var last = -1, same = 0, t0 = Date.now(), partialAt = 0, partialReading=false, ended=false;
       var ready = typeof window.bmsomQCacheReadyFile_ === 'function' ? window.bmsomQCacheReadyFile_ : null;
       return seedLessons(subj).then(function () {
       return new Promise(function (resolve) {
         (function poll() {
-          if (isCurrent && !isCurrent()) { db.close(); resolve([]); return; }
+          if (isCurrent && !isCurrent()) { ended=true; db.close(); resolve([]); return; }
+          if (typeof window.bmsomQCacheQuotaFor_==='function' && window.bmsomQCacheQuotaFor_(subj) &&
+              typeof window.bmsomQCacheReadVolatile_==='function') {
+            ended=true;db.close();
+            resolve(streamQuotaSubject(subj,onProgress,onPartial,isCurrent));
+            return;
+          }
           Promise.all([countFor(db, subj), ready ? Promise.resolve(ready(subj)).catch(function () { return ''; }) : Promise.resolve(null)]).then(function (got) {
             var n = got[0], done = got[1];
             onProgress(n);
@@ -2106,16 +2140,17 @@
             var waited = Date.now() - t0;
             var settled = ready ? (!!done && n > 0 && same >= 1) : (n > 0 && same >= 5);
             if (settled || waited > 300000 || (!n && waited > 120000)) {
-              readAll(db, subj, settled && typeof done === 'string' ? done : '').then(function (rows) { db.close(); rows.complete = settled; resolve(rows); });
+              ended=true;readAll(db, subj, settled && typeof done === 'string' ? done : '').then(function (rows) { db.close(); rows.complete = settled; resolve(rows); });
               return;
             }
             /* On a first visit the bank arrives in blocks over a minute or
                two. Show what has arrived so far instead of a blank wait, and
                refresh it as more lands; the full set replaces it at the end. */
-            if (onPartial && n >= 300 && n >= partialAt * 2.5) {
-              partialAt = n;
-              readAll(db, subj).then(function (rows) { rows.complete = false; onPartial(rows); }).then(function () { setTimeout(poll, 1200); });
-              return;
+            if (onPartial && !partialReading && n >= 300 && n >= partialAt * 2.5) {
+              partialAt=n;partialReading=true;
+              readAll(db,subj).then(function(rows){
+                if(!ended && (!isCurrent || isCurrent())) { rows.complete=false;onPartial(rows); }
+              }).catch(function(err){console.warn('Question bank preview',subj,err);}).then(function(){partialReading=false;});
             }
             setTimeout(poll, 1200);
           });
@@ -4860,25 +4895,29 @@ function comparisonBoxes(parts, neutralFace) {
     var generation = ++loadGeneration, mount = mounted;
     var current = function () { return generation === loadGeneration && mounted === mount && mount && mount.subj === subj; };
     loading = true;
+    if(mount){mount.quotaPartial=false;mount.quotaStream=false;}
     /* Let the lesson list paint first; the hub fills itself in a moment. */
     var idle = window.requestIdleCallback || function (f) { return setTimeout(f, 60); };
     new Promise(function (go) { idle(function () { go(); }, { timeout: 600 }); }).then(function () {
       if (!current()) return [];
       if (PREPPED[subj]) return PREPPED[subj];
       var partialN = 0;
-      return loadSubject(subj, function (n) {
+      return loadSubject(subj, function (n,volatile) {
         if (!current()) return;
-        var l = $('#sxLoad'); if (l) l.textContent = n ? 'Downloading the question bank… ' + n.toLocaleString() + ' so far. Questions appear as soon as the first part arrives.' : 'Loading questions…';
+        var l = $('#sxLoad'); if (l) l.textContent = volatile ? 'Device storage is full. Loading questions directly… '+n.toLocaleString()+' so far.' : n ? 'Downloading the question bank… ' + n.toLocaleString() + ' so far. Questions appear as soon as the first part arrives.' : 'Loading questions…';
         else if (partialN && mounted && mounted.subj === subj) { var sb = $('#sxSub'); if (sb && !/still downloading|checking for updates/.test(sb.textContent)) sb.textContent += ' · still downloading, more questions will appear'; }
       }, function (rows) {
-        var p = rows.filter(isSamplex).map(function (q,i) { return prep(q,i,subj); });
-        if (!p.length || !current()) return;
-        partialN = p.length; show(subj, p, true);
-      }, current).then(function (rows) { var p = rows.filter(isSamplex).map(function (q,i) { return prep(q,i,subj); }); if (p.length && rows.complete !== false) PREPPED[subj] = p; return p; });
+        var p = rows.prepared ? rows : rows.filter(isSamplex).map(function (q,i) { return prep(q,i,subj); });
+        if (!p.length || !current() || (rows.volatile && p.length<partialN)) return;
+        if(rows.volatile)mount.quotaStream=true;
+        partialN = p.length; show(subj,p,rows.volatile ? 'quota-stream' : true);
+      }, current).then(function (rows) { var p = rows.prepared ? rows : rows.filter(isSamplex).map(function (q,i) { return prep(q,i,subj); }); if (p.length && rows.complete !== false && !rows.volatile) PREPPED[subj] = p; return p; });
     }).then(function (prepped) {
       if (!current()) return;
       loading = false;
-      show(subj, prepped, false);
+      mount.quotaStream=false;
+      mount.quotaPartial=!!(prepped.volatile && prepped.complete===false);
+      show(subj,prepped,mount.quotaPartial ? 'quota-partial' : false);
     }).catch(function () {
       if (!current()) return;
       loading = false;
@@ -4887,6 +4926,8 @@ function comparisonBoxes(parts, neutralFace) {
   }
   function show(subj, prepped, partial) {
       if (!mounted || mounted.subj !== subj) return;
+      if(mounted.quotaPartial)partial='quota-partial';
+      else if(mounted.quotaStream)partial='quota-stream';
       D = prepped.slice();
       D.sort(function (a, b) { return yearRank(b.yr) - yearRank(a.yr) || (a.ex < b.ex ? -1 : a.ex > b.ex ? 1 : 0) || (a.id < b.id ? -1 : a.id > b.id ? 1 : 0); });
       D.forEach(function (q, i) { q.o = i; q.as = (q.ex || 'Unlabeled assessment') + (yearRank(q.yr) > 0 ? ' — ' + q.yr : ''); });
@@ -4913,10 +4954,11 @@ function comparisonBoxes(parts, neutralFace) {
       if (owner()) { roundApply(roundSlot(subj, owner())); roundPull(false); }
       var yrs = YRO.filter(function (y) { return yearRank(y) > 0; });
       if (/sxdbg/.test(location.search) && window.__sxDbg) setTimeout(function () { var sb = $('#sxSub'); if (sb) sb.textContent += ' | dbg ' + JSON.stringify(window.__sxDbg); }, 50);
-      $('#sxSub').textContent = D.length ? (D.length.toLocaleString() + ' questions · ' + TPO.length + ' lessons · ' + EXO.length + ' assessments' + (yrs.length ? ' · Batches ' + yearRank(yrs[yrs.length - 1]) + '–' + yearRank(yrs[0]) : '') + (partial ? (warmCopy(subj, D.length) ? ' · checking for updates' : ' · still downloading, more questions will appear') : '')) : 'No questions loaded yet.';
+      $('#sxSub').textContent = D.length ? (D.length.toLocaleString() + ' questions · ' + TPO.length + ' lessons · ' + EXO.length + ' assessments' + (yrs.length ? ' · Batches ' + yearRank(yrs[yrs.length - 1]) + '–' + yearRank(yrs[0]) : '') + (partial ? (partial==='quota-stream' ? ' · loading directly (device storage full)' : warmCopy(subj, D.length) ? ' · checking for updates' : ' · still downloading, more questions will appear') : '')) : 'No questions loaded yet.';
+      if(partial==='quota-partial' && D.length) { var notice=$('#sxSub'); notice.textContent=notice.textContent.replace(/ · (?:still downloading, more questions will appear|checking for updates)$/,'')+' · Partial bank (download interrupted) '; var retry=document.createElement('button');retry.className='sxBtn';retry.id='sxRetry';retry.textContent='Try again';notice.appendChild(retry); }
       if (!D.length) {
         $('#sxFilters').hidden = false;
-        $('#sxFilters').innerHTML = '<div class="sxEmpty">' + (year3Subject(subj) ? 'No published Samplex questions were returned for this Year 3 subject. Check again after its question bank is published.' : 'No questions have reached this device yet. The first time you open a subject, its question bank can take a minute to download.') + '<br><button class="sxBtn" id="sxRetry">Try again</button></div>';
+        $('#sxFilters').innerHTML = '<div class="sxEmpty">' + (partial==='quota-partial' ? 'The question bank download was interrupted. Try again to load the bank.' : year3Subject(subj) ? 'No published Samplex questions were returned for this Year 3 subject. Check again after its question bank is published.' : 'No questions have reached this device yet. The first time you open a subject, its question bank can take a minute to download.') + '<br><button class="sxBtn" id="sxRetry">Try again</button></div>';
         return;
       }
       all(delayedTopicResume());
