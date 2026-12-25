@@ -737,7 +737,7 @@
 },
 "correctAnswer": "A",
 "correctAnswerText": "Larger, with a longer half-life",
-"rationale": "Lipid-soluble drugs distribute into adipose tissue. More fat raises Vd, and since half-life is 0.693 × Vd / CL, the half-life lengthens.",
+"rationale": "Lipid-soluble drugs distribute into adipose tissue. More fat raises Vd, and since half-life is \\(\\frac{0.693 \\times V_d}{CL}\\), the half-life lengthens.",
 "choiceRationales": {
 "A": "**<u>Lipophilic</u>** drugs gain Vd and half-life in obesity.",
 "B": "Fat increases, not decreases, the Vd of **<u>lipophilic</u>** drugs.",
@@ -1566,10 +1566,10 @@
 "correctAnswerText": "It is unchanged",
 "rationale": "\\(t_{1/2} = \\frac{0.693 \\times V_d}{CL}\\). Halving both leaves the ratio, and so the half-life, the same. Css would still rise because clearance fell.",
 "choiceRationales": {
-"A": "**<u>It halves</u>**, **<u>It doubles</u>** and **<u>It increases fourfold</u>**: Half-life depends on Vd/CL, which stays the same when both fall by half.",
-"B": "**<u>It halves</u>**, **<u>It doubles</u>** and **<u>It increases fourfold</u>**: Half-life depends on Vd/CL, which stays the same when both fall by half.",
+"A": "**<u>It halves</u>**, **<u>It doubles</u>** and **<u>It increases fourfold</u>**: Half-life depends on \\(\\frac{V_d}{CL}\\), which stays the same when both fall by half.",
+"B": "**<u>It halves</u>**, **<u>It doubles</u>** and **<u>It increases fourfold</u>**: Half-life depends on \\(\\frac{V_d}{CL}\\), which stays the same when both fall by half.",
 "C": "**<u>It is unchanged</u>**: Halving both Vd and CL leaves their ratio, and so the half-life, unchanged.",
-"D": "**<u>It halves</u>**, **<u>It doubles</u>** and **<u>It increases fourfold</u>**: Half-life depends on Vd/CL, which stays the same when both fall by half."
+"D": "**<u>It halves</u>**, **<u>It doubles</u>** and **<u>It increases fourfold</u>**: Half-life depends on \\(\\frac{V_d}{CL}\\), which stays the same when both fall by half."
 },
 "questionBankCategory": "GENERATED",
 "origin": "GENERATED",
@@ -2712,7 +2712,7 @@
 "correctAnswerText": "Maximal efficacy (Emax)",
 "rationale": "A graded curve plots the size of the response in one subject or tissue against dose, so it shows Emax and EC50. Quantal curves plot the percentage of a population that shows an all-or-none effect, giving ED50, TD50 and LD50, from which the therapeutic index is calculated.",
 "choiceRationales": {
-"A": "The therapeutic index (TD50/ED50) uses **<u>quantal</u>** data.",
+"A": "The therapeutic index (\\(\\frac{TD_{50}}{ED_{50}}\\)) uses **<u>quantal</u>** data.",
 "B": "TD50 comes from a **<u>quantal</u>** curve of a toxic all-or-none effect.",
 "C": "**<u>Emax</u>** is the plateau of a graded curve.",
 "D": "LD50 comes from a **<u>quantal</u>** curve of death in a population."
@@ -3089,7 +3089,7 @@
 },
 "correctAnswer": "C",
 "correctAnswerText": "X has the larger therapeutic index",
-"rationale": "Therapeutic index = TD50/ED50. Drug X has 100/10 = 10, Drug Y has 60/20 = 3, so X has the wider safety margin. X is also more potent (lower ED50).",
+"rationale": "Therapeutic index = \\(\\frac{TD_{50}}{ED_{50}}\\). Drug X has \\(\\frac{100}{10}\\) = 10, Drug Y has \\(\\frac{60}{20}\\) = 3, so X has the wider safety margin. X is also more potent (lower ED50).",
 "choiceRationales": {
 "A": "Y has the higher ED50, so it is **<u>less potent</u>**.",
 "B": "The ratios are 10 and 3, **<u>not equal</u>**.",
