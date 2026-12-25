@@ -5708,11 +5708,11 @@
 },
 "correctAnswer": "A",
 "correctAnswerText": "0.3–0.5 mg IM, 1:1000",
-"rationale": "Intramuscular epinephrine 0.3 to 0.5 mg of 1 mg/mL (1:1000) into the thigh is first-line; IV boluses are reserved for cardiac arrest because of arrhythmia risk.",
+"rationale": "IM epinephrine in the anterolateral thigh is the first-line route for most adults with anaphylaxis; 0.3–0.5 mg of 1 mg/mL is the usual adult dose range. A 1 mg IV push is a cardiac-arrest dose, not initial anaphylaxis treatment. Refractory anaphylaxis requires expert monitored treatment, typically a titrated IV infusion; small, titrated IV boluses may be appropriate in selected specialist settings such as perioperative anaphylaxis while an infusion is established (RCUK 2021; epinephrine prescribing information).",
 "choiceRationales": {
 "A": "**<u>IM epinephrine</u>** 1:1000 is first-line.",
 "B": "Inhaled **<u>epinephrine</u>** does not treat shock.",
-"C": "1 mg IV is the **<u>cardiac</u>** arrest dose.",
+"C": "A 1 mg IV push is a **<u>cardiac arrest</u>** dose, not routine initial anaphylaxis treatment. IV treatment outside arrest requires experienced specialists and close monitoring.",
 "D": "Oral **<u>epinephrine</u>** is inactivated."
 },
 "questionBankCategory": "GENERATED",
@@ -20513,9 +20513,9 @@
 },
 "correctAnswer": "B",
 "correctAnswerText": "Indomethacin",
-"rationale": "Indomethacin and naproxen are standard choices; aspirin is avoided.",
+"rationale": "Indomethacin and naproxen are classic NSAID options for acute gout flares, with the choice guided by comorbidity and contraindications. Low-dose aspirin is not a flare treatment and may raise serum urate, but it should not routinely be discontinued solely because of gout when it is taken for an appropriate indication (2020 ACR gout guideline).",
 "choiceRationales": {
-"A": "**<u>Aspirin</u>** can raise urate.",
+"A": "Low-dose **<u>aspirin</u>** can raise urate and is not used to treat a flare. The 2020 ACR guideline conditionally recommends against stopping it solely for gout when appropriately indicated.",
 "B": "**<u>Indomethacin</u>** is classic.",
 "C": "**<u>Celecoxib</u>** can be used but is not the classic choice.",
 "D": "Paracetamol is not **<u>anti-inflammatory</u>**."
@@ -25133,10 +25133,10 @@
 },
 "correctAnswer": "B",
 "correctAnswerText": "Speeding antithrombin's action",
-"rationale": "Heparin's chains bridge antithrombin to thrombin and factor Xa, speeding their inactivation. LMWH acts mainly on Xa.",
+"rationale": "Heparin's antithrombin-binding pentasaccharide activates antithrombin, accelerating inactivation of factor Xa. Efficient inhibition of thrombin (factor IIa) also needs a sufficiently long heparin chain to bind both antithrombin and thrombin. LMWH has proportionally greater anti-Xa than anti-IIa activity (PMIDs 11278930, 3782075).",
 "choiceRationales": {
 "A": "Direct thrombin inhibition without antithrombin is the action of **<u>dabigatran</u>** and argatroban.",
-"B": "**<u>Heparin</u>** works through antithrombin.",
+"B": "**<u>Heparin</u>** works through antithrombin: pentasaccharide-induced activation accelerates factor Xa inhibition; long heparin chains can bridge antithrombin and thrombin.",
 "C": "Plasminogen activation is how fibrinolytics such as **<u>alteplase</u>** work.",
 "D": "Blocking **<u>vitamin K epoxide</u>** reductase is warfarin's mechanism."
 },
@@ -25371,11 +25371,11 @@
 },
 "correctAnswer": "A",
 "correctAnswerText": "Idarucizumab",
-"rationale": "Idarucizumab is an antibody fragment that binds dabigatran; andexanet reverses factor Xa inhibitors, protamine reverses heparin and vitamin K reverses warfarin.",
+"rationale": "Idarucizumab is an antibody fragment that specifically binds dabigatran. Vitamin K reverses warfarin's effect; protamine neutralizes unfractionated heparin. Andexanet alfa was a specific reversal agent for apixaban or rivaroxaban in severe bleeding, not dabigatran. The FDA concluded its risks outweighed its benefits; U.S. sales ended December 22, 2025, and its U.S. accelerated approval was withdrawn December 23, 2025. Availability and protocols elsewhere may differ (FDA 2025 safety communication; PRAXBIND prescribing information).",
 "choiceRationales": {
 "A": "**<u>Idarucizumab</u>** binds dabigatran.",
 "B": "**<u>Vitamin K</u>** reverses warfarin.",
-"C": "Andexanet reverses Xa inhibitors.",
+"C": "Andexanet alfa was used to reverse apixaban or rivaroxaban, not dabigatran. Its U.S. approval was withdrawn December 23, 2025 after FDA safety concerns.",
 "D": "**<u>Protamine</u>** reverses heparin."
 },
 "questionBankCategory": "GENERATED",
@@ -26284,9 +26284,9 @@
 },
 "correctAnswer": "A",
 "correctAnswerText": "Stimulates D1 receptors",
-"rationale": "Dopamine effects are dose-dependent: low dose D1 (renal perfusion), intermediate β1 (inotropy), high dose α1 (vasoconstriction, like norepinephrine).",
+"rationale": "Dopamine's predominant receptor effects vary with dose and overlap: lower-dose D1 stimulation can dilate renal and mesenteric vessels, intermediate-dose beta1 stimulation increases inotropy, and higher-dose alpha1 stimulation causes vasoconstriction. The renal hemodynamic effect does not mean clinical kidney protection: low-dose dopamine is not recommended to prevent or treat AKI (KDIGO 2012, recommendation 3.5.1).",
 "choiceRationales": {
-"A": "**<u>Stimulates D1 receptors</u>**: Low-dose D1 stimulation dilates renal and mesenteric vessels and promotes natriuresis.",
+"A": "**<u>Stimulates D1 receptors</u>**: At low doses dopamine can dilate renal and mesenteric vessels and promote natriuresis. This does not improve clinical AKI outcomes or justify renal-protective dopamine.",
 "B": "**<u>Stimulates α1 receptors, causing vasoconstriction</u>**: α1 vasoconstriction occurs at high doses.",
 "C": "**<u>Blocks β1 receptors, slowing the heart</u>**: Dopamine stimulates, not blocks, β1 receptors at intermediate doses.",
 "D": "**<u>Inhibits phosphodiesterase 3</u>**: PDE3 inhibition is milrinone."
@@ -26812,11 +26812,11 @@
 },
 "correctAnswer": "A",
 "correctAnswerText": "Hydralazine, an arteriolar dilator",
-"rationale": "Lecture rule: dyspnea from high filling pressure → long-acting nitrates (veins, preload); fatigue from low output → hydralazine (arterioles, afterload).",
+"rationale": "As a pharmacodynamic comparison, hydralazine lowers systemic arteriolar resistance (afterload) and may increase forward stroke volume when blood pressure and ventricular function permit; nitrates predominantly reduce venous preload. Fatigue versus dyspnea alone is not a treatment-selection algorithm. In symptomatic HFrEF, hydralazine paired with isosorbide dinitrate has specific guideline-directed indications, not routine hydralazine monotherapy for fatigue (2022 AHA/ACC/HFSA guideline; 2025 AHA/ACC high blood pressure guideline).",
 "choiceRationales": {
-"A": "**<u>Hydralazine</u>** lowers afterload, so stroke volume and output rise.",
+"A": "**<u>Hydralazine</u>** lowers arteriolar afterload, which may improve forward output when clinical hemodynamics permit.",
 "B": "Ivabradine lowers **<u>heart rate</u>**; it is not a vasodilator.",
-"C": "Nitrates lower **<u>preload</u>**; they suit dyspnea from high filling pressure.",
+"C": "Nitrates predominantly lower **<u>preload</u>** and may relieve congestion when appropriate; dyspnea alone does not establish an indication.",
 "D": "Furosemide relieves **<u>congestion</u>**, not low output."
 },
 "questionBankCategory": "GENERATED",
@@ -27843,12 +27843,12 @@
 },
 "correctAnswer": "B",
 "correctAnswerText": "AV nodal blockers",
-"rationale": "Blocking the AV node pushes impulses down the accessory pathway, risking ventricular fibrillation.",
+"rationale": "In pre-excited AF with antegrade accessory-pathway conduction, AV-nodal blockers can promote rapid ventricular conduction through the accessory pathway and precipitate VF. The 2023 ACC/AHA guideline contraindicates digoxin, verapamil, diltiazem, adenosine, amiodarone and beta blockers in this situation; 2026 APHRS advises caution with beta blockers and also avoids IV amiodarone. Stable patients may undergo monitored IV procainamide or ibutilide rhythm conversion; unstable patients need immediate synchronized cardioversion.",
 "choiceRationales": {
-"B": "**<u>AV nodal blockers</u>**: Blocking the AV node pushes impulses down the accessory pathway, risking ventricular fibrillation.",
-"C": "**<u>Synchronized electrical cardioversion</u>**: Cardioversion is safe and is used when the patient is unstable.",
-"A": "**<u>Ibutilide given intravenously</u>** and **<u>Procainamide given intravenously</u>**: These slow accessory pathway conduction and are acceptable in WPW.",
-"D": "**<u>Ibutilide given intravenously</u>** and **<u>Procainamide given intravenously</u>**: These slow accessory pathway conduction and are acceptable in WPW."
+"B": "**<u>AV nodal blockers</u>** may promote preferential accessory-pathway conduction in pre-excited AF, risking a very rapid ventricular response and VF.",
+"C": "**<u>Synchronized electrical cardioversion</u>** is indicated immediately when pre-excited AF produces hemodynamic instability.",
+"A": "**<u>IV ibutilide</u>** or **<u>IV procainamide</u>** are monitored rhythm-conversion options for hemodynamically stable pre-excited AF.",
+"D": "**<u>IV ibutilide</u>** or **<u>IV procainamide</u>** are monitored rhythm-conversion options for hemodynamically stable pre-excited AF."
 },
 "questionBankCategory": "GENERATED",
 "origin": "GENERATED",
@@ -27872,12 +27872,12 @@
 },
 "correctAnswer": "D",
 "correctAnswerText": "Digoxin",
-"rationale": "AV-nodal blockers (digoxin, verapamil, diltiazem, adenosine) favor conduction down the accessory pathway, risking VF; procainamide or ibutilide, or cardioversion, are used.",
+"rationale": "In AF with antegrade accessory-pathway conduction (pre-excited AF), AV-nodal blockers such as digoxin, verapamil, diltiazem and adenosine can precipitate a very rapid ventricular response or VF. IV amiodarone is also avoided. The 2023 ACC/AHA guideline contraindicates beta blockers too; the 2026 APHRS guideline advises caution with beta blockers. In hemodynamically stable pre-excited AF, monitored IV procainamide or ibutilide can restore sinus rhythm; immediate synchronized cardioversion is needed if unstable.",
 "choiceRationales": {
-"A": "Procainamide and ibutilide slow the **<u>accessory pathway</u>** and are used.",
-"B": "Procainamide and ibutilide slow the **<u>accessory pathway</u>** and are used.",
-"C": "Cardioversion is appropriate if **<u>unstable</u>**.",
-"D": "**<u>Digoxin</u>** can speed accessory-pathway conduction."
+"A": "In stable **<u>pre-excited AF</u>**, IV procainamide or ibutilide can be used for rhythm conversion under monitoring.",
+"B": "In stable **<u>pre-excited AF</u>**, IV procainamide or ibutilide can be used for rhythm conversion under monitoring.",
+"C": "Immediate synchronized cardioversion is indicated when the patient is **<u>hemodynamically unstable</u>**.",
+"D": "**<u>Digoxin</u>** slows AV-nodal conduction, allowing preferential accessory-pathway conduction in pre-excited AF and risking VF."
 },
 "questionBankCategory": "GENERATED",
 "origin": "GENERATED",
