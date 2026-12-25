@@ -1700,8 +1700,8 @@
     if (!a || !b || a.length > 80 || b.length > 80 || /^(?:true|false|yes|no)$/i.test(a)) return null;
     var pr = st.replace(QC_LEAD, '').replace(/^\(\s*choose[^)]*\)\s*/i, '').replace(/^[\s:—–-]+/, '').replace(/[\s:]+$/, '');
     pr = pr.charAt(0).toUpperCase() + pr.slice(1);
-    /* Dec 25: shown in the full QC layout: (1) > (2), (1) < (2), equal, can't tell; the source key stays A or B */
-    return { kind: 'qc', two: true, rel: { A: '>', B: '<', C: '=', D: '?' }, by: { '>': 'A', '<': 'B', '=': 'C', '?': 'D' }, prompt: pr, item1: a, item2: b };
+    /* Keep genuine two-choice source items in the QC layout without inventing extra answer choices. */
+    return { kind: 'qc', two: true, rel: { A: '>', B: '<' }, by: { '>': 'A', '<': 'B' }, prompt: pr, item1: a, item2: b };
   }
   function sxQC(q) {
     if (!q || q.open || !q.raw || !q.letters) return null;
@@ -4826,7 +4826,7 @@ function comparisonBoxes(parts, neutralFace) {
   }
   function answer(l) {
     var q = view[idx]; if (asking || !q || sxModifiedErgotamine(q) || S.ans[q.id] || q.open) return;
-    if (q.letters.indexOf(l) < 0) { var qs2 = sxQC(q); if (!(qs2 && qs2.two && (l === 'C' || l === 'D'))) return; }
+    if (q.letters.indexOf(l) < 0) return;
     var ok = l === q.key;
     S.ans[q.id] = { p: l, ok: ok }; record(q, ok); queueAttempt(q, l, ok, shownAt); keepPlace(soft);
   }
