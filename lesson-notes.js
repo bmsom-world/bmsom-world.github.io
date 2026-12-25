@@ -2110,8 +2110,10 @@
        already shown (in the full explanation or under another choice) gets no second copy. */
     var secKey = (sec.n || '') + '|' + sec.t, unitKey = picks.map(function (u) { return u.u; }).join(',');
     /* the very same lines are shown once per card; another part of the same section still shows */
-    var dup = Array.prototype.some.call(card.querySelectorAll('.lnEx[data-units]'), function (e) { return e.getAttribute('data-units') === unitKey; });
-    if (dup || picks.every(function (u) { return mainCovers(card, u); })) { Array.prototype.forEach.call(cuts, function (c) { c.parentNode.removeChild(c); }); return false; }
+    /* a matching item is its own question: compare only with that item's other notes */
+    var scope = t.closest('.sxGRow') || card;
+    var dup = Array.prototype.some.call(scope.querySelectorAll('.lnEx[data-units]'), function (e) { return e.getAttribute('data-units') === unitKey; });
+    if (dup || picks.every(function (u) { return mainCovers(scope, u); })) { Array.prototype.forEach.call(cuts, function (c) { c.parentNode.removeChild(c); }); return false; }
     var body = unitsHtml(S.L, picks); if (!body) return false;
     var ex = document.createElement('div');
     ex.className = 'lnEx lnRoot lnChoiceEx';
@@ -2183,8 +2185,12 @@
     return !!n.querySelector('img, svg, canvas, figure');
   }
   function excerptInto(t, card, stem, S, subj, info) {
-    var key = card.querySelector('.sxBlock.s-key, .s-key');
+    var row = t.closest('.sxGRow');
+    if (row) { var gi = row.querySelector('.sxGItem'); stem = (gi ? gi.textContent : '') + ' ' + stem; }
+    var key = (row || card).querySelector('.sxBlock.s-key, .s-key, .sxGPick.s-ok');
+    if (row && key && key.classList.contains('sxGPick')) { var kt = row.querySelector('.sxGVerdict'); key = kt || key; }
     var own = t.textContent || '';
+    if (row) own = ((t.querySelector('.sxGLead') || t).textContent || '') + ' ' + (key ? key.textContent : '');
     var r = S.rank(stem + ' ' + (key ? key.textContent : '') + ' ' + own + ' ' + own);
     if (!r.length || r[0].sc < 4 || r[0].hit < 3) return false;
     var L = S.L, sec = r[0].u.sec, top = r[0].sc;
@@ -2204,6 +2210,8 @@
     excerptMarks(ex, L, hitU, stem + ' ' + (key ? key.textContent : '') + ' ' + own);
     /* Dec 24: the old "Original explanation" dropdown repeated the notes excerpt, so the original text is
        dropped once an excerpt is shown. Pictures (the book page image, figures) are kept. */
+    /* a matching item's one explanation keeps its text; the notes part goes under it */
+    if (t.classList.contains('sxKeep')) { Array.prototype.forEach.call(t.querySelectorAll('.lnLinkRow'), function (r) { r.parentNode.removeChild(r); }); t.appendChild(ex); t.classList.add('lnHasEx'); return true; }
     Array.prototype.slice.call(t.childNodes).forEach(function (n) { if (!keepNode(n)) t.removeChild(n); });
     var ans = t.querySelector('.sxVrAns');
     if (ans && ans.parentNode === t) t.insertBefore(ex, ans.nextSibling); else t.insertBefore(ex, t.firstChild);

@@ -204,7 +204,7 @@
     '#sxHub .sxGPick{min-width:44px;min-height:38px;border-radius:3px;font:900 15px Arial,Helvetica,sans-serif;background:var(--lbg);border:1px solid var(--lbd);color:var(--lfg)}#sxHub .sxGPick:hover:not(:disabled){border-color:var(--blue);background:var(--soft)}#sxHub .sxGPick:disabled{cursor:default}',
     '#sxHub .sxGPick.s-ok{background:var(--okl);border-color:var(--okb);color:var(--okt)}#sxHub .sxGPick.s-bad{background:var(--badl);border-color:var(--badb);color:var(--badt)}#sxHub .sxGPick.s-dim{opacity:.5}#sxHub .sxGPick.s-sel{background:var(--blue);border-color:var(--blue);color:#fff}#sxHub .sxGCheck{display:flex;align-items:center;justify-content:space-between;gap:10px;margin-top:12px;font-size:13px;font-weight:700;color:var(--mute)}#sxHub .sxGCheck .sxNb:disabled{opacity:.45}',
     '#sxHub .sxGVerdict{margin:8px 0 0 26px;font-weight:700;font-size:14px;color:var(--ink)}',
-    '#sxHub .sxGWhy{margin:6px 0 0 26px}#sxHub .sxGWhy summary{cursor:pointer;font-weight:700;font-size:13.5px;color:var(--blue)}#sxHub .sxGWhy .sxWhy{margin:6px 0 0}#sxHub .sxGRow.s-ok .sxWhy{border-left-color:var(--okln);background:var(--okrb);color:var(--okrt)}#sxHub .sxGWhy .sxWhy.s-keyWhy{border-left-color:var(--okln);background:var(--okrb);color:var(--okrt)}#sxHub .sxGWhy .sxWhy.s-pickWhy{border-left-color:var(--badln);background:var(--badrb);color:var(--badrt)}#sxHub .sxGWhy .sxWhy>strong{display:block;margin-bottom:3px}',
+    '#sxHub .sxGOne .sxGP{display:flex;gap:8px;align-items:baseline;margin:6px 0 0}#sxHub .sxGOne .sxGP>b{flex:none;color:var(--mute)}#sxHub .sxGOne .sxGP.s-key>b{color:var(--okln)}#sxHub .sxGOne .sxGP>div>*:first-child{margin-top:0}#sxHub .sxGOne .sxGLead>*:last-child{margin-bottom:0}#sxHub .sxGWhy{margin:6px 0 0 26px}#sxHub .sxGWhy summary{cursor:pointer;font-weight:700;font-size:13.5px;color:var(--blue)}#sxHub .sxGWhy .sxWhy{margin:6px 0 0}#sxHub .sxGRow.s-ok .sxWhy{border-left-color:var(--okln);background:var(--okrb);color:var(--okrt)}#sxHub .sxGWhy .sxWhy.s-keyWhy{border-left-color:var(--okln);background:var(--okrb);color:var(--okrt)}#sxHub .sxGWhy .sxWhy.s-pickWhy{border-left-color:var(--badln);background:var(--badrb);color:var(--badrt)}#sxHub .sxGWhy .sxWhy>strong{display:block;margin-bottom:3px}',
     '@media(max-width:640px){#sxHub .sxGPicks,#sxHub .sxGVerdict,#sxHub .sxGWhy{margin-left:0}}',
     /* justified stems, per-choice rationales and the full rationale */
     '#sxHub .sxQ,#sxHub .sxWhy,#sxHub .sxXp,#sxHub .sxRat{text-align:justify;text-justify:inter-word;-webkit-hyphens:auto;hyphens:auto}',
@@ -3824,18 +3824,24 @@
       if (x) {
         row += '<p class="sxGVerdict">' + (x.ok ? '✔ Correct · ' + esc(v.key) + '. ' + esc(plain(r.choices[v.key])) : '✘ You picked ' + esc(x.p) + '. Answer: ' + esc(v.key) + '. ' + esc(plain(r.choices[v.key]))) + '</p>';
         var plan = sxChoiceRatioPlan(r, g.ls, null, v.key), main = plan ? plan.main : r.rationale;
-        /* Dec 25: the whole explanation, every choice's own reason, shown the same way whatever was
-           picked (no separate "Why not" card); each reason starts with its point, not the choice's name. */
-        var seenWhy = {}, body = g.ls.map(function (l) {
+        /* Dec 25: one explanation for the item, the same whatever was picked: the full explanation
+           first, then each other choice's reason, marked only by its letter (no choice names repeated). */
+        var seenWhy = {}, parts = [], keyT = '';
+        g.ls.forEach(function (l) {
           var t = plan ? plan.texts[l] : r.choiceRationales && r.choiceRationales[l], tied = plan && plan.labels && plan.labels[l];
           t = sxgWhyText(t);
-          if (!t) return '';
+          if (!t) return;
           if (!tied) { var cw = withoutRepeatedChoiceHeading(t, l, r.choices[l]); t = sxNoChoiceLead(cw, r.choices[l]); }
-          var k = plain(t).toLowerCase(); if (seenWhy[k]) return ''; seenWhy[k] = 1;
-          var nm = tied ? 'Choices ' + tied.slice().sort().join(', ') : l + ' \u00b7 ' + (plain(r.choices[l]) || l);
-          return '<div class="sxWhy rBlocks' + (l === v.key || (tied && tied.indexOf(v.key) >= 0) ? ' s-keyWhy' : '') + '"><strong class="sxWhyName">' + esc(nm) + '</strong>' + rationaleRich(t) + '</div>';
-        }).join('') +
-          (plain(main) ? '<div class="sxXp rBlocks">' + rationaleRich(main) + '</div>' : '');
+          var k = plain(t).toLowerCase(); if (seenWhy[k]) return; seenWhy[k] = 1;
+          var isKey = l === v.key || (tied && tied.indexOf(v.key) >= 0);
+          if (isKey) { keyT = t; return; }
+          parts.push('<div class="sxGP"><b>' + esc(tied ? tied.slice().sort().join(', ') : l) + '.</b><div>' + rationaleRich(t) + '</div></div>');
+        });
+        var lead = plain(main) ? main : keyT;
+        var body = (plain(lead) || parts.length) ? '<div class="sxXp sxKeep rBlocks sxGOne">' +
+          (plain(lead) ? '<div class="sxGLead">' + rationaleRich(lead) + '</div>' : '') +
+          (plain(main) && plain(keyT) && plain(keyT).length > 12 && plain(main).toLowerCase().indexOf(plain(keyT).toLowerCase().slice(0, 40)) < 0 ? '<div class="sxGP s-key"><b>' + esc(v.key) + '.</b><div>' + rationaleRich(keyT) + '</div></div>' : '') +
+          parts.join('') + '</div>' : '';
         if (body) row += '<details class="sxGWhy"' + (x.ok ? '' : ' open') + '><summary>Explanation</summary>' + body + '</details>';
       }
       return row + '</li>';
