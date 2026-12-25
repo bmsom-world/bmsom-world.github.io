@@ -1449,7 +1449,7 @@
       if (hb && hub) {
         var cur = parseFloat(getComputedStyle(hub).marginTop) || 0;
         var d = hub.getBoundingClientRect().top - hb.getBoundingClientRect().bottom;
-        if (d > -40 && d < 200 && Math.abs(d - 10) > 1) hub.style.setProperty('margin-top', Math.max(-80, Math.round(cur - (d - 10))) + 'px', 'important');
+        if (d > (hub.id === 'usHub' && cur < 0 ? -160 : -40) && d < 200 && Math.abs(d - 10) > 1) hub.style.setProperty('margin-top', Math.max(-80, Math.round(cur - (d - 10))) + 'px', 'important');
       }
       var tr = function (sel) {
         var l = sel.previousElementSibling, r = document.createRange();
