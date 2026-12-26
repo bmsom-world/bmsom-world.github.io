@@ -285,6 +285,7 @@
   }
   var SRC = {
     SAMPLEX: 'Original samplex',
+    NBMSOM_PRIVATE: 'Private study record',
     ORIGINAL_SAMPLEX: 'Original samplex',
     MODIFIED_SAMPLEX: 'Modified samplex',
     AUTHENTIC_EXAM_SOURCE_ARCHIVE: 'Authentic exam archive',
@@ -432,11 +433,11 @@
 
   function prep(raw, i) {
     var q = raw;
-    var letters = ['A', 'B', 'C', 'D', 'E', 'F', 'G', 'H', 'I', 'J'].filter(function (l) { return q.choices && String(q.choices[l] || '').trim(); });
+    var letters = ['A', 'B', 'C', 'D', 'E', 'F', 'G', 'H', 'I', 'J', 'K'].filter(function (l) { return q.choices && String(q.choices[l] || '').trim(); });
     var ty = typeOf(q);
     var open = !letters.length;
     var key = String(q.correctAnswer || '').trim();
-    if (!open && !/^[A-J]$/.test(key.toUpperCase())) {
+    if (!open && !/^[A-K]$/.test(key.toUpperCase())) {
       var hit = letters.filter(function (l) { return plain(q.choices[l]).trim().toLowerCase() === key.toLowerCase(); })[0];
       key = hit || key.charAt(0).toUpperCase();
     } else if (!open) key = key.toUpperCase();
@@ -1251,10 +1252,10 @@
     return h + '</div>';
   }
   function scoreView() {
-    var c = 0, a = 0;
-    view.forEach(function (q) { var x = S.ans[q.id]; if (x) { a++; if (x.ok) c++; } });
-    $('#usScore').innerHTML = c + ' / ' + a + ' correct<small>' + a + ' of ' + view.length + ' answered</small>';
-    var gs = $('#usGstat'); if (gs) gs.textContent = a + ' answered · ' + (a ? Math.round(100 * c / a) : 0) + '%';
+    var c = 0, a = 0, gradeN=0, ungradedN=0;
+    view.forEach(function (q) { var x = S.ans[q.id]; if (x) { a++; if(q.raw.privateBank&&q.raw.ungraded){ungradedN++;return;}gradeN++;if (x.ok) c++; } });
+    $('#usScore').innerHTML = c + ' / ' + gradeN + (SUBJ==='NBMSOM_PRIVATE'?' source-key practice correct':' correct')+'<small>' + a + ' of ' + view.length + ' answered'+(ungradedN?' · '+ungradedN+' ungraded study items':'')+'</small>';
+    var gs = $('#usGstat'); if (gs) gs.textContent = a + ' answered · ' + (gradeN ? Math.round(100 * c / gradeN) : 0) + '%'+(ungradedN?' source-key score':'');
     $('#usShuffle').classList.toggle('s-on', !!S.shuffle);
     [['usMistakes', 'mistakes'], ['usUnfinished', 'unfinished'], ['usDues', 'dues']].forEach(function (b) {
       var el = $('#' + b[0]); if (el) el.classList.toggle('s-on', S.mode === b[1]);
@@ -1318,8 +1319,9 @@
   function usStudyEligible(q) {
     if (!q || q.open || !q.raw || !q.id || q.letters.length < 2) return false;
     var r = q.raw;
+    if(r.privateBank)return q.letters.indexOf(q.key)>=0;
     return /^(READY|VERIFIED)$/.test(r.studyStatus || '') &&
-      /^[A-J]$/.test(String(r.correctAnswer || '')) && q.letters.indexOf(r.correctAnswer) >= 0 &&
+      /^[A-K]$/.test(String(r.correctAnswer || '')) && q.letters.indexOf(r.correctAnswer) >= 0 &&
       !!String(r.sourceTitle || '').trim() && r.hasSourceRationale === true;
   }
   function usStudyPlan(items, ans, hist) {
@@ -1415,7 +1417,7 @@
     return String(v==null?'':v).replace(/\r\n?/g,'\n').replace(/^(?:[ \t]*\n)+|(?:\n[ \t]*)+$/g,'');
   }
   function usRatioSourceLabel(v) {
-    var same = usRatioExact(v), m = /^\((Choices?) ([A-J](?:[ \t]*(?:,[ \t]*(?:and[ \t]+)?|and[ \t]+|&[ \t]*)[A-J])*)\)[ \t]+/i.exec(same);
+    var same = usRatioExact(v), m = /^\((Choices?) ([A-K](?:[ \t]*(?:,[ \t]*(?:and[ \t]+)?|and[ \t]+|&[ \t]*)[A-K])*)\)[ \t]+/i.exec(same);
     if (!m) return {letters:[], text:same};
     var labels = m[2].replace(/,[ \t]*and[ \t]+/gi, ',').split(/[ \t]*(?:,|and|&)[ \t]*/i).map(function(v){return v.toUpperCase();});
     if ((m[1].toLowerCase()==='choice' && labels.length!==1) || (m[1].toLowerCase()==='choices' && labels.length<2) ||
@@ -1515,9 +1517,11 @@
       (q.ex && q.as !== q.tp ? '<span class="usTag" title="' + esc(q.exRaw || q.ex) + '">' + esc(q.as) + '</span>' : '') +
       (q.sf && q.sf !== 'Source not recorded' && q.sf.toLowerCase() !== String(q.ex || '').toLowerCase() ? '<span class="usTag s-sf" title="Source file: ' + esc(String(q.raw.sourceTitle || q.sf)) + '">\uD83D\uDCC4 ' + esc(q.sf.length > 38 ? q.sf.slice(0, 36) + '…' : q.sf) + '</span>' : '') +
       (q.hy ? '<span class="usTag s-hy">★ High-yield</span>' : '') +
+      (r.privateBank?'<span class="usTag">'+esc(r.grading)+'</span>':'') +
       '<button class="usStar ' + (S.star[q.id] ? 's-on' : '') + '" id="usStarBtn" aria-pressed="' + !!S.star[q.id] + '">' + (S.star[q.id] ? '★ Starred' : '☆ Star') + '</button></div>' +
       '<div class="usQ"><span class="usN">' + (idx + 1) + '.</span>' + rich(r.stem) + '</div>' +
-      (q.fig.length ? '<div class="usFig">' + q.fig.map(function (f) { return img(f, 'Question figure'); }).join('') + '</div>' : '');
+      (q.fig.length ? '<div class="usFig">' + q.fig.map(function (f) { return img(f, 'Question figure'); }).join('') + '</div>' : '') +
+      (r.privateBank&&r.imageNeeded?'<p class="usHint">'+(r.exhibitUrl?'<a href="'+esc(r.exhibitUrl)+'" target="_blank" rel="noopener noreferrer">Open original private source exhibit</a>':'Original exhibit unavailable or incomplete.')+'</p>':'');
     if (q.open) {
       if (!x) html += '<div class="usIdRow"><input class="usIdIn" id="usIdIn" placeholder="Type your answer" autocomplete="off"><button class="usNb" id="usIdGo">Check</button><button class="usBtn" id="usIdShow">Show answer</button></div>';
     } else {
@@ -1561,14 +1565,14 @@
     }
     html += '</div>';
     if (x) {
-      html += '<div class="usFb ' + (x.ok ? 's-ok' : 's-bad') + '"><div class="usVd">' + (x.ok ? '✔ Correct' : (q.open ? '✘ Not quite.' : '✘ Not quite — you picked ' + esc(x.p) + '.')) + '</div>';
+      html += '<div class="usFb ' + (x.ok ? 's-ok' : 's-bad') + '"><div class="usVd">' + (r.privateBank&&r.ungraded?(x.ok?'Matches study key (ungraded)':'Does not match study key (ungraded) — you picked '+esc(x.p)+'.'):(x.ok ? '✔ Correct' : (q.open ? '✘ Not quite.' : '✘ Not quite — you picked ' + esc(x.p) + '.'))) + '</div>';
       if (q.open) {
         html += '<div class="usAns">Answer: ' + rich(r.correctAnswer || r.correctAnswerText) + '</div>' +
           (x.p ? '<div class="usRat"><span class="s-h">You wrote:</span>' + esc(x.p) + '</div>' : '') +
           (!x.ok ? '<div style="margin-top:8px"><button class="usBtn" id="usCountOk">I was right — count it</button></div>' : '');
         if (plain(r.rationale)) html += '<div class="usXp rBlocks">' + rationaleRich(r.rationale) + '</div>';
       } else {
-        html += '<div class="usAns">Answer: ' + esc(q.key) + '. ' + rich(r.choices[q.key] || r.correctAnswerText || '') + '</div>';
+        html += '<div class="usAns">'+(r.privateBank&&r.ungraded?'Study key: ':'Answer: ') + esc(q.key) + '. ' + rich(r.choices[q.key] || r.correctAnswerText || '') + '</div>';
       }
       html += '</div>';
       var rImgs = (r.rationaleImages || []).filter(Boolean);
@@ -1701,18 +1705,73 @@
         assessmentLabel:nb.label,sourceTitle:'',questionBankCategory:nb.code};
     }).map(prep);
   }
+  function nbPrivateLink() {
+    var a=document.createElement('a');a.className='usBtn';a.href='https://script.google.com/macros/s/AKfycbz-Rp0KBD6_Pzlzb15eC4aLGBt0NrO6WNQOUd4HfNXKcuV8qBKFBe_oFEVMFnv5mvXV/exec?practice=nbmsom&v=316';a.target='_blank';a.rel='noopener noreferrer';a.textContent='Open full private NBMSOM (owner Google account)';return a;
+  }
+  function nbPrivateMap(items) {
+    var seen=new Set();
+    return items.map(function(x){
+      if(!x||typeof x.id!=='string'||!x.id.trim()||seen.has(x.id)||typeof x.stem!=='string'||!x.stem.trim()||!x.choices||typeof x.key!=='string'||!x.choices[x.key]) throw Error('Malformed private record');
+      var opts={},why={};
+      Object.keys(x.choices).sort().forEach(function(k){if(!/^[A-K]$/.test(k)||typeof x.choices[k]!=='string'||!x.choices[k].trim())throw Error('Malformed choice');opts[k]=x.choices[k];if(x.perChoice&&typeof x.perChoice[k]==='string')why[k]=x.perChoice[k];});
+      if(Object.keys(opts).length<2)throw Error('Malformed options');
+      seen.add(x.id);
+      return prep({id:x.id,stem:x.stem,choices:opts,correctAnswer:x.key,rationale:x.rationale||'No source rationale was supplied.',choiceRationales:why,
+        discipline:x.topic||'Unclassified',lessonLabel:x.topic||'Unclassified',assessmentLabel:x.edition||'Unclassified assessment',
+        sourceTitle:x.sourcePage||x.edition||'',questionBankCategory:'NBMSOM_PRIVATE',privateBank:true,ungraded:!!x.ungraded,grading:x.grading||'Private study key',
+        imageNeeded:!!x.imageNeeded,exhibitUrl:typeof x.exhibitUrl==='string'&&(x.exhibitUrl.indexOf('https://drive.google.com/')===0||x.exhibitUrl.indexOf('https://docs.google.com/')===0)?x.exhibitUrl:'',
+        canonicalId:x.canonicalId||'',sourceBlock:x.block||'',sourceItem:x.item||''});
+    });
+  }
   function fillNbmsom(){
     var m=mounted,nb=nbBank();if(!nb)return;
     nbClear();loadState();restoreUsmleView=true;var ticket=nbEpoch;
     loading=true;nbStatus('Loading '+nb.name+'…',false);
     function current(){return mounted===m&&m.sec.isConnected&&nbBank()===nb&&ticket===nbEpoch;}
-    fetch('/usmle/data/'+nb.file,{credentials:'omit',cache:'no-store',redirect:'error',referrerPolicy:'no-referrer'}).then(function(r){
-      if(!r.ok)throw Error('Samplex unavailable');return r.json();
-    }).then(function(doc){
-      if(!current())return;loading=false;
-      show(SUBJ,nbMap(doc,nb),false);
-      $('#usSub').textContent=doc.items.length.toLocaleString()+nb.sub;
-    }).catch(function(){if(current()){loading=false;nbStatus(nb.name+' could not be loaded. Try again.',true);}});
+    function publicLoad(){
+      if(!current())return;
+      if(SUBJ!==nb.code){SUBJ=nb.code;m.subj=SUBJ;loadState();restoreUsmleView=true;}
+      fetch('/usmle/data/'+nb.file,{credentials:'omit',cache:'no-store',redirect:'error',referrerPolicy:'no-referrer'}).then(function(r){
+        if(!r.ok)throw Error('Samplex unavailable');return r.json();
+      }).then(function(doc){
+        if(!current())return;loading=false;
+        show(SUBJ,nbMap(doc,nb),false);
+        var sub=$('#usSub');sub.textContent=doc.items.length.toLocaleString()+nb.sub;
+        if(nb===NB.Mock){sub.append(document.createTextNode(' · Public mock bank only. '),nbPrivateLink());}
+      }).catch(function(){if(current()){loading=false;nbStatus(nb.name+' could not be loaded. Try again.',true);if(nb===NB.Mock)$('#usFilters').append(nbPrivateLink());}});
+    }
+    if(nb!==NB.Mock||!token()||typeof window.__bmsomCallServer!=='function'){publicLoad();return;}
+    var auth=token(),pageSize=400,parts={},total=0,got=0,next=0,active=0,failed=false;
+    function fail(err){if(!current()||failed)return;failed=true;loading=false;
+      if(String(err&&err.message||err).indexOf('NBMSOM_OWNER_REQUIRED')>=0){loading=true;publicLoad();return;}
+      nbStatus('Full private NBMSOM could not be loaded. Try again or open the private owner viewer.',true);
+      $('#usFilters').append(nbPrivateLink());
+    }
+    function fetchPage(offset){
+      active++;
+      window.__bmsomCallServer('getNbmsomPrivateBankPage',[auth,offset,pageSize]).then(function(r){
+        active--;if(!current()||failed)return;
+        if(token()!==auth){fail(Error('Account changed'));return;}
+        if(!r||r.bank!=='nbmsom-private'||r.version!==2||r.offset!==offset||!Number.isInteger(r.total)||r.total<1||!Array.isArray(r.items)||r.items.length!==Math.min(pageSize,r.total-offset)){fail(Error('Invalid private bank page'));return;}
+        if(offset===0){total=r.total;next=pageSize;}
+        if(r.total!==total||parts[offset]){fail(Error('Bank changed during loading'));return;}
+        parts[offset]=r.items;got+=r.items.length;nbStatus('Loading '+got.toLocaleString()+' of '+total.toLocaleString()+' private NBMSOM questions…',false);
+        if(got===total){
+          try{
+            var allItems=Object.keys(parts).map(Number).sort(function(a,b){return a-b;}).reduce(function(out,n){return out.concat(parts[n]);},[]);
+            var mapped=nbPrivateMap(allItems);
+            if(mapped.length!==total)throw Error('Missing records');
+            SUBJ='NBMSOM_PRIVATE';m.subj=SUBJ;loadState();usResetView();restoreUsmleView=false;loading=false;
+            show(SUBJ,mapped,false);
+            var sub=$('#usSub');sub.textContent=total.toLocaleString()+' / '+total.toLocaleString()+' private NBMSOM questions · All imported records shown · Owner-only study bank. ';sub.append(nbPrivateLink());
+          }catch(e){fail(e);}
+          return;
+        }
+        pump();
+      },function(e){active--;fail(e);});
+    }
+    function pump(){while(current()&&!failed&&active<3&&next<total){var offset=next;next+=pageSize;fetchPage(offset);}}
+    fetchPage(0);
   }
   function selectUsBank(bank) {
     if(!mounted)return;
@@ -1762,7 +1821,7 @@
       '<p id="usViewNotice" role="status" hidden></p><section class="usCard" id="usCard" aria-live="polite"></section>' +
       '<section class="usGridBox"><div class="usGh"><span>Jump to a question</span><span id="usGstat"></span></div><div class="usGrid" id="usGrid"></div><div class="usGpage" id="usGpage"></div></section>' +
       "<section id=\"usStudy\" aria-labelledby=\"usStudyLabel\"><h3 id=\"usStudyLabel\">Study next</h3><p>Start with questions you have not seen, then review misses saved on this browser. This does not reset answers.</p><div class=\"usBtns\"><button type=\"button\" class=\"usBtn\" id=\"usStudyNext\">Find questions</button><button type=\"button\" class=\"usBtn\" id=\"usStudyAll\" hidden>Exit Study Next</button></div><p id=\"usStudyStatus\" role=\"status\" aria-live=\"polite\"></p></section><details id=\"usResourcePanel\"><summary id=\"usResourceSummary\">Resources</summary><section id=\"usResources\" aria-labelledby=\"usResourcesLabel\"><h3 id=\"usResourcesLabel\">Resources and private study tools</h3><p><strong>Official Step 1 format:</strong> 14 blocks of 30 minutes in one testing day, with up to 20 questions per block. When you want a timed practice run, use one block from the public sample booklet.</p><ul><li><a href=\"https://www.usmle.org/step-exams/step-1/step-1-exam-content\">Official exam format and content outline</a></li><li><a href=\"https://www.usmle.org/sites/default/files/2021-10/Step_1_Sample_Items.pdf\">Official sample-question booklet (April 2026 PDF)</a></li><li><a href=\"https://www.usmle.org/exam-resources/step-1-materials/step-1-sample-test-questions\">Official interactive practice and audio examples</a></li></ul><p><strong>Private references and flashcards:</strong> Not connected here. Review personal Anki decks in Anki on your device; this page does not read or upload decks.</p><p><strong>Readiness:</strong> Log official practice/self-assessment results separately in a private record. This bank’s score reflects practice here, not readiness or a predicted result.</p><section id=\"usOriginalStudyCards\" aria-labelledby=\"usOriginalStudyCardsLabel\"><h4 id=\"usOriginalStudyCardsLabel\">Original study cards</h4><p>Recall the answer before you reveal it. These practice examples are separate from the question bank and do not change your score.</p><article class=\"usStudyCard\" aria-labelledby=\"usStudyCard1\"><h5 id=\"usStudyCard1\">Heart sounds: dynamic outflow obstruction</h5><p>When someone stands up from a squat, what happens to the murmur of obstructive hypertrophic cardiomyopathy, and why?</p><details><summary>Reveal answer<span class=\"usStudySr\">: Heart sounds: dynamic outflow obstruction</span></summary><p>It usually gets louder. Standing reduces venous return, leaving a smaller left ventricular cavity and worsening dynamic obstruction. Squatting again generally softens that murmur. Handgrip increases afterload and tends to make mitral regurgitation louder instead.</p><ul><li><a href=\"https://www.nejm.org/doi/10.1056/NEJM198806163182404\">Bedside maneuver study</a></li></ul></details></article><article class=\"usStudyCard\" aria-labelledby=\"usStudyCard2\"><h5 id=\"usStudyCard2\">Acid–base: potassium and the anion gap</h5><p>Sodium is 140, chloride 113, bicarbonate 17 and potassium 5.7 mmol/L. Which renal tubular acidosis pattern best fits?</p><details><summary>Reveal answer<span class=\"usStudySr\">: Acid–base: potassium and the anion gap</span></summary><p>Type 4 RTA is the pattern to recognize: hyperkalemia with normal-anion-gap metabolic acidosis. The anion gap is 140 − (113 + 17) = 10 mmol/L. Chloride rises as bicarbonate falls, so the gap stays normal. Aldosterone production or effect is impaired. Types 1 and 2 usually have low potassium. These example labs alone do not establish a diagnosis.</p><ul><li><a href=\"https://www.niddk.nih.gov/health-information/kidney-disease/renal-tubular-acidosis\">NIH/NIDDK: Renal tubular acidosis</a></li></ul></details></article><article class=\"usStudyCard\" aria-labelledby=\"usStudyCard3\"><h5 id=\"usStudyCard3\">Endocrine feedback: PTH and calcitriol</h5><p>Calcitriol can be low in chronic kidney disease and in postsurgical hypoparathyroidism. How does PTH usually differ, and what is the upstream problem in each?</p><details><summary>Reveal answer<span class=\"usStudySr\">: Endocrine feedback: PTH and calcitriol</span></summary><p>In CKD, the kidney makes less calcitriol and may retain phosphate; PTH often rises in compensation. In postsurgical hypoparathyroidism, loss of parathyroid function comes first: PTH is low or inappropriately normal for the low calcium, and less PTH stimulation can lower calcitriol production.</p><ul><li><a href=\"https://www.niddk.nih.gov/health-information/kidney-disease/mineral-bone-disorder\">NIH/NIDDK: Mineral and bone disorder in CKD</a></li><li><a href=\"https://pubmed.ncbi.nlm.nih.gov/18991283/\">Prospective study of PTH after thyroid surgery</a></li><li><a href=\"https://asbmr.onlinelibrary.wiley.com/doi/10.1002/jbmr.4691\">International Workshop guideline</a></li></ul></details></article><p><strong>Official Step 1 blueprint context:</strong> cardiovascular 7–11%; respiratory plus renal/urinary 11–15%; reproductive plus endocrine 12–16%. These are broad system ranges, not predictions for individual topics or exam forms. <a href=\"https://www.usmle.org/exam-resources/step-1-materials/step-1-content-outline-and-specifications\">View the full USMLE blueprint</a>.</p></section></section></details>" +
-      '<section class="usLegend"><div class="usKeys"><b style="color:var(--ink)">Shortcuts:</b> <kbd>A</kbd>–<kbd>E</kbd> answer · <kbd>←</kbd> <kbd>→</kbd> previous / next · <kbd>H</kbd> hint · <kbd>S</kbd> star · True/False: <kbd>A</kbd> = True, <kbd>B</kbd> = False</div>' +
+      '<section class="usLegend"><div class="usKeys"><b style="color:var(--ink)">Shortcuts:</b> <kbd>A</kbd>–<kbd>K</kbd> answer · <kbd>←</kbd> <kbd>→</kbd> previous / next · <kbd>H</kbd> hint · <kbd>S</kbd> star · True/False: <kbd>A</kbd> = True, <kbd>B</kbd> = False</div>' +
       '<div id="usSavedLegend">Your answers and stars are saved in this browser, so reloading keeps your progress.</div></section></div>';
     return sec;
   }
@@ -2077,7 +2136,7 @@
     /* Letters answer only when that choice exists, so H still opens a hint
        on questions with fewer than eight choices. */
     var cq = view[idx];
-    if (/^[A-J]$/.test(k) && cq && cq.letters.indexOf(k) >= 0) { answer(k); e.preventDefault(); }
+    if (/^[A-K]$/.test(k) && cq && cq.letters.indexOf(k) >= 0) { answer(k); e.preventDefault(); }
     else if (e.key === 'ArrowLeft') { go(-1); e.preventDefault(); }
     else if (e.key === 'ArrowRight') { go(1); e.preventDefault(); }
     else if (k === 'H') hint();
