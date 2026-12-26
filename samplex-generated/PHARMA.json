@@ -36331,6 +36331,35 @@
 "bookEdition": "16e",
 "bookChapter": "Ch. 62 Drugs Used in GI Diseases",
 "highYieldBatch": true
+},
+{
+"id": "PHA-GEN-20261226-GIS-001",
+"subject": "PHARMA",
+"topic": "GI Drugs & Pharmaconutrition",
+"lectureLabel": "GI Drugs & Pharmaconutrition",
+"questionType": "MCQ",
+"stem": "An adult receiving dialysis uses sucralfate for an ulcer and also takes an aluminum-containing antacid. Which concern most directly explains why prolonged combined use requires caution despite sucralfate's predominantly local action?",
+"choices": {
+"A": "Accumulation of absorbed aluminum due to impaired renal elimination",
+"B": "Increased renal loss of aluminum due to protein binding",
+"C": "Inhibition of the proton pump by absorbed sucrose",
+"D": "Excess glucagon secretion caused by the sulfate group"
+},
+"correctAnswer": "A",
+"correctAnswerText": "Accumulation of absorbed aluminum due to impaired renal elimination",
+"rationale": "Sucralfate is mainly locally active, but small quantities of aluminum can enter the circulation. In severe renal impairment, reduced aluminum elimination can increase body burden, especially with additional aluminum products. This qualifies the general teaching that sucralfate has little systemic absorption.",
+"choiceRationales": {
+"A": "Impaired clearance permits aluminum accumulation and potential toxicity.",
+"B": "Protein-bound aluminum is not efficiently removed by standard dialysis.",
+"C": "Sucralfate provides a local mucosal barrier; it is not a systemic proton-pump inhibitor.",
+"D": "This is not an established mechanism of sucralfate-associated renal safety concern."
+},
+"questionBankCategory": "GENERATED",
+"origin": "GENERATED",
+"generationSource": "Independently authored original study practice. Clinical verification: https://www.dailymed.nlm.nih.gov/dailymed/drugInfo.cfm?setid=c48dda77-c4a6-4241-91dd-2cef599b0833",
+"bookTitle": "",
+"bookEdition": "",
+"bookChapter": ""
 }
 ],
 "H. pylori eradication": [
@@ -36423,6 +36452,35 @@
 "bookEdition": "16e",
 "bookChapter": "Ch. 62 Drugs Used in GI Diseases",
 "highYieldBatch": true
+},
+{
+"id": "PHA-GEN-20261226-GIS-002",
+"subject": "PHARMA",
+"topic": "GI Drugs & Pharmaconutrition",
+"lectureLabel": "GI Drugs & Pharmaconutrition",
+"questionType": "MCQ",
+"stem": "An adult chemotherapy antiemetic regimen includes oral dexamethasone. Standard three-day oral aprepitant (125 mg on day 1, then 80 mg daily) is added. Assuming the dexamethasone dose has not already been adjusted for the interaction, which change is consistent with the aprepitant prescribing information?",
+"choices": {
+"A": "Increase the oral dexamethasone dose because aprepitant induces CYP3A4",
+"B": "Maintain the original dose because the drugs do not share a metabolic pathway",
+"C": "Reduce the oral dexamethasone dose by approximately half because aprepitant inhibits CYP3A4",
+"D": "Discontinue the 5-HT3 antagonist because dexamethasone competes at its receptor"
+},
+"correctAnswer": "C",
+"correctAnswerText": "Reduce the oral dexamethasone dose by approximately half because aprepitant inhibits CYP3A4",
+"rationale": "At the standard three-day oral CINV regimen, aprepitant inhibits CYP3A4 and increases oral dexamethasone exposure. The prescribing information recommends approximately a 50% reduction to account for this interaction. Follow the specific antiemetic protocol because a protocol may already include an adjusted dexamethasone dose; do not reduce it twice.",
+"choiceRationales": {
+"A": "The interaction increases rather than decreases dexamethasone exposure at this regimen.",
+"B": "Aprepitant's inhibition of CYP3A4 changes dexamethasone exposure.",
+"C": "The recommended interaction adjustment is an approximate 50% reduction if not already reflected in the protocol.",
+"D": "Aprepitant is commonly combined with a 5-HT3 antagonist and dexamethasone; receptor competition is not the reason for the dose adjustment."
+},
+"questionBankCategory": "GENERATED",
+"origin": "GENERATED",
+"generationSource": "Independently authored original study practice. Clinical verification: https://www.dailymed.nlm.nih.gov/dailymed/drugInfo.cfm?setid=696f9e80-9cae-403b-de9e-078343ce4713 ; https://www.dailymed.nlm.nih.gov/dailymed/drugInfo.cfm?setid=db16d6b9-3b89-431d-97f9-9b4a8300e913",
+"bookTitle": "",
+"bookEdition": "",
+"bookChapter": ""
 }
 ],
 "Prokinetics: metoclopramide, domperidone, erythromycin, neostigmine, 5-HT4": [
@@ -36598,6 +36656,35 @@
 "bookEdition": "16e",
 "bookChapter": "Ch. 62 Drugs Used in GI Diseases",
 "highYieldBatch": true
+},
+{
+"id": "PHA-GEN-20261226-GIS-004",
+"subject": "PHARMA",
+"topic": "GI Drugs & Pharmaconutrition",
+"lectureLabel": "GI Drugs & Pharmaconutrition",
+"questionType": "MCQ",
+"stem": "An adult taking metoclopramide for several months develops recurrent involuntary lip-smacking and tongue movements between doses. Which response is appropriate when these findings raise concern for a serious cumulative-exposure adverse effect?",
+"choices": {
+"A": "Increase the metoclopramide dose to suppress the movements",
+"B": "Continue treatment for another month to see if tolerance develops",
+"C": "Change only the administration time and continue the same regimen",
+"D": "Discontinue metoclopramide promptly and arrange clinical evaluation"
+},
+"correctAnswer": "D",
+"correctAnswerText": "Discontinue metoclopramide promptly and arrange clinical evaluation",
+"rationale": "Tardive dyskinesia can occur with metoclopramide, with greater risk as duration and cumulative dose increase. Involuntary oral movements during prolonged therapy warrant immediate cessation and clinical assessment; simply adjusting timing or continuing exposure may risk persistent symptoms.",
+"choiceRationales": {
+"A": "Increasing exposure may worsen the risk and can mask rather than resolve the adverse effect.",
+"B": "Persistence or irreversibility is a concern; waiting while continuing treatment is inappropriate.",
+"C": "Changing timing does not address cumulative exposure or the suspected reaction.",
+"D": "The prescribing information directs immediate discontinuation when signs or symptoms of tardive dyskinesia develop."
+},
+"questionBankCategory": "GENERATED",
+"origin": "GENERATED",
+"generationSource": "Independently authored original study practice. Clinical verification: https://www.dailymed.nlm.nih.gov/dailymed/drugInfo.cfm?setid=4ab8ddab-8226-4b5a-8774-308ed49d6bc4",
+"bookTitle": "",
+"bookEdition": "",
+"bookChapter": ""
 }
 ],
 "Laxatives: classes, mechanisms, onset and adverse effects": [
@@ -36825,6 +36912,35 @@
 "questionBankCategory": "GENERATED",
 "origin": "GENERATED",
 "generationSource": "Independently authored original study practice. Clinical verification: FDA prescribing information via DailyMed — https://www.dailymed.nlm.nih.gov/dailymed/drugInfo.cfm?setid=d358a9c1-47fa-424c-8cc0-24010cfb7ee3",
+"bookTitle": "",
+"bookEdition": "",
+"bookChapter": ""
+},
+{
+"id": "PHA-GEN-20261226-GIS-003",
+"subject": "PHARMA",
+"topic": "GI Drugs & Pharmaconutrition",
+"lectureLabel": "GI Drugs & Pharmaconutrition",
+"questionType": "MCQ",
+"stem": "An adult treated for carcinoid syndrome with a long-acting somatostatin analog develops gallbladder sludge on follow-up imaging. Which pharmacological change best accounts for this adverse effect of octreotide?",
+"choices": {
+"A": "Increased gallbladder contraction and enhanced bile secretion",
+"B": "Reduced gallbladder contractility and bile secretion",
+"C": "Selective inhibition of the gastric H+/K+ ATPase",
+"D": "Increased intestinal chloride secretion and bile acid absorption"
+},
+"correctAnswer": "B",
+"correctAnswerText": "Reduced gallbladder contractility and bile secretion",
+"rationale": "Octreotide inhibits gallbladder emptying and can reduce bile secretion, creating biliary stasis that predisposes to sludge and gallstones. Symptomatic biliary complications need evaluation; the risk is associated particularly with prolonged exposure.",
+"choiceRationales": {
+"A": "This describes enhanced rather than impaired biliary emptying.",
+"B": "Reduced contraction and secretion are recognized label-supported mechanisms.",
+"C": "This is an acid-suppression mechanism, not octreotide-induced biliary stasis.",
+"D": "Octreotide generally reduces GI secretion; this mechanism does not explain gallbladder sludge."
+},
+"questionBankCategory": "GENERATED",
+"origin": "GENERATED",
+"generationSource": "Independently authored original study practice. Clinical verification: https://dailymed.nlm.nih.gov/dailymed/drugInfo.cfm?setid=d0b7fe9e-7000-4b79-ba3b-291ce92c14f9",
 "bookTitle": "",
 "bookEdition": "",
 "bookChapter": ""
