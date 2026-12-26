@@ -30,7 +30,7 @@
     '#usHub .usFiltBar{display:flex;align-items:center;gap:8px;margin:0 0 6px}',
     '#usHub .usFiltT b{margin-left:6px;font-weight:700;color:var(--lfg)}',
     '#usHub .usEmpty .usBtn{margin-top:12px}',
-    '#usHub .usGpage{display:flex;align-items:center;justify-content:center;gap:10px;margin-top:8px;font-size:12.5px;font-weight:700;color:var(--mute)}#usHub .usGpage:empty{display:none}#usHub .usGpage .usBtn{min-height:32px;padding:4px 12px}#usHub .usGpage .usBtn:disabled{opacity:.35;cursor:default}',
+    '#usHub .usGpage{display:flex;flex-wrap:wrap;align-items:center;justify-content:center;gap:10px;margin-top:8px;font-size:12.5px;font-weight:700;color:var(--mute)}#usHub .usGpage:empty{display:none}#usHub .usGpage .usBtn{min-height:32px;padding:4px 12px}#usHub .usGpage .usBtn:disabled{opacity:.35;cursor:default}',
     '@media (hover:none) and (pointer:coarse){#usHub .usLegend .usKeys{display:none}}',
     '#usHub button:focus-visible,#usHub input:focus-visible,#usHub select:focus-visible{outline:2px solid var(--blue);outline-offset:2px}',
     '#usHub .usHead{display:grid;grid-template-columns:minmax(0,1fr) auto;border:1px solid var(--line);background:var(--p);border-radius:6px;overflow:hidden}',
@@ -285,7 +285,7 @@
   }
   var SRC = {
     SAMPLEX: 'Original samplex',
-    NBMSOM_PRIVATE: 'Private study record',
+    NBMSOM_COMPLETE: 'Imported practice record',
     ORIGINAL_SAMPLEX: 'Original samplex',
     MODIFIED_SAMPLEX: 'Modified samplex',
     AUTHENTIC_EXAM_SOURCE_ARCHIVE: 'Authentic exam archive',
@@ -1253,7 +1253,7 @@
   }
   function scoreView() {
     var c = 0, a = 0, gradeN=0, ungradedN=0;
-    view.forEach(function (q) { var x = S.ans[q.id]; if (x) { a++; if(q.raw.privateBank&&q.raw.ungraded){ungradedN++;return;}gradeN++;if (x.ok) c++; } });
+    view.forEach(function (q) { var x = S.ans[q.id]; if (x) { a++; if(q.raw.completeBank&&q.raw.ungraded){ungradedN++;return;}gradeN++;if (x.ok) c++; } });
     $('#usScore').innerHTML = c + ' / ' + gradeN + (SUBJ==='NBMSOM_PRIVATE'?' source-key practice correct':' correct')+'<small>' + a + ' of ' + view.length + ' answered'+(ungradedN?' · '+ungradedN+' ungraded study items':'')+'</small>';
     var gs = $('#usGstat'); if (gs) gs.textContent = a + ' answered · ' + (gradeN ? Math.round(100 * c / gradeN) : 0) + '%'+(ungradedN?' source-key score':'');
     $('#usShuffle').classList.toggle('s-on', !!S.shuffle);
@@ -1319,7 +1319,7 @@
   function usStudyEligible(q) {
     if (!q || q.open || !q.raw || !q.id || q.letters.length < 2) return false;
     var r = q.raw;
-    if(r.privateBank)return q.letters.indexOf(q.key)>=0;
+    if(r.completeBank)return q.letters.indexOf(q.key)>=0;
     return /^(READY|VERIFIED)$/.test(r.studyStatus || '') &&
       /^[A-K]$/.test(String(r.correctAnswer || '')) && q.letters.indexOf(r.correctAnswer) >= 0 &&
       !!String(r.sourceTitle || '').trim() && r.hasSourceRationale === true;
@@ -1385,7 +1385,8 @@
     }).join('');
     var gp = $('#usGpage');
     if (gp) gp.innerHTML = pages > 1
-      ? '<button class="usBtn" data-gp="-1"' + (gridPage ? '' : ' disabled') + ' aria-label="Earlier questions">‹</button><span>' + (from + 1) + '–' + to + ' of ' + view.length + '</span><button class="usBtn" data-gp="1"' + (gridPage < pages - 1 ? '' : ' disabled') + ' aria-label="Later questions">›</button>'
+      ? '<button class="usBtn" data-gp="-1"' + (gridPage ? '' : ' disabled') + ' aria-label="Earlier questions">‹</button><span>' + (from + 1) + '–' + to + ' of ' + view.length + '</span><button class="usBtn" data-gp="1"' + (gridPage < pages - 1 ? '' : ' disabled') + ' aria-label="Later questions">›</button>' +
+        (nbBank()===NB.Mock?'<label for="usJumpNumber">Jump to</label><input type="number" id="usJumpNumber" aria-label="Jump to question number" required min="1" max="'+view.length+'" placeholder="1–'+view.length+'" style="width:90px;max-width:100%;padding:6px;border:1px solid var(--line);border-radius:6px;background:var(--card);color:var(--ink)"><button class="usBtn" id="usJumpGo" type="button">Go</button>':'')
       : '';
     var c = $('.usSq.s-cur', g);
     if (c) { var t = c.offsetTop - g.offsetTop; if (t < g.scrollTop || t > g.scrollTop + g.clientHeight - 40) g.scrollTop = t - 80; }
@@ -1517,11 +1518,11 @@
       (q.ex && q.as !== q.tp ? '<span class="usTag" title="' + esc(q.exRaw || q.ex) + '">' + esc(q.as) + '</span>' : '') +
       (q.sf && q.sf !== 'Source not recorded' && q.sf.toLowerCase() !== String(q.ex || '').toLowerCase() ? '<span class="usTag s-sf" title="Source file: ' + esc(String(q.raw.sourceTitle || q.sf)) + '">\uD83D\uDCC4 ' + esc(q.sf.length > 38 ? q.sf.slice(0, 36) + '…' : q.sf) + '</span>' : '') +
       (q.hy ? '<span class="usTag s-hy">★ High-yield</span>' : '') +
-      (r.privateBank?'<span class="usTag">'+esc(r.grading)+'</span>':'') +
+      (r.completeBank?'<span class="usTag">'+esc(r.grading)+'</span>':'') +
       '<button class="usStar ' + (S.star[q.id] ? 's-on' : '') + '" id="usStarBtn" aria-pressed="' + !!S.star[q.id] + '">' + (S.star[q.id] ? '★ Starred' : '☆ Star') + '</button></div>' +
       '<div class="usQ"><span class="usN">' + (idx + 1) + '.</span>' + rich(r.stem) + '</div>' +
       (q.fig.length ? '<div class="usFig">' + q.fig.map(function (f) { return img(f, 'Question figure'); }).join('') + '</div>' : '') +
-      (r.privateBank&&r.imageNeeded?'<p class="usHint">'+(r.exhibitUrl?'<a href="'+esc(r.exhibitUrl)+'" target="_blank" rel="noopener noreferrer">Open original private source exhibit</a>':'Original exhibit unavailable or incomplete.')+'</p>':'');
+      (r.completeBank&&r.imageNeeded?'<p class="usHint">Original exhibit required; public image not yet available.</p>':'');
     if (q.open) {
       if (!x) html += '<div class="usIdRow"><input class="usIdIn" id="usIdIn" placeholder="Type your answer" autocomplete="off"><button class="usNb" id="usIdGo">Check</button><button class="usBtn" id="usIdShow">Show answer</button></div>';
     } else {
@@ -1565,14 +1566,14 @@
     }
     html += '</div>';
     if (x) {
-      html += '<div class="usFb ' + (x.ok ? 's-ok' : 's-bad') + '"><div class="usVd">' + (r.privateBank&&r.ungraded?(x.ok?'Matches study key (ungraded)':'Does not match study key (ungraded) — you picked '+esc(x.p)+'.'):(x.ok ? '✔ Correct' : (q.open ? '✘ Not quite.' : '✘ Not quite — you picked ' + esc(x.p) + '.'))) + '</div>';
+      html += '<div class="usFb ' + (x.ok ? 's-ok' : 's-bad') + '"><div class="usVd">' + (r.completeBank&&r.ungraded?(x.ok?'Matches study key (ungraded)':'Does not match study key (ungraded) — you picked '+esc(x.p)+'.'):(x.ok ? '✔ Correct' : (q.open ? '✘ Not quite.' : '✘ Not quite — you picked ' + esc(x.p) + '.'))) + '</div>';
       if (q.open) {
         html += '<div class="usAns">Answer: ' + rich(r.correctAnswer || r.correctAnswerText) + '</div>' +
           (x.p ? '<div class="usRat"><span class="s-h">You wrote:</span>' + esc(x.p) + '</div>' : '') +
           (!x.ok ? '<div style="margin-top:8px"><button class="usBtn" id="usCountOk">I was right — count it</button></div>' : '');
         if (plain(r.rationale)) html += '<div class="usXp rBlocks">' + rationaleRich(r.rationale) + '</div>';
       } else {
-        html += '<div class="usAns">'+(r.privateBank&&r.ungraded?'Study key: ':'Answer: ') + esc(q.key) + '. ' + rich(r.choices[q.key] || r.correctAnswerText || '') + '</div>';
+        html += '<div class="usAns">'+(r.completeBank&&r.ungraded?'Study key: ':'Answer: ') + esc(q.key) + '. ' + rich(r.choices[q.key] || r.correctAnswerText || '') + '</div>';
       }
       html += '</div>';
       var rImgs = (r.rationaleImages || []).filter(Boolean);
@@ -1669,7 +1670,7 @@
   // Mock Recalls is a second bank of the same kind, with its own saved progress.
   var nbEpoch=0;
   var NB={
-    Mock:{name:'NBMSOM',code:'NBMSOM_PUBLIC',file:'nbmsom-mock-v1.json',bank:'mock-practice',edition:'NBMSOM',re:/^nbm-\d{3,6}$/,pre:'NBMSOM-',label:'NBMSOM mock practice',sub:' questions · 1 mock assessment · Unofficial NBME-style practice'},
+    Mock:{name:'NBMSOM',code:'NBMSOM_PRIVATE',file:'nbmsom-mock-v1.json',bank:'mock-practice',edition:'NBMSOM',re:/^nbm-\d{3,6}$/,pre:'NBMSOM-',label:'NBMSOM mock practice',sub:' questions · 1 mock assessment · Unofficial NBME-style practice'},
     Recall:{name:'Mock Recalls',code:'MOCK_RECALLS_PUBLIC',file:'mock-recalls-v1.json',bank:'mock-recalls',edition:'MOCK-RECALLS',re:/^mrc-\d{3,6}$/,pre:'MOCKREC-',label:'Mock recalls',sub:' questions · Original recall-style practice, not real exam items'}
   };
   function nbBank(){return mounted&&NB[mounted.activeBank]||null;}
@@ -1705,22 +1706,19 @@
         assessmentLabel:nb.label,sourceTitle:'',questionBankCategory:nb.code};
     }).map(prep);
   }
-  function nbPrivateLink() {
-    var a=document.createElement('a');a.className='usBtn';a.href='https://script.google.com/macros/s/AKfycbz-Rp0KBD6_Pzlzb15eC4aLGBt0NrO6WNQOUd4HfNXKcuV8qBKFBe_oFEVMFnv5mvXV/exec?practice=nbmsom&v=316';a.target='_blank';a.rel='noopener noreferrer';a.textContent='Open full private NBMSOM (owner Google account)';return a;
-  }
-  function nbPrivateMap(items) {
+  // Keep the prior complete-bank local progress namespace; no login is required.
+  function nbCompleteMap(items) {
     var seen=new Set();
     return items.map(function(x){
-      if(!x||typeof x.id!=='string'||!x.id.trim()||seen.has(x.id)||typeof x.stem!=='string'||!x.stem.trim()||!x.choices||typeof x.key!=='string'||!x.choices[x.key]) throw Error('Malformed private record');
+      if(!x||typeof x.id!=='string'||!x.id.trim()||seen.has(x.id)||typeof x.stem!=='string'||!x.stem.trim()||!x.choices||typeof x.key!=='string'||!x.choices[x.key]) throw Error('Malformed question record');
       var opts={},why={};
       Object.keys(x.choices).sort().forEach(function(k){if(!/^[A-K]$/.test(k)||typeof x.choices[k]!=='string'||!x.choices[k].trim())throw Error('Malformed choice');opts[k]=x.choices[k];if(x.perChoice&&typeof x.perChoice[k]==='string')why[k]=x.perChoice[k];});
       if(Object.keys(opts).length<2)throw Error('Malformed options');
       seen.add(x.id);
       return prep({id:x.id,stem:x.stem,choices:opts,correctAnswer:x.key,rationale:x.rationale||'No source rationale was supplied.',choiceRationales:why,
         discipline:x.topic||'Unclassified',lessonLabel:x.topic||'Unclassified',assessmentLabel:x.edition||'Unclassified assessment',
-        sourceTitle:x.sourcePage||x.edition||'',questionBankCategory:'NBMSOM_PRIVATE',privateBank:true,ungraded:!!x.ungraded,grading:x.grading||'Private study key',
-        imageNeeded:!!x.imageNeeded,exhibitUrl:typeof x.exhibitUrl==='string'&&(x.exhibitUrl.indexOf('https://drive.google.com/')===0||x.exhibitUrl.indexOf('https://docs.google.com/')===0)?x.exhibitUrl:'',
-        canonicalId:x.canonicalId||'',sourceBlock:x.block||'',sourceItem:x.item||''});
+        sourceTitle:x.sourcePage||x.edition||'',questionBankCategory:'NBMSOM_COMPLETE',completeBank:true,ungraded:!!x.ungraded,
+        grading:x.grading||'Practice study key',imageNeeded:!!x.imageNeeded,canonicalId:x.canonicalId||'',sourceBlock:x.block||'',sourceItem:x.item||''});
     });
   }
   function fillNbmsom(){
@@ -1728,50 +1726,46 @@
     nbClear();loadState();restoreUsmleView=true;var ticket=nbEpoch;
     loading=true;nbStatus('Loading '+nb.name+'…',false);
     function current(){return mounted===m&&m.sec.isConnected&&nbBank()===nb&&ticket===nbEpoch;}
-    function publicLoad(){
-      if(!current())return;
-      if(SUBJ!==nb.code){SUBJ=nb.code;m.subj=SUBJ;loadState();restoreUsmleView=true;}
+    if(nb!==NB.Mock){
       fetch('/usmle/data/'+nb.file,{credentials:'omit',cache:'no-store',redirect:'error',referrerPolicy:'no-referrer'}).then(function(r){
         if(!r.ok)throw Error('Samplex unavailable');return r.json();
       }).then(function(doc){
-        if(!current())return;loading=false;
-        show(SUBJ,nbMap(doc,nb),false);
-        var sub=$('#usSub');sub.textContent=doc.items.length.toLocaleString()+nb.sub;
-        if(nb===NB.Mock){sub.append(document.createTextNode(' · Public mock bank only. '),nbPrivateLink());}
-      }).catch(function(){if(current()){loading=false;nbStatus(nb.name+' could not be loaded. Try again.',true);if(nb===NB.Mock)$('#usFilters').append(nbPrivateLink());}});
+        if(!current())return;loading=false;show(SUBJ,nbMap(doc,nb),false);
+        $('#usSub').textContent=doc.items.length.toLocaleString()+nb.sub;
+      }).catch(function(){if(current()){loading=false;nbStatus(nb.name+' could not be loaded. Try again.',true);}});
+      return;
     }
-    if(nb!==NB.Mock||!token()||typeof window.__bmsomCallServer!=='function'){publicLoad();return;}
-    var auth=token(),pageSize=400,parts={},total=0,got=0,next=0,active=0,failed=false;
+    if(typeof window.__bmsomCallServer!=='function'){
+      loading=false;nbStatus('The NBMSOM question feed is unavailable. Try again.',true);return;
+    }
+    var pageSize=400,parts={},total=0,got=0,next=0,active=0,failed=false;
     function fail(err){if(!current()||failed)return;failed=true;loading=false;
-      if(String(err&&err.message||err).indexOf('NBMSOM_OWNER_REQUIRED')>=0){loading=true;publicLoad();return;}
-      nbStatus('Full private NBMSOM could not be loaded. Try again or open the private owner viewer.',true);
-      $('#usFilters').append(nbPrivateLink());
+      nbStatus('The complete NBMSOM bank could not be loaded. '+got.toLocaleString()+' questions received'+(total?' of '+total.toLocaleString():'')+'. Try again to load the full bank.',true);
     }
-    function fetchPage(offset){
+    function fetchPage(offset,attempt){
       active++;
-      window.__bmsomCallServer('getNbmsomPrivateBankPage',[auth,offset,pageSize]).then(function(r){
+      window.__bmsomCallServer('getNbmsomPublicBankPage',[offset,pageSize]).then(function(r){
         active--;if(!current()||failed)return;
-        if(token()!==auth){fail(Error('Account changed'));return;}
-        if(!r||r.bank!=='nbmsom-private'||r.version!==2||r.offset!==offset||!Number.isInteger(r.total)||r.total<1||!Array.isArray(r.items)||r.items.length!==Math.min(pageSize,r.total-offset)){fail(Error('Invalid private bank page'));return;}
+        if(!r||r.bank!=='nbmsom-public-complete'||r.version!==2||r.offset!==offset||!Number.isInteger(r.total)||r.total<1||!Array.isArray(r.items)||r.items.length!==Math.min(pageSize,r.total-offset)){fail(Error('Invalid question bank page'));return;}
         if(offset===0){total=r.total;next=pageSize;}
         if(r.total!==total||parts[offset]){fail(Error('Bank changed during loading'));return;}
-        parts[offset]=r.items;got+=r.items.length;nbStatus('Loading '+got.toLocaleString()+' of '+total.toLocaleString()+' private NBMSOM questions…',false);
+        parts[offset]=r.items;got+=r.items.length;nbStatus('Loading '+got.toLocaleString()+' of '+total.toLocaleString()+' NBMSOM questions…',false);
         if(got===total){
           try{
             var allItems=Object.keys(parts).map(Number).sort(function(a,b){return a-b;}).reduce(function(out,n){return out.concat(parts[n]);},[]);
-            var mapped=nbPrivateMap(allItems);
+            var mapped=nbCompleteMap(allItems);
             if(mapped.length!==total)throw Error('Missing records');
             SUBJ='NBMSOM_PRIVATE';m.subj=SUBJ;loadState();usResetView();restoreUsmleView=false;loading=false;
             show(SUBJ,mapped,false);
-            var sub=$('#usSub');sub.textContent=total.toLocaleString()+' / '+total.toLocaleString()+' private NBMSOM questions · All imported records shown · Owner-only study bank. ';sub.append(nbPrivateLink());
+            $('#usSub').textContent=total.toLocaleString()+' / '+total.toLocaleString()+' NBMSOM questions · All imported questions available · Practice bank';
           }catch(e){fail(e);}
           return;
         }
         pump();
-      },function(e){active--;fail(e);});
+      },function(e){active--;if(!current()||failed)return;if(attempt<2){fetchPage(offset,attempt+1);}else{fail(e);}});
     }
-    function pump(){while(current()&&!failed&&active<3&&next<total){var offset=next;next+=pageSize;fetchPage(offset);}}
-    fetchPage(0);
+    function pump(){while(current()&&!failed&&active<3&&next<total){var offset=next;next+=pageSize;fetchPage(offset,0);}}
+    fetchPage(0,0);
   }
   function selectUsBank(bank) {
     if(!mounted)return;
@@ -2055,6 +2049,7 @@
     if (t.classList.contains('usOpt')) { answer(t.dataset.l); return; }
     if (t.classList.contains('usSq')) { idx = +t.dataset.i; soft(); $('#usCard').scrollIntoView({ block: 'nearest', behavior: 'smooth' }); return; }
     switch (t.id) {
+      case 'usJumpGo': {var input=$('#usJumpNumber'), n=input?Number(input.value):NaN;if(Number.isInteger(n)&&n>=1&&n<=view.length){go(n-1-idx);}else if(input){input.reportValidity();input.focus();}break;}
       case 'usPrev': go(-1); break;
       case 'usNext': go(1); break;
       case 'usHintBtn': hint(); break;
