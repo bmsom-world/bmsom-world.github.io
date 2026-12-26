@@ -169,7 +169,7 @@
     '.lnFig figcaption,.lnCap{font-size:12.5px;color:var(--ln-mute);margin-top:6px;line-height:1.4}',
     '.lnEq{display:block;margin:8px 0;max-width:min(100%,520px);height:auto;background:#fff;border-radius:8px;padding:4px}',
     '.lnU.lnFlash{animation:lnFlash 2.6s ease-out}',
-    '.lnRoot .lnHit{background:#fff3b0!important;box-shadow:inset 4px 0 0 #f0a500;border-radius:4px;padding-left:6px}.lnRoot tr.lnHit>td,.lnRoot tr.lnHit>th{background:#fff3b0!important}.lnRoot tr.lnHit{box-shadow:inset 4px 0 0 #f0a500}.lnRoot li.lnHit::marker{color:#c47f00}',
+    '.lnRoot .lnHit{background:#fff3b0!important;box-shadow:inset 4px 0 0 #f0a500;border-radius:4px;padding-left:6px}.lnRoot tr.lnHit>td,.lnRoot tr.lnHit>th{background:#fff3b0!important}.lnRoot tr.lnHit{box-shadow:inset 4px 0 0 #f0a500}.lnRoot li.lnHit::marker{color:#c47f00}.lnRoot .lnNote.lnHit{padding-left:36px}.lnRoot .lnNote.lnHit::before{left:12px}',
     '@keyframes lnFlash{0%,35%{background:rgba(229,189,115,.32);box-shadow:0 0 0 3px rgba(229,189,115,.32)}100%{background:transparent;box-shadow:none}}',
     '.lnEmpty{color:var(--ln-mute);padding:16px}',
     '::highlight(lnFind){background:#ffd166;color:#111}',
@@ -1655,6 +1655,11 @@
        for as long as the window stays open, so the big gap is real there. A big gap is corrected once it has
        held steady for 0.7 s (a toolbar animation or keyboard never holds still that long). */
     if (Math.abs(d) < 2 || (vv.scale && Math.abs(vv.scale - 1) > 0.01) || typing) d = 0;
+    /* Dec 26: a big negative gap (screen bottom reported far above the window's bottom, seen in an iPad
+       Stage Manager window beside another app) lifted Prev / Next to the middle of the screen, over the
+       concept buttons. Only a small lift is ever real (a bottom toolbar), so big lifts are ignored and
+       the bar stays on the bottom edge. */
+    else if (d < 0 && -d > Math.min(90, window.innerHeight * 0.12)) d = 0;
     else if (Math.abs(d) > window.innerHeight * 0.2) {
       var now = Date.now();
       if (!vvBig || Math.abs(vvBig.d - d) > 4) { vvBig = { d: d, t: now }; setTimeout(vvFix, 750); d = vvDy; }
