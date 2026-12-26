@@ -31979,6 +31979,35 @@
 "bookTitle": "Katzung's Basic & Clinical Pharmacology",
 "bookEdition": "16e",
 "bookChapter": "Ch. 47 Antimycobacterial Drugs"
+},
+{
+"id": "PHA-GEN-20261226-AMFS-004",
+"subject": "PHARMA",
+"topic": "Anti-Mycobacterials, Anti-Fungals",
+"lectureLabel": "Anti-Mycobacterials, Anti-Fungals",
+"questionType": "MCQ",
+"stem": "An adult taking therapeutic dapsone develops unexplained cyanosis. Peripheral oxygen saturation remains unusually low despite supplemental oxygen, while the measured arterial oxygen partial pressure is preserved. Which drug-related mechanism best accounts for this discrepancy?",
+"choices": {
+"A": "Direct inhibition of erythropoietin synthesis with reduced red-cell production",
+"B": "Competitive binding of carbon monoxide to ferrous heme",
+"C": "Oxidation of hemoglobin iron from the ferrous to ferric state",
+"D": "Suppression of pulmonary surfactant synthesis causing alveolar collapse"
+},
+"correctAnswer": "C",
+"correctAnswerText": "Oxidation of hemoglobin iron from the ferrous to ferric state",
+"rationale": "Dapsone metabolites can oxidize heme iron from Fe²⁺ to Fe³⁺, producing methemoglobin that cannot bind oxygen normally. Dissolved arterial oxygen may remain preserved even though functional hemoglobin oxygen carriage and conventional pulse-oximetry readings are abnormal. This adverse effect is distinct from dapsone-related hemolysis; symptomatic cyanosis warrants prompt evaluation.",
+"choiceRationales": {
+"A": "Reduced red-cell production causes anemia rather than the characteristic dyshemoglobinemia pattern.",
+"B": "Carbon monoxide can impair oxygen carriage, but it is not the principal documented dapsone mechanism.",
+"C": "Oxidation to ferric heme produces methemoglobin and explains the physiological discrepancy.",
+"D": "Alveolar collapse would impair gas exchange; it is not the characteristic dapsone adverse effect described."
+},
+"questionBankCategory": "GENERATED",
+"origin": "GENERATED",
+"generationSource": "Independently authored original study practice. Verified public clinical reference: https://pmc.ncbi.nlm.nih.gov/articles/PMC7539702/",
+"bookTitle": "",
+"bookEdition": "",
+"bookChapter": ""
 }
 ],
 "Antifungal mechanisms by class": [
@@ -32129,6 +32158,35 @@
 "bookEdition": "16e",
 "bookChapter": "Ch. 47–48 Antimycobacterial & Antifungal Drugs",
 "highYieldBatch": true
+},
+{
+"id": "PHA-GEN-20261226-AMFS-003",
+"subject": "PHARMA",
+"topic": "Anti-Mycobacterials, Anti-Fungals",
+"lectureLabel": "Anti-Mycobacterials, Anti-Fungals",
+"questionType": "MCQ",
+"stem": "A hospital order is changed from amphotericin B deoxycholate to liposomal amphotericin B. A draft prescription automatically carries forward the same milligram-per-kilogram dose. What is the most important pharmacologic reason to review the intended regimen before dispensing?",
+"choices": {
+"A": "Different formulations have different pharmacokinetics and dosing and are not interchangeable milligram-for-milligram",
+"B": "Liposomal amphotericin B contains no active amphotericin B",
+"C": "Both formulations always produce identical tissue distribution and systemic exposure",
+"D": "The lipid carrier makes antifungal activity independent of the delivered dose"
+},
+"correctAnswer": "A",
+"correctAnswerText": "Different formulations have different pharmacokinetics and dosing and are not interchangeable milligram-for-milligram",
+"rationale": "Liposomal and conventional amphotericin B contain the same active antifungal but are not equivalent products. Their pharmacokinetics, pharmacodynamics and dose recommendations differ; product labeling explicitly prohibits automatic milligram-for-milligram substitution. The usual lower nephrotoxicity of lipid formulations does not make all doses interchangeable.",
+"choiceRationales": {
+"A": "Formulation-specific exposure and dose recommendations require the intended product and regimen to be checked.",
+"B": "Liposomal preparations still contain active amphotericin B.",
+"C": "The formulation changes pharmacokinetics and tissue disposition.",
+"D": "The lipid carrier does not remove the importance of dose and regimen."
+},
+"questionBankCategory": "GENERATED",
+"origin": "GENERATED",
+"generationSource": "Independently authored original study practice. Verified public clinical reference: https://www.dailymed.nlm.nih.gov/dailymed/drugInfo.cfm?setid=965f133d-5f4a-4bc7-9ee1-3acd56a67725",
+"bookTitle": "",
+"bookEdition": "",
+"bookChapter": ""
 }
 ],
 "Azoles: CYP interactions, QT effects and endocrine effects": [
@@ -32241,6 +32299,35 @@
 "questionBankCategory": "GENERATED",
 "origin": "GENERATED",
 "generationSource": "Independently authored original study practice. Clinical verification: https://dailymed.nlm.nih.gov/dailymed/drugInfo.cfm?setid=ce3ef5cf-3087-4d92-9d94-9eb8287228db",
+"bookTitle": "",
+"bookEdition": "",
+"bookChapter": ""
+},
+{
+"id": "PHA-GEN-20261226-AMFS-001",
+"subject": "PHARMA",
+"topic": "Anti-Mycobacterials, Anti-Fungals",
+"lectureLabel": "Anti-Mycobacterials, Anti-Fungals",
+"questionType": "MCQ",
+"stem": "An adult with invasive fungal disease has confirmed familial short-QT syndrome. The treating team considers isavuconazonium. Which finding most directly explains why the prescribing information contraindicates it in this setting?",
+"choices": {
+"A": "Dose-dependent prolongation of the QTc interval",
+"B": "Concentration-related shortening of the QTc interval",
+"C": "Absence of any effect on ventricular repolarization",
+"D": "QT effects occur exclusively with intravenous formulations"
+},
+"correctAnswer": "B",
+"correctAnswerText": "Concentration-related shortening of the QTc interval",
+"rationale": "Isavuconazonium converts to isavuconazole, which can shorten the QTc interval in a concentration-related manner. Familial short-QT syndrome is specifically contraindicated. Its distinction from QT-prolonging azoles is not an argument for using it in patients whose QT interval is already pathologically short.",
+"choiceRationales": {
+"A": "This reverses the direction of the documented isavuconazole effect.",
+"B": "QTc shortening is established in the prescribing information; familial short-QT syndrome is specifically contraindicated.",
+"C": "The absence of QT prolongation does not mean the absence of a repolarization effect.",
+"D": "The contraindication applies to the active drug and is not limited to intravenous use."
+},
+"questionBankCategory": "GENERATED",
+"origin": "GENERATED",
+"generationSource": "Independently authored original study practice. Verified public clinical reference: https://dailymed.nlm.nih.gov/dailymed/drugInfo.cfm?setid=8f7f73b8-586a-4df0-935f-fecd4696c16c",
 "bookTitle": "",
 "bookEdition": "",
 "bookChapter": ""
@@ -32366,6 +32453,35 @@
 "bookEdition": "16e",
 "bookChapter": "Ch. 47–48 Antimycobacterial & Antifungal Drugs",
 "highYieldBatch": true
+},
+{
+"id": "PHA-GEN-20261226-AMFS-002",
+"subject": "PHARMA",
+"topic": "Anti-Mycobacterials, Anti-Fungals",
+"lectureLabel": "Anti-Mycobacterials, Anti-Fungals",
+"questionType": "MCQ",
+"stem": "An adult receiving flucytosine as part of an antifungal regimen develops a substantial decline in kidney function. Which modification is most directly supported by the drug's pharmacokinetics and safety information?",
+"choices": {
+"A": "Increase the dose to compensate for lower glomerular filtration",
+"B": "Continue the usual dose because flucytosine is cleared mainly through bile",
+"C": "Stop monitoring the blood count when kidney function deteriorates",
+"D": "Reassess dosing and monitor drug concentrations, renal function and blood counts"
+},
+"correctAnswer": "D",
+"correctAnswerText": "Reassess dosing and monitor drug concentrations, renal function and blood counts",
+"rationale": "Flucytosine is eliminated mainly by the kidneys. Renal impairment can lead to progressive accumulation and higher systemic exposure, with potentially severe hematologic toxicity. Dose or interval should be individualized using renal function, serum concentrations and safety monitoring rather than automatically continuing the original regimen.",
+"choiceRationales": {
+"A": "Reduced renal elimination generally increases exposure; an automatic dose increase is inappropriate.",
+"B": "Renal clearance is important; predominant biliary clearance is incorrect.",
+"C": "Blood count monitoring remains important because excessive exposure can depress marrow function.",
+"D": "The prescribing information supports dose reassessment and monitoring of concentrations, renal and hematologic status."
+},
+"questionBankCategory": "GENERATED",
+"origin": "GENERATED",
+"generationSource": "Independently authored original study practice. Verified public clinical reference: https://dailymed.nlm.nih.gov/dailymed/drugInfo.cfm?setid=01d874f9-e073-4092-94ad-da361551d4bf",
+"bookTitle": "",
+"bookEdition": "",
+"bookChapter": ""
 }
 ],
 "Griseofulvin, terbinafine and dermatophytes": [
