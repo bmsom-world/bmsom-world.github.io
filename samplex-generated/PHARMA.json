@@ -28218,6 +28218,35 @@
 "bookEdition": "16e",
 "bookChapter": "Ch. 51 Clinical Use of Antimicrobials",
 "highYieldBatch": true
+},
+{
+"id": "PHA-GEN-20261226-GAB-002",
+"subject": "PHARMA",
+"topic": "Generalities of Antibiotic Therapy",
+"lectureLabel": "Generalities of Antibiotic Therapy",
+"questionType": "MCQ",
+"stem": "A teaching example begins with 100,000 viable organisms/mL. At antimicrobial concentrations of 0.5, 1, 2 and 4 mg/L, visible growth is present only at 0.5. The viable counts at 1, 2 and 4 mg/L are 20,000, 200 and 80 CFU/mL, respectively. Using a ≥99.9% reduction criterion for bactericidal activity, what are the MIC and MBC?",
+"choices": {
+"A": "0.5 and 2 mg/L",
+"B": "1 and 2 mg/L",
+"C": "1 and 4 mg/L",
+"D": "4 and 4 mg/L"
+},
+"correctAnswer": "C",
+"correctAnswerText": "1 and 4 mg/L",
+"rationale": "MIC is the lowest concentration preventing visible growth, 1 mg/L. MBC requires at least a 99.9% reduction: 100,000 × 0.001 = 100 viable organisms/mL or fewer. At 2 mg/L, 200 remain; at 4 mg/L, 80 remain. These are synthetic teaching data, not a clinical assay result.",
+"choiceRationales": {
+"A": "Visible growth persists at 0.5 mg/L; 2 mg/L also fails the killing threshold.",
+"B": "MIC is correct, but 200 viable organisms exceed the MBC cutoff.",
+"C": "The first growth-free concentration is 1 mg/L and the first meeting the killing threshold is 4 mg/L.",
+"D": "MBC is correct, but visible growth is already absent at 1 mg/L."
+},
+"questionBankCategory": "GENERATED",
+"origin": "GENERATED",
+"generationSource": "Independently authored original study practice. Clinical verification: https://www.clinicalmicrobiologyandinfection.com/article/S1198743X14631578/pdf#page=3 ; https://htd.clsi.org/listallterms.asp",
+"bookTitle": "",
+"bookEdition": "",
+"bookChapter": ""
 }
 ],
 "Mechanisms of antimicrobial resistance": [
@@ -28278,6 +28307,35 @@
 "bookTitle": "Katzung's Basic & Clinical Pharmacology",
 "bookEdition": "16e",
 "bookChapter": "Ch. 51 Clinical Use of Antimicrobial Agents"
+},
+{
+"id": "PHA-GEN-20261226-GAB-004",
+"subject": "PHARMA",
+"topic": "Generalities of Antibiotic Therapy",
+"lectureLabel": "Generalities of Antibiotic Therapy",
+"questionType": "MCQ",
+"stem": "An Enterobacter cloacae complex isolate has inducible chromosomal AmpC. In a teaching experiment, imipenem increases AmpC expression yet retains antimicrobial activity. Which property best explains this apparent paradox?",
+"choices": {
+"A": "It suppresses ampC transcription after induction",
+"B": "Cilastatin inhibits bacterial AmpC directly",
+"C": "It lacks a β-lactam ring for AmpC to recognize",
+"D": "It is relatively stable against AmpC-mediated hydrolysis"
+},
+"correctAnswer": "D",
+"correctAnswerText": "It is relatively stable against AmpC-mediated hydrolysis",
+"rationale": "Induction of AmpC expression and vulnerability to the enzyme are separate properties. Imipenem can induce AmpC while being relatively stable against its hydrolysis. This mechanism does not establish a universal choice of antibiotic.",
+"choiceRationales": {
+"A": "Contradicts the observed increased expression.",
+"B": "Cilastatin inhibits renal dehydropeptidase I, not bacterial AmpC.",
+"C": "Imipenem is a β-lactam carbapenem.",
+"D": "Relative stability against hydrolysis explains retained activity despite induction."
+},
+"questionBankCategory": "GENERATED",
+"origin": "GENERATED",
+"generationSource": "Independently authored original study practice. Clinical verification: https://www.idsociety.org/practice-guideline/amr-guidance/",
+"bookTitle": "",
+"bookEdition": "",
+"bookChapter": ""
 }
 ],
 "Antibiotic combinations: synergism and antagonism": [
@@ -28516,6 +28574,35 @@
 "bookEdition": "16e",
 "bookChapter": "Ch. 51 Clinical Use of Antimicrobials",
 "highYieldBatch": true
+},
+{
+"id": "PHA-GEN-20261226-GAB-003",
+"subject": "PHARMA",
+"topic": "Generalities of Antibiotic Therapy",
+"lectureLabel": "Generalities of Antibiotic Therapy",
+"questionType": "MCQ",
+"stem": "An adult requires continued cefepime therapy. The specified regimen for normal renal function is 2 g IV every 12 hours. During stable renal impairment (CrCl 40 mL/min), it was adjusted to 2 g every 24 hours. Renal function has now recovered and is stable at CrCl 80 mL/min, without dialysis or other dose-altering factors. Which maintenance schedule corresponds to the labeled regimen?",
+"choices": {
+"A": "2 g every 24 hours",
+"B": "2 g every 12 hours",
+"C": "1 g every 24 hours",
+"D": "2 g every 48 hours"
+},
+"correctAnswer": "B",
+"correctAnswerText": "2 g every 12 hours",
+"rationale": "The labeled maintenance adjustment applies at CrCl ≤60 mL/min. With stable CrCl >60 mL/min, return to the specified standard regimen and monitor renal function. This is a hypothetical exercise using the label’s prespecified regimen, not a patient-specific prescription.",
+"choiceRationales": {
+"A": "Retains the prior renal reduction despite recovered clearance.",
+"B": "Matches the specified usual interval after stable renal recovery.",
+"C": "Reduces dose and frequency unnecessarily for the specified regimen.",
+"D": "Extends the interval further instead of returning to the normal schedule."
+},
+"questionBankCategory": "GENERATED",
+"origin": "GENERATED",
+"generationSource": "Independently authored original study practice. Clinical verification: https://dailymed.nlm.nih.gov/dailymed/drugInfo.cfm?setid=be5f8ca6-7232-423a-a2d5-cccb7abe7921",
+"bookTitle": "",
+"bookEdition": "",
+"bookChapter": ""
 }
 ],
 "Choosing an antibiotic by indication and spectrum": [
@@ -28726,6 +28813,35 @@
 "bookEdition": "16e",
 "bookChapter": "Ch. 51 Clinical Use of Antimicrobials",
 "highYieldBatch": true
+},
+{
+"id": "PHA-GEN-20261226-GAB-001",
+"subject": "PHARMA",
+"topic": "Generalities of Antibiotic Therapy",
+"lectureLabel": "Generalities of Antibiotic Therapy",
+"questionType": "MCQ",
+"stem": "An adult hospitalized with bacteremia from a now-controlled urinary source is hemodynamically stable. The pathogen is susceptible to an available oral agent that reaches the infection site, and antimicrobial therapy is still indicated. The patient has a temporary ileus and cannot reliably absorb oral medication. Which antimicrobial strategy is appropriate?",
+"choices": {
+"A": "Continue effective parenteral therapy and reassess enteral absorption",
+"B": "Switch immediately to the susceptible oral agent",
+"C": "Double the oral dose to compensate for the ileus",
+"D": "Stop antimicrobial therapy because circulation is stable"
+},
+"correctAnswer": "A",
+"correctAnswerText": "Continue effective parenteral therapy and reassess enteral absorption",
+"rationale": "A susceptible oral agent, hemodynamic stability, source control, and reliable enteral absorption are important prerequisites for oral transition. Continue an effective nonoral route while absorption is unreliable and reassess.",
+"choiceRationales": {
+"A": "Preserves drug exposure while enteral absorption is unreliable.",
+"B": "Transition is premature despite in vitro susceptibility.",
+"C": "Empirically doubling the dose cannot ensure absorption and can cause excess exposure after recovery.",
+"D": "Stability alone does not establish treatment completion."
+},
+"questionBankCategory": "GENERATED",
+"origin": "GENERATED",
+"generationSource": "Independently authored original study practice. Clinical verification: https://www.idsociety.org/practice-guideline/amr-guidance/",
+"bookTitle": "",
+"bookEdition": "",
+"bookChapter": ""
 }
 ],
 "Adverse effects, drug interactions and use in children or pregnancy": [
@@ -31116,6 +31232,35 @@
 "bookEdition": "16e",
 "bookChapter": "Ch. 47–48 Antimycobacterial & Antifungal Drugs",
 "highYieldBatch": true
+},
+{
+"id": "PHA-GEN-20261226-AMF-002",
+"subject": "PHARMA",
+"topic": "Anti-Mycobacterials, Anti-Fungals",
+"lectureLabel": "Anti-Mycobacterials, Anti-Fungals",
+"questionType": "MCQ",
+"stem": "A drug-resistant tuberculosis isolate has reduced susceptibility to both clofazimine and bedaquiline, despite unchanged ATP synthase. Which mechanism can explain this shared resistance?",
+"choices": {
+"A": "Increased MmpS5–MmpL5 efflux activity",
+"B": "Inactivation of bacterial catalase-peroxidase",
+"C": "Altered arabinosyl transferase",
+"D": "Increased bacterial ribosomal methylation"
+},
+"correctAnswer": "A",
+"correctAnswerText": "Increased MmpS5–MmpL5 efflux activity",
+"rationale": "The drugs can share a resistance phenotype through increased MmpS5–MmpL5 efflux activity. This is a pharmacology mechanism concept, not a recommendation about clinical regimens or diagnostic testing.",
+"choiceRationales": {
+"A": "Altered regulation of MmpS5–MmpL5 efflux can reduce susceptibility to both drugs.",
+"B": "Catalase-peroxidase is involved in isoniazid activation.",
+"C": "Arabinosyl transferase is linked to ethambutol action.",
+"D": "Ribosomal methylation is not the described shared resistance mechanism."
+},
+"questionBankCategory": "GENERATED",
+"origin": "GENERATED",
+"generationSource": "Independently authored original study practice. Clinical verification: https://pubmed.ncbi.nlm.nih.gov/24590481/ ; https://pubmed.ncbi.nlm.nih.gov/30642938/",
+"bookTitle": "",
+"bookEdition": "",
+"bookChapter": ""
 }
 ],
 "Isoniazid: hepatotoxicity, neuropathy and pyridoxine": [
@@ -31958,6 +32103,31 @@
 "bookEdition": "16e",
 "bookChapter": "Ch. 47–48 Antimycobacterial & Antifungal Drugs",
 "highYieldBatch": true
+},
+{
+"id": "PHA-GEN-20261226-AMF-003",
+"subject": "PHARMA",
+"topic": "Anti-Mycobacterials, Anti-Fungals",
+"lectureLabel": "Anti-Mycobacterials, Anti-Fungals",
+"questionType": "TRUE_FALSE",
+"stem": "In an adult receiving oral voriconazole, a 50% dose increase is expected to produce exactly a 50% rise in systemic exposure because the drug's pharmacokinetics are linear.",
+"choices": {
+"A": "True",
+"B": "False"
+},
+"correctAnswer": "B",
+"correctAnswerText": "False",
+"rationale": "Voriconazole exhibits nonlinear pharmacokinetics because metabolism is saturable. Exposure need not rise in direct proportion to dose. Individualized monitoring and clinician-guided dosing are important.",
+"choiceRationales": {
+"A": "The assumption of a proportional exposure increase is not valid for nonlinear pharmacokinetics.",
+"B": "Voriconazole metabolism can become saturated; exposure can rise disproportionately as dose increases."
+},
+"questionBankCategory": "GENERATED",
+"origin": "GENERATED",
+"generationSource": "Independently authored original study practice. Clinical verification: https://dailymed.nlm.nih.gov/dailymed/drugInfo.cfm?setid=ce3ef5cf-3087-4d92-9d94-9eb8287228db",
+"bookTitle": "",
+"bookEdition": "",
+"bookChapter": ""
 }
 ],
 "Cryptococcal meningitis: amphotericin, flucytosine, fluconazole": [
@@ -32140,6 +32310,35 @@
 "bookTitle": "Katzung's Basic & Clinical Pharmacology",
 "bookEdition": "16e",
 "bookChapter": "Ch. 48 Antifungal Agents"
+},
+{
+"id": "PHA-GEN-20261226-AMF-004",
+"subject": "PHARMA",
+"topic": "Anti-Mycobacterials, Anti-Fungals",
+"lectureLabel": "Anti-Mycobacterials, Anti-Fungals",
+"questionType": "MCQ",
+"stem": "An adult receiving rifampin for tuberculosis is prescribed oral terbinafine for a separate fungal indication. Which pharmacokinetic change can occur with coadministration?",
+"choices": {
+"A": "Reduced terbinafine clearance",
+"B": "Increased terbinafine protein binding alone",
+"C": "Increased terbinafine clearance",
+"D": "Complete inhibition of terbinafine renal secretion"
+},
+"correctAnswer": "C",
+"correctAnswerText": "Increased terbinafine clearance",
+"rationale": "Rifampin induces drug metabolism and can substantially increase terbinafine clearance; prescribing information reports an approximately twofold increase. A medication review is appropriate.",
+"choiceRationales": {
+"A": "Rifampin's induction increases clearance rather than reducing it.",
+"B": "An isolated protein-binding change is not the drug-interaction mechanism described in the label.",
+"C": "Rifampin can induce metabolism and increase oral terbinafine clearance.",
+"D": "Complete suppression of renal secretion is not the established interaction."
+},
+"questionBankCategory": "GENERATED",
+"origin": "GENERATED",
+"generationSource": "Independently authored original study practice. Clinical verification: https://www.dailymed.nlm.nih.gov/dailymed/drugInfo.cfm?setid=1e1adb03-401a-80b0-e063-6294a90a47a0",
+"bookTitle": "",
+"bookEdition": "",
+"bookChapter": ""
 }
 ],
 "Choosing an antifungal: aspergillosis, mucormycosis, candidiasis": [
@@ -32293,6 +32492,35 @@
 "bookTitle": "Katzung's Basic & Clinical Pharmacology",
 "bookEdition": "16e",
 "bookChapter": "Ch. 47 Antimycobacterial Drugs"
+},
+{
+"id": "PHA-GEN-20261226-AMF-001",
+"subject": "PHARMA",
+"topic": "Anti-Mycobacterials, Anti-Fungals",
+"lectureLabel": "Anti-Mycobacterials, Anti-Fungals",
+"questionType": "MCQ",
+"stem": "An adult treated for disseminated MAC with rifabutin and clarithromycin develops painful photophobic red eyes. The ophthalmologist diagnoses anterior uveitis. Which interaction is a recognized contributor?",
+"choices": {
+"A": "Clarithromycin reduces rifabutin exposure by CYP3A induction",
+"B": "Clarithromycin increases rifabutin exposure by inhibiting metabolism",
+"C": "Rifabutin blocks clarithromycin renal clearance through OAT competition",
+"D": "Clarithromycin prevents rifabutin binding to bacterial RNA polymerase"
+},
+"correctAnswer": "B",
+"correctAnswerText": "Clarithromycin increases rifabutin exposure by inhibiting metabolism",
+"rationale": "Rifabutin exposure and uveitis risk can increase when used with strong metabolic inhibitors such as clarithromycin. Recognize medication interactions and arrange clinician review rather than self-adjustment.",
+"choiceRationales": {
+"A": "Induction would tend to lower exposure, whereas clarithromycin inhibits CYP3A activity.",
+"B": "Clarithromycin can increase rifabutin exposure through inhibition of metabolism; uveitis is a recognized toxicity.",
+"C": "This is not the established mechanism of the interaction.",
+"D": "This pharmacokinetic interaction is not explained by interference with rifabutin's bacterial target."
+},
+"questionBankCategory": "GENERATED",
+"origin": "GENERATED",
+"generationSource": "Independently authored original study practice. Clinical verification: https://dailymed.nlm.nih.gov/dailymed/drugInfo.cfm?setid=754d2d7f-f0db-4f89-8fcd-5e2ff52d5030",
+"bookTitle": "",
+"bookEdition": "",
+"bookChapter": ""
 }
 ]
 },
@@ -32566,6 +32794,35 @@
 "bookEdition": "16e",
 "bookChapter": "Ch. 49 Antiviral Agents",
 "highYieldBatch": true
+},
+{
+"id": "PHA-GEN-20261225-AV-001",
+"subject": "PHARMA",
+"topic": "Antivirals",
+"lectureLabel": "Antivirals",
+"questionType": "MCQ",
+"stem": "An adult kidney transplant recipient with resistant CMV is switched to maribavir. Why should valganciclovir not routinely be continued alongside maribavir?",
+"choices": {
+"A": "Both compete for neuraminidase binding",
+"B": "Maribavir inhibits the kinase needed to activate ganciclovir",
+"C": "Valganciclovir blocks absorption of maribavir through calcium chelation",
+"D": "They induce one another’s renal clearance"
+},
+"correctAnswer": "B",
+"correctAnswerText": "Maribavir inhibits the kinase needed to activate ganciclovir",
+"rationale": "Valganciclovir is converted to ganciclovir. CMV pUL97 starts its phosphorylation, and cellular kinases subsequently produce active ganciclovir triphosphate. Maribavir inhibits pUL97 and can antagonize ganciclovir activation, so their combination is not recommended.",
+"choiceRationales": {
+"A": "Neuraminidase inhibitors target influenza; these treatments are for CMV.",
+"B": "Maribavir inhibits CMV UL97 kinase, which is required for initial activation of ganciclovir.",
+"C": "Calcium chelation is not the recognized mechanism of this interaction.",
+"D": "The interaction is antagonism of activation, not mutual induction of renal clearance."
+},
+"questionBankCategory": "GENERATED",
+"origin": "GENERATED",
+"generationSource": "Independently authored original study practice. Clinical verification: https://dailymed.nlm.nih.gov/dailymed/drugInfo.cfm?setid=c94fc2c5-e840-4f18-b7d8-d5eacb26d3a0",
+"bookTitle": "",
+"bookEdition": "",
+"bookChapter": ""
 }
 ],
 "Influenza drugs: neuraminidase inhibitors, M2 blockers, baloxavir": [
@@ -32656,6 +32913,35 @@
 "bookEdition": "16e",
 "bookChapter": "Ch. 49 Antiviral Agents",
 "highYieldBatch": true
+},
+{
+"id": "PHA-GEN-20261225-AV-002",
+"subject": "PHARMA",
+"topic": "Antivirals",
+"lectureLabel": "Antivirals",
+"questionType": "MCQ",
+"stem": "An adult with uncomplicated influenza prescribed oral baloxavir marboxil routinely takes calcium carbonate. Which advice is specifically relevant to the antiviral?",
+"choices": {
+"A": "Take calcium carbonate together with baloxavir to increase absorption",
+"B": "Replace calcium carbonate with a magnesium antacid at the same time",
+"C": "Avoid coadministration with polyvalent cation products",
+"D": "Take baloxavir with calcium-fortified milk to increase exposure"
+},
+"correctAnswer": "C",
+"correctAnswerText": "Avoid coadministration with polyvalent cation products",
+"rationale": "Baloxavir exposure can decrease when administered alongside polyvalent cations including calcium, magnesium, aluminum, iron and zinc. Its prescribing information advises avoiding coadministration with such products, including calcium-fortified beverages.",
+"choiceRationales": {
+"A": "Calcium may reduce baloxavir exposure rather than increase it.",
+"B": "Magnesium is also a polyvalent cation and may reduce exposure.",
+"C": "Avoid products containing polyvalent cations because they can decrease oral baloxavir exposure.",
+"D": "Calcium-fortified beverages may interfere with absorption; do not use them to increase exposure."
+},
+"questionBankCategory": "GENERATED",
+"origin": "GENERATED",
+"generationSource": "Independently authored original study practice. Clinical verification: https://www.dailymed.nlm.nih.gov/dailymed/drugInfo.cfm?setid=e49e1a61-1b7c-4be5-ac84-af6240b511e7",
+"bookTitle": "",
+"bookEdition": "",
+"bookChapter": ""
 }
 ],
 "HIV NRTIs: mechanism and toxicity": [
@@ -32928,6 +33214,35 @@
 "bookEdition": "16e",
 "bookChapter": "Ch. 49 Antiviral Agents",
 "highYieldBatch": true
+},
+{
+"id": "PHA-GEN-20261225-AV-004",
+"subject": "PHARMA",
+"topic": "Antivirals",
+"lectureLabel": "Antivirals",
+"questionType": "MCQ",
+"stem": "An adult receiving dofetilide starts HIV treatment. Why is dolutegravir specifically contraindicated with dofetilide?",
+"choices": {
+"A": "It induces dofetilide metabolism and makes it inactive",
+"B": "It blocks sodium channels in cardiac muscle",
+"C": "It prevents HIV integrase inhibition by binding dofetilide",
+"D": "It inhibits transport involved in dofetilide elimination, increasing potentially dangerous exposure"
+},
+"correctAnswer": "D",
+"correctAnswerText": "It inhibits transport involved in dofetilide elimination, increasing potentially dangerous exposure",
+"rationale": "Dolutegravir inhibits renal transporters including OCT2 and MATE1. Dofetilide exposure can increase; due to its narrow safety margin and potential serious adverse effects, coadministration is contraindicated.",
+"choiceRationales": {
+"A": "The interaction increases dofetilide exposure, rather than inducing metabolism and reducing it.",
+"B": "Dolutegravir is an integrase inhibitor; its interaction is mediated by renal transport, not cardiac sodium-channel blockade.",
+"C": "Dofetilide does not directly block HIV integrase inhibition.",
+"D": "Dolutegravir inhibits OCT2 and related transport, potentially increasing dofetilide concentrations and risk of serious adverse events."
+},
+"questionBankCategory": "GENERATED",
+"origin": "GENERATED",
+"generationSource": "Independently authored original study practice. Clinical verification: https://dailymed.nlm.nih.gov/dailymed/drugInfo.cfm?setid=63df5af3-b8ac-4e76-9830-2dbb340af922",
+"bookTitle": "",
+"bookEdition": "",
+"bookChapter": ""
 }
 ],
 "Starting ART: regimens, timing with TB or cryptococcus, pregnancy": [
@@ -33110,6 +33425,35 @@
 "bookEdition": "16e",
 "bookChapter": "Ch. 49 Antiviral Agents",
 "highYieldBatch": true
+},
+{
+"id": "PHA-GEN-20261225-AV-003",
+"subject": "PHARMA",
+"topic": "Antivirals",
+"lectureLabel": "Antivirals",
+"questionType": "MCQ",
+"stem": "During medication reconciliation before starting sofosbuvir/velpatasvir in an adult with hepatitis C, ongoing amiodarone is flagged. Which adverse event explains why this combination is generally not recommended?",
+"choices": {
+"A": "Severe symptomatic bradycardia",
+"B": "Hemorrhagic cystitis",
+"C": "Optic neuritis",
+"D": "Gingival hyperplasia"
+},
+"correctAnswer": "A",
+"correctAnswerText": "Severe symptomatic bradycardia",
+"rationale": "Postmarketing reports describe serious bradycardia during coadministration of amiodarone and sofosbuvir-containing regimens. The combination is not recommended; if no alternatives exist, the prescribing information calls for specialized cardiac monitoring.",
+"choiceRationales": {
+"A": "Serious symptomatic bradycardia, pacing requirement and fatal cardiac events have been reported with amiodarone and sofosbuvir-containing regimens.",
+"B": "Hemorrhagic cystitis is associated with agents such as cyclophosphamide, not this characteristic interaction.",
+"C": "Optic neuritis is classically associated with ethambutol rather than the flagged combination.",
+"D": "Gingival hyperplasia is associated with drugs such as phenytoin or cyclosporine, not the flagged interaction."
+},
+"questionBankCategory": "GENERATED",
+"origin": "GENERATED",
+"generationSource": "Independently authored original study practice. Clinical verification: https://dailymed.nlm.nih.gov/dailymed/drugInfo.cfm?setid=7f30631a-ee3b-4cfe-866b-964df3f0a44f",
+"bookTitle": "",
+"bookEdition": "",
+"bookChapter": ""
 }
 ],
 "COVID-19 therapeutics and vaccines": [
@@ -33710,6 +34054,35 @@
 "bookEdition": "16e",
 "bookChapter": "Ch. 52–54 Antiprotozoal & Anthelmintic Drugs",
 "highYieldBatch": true
+},
+{
+"id": "PHA-GEN-20261226-APT-001",
+"subject": "PHARMA",
+"topic": "Antimalarials, Antiprotozoals, Antihelmintics",
+"lectureLabel": "Antimalarials, Antiprotozoals, Antihelmintics",
+"questionType": "MCQ",
+"stem": "An adult prescribed oral atovaquone/proguanil for uncomplicated falciparum malaria routinely takes tablets while fasting. Which counseling is most relevant to avoid reduced exposure?",
+"choices": {
+"A": "Take only with a large glass of water on an empty stomach",
+"B": "Separate from all dietary fat by four hours",
+"C": "Take with a strong laxative",
+"D": "Take with food or a milky drink"
+},
+"correctAnswer": "D",
+"correctAnswerText": "Take with food or a milky drink",
+"rationale": "Atovaquone has food-dependent absorption. The product label advises taking the combination with food or a milky drink, which improves exposure.",
+"choiceRationales": {
+"A": "Fasting reduces absorption rather than promoting atovaquone exposure.",
+"B": "Avoidance of dietary fat may reduce atovaquone absorption.",
+"C": "A laxative has no established benefit for absorption and gastrointestinal losses may impair exposure.",
+"D": "Food or a milky drink helps improve atovaquone absorption."
+},
+"questionBankCategory": "GENERATED",
+"origin": "GENERATED",
+"generationSource": "Independently authored original study practice. Clinical verification: https://dailymed.nlm.nih.gov/dailymed/drugInfo.cfm?setid=fc22e8d8-3bfb-4f70-a599-dd81262a4887",
+"bookTitle": "",
+"bookEdition": "",
+"bookChapter": ""
 }
 ],
 "Malaria in pregnancy and quinine with a partner drug": [
@@ -33955,6 +34328,64 @@
 "bookEdition": "16e",
 "bookChapter": "Ch. 52–54 Antiprotozoal & Anthelmintic Drugs",
 "highYieldBatch": true
+},
+{
+"id": "PHA-GEN-20261226-APT-003",
+"subject": "PHARMA",
+"topic": "Antimalarials, Antiprotozoals, Antihelmintics",
+"lectureLabel": "Antimalarials, Antiprotozoals, Antihelmintics",
+"questionType": "MCQ",
+"stem": "An adult with an intestinal nematode infection receives pyrantel pamoate, intended to act principally in the bowel lumen. Which pharmacokinetic property best explains that localization?",
+"choices": {
+"A": "Poor oral intestinal absorption",
+"B": "Rapid active transport into cerebrospinal fluid",
+"C": "Extensive plasma albumin binding with high total absorption",
+"D": "Conversion into a long-lived circulating active metabolite"
+},
+"correctAnswer": "A",
+"correctAnswerText": "Poor oral intestinal absorption",
+"rationale": "Pyrantel pamoate is poorly absorbed from the gastrointestinal tract; oral treatment therefore primarily acts on intestinal worms. This property does not imply activity against larvae migrating in tissues.",
+"choiceRationales": {
+"A": "Poor absorption limits systemic exposure and favors an effect within the intestinal lumen.",
+"B": "Transport into the central nervous system would not explain luminal localization.",
+"C": "High systemic absorption would not directly account for local intestinal activity.",
+"D": "The drug is poorly absorbed; a long-lived circulating metabolite does not explain its primary localization."
+},
+"questionBankCategory": "GENERATED",
+"origin": "GENERATED",
+"generationSource": "Independently authored original study practice. Clinical verification: https://pubmed.ncbi.nlm.nih.gov/7993990/",
+"bookTitle": "",
+"bookEdition": "",
+"bookChapter": ""
+},
+{
+"id": "PHA-GEN-20261226-APT-004",
+"subject": "PHARMA",
+"topic": "Antimalarials, Antiprotozoals, Antihelmintics",
+"lectureLabel": "Antimalarials, Antiprotozoals, Antihelmintics",
+"questionType": "MCQ",
+"stem": "Which tetrahydropyrimidine anthelmintic related to pyrantel has distinctive activity against Trichuris species?",
+"choices": {
+"A": "Niclosamide",
+"B": "Oxantel pamoate",
+"C": "Praziquantel",
+"D": "Diethylcarbamazine"
+},
+"correctAnswer": "B",
+"correctAnswerText": "Oxantel pamoate",
+"rationale": "Oxantel pamoate is a pyrantel-related drug with activity against Trichuris; experimental receptor studies support species-specific action. This is basic pharmacology and does not imply routine first-line approval or a current clinical regimen.",
+"choiceRationales": {
+"A": "Niclosamide is primarily a cestode-directed drug.",
+"B": "Oxantel is related to pyrantel and is notable for trichuricidal activity.",
+"C": "Praziquantel is primarily used against trematodes and cestodes and is not a tetrahydropyrimidine.",
+"D": "Diethylcarbamazine is associated with filarial therapy rather than this drug class."
+},
+"questionBankCategory": "GENERATED",
+"origin": "GENERATED",
+"generationSource": "Independently authored original study practice. Clinical verification: https://pubmed.ncbi.nlm.nih.gov/33544769/ ; https://pubmed.ncbi.nlm.nih.gov/34358124/",
+"bookTitle": "",
+"bookEdition": "",
+"bookChapter": ""
 }
 ],
 "Praziquantel: schistosomiasis, flukes, tapeworms and cysticercosis": [
@@ -34045,6 +34476,31 @@
 "bookEdition": "16e",
 "bookChapter": "Ch. 52–54 Antiprotozoal & Anthelmintic Drugs",
 "highYieldBatch": true
+},
+{
+"id": "PHA-GEN-20261226-APT-002",
+"subject": "PHARMA",
+"topic": "Antimalarials, Antiprotozoals, Antihelmintics",
+"lectureLabel": "Antimalarials, Antiprotozoals, Antihelmintics",
+"questionType": "TRUE_FALSE",
+"stem": "Cimetidine decreases praziquantel plasma concentrations by inducing hepatic CYP activity.",
+"choices": {
+"A": "True",
+"B": "False"
+},
+"correctAnswer": "B",
+"correctAnswerText": "False",
+"rationale": "Cimetidine is a metabolic inhibitor and may increase praziquantel concentrations. Enzyme inducers can have the opposite effect. Concurrent medications need clinician review; no automatic dose change is implied.",
+"choiceRationales": {
+"A": "Cimetidine inhibits rather than induces relevant drug metabolism.",
+"B": "Cimetidine may increase praziquantel exposure through metabolic inhibition."
+},
+"questionBankCategory": "GENERATED",
+"origin": "GENERATED",
+"generationSource": "Independently authored original study practice. Clinical verification: https://dailymed.nlm.nih.gov/dailymed/drugInfo.cfm?setid=34ce1cdd-648e-4f1e-8512-bf3d4cc22eb9",
+"bookTitle": "",
+"bookEdition": "",
+"bookChapter": ""
 }
 ],
 "Ivermectin and DEC: filariasis, onchocerciasis, strongyloidiasis, Mazzotti": [
@@ -34651,6 +35107,35 @@
 "bookEdition": "16e",
 "bookChapter": "Ch. 54 Cancer Chemotherapy",
 "highYieldBatch": true
+},
+{
+"id": "PHA-GEN-20261225-ONC-004",
+"subject": "PHARMA",
+"topic": "Antineoplastic Agents",
+"lectureLabel": "Antineoplastic Agents",
+"questionType": "MCQ",
+"stem": "An adult receiving conventional doxorubicin develops suspected intravenous extravasation. The infusion is stopped, and the treating team confirms that a specific antidote is appropriate. Which agent has an indication for anthracycline extravasation?",
+"choices": {
+"A": "Mesna",
+"B": "Leucovorin",
+"C": "Dexrazoxane",
+"D": "Pegfilgrastim"
+},
+"correctAnswer": "C",
+"correctAnswerText": "Dexrazoxane",
+"rationale": "Dexrazoxane has a specific indication for anthracycline extravasation to reduce local tissue injury. This use is distinct from cardioprotective dexrazoxane indications and requires an appropriate institutional extravasation protocol.",
+"choiceRationales": {
+"A": "Mesna is used for uroprotection with certain alkylating agents.",
+"B": "Leucovorin is used for folate rescue in selected chemotherapy regimens.",
+"C": "Dexrazoxane has a specific formulation and indication for anthracycline extravasation.",
+"D": "Pegfilgrastim is used for neutropenia support, not local anthracycline injury."
+},
+"questionBankCategory": "GENERATED",
+"origin": "GENERATED",
+"generationSource": "Independently authored original study practice. Clinical verification: https://dailymed.nlm.nih.gov/dailymed/drugInfo.cfm?setid=f280fb2e-5070-46e1-a4ed-ba191359cedd",
+"bookTitle": "",
+"bookEdition": "",
+"bookChapter": ""
 }
 ],
 "Bleomycin and pulmonary toxicity": [
@@ -34951,6 +35436,35 @@
 "bookEdition": "16e",
 "bookChapter": "Ch. 54 Cancer Chemotherapy",
 "highYieldBatch": true
+},
+{
+"id": "PHA-GEN-20261225-ONC-001",
+"subject": "PHARMA",
+"topic": "Antineoplastic Agents",
+"lectureLabel": "Antineoplastic Agents",
+"questionType": "MCQ",
+"stem": "During review of an adult etoposide treatment plan, a previous infusion produced transient hypotension without hypersensitivity features. Which delivery precaution is specifically supported by the prescribing information?",
+"choices": {
+"A": "Slow, monitored intravenous infusion",
+"B": "Rapid intravenous bolus",
+"C": "Intrathecal administration",
+"D": "Increase the infusion rate if blood pressure falls"
+},
+"correctAnswer": "A",
+"correctAnswerText": "Slow, monitored intravenous infusion",
+"rationale": "Rapid intravenous etoposide can cause transient hypotension. The product label recommends slow monitored infusion; suspected infusion reactions or symptomatic hypotension warrant stopping and clinical assessment according to the treating protocol.",
+"choiceRationales": {
+"A": "Slow intravenous infusion reduces the risk of infusion-related hypotension.",
+"B": "Rapid intravenous administration is associated with transient hypotension.",
+"C": "Intrathecal administration is not an approved route for etoposide.",
+"D": "Increasing the rate is not an appropriate response to hypotension."
+},
+"questionBankCategory": "GENERATED",
+"origin": "GENERATED",
+"generationSource": "Independently authored original study practice. Clinical verification: https://dailymed.nlm.nih.gov/dailymed/drugInfo.cfm?setid=fe870629-104d-4d67-a7c6-f53bc588121e",
+"bookTitle": "",
+"bookEdition": "",
+"bookChapter": ""
 }
 ],
 "Hormonal therapy: tamoxifen, aromatase inhibitors, antiandrogens": [
@@ -35134,6 +35648,35 @@
 "bookTitle": "Katzung's Basic & Clinical Pharmacology",
 "bookEdition": "16e",
 "bookChapter": "Ch. 54 Cancer Chemotherapy"
+},
+{
+"id": "PHA-GEN-20261225-ONC-003",
+"subject": "PHARMA",
+"topic": "Antineoplastic Agents",
+"lectureLabel": "Antineoplastic Agents",
+"questionType": "MCQ",
+"stem": "An adult receiving pegaspargase develops severe persistent epigastric pain, and pancreatitis is subsequently confirmed. Which recommendation best reflects the product safety warning?",
+"choices": {
+"A": "Resume the same drug immediately once pain is controlled",
+"B": "Do not resume pegaspargase after confirmed pancreatitis",
+"C": "Resume at an increased dose once enzyme activity falls",
+"D": "Continue unchanged while monitoring symptoms"
+},
+"correctAnswer": "B",
+"correctAnswerText": "Do not resume pegaspargase after confirmed pancreatitis",
+"rationale": "Pegaspargase is associated with pancreatitis. The product warning directs discontinuation if pancreatitis is suspected and no resumption after confirmation. Future oncologic treatment is determined by the treating specialist.",
+"choiceRationales": {
+"A": "Controlling pain does not remove the contraindication to resuming confirmed drug-related pancreatitis.",
+"B": "The label directs discontinuation when pancreatitis is suspected and no resumption if it is confirmed.",
+"C": "Increasing the dose is not recommended after confirmed pancreatitis.",
+"D": "Continuing exposure after this serious adverse event is inconsistent with the product warning."
+},
+"questionBankCategory": "GENERATED",
+"origin": "GENERATED",
+"generationSource": "Independently authored original study practice. Clinical verification: https://www.dailymed.nlm.nih.gov/dailymed/drugInfo.cfm?setid=ac7b6a6f-6ddb-48c6-8088-d8a8e3fea6ce",
+"bookTitle": "",
+"bookEdition": "",
+"bookChapter": ""
 }
 ],
 "Dose-limiting toxicities across anticancer drugs": [
@@ -42271,6 +42814,35 @@
 "bookEdition": "16e",
 "bookChapter": "Ch. 57–58 Toxicology",
 "highYieldBatch": true
+},
+{
+"id": "PHA-GEN-20261225-TOX-003",
+"subject": "PHARMA",
+"topic": "Toxicology",
+"lectureLabel": "Toxicology",
+"questionType": "MCQ",
+"stem": "An adult is hospitalized after an accidental substantial iron tablet exposure. With poison specialist supervision, the patient is stable without bowel obstruction or airway compromise. In selected cases, which gastrointestinal decontamination option may be considered because activated charcoal has limited efficacy for iron?",
+"choices": {
+"A": "Whole-bowel irrigation",
+"B": "Routine multidose activated charcoal alone",
+"C": "Routine gastric lavage regardless of clinical context",
+"D": "Urinary alkalinization as a method of gastrointestinal decontamination"
+},
+"correctAnswer": "A",
+"correctAnswerText": "Whole-bowel irrigation",
+"rationale": "Iron is poorly adsorbed by activated charcoal. A toxicology position paper states that whole-bowel irrigation may be considered by clinicians for selected substantial iron exposures; evidence for improved clinical outcomes is limited. It is not routine treatment or a self-care measure.",
+"choiceRationales": {
+"A": "Specialists may consider whole-bowel irrigation in carefully selected substantial iron exposures, though outcome evidence is limited.",
+"B": "Iron is poorly adsorbed by activated charcoal, so routine repeated charcoal is not supported for this purpose.",
+"C": "Gastric lavage is not routinely appropriate regardless of clinical context.",
+"D": "Urinary alkalinization is not gastrointestinal decontamination."
+},
+"questionBankCategory": "GENERATED",
+"origin": "GENERATED",
+"generationSource": "Independently authored original study practice. Clinical verification: https://pubmed.ncbi.nlm.nih.gov/25511637/",
+"bookTitle": "",
+"bookEdition": "",
+"bookChapter": ""
 }
 ],
 "Enhanced elimination: urine pH, hemodialysis and forced diuresis": [
@@ -42508,6 +43080,31 @@
 "bookTitle": "Katzung's Basic & Clinical Pharmacology",
 "bookEdition": "16e",
 "bookChapter": "Ch. 58 Management of the Poisoned Patient"
+},
+{
+"id": "PHA-GEN-20261225-TOX-002",
+"subject": "PHARMA",
+"topic": "Toxicology",
+"lectureLabel": "Toxicology",
+"questionType": "TRUE_FALSE",
+"stem": "Confirmed G6PD deficiency is a reason to avoid methylene blue in an adult receiving treatment for acquired methemoglobinemia.",
+"choices": {
+"A": "True",
+"B": "False"
+},
+"correctAnswer": "A",
+"correctAnswerText": "True",
+"rationale": "Methylene blue is contraindicated in confirmed G6PD deficiency because of hemolysis risk and possible inadequate treatment response. Alternative treatment requires specialist assessment of the cause and severity; alternatives are not automatically equivalent.",
+"choiceRationales": {
+"A": "G6PD deficiency is a labeled contraindication because treatment may be ineffective and may cause hemolytic anemia.",
+"B": "The same standard treatment cannot be assumed safe in confirmed G6PD deficiency."
+},
+"questionBankCategory": "GENERATED",
+"origin": "GENERATED",
+"generationSource": "Independently authored original study practice. Clinical verification: https://dailymed.nlm.nih.gov/dailymed/drugInfo.cfm?setid=eb87d31c-3a8e-4089-9693-20bc17279650",
+"bookTitle": "",
+"bookEdition": "",
+"bookChapter": ""
 }
 ],
 "Paracetamol poisoning and N-acetylcysteine": [
@@ -42625,6 +43222,31 @@
 "bookEdition": "16e",
 "bookChapter": "Ch. 57–58 Toxicology",
 "highYieldBatch": true
+},
+{
+"id": "PHA-GEN-20261225-TOX-001",
+"subject": "PHARMA",
+"topic": "Toxicology",
+"lectureLabel": "Toxicology",
+"questionType": "TRUE_FALSE",
+"stem": "For an adult presenting with repeated supratherapeutic acetaminophen exposure over several days, the standard single-acute-ingestion nomogram alone is sufficient to exclude toxicity.",
+"choices": {
+"A": "True",
+"B": "False"
+},
+"correctAnswer": "B",
+"correctAnswerText": "False",
+"rationale": "Single acute ingestion nomograms depend on a known single exposure time and are not validated to exclude toxicity from repeated supratherapeutic ingestion. Clinical evaluation, appropriate laboratory tests and poison-specialist advice guide management.",
+"choiceRationales": {
+"A": "The single-ingestion nomogram is not validated for repeated supratherapeutic exposure.",
+"B": "Repeated exposure requires different evaluation, including clinical and laboratory assessment with specialist guidance."
+},
+"questionBankCategory": "GENERATED",
+"origin": "GENERATED",
+"generationSource": "Independently authored original study practice. Clinical verification: https://cdn.jamanetwork.com/article-minimal/2808062",
+"bookTitle": "",
+"bookEdition": "",
+"bookChapter": ""
 }
 ],
 "Salicylate poisoning: acid-base effects and alkaline diuresis": [
@@ -43904,6 +44526,93 @@
 "bookEdition": "16e",
 "bookChapter": "Ch. 61 Dermatologic Pharmacology",
 "highYieldBatch": true
+},
+{
+"id": "PHA-GEN-20261225-DERM-001",
+"subject": "PHARMA",
+"topic": "Dermatologicals & ARDs",
+"lectureLabel": "Dermatologicals & ARDs",
+"questionType": "MCQ",
+"stem": "An adult treated with topical calcipotriene for plaque psoriasis develops a confirmed elevation in serum calcium outside the normal range. Which recommendation is consistent with the drug’s prescribing information?",
+"choices": {
+"A": "Discontinue calcipotriene until calcium normalizes",
+"B": "Continue unchanged because topical drug cannot affect calcium",
+"C": "Add another vitamin D analogue without evaluation",
+"D": "Double topical application frequency"
+},
+"correctAnswer": "A",
+"correctAnswerText": "Discontinue calcipotriene until calcium normalizes",
+"rationale": "Topical calcipotriene can cause reversible hypercalcemia, especially with excessive exposure. Prescribing information advises discontinuing treatment if serum calcium rises above the normal range until levels normalize.",
+"choiceRationales": {
+"A": "Calcipotriene-associated hypercalcemia is generally reversible after treatment is discontinued; evaluate the cause.",
+"B": "Topical vitamin D analogues can cause systemic hypercalcemia.",
+"C": "Adding another vitamin D analogue may worsen the calcium disturbance.",
+"D": "Increased exposure may aggravate hypercalcemia."
+},
+"questionBankCategory": "GENERATED",
+"origin": "GENERATED",
+"generationSource": "Independently authored original study practice. Clinical verification: https://dailymed.nlm.nih.gov/dailymed/drugInfo.cfm?setid=1bc020e0-b5ae-4cda-aa5b-87fa0452a6bc",
+"bookTitle": "",
+"bookEdition": "",
+"bookChapter": ""
+},
+{
+"id": "PHA-GEN-20261225-DERM-002",
+"subject": "PHARMA",
+"topic": "Dermatologicals & ARDs",
+"lectureLabel": "Dermatologicals & ARDs",
+"questionType": "MCQ",
+"stem": "An adult with plaque psoriasis receives topical tazarotene. Which biotransformation produces the receptor-active drug in the skin?",
+"choices": {
+"A": "Reduction to retinol",
+"B": "Hydrolysis by esterases to tazarotenic acid",
+"C": "Oxidation to benzoyl peroxide",
+"D": "Phosphorylation by a viral kinase"
+},
+"correctAnswer": "B",
+"correctAnswerText": "Hydrolysis by esterases to tazarotenic acid",
+"rationale": "Tazarotene is an ester prodrug. Hydrolysis yields tazarotenic acid, which binds retinoic acid receptors with relative preference for RAR-beta and RAR-gamma.",
+"choiceRationales": {
+"A": "Tazarotene is not converted to retinol.",
+"B": "Esterase-mediated hydrolysis produces active tazarotenic acid.",
+"C": "Benzoyl peroxide is a different topical drug.",
+"D": "Viral-kinase phosphorylation applies to some antiviral prodrugs, not tazarotene."
+},
+"questionBankCategory": "GENERATED",
+"origin": "GENERATED",
+"generationSource": "Independently authored original study practice. Clinical verification: https://dailymed.nlm.nih.gov/dailymed/drugInfo.cfm?setid=91264c0a-223c-47b7-b537-071944f25790",
+"bookTitle": "",
+"bookEdition": "",
+"bookChapter": ""
+},
+{
+"id": "PHA-GEN-20261225-DERM-003",
+"subject": "PHARMA",
+"topic": "Dermatologicals & ARDs",
+"lectureLabel": "Dermatologicals & ARDs",
+"questionType": "MCQ",
+"stem": "An adult with inflammatory acne also wants treatment of persistent postinflammatory hyperpigmentation. Which listed topical agent is recognized for activity in acne and has clinical trial evidence supporting improvement of post-acne pigmentation?",
+"choices": {
+"A": "Clobetasol",
+"B": "Mupirocin",
+"C": "Benzathine penicillin",
+"D": "Azelaic acid"
+},
+"correctAnswer": "D",
+"correctAnswerText": "Azelaic acid",
+"rationale": "Azelaic acid is used for acne and has clinical evidence supporting improvement in postinflammatory pigmentation. Pigmentation use can be off-label depending on formulation and local approval; the trial does not establish superiority to all alternatives.",
+"choiceRationales": {
+"A": "A potent topical corticosteroid is not a routine acne treatment and can worsen acneiform eruptions.",
+"B": "Mupirocin treats limited susceptible bacterial skin infections, not routine acne or post-acne pigmentation.",
+"C": "Benzathine penicillin is an injectable antibiotic not indicated for this problem.",
+"D": "Azelaic acid has established acne treatment activity and trial evidence for improvement of post-acne hyperpigmentation."
+},
+"questionBankCategory": "GENERATED",
+"origin": "GENERATED",
+"generationSource": "Independently authored original study practice. Clinical verification: https://pubmed.ncbi.nlm.nih.gov/37213446/",
+"bookTitle": "",
+"bookEdition": "",
+"bookChapter": ""
 }
 ],
 "Topical antifungals and immunomodulators": [
