@@ -33836,6 +33836,35 @@
 "bookEdition": "16e",
 "bookChapter": "Ch. 52–54 Antiprotozoal & Anthelmintic Drugs",
 "highYieldBatch": true
+},
+{
+"id": "PHA-GEN-20261226-APTS-001",
+"subject": "PHARMA",
+"topic": "Antimalarials, Antiprotozoals, Antihelmintics",
+"lectureLabel": "Antimalarials, Antiprotozoals, Antihelmintics",
+"questionType": "MCQ",
+"stem": "An adult receiving a single dose of tafenoquine for radical cure of vivax malaria asks why drug-related hypersensitivity can still present days after administration. Which pharmacokinetic property best explains this concern?",
+"choices": {
+"A": "Rapid first-pass clearance to a short-lived metabolite",
+"B": "Predominantly intraluminal distribution with little systemic absorption",
+"C": "Prolonged terminal elimination half-life of approximately 15 days",
+"D": "Rapid systemic clearance followed by complete urinary elimination in one day"
+},
+"correctAnswer": "C",
+"correctAnswerText": "Prolonged terminal elimination half-life of approximately 15 days",
+"rationale": "Tafenoquine has a long terminal half-life, around 15 days. Drug exposure persists after a single dose, so hypersensitivity symptoms may arise later or last longer than expected. This differs from the more rapidly eliminated primaquine.",
+"choiceRationales": {
+"A": "A short half-life would shorten persistence rather than explain delayed reactions.",
+"B": "Tafenoquine is systemically distributed; it is not a luminal drug.",
+"C": "Prolonged elimination can contribute to delayed onset or extended duration of hypersensitivity.",
+"D": "The drug is not completely cleared within 24 hours."
+},
+"questionBankCategory": "GENERATED",
+"origin": "GENERATED",
+"generationSource": "Independently authored original adult study practice. Verified public clinical reference: https://dailymed.nlm.nih.gov/dailymed/drugInfo.cfm?setid=5cf989d5-36f5-4561-a30b-9fcb9deb6b6a",
+"bookTitle": "",
+"bookEdition": "",
+"bookChapter": ""
 }
 ],
 "Chloroquine: mechanism, resistance and retinopathy": [
@@ -34135,6 +34164,35 @@
 "bookEdition": "16e",
 "bookChapter": "Ch. 52–54 Antiprotozoal & Anthelmintic Drugs",
 "highYieldBatch": true
+},
+{
+"id": "PHA-GEN-20261226-APTS-004",
+"subject": "PHARMA",
+"topic": "Antimalarials, Antiprotozoals, Antihelmintics",
+"lectureLabel": "Antimalarials, Antiprotozoals, Antihelmintics",
+"questionType": "MCQ",
+"stem": "An adult has clinically improved after IV artesunate for severe falciparum malaria and completed appropriate follow-on therapy. Under current CDC guidance, which follow-up is important even after parasitemia has cleared?",
+"choices": {
+"A": "A single hematologic assessment 48 hours after parasite clearance",
+"B": "Monitor weekly for hemolytic anemia for up to four weeks after starting treatment",
+"C": "Check hematologic parameters monthly only, beginning three months after discharge",
+"D": "Stop hematologic follow-up after a documented negative peripheral smear"
+},
+"correctAnswer": "B",
+"correctAnswerText": "Monitor weekly for hemolytic anemia for up to four weeks after starting treatment",
+"rationale": "Post-artesunate delayed hemolysis may occur after initial clinical improvement, particularly after high parasitemia. CDC guidance recommends weekly hemolytic-anemia monitoring for up to four weeks after treatment initiation. Parasite clearance does not rule out this treatment-associated complication; retreatment is not routine prevention.",
+"choiceRationales": {
+"A": "A single early check can miss hemolysis that develops after initial improvement.",
+"B": "This time course is the explicit current CDC recommendation after severe malaria treated with IV artesunate.",
+"C": "Beginning at three months is too late for the recognized early-weeks complication.",
+"D": "A negative smear documents parasitologic improvement, not absence of later drug-related hemolysis."
+},
+"questionBankCategory": "GENERATED",
+"origin": "GENERATED",
+"generationSource": "Independently authored original adult study practice. Verified public clinical reference: https://www.cdc.gov/malaria/hcp/clinical-guidance/iv-artesunate-us.html",
+"bookTitle": "",
+"bookEdition": "",
+"bookChapter": ""
 }
 ],
 "Malaria chemoprophylaxis for travelers": [
@@ -34438,6 +34496,35 @@
 "bookTitle": "Katzung's Basic & Clinical Pharmacology",
 "bookEdition": "16e",
 "bookChapter": "Ch. 52 Antiprotozoal Drugs"
+},
+{
+"id": "PHA-GEN-20261226-APTS-002",
+"subject": "PHARMA",
+"topic": "Antimalarials, Antiprotozoals, Antihelmintics",
+"lectureLabel": "Antimalarials, Antiprotozoals, Antihelmintics",
+"questionType": "MCQ",
+"stem": "Oral paromomycin normally remains predominantly in the intestinal lumen. In an adult with extensive bowel mucosal ulceration, which change makes aminoglycoside-related renal toxicity a greater concern?",
+"choices": {
+"A": "Increased systemic absorption through injured mucosa",
+"B": "Reduced absorption from prolonged local intestinal retention",
+"C": "Increased hepatic conversion to a renally cleared active metabolite",
+"D": "Reduced renal filtration because of enhanced plasma protein binding"
+},
+"correctAnswer": "A",
+"correctAnswerText": "Increased systemic absorption through injured mucosa",
+"rationale": "Oral paromomycin usually has little systemic exposure. Ulcerated intestinal mucosa can allow unintended absorption; the Humatin prescribing information specifically cautions about renal toxicity in this setting. This is a safety limitation of the usual luminal pharmacokinetics, not a reason to use it alone for invasive tissue disease.",
+"choiceRationales": {
+"A": "Mucosal injury may permit systemic entry of an otherwise poorly absorbed aminoglycoside.",
+"B": "Reduced absorption would limit systemic exposure rather than explain increased drug-related renal toxicity.",
+"C": "Oral paromomycin does not require hepatic bioactivation; the concern is absorption through damaged mucosa.",
+"D": "Increased protein binding is not the documented mechanism for the risk in patients with ulcerated bowel."
+},
+"questionBankCategory": "GENERATED",
+"origin": "GENERATED",
+"generationSource": "Independently authored original adult study practice. Verified public clinical reference: https://dailymed.nlm.nih.gov/dailymed/drugInfo.cfm?setid=a725f022-ec3c-430d-8021-96c861b9893c",
+"bookTitle": "",
+"bookEdition": "",
+"bookChapter": ""
 }
 ],
 "Metronidazole: mechanism, disulfiram reaction, trichomoniasis": [
@@ -34615,6 +34702,35 @@
 "questionBankCategory": "GENERATED",
 "origin": "GENERATED",
 "generationSource": "Independently authored original study practice. Clinical verification: https://pubmed.ncbi.nlm.nih.gov/33544769/ ; https://pubmed.ncbi.nlm.nih.gov/34358124/",
+"bookTitle": "",
+"bookEdition": "",
+"bookChapter": ""
+},
+{
+"id": "PHA-GEN-20261226-APTS-003",
+"subject": "PHARMA",
+"topic": "Antimalarials, Antiprotozoals, Antihelmintics",
+"lectureLabel": "Antimalarials, Antiprotozoals, Antihelmintics",
+"questionType": "MCQ",
+"stem": "An adult with hepatic cystic echinococcosis is prescribed albendazole as part of specialist treatment. The parent drug is barely detectable in plasma after oral dosing. Which circulating metabolite accounts for much of the systemic anthelmintic effect?",
+"choices": {
+"A": "Albendazole sulfone",
+"B": "Unchanged albendazole",
+"C": "Amino-albendazole sulfone",
+"D": "Albendazole sulfoxide"
+},
+"correctAnswer": "D",
+"correctAnswerText": "Albendazole sulfoxide",
+"rationale": "Albendazole is poorly soluble and extensively converted before systemic circulation. Its sulfoxide metabolite is the active circulating moiety that reaches tissue and cyst fluid; food enhances systemic exposure. This is relevant to tissue infections such as cystic echinococcosis.",
+"choiceRationales": {
+"A": "The sulfone is a further oxidation product; systemic anthelmintic activity is attributed primarily to the sulfoxide.",
+"B": "Parent albendazole is often negligible in plasma; this cannot explain the active circulating moiety.",
+"C": "This is a downstream metabolite reported in urine, not the primary active systemic moiety.",
+"D": "Albendazole sulfoxide is the primary active systemic metabolite."
+},
+"questionBankCategory": "GENERATED",
+"origin": "GENERATED",
+"generationSource": "Independently authored original adult study practice. Verified public clinical reference: https://www.dailymed.nlm.nih.gov/dailymed/drugInfo.cfm?setid=8de337eb-92e1-15b5-e053-2a95a90ac4f1 ; https://pmc.ncbi.nlm.nih.gov/articles/PMC5773000/",
 "bookTitle": "",
 "bookEdition": "",
 "bookChapter": ""
