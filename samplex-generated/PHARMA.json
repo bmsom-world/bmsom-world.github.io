@@ -29417,6 +29417,35 @@
 "bookEdition": "16e",
 "bookChapter": "Ch. 43–46 Antibacterial Drugs",
 "highYieldBatch": true
+},
+{
+"id": "PHA-GEN-20261226-SAF-001",
+"subject": "PHARMA",
+"topic": "Specific Antimicrobials",
+"lectureLabel": "Specific Antimicrobials",
+"questionType": "MCQ",
+"stem": "Twenty days into daptomycin therapy for a bloodstream infection, an adult develops fever, new oxygen requirement, diffuse pulmonary opacities, and alveolar eosinophilia. The original infection has responded to treatment. Which action best addresses the suspected drug reaction?",
+"choices": {
+"A": "Increase the daptomycin dose to improve lung exposure",
+"B": "Continue daptomycin unchanged while treating the infiltrates",
+"C": "Discontinue daptomycin promptly and evaluate for drug-induced pneumonitis",
+"D": "Switch daptomycin from intravenous to oral administration"
+},
+"correctAnswer": "C",
+"correctAnswerText": "Discontinue daptomycin promptly and evaluate for drug-induced pneumonitis",
+"rationale": "This timing and combination of respiratory deterioration with eosinophilia is concerning for daptomycin-associated eosinophilic pneumonia. Stop the suspected drug and promptly evaluate; systemic corticosteroids are recommended in the prescribing information, with alternative antimicrobial coverage as indicated. Daptomycin is not a treatment for primary pneumonia.",
+"choiceRationales": {
+"A": "Higher daptomycin exposure does not address a suspected serious pulmonary drug reaction.",
+"B": "Continuing the suspected causative drug risks worsening the reaction.",
+"C": "Prompt cessation and clinical evaluation are the appropriate safety response.",
+"D": "Changing to an oral formulation is not an established solution; daptomycin is given intravenously."
+},
+"questionBankCategory": "GENERATED",
+"origin": "GENERATED",
+"generationSource": "Independently authored original study practice. Clinical verification: https://dailymed.nlm.nih.gov/dailymed/drugInfo.cfm?setid=191f0224-67b7-4945-bdcd-38d60645e38c",
+"bookTitle": "",
+"bookEdition": "",
+"bookChapter": ""
 }
 ],
 "Vancomycin: mechanism, red man syndrome and monitoring": [
@@ -29565,6 +29594,35 @@
 "questionBankCategory": "GENERATED",
 "origin": "GENERATED",
 "generationSource": "Independently authored original study practice. Clinical verification: FDA prescribing information via DailyMed — https://dailymed.nlm.nih.gov/dailymed/drugInfo.cfm?setid=6e70e63b-bfd5-478d-a8ee-8ba22c9efabd",
+"bookTitle": "",
+"bookEdition": "",
+"bookChapter": ""
+},
+{
+"id": "PHA-GEN-20261226-SAF-002",
+"subject": "PHARMA",
+"topic": "Specific Antimicrobials",
+"lectureLabel": "Specific Antimicrobials",
+"questionType": "MCQ",
+"stem": "An adult has received linezolid for several weeks. Despite adequate oxygen delivery and control of the original infection, repeated nausea and vomiting accompany otherwise unexplained hyperlactatemia and a low serum bicarbonate. Which cellular effect most directly accounts for this adverse reaction?",
+"choices": {
+"A": "Inhibition of mitochondrial protein synthesis and respiratory-chain function",
+"B": "Inhibition of renal organic anion secretion",
+"C": "Irreversible acetylcholinesterase inhibition",
+"D": "Induction of hepatic microsomal enzymes"
+},
+"correctAnswer": "A",
+"correctAnswerText": "Inhibition of mitochondrial protein synthesis and respiratory-chain function",
+"rationale": "Linezolid can inhibit mitochondrial translation as well as bacterial translation. Reduced mitochondrial respiratory-chain function can impair aerobic metabolism and increase lactate even in the absence of inadequate oxygen delivery. The unexplained metabolic acidosis and recurrent vomiting require urgent evaluation; other causes of lactate elevation must also be excluded.",
+"choiceRationales": {
+"A": "Impaired mitochondrial protein synthesis can reduce oxidative metabolism and increase lactate.",
+"B": "This is not the established mechanism of linezolid-associated lactic acidosis.",
+"C": "Cholinesterase inhibition causes a cholinergic toxidrome, not this characteristic mitochondrial toxicity.",
+"D": "Linezolid-associated hyperlactatemia is not explained by induction of hepatic CYP enzymes."
+},
+"questionBankCategory": "GENERATED",
+"origin": "GENERATED",
+"generationSource": "Independently authored original study practice. Clinical verification: https://pubmed.ncbi.nlm.nih.gov/16575728/ ; https://dailymed.nlm.nih.gov/dailymed/drugInfo.cfm?setid=7402aa01-50de-46c8-a341-d30da5b32b1c",
 "bookTitle": "",
 "bookEdition": "",
 "bookChapter": ""
@@ -29957,6 +30015,35 @@
 "bookEdition": "16e",
 "bookChapter": "Ch. 43–46 Antibacterial Drugs",
 "highYieldBatch": true
+},
+{
+"id": "PHA-GEN-20261226-SAF-003",
+"subject": "PHARMA",
+"topic": "Specific Antimicrobials",
+"lectureLabel": "Specific Antimicrobials",
+"questionType": "MCQ",
+"stem": "A microbiology laboratory evaluating reduced delafloxacin susceptibility wants to sequence the drug's two bacterial enzyme targets for mutations in their quinolone-resistance determining regions. Which pair should the investigators examine?",
+"choices": {
+"A": "Dihydropteroate synthase and dihydrofolate reductase",
+"B": "DNA-dependent RNA polymerase and 23S ribosomal RNA",
+"C": "MurA and D-alanine racemase",
+"D": "DNA gyrase and topoisomerase IV"
+},
+"correctAnswer": "D",
+"correctAnswerText": "DNA gyrase and topoisomerase IV",
+"rationale": "Delafloxacin is a fluoroquinolone that inhibits DNA gyrase (bacterial topoisomerase II) and topoisomerase IV. Mutations in quinolone-resistance determining regions of either target, as well as altered drug efflux, may contribute to resistance. Dual targeting does not guarantee susceptibility.",
+"choiceRationales": {
+"A": "These folate-pathway enzymes are targets of sulfonamides and trimethoprim respectively.",
+"B": "Rifamycins inhibit RNA polymerase and several protein-synthesis inhibitors act at 23S rRNA; neither is the fluoroquinolone target pair.",
+"C": "MurA and D-alanine racemase participate in early cell-wall precursor synthesis rather than DNA topology.",
+"D": "DNA gyrase and topoisomerase IV are the two relevant fluoroquinolone enzyme targets."
+},
+"questionBankCategory": "GENERATED",
+"origin": "GENERATED",
+"generationSource": "Independently authored original study practice. Clinical verification: https://dailymed.nlm.nih.gov/dailymed/drugInfo.cfm?setid=fb77637a-88d9-4aea-958f-e270030ce30d",
+"bookTitle": "",
+"bookEdition": "",
+"bookChapter": ""
 }
 ],
 "Chloramphenicol: gray baby syndrome and aplastic anemia": [
@@ -30624,6 +30711,35 @@
 "bookEdition": "16e",
 "bookChapter": "Ch. 43–46 Antibacterial Drugs",
 "highYieldBatch": true
+},
+{
+"id": "PHA-GEN-20261226-SAF-004",
+"subject": "PHARMA",
+"topic": "Specific Antimicrobials",
+"lectureLabel": "Specific Antimicrobials",
+"questionType": "MCQ",
+"stem": "In a pharmacokinetic study of mupirocin, monic acid becomes the predominant metabolite after systemic absorption. Which interpretation best explains why systemic exposure does not reliably provide the antibacterial activity of the parent drug?",
+"choices": {
+"A": "Monic acid selectively enters the bacterial cell and prolongs antibacterial exposure",
+"B": "Monic acid lacks antibacterial activity",
+"C": "Monic acid is slowly converted back to mupirocin by renal enzymes",
+"D": "Monic acid is a more potent inhibitor of bacterial protein synthesis than mupirocin"
+},
+"correctAnswer": "B",
+"correctAnswerText": "Monic acid lacks antibacterial activity",
+"rationale": "Mupirocin is rapidly metabolized after systemic administration, and its major metabolite monic acid lacks antibacterial activity. The parent drug can achieve local activity when applied topically; the metabolite does not provide systemic antibacterial efficacy.",
+"choiceRationales": {
+"A": "Monic acid does not prolong antibacterial activity because it is inactive.",
+"B": "Rapid conversion to inactive monic acid explains loss of antibacterial activity after systemic absorption.",
+"C": "Conversion back to the active parent compound is not the recognized pharmacokinetic pathway.",
+"D": "Monic acid lacks antibacterial activity rather than increasing the parent's potency."
+},
+"questionBankCategory": "GENERATED",
+"origin": "GENERATED",
+"generationSource": "Independently authored original study practice. Clinical verification: https://dailymed.nlm.nih.gov/dailymed/drugInfo.cfm?setid=f8ede7ba-fb90-4b3b-8f40-0914ae2e5a8c",
+"bookTitle": "",
+"bookEdition": "",
+"bookChapter": ""
 }
 ],
 "Febrile neutropenia and sepsis": [
@@ -35738,6 +35854,33 @@
 "bookEdition": "16e",
 "bookChapter": "Ch. 54 Cancer Chemotherapy",
 "highYieldBatch": true
+},
+{
+"id": "PHA-GEN-20261225-ONC-002",
+"subject": "PHARMA",
+"topic": "Antineoplastic Agents",
+"lectureLabel": "Antineoplastic Agents",
+"questionType": "QUANTITATIVE_COMPARISON",
+"stem": "QUANTITATIVE COMPARISON:\nIn a randomized phase III study of adults with relapsed multiple myeloma, observed frequency of peripheral neuropathy of any grade:\n(1) Intravenous bortezomib\n(2) Subcutaneous bortezomib",
+"choices": {
+"A": "1 > 2",
+"B": "1 < 2",
+"C": "1 = 2"
+},
+"correctAnswer": "A",
+"correctAnswerText": "1 > 2",
+"rationale": "In the cited randomized study, any-grade peripheral neuropathy was reported in 53% with intravenous and 38% with subcutaneous bortezomib. This is the observed trial-group comparison rather than an individualized prediction.",
+"choiceRationales": {
+"A": "The randomized comparison found a higher neuropathy frequency with intravenous administration.",
+"B": "This reverses the observed group comparison.",
+"C": "The observed frequencies differed."
+},
+"questionBankCategory": "GENERATED",
+"origin": "GENERATED",
+"generationSource": "Independently authored original study practice. Clinical verification: https://pubmed.ncbi.nlm.nih.gov/21507715/",
+"bookTitle": "",
+"bookEdition": "",
+"bookChapter": ""
 }
 ]
 },
@@ -44138,6 +44281,33 @@
 "bookTitle": "Katzung's Basic & Clinical Pharmacology",
 "bookEdition": "16e",
 "bookChapter": "Ch. 58 Management of the Poisoned Patient"
+},
+{
+"id": "PHA-GEN-20261225-TOX-004",
+"subject": "PHARMA",
+"topic": "Toxicology",
+"lectureLabel": "Toxicology",
+"questionType": "QUANTITATIVE_COMPARISON",
+"stem": "QUANTITATIVE COMPARISON:\nExpected early serum potassium trend in an adult with acute digoxin toxicity and hyperkalemia, after effective digoxin immune Fab therapy versus immediately before therapy:\n(1) After treatment\n(2) Before treatment",
+"choices": {
+"A": "1 > 2",
+"B": "1 < 2",
+"C": "1 = 2"
+},
+"correctAnswer": "B",
+"correctAnswerText": "1 < 2",
+"rationale": "Digoxin immune Fab can reverse digoxin inhibition of the sodium-potassium ATPase. Serum potassium may fall rapidly after effective treatment, so potassium and clinical status need monitoring. The source question compares the expected direction, not a fixed numerical result.",
+"choiceRationales": {
+"A": "Potassium is not generally expected to rise as the pump inhibition is reversed.",
+"B": "Potassium may fall as digoxin-mediated inhibition of the sodium-potassium ATPase is reversed.",
+"C": "A fixed unchanged potassium value should not be assumed; monitoring is necessary."
+},
+"questionBankCategory": "GENERATED",
+"origin": "GENERATED",
+"generationSource": "Independently authored original study practice. Clinical verification: https://www.dailymed.nlm.nih.gov/dailymed/fda/fdaDrugXsl.cfm?setid=c05ee6a5-c98b-45f4-83fd-40781639d653&type=display",
+"bookTitle": "",
+"bookEdition": "",
+"bookChapter": ""
 }
 ]
 },
