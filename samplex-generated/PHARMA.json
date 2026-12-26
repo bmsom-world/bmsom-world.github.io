@@ -35275,6 +35275,35 @@
 "bookEdition": "16e",
 "bookChapter": "Ch. 54 Cancer Chemotherapy",
 "highYieldBatch": true
+},
+{
+"id": "PHA-GEN-20261226-ONCS-004",
+"subject": "PHARMA",
+"topic": "Antineoplastic Agents",
+"lectureLabel": "Antineoplastic Agents",
+"questionType": "MCQ",
+"stem": "An adult with severe delayed methotrexate clearance and renal dysfunction has met the specialist criteria for glucarpidase treatment. Leucovorin rescue is ongoing. Why should the leucovorin administration be separated from glucarpidase by at least two hours?",
+"choices": {
+"A": "Leucovorin prevents renal excretion of glucarpidase",
+"B": "Glucarpidase converts leucovorin directly into methotrexate",
+"C": "The two agents cause mutually exclusive folate-receptor blockade",
+"D": "Glucarpidase also hydrolyzes leucovorin, potentially reducing rescue exposure"
+},
+"correctAnswer": "D",
+"correctAnswerText": "Glucarpidase also hydrolyzes leucovorin, potentially reducing rescue exposure",
+"rationale": "Glucarpidase hydrolyzes extracellular methotrexate in selected patients with toxic delayed clearance due to renal dysfunction. Leucovorin is also a substrate for the enzyme, so the label specifies administering leucovorin at least two hours before or after glucarpidase. Leucovorin rescue remains necessary; separate timing does not mean stopping rescue.",
+"choiceRationales": {
+"A": "The labeled separation is due to glucarpidase action on leucovorin, not renal excretion of the enzyme.",
+"B": "Glucarpidase hydrolyzes folate-related substrates; it does not synthesize methotrexate from leucovorin.",
+"C": "The interaction is enzymatic substrate hydrolysis, not mutually exclusive receptor binding.",
+"D": "Leucovorin is a glucarpidase substrate, making temporal separation necessary to preserve rescue."
+},
+"questionBankCategory": "GENERATED",
+"origin": "GENERATED",
+"generationSource": "Independently authored original adult study practice. Verified public clinical reference: https://dailymed.nlm.nih.gov/dailymed/drugInfo.cfm?setid=acaef5a6-b740-40e3-8ffe-74a75c74745c",
+"bookTitle": "",
+"bookEdition": "",
+"bookChapter": ""
 }
 ],
 "Purine and pyrimidine antimetabolites: 6-MP, 5-FU, cytarabine": [
@@ -35365,6 +35394,35 @@
 "bookEdition": "16e",
 "bookChapter": "Ch. 54 Cancer Chemotherapy",
 "highYieldBatch": true
+},
+{
+"id": "PHA-GEN-20261226-ONCS-001",
+"subject": "PHARMA",
+"topic": "Antineoplastic Agents",
+"lectureLabel": "Antineoplastic Agents",
+"questionType": "MCQ",
+"stem": "An adult is scheduled to receive a high-dose cytarabine regimen. The oncology team reviews drug-associated corneal injury and hemorrhagic conjunctivitis. Which adjunct has specific evidence in the prescribing information for reducing these ocular adverse effects?",
+"choices": {
+"A": "Topical corticosteroid eye drops",
+"B": "Topical beta-blocker eye drops",
+"C": "Routine systemic mesna with each dose",
+"D": "Oral leucovorin immediately before each dose"
+},
+"correctAnswer": "A",
+"correctAnswerText": "Topical corticosteroid eye drops",
+"rationale": "High-dose cytarabine may cause reversible corneal toxicity and hemorrhagic conjunctivitis. The cytarabine label specifically describes prophylaxis with a local corticosteroid eye drop as a way to prevent or lessen these reactions. It is a drug-specific supportive measure, not evidence that every cytarabine schedule needs the same ophthalmic regimen.",
+"choiceRationales": {
+"A": "Local corticosteroid eye drops are specifically described for cytarabine-related ocular toxicity.",
+"B": "Ophthalmic beta-blockers are primarily used for pressure reduction and are not this established prophylaxis.",
+"C": "Mesna protects against urotoxic metabolites in selected alkylating-agent regimens, not cytarabine eye toxicity.",
+"D": "Leucovorin is used to rescue cells from antifolate toxicity, not this cytarabine adverse effect."
+},
+"questionBankCategory": "GENERATED",
+"origin": "GENERATED",
+"generationSource": "Independently authored original adult study practice. Verified public clinical reference: https://dailymed.nlm.nih.gov/dailymed/drugInfo.cfm?setid=21e8e8e6-3f85-4fdd-8452-c9d14d2ef69a",
+"bookTitle": "",
+"bookEdition": "",
+"bookChapter": ""
 }
 ],
 "Anthracyclines: cardiotoxicity, dexrazoxane, radiation recall": [
@@ -35604,6 +35662,35 @@
 "bookEdition": "16e",
 "bookChapter": "Ch. 54 Cancer Chemotherapy",
 "highYieldBatch": true
+},
+{
+"id": "PHA-GEN-20261226-ONCS-002",
+"subject": "PHARMA",
+"topic": "Antineoplastic Agents",
+"lectureLabel": "Antineoplastic Agents",
+"questionType": "MCQ",
+"stem": "An adult is scheduled for the first infusion of conventional solvent-based paclitaxel, not albumin-bound paclitaxel. Which premedication combination is specified in the conventional product labeling to reduce serious hypersensitivity risk?",
+"choices": {
+"A": "H1 antihistamine plus an antiemetic alone",
+"B": "Corticosteroid plus leukotriene receptor antagonist alone",
+"C": "Corticosteroid, H1 antihistamine and H2 antagonist",
+"D": "H2 antagonist plus granulocyte colony-stimulating factor"
+},
+"correctAnswer": "C",
+"correctAnswerText": "Corticosteroid, H1 antihistamine and H2 antagonist",
+"rationale": "Conventional solvent-based paclitaxel can cause severe infusion hypersensitivity, associated in part with its solvent formulation. The conventional paclitaxel label specifies corticosteroid, H1 antihistamine (such as diphenhydramine) and H2 antagonist premedication. This formulation-specific labeling is not identical to albumin-bound paclitaxel or every treatment protocol.",
+"choiceRationales": {
+"A": "An antiemetic does not replace the specified corticosteroid and H2 premedication components.",
+"B": "A leukotriene antagonist is not the stated substitute for H1 and H2 antagonists in conventional labeling.",
+"C": "All three components are specified by the conventional product label.",
+"D": "Growth-factor support targets marrow toxicity rather than the labeled hypersensitivity premedication combination."
+},
+"questionBankCategory": "GENERATED",
+"origin": "GENERATED",
+"generationSource": "Independently authored original adult study practice. Verified public clinical reference: https://dailymed.nlm.nih.gov/dailymed/drugInfo.cfm?setid=e4be6cbf-72b9-4f7f-9b1b-459b2d35961a",
+"bookTitle": "",
+"bookEdition": "",
+"bookChapter": ""
 }
 ],
 "Platinum agents: nephrotoxicity, ototoxicity, emesis": [
@@ -35810,6 +35897,35 @@
 "questionBankCategory": "GENERATED",
 "origin": "GENERATED",
 "generationSource": "Independently authored original study practice. Clinical verification: https://dailymed.nlm.nih.gov/dailymed/drugInfo.cfm?setid=fe870629-104d-4d67-a7c6-f53bc588121e",
+"bookTitle": "",
+"bookEdition": "",
+"bookChapter": ""
+},
+{
+"id": "PHA-GEN-20261226-ONCS-003",
+"subject": "PHARMA",
+"topic": "Antineoplastic Agents",
+"lectureLabel": "Antineoplastic Agents",
+"questionType": "MCQ",
+"stem": "During an irinotecan infusion, an adult develops new abdominal cramping, diarrhea, excessive salivation and sweating. Clinicians identify an acute cholinergic reaction, without contraindication to an antimuscarinic. Which agent is specifically recommended for consideration in this situation?",
+"choices": {
+"A": "Loperamide as the primary treatment of the acute cholinergic syndrome",
+"B": "Atropine",
+"C": "Mesna",
+"D": "Folinic acid"
+},
+"correctAnswer": "B",
+"correctAnswerText": "Atropine",
+"rationale": "Diarrhea arising during or shortly after irinotecan infusion may occur with other signs of cholinergic excess. The prescribing information recommends consideration of atropine unless contraindicated. Delayed irinotecan diarrhea occurring later is a different potentially severe complication and has different management.",
+"choiceRationales": {
+"A": "Loperamide is used in the labeled delayed-diarrhea management pathway, not as the specific antimuscarinic for acute cholinergic manifestations.",
+"B": "Atropine blocks muscarinic effects and is the labeled consideration for early irinotecan cholinergic symptoms.",
+"C": "Mesna protects against selected alkylating-agent urotoxicity and does not treat this syndrome.",
+"D": "Folinic acid is used for antifolate rescue and in selected fluorouracil regimens, not early cholinergic diarrhea."
+},
+"questionBankCategory": "GENERATED",
+"origin": "GENERATED",
+"generationSource": "Independently authored original adult study practice. Verified public clinical reference: https://www.dailymed.nlm.nih.gov/dailymed/drugInfo.cfm?setid=e518dfc6-7e93-4fee-a66c-51e1ab71c056",
 "bookTitle": "",
 "bookEdition": "",
 "bookChapter": ""
