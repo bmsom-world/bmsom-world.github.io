@@ -1365,7 +1365,8 @@
 "fromIdent": "SCSS-VIS2013-P1727-Q26-IDENT-1106",
 "questionBankCategory": "GENERATED",
 "origin": "GENERATED",
-"generationSource": "Multiple choice made from an identification samplex question"
+"generationSource": "Multiple choice made from an identification samplex question",
+"fromIdentYear": "Batch 2015"
 }
 ],
 "Clearance, Css and dosing rate": [
@@ -1827,7 +1828,8 @@
 "fromIdent": "SF26-P0003-N6-c1e40e",
 "questionBankCategory": "GENERATED",
 "origin": "GENERATED",
-"generationSource": "Multiple choice made from an identification samplex question"
+"generationSource": "Multiple choice made from an identification samplex question",
+"fromIdentYear": "Batch 2026"
 }
 ],
 "Loading dose": [
@@ -2030,7 +2032,8 @@
 "fromIdent": "B2028-SCAN-P071-CALC02",
 "questionBankCategory": "GENERATED",
 "origin": "GENERATED",
-"generationSource": "Multiple choice made from an identification samplex question"
+"generationSource": "Multiple choice made from an identification samplex question",
+"fromIdentYear": "Batch 2028"
 }
 ],
 "Bioavailability, first-pass effect and bypass routes": [
@@ -7368,7 +7371,8 @@
 "fromIdent": "SF26-P2066-P2174-Q5-H1-LOCAL-ANESTH",
 "questionBankCategory": "GENERATED",
 "origin": "GENERATED",
-"generationSource": "Multiple choice made from an identification samplex question"
+"generationSource": "Multiple choice made from an identification samplex question",
+"fromIdentYear": "Batch 2014"
 },
 {
 "id": "GEN-PHARMA-IDMC-SF26-P0012-A-N8-PHOTO",
@@ -7395,7 +7399,8 @@
 "fromIdent": "SF26-P0012-A-N8-PHOTO",
 "questionBankCategory": "GENERATED",
 "origin": "GENERATED",
-"generationSource": "Multiple choice made from an identification samplex question"
+"generationSource": "Multiple choice made from an identification samplex question",
+"fromIdentYear": "Batch 2026"
 },
 {
 "id": "GEN-PHARMA-IDMC-SCSS-HISTAUTADJ-P2060-Q01B-REVIEWONLY",
@@ -7422,7 +7427,8 @@
 "fromIdent": "SCSS-HISTAUTADJ-P2060-Q01B-REVIEWONLY",
 "questionBankCategory": "GENERATED",
 "origin": "GENERATED",
-"generationSource": "Multiple choice made from an identification samplex question"
+"generationSource": "Multiple choice made from an identification samplex question",
+"fromIdentYear": "Batch 2017"
 },
 {
 "id": "GEN-PHARMA-IDMC-SCSS-VISUALAUT-P2069-SECTION-C-Q02B-UNKEYED",
@@ -7449,7 +7455,8 @@
 "fromIdent": "SCSS-VISUALAUT-P2069-SECTION_C-Q02B-UNKEYED",
 "questionBankCategory": "GENERATED",
 "origin": "GENERATED",
-"generationSource": "Multiple choice made from an identification samplex question"
+"generationSource": "Multiple choice made from an identification samplex question",
+"fromIdentYear": "Batch 2013"
 }
 ],
 "H1 antihistamines for motion sickness, pre-op, EPS and itch": [
@@ -7626,7 +7633,8 @@
 "fromIdent": "SF26-P1539-N59-cbba4e",
 "questionBankCategory": "GENERATED",
 "origin": "GENERATED",
-"generationSource": "Multiple choice made from an identification samplex question"
+"generationSource": "Multiple choice made from an identification samplex question",
+"fromIdentYear": "Batch 2021"
 },
 {
 "id": "GEN-PHARMA-IDMC-SF26-P1810-RECALL2009-R035",
@@ -7653,7 +7661,8 @@
 "fromIdent": "SF26-P1810-RECALL2009-R035",
 "questionBankCategory": "GENERATED",
 "origin": "GENERATED",
-"generationSource": "Multiple choice made from an identification samplex question"
+"generationSource": "Multiple choice made from an identification samplex question",
+"fromIdentYear": "Batch 2011"
 }
 ],
 "H1 inverse agonism and receptor states": [
@@ -7770,7 +7779,8 @@
 "fromIdent": "PHARMA-TGC29-S3-P092-Q37",
 "questionBankCategory": "GENERATED",
 "origin": "GENERATED",
-"generationSource": "Multiple choice made from an identification samplex question"
+"generationSource": "Multiple choice made from an identification samplex question",
+"fromIdentYear": "Batch 2027"
 }
 ],
 "Histamine receptors, H2 blockers and mast cell stabilizers": [
@@ -7945,7 +7955,8 @@
 "fromIdent": "SF26-P0094-N2-c95b6f",
 "questionBankCategory": "GENERATED",
 "origin": "GENERATED",
-"generationSource": "Multiple choice made from an identification samplex question"
+"generationSource": "Multiple choice made from an identification samplex question",
+"fromIdentYear": "Batch 2025"
 }
 ],
 "Triptans and migraine": [
@@ -8120,7 +8131,8 @@
 "fromIdent": "SF26-P0600-N5-0d6266-Q5",
 "questionBankCategory": "GENERATED",
 "origin": "GENERATED",
-"generationSource": "Multiple choice made from an identification samplex question"
+"generationSource": "Multiple choice made from an identification samplex question",
+"fromIdentYear": "Batch 2012"
 }
 ],
 "Ergot alkaloids: migraine, postpartum bleeding and toxicity": [
@@ -8383,7 +8395,8 @@
 "fromIdent": "SF26-P1505-N105-d73cab",
 "questionBankCategory": "GENERATED",
 "origin": "GENERATED",
-"generationSource": "Multiple choice made from an identification samplex question"
+"generationSource": "Multiple choice made from an identification samplex question",
+"fromIdentYear": "Batch 2025"
 }
 ],
 "Dopamine agonists for prolactin (bromocriptine, cabergoline)": [
@@ -8739,7 +8752,8 @@
 "fromIdent": "SF26-P1451-PAGE-Q72-ONDANSETRON-CHEMO",
 "questionBankCategory": "GENERATED",
 "origin": "GENERATED",
-"generationSource": "Multiple choice made from an identification samplex question"
+"generationSource": "Multiple choice made from an identification samplex question",
+"fromIdentYear": "Batch 2025"
 }
 ],
 "Other serotonin drugs: buspirone, cyproheptadine, ketanserin, tegaserod, SSRIs": [
@@ -8944,7 +8958,8 @@
 "fromIdent": "PHARMA-ROLI-MINI-fd9214ac-4fff-4c8e-a304-00debd6f19c9",
 "questionBankCategory": "GENERATED",
 "origin": "GENERATED",
-"generationSource": "Multiple choice made from an identification samplex question"
+"generationSource": "Multiple choice made from an identification samplex question",
+"fromIdentYear": "Batch 2029"
 }
 ],
 "Prostaglandin analogs and their uses": [
@@ -9534,7 +9549,8 @@
 "fromIdent": "SF26-P1544-N94-5e40c2",
 "questionBankCategory": "GENERATED",
 "origin": "GENERATED",
-"generationSource": "Multiple choice made from an identification samplex question"
+"generationSource": "Multiple choice made from an identification samplex question",
+"fromIdentYear": "Batch 2021"
 }
 ],
 "ACE inhibitors, ARBs and angiotensin receptors": [
@@ -9710,7 +9726,8 @@
 "fromIdent": "SF26-P1661-N112-1a1b28-AUT2",
 "questionBankCategory": "GENERATED",
 "origin": "GENERATED",
-"generationSource": "Multiple choice made from an identification samplex question"
+"generationSource": "Multiple choice made from an identification samplex question",
+"fromIdentYear": "Batch 2017"
 },
 {
 "id": "GEN-PHARMA-IDMC-SCSS-HISTAUTADJ-P2060-Q05B-REVIEWONLY",
@@ -9737,7 +9754,8 @@
 "fromIdent": "SCSS-HISTAUTADJ-P2060-Q05B-REVIEWONLY",
 "questionBankCategory": "GENERATED",
 "origin": "GENERATED",
-"generationSource": "Multiple choice made from an identification samplex question"
+"generationSource": "Multiple choice made from an identification samplex question",
+"fromIdentYear": "Batch 2017"
 }
 ],
 "Bradykinin, icatibant and hereditary angioedema": [
@@ -10570,7 +10588,8 @@
 "fromIdent": "SF26-P1810-RECALL2009-R007",
 "questionBankCategory": "GENERATED",
 "origin": "GENERATED",
-"generationSource": "Multiple choice made from an identification samplex question"
+"generationSource": "Multiple choice made from an identification samplex question",
+"fromIdentYear": "Batch 2011"
 }
 ],
 "Good prescribing practice and compliance": [
@@ -11129,7 +11148,8 @@
 "fromIdent": "PHA-YL2-S2-20261022-A28-07",
 "questionBankCategory": "GENERATED",
 "origin": "GENERATED",
-"generationSource": "Multiple choice made from an identification samplex question"
+"generationSource": "Multiple choice made from an identification samplex question",
+"fromIdentYear": "Batch 2028"
 },
 {
 "id": "GEN-PHARMA-IDMC-PHA-B2029-QZ5-B-Q01",
@@ -11156,7 +11176,8 @@
 "fromIdent": "PHA-B2029-QZ5-B-Q01",
 "questionBankCategory": "GENERATED",
 "origin": "GENERATED",
-"generationSource": "Multiple choice made from an identification samplex question"
+"generationSource": "Multiple choice made from an identification samplex question",
+"fromIdentYear": "Batch 2029"
 },
 {
 "id": "GEN-PHARMA-IDMC-SCSS-2011SHIFT4-P1983-NSAIDS-SD-Q01",
@@ -11183,7 +11204,8 @@
 "fromIdent": "SCSS-2011SHIFT4-P1983-NSAIDS-SD-Q01",
 "questionBankCategory": "GENERATED",
 "origin": "GENERATED",
-"generationSource": "Multiple choice made from an identification samplex question"
+"generationSource": "Multiple choice made from an identification samplex question",
+"fromIdentYear": "Batch 2011"
 },
 {
 "id": "GEN-PHARMA-IDMC-SCSS-HISTNSAID-P2078-2011SD-Q01-REVIEWONLY",
@@ -11210,7 +11232,8 @@
 "fromIdent": "SCSS-HISTNSAID-P2078-2011SD-Q01-REVIEWONLY",
 "questionBankCategory": "GENERATED",
 "origin": "GENERATED",
-"generationSource": "Multiple choice made from an identification samplex question"
+"generationSource": "Multiple choice made from an identification samplex question",
+"fromIdentYear": "Batch 2013"
 },
 {
 "id": "GEN-PHARMA-IDMC-YL2DOC-PHARMA-B2028-B-A86E6DDAD5",
@@ -11237,7 +11260,8 @@
 "fromIdent": "YL2DOC-PHARMA-B2028-B-A86E6DDAD5",
 "questionBankCategory": "GENERATED",
 "origin": "GENERATED",
-"generationSource": "Multiple choice made from an identification samplex question"
+"generationSource": "Multiple choice made from an identification samplex question",
+"fromIdentYear": "Batch 2028"
 }
 ],
 "Reye syndrome and aspirin in children": [
@@ -11379,7 +11403,8 @@
 "fromIdent": "PHA-B2029-QZ5-D-Q03",
 "questionBankCategory": "GENERATED",
 "origin": "GENERATED",
-"generationSource": "Multiple choice made from an identification samplex question"
+"generationSource": "Multiple choice made from an identification samplex question",
+"fromIdentYear": "Batch 2029"
 }
 ],
 "Salicylate toxicity and its treatment": [
@@ -11614,7 +11639,8 @@
 "fromIdent": "PHA-YL2-S2-20261022-A28-08",
 "questionBankCategory": "GENERATED",
 "origin": "GENERATED",
-"generationSource": "Multiple choice made from an identification samplex question"
+"generationSource": "Multiple choice made from an identification samplex question",
+"fromIdentYear": "Batch 2028"
 },
 {
 "id": "GEN-PHARMA-IDMC-PHA-B2029-QZ5-C-Q04",
@@ -11641,7 +11667,8 @@
 "fromIdent": "PHA-B2029-QZ5-C-Q04",
 "questionBankCategory": "GENERATED",
 "origin": "GENERATED",
-"generationSource": "Multiple choice made from an identification samplex question"
+"generationSource": "Multiple choice made from an identification samplex question",
+"fromIdentYear": "Batch 2029"
 }
 ],
 "COX-2 selective inhibitors: GI sparing, CV risk, no platelet effect": [
@@ -12025,7 +12052,8 @@
 "fromIdent": "SCSS-2011SHIFT4-P1983-NSAIDS-SA-Q02",
 "questionBankCategory": "GENERATED",
 "origin": "GENERATED",
-"generationSource": "Multiple choice made from an identification samplex question"
+"generationSource": "Multiple choice made from an identification samplex question",
+"fromIdentYear": "Batch 2011"
 },
 {
 "id": "GEN-PHARMA-IDMC-SCSS-2011SHIFT4-P1983-NSAIDS-SB-Q01",
@@ -12052,7 +12080,8 @@
 "fromIdent": "SCSS-2011SHIFT4-P1983-NSAIDS-SB-Q01",
 "questionBankCategory": "GENERATED",
 "origin": "GENERATED",
-"generationSource": "Multiple choice made from an identification samplex question"
+"generationSource": "Multiple choice made from an identification samplex question",
+"fromIdentYear": "Batch 2011"
 },
 {
 "id": "GEN-PHARMA-IDMC-SCSS-2011SHIFT4-P1983-NSAIDS-SB-Q02",
@@ -12079,7 +12108,8 @@
 "fromIdent": "SCSS-2011SHIFT4-P1983-NSAIDS-SB-Q02",
 "questionBankCategory": "GENERATED",
 "origin": "GENERATED",
-"generationSource": "Multiple choice made from an identification samplex question"
+"generationSource": "Multiple choice made from an identification samplex question",
+"fromIdentYear": "Batch 2011"
 },
 {
 "id": "GEN-PHARMA-IDMC-SCSS-HISTNSAID-P2078-2011SA-Q02-REVIEWONLY",
@@ -12106,7 +12136,8 @@
 "fromIdent": "SCSS-HISTNSAID-P2078-2011SA-Q02-REVIEWONLY",
 "questionBankCategory": "GENERATED",
 "origin": "GENERATED",
-"generationSource": "Multiple choice made from an identification samplex question"
+"generationSource": "Multiple choice made from an identification samplex question",
+"fromIdentYear": "Batch 2013"
 },
 {
 "id": "GEN-PHARMA-IDMC-SCSS-HISTNSAID-P2078-2011SB-Q01-REVIEWONLY",
@@ -12133,7 +12164,8 @@
 "fromIdent": "SCSS-HISTNSAID-P2078-2011SB-Q01-REVIEWONLY",
 "questionBankCategory": "GENERATED",
 "origin": "GENERATED",
-"generationSource": "Multiple choice made from an identification samplex question"
+"generationSource": "Multiple choice made from an identification samplex question",
+"fromIdentYear": "Batch 2013"
 },
 {
 "id": "GEN-PHARMA-IDMC-SCSS-HISTNSAID-P2078-2011SB-Q02-REVIEWONLY",
@@ -12160,7 +12192,8 @@
 "fromIdent": "SCSS-HISTNSAID-P2078-2011SB-Q02-REVIEWONLY",
 "questionBankCategory": "GENERATED",
 "origin": "GENERATED",
-"generationSource": "Multiple choice made from an identification samplex question"
+"generationSource": "Multiple choice made from an identification samplex question",
+"fromIdentYear": "Batch 2013"
 },
 {
 "id": "GEN-PHARMA-IDMC-YL2DOC-PHARMA-B2029-C-MATCH7-MEFENAMIC",
@@ -12187,7 +12220,8 @@
 "fromIdent": "YL2DOC-PHARMA-B2029-C-MATCH7-MEFENAMIC",
 "questionBankCategory": "GENERATED",
 "origin": "GENERATED",
-"generationSource": "Multiple choice made from an identification samplex question"
+"generationSource": "Multiple choice made from an identification samplex question",
+"fromIdentYear": "Batch 2029"
 }
 ],
 "Ibuprofen–aspirin interaction": [
@@ -12360,7 +12394,8 @@
 "fromIdent": "SCSS-HISTNSAID-P2078-2011SD-Q03-REVIEWONLY",
 "questionBankCategory": "GENERATED",
 "origin": "GENERATED",
-"generationSource": "Multiple choice made from an identification samplex question"
+"generationSource": "Multiple choice made from an identification samplex question",
+"fromIdentYear": "Batch 2013"
 }
 ],
 "Opioid receptors and mechanisms": [
@@ -12774,7 +12809,8 @@
 "fromIdent": "PHA-B2029-QZ5-D-Q02",
 "questionBankCategory": "GENERATED",
 "origin": "GENERATED",
-"generationSource": "Multiple choice made from an identification samplex question"
+"generationSource": "Multiple choice made from an identification samplex question",
+"fromIdentYear": "Batch 2029"
 },
 {
 "id": "GEN-PHARMA-IDMC-YL2DOC-PHARMA-B2028-D-09CFDE553F",
@@ -12801,7 +12837,8 @@
 "fromIdent": "YL2DOC-PHARMA-B2028-D-09CFDE553F",
 "questionBankCategory": "GENERATED",
 "origin": "GENERATED",
-"generationSource": "Multiple choice made from an identification samplex question"
+"generationSource": "Multiple choice made from an identification samplex question",
+"fromIdentYear": "Batch 2028"
 }
 ],
 "Opioids plus NSAIDs: multimodal pain control": [
@@ -13179,7 +13216,8 @@
 "fromIdent": "PHA-B2029-QZ5-C-Q02",
 "questionBankCategory": "GENERATED",
 "origin": "GENERATED",
-"generationSource": "Multiple choice made from an identification samplex question"
+"generationSource": "Multiple choice made from an identification samplex question",
+"fromIdentYear": "Batch 2029"
 }
 ],
 "IV anesthetics: propofol, ketamine, dexmedetomidine": [
@@ -13354,7 +13392,8 @@
 "fromIdent": "PHA-B2029-QZ5-D-Q04",
 "questionBankCategory": "GENERATED",
 "origin": "GENERATED",
-"generationSource": "Multiple choice made from an identification samplex question"
+"generationSource": "Multiple choice made from an identification samplex question",
+"fromIdentYear": "Batch 2029"
 },
 {
 "id": "GEN-PHARMA-IDMC-YL2DOC-PHARMA-B2028-D-29B0A052E7",
@@ -13381,7 +13420,8 @@
 "fromIdent": "YL2DOC-PHARMA-B2028-D-29B0A052E7",
 "questionBankCategory": "GENERATED",
 "origin": "GENERATED",
-"generationSource": "Multiple choice made from an identification samplex question"
+"generationSource": "Multiple choice made from an identification samplex question",
+"fromIdentYear": "Batch 2028"
 },
 {
 "id": "GEN-PHARMA-IDMC-PHA-VIS31-P1634-Q5",
@@ -13408,7 +13448,8 @@
 "fromIdent": "PHA-VIS31-P1634-Q5",
 "questionBankCategory": "GENERATED",
 "origin": "GENERATED",
-"generationSource": "Multiple choice made from an identification samplex question"
+"generationSource": "Multiple choice made from an identification samplex question",
+"fromIdentYear": "Batch 2017"
 },
 {
 "id": "GEN-PHARMA-IDMC-PHA-B2029-QZ5-B-Q02",
@@ -13435,7 +13476,8 @@
 "fromIdent": "PHA-B2029-QZ5-B-Q02",
 "questionBankCategory": "GENERATED",
 "origin": "GENERATED",
-"generationSource": "Multiple choice made from an identification samplex question"
+"generationSource": "Multiple choice made from an identification samplex question",
+"fromIdentYear": "Batch 2029"
 }
 ],
 "Neuromuscular blockers and malignant hyperthermia": [
@@ -13731,7 +13773,8 @@
 "fromIdent": "PHA-B2029-QZ5-C-Q05",
 "questionBankCategory": "GENERATED",
 "origin": "GENERATED",
-"generationSource": "Multiple choice made from an identification samplex question"
+"generationSource": "Multiple choice made from an identification samplex question",
+"fromIdentYear": "Batch 2029"
 }
 ]
 },
@@ -14175,7 +14218,8 @@
 "fromIdent": "YL2DOC-PHARMA-B2028-A-092CFF34F5-MOD-R2081",
 "questionBankCategory": "GENERATED",
 "origin": "GENERATED",
-"generationSource": "Multiple choice made from an identification samplex question"
+"generationSource": "Multiple choice made from an identification samplex question",
+"fromIdentYear": "Batch 2028"
 },
 {
 "id": "GEN-PHARMA-IDMC-PHA-VIS31-P1635-Q30",
@@ -14202,7 +14246,8 @@
 "fromIdent": "PHA-VIS31-P1635-Q30",
 "questionBankCategory": "GENERATED",
 "origin": "GENERATED",
-"generationSource": "Multiple choice made from an identification samplex question"
+"generationSource": "Multiple choice made from an identification samplex question",
+"fromIdentYear": "Batch 2017"
 },
 {
 "id": "GEN-PHARMA-IDMC-SCSS-HISTQZ-P2175-Q01-REVIEWONLY",
@@ -14229,7 +14274,8 @@
 "fromIdent": "SCSS-HISTQZ-P2175-Q01-REVIEWONLY",
 "questionBankCategory": "GENERATED",
 "origin": "GENERATED",
-"generationSource": "Multiple choice made from an identification samplex question"
+"generationSource": "Multiple choice made from an identification samplex question",
+"fromIdentYear": "Batch 2014"
 }
 ],
 "Enzyme induction, inhibition and antiseizure drug interactions": [
@@ -14373,7 +14419,8 @@
 "fromIdent": "YL2DOC-PHARMA-B2028-A-DA80BE3B3F",
 "questionBankCategory": "GENERATED",
 "origin": "GENERATED",
-"generationSource": "Multiple choice made from an identification samplex question"
+"generationSource": "Multiple choice made from an identification samplex question",
+"fromIdentYear": "Batch 2028"
 },
 {
 "id": "GEN-PHARMA-IDMC-SCSS-VIS2013-P1728-Q44-IDENT-1106",
@@ -14400,7 +14447,8 @@
 "fromIdent": "SCSS-VIS2013-P1728-Q44-IDENT-1106",
 "questionBankCategory": "GENERATED",
 "origin": "GENERATED",
-"generationSource": "Multiple choice made from an identification samplex question"
+"generationSource": "Multiple choice made from an identification samplex question",
+"fromIdentYear": "Batch 2015"
 },
 {
 "id": "GEN-PHARMA-IDMC-SCSS-HISTQZ-P2175-Q02-REVIEWONLY",
@@ -14427,7 +14475,8 @@
 "fromIdent": "SCSS-HISTQZ-P2175-Q02-REVIEWONLY",
 "questionBankCategory": "GENERATED",
 "origin": "GENERATED",
-"generationSource": "Multiple choice made from an identification samplex question"
+"generationSource": "Multiple choice made from an identification samplex question",
+"fromIdentYear": "Batch 2014"
 }
 ],
 "Phenytoin: zero-order kinetics, toxicity and gum hyperplasia": [
@@ -14721,7 +14770,8 @@
 "fromIdent": "PHA-VIS31-P1635-Q29",
 "questionBankCategory": "GENERATED",
 "origin": "GENERATED",
-"generationSource": "Multiple choice made from an identification samplex question"
+"generationSource": "Multiple choice made from an identification samplex question",
+"fromIdentYear": "Batch 2017"
 },
 {
 "id": "GEN-PHARMA-IDMC-SCSS-S5-2023SBR-P1501-Q79",
@@ -14748,7 +14798,8 @@
 "fromIdent": "SCSS-S5-2023SBR-P1501-Q79",
 "questionBankCategory": "GENERATED",
 "origin": "GENERATED",
-"generationSource": "Multiple choice made from an identification samplex question"
+"generationSource": "Multiple choice made from an identification samplex question",
+"fromIdentYear": "Batch 2025"
 }
 ],
 "Antiseizure drugs in pregnancy and teratogenicity": [
@@ -14894,7 +14945,8 @@
 "fromIdent": "SCSS-HISTAED-P1951-2013-07-09_SECTION_B-Q07",
 "questionBankCategory": "GENERATED",
 "origin": "GENERATED",
-"generationSource": "Multiple choice made from an identification samplex question"
+"generationSource": "Multiple choice made from an identification samplex question",
+"fromIdentYear": "Batch 2017"
 }
 ],
 "Valproate: broad spectrum and other uses (bipolar, migraine)": [
@@ -15220,7 +15272,8 @@
 "fromIdent": "YL2DOC-PHARMA-B2028-A-2BF228E658-RECALL-4A723196",
 "questionBankCategory": "GENERATED",
 "origin": "GENERATED",
-"generationSource": "Multiple choice made from an identification samplex question"
+"generationSource": "Multiple choice made from an identification samplex question",
+"fromIdentYear": "Batch 2028"
 },
 {
 "id": "GEN-PHARMA-IDMC-PHA-VIS31-P1635-Q28",
@@ -15247,7 +15300,8 @@
 "fromIdent": "PHA-VIS31-P1635-Q28",
 "questionBankCategory": "GENERATED",
 "origin": "GENERATED",
-"generationSource": "Multiple choice made from an identification samplex question"
+"generationSource": "Multiple choice made from an identification samplex question",
+"fromIdentYear": "Batch 2017"
 }
 ],
 "Other Parkinson drugs: dopamine agonists, MAO-B and COMT inhibitors, anticholinergics, amantadine": [
@@ -15422,7 +15476,8 @@
 "fromIdent": "YL2DOC-PHARMA-B2028-A-DA6F038B59",
 "questionBankCategory": "GENERATED",
 "origin": "GENERATED",
-"generationSource": "Multiple choice made from an identification samplex question"
+"generationSource": "Multiple choice made from an identification samplex question",
+"fromIdentYear": "Batch 2028"
 },
 {
 "id": "GEN-PHARMA-IDMC-YL2DOC-PHARMA-B2028-A-00D0053C46",
@@ -15449,7 +15504,8 @@
 "fromIdent": "YL2DOC-PHARMA-B2028-A-00D0053C46",
 "questionBankCategory": "GENERATED",
 "origin": "GENERATED",
-"generationSource": "Multiple choice made from an identification samplex question"
+"generationSource": "Multiple choice made from an identification samplex question",
+"fromIdentYear": "Batch 2028"
 },
 {
 "id": "GEN-PHARMA-IDMC-YL2DOC-PHARMA-B2028-A-36115DD991",
@@ -15476,7 +15532,8 @@
 "fromIdent": "YL2DOC-PHARMA-B2028-A-36115DD991",
 "questionBankCategory": "GENERATED",
 "origin": "GENERATED",
-"generationSource": "Multiple choice made from an identification samplex question"
+"generationSource": "Multiple choice made from an identification samplex question",
+"fromIdentYear": "Batch 2028"
 },
 {
 "id": "GEN-PHARMA-IDMC-PHA-VIS31-P1634-Q1",
@@ -15503,7 +15560,8 @@
 "fromIdent": "PHA-VIS31-P1634-Q1",
 "questionBankCategory": "GENERATED",
 "origin": "GENERATED",
-"generationSource": "Multiple choice made from an identification samplex question"
+"generationSource": "Multiple choice made from an identification samplex question",
+"fromIdentYear": "Batch 2017"
 }
 ],
 "Alzheimer drugs: cholinesterase inhibitors and memantine": [
@@ -15620,7 +15678,8 @@
 "fromIdent": "YL2DOC-PHARMA-B2028-A-2BF228E658",
 "questionBankCategory": "GENERATED",
 "origin": "GENERATED",
-"generationSource": "Multiple choice made from an identification samplex question"
+"generationSource": "Multiple choice made from an identification samplex question",
+"fromIdentYear": "Batch 2028"
 },
 {
 "id": "GEN-PHARMA-IDMC-YL2DOC-PHARMA-B2028-A-413982527F",
@@ -15647,7 +15706,8 @@
 "fromIdent": "YL2DOC-PHARMA-B2028-A-413982527F",
 "questionBankCategory": "GENERATED",
 "origin": "GENERATED",
-"generationSource": "Multiple choice made from an identification samplex question"
+"generationSource": "Multiple choice made from an identification samplex question",
+"fromIdentYear": "Batch 2028"
 },
 {
 "id": "GEN-PHARMA-IDMC-YL2DOC-PHARMA-B2028-A-6D7F333C74",
@@ -15674,7 +15734,8 @@
 "fromIdent": "YL2DOC-PHARMA-B2028-A-6D7F333C74",
 "questionBankCategory": "GENERATED",
 "origin": "GENERATED",
-"generationSource": "Multiple choice made from an identification samplex question"
+"generationSource": "Multiple choice made from an identification samplex question",
+"fromIdentYear": "Batch 2028"
 },
 {
 "id": "GEN-PHARMA-IDMC-SCSS-D2021-P1927-ANT-Q01-REVIEWONLY",
@@ -15701,7 +15762,8 @@
 "fromIdent": "SCSS-D2021-P1927-ANT-Q01-REVIEWONLY",
 "questionBankCategory": "GENERATED",
 "origin": "GENERATED",
-"generationSource": "Multiple choice made from an identification samplex question"
+"generationSource": "Multiple choice made from an identification samplex question",
+"fromIdentYear": "Batch 2021"
 },
 {
 "id": "GEN-PHARMA-IDMC-SCSS-HISTQZ-P2175-Q10-REVIEWONLY",
@@ -15728,7 +15790,8 @@
 "fromIdent": "SCSS-HISTQZ-P2175-Q10-REVIEWONLY",
 "questionBankCategory": "GENERATED",
 "origin": "GENERATED",
-"generationSource": "Multiple choice made from an identification samplex question"
+"generationSource": "Multiple choice made from an identification samplex question",
+"fromIdentYear": "Batch 2014"
 }
 ]
 },
@@ -16053,7 +16116,8 @@
 "fromIdent": "SCSS-VIS13-P1728-Q042",
 "questionBankCategory": "GENERATED",
 "origin": "GENERATED",
-"generationSource": "Multiple choice made from an identification samplex question"
+"generationSource": "Multiple choice made from an identification samplex question",
+"fromIdentYear": "Batch 2015"
 },
 {
 "id": "GEN-PHARMA-IDMC-SCSS-VIS12-P1760-NEU08",
@@ -16080,7 +16144,8 @@
 "fromIdent": "SCSS-VIS12-P1760-NEU08",
 "questionBankCategory": "GENERATED",
 "origin": "GENERATED",
-"generationSource": "Multiple choice made from an identification samplex question"
+"generationSource": "Multiple choice made from an identification samplex question",
+"fromIdentYear": "Batch 2014"
 }
 ],
 "Atypical antipsychotics: 5-HT2A/D2 profile, clozapine, aripiprazole, quetiapine": [
@@ -16315,7 +16380,8 @@
 "fromIdent": "SCSS.PSY.P1956.REC.2c",
 "questionBankCategory": "GENERATED",
 "origin": "GENERATED",
-"generationSource": "Multiple choice made from an identification samplex question"
+"generationSource": "Multiple choice made from an identification samplex question",
+"fromIdentYear": "Batch 2014"
 },
 {
 "id": "GEN-PHARMA-IDMC-SCSS-VIS2013-P1728-Q39-IDENT-1106",
@@ -16342,7 +16408,8 @@
 "fromIdent": "SCSS-VIS2013-P1728-Q39-IDENT-1106",
 "questionBankCategory": "GENERATED",
 "origin": "GENERATED",
-"generationSource": "Multiple choice made from an identification samplex question"
+"generationSource": "Multiple choice made from an identification samplex question",
+"fromIdentYear": "Batch 2015"
 }
 ],
 "Antidepressant classes and mechanisms (SSRI, SNRI, TCA, MAOI)": [
@@ -16493,7 +16560,8 @@
 "fromIdent": "SCSS.PSY.P1958.REC.2M",
 "questionBankCategory": "GENERATED",
 "origin": "GENERATED",
-"generationSource": "Multiple choice made from an identification samplex question"
+"generationSource": "Multiple choice made from an identification samplex question",
+"fromIdentYear": "Batch 2014"
 },
 {
 "id": "GEN-PHARMA-IDMC-SCSS-PSY-P1958-REC-6M",
@@ -16520,7 +16588,8 @@
 "fromIdent": "SCSS.PSY.P1958.REC.6M",
 "questionBankCategory": "GENERATED",
 "origin": "GENERATED",
-"generationSource": "Multiple choice made from an identification samplex question"
+"generationSource": "Multiple choice made from an identification samplex question",
+"fromIdentYear": "Batch 2014"
 },
 {
 "id": "GEN-PHARMA-IDMC-PHARMA-TGC29-S3-P105-Q94",
@@ -16547,7 +16616,8 @@
 "fromIdent": "PHARMA-TGC29-S3-P105-Q94",
 "questionBankCategory": "GENERATED",
 "origin": "GENERATED",
-"generationSource": "Multiple choice made from an identification samplex question"
+"generationSource": "Multiple choice made from an identification samplex question",
+"fromIdentYear": "Batch 2027"
 },
 {
 "id": "GEN-PHARMA-IDMC-PHARMA-TGC29-S3-P105-Q95",
@@ -16574,7 +16644,8 @@
 "fromIdent": "PHARMA-TGC29-S3-P105-Q95",
 "questionBankCategory": "GENERATED",
 "origin": "GENERATED",
-"generationSource": "Multiple choice made from an identification samplex question"
+"generationSource": "Multiple choice made from an identification samplex question",
+"fromIdentYear": "Batch 2027"
 }
 ],
 "Choosing antidepressants and their other uses": [
@@ -16720,7 +16791,8 @@
 "fromIdent": "SCSS-HISTQZ-P2176-Q03B-REVIEWONLY",
 "questionBankCategory": "GENERATED",
 "origin": "GENERATED",
-"generationSource": "Multiple choice made from an identification samplex question"
+"generationSource": "Multiple choice made from an identification samplex question",
+"fromIdentYear": "Batch 2014"
 }
 ],
 "Antidepressant adverse effects: serotonin syndrome, tyramine crisis, QT, anticholinergic": [
@@ -17047,7 +17119,8 @@
 "fromIdent": "SCSS-HISTQZ-P2176-Q03A-REVIEWONLY",
 "questionBankCategory": "GENERATED",
 "origin": "GENERATED",
-"generationSource": "Multiple choice made from an identification samplex question"
+"generationSource": "Multiple choice made from an identification samplex question",
+"fromIdentYear": "Batch 2014"
 }
 ],
 "Benzodiazepines: choice, duration and anxiety use": [
@@ -17193,7 +17266,8 @@
 "fromIdent": "YL2.PSY2027.QUIZ20241008.001",
 "questionBankCategory": "GENERATED",
 "origin": "GENERATED",
-"generationSource": "Multiple choice made from an identification samplex question"
+"generationSource": "Multiple choice made from an identification samplex question",
+"fromIdentYear": "Batch 2027"
 },
 {
 "id": "GEN-PHARMA-IDMC-PHARMA-ROLI-MINI-d8d422bb-8e56-4c1d-9912-b0341ebb3a08",
@@ -17220,7 +17294,8 @@
 "fromIdent": "PHARMA-ROLI-MINI-d8d422bb-8e56-4c1d-9912-b0341ebb3a08",
 "questionBankCategory": "GENERATED",
 "origin": "GENERATED",
-"generationSource": "Multiple choice made from an identification samplex question"
+"generationSource": "Multiple choice made from an identification samplex question",
+"fromIdentYear": "Batch 2026"
 }
 ],
 "Benzodiazepine mechanism, flumazenil and barbiturate comparison": [
@@ -17337,7 +17412,8 @@
 "fromIdent": "SCSS-VIS2013-P1728-Q40-IDENT-1106",
 "questionBankCategory": "GENERATED",
 "origin": "GENERATED",
-"generationSource": "Multiple choice made from an identification samplex question"
+"generationSource": "Multiple choice made from an identification samplex question",
+"fromIdentYear": "Batch 2015"
 }
 ],
 "Anxiety biology and non-benzodiazepine anxiolytics (buspirone, SSRIs)": [
@@ -17965,7 +18041,8 @@
 "fromIdent": "SF26-P0394-N3-3d78e7",
 "questionBankCategory": "GENERATED",
 "origin": "GENERATED",
-"generationSource": "Multiple choice made from an identification samplex question"
+"generationSource": "Multiple choice made from an identification samplex question",
+"fromIdentYear": "Batch 2025"
 }
 ],
 "ICS-formoterol and fixed-dose combinations: reliever vs controller": [
@@ -18201,7 +18278,8 @@
 "fromIdent": "SF26-P1504-N103-20e82a",
 "questionBankCategory": "GENERATED",
 "origin": "GENERATED",
-"generationSource": "Multiple choice made from an identification samplex question"
+"generationSource": "Multiple choice made from an identification samplex question",
+"fromIdentYear": "Batch 2025"
 }
 ],
 "Adverse effects of anti-asthma drug combinations": [
@@ -18259,7 +18337,8 @@
 "fromIdent": "SF26-P1812-RECALL2009-R005",
 "questionBankCategory": "GENERATED",
 "origin": "GENERATED",
-"generationSource": "Multiple choice made from an identification samplex question"
+"generationSource": "Multiple choice made from an identification samplex question",
+"fromIdentYear": "Batch 2011"
 }
 ],
 "Tachyphylaxis and SABA overuse; steroids restore response": [
@@ -18738,7 +18817,8 @@
 "fromIdent": "SF26-P0394-N2-ee8fb2",
 "questionBankCategory": "GENERATED",
 "origin": "GENERATED",
-"generationSource": "Multiple choice made from an identification samplex question"
+"generationSource": "Multiple choice made from an identification samplex question",
+"fromIdentYear": "Batch 2025"
 },
 {
 "id": "GEN-PHARMA-IDMC-SF26-P0399-N1-c53501",
@@ -18765,7 +18845,8 @@
 "fromIdent": "SF26-P0399-N1-c53501",
 "questionBankCategory": "GENERATED",
 "origin": "GENERATED",
-"generationSource": "Multiple choice made from an identification samplex question"
+"generationSource": "Multiple choice made from an identification samplex question",
+"fromIdentYear": "Batch 2025"
 },
 {
 "id": "GEN-PHARMA-IDMC-PHA-YL2-S2-20261022-R-D04",
@@ -18792,7 +18873,8 @@
 "fromIdent": "PHA-YL2-S2-20261022-R-D04",
 "questionBankCategory": "GENERATED",
 "origin": "GENERATED",
-"generationSource": "Multiple choice made from an identification samplex question"
+"generationSource": "Multiple choice made from an identification samplex question",
+"fromIdentYear": "Batch 2029"
 }
 ],
 "Leukotriene modifiers and aspirin-exacerbated asthma": [
@@ -18909,7 +18991,8 @@
 "fromIdent": "PHA-YL2-S2-20261022-R-C03",
 "questionBankCategory": "GENERATED",
 "origin": "GENERATED",
-"generationSource": "Multiple choice made from an identification samplex question"
+"generationSource": "Multiple choice made from an identification samplex question",
+"fromIdentYear": "Batch 2029"
 },
 {
 "id": "GEN-PHARMA-IDMC-PHARMA-ROLI-MINI-c49f6b99-b81b-4454-8c84-9df6bd5af356",
@@ -18936,7 +19019,8 @@
 "fromIdent": "PHARMA-ROLI-MINI-c49f6b99-b81b-4454-8c84-9df6bd5af356",
 "questionBankCategory": "GENERATED",
 "origin": "GENERATED",
-"generationSource": "Multiple choice made from an identification samplex question"
+"generationSource": "Multiple choice made from an identification samplex question",
+"fromIdentYear": "Batch 2029"
 }
 ],
 "Mast-cell stabilizer: cromolyn": [
@@ -19173,7 +19257,8 @@
 "fromIdent": "SF26-P0390-N3-df9766",
 "questionBankCategory": "GENERATED",
 "origin": "GENERATED",
-"generationSource": "Multiple choice made from an identification samplex question"
+"generationSource": "Multiple choice made from an identification samplex question",
+"fromIdentYear": "Batch 2025"
 },
 {
 "id": "GEN-PHARMA-IDMC-SF26-P0396-N1-3651f7",
@@ -19200,7 +19285,8 @@
 "fromIdent": "SF26-P0396-N1-3651f7",
 "questionBankCategory": "GENERATED",
 "origin": "GENERATED",
-"generationSource": "Multiple choice made from an identification samplex question"
+"generationSource": "Multiple choice made from an identification samplex question",
+"fromIdentYear": "Batch 2025"
 },
 {
 "id": "GEN-PHARMA-IDMC-PHA-YL2-S2-20261022-R-D03",
@@ -19227,7 +19313,8 @@
 "fromIdent": "PHA-YL2-S2-20261022-R-D03",
 "questionBankCategory": "GENERATED",
 "origin": "GENERATED",
-"generationSource": "Multiple choice made from an identification samplex question"
+"generationSource": "Multiple choice made from an identification samplex question",
+"fromIdentYear": "Batch 2029"
 }
 ],
 "SABA + ipratropium: additive bronchodilation": [
@@ -20043,7 +20130,8 @@
 "fromIdent": "SF26-P0400-N3-22975c",
 "questionBankCategory": "GENERATED",
 "origin": "GENERATED",
-"generationSource": "Multiple choice made from an identification samplex question"
+"generationSource": "Multiple choice made from an identification samplex question",
+"fromIdentYear": "Batch 2025"
 }
 ],
 "Structure-activity of sympathomimetics and inhaled drugs": [
@@ -21246,7 +21334,8 @@
 "fromIdent": "SCSS-RESPI-P1978-QA6-R2",
 "questionBankCategory": "GENERATED",
 "origin": "GENERATED",
-"generationSource": "Multiple choice made from an identification samplex question"
+"generationSource": "Multiple choice made from an identification samplex question",
+"fromIdentYear": "Batch 2013"
 },
 {
 "id": "GEN-PHARMA-IDMC-SCSS-HISTCORTNSAID-P1978-2011-SHIFT4-SECTION-C-Q03B",
@@ -21273,7 +21362,8 @@
 "fromIdent": "SCSS-HISTCORTNSAID-P1978-2011_SHIFT4_SECTION_C-Q03B",
 "questionBankCategory": "GENERATED",
 "origin": "GENERATED",
-"generationSource": "Multiple choice made from an identification samplex question"
+"generationSource": "Multiple choice made from an identification samplex question",
+"fromIdentYear": "Batch 2013"
 },
 {
 "id": "GEN-PHARMA-IDMC-SCSS-HISTRESPCORT-P2107-SA-Q06-REVIEWONLY",
@@ -21300,7 +21390,8 @@
 "fromIdent": "SCSS-HISTRESPCORT-P2107-SA-Q06-REVIEWONLY",
 "questionBankCategory": "GENERATED",
 "origin": "GENERATED",
-"generationSource": "Multiple choice made from an identification samplex question"
+"generationSource": "Multiple choice made from an identification samplex question",
+"fromIdentYear": "Batch 2014"
 }
 ],
 "Adrenal insufficiency and CAH replacement": [
@@ -21358,7 +21449,8 @@
 "fromIdent": "SCSS-S5-2023SBR-P1506-Q119",
 "questionBankCategory": "GENERATED",
 "origin": "GENERATED",
-"generationSource": "Multiple choice made from an identification samplex question"
+"generationSource": "Multiple choice made from an identification samplex question",
+"fromIdentYear": "Batch 2025"
 },
 {
 "id": "GEN-PHARMA-IDMC-SCSS-HISTCORTNSAID-P1978-2011-SHIFT4-SECTION-C-Q03A",
@@ -21385,7 +21477,8 @@
 "fromIdent": "SCSS-HISTCORTNSAID-P1978-2011_SHIFT4_SECTION_C-Q03A",
 "questionBankCategory": "GENERATED",
 "origin": "GENERATED",
-"generationSource": "Multiple choice made from an identification samplex question"
+"generationSource": "Multiple choice made from an identification samplex question",
+"fromIdentYear": "Batch 2013"
 },
 {
 "id": "GEN-PHARMA-IDMC-SCSS-HISTRESPCORT-P2107-SC-Q03A-REVIEWONLY",
@@ -21412,7 +21505,8 @@
 "fromIdent": "SCSS-HISTRESPCORT-P2107-SC-Q03A-REVIEWONLY",
 "questionBankCategory": "GENERATED",
 "origin": "GENERATED",
-"generationSource": "Multiple choice made from an identification samplex question"
+"generationSource": "Multiple choice made from an identification samplex question",
+"fromIdentYear": "Batch 2014"
 }
 ],
 "Antenatal steroids for fetal lung maturity": [
@@ -21618,7 +21712,8 @@
 "fromIdent": "PHA-B2029-QZ5-C-Q01",
 "questionBankCategory": "GENERATED",
 "origin": "GENERATED",
-"generationSource": "Multiple choice made from an identification samplex question"
+"generationSource": "Multiple choice made from an identification samplex question",
+"fromIdentYear": "Batch 2029"
 }
 ],
 "Topical steroid potency": [
@@ -21826,7 +21921,8 @@
 "fromIdent": "PHA-YL2-2028-S2-B03",
 "questionBankCategory": "GENERATED",
 "origin": "GENERATED",
-"generationSource": "Multiple choice made from an identification samplex question"
+"generationSource": "Multiple choice made from an identification samplex question",
+"fromIdentYear": "Batch 2028"
 }
 ],
 "Methotrexate toxicity and folate rescue": [
@@ -22151,7 +22247,8 @@
 "fromIdent": "PHA-YL2-2028-S2-B02",
 "questionBankCategory": "GENERATED",
 "origin": "GENERATED",
-"generationSource": "Multiple choice made from an identification samplex question"
+"generationSource": "Multiple choice made from an identification samplex question",
+"fromIdentYear": "Batch 2028"
 },
 {
 "id": "GEN-PHARMA-IDMC-PHA-S2-MINE-P2182-QDMARD4",
@@ -22178,7 +22275,8 @@
 "fromIdent": "PHA-S2-MINE-P2182-QDMARD4",
 "questionBankCategory": "GENERATED",
 "origin": "GENERATED",
-"generationSource": "Multiple choice made from an identification samplex question"
+"generationSource": "Multiple choice made from an identification samplex question",
+"fromIdentYear": "Batch 2014"
 },
 {
 "id": "GEN-PHARMA-IDMC-B2028-S1-PHARMA-7A0850A9C942",
@@ -22205,7 +22303,8 @@
 "fromIdent": "B2028-S1-PHARMA-7A0850A9C942",
 "questionBankCategory": "GENERATED",
 "origin": "GENERATED",
-"generationSource": "Multiple choice made from an identification samplex question"
+"generationSource": "Multiple choice made from an identification samplex question",
+"fromIdentYear": "Batch 2028"
 }
 ],
 "Antimalarials: hydroxychloroquine and chloroquine": [
@@ -22292,7 +22391,8 @@
 "fromIdent": "PHA-S2-MINE-P1983-QB4",
 "questionBankCategory": "GENERATED",
 "origin": "GENERATED",
-"generationSource": "Multiple choice made from an identification samplex question"
+"generationSource": "Multiple choice made from an identification samplex question",
+"fromIdentYear": "Batch 2013"
 }
 ],
 "Other DMARDs: leflunomide, azathioprine, cyclosporine, cyclophosphamide": [
@@ -22647,7 +22747,8 @@
 "fromIdent": "SCSS-HISTNSAID-P2078-2011SB-Q04-REVIEWONLY",
 "questionBankCategory": "GENERATED",
 "origin": "GENERATED",
-"generationSource": "Multiple choice made from an identification samplex question"
+"generationSource": "Multiple choice made from an identification samplex question",
+"fromIdentYear": "Batch 2013"
 },
 {
 "id": "GEN-PHARMA-IDMC-SCSS-HISTNSAID-P2079-B-Q02C-REVIEWONLY",
@@ -22674,7 +22775,8 @@
 "fromIdent": "SCSS-HISTNSAID-P2079-B-Q02C-REVIEWONLY",
 "questionBankCategory": "GENERATED",
 "origin": "GENERATED",
-"generationSource": "Multiple choice made from an identification samplex question"
+"generationSource": "Multiple choice made from an identification samplex question",
+"fromIdentYear": "Batch 2013"
 },
 {
 "id": "GEN-PHARMA-IDMC-SCSS-HISTNSAID-P2082-B-QUN1-REVIEWONLY",
@@ -22701,7 +22803,8 @@
 "fromIdent": "SCSS-HISTNSAID-P2082-B-QUN1-REVIEWONLY",
 "questionBankCategory": "GENERATED",
 "origin": "GENERATED",
-"generationSource": "Multiple choice made from an identification samplex question"
+"generationSource": "Multiple choice made from an identification samplex question",
+"fromIdentYear": "Batch 2013"
 }
 ],
 "Methotrexate mechanism: AICAR transformylase and adenosine": [
@@ -22881,7 +22984,8 @@
 "fromIdent": "PHA-S2-MINE-P1979-Q4",
 "questionBankCategory": "GENERATED",
 "origin": "GENERATED",
-"generationSource": "Multiple choice made from an identification samplex question"
+"generationSource": "Multiple choice made from an identification samplex question",
+"fromIdentYear": "Batch 2013"
 }
 ],
 "Colchicine: mechanism and toxicity": [
@@ -22998,7 +23102,8 @@
 "fromIdent": "PHA-S2-MINE-P1501-Q85",
 "questionBankCategory": "GENERATED",
 "origin": "GENERATED",
-"generationSource": "Multiple choice made from an identification samplex question"
+"generationSource": "Multiple choice made from an identification samplex question",
+"fromIdentYear": "Batch 2025"
 },
 {
 "id": "GEN-PHARMA-IDMC-PHA-S2-MINE-P1980-Q5",
@@ -23025,7 +23130,8 @@
 "fromIdent": "PHA-S2-MINE-P1980-Q5",
 "questionBankCategory": "GENERATED",
 "origin": "GENERATED",
-"generationSource": "Multiple choice made from an identification samplex question"
+"generationSource": "Multiple choice made from an identification samplex question",
+"fromIdentYear": "Batch 2014"
 },
 {
 "id": "GEN-PHARMA-IDMC-PHA-S2-MINE-P1983-QB5",
@@ -23052,7 +23158,8 @@
 "fromIdent": "PHA-S2-MINE-P1983-QB5",
 "questionBankCategory": "GENERATED",
 "origin": "GENERATED",
-"generationSource": "Multiple choice made from an identification samplex question"
+"generationSource": "Multiple choice made from an identification samplex question",
+"fromIdentYear": "Batch 2013"
 }
 ],
 "Xanthine oxidase inhibitors: allopurinol and febuxostat": [
@@ -23169,7 +23276,8 @@
 "fromIdent": "PHA-YL2-2028-S2-B05",
 "questionBankCategory": "GENERATED",
 "origin": "GENERATED",
-"generationSource": "Multiple choice made from an identification samplex question"
+"generationSource": "Multiple choice made from an identification samplex question",
+"fromIdentYear": "Batch 2028"
 },
 {
 "id": "GEN-PHARMA-IDMC-PHA-S2-MINE-P1981-Q5",
@@ -23196,7 +23304,8 @@
 "fromIdent": "PHA-S2-MINE-P1981-Q5",
 "questionBankCategory": "GENERATED",
 "origin": "GENERATED",
-"generationSource": "Multiple choice made from an identification samplex question"
+"generationSource": "Multiple choice made from an identification samplex question",
+"fromIdentYear": "Batch 2014"
 },
 {
 "id": "GEN-PHARMA-IDMC-PHA-S2-MINE-P1983-QA5",
@@ -23223,7 +23332,8 @@
 "fromIdent": "PHA-S2-MINE-P1983-QA5",
 "questionBankCategory": "GENERATED",
 "origin": "GENERATED",
-"generationSource": "Multiple choice made from an identification samplex question"
+"generationSource": "Multiple choice made from an identification samplex question",
+"fromIdentYear": "Batch 2013"
 },
 {
 "id": "GEN-PHARMA-IDMC-PHA-S2-MINE-P1983-QD5",
@@ -23250,7 +23360,8 @@
 "fromIdent": "PHA-S2-MINE-P1983-QD5",
 "questionBankCategory": "GENERATED",
 "origin": "GENERATED",
-"generationSource": "Multiple choice made from an identification samplex question"
+"generationSource": "Multiple choice made from an identification samplex question",
+"fromIdentYear": "Batch 2013"
 }
 ],
 "Allopurinol hypersensitivity and drug interactions": [
@@ -23458,7 +23569,8 @@
 "fromIdent": "PHA-S2-MINE-P1505-Q114",
 "questionBankCategory": "GENERATED",
 "origin": "GENERATED",
-"generationSource": "Multiple choice made from an identification samplex question"
+"generationSource": "Multiple choice made from an identification samplex question",
+"fromIdentYear": "Batch 2025"
 },
 {
 "id": "GEN-PHARMA-IDMC-SCSS-S5-2023RECALL-P1434-Q27",
@@ -23485,7 +23597,8 @@
 "fromIdent": "SCSS-S5-2023RECALL-P1434-Q27",
 "questionBankCategory": "GENERATED",
 "origin": "GENERATED",
-"generationSource": "Multiple choice made from an identification samplex question"
+"generationSource": "Multiple choice made from an identification samplex question",
+"fromIdentYear": "Batch 2025"
 }
 ],
 "Probenecid drug interactions": [
@@ -23633,7 +23746,8 @@
 "fromIdent": "PHA-S2-MINE-P1982-Q5",
 "questionBankCategory": "GENERATED",
 "origin": "GENERATED",
-"generationSource": "Multiple choice made from an identification samplex question"
+"generationSource": "Multiple choice made from an identification samplex question",
+"fromIdentYear": "Batch 2014"
 },
 {
 "id": "GEN-PHARMA-IDMC-PHA-S2-MINE-P1983-QC2",
@@ -23660,7 +23774,8 @@
 "fromIdent": "PHA-S2-MINE-P1983-QC2",
 "questionBankCategory": "GENERATED",
 "origin": "GENERATED",
-"generationSource": "Multiple choice made from an identification samplex question"
+"generationSource": "Multiple choice made from an identification samplex question",
+"fromIdentYear": "Batch 2013"
 }
 ],
 "Gout drug overview: comparing colchicine, allopurinol, febuxostat, uricosurics": [
@@ -23747,7 +23862,8 @@
 "fromIdent": "SCSS-HISTNSAID-P1980-NSAIDS_SECTION_B-Q03",
 "questionBankCategory": "GENERATED",
 "origin": "GENERATED",
-"generationSource": "Multiple choice made from an identification samplex question"
+"generationSource": "Multiple choice made from an identification samplex question",
+"fromIdentYear": "Batch 2014"
 },
 {
 "id": "GEN-PHARMA-IDMC-SCSS-HISTNSAID-P1980-NSAIDS-SECTION-B-Q05",
@@ -23774,7 +23890,8 @@
 "fromIdent": "SCSS-HISTNSAID-P1980-NSAIDS_SECTION_B-Q05",
 "questionBankCategory": "GENERATED",
 "origin": "GENERATED",
-"generationSource": "Multiple choice made from an identification samplex question"
+"generationSource": "Multiple choice made from an identification samplex question",
+"fromIdentYear": "Batch 2014"
 },
 {
 "id": "GEN-PHARMA-IDMC-SCSS-HISTNSAID-P2078-2011SA-Q05-REVIEWONLY",
@@ -23801,7 +23918,8 @@
 "fromIdent": "SCSS-HISTNSAID-P2078-2011SA-Q05-REVIEWONLY",
 "questionBankCategory": "GENERATED",
 "origin": "GENERATED",
-"generationSource": "Multiple choice made from an identification samplex question"
+"generationSource": "Multiple choice made from an identification samplex question",
+"fromIdentYear": "Batch 2013"
 },
 {
 "id": "GEN-PHARMA-IDMC-SCSS-HISTNSAID-P2078-2011SB-Q05-REVIEWONLY",
@@ -23828,7 +23946,8 @@
 "fromIdent": "SCSS-HISTNSAID-P2078-2011SB-Q05-REVIEWONLY",
 "questionBankCategory": "GENERATED",
 "origin": "GENERATED",
-"generationSource": "Multiple choice made from an identification samplex question"
+"generationSource": "Multiple choice made from an identification samplex question",
+"fromIdentYear": "Batch 2013"
 },
 {
 "id": "GEN-PHARMA-IDMC-SCSS-HISTNSAID-P2078-2011SD-Q05-REVIEWONLY",
@@ -23855,7 +23974,8 @@
 "fromIdent": "SCSS-HISTNSAID-P2078-2011SD-Q05-REVIEWONLY",
 "questionBankCategory": "GENERATED",
 "origin": "GENERATED",
-"generationSource": "Multiple choice made from an identification samplex question"
+"generationSource": "Multiple choice made from an identification samplex question",
+"fromIdentYear": "Batch 2013"
 },
 {
 "id": "GEN-PHARMA-IDMC-SCSS-HISTNSAID-P2082-B-QUN2-REVIEWONLY",
@@ -23882,7 +24002,8 @@
 "fromIdent": "SCSS-HISTNSAID-P2082-B-QUN2-REVIEWONLY",
 "questionBankCategory": "GENERATED",
 "origin": "GENERATED",
-"generationSource": "Multiple choice made from an identification samplex question"
+"generationSource": "Multiple choice made from an identification samplex question",
+"fromIdentYear": "Batch 2013"
 }
 ],
 "Pegloticase": [
@@ -24123,7 +24244,8 @@
 "fromIdent": "SCSS-HISTDIUHTN-P2084-Q02A-REVIEWONLY",
 "questionBankCategory": "GENERATED",
 "origin": "GENERATED",
-"generationSource": "Multiple choice made from an identification samplex question"
+"generationSource": "Multiple choice made from an identification samplex question",
+"fromIdentYear": "Batch 2014"
 }
 ],
 "Natriuretic efficacy and potency comparisons": [
@@ -24294,7 +24416,8 @@
 "fromIdent": "SCSS-HISTDIU-P1971-SECTION_B-Q01A",
 "questionBankCategory": "GENERATED",
 "origin": "GENERATED",
-"generationSource": "Multiple choice made from an identification samplex question"
+"generationSource": "Multiple choice made from an identification samplex question",
+"fromIdentYear": "Batch 2014"
 }
 ],
 "Loop diuretics for hypercalcemia, hyperkalemia and toxin elimination": [
@@ -24411,7 +24534,8 @@
 "fromIdent": "PHA-YL2-S2-20261022-DIU-03",
 "questionBankCategory": "GENERATED",
 "origin": "GENERATED",
-"generationSource": "Multiple choice made from an identification samplex question"
+"generationSource": "Multiple choice made from an identification samplex question",
+"fromIdentYear": "Batch 2028"
 }
 ],
 "Ototoxicity, sulfa allergy and ethacrynic acid": [
@@ -24557,7 +24681,8 @@
 "fromIdent": "PHA-YL2-S2-20261022-DIU-08",
 "questionBankCategory": "GENERATED",
 "origin": "GENERATED",
-"generationSource": "Multiple choice made from an identification samplex question"
+"generationSource": "Multiple choice made from an identification samplex question",
+"fromIdentYear": "Batch 2028"
 },
 {
 "id": "GEN-PHARMA-IDMC-SCSS-HISTDIU-P1968-SECTION-C-Q03",
@@ -24584,7 +24709,8 @@
 "fromIdent": "SCSS-HISTDIU-P1968-SECTION_C-Q03",
 "questionBankCategory": "GENERATED",
 "origin": "GENERATED",
-"generationSource": "Multiple choice made from an identification samplex question"
+"generationSource": "Multiple choice made from an identification samplex question",
+"fromIdentYear": "Batch 2014"
 },
 {
 "id": "GEN-PHARMA-IDMC-SCSS-HISTDIU-P1969-SECTION-B-Q01",
@@ -24611,7 +24737,8 @@
 "fromIdent": "SCSS-HISTDIU-P1969-SECTION_B-Q01",
 "questionBankCategory": "GENERATED",
 "origin": "GENERATED",
-"generationSource": "Multiple choice made from an identification samplex question"
+"generationSource": "Multiple choice made from an identification samplex question",
+"fromIdentYear": "Batch 2014"
 },
 {
 "id": "GEN-PHARMA-IDMC-SCSS-HISTDIUHTN-P2084-Q03-REVIEWONLY",
@@ -24638,7 +24765,8 @@
 "fromIdent": "SCSS-HISTDIUHTN-P2084-Q03-REVIEWONLY",
 "questionBankCategory": "GENERATED",
 "origin": "GENERATED",
-"generationSource": "Multiple choice made from an identification samplex question"
+"generationSource": "Multiple choice made from an identification samplex question",
+"fromIdentYear": "Batch 2014"
 }
 ],
 "Calcium and magnesium handling: loop vs thiazide": [
@@ -24960,7 +25088,8 @@
 "fromIdent": "PHA-YL2-S2-20261022-DIU-01",
 "questionBankCategory": "GENERATED",
 "origin": "GENERATED",
-"generationSource": "Multiple choice made from an identification samplex question"
+"generationSource": "Multiple choice made from an identification samplex question",
+"fromIdentYear": "Batch 2028"
 },
 {
 "id": "GEN-PHARMA-IDMC-YL2-PHARMA-B2029-QZ-DIU-10",
@@ -24987,7 +25116,8 @@
 "fromIdent": "YL2-PHARMA-B2029-QZ-DIU-10",
 "questionBankCategory": "GENERATED",
 "origin": "GENERATED",
-"generationSource": "Multiple choice made from an identification samplex question"
+"generationSource": "Multiple choice made from an identification samplex question",
+"fromIdentYear": "Batch 2029"
 }
 ],
 "Sodium disturbances with loop diuretics and mannitol": [
@@ -25284,7 +25414,8 @@
 "fromIdent": "YL2-PHARMA-B2029-QZ-DIU-09",
 "questionBankCategory": "GENERATED",
 "origin": "GENERATED",
-"generationSource": "Multiple choice made from an identification samplex question"
+"generationSource": "Multiple choice made from an identification samplex question",
+"fromIdentYear": "Batch 2029"
 },
 {
 "id": "GEN-PHARMA-IDMC-SCSS-HISTDIU-P1970-SECTION-D-Q04",
@@ -25311,7 +25442,8 @@
 "fromIdent": "SCSS-HISTDIU-P1970-SECTION_D-Q04",
 "questionBankCategory": "GENERATED",
 "origin": "GENERATED",
-"generationSource": "Multiple choice made from an identification samplex question"
+"generationSource": "Multiple choice made from an identification samplex question",
+"fromIdentYear": "Batch 2014"
 }
 ],
 "Signature adverse effect of each diuretic": [
@@ -25491,7 +25623,8 @@
 "fromIdent": "SCSS-HISTDIU-P1971-SECTION_B-Q07",
 "questionBankCategory": "GENERATED",
 "origin": "GENERATED",
-"generationSource": "Multiple choice made from an identification samplex question"
+"generationSource": "Multiple choice made from an identification samplex question",
+"fromIdentYear": "Batch 2014"
 }
 ],
 "ENaC blockers and MR antagonists: how K+ is spared": [
@@ -25608,7 +25741,8 @@
 "fromIdent": "PHA-YL2-S2-20261022-DIU-06",
 "questionBankCategory": "GENERATED",
 "origin": "GENERATED",
-"generationSource": "Multiple choice made from an identification samplex question"
+"generationSource": "Multiple choice made from an identification samplex question",
+"fromIdentYear": "Batch 2028"
 },
 {
 "id": "GEN-PHARMA-IDMC-SCSS-D2021-P1927-DIU-Q04-REVIEWONLY",
@@ -25635,7 +25769,8 @@
 "fromIdent": "SCSS-D2021-P1927-DIU-Q04-REVIEWONLY",
 "questionBankCategory": "GENERATED",
 "origin": "GENERATED",
-"generationSource": "Multiple choice made from an identification samplex question"
+"generationSource": "Multiple choice made from an identification samplex question",
+"fromIdentYear": "Batch 2021"
 }
 ],
 "Mannitol and osmotic diuretics": [
@@ -25808,7 +25943,8 @@
 "fromIdent": "PHA-YL2-S2-20261022-DIU-04",
 "questionBankCategory": "GENERATED",
 "origin": "GENERATED",
-"generationSource": "Multiple choice made from an identification samplex question"
+"generationSource": "Multiple choice made from an identification samplex question",
+"fromIdentYear": "Batch 2028"
 }
 ],
 "Acetazolamide: mechanism, uses and toxicity": [
@@ -25983,7 +26119,8 @@
 "fromIdent": "PHA-SCSS-DIU-P1646-108",
 "questionBankCategory": "GENERATED",
 "origin": "GENERATED",
-"generationSource": "Multiple choice made from an identification samplex question"
+"generationSource": "Multiple choice made from an identification samplex question",
+"fromIdentYear": "Batch 2017"
 }
 ],
 "Thiazides: mechanism and first-line use in hypertension": [
@@ -26100,7 +26237,8 @@
 "fromIdent": "PHA-YL2-S2-20261022-DIU-05",
 "questionBankCategory": "GENERATED",
 "origin": "GENERATED",
-"generationSource": "Multiple choice made from an identification samplex question"
+"generationSource": "Multiple choice made from an identification samplex question",
+"fromIdentYear": "Batch 2028"
 }
 ],
 "Thiazides and desmopressin in diabetes insipidus": [
@@ -26578,7 +26716,8 @@
 "fromIdent": "SCSS-D2021-P1927-HTN-Q01-REVIEWONLY",
 "questionBankCategory": "GENERATED",
 "origin": "GENERATED",
-"generationSource": "Multiple choice made from an identification samplex question"
+"generationSource": "Multiple choice made from an identification samplex question",
+"fromIdentYear": "Batch 2021"
 },
 {
 "id": "GEN-PHARMA-IDMC-SCSS-HISTCV-P1966-SECTION-B-Q05A",
@@ -26605,7 +26744,8 @@
 "fromIdent": "SCSS-HISTCV-P1966-SECTION_B-Q05A",
 "questionBankCategory": "GENERATED",
 "origin": "GENERATED",
-"generationSource": "Multiple choice made from an identification samplex question"
+"generationSource": "Multiple choice made from an identification samplex question",
+"fromIdentYear": "Batch 2014"
 },
 {
 "id": "GEN-PHARMA-IDMC-SF26-P1812-RECALL2009-R003",
@@ -26632,7 +26772,8 @@
 "fromIdent": "SF26-P1812-RECALL2009-R003",
 "questionBankCategory": "GENERATED",
 "origin": "GENERATED",
-"generationSource": "Multiple choice made from an identification samplex question"
+"generationSource": "Multiple choice made from an identification samplex question",
+"fromIdentYear": "Batch 2011"
 }
 ],
 "ACE inhibitors vs ARBs: bradykinin, chymase and complete blockade": [
@@ -26751,7 +26892,8 @@
 "fromIdent": "SF26-P0282-N10-b7ca4c",
 "questionBankCategory": "GENERATED",
 "origin": "GENERATED",
-"generationSource": "Multiple choice made from an identification samplex question"
+"generationSource": "Multiple choice made from an identification samplex question",
+"fromIdentYear": "Batch 2026"
 }
 ],
 "ARBs: AT1 blockade": [
@@ -27327,7 +27469,8 @@
 "fromIdent": "PHA-NATIVE-P0369-T00-R008-Q5",
 "questionBankCategory": "GENERATED",
 "origin": "GENERATED",
-"generationSource": "Multiple choice made from an identification samplex question"
+"generationSource": "Multiple choice made from an identification samplex question",
+"fromIdentYear": "Batch 2025"
 }
 ],
 "Reflex tachycardia and adding a beta-blocker to a vasodilator": [
@@ -27506,7 +27649,8 @@
 "fromIdent": "SCSS-HISTDIU-P1967-SECTION_B-Q05",
 "questionBankCategory": "GENERATED",
 "origin": "GENERATED",
-"generationSource": "Multiple choice made from an identification samplex question"
+"generationSource": "Multiple choice made from an identification samplex question",
+"fromIdentYear": "Batch 2014"
 },
 {
 "id": "GEN-PHARMA-IDMC-SCSS-HISTDIUHTN-P2088-Q05-REVIEWONLY",
@@ -27533,7 +27677,8 @@
 "fromIdent": "SCSS-HISTDIUHTN-P2088-Q05-REVIEWONLY",
 "questionBankCategory": "GENERATED",
 "origin": "GENERATED",
-"generationSource": "Multiple choice made from an identification samplex question"
+"generationSource": "Multiple choice made from an identification samplex question",
+"fromIdentYear": "Batch 2014"
 }
 ],
 "Hypertensive emergencies, aortic dissection and nitroprusside": [
@@ -27716,7 +27861,8 @@
 "fromIdent": "SCSS-HISTCV-P1966-SECTION_B-Q05B",
 "questionBankCategory": "GENERATED",
 "origin": "GENERATED",
-"generationSource": "Multiple choice made from an identification samplex question"
+"generationSource": "Multiple choice made from an identification samplex question",
+"fromIdentYear": "Batch 2014"
 }
 ],
 "Hypertension in pregnancy": [
@@ -27899,7 +28045,8 @@
 "fromIdent": "PHA-VIS31-P1634-Q3",
 "questionBankCategory": "GENERATED",
 "origin": "GENERATED",
-"generationSource": "Multiple choice made from an identification samplex question"
+"generationSource": "Multiple choice made from an identification samplex question",
+"fromIdentYear": "Batch 2017"
 },
 {
 "id": "GEN-PHARMA-IDMC-SCSS-HISTDIU-P1967-SECTION-B-Q07",
@@ -27926,7 +28073,8 @@
 "fromIdent": "SCSS-HISTDIU-P1967-SECTION_B-Q07",
 "questionBankCategory": "GENERATED",
 "origin": "GENERATED",
-"generationSource": "Multiple choice made from an identification samplex question"
+"generationSource": "Multiple choice made from an identification samplex question",
+"fromIdentYear": "Batch 2014"
 }
 ],
 "Alpha-1 blockers: BPH, first-dose hypotension and lipids": [
@@ -28077,7 +28225,8 @@
 "fromIdent": "SF26-P0281-N5-f5919d",
 "questionBankCategory": "GENERATED",
 "origin": "GENERATED",
-"generationSource": "Multiple choice made from an identification samplex question"
+"generationSource": "Multiple choice made from an identification samplex question",
+"fromIdentYear": "Batch 2026"
 }
 ],
 "Metabolic adverse effects: diabetes, gout and lipids": [
@@ -28532,7 +28681,8 @@
 "fromIdent": "SCSS-VIS2013-P1726-Q6-IDENT-1106",
 "questionBankCategory": "GENERATED",
 "origin": "GENERATED",
-"generationSource": "Multiple choice made from an identification samplex question"
+"generationSource": "Multiple choice made from an identification samplex question",
+"fromIdentYear": "Batch 2015"
 },
 {
 "id": "GEN-PHARMA-IDMC-SCSS-HISTCV-P1962-SECTION-B-Q01A",
@@ -28559,7 +28709,8 @@
 "fromIdent": "SCSS-HISTCV-P1962-SECTION_B-Q01A",
 "questionBankCategory": "GENERATED",
 "origin": "GENERATED",
-"generationSource": "Multiple choice made from an identification samplex question"
+"generationSource": "Multiple choice made from an identification samplex question",
+"fromIdentYear": "Batch 2014"
 }
 ],
 "Nitrate tolerance, headache and the sildenafil interaction": [
@@ -28919,7 +29070,8 @@
 "fromIdent": "SCSS-S5-2023RECALL-P1449-Q62",
 "questionBankCategory": "GENERATED",
 "origin": "GENERATED",
-"generationSource": "Multiple choice made from an identification samplex question"
+"generationSource": "Multiple choice made from an identification samplex question",
+"fromIdentYear": "Batch 2025"
 }
 ],
 "Fibrinolytics: clot specificity, timing and contraindications": [
@@ -29036,7 +29188,8 @@
 "fromIdent": "SCSS-VIS2013-P1726-Q8-IDENT-1106",
 "questionBankCategory": "GENERATED",
 "origin": "GENERATED",
-"generationSource": "Multiple choice made from an identification samplex question"
+"generationSource": "Multiple choice made from an identification samplex question",
+"fromIdentYear": "Batch 2015"
 }
 ],
 "Aspirin and P2Y12 inhibitors: reversibility, prodrugs, CYP2C19": [
@@ -29182,7 +29335,8 @@
 "fromIdent": "SCSS-S5-2023SBR-P1501-Q74",
 "questionBankCategory": "GENERATED",
 "origin": "GENERATED",
-"generationSource": "Multiple choice made from an identification samplex question"
+"generationSource": "Multiple choice made from an identification samplex question",
+"fromIdentYear": "Batch 2025"
 },
 {
 "id": "GEN-PHARMA-IDMC-SCSS-HISTCV-P1962-SECTION-B-Q03A",
@@ -29209,7 +29363,8 @@
 "fromIdent": "SCSS-HISTCV-P1962-SECTION_B-Q03A",
 "questionBankCategory": "GENERATED",
 "origin": "GENERATED",
-"generationSource": "Multiple choice made from an identification samplex question"
+"generationSource": "Multiple choice made from an identification samplex question",
+"fromIdentYear": "Batch 2014"
 }
 ],
 "GP IIb/IIIa inhibitors, cilostazol and dipyridamole": [
@@ -29326,7 +29481,8 @@
 "fromIdent": "SCSS-S5-2023RECALL-P1447-Q57",
 "questionBankCategory": "GENERATED",
 "origin": "GENERATED",
-"generationSource": "Multiple choice made from an identification samplex question"
+"generationSource": "Multiple choice made from an identification samplex question",
+"fromIdentYear": "Batch 2025"
 },
 {
 "id": "GEN-PHARMA-IDMC-PHA-B2029-RECALL-20261116-ANGC-1",
@@ -29353,7 +29509,8 @@
 "fromIdent": "PHA-B2029-RECALL-20261116-ANGC-1",
 "questionBankCategory": "GENERATED",
 "origin": "GENERATED",
-"generationSource": "Multiple choice made from an identification samplex question"
+"generationSource": "Multiple choice made from an identification samplex question",
+"fromIdentYear": "Batch 2029"
 },
 {
 "id": "GEN-PHARMA-IDMC-PHA-B2029-RECALL-20261116-ANGA-5",
@@ -29380,7 +29537,8 @@
 "fromIdent": "PHA-B2029-RECALL-20261116-ANGA-5",
 "questionBankCategory": "GENERATED",
 "origin": "GENERATED",
-"generationSource": "Multiple choice made from an identification samplex question"
+"generationSource": "Multiple choice made from an identification samplex question",
+"fromIdentYear": "Batch 2029"
 }
 ],
 "Anticoagulant mechanisms: heparin, LMWH, warfarin, DOACs": [
@@ -29918,7 +30076,8 @@
 "fromIdent": "SCSS-S5-2023SBR-P1494-Q26",
 "questionBankCategory": "GENERATED",
 "origin": "GENERATED",
-"generationSource": "Multiple choice made from an identification samplex question"
+"generationSource": "Multiple choice made from an identification samplex question",
+"fromIdentYear": "Batch 2025"
 },
 {
 "id": "GEN-PHARMA-IDMC-SCSS-D2021-P1928-CHF-Q04",
@@ -29945,7 +30104,8 @@
 "fromIdent": "SCSS-D2021-P1928-CHF-Q04",
 "questionBankCategory": "GENERATED",
 "origin": "GENERATED",
-"generationSource": "Multiple choice made from an identification samplex question"
+"generationSource": "Multiple choice made from an identification samplex question",
+"fromIdentYear": "Batch 2021"
 },
 {
 "id": "GEN-PHARMA-IDMC-SCSS-D2021-P1928-HF-Q04-REVIEWONLY",
@@ -29972,7 +30132,8 @@
 "fromIdent": "SCSS-D2021-P1928-HF-Q04-REVIEWONLY",
 "questionBankCategory": "GENERATED",
 "origin": "GENERATED",
-"generationSource": "Multiple choice made from an identification samplex question"
+"generationSource": "Multiple choice made from an identification samplex question",
+"fromIdentYear": "Batch 2021"
 },
 {
 "id": "GEN-PHARMA-IDMC-SF26-P1811-RECALL2009-R066",
@@ -29999,7 +30160,8 @@
 "fromIdent": "SF26-P1811-RECALL2009-R066",
 "questionBankCategory": "GENERATED",
 "origin": "GENERATED",
-"generationSource": "Multiple choice made from an identification samplex question"
+"generationSource": "Multiple choice made from an identification samplex question",
+"fromIdentYear": "Batch 2011"
 }
 ],
 "Ezetimibe, bile acid resins and PCSK9 inhibitors": [
@@ -30145,7 +30307,8 @@
 "fromIdent": "SCSS-HISTCV-P1962-SECTION_B-Q05A",
 "questionBankCategory": "GENERATED",
 "origin": "GENERATED",
-"generationSource": "Multiple choice made from an identification samplex question"
+"generationSource": "Multiple choice made from an identification samplex question",
+"fromIdentYear": "Batch 2014"
 }
 ],
 "Preventing remodeling after MI": [
@@ -31040,7 +31203,8 @@
 "fromIdent": "SCSS-QUIZ2018C-P1911-Q05-SOURCEONLY",
 "questionBankCategory": "GENERATED",
 "origin": "GENERATED",
-"generationSource": "Multiple choice made from an identification samplex question"
+"generationSource": "Multiple choice made from an identification samplex question",
+"fromIdentYear": "Batch 2021"
 }
 ],
 "Aldosterone antagonists in heart failure": [
@@ -31813,7 +31977,8 @@
 "fromIdent": "SCSS-HISTCV-P1963-SECTION_B-Q03C",
 "questionBankCategory": "GENERATED",
 "origin": "GENERATED",
-"generationSource": "Multiple choice made from an identification samplex question"
+"generationSource": "Multiple choice made from an identification samplex question",
+"fromIdentYear": "Batch 2014"
 }
 ],
 "Amiodarone and dronedarone: multichannel, thyroid, half-life": [
@@ -31903,7 +32068,8 @@
 "fromIdent": "SCSS-S5-2023SBR-P1505-Q109",
 "questionBankCategory": "GENERATED",
 "origin": "GENERATED",
-"generationSource": "Multiple choice made from an identification samplex question"
+"generationSource": "Multiple choice made from an identification samplex question",
+"fromIdentYear": "Batch 2025"
 },
 {
 "id": "GEN-PHARMA-IDMC-SCSS-HISTCV-P1964-SECTION-B-Q04A",
@@ -31930,7 +32096,8 @@
 "fromIdent": "SCSS-HISTCV-P1964-SECTION_B-Q04A",
 "questionBankCategory": "GENERATED",
 "origin": "GENERATED",
-"generationSource": "Multiple choice made from an identification samplex question"
+"generationSource": "Multiple choice made from an identification samplex question",
+"fromIdentYear": "Batch 2014"
 }
 ],
 "Torsades de pointes, QT prolongation and proarrhythmia": [
@@ -32080,7 +32247,8 @@
 "fromIdent": "SCSS-HISTCV-P1963-SECTION_B-Q04A",
 "questionBankCategory": "GENERATED",
 "origin": "GENERATED",
-"generationSource": "Multiple choice made from an identification samplex question"
+"generationSource": "Multiple choice made from an identification samplex question",
+"fromIdentYear": "Batch 2014"
 },
 {
 "id": "GEN-PHARMA-IDMC-SCSS-HISTCV-P1963-SECTION-B-Q04B",
@@ -32107,7 +32275,8 @@
 "fromIdent": "SCSS-HISTCV-P1963-SECTION_B-Q04B",
 "questionBankCategory": "GENERATED",
 "origin": "GENERATED",
-"generationSource": "Multiple choice made from an identification samplex question"
+"generationSource": "Multiple choice made from an identification samplex question",
+"fromIdentYear": "Batch 2014"
 }
 ],
 "Adenosine and terminating SVT": [
@@ -32226,7 +32395,8 @@
 "fromIdent": "SCSS-HISTCV-P1963-SECTION_B-Q03B",
 "questionBankCategory": "GENERATED",
 "origin": "GENERATED",
-"generationSource": "Multiple choice made from an identification samplex question"
+"generationSource": "Multiple choice made from an identification samplex question",
+"fromIdentYear": "Batch 2014"
 },
 {
 "id": "GEN-PHARMA-IDMC-SCSS-HISTCV-P1965-SECTION-C-Q03A",
@@ -32253,7 +32423,8 @@
 "fromIdent": "SCSS-HISTCV-P1965-SECTION_C-Q03A",
 "questionBankCategory": "GENERATED",
 "origin": "GENERATED",
-"generationSource": "Multiple choice made from an identification samplex question"
+"generationSource": "Multiple choice made from an identification samplex question",
+"fromIdentYear": "Batch 2014"
 },
 {
 "id": "GEN-PHARMA-IDMC-SCSS-HISTCHFARR-P2096-Q03B-REVIEWONLY",
@@ -32280,7 +32451,8 @@
 "fromIdent": "SCSS-HISTCHFARR-P2096-Q03B-REVIEWONLY",
 "questionBankCategory": "GENERATED",
 "origin": "GENERATED",
-"generationSource": "Multiple choice made from an identification samplex question"
+"generationSource": "Multiple choice made from an identification samplex question",
+"fromIdentYear": "Batch 2017"
 }
 ],
 "Rate control in atrial fibrillation": [
@@ -32495,7 +32667,8 @@
 "fromIdent": "SCSS-HISTCHFARR-P2096-Q03A-REVIEWONLY",
 "questionBankCategory": "GENERATED",
 "origin": "GENERATED",
-"generationSource": "Multiple choice made from an identification samplex question"
+"generationSource": "Multiple choice made from an identification samplex question",
+"fromIdentYear": "Batch 2017"
 }
 ],
 "WPW with atrial fibrillation: what not to give": [
@@ -33093,7 +33266,8 @@
 "fromIdent": "SF26-P1812-RECALL2009-R026",
 "questionBankCategory": "GENERATED",
 "origin": "GENERATED",
-"generationSource": "Multiple choice made from an identification samplex question"
+"generationSource": "Multiple choice made from an identification samplex question",
+"fromIdentYear": "Batch 2011"
 }
 ],
 "CSF penetration and meningitis therapy": [
@@ -33387,7 +33561,8 @@
 "fromIdent": "SCSS-2011SHIFT3-P1993-ABX-SD-Q03",
 "questionBankCategory": "GENERATED",
 "origin": "GENERATED",
-"generationSource": "Multiple choice made from an identification samplex question"
+"generationSource": "Multiple choice made from an identification samplex question",
+"fromIdentYear": "Batch 2011"
 }
 ],
 "Surgical prophylaxis and chemoprophylaxis": [
@@ -33474,7 +33649,8 @@
 "fromIdent": "SCSS-D2021-P1929-GEN-Q04",
 "questionBankCategory": "GENERATED",
 "origin": "GENERATED",
-"generationSource": "Multiple choice made from an identification samplex question"
+"generationSource": "Multiple choice made from an identification samplex question",
+"fromIdentYear": "Batch 2021"
 },
 {
 "id": "GEN-PHARMA-IDMC-SCSS-QUIZ2018C-P1913-Q05A-SOURCEONLY",
@@ -33501,7 +33677,8 @@
 "fromIdent": "SCSS-QUIZ2018C-P1913-Q05A-SOURCEONLY",
 "questionBankCategory": "GENERATED",
 "origin": "GENERATED",
-"generationSource": "Multiple choice made from an identification samplex question"
+"generationSource": "Multiple choice made from an identification samplex question",
+"fromIdentYear": "Batch 2021"
 },
 {
 "id": "GEN-PHARMA-IDMC-SCSS-D2021-P1929-GEN-Q04-REVIEWONLY",
@@ -33528,7 +33705,8 @@
 "fromIdent": "SCSS-D2021-P1929-GEN-Q04-REVIEWONLY",
 "questionBankCategory": "GENERATED",
 "origin": "GENERATED",
-"generationSource": "Multiple choice made from an identification samplex question"
+"generationSource": "Multiple choice made from an identification samplex question",
+"fromIdentYear": "Batch 2021"
 }
 ],
 "Rational antibiotic use: misuse, step-down and host factors": [
@@ -33734,7 +33912,8 @@
 "fromIdent": "SCSS-2011SHIFT3ABX-P2000-SB-Q02",
 "questionBankCategory": "GENERATED",
 "origin": "GENERATED",
-"generationSource": "Multiple choice made from an identification samplex question"
+"generationSource": "Multiple choice made from an identification samplex question",
+"fromIdentYear": "Batch 2011"
 }
 ]
 },
@@ -34155,7 +34334,8 @@
 "fromIdent": "B2028-SHORT-P025-ANTIBIOTICS-Q09",
 "questionBankCategory": "GENERATED",
 "origin": "GENERATED",
-"generationSource": "Multiple choice made from an identification samplex question"
+"generationSource": "Multiple choice made from an identification samplex question",
+"fromIdentYear": "Batch 2028"
 }
 ],
 "Mechanisms of resistance to specific drugs": [
@@ -34393,7 +34573,8 @@
 "fromIdent": "B2028-SHORT-P025-ANTIBIOTICS-Q02",
 "questionBankCategory": "GENERATED",
 "origin": "GENERATED",
-"generationSource": "Multiple choice made from an identification samplex question"
+"generationSource": "Multiple choice made from an identification samplex question",
+"fromIdentYear": "Batch 2028"
 }
 ],
 "Linezolid": [
@@ -34748,7 +34929,8 @@
 "fromIdent": "SCSS-HISTSPEC-P1999-SECTION_C-Q05C",
 "questionBankCategory": "GENERATED",
 "origin": "GENERATED",
-"generationSource": "Multiple choice made from an identification samplex question"
+"generationSource": "Multiple choice made from an identification samplex question",
+"fromIdentYear": "Batch 2014"
 }
 ],
 "Tetracyclines and doxycycline": [
@@ -35530,7 +35712,8 @@
 "fromIdent": "PHA-VIS31-P1634-Q13",
 "questionBankCategory": "GENERATED",
 "origin": "GENERATED",
-"generationSource": "Multiple choice made from an identification samplex question"
+"generationSource": "Multiple choice made from an identification samplex question",
+"fromIdentYear": "Batch 2017"
 },
 {
 "id": "GEN-PHARMA-IDMC-SCSS-S5-2023SBR-P1499-Q60",
@@ -35557,7 +35740,8 @@
 "fromIdent": "SCSS-S5-2023SBR-P1499-Q60",
 "questionBankCategory": "GENERATED",
 "origin": "GENERATED",
-"generationSource": "Multiple choice made from an identification samplex question"
+"generationSource": "Multiple choice made from an identification samplex question",
+"fromIdentYear": "Batch 2025"
 }
 ],
 "STIs: gonorrhea, chlamydia, syphilis and PID": [
@@ -35644,7 +35828,8 @@
 "fromIdent": "SCSS-HISTSPEC-P1999-SECTION_C-Q05A",
 "questionBankCategory": "GENERATED",
 "origin": "GENERATED",
-"generationSource": "Multiple choice made from an identification samplex question"
+"generationSource": "Multiple choice made from an identification samplex question",
+"fromIdentYear": "Batch 2014"
 }
 ],
 "Skin infections: impetigo and cellulitis": [
@@ -35853,7 +36038,8 @@
 "fromIdent": "B2028-SHORT-P025-ANTIBIOTICS-Q01",
 "questionBankCategory": "GENERATED",
 "origin": "GENERATED",
-"generationSource": "Multiple choice made from an identification samplex question"
+"generationSource": "Multiple choice made from an identification samplex question",
+"fromIdentYear": "Batch 2028"
 }
 ],
 "Antibiotics in pregnancy, neonates and children": [
@@ -36155,7 +36341,8 @@
 "fromIdent": "SCSS-S3-Q6-TBFG-Q01",
 "questionBankCategory": "GENERATED",
 "origin": "GENERATED",
-"generationSource": "Multiple choice made from an identification samplex question"
+"generationSource": "Multiple choice made from an identification samplex question",
+"fromIdentYear": "Batch 2024"
 },
 {
 "id": "GEN-PHARMA-IDMC-SCSS-S3-Q6-TBFG-Q11",
@@ -36182,7 +36369,8 @@
 "fromIdent": "SCSS-S3-Q6-TBFG-Q11",
 "questionBankCategory": "GENERATED",
 "origin": "GENERATED",
-"generationSource": "Multiple choice made from an identification samplex question"
+"generationSource": "Multiple choice made from an identification samplex question",
+"fromIdentYear": "Batch 2024"
 },
 {
 "id": "GEN-PHARMA-IDMC-SCSS-D2021-P1930-TB-Q01A-REVIEWONLY",
@@ -36209,7 +36397,8 @@
 "fromIdent": "SCSS-D2021-P1930-TB-Q01A-REVIEWONLY",
 "questionBankCategory": "GENERATED",
 "origin": "GENERATED",
-"generationSource": "Multiple choice made from an identification samplex question"
+"generationSource": "Multiple choice made from an identification samplex question",
+"fromIdentYear": "Batch 2021"
 },
 {
 "id": "GEN-PHARMA-IDMC-SCSS-D2021-P1930-TB-Q01B-REVIEWONLY",
@@ -36236,7 +36425,8 @@
 "fromIdent": "SCSS-D2021-P1930-TB-Q01B-REVIEWONLY",
 "questionBankCategory": "GENERATED",
 "origin": "GENERATED",
-"generationSource": "Multiple choice made from an identification samplex question"
+"generationSource": "Multiple choice made from an identification samplex question",
+"fromIdentYear": "Batch 2021"
 },
 {
 "id": "GEN-PHARMA-IDMC-SCSS-D2021-P1930-TB-Q01C-REVIEWONLY",
@@ -36263,7 +36453,8 @@
 "fromIdent": "SCSS-D2021-P1930-TB-Q01C-REVIEWONLY",
 "questionBankCategory": "GENERATED",
 "origin": "GENERATED",
-"generationSource": "Multiple choice made from an identification samplex question"
+"generationSource": "Multiple choice made from an identification samplex question",
+"fromIdentYear": "Batch 2021"
 },
 {
 "id": "GEN-PHARMA-IDMC-SCSS-HISTTB-P2008-SB-Q05A",
@@ -36290,7 +36481,8 @@
 "fromIdent": "SCSS-HISTTB-P2008-SB-Q05A",
 "questionBankCategory": "GENERATED",
 "origin": "GENERATED",
-"generationSource": "Multiple choice made from an identification samplex question"
+"generationSource": "Multiple choice made from an identification samplex question",
+"fromIdentYear": "Batch 2013"
 },
 {
 "id": "GEN-PHARMA-IDMC-SCSS-HISTTB-P2008-SB-Q05B",
@@ -36317,7 +36509,8 @@
 "fromIdent": "SCSS-HISTTB-P2008-SB-Q05B",
 "questionBankCategory": "GENERATED",
 "origin": "GENERATED",
-"generationSource": "Multiple choice made from an identification samplex question"
+"generationSource": "Multiple choice made from an identification samplex question",
+"fromIdentYear": "Batch 2013"
 }
 ],
 "Why TB needs combination therapy; DOTS and resistance": [
@@ -36794,7 +36987,8 @@
 "fromIdent": "PHA-NATIVE-P1500-T00-R004-Q67",
 "questionBankCategory": "GENERATED",
 "origin": "GENERATED",
-"generationSource": "Multiple choice made from an identification samplex question"
+"generationSource": "Multiple choice made from an identification samplex question",
+"fromIdentYear": "Batch 2025"
 }
 ],
 "Ethambutol and pyrazinamide: vision, uric acid, 6-month therapy": [
@@ -36911,7 +37105,8 @@
 "fromIdent": "SCSS-HISTTB-P2008-SB-Q02A",
 "questionBankCategory": "GENERATED",
 "origin": "GENERATED",
-"generationSource": "Multiple choice made from an identification samplex question"
+"generationSource": "Multiple choice made from an identification samplex question",
+"fromIdentYear": "Batch 2013"
 },
 {
 "id": "GEN-PHARMA-IDMC-SCSS-HISTTB-P2009-SECTION-B-Q05A",
@@ -36938,7 +37133,8 @@
 "fromIdent": "SCSS-HISTTB-P2009-SECTION_B-Q05A",
 "questionBankCategory": "GENERATED",
 "origin": "GENERATED",
-"generationSource": "Multiple choice made from an identification samplex question"
+"generationSource": "Multiple choice made from an identification samplex question",
+"fromIdentYear": "Batch 2014"
 },
 {
 "id": "GEN-PHARMA-IDMC-SCSS-HISTTB-P2009-SECTION-B-Q05B",
@@ -36965,7 +37161,8 @@
 "fromIdent": "SCSS-HISTTB-P2009-SECTION_B-Q05B",
 "questionBankCategory": "GENERATED",
 "origin": "GENERATED",
-"generationSource": "Multiple choice made from an identification samplex question"
+"generationSource": "Multiple choice made from an identification samplex question",
+"fromIdentYear": "Batch 2014"
 }
 ],
 "Anti-TB drug-induced liver injury: what to stop and reintroduce": [
@@ -37053,7 +37250,8 @@
 "fromIdent": "SCSS-P687-S3-MYC-Q01",
 "questionBankCategory": "GENERATED",
 "origin": "GENERATED",
-"generationSource": "Multiple choice made from an identification samplex question"
+"generationSource": "Multiple choice made from an identification samplex question",
+"fromIdentYear": "Batch 2026"
 }
 ],
 "Streptomycin and second-line drugs for MDR-TB": [
@@ -37170,7 +37368,8 @@
 "fromIdent": "SCSS-P689-S3-MYC-Q11",
 "questionBankCategory": "GENERATED",
 "origin": "GENERATED",
-"generationSource": "Multiple choice made from an identification samplex question"
+"generationSource": "Multiple choice made from an identification samplex question",
+"fromIdentYear": "Batch 2026"
 },
 {
 "id": "GEN-PHARMA-IDMC-SCSS-HISTTB-P2007-SD-Q04B",
@@ -37197,7 +37396,8 @@
 "fromIdent": "SCSS-HISTTB-P2007-SD-Q04B",
 "questionBankCategory": "GENERATED",
 "origin": "GENERATED",
-"generationSource": "Multiple choice made from an identification samplex question"
+"generationSource": "Multiple choice made from an identification samplex question",
+"fromIdentYear": "Batch 2013"
 }
 ],
 "TB regimens: categories, extrapulmonary, pregnancy, children, latent TB": [
@@ -37434,7 +37634,8 @@
 "fromIdent": "SCSS-HISTTB-P2008-SB-Q02B",
 "questionBankCategory": "GENERATED",
 "origin": "GENERATED",
-"generationSource": "Multiple choice made from an identification samplex question"
+"generationSource": "Multiple choice made from an identification samplex question",
+"fromIdentYear": "Batch 2013"
 }
 ],
 "Antifungal mechanisms by class": [
@@ -37521,7 +37722,8 @@
 "fromIdent": "SCSS-P691-S3-FUNG-Q06",
 "questionBankCategory": "GENERATED",
 "origin": "GENERATED",
-"generationSource": "Multiple choice made from an identification samplex question"
+"generationSource": "Multiple choice made from an identification samplex question",
+"fromIdentYear": "Batch 2026"
 }
 ],
 "Amphotericin B: infusion reaction, nephrotoxicity, lipid forms": [
@@ -37811,7 +38013,8 @@
 "fromIdent": "SCSS-P691-S3-FUNG-Q05",
 "questionBankCategory": "GENERATED",
 "origin": "GENERATED",
-"generationSource": "Multiple choice made from an identification samplex question"
+"generationSource": "Multiple choice made from an identification samplex question",
+"fromIdentYear": "Batch 2026"
 },
 {
 "id": "GEN-PHARMA-IDMC-SCSS-S5-2023SBR-P1505-Q112",
@@ -37838,7 +38041,8 @@
 "fromIdent": "SCSS-S5-2023SBR-P1505-Q112",
 "questionBankCategory": "GENERATED",
 "origin": "GENERATED",
-"generationSource": "Multiple choice made from an identification samplex question"
+"generationSource": "Multiple choice made from an identification samplex question",
+"fromIdentYear": "Batch 2025"
 }
 ],
 "Cryptococcal meningitis: amphotericin, flucytosine, fluconazole": [
@@ -37926,7 +38130,8 @@
 "fromIdent": "SCSS-S3-Q6-TBFG-Q10",
 "questionBankCategory": "GENERATED",
 "origin": "GENERATED",
-"generationSource": "Multiple choice made from an identification samplex question"
+"generationSource": "Multiple choice made from an identification samplex question",
+"fromIdentYear": "Batch 2024"
 }
 ],
 "Flucytosine toxicity": [
@@ -38132,7 +38337,8 @@
 "fromIdent": "SCSS-P692-S3-FUNG-Q07",
 "questionBankCategory": "GENERATED",
 "origin": "GENERATED",
-"generationSource": "Multiple choice made from an identification samplex question"
+"generationSource": "Multiple choice made from an identification samplex question",
+"fromIdentYear": "Batch 2026"
 },
 {
 "id": "GEN-PHARMA-IDMC-SCSS-S3-Q6-TBFG-Q08",
@@ -38159,7 +38365,8 @@
 "fromIdent": "SCSS-S3-Q6-TBFG-Q08",
 "questionBankCategory": "GENERATED",
 "origin": "GENERATED",
-"generationSource": "Multiple choice made from an identification samplex question"
+"generationSource": "Multiple choice made from an identification samplex question",
+"fromIdentYear": "Batch 2024"
 }
 ],
 "Choosing an antifungal: aspergillosis, mucormycosis, candidiasis": [
@@ -38247,7 +38454,8 @@
 "fromIdent": "SCSS-S3-Q6-TBFG-Q14",
 "questionBankCategory": "GENERATED",
 "origin": "GENERATED",
-"generationSource": "Multiple choice made from an identification samplex question"
+"generationSource": "Multiple choice made from an identification samplex question",
+"fromIdentYear": "Batch 2024"
 }
 ],
 "Matching an anti-TB drug to its adverse effect": [
@@ -38964,7 +39172,8 @@
 "fromIdent": "SCSS-2011SHIFT3VIR-P2015-SB-Q02B-REVIEWONLY",
 "questionBankCategory": "GENERATED",
 "origin": "GENERATED",
-"generationSource": "Multiple choice made from an identification samplex question"
+"generationSource": "Multiple choice made from an identification samplex question",
+"fromIdentYear": "Batch 2013"
 }
 ],
 "HIV NNRTIs: efavirenz, nevirapine, rilpivirine": [
@@ -39112,7 +39321,8 @@
 "fromIdent": "SCSS-2011SHIFT3VIR-P2015-SA-Q02A-REVIEWONLY",
 "questionBankCategory": "GENERATED",
 "origin": "GENERATED",
-"generationSource": "Multiple choice made from an identification samplex question"
+"generationSource": "Multiple choice made from an identification samplex question",
+"fromIdentYear": "Batch 2013"
 },
 {
 "id": "GEN-PHARMA-IDMC-SCSS-2011SHIFT3VIR-P2015-SC-Q02B-REVIEWONLY",
@@ -39139,7 +39349,8 @@
 "fromIdent": "SCSS-2011SHIFT3VIR-P2015-SC-Q02B-REVIEWONLY",
 "questionBankCategory": "GENERATED",
 "origin": "GENERATED",
-"generationSource": "Multiple choice made from an identification samplex question"
+"generationSource": "Multiple choice made from an identification samplex question",
+"fromIdentYear": "Batch 2013"
 }
 ],
 "HIV entry, fusion and integrase inhibitors": [
@@ -39556,7 +39767,8 @@
 "fromIdent": "SCSS-P689-S3-COVID-Q01",
 "questionBankCategory": "GENERATED",
 "origin": "GENERATED",
-"generationSource": "Multiple choice made from an identification samplex question"
+"generationSource": "Multiple choice made from an identification samplex question",
+"fromIdentYear": "Batch 2026"
 },
 {
 "id": "GEN-PHARMA-IDMC-SCSS-S3-COVID-Q7-G01-M07",
@@ -39583,7 +39795,8 @@
 "fromIdent": "SCSS-S3-COVID-Q7-G01-M07",
 "questionBankCategory": "GENERATED",
 "origin": "GENERATED",
-"generationSource": "Multiple choice made from an identification samplex question"
+"generationSource": "Multiple choice made from an identification samplex question",
+"fromIdentYear": "Batch 2024"
 }
 ]
 },
@@ -39758,7 +39971,8 @@
 "fromIdent": "SCSS-HISTMIX-P2134-Q05A-REVIEWONLY",
 "questionBankCategory": "GENERATED",
 "origin": "GENERATED",
-"generationSource": "Multiple choice made from an identification samplex question"
+"generationSource": "Multiple choice made from an identification samplex question",
+"fromIdentYear": "Batch 2013"
 }
 ],
 "Chloroquine: mechanism, resistance and retinopathy": [
@@ -39875,7 +40089,8 @@
 "fromIdent": "SCSS-HISTMIX-P2134-Q05B-REVIEWONLY",
 "questionBankCategory": "GENERATED",
 "origin": "GENERATED",
-"generationSource": "Multiple choice made from an identification samplex question"
+"generationSource": "Multiple choice made from an identification samplex question",
+"fromIdentYear": "Batch 2013"
 }
 ],
 "Quinine and mefloquine: cinchonism, hypoglycemia, neuropsychiatric effects": [
@@ -40021,7 +40236,8 @@
 "fromIdent": "SCSS-VIS12-P1750-PAR02",
 "questionBankCategory": "GENERATED",
 "origin": "GENERATED",
-"generationSource": "Multiple choice made from an identification samplex question"
+"generationSource": "Multiple choice made from an identification samplex question",
+"fromIdentYear": "Batch 2014"
 }
 ],
 "Artemisinins and combination therapy for falciparum malaria": [
@@ -40167,7 +40383,8 @@
 "fromIdent": "SCSS-VIS12-P1750-PAR03",
 "questionBankCategory": "GENERATED",
 "origin": "GENERATED",
-"generationSource": "Multiple choice made from an identification samplex question"
+"generationSource": "Multiple choice made from an identification samplex question",
+"fromIdentYear": "Batch 2014"
 }
 ],
 "Malaria chemoprophylaxis for travelers": [
@@ -40435,7 +40652,8 @@
 "fromIdent": "PHA-NATIVE-P1930-T02-R004-Q3",
 "questionBankCategory": "GENERATED",
 "origin": "GENERATED",
-"generationSource": "Multiple choice made from an identification samplex question"
+"generationSource": "Multiple choice made from an identification samplex question",
+"fromIdentYear": "Batch 2021"
 },
 {
 "id": "GEN-PHARMA-IDMC-B2028-SHORT-P027-ANTIPROTOZOAL-ANTIHELMINTIC-Q04",
@@ -40462,7 +40680,8 @@
 "fromIdent": "B2028-SHORT-P027-ANTIPROTOZOAL_ANTIHELMINTIC-Q04",
 "questionBankCategory": "GENERATED",
 "origin": "GENERATED",
-"generationSource": "Multiple choice made from an identification samplex question"
+"generationSource": "Multiple choice made from an identification samplex question",
+"fromIdentYear": "Batch 2028"
 },
 {
 "id": "GEN-PHARMA-IDMC-SCSS-S5-2023SBR-P1496-Q47",
@@ -40489,7 +40708,8 @@
 "fromIdent": "SCSS-S5-2023SBR-P1496-Q47",
 "questionBankCategory": "GENERATED",
 "origin": "GENERATED",
-"generationSource": "Multiple choice made from an identification samplex question"
+"generationSource": "Multiple choice made from an identification samplex question",
+"fromIdentYear": "Batch 2025"
 },
 {
 "id": "GEN-PHARMA-IDMC-SCSS-D2021-P1930-PAR-Q03-REVIEWONLY",
@@ -40516,7 +40736,8 @@
 "fromIdent": "SCSS-D2021-P1930-PAR-Q03-REVIEWONLY",
 "questionBankCategory": "GENERATED",
 "origin": "GENERATED",
-"generationSource": "Multiple choice made from an identification samplex question"
+"generationSource": "Multiple choice made from an identification samplex question",
+"fromIdentYear": "Batch 2021"
 },
 {
 "id": "GEN-PHARMA-IDMC-SCSS-HISTPROTO-P2004-SB-Q04B",
@@ -40543,7 +40764,8 @@
 "fromIdent": "SCSS-HISTPROTO-P2004-SB-Q04B",
 "questionBankCategory": "GENERATED",
 "origin": "GENERATED",
-"generationSource": "Multiple choice made from an identification samplex question"
+"generationSource": "Multiple choice made from an identification samplex question",
+"fromIdentYear": "Batch 2014"
 }
 ],
 "Choosing treatment for falciparum vs vivax malaria": [
@@ -40661,7 +40883,8 @@
 "fromIdent": "SCSS-D2021-P1930-PARA-Q02",
 "questionBankCategory": "GENERATED",
 "origin": "GENERATED",
-"generationSource": "Multiple choice made from an identification samplex question"
+"generationSource": "Multiple choice made from an identification samplex question",
+"fromIdentYear": "Batch 2021"
 },
 {
 "id": "GEN-PHARMA-IDMC-SCSS-QUIZ2018C-P1917-Q03B1-SOURCEONLY",
@@ -40688,7 +40911,8 @@
 "fromIdent": "SCSS-QUIZ2018C-P1917-Q03B1-SOURCEONLY",
 "questionBankCategory": "GENERATED",
 "origin": "GENERATED",
-"generationSource": "Multiple choice made from an identification samplex question"
+"generationSource": "Multiple choice made from an identification samplex question",
+"fromIdentYear": "Batch 2021"
 },
 {
 "id": "GEN-PHARMA-IDMC-SCSS-QUIZ2018C-P1917-Q03B2-SOURCEONLY",
@@ -40715,7 +40939,8 @@
 "fromIdent": "SCSS-QUIZ2018C-P1917-Q03B2-SOURCEONLY",
 "questionBankCategory": "GENERATED",
 "origin": "GENERATED",
-"generationSource": "Multiple choice made from an identification samplex question"
+"generationSource": "Multiple choice made from an identification samplex question",
+"fromIdentYear": "Batch 2021"
 },
 {
 "id": "GEN-PHARMA-IDMC-SCSS-HISTPROTO-P2003-SD-Q05",
@@ -40742,7 +40967,8 @@
 "fromIdent": "SCSS-HISTPROTO-P2003-SD-Q05",
 "questionBankCategory": "GENERATED",
 "origin": "GENERATED",
-"generationSource": "Multiple choice made from an identification samplex question"
+"generationSource": "Multiple choice made from an identification samplex question",
+"fromIdentYear": "Batch 2014"
 },
 {
 "id": "GEN-PHARMA-IDMC-SCSS-HISTPROTO-P2004-SB-Q04C",
@@ -40769,7 +40995,8 @@
 "fromIdent": "SCSS-HISTPROTO-P2004-SB-Q04C",
 "questionBankCategory": "GENERATED",
 "origin": "GENERATED",
-"generationSource": "Multiple choice made from an identification samplex question"
+"generationSource": "Multiple choice made from an identification samplex question",
+"fromIdentYear": "Batch 2014"
 }
 ],
 "Metronidazole: mechanism, disulfiram reaction, trichomoniasis": [
@@ -41005,7 +41232,8 @@
 "fromIdent": "SCSS-2011SHIFT3PROTO-P2006-SD-Q03",
 "questionBankCategory": "GENERATED",
 "origin": "GENERATED",
-"generationSource": "Multiple choice made from an identification samplex question"
+"generationSource": "Multiple choice made from an identification samplex question",
+"fromIdentYear": "Batch 2011"
 }
 ],
 "Praziquantel: schistosomiasis, flukes, tapeworms and cysticercosis": [
@@ -41147,7 +41375,8 @@
 "fromIdent": "SCSS-2011SHIFT3PROTO-P2006-SA-Q03",
 "questionBankCategory": "GENERATED",
 "origin": "GENERATED",
-"generationSource": "Multiple choice made from an identification samplex question"
+"generationSource": "Multiple choice made from an identification samplex question",
+"fromIdentYear": "Batch 2011"
 }
 ],
 "Ivermectin and DEC: filariasis, onchocerciasis, strongyloidiasis, Mazzotti": [
@@ -41264,7 +41493,8 @@
 "fromIdent": "B2028-SHORT-P027-ANTIPROTOZOAL_ANTIHELMINTIC-Q02",
 "questionBankCategory": "GENERATED",
 "origin": "GENERATED",
-"generationSource": "Multiple choice made from an identification samplex question"
+"generationSource": "Multiple choice made from an identification samplex question",
+"fromIdentYear": "Batch 2028"
 },
 {
 "id": "GEN-PHARMA-IDMC-SCSS-2011SHIFT3PROTO-P2006-SB-Q03",
@@ -41291,7 +41521,8 @@
 "fromIdent": "SCSS-2011SHIFT3PROTO-P2006-SB-Q03",
 "questionBankCategory": "GENERATED",
 "origin": "GENERATED",
-"generationSource": "Multiple choice made from an identification samplex question"
+"generationSource": "Multiple choice made from an identification samplex question",
+"fromIdentYear": "Batch 2011"
 }
 ],
 "Matching antiparasitic drugs to adverse effects and properties": [
@@ -41593,7 +41824,8 @@
 "fromIdent": "PHA-NATIVE-P1096-T00-R005-Q18",
 "questionBankCategory": "GENERATED",
 "origin": "GENERATED",
-"generationSource": "Multiple choice made from an identification samplex question"
+"generationSource": "Multiple choice made from an identification samplex question",
+"fromIdentYear": "Batch 2024"
 },
 {
 "id": "GEN-PHARMA-IDMC-SCSS-VIS2013-P1728-Q36-IDENT-1106",
@@ -41620,7 +41852,8 @@
 "fromIdent": "SCSS-VIS2013-P1728-Q36-IDENT-1106",
 "questionBankCategory": "GENERATED",
 "origin": "GENERATED",
-"generationSource": "Multiple choice made from an identification samplex question"
+"generationSource": "Multiple choice made from an identification samplex question",
+"fromIdentYear": "Batch 2015"
 },
 {
 "id": "GEN-PHARMA-IDMC-SCSS-S4-ANTINEO-QUIZ2-Q01",
@@ -41647,7 +41880,8 @@
 "fromIdent": "SCSS-S4-ANTINEO-QUIZ2-Q01",
 "questionBankCategory": "GENERATED",
 "origin": "GENERATED",
-"generationSource": "Multiple choice made from an identification samplex question"
+"generationSource": "Multiple choice made from an identification samplex question",
+"fromIdentYear": "Batch 2024"
 },
 {
 "id": "GEN-PHARMA-IDMC-SCSS-S4-ANTINEO-QUIZ2-Q02",
@@ -41674,7 +41908,8 @@
 "fromIdent": "SCSS-S4-ANTINEO-QUIZ2-Q02",
 "questionBankCategory": "GENERATED",
 "origin": "GENERATED",
-"generationSource": "Multiple choice made from an identification samplex question"
+"generationSource": "Multiple choice made from an identification samplex question",
+"fromIdentYear": "Batch 2024"
 },
 {
 "id": "GEN-PHARMA-IDMC-SCSS-D2021-P1931-NEO-Q01B-REVIEWONLY",
@@ -41701,7 +41936,8 @@
 "fromIdent": "SCSS-D2021-P1931-NEO-Q01B-REVIEWONLY",
 "questionBankCategory": "GENERATED",
 "origin": "GENERATED",
-"generationSource": "Multiple choice made from an identification samplex question"
+"generationSource": "Multiple choice made from an identification samplex question",
+"fromIdentYear": "Batch 2021"
 },
 {
 "id": "GEN-PHARMA-IDMC-SCSS-4SHIFT-SBR-L19-ANTINEOPLASTIC-P1093-Q1-SOURCEONLY",
@@ -41728,7 +41964,8 @@
 "fromIdent": "SCSS-4SHIFT-SBR-L19-ANTINEOPLASTIC-P1093-Q1-SOURCEONLY",
 "questionBankCategory": "GENERATED",
 "origin": "GENERATED",
-"generationSource": "Multiple choice made from an identification samplex question"
+"generationSource": "Multiple choice made from an identification samplex question",
+"fromIdentYear": "Batch 2024"
 },
 {
 "id": "GEN-PHARMA-IDMC-SCSS-4SHIFT-SBR-L19-ANTINEOPLASTIC-P1093-Q2-SOURCEONLY",
@@ -41755,7 +41992,8 @@
 "fromIdent": "SCSS-4SHIFT-SBR-L19-ANTINEOPLASTIC-P1093-Q2-SOURCEONLY",
 "questionBankCategory": "GENERATED",
 "origin": "GENERATED",
-"generationSource": "Multiple choice made from an identification samplex question"
+"generationSource": "Multiple choice made from an identification samplex question",
+"fromIdentYear": "Batch 2024"
 }
 ],
 "Methotrexate: DHFR inhibition, toxicity and leucovorin rescue": [
@@ -41872,7 +42110,8 @@
 "fromIdent": "PHA-NATIVE-P1931-T01-R004-Q3",
 "questionBankCategory": "GENERATED",
 "origin": "GENERATED",
-"generationSource": "Multiple choice made from an identification samplex question"
+"generationSource": "Multiple choice made from an identification samplex question",
+"fromIdentYear": "Batch 2021"
 },
 {
 "id": "GEN-PHARMA-IDMC-SCSS-D2021-P1931-NEO-Q03-REVIEWONLY",
@@ -41899,7 +42138,8 @@
 "fromIdent": "SCSS-D2021-P1931-NEO-Q03-REVIEWONLY",
 "questionBankCategory": "GENERATED",
 "origin": "GENERATED",
-"generationSource": "Multiple choice made from an identification samplex question"
+"generationSource": "Multiple choice made from an identification samplex question",
+"fromIdentYear": "Batch 2021"
 }
 ],
 "Purine and pyrimidine antimetabolites: 6-MP, 5-FU, cytarabine": [
@@ -42164,7 +42404,8 @@
 "fromIdent": "SCSS-S4-ANTINEO-QUIZ2-Q03",
 "questionBankCategory": "GENERATED",
 "origin": "GENERATED",
-"generationSource": "Multiple choice made from an identification samplex question"
+"generationSource": "Multiple choice made from an identification samplex question",
+"fromIdentYear": "Batch 2024"
 },
 {
 "id": "GEN-PHARMA-IDMC-SCSS-VIS12-P1750-ANT04",
@@ -42191,7 +42432,8 @@
 "fromIdent": "SCSS-VIS12-P1750-ANT04",
 "questionBankCategory": "GENERATED",
 "origin": "GENERATED",
-"generationSource": "Multiple choice made from an identification samplex question"
+"generationSource": "Multiple choice made from an identification samplex question",
+"fromIdentYear": "Batch 2014"
 },
 {
 "id": "GEN-PHARMA-IDMC-SCSS-2011SHIFT3NEO-P2018-SD-Q01C-REVIEWONLY",
@@ -42218,7 +42460,8 @@
 "fromIdent": "SCSS-2011SHIFT3NEO-P2018-SD-Q01C-REVIEWONLY",
 "questionBankCategory": "GENERATED",
 "origin": "GENERATED",
-"generationSource": "Multiple choice made from an identification samplex question"
+"generationSource": "Multiple choice made from an identification samplex question",
+"fromIdentYear": "Batch 2014"
 }
 ],
 "Bleomycin and pulmonary toxicity": [
@@ -42306,7 +42549,8 @@
 "fromIdent": "SCSS-S4-ANTINEO-QUIZ2-Q07",
 "questionBankCategory": "GENERATED",
 "origin": "GENERATED",
-"generationSource": "Multiple choice made from an identification samplex question"
+"generationSource": "Multiple choice made from an identification samplex question",
+"fromIdentYear": "Batch 2024"
 },
 {
 "id": "GEN-PHARMA-IDMC-SCSS-4SHIFT-SBR-L19-ANTINEOPLASTIC-P1094-Q7-SOURCEONLY",
@@ -42333,7 +42577,8 @@
 "fromIdent": "SCSS-4SHIFT-SBR-L19-ANTINEOPLASTIC-P1094-Q7-SOURCEONLY",
 "questionBankCategory": "GENERATED",
 "origin": "GENERATED",
-"generationSource": "Multiple choice made from an identification samplex question"
+"generationSource": "Multiple choice made from an identification samplex question",
+"fromIdentYear": "Batch 2024"
 },
 {
 "id": "GEN-PHARMA-IDMC-SCSS-4SHIFT-SBR-L19-ANTINEOPLASTIC-P1096-Q14-SOURCEONLY",
@@ -42360,7 +42605,8 @@
 "fromIdent": "SCSS-4SHIFT-SBR-L19-ANTINEOPLASTIC-P1096-Q14-SOURCEONLY",
 "questionBankCategory": "GENERATED",
 "origin": "GENERATED",
-"generationSource": "Multiple choice made from an identification samplex question"
+"generationSource": "Multiple choice made from an identification samplex question",
+"fromIdentYear": "Batch 2024"
 }
 ],
 "Vinca alkaloids and taxanes: neurotoxicity and hypersensitivity": [
@@ -42475,7 +42721,8 @@
 "fromIdent": "SCSS-HISTNEO-P2017-SECTION_D-Q04A",
 "questionBankCategory": "GENERATED",
 "origin": "GENERATED",
-"generationSource": "Multiple choice made from an identification samplex question"
+"generationSource": "Multiple choice made from an identification samplex question",
+"fromIdentYear": "Batch 2017"
 }
 ],
 "Platinum agents: nephrotoxicity, ototoxicity, emesis": [
@@ -42592,7 +42839,8 @@
 "fromIdent": "SCSS-S4-ANTINEO-QUIZ2-Q09",
 "questionBankCategory": "GENERATED",
 "origin": "GENERATED",
-"generationSource": "Multiple choice made from an identification samplex question"
+"generationSource": "Multiple choice made from an identification samplex question",
+"fromIdentYear": "Batch 2024"
 },
 {
 "id": "GEN-PHARMA-IDMC-SCSS-4SHIFT-SBR-L19-ANTINEOPLASTIC-P1095-Q9-SOURCEONLY",
@@ -42619,7 +42867,8 @@
 "fromIdent": "SCSS-4SHIFT-SBR-L19-ANTINEOPLASTIC-P1095-Q9-SOURCEONLY",
 "questionBankCategory": "GENERATED",
 "origin": "GENERATED",
-"generationSource": "Multiple choice made from an identification samplex question"
+"generationSource": "Multiple choice made from an identification samplex question",
+"fromIdentYear": "Batch 2024"
 },
 {
 "id": "GEN-PHARMA-IDMC-SCSS-4SHIFT-SBR-L19-ANTINEOPLASTIC-P1096-Q16-SOURCEONLY",
@@ -42646,7 +42895,8 @@
 "fromIdent": "SCSS-4SHIFT-SBR-L19-ANTINEOPLASTIC-P1096-Q16-SOURCEONLY",
 "questionBankCategory": "GENERATED",
 "origin": "GENERATED",
-"generationSource": "Multiple choice made from an identification samplex question"
+"generationSource": "Multiple choice made from an identification samplex question",
+"fromIdentYear": "Batch 2024"
 },
 {
 "id": "GEN-PHARMA-IDMC-SCSS-4SHIFT-SBR-L19-ANTINEOPLASTIC-P1097-Q21-SOURCEONLY",
@@ -42673,7 +42923,8 @@
 "fromIdent": "SCSS-4SHIFT-SBR-L19-ANTINEOPLASTIC-P1097-Q21-SOURCEONLY",
 "questionBankCategory": "GENERATED",
 "origin": "GENERATED",
-"generationSource": "Multiple choice made from an identification samplex question"
+"generationSource": "Multiple choice made from an identification samplex question",
+"fromIdentYear": "Batch 2024"
 }
 ],
 "Topoisomerase inhibitors and therapy-related leukemia": [
@@ -42848,7 +43099,8 @@
 "fromIdent": "SCSS-QUIZ2018C-P1919-Q01B-SOURCEONLY",
 "questionBankCategory": "GENERATED",
 "origin": "GENERATED",
-"generationSource": "Multiple choice made from an identification samplex question"
+"generationSource": "Multiple choice made from an identification samplex question",
+"fromIdentYear": "Batch 2021"
 }
 ],
 "Hormonal therapy: tamoxifen, aromatase inhibitors, antiandrogens": [
@@ -42996,7 +43248,8 @@
 "fromIdent": "SCSS-HISTNEO-P2017-SECTION_D-Q01B",
 "questionBankCategory": "GENERATED",
 "origin": "GENERATED",
-"generationSource": "Multiple choice made from an identification samplex question"
+"generationSource": "Multiple choice made from an identification samplex question",
+"fromIdentYear": "Batch 2017"
 }
 ],
 "Drug choice for leukemias and lymphomas": [
@@ -43054,7 +43307,8 @@
 "fromIdent": "SCSS-HISTNEO-P2017-SECTION_D-Q01A",
 "questionBankCategory": "GENERATED",
 "origin": "GENERATED",
-"generationSource": "Multiple choice made from an identification samplex question"
+"generationSource": "Multiple choice made from an identification samplex question",
+"fromIdentYear": "Batch 2017"
 },
 {
 "id": "GEN-PHARMA-IDMC-SCSS-HISTMIX-P2146-Q02-REVIEWONLY",
@@ -43081,7 +43335,8 @@
 "fromIdent": "SCSS-HISTMIX-P2146-Q02-REVIEWONLY",
 "questionBankCategory": "GENERATED",
 "origin": "GENERATED",
-"generationSource": "Multiple choice made from an identification samplex question"
+"generationSource": "Multiple choice made from an identification samplex question",
+"fromIdentYear": "Batch 2013"
 }
 ],
 "Other agents: L-asparaginase, hydroxyurea, mitomycin, procarbazine": [
@@ -43348,7 +43603,8 @@
 "fromIdent": "B2028-SHORT-P028-GI_SHORT_QUIZ-Q04",
 "questionBankCategory": "GENERATED",
 "origin": "GENERATED",
-"generationSource": "Multiple choice made from an identification samplex question"
+"generationSource": "Multiple choice made from an identification samplex question",
+"fromIdentYear": "Batch 2028"
 },
 {
 "id": "GEN-PHARMA-IDMC-SCSS-P685-S3-GI-Q01",
@@ -43375,7 +43631,8 @@
 "fromIdent": "SCSS-P685-S3-GI-Q01",
 "questionBankCategory": "GENERATED",
 "origin": "GENERATED",
-"generationSource": "Multiple choice made from an identification samplex question"
+"generationSource": "Multiple choice made from an identification samplex question",
+"fromIdentYear": "Batch 2026"
 },
 {
 "id": "GEN-PHARMA-IDMC-SCSS-S5-2023SBR-P1494-Q31",
@@ -43402,7 +43659,8 @@
 "fromIdent": "SCSS-S5-2023SBR-P1494-Q31",
 "questionBankCategory": "GENERATED",
 "origin": "GENERATED",
-"generationSource": "Multiple choice made from an identification samplex question"
+"generationSource": "Multiple choice made from an identification samplex question",
+"fromIdentYear": "Batch 2025"
 }
 ],
 "H2 blockers: nocturnal acid, cimetidine interactions, endocrine effects": [
@@ -43607,7 +43865,8 @@
 "fromIdent": "B2028-SHORT-P028-GI_SHORT_QUIZ-Q05",
 "questionBankCategory": "GENERATED",
 "origin": "GENERATED",
-"generationSource": "Multiple choice made from an identification samplex question"
+"generationSource": "Multiple choice made from an identification samplex question",
+"fromIdentYear": "Batch 2028"
 }
 ],
 "Antacids: absorbable vs non-absorbable, interactions": [
@@ -43964,7 +44223,8 @@
 "fromIdent": "B2028-FINAL-RECALL-P294-Q02",
 "questionBankCategory": "GENERATED",
 "origin": "GENERATED",
-"generationSource": "Multiple choice made from an identification samplex question"
+"generationSource": "Multiple choice made from an identification samplex question",
+"fromIdentYear": "Batch 2028"
 }
 ],
 "Prokinetics: metoclopramide, domperidone, erythromycin, neostigmine, 5-HT4": [
@@ -44195,7 +44455,8 @@
 "fromIdent": "SF26-P1661-N112-1a1b28-AUT3",
 "questionBankCategory": "GENERATED",
 "origin": "GENERATED",
-"generationSource": "Multiple choice made from an identification samplex question"
+"generationSource": "Multiple choice made from an identification samplex question",
+"fromIdentYear": "Batch 2017"
 },
 {
 "id": "GEN-PHARMA-IDMC-B2028-SHORT-P028-GI-SHORT-QUIZ-Q06",
@@ -44222,7 +44483,8 @@
 "fromIdent": "B2028-SHORT-P028-GI_SHORT_QUIZ-Q06",
 "questionBankCategory": "GENERATED",
 "origin": "GENERATED",
-"generationSource": "Multiple choice made from an identification samplex question"
+"generationSource": "Multiple choice made from an identification samplex question",
+"fromIdentYear": "Batch 2028"
 },
 {
 "id": "GEN-PHARMA-IDMC-B2028-SHORT-P028-GI-SHORT-QUIZ-Q08",
@@ -44249,7 +44511,8 @@
 "fromIdent": "B2028-SHORT-P028-GI_SHORT_QUIZ-Q08",
 "questionBankCategory": "GENERATED",
 "origin": "GENERATED",
-"generationSource": "Multiple choice made from an identification samplex question"
+"generationSource": "Multiple choice made from an identification samplex question",
+"fromIdentYear": "Batch 2028"
 },
 {
 "id": "GEN-PHARMA-IDMC-SCSS-D2021-P1930-GI-Q05B-REVIEWONLY",
@@ -44276,7 +44539,8 @@
 "fromIdent": "SCSS-D2021-P1930-GI-Q05B-REVIEWONLY",
 "questionBankCategory": "GENERATED",
 "origin": "GENERATED",
-"generationSource": "Multiple choice made from an identification samplex question"
+"generationSource": "Multiple choice made from an identification samplex question",
+"fromIdentYear": "Batch 2021"
 }
 ],
 "Laxatives: classes, mechanisms, onset and adverse effects": [
@@ -44562,7 +44826,8 @@
 "fromIdent": "SCSS-P685-S3-GI-Q05",
 "questionBankCategory": "GENERATED",
 "origin": "GENERATED",
-"generationSource": "Multiple choice made from an identification samplex question"
+"generationSource": "Multiple choice made from an identification samplex question",
+"fromIdentYear": "Batch 2026"
 },
 {
 "id": "GEN-PHARMA-IDMC-SCSS-HISTGI-P1984-SECTION-B-Q04D",
@@ -44589,7 +44854,8 @@
 "fromIdent": "SCSS-HISTGI-P1984-SECTION_B-Q04D",
 "questionBankCategory": "GENERATED",
 "origin": "GENERATED",
-"generationSource": "Multiple choice made from an identification samplex question"
+"generationSource": "Multiple choice made from an identification samplex question",
+"fromIdentYear": "Batch 2013"
 },
 {
 "id": "GEN-PHARMA-IDMC-SCSS-HISTGI-P1984-SECTION-B-Q04E",
@@ -44616,7 +44882,8 @@
 "fromIdent": "SCSS-HISTGI-P1984-SECTION_B-Q04E",
 "questionBankCategory": "GENERATED",
 "origin": "GENERATED",
-"generationSource": "Multiple choice made from an identification samplex question"
+"generationSource": "Multiple choice made from an identification samplex question",
+"fromIdentYear": "Batch 2013"
 }
 ],
 "IBS and ulcerative colitis": [
@@ -45485,7 +45752,8 @@
 "fromIdent": "SCSS-NATIVE-P1716-Q092-IDENT-1106",
 "questionBankCategory": "GENERATED",
 "origin": "GENERATED",
-"generationSource": "Multiple choice made from an identification samplex question"
+"generationSource": "Multiple choice made from an identification samplex question",
+"fromIdentYear": "Batch 2016"
 }
 ],
 "Other antithyroid agents: lithium, perchlorate, amiodarone": [
@@ -45573,7 +45841,8 @@
 "fromIdent": "SCSS-VIS12-P1748-THY04",
 "questionBankCategory": "GENERATED",
 "origin": "GENERATED",
-"generationSource": "Multiple choice made from an identification samplex question"
+"generationSource": "Multiple choice made from an identification samplex question",
+"fromIdentYear": "Batch 2014"
 }
 ],
 "Bisphosphonates: mechanism, administration, adverse effects": [
@@ -45690,7 +45959,8 @@
 "fromIdent": "SCSS-VIS2013-P1728-Q31-IDENT-1106",
 "questionBankCategory": "GENERATED",
 "origin": "GENERATED",
-"generationSource": "Multiple choice made from an identification samplex question"
+"generationSource": "Multiple choice made from an identification samplex question",
+"fromIdentYear": "Batch 2015"
 }
 ],
 "Denosumab and RANKL": [
@@ -46258,7 +46528,8 @@
 "fromIdent": "SCSS-HISTENDO-P2022-SECTION_D-Q04",
 "questionBankCategory": "GENERATED",
 "origin": "GENERATED",
-"generationSource": "Multiple choice made from an identification samplex question"
+"generationSource": "Multiple choice made from an identification samplex question",
+"fromIdentYear": "Batch 2013"
 },
 {
 "id": "GEN-PHARMA-IDMC-SCSS-4SHIFT-ANTIDIABETES-SECC-P1063-Q01-SOURCEONLY",
@@ -46285,7 +46556,8 @@
 "fromIdent": "SCSS-4SHIFT-ANTIDIABETES-SECC-P1063-Q01-SOURCEONLY",
 "questionBankCategory": "GENERATED",
 "origin": "GENERATED",
-"generationSource": "Multiple choice made from an identification samplex question"
+"generationSource": "Multiple choice made from an identification samplex question",
+"fromIdentYear": "Batch 2026"
 },
 {
 "id": "GEN-PHARMA-IDMC-SCSS-4SHIFT-RECAP-ANTIDIABETES-IDENTIFICATION-P1081-Q04-SOUR",
@@ -46312,7 +46584,8 @@
 "fromIdent": "SCSS-4SHIFT-RECAP-ANTIDIABETES-IDENTIFICATION-P1081-Q04-SOURCEONLY",
 "questionBankCategory": "GENERATED",
 "origin": "GENERATED",
-"generationSource": "Multiple choice made from an identification samplex question"
+"generationSource": "Multiple choice made from an identification samplex question",
+"fromIdentYear": "Batch 2026"
 },
 {
 "id": "GEN-PHARMA-IDMC-SCSS-4SHIFT-RECAP-ANTIDIABETES-IDENTIFICATION-P1081-Q07-SOUR",
@@ -46339,7 +46612,8 @@
 "fromIdent": "SCSS-4SHIFT-RECAP-ANTIDIABETES-IDENTIFICATION-P1081-Q07-SOURCEONLY",
 "questionBankCategory": "GENERATED",
 "origin": "GENERATED",
-"generationSource": "Multiple choice made from an identification samplex question"
+"generationSource": "Multiple choice made from an identification samplex question",
+"fromIdentYear": "Batch 2026"
 }
 ],
 "Insulin absorption and clearance: injection site, exercise, kidney": [
@@ -46515,7 +46789,8 @@
 "fromIdent": "SCSS-4SHIFT-ANTIDIABETES-SECA-P1061-Q01-SOURCEONLY",
 "questionBankCategory": "GENERATED",
 "origin": "GENERATED",
-"generationSource": "Multiple choice made from an identification samplex question"
+"generationSource": "Multiple choice made from an identification samplex question",
+"fromIdentYear": "Batch 2026"
 },
 {
 "id": "GEN-PHARMA-IDMC-SCSS-4SHIFT-RECAP-ANTIDIABETES-IDENTIFICATION-P1081-Q01-SOUR",
@@ -46542,7 +46817,8 @@
 "fromIdent": "SCSS-4SHIFT-RECAP-ANTIDIABETES-IDENTIFICATION-P1081-Q01-SOURCEONLY",
 "questionBankCategory": "GENERATED",
 "origin": "GENERATED",
-"generationSource": "Multiple choice made from an identification samplex question"
+"generationSource": "Multiple choice made from an identification samplex question",
+"fromIdentYear": "Batch 2026"
 }
 ],
 "Insulin regimens: when to start, adding mealtime doses, premixes, fixing fasting or night lows": [
@@ -47268,7 +47544,8 @@
 "fromIdent": "SCSS-4SHIFT-ANTIDIABETES-SECC-P1063-Q03-SOURCEONLY",
 "questionBankCategory": "GENERATED",
 "origin": "GENERATED",
-"generationSource": "Multiple choice made from an identification samplex question"
+"generationSource": "Multiple choice made from an identification samplex question",
+"fromIdentYear": "Batch 2026"
 },
 {
 "id": "GEN-PHARMA-IDMC-SCSS-4SHIFT-RECAP-ANTIDIABETES-IDENTIFICATION-P1081-Q06-SOUR",
@@ -47295,7 +47572,8 @@
 "fromIdent": "SCSS-4SHIFT-RECAP-ANTIDIABETES-IDENTIFICATION-P1081-Q06-SOURCEONLY",
 "questionBankCategory": "GENERATED",
 "origin": "GENERATED",
-"generationSource": "Multiple choice made from an identification samplex question"
+"generationSource": "Multiple choice made from an identification samplex question",
+"fromIdentYear": "Batch 2026"
 }
 ],
 "GLP-1 receptor agonists: actions, weight loss and adverse effects": [
@@ -47439,7 +47717,8 @@
 "fromIdent": "SCSS-4SHIFT-ANTIDIABETES-SECC-P1063-Q02-SOURCEONLY",
 "questionBankCategory": "GENERATED",
 "origin": "GENERATED",
-"generationSource": "Multiple choice made from an identification samplex question"
+"generationSource": "Multiple choice made from an identification samplex question",
+"fromIdentYear": "Batch 2026"
 },
 {
 "id": "GEN-PHARMA-IDMC-SCSS-4SHIFT-RECAP-ANTIDIABETES-IDENTIFICATION-P1081-Q05-SOUR",
@@ -47466,7 +47745,8 @@
 "fromIdent": "SCSS-4SHIFT-RECAP-ANTIDIABETES-IDENTIFICATION-P1081-Q05-SOURCEONLY",
 "questionBankCategory": "GENERATED",
 "origin": "GENERATED",
-"generationSource": "Multiple choice made from an identification samplex question"
+"generationSource": "Multiple choice made from an identification samplex question",
+"fromIdentYear": "Batch 2026"
 }
 ],
 "DPP-4 inhibitors: incretin prolongation, renal dosing, low hypoglycemia": [
@@ -47554,7 +47834,8 @@
 "fromIdent": "SCSS-S4-ANTIDIAB-Q-A03",
 "questionBankCategory": "GENERATED",
 "origin": "GENERATED",
-"generationSource": "Multiple choice made from an identification samplex question"
+"generationSource": "Multiple choice made from an identification samplex question",
+"fromIdentYear": "Batch 2026"
 }
 ],
 "Pramlintide: the amylin analog": [
@@ -47913,7 +48194,8 @@
 "fromIdent": "SCSS-4SHIFT-RECAP-ANTIDIABETES-IDENTIFICATION-P1081-Q02-SOURCEONLY",
 "questionBankCategory": "GENERATED",
 "origin": "GENERATED",
-"generationSource": "Multiple choice made from an identification samplex question"
+"generationSource": "Multiple choice made from an identification samplex question",
+"fromIdentYear": "Batch 2026"
 }
 ]
 },
@@ -48543,7 +48825,8 @@
 "fromIdent": "SCSS-S4-GONADAL-ID-A08",
 "questionBankCategory": "GENERATED",
 "origin": "GENERATED",
-"generationSource": "Multiple choice made from an identification samplex question"
+"generationSource": "Multiple choice made from an identification samplex question",
+"fromIdentYear": "Batch 2026"
 },
 {
 "id": "GEN-PHARMA-IDMC-SCSS-S4-GONADAL-ID-C07",
@@ -48570,7 +48853,8 @@
 "fromIdent": "SCSS-S4-GONADAL-ID-C07",
 "questionBankCategory": "GENERATED",
 "origin": "GENERATED",
-"generationSource": "Multiple choice made from an identification samplex question"
+"generationSource": "Multiple choice made from an identification samplex question",
+"fromIdentYear": "Batch 2026"
 }
 ],
 "Breast cancer antiestrogens: fulvestrant and aromatase inhibitors": [
@@ -48687,7 +48971,8 @@
 "fromIdent": "SCSS-S4-GONADAL-ID-C08",
 "questionBankCategory": "GENERATED",
 "origin": "GENERATED",
-"generationSource": "Multiple choice made from an identification samplex question"
+"generationSource": "Multiple choice made from an identification samplex question",
+"fromIdentYear": "Batch 2026"
 },
 {
 "id": "GEN-PHARMA-IDMC-SCSS-S4-GONADAL-ID-D08",
@@ -48714,7 +48999,8 @@
 "fromIdent": "SCSS-S4-GONADAL-ID-D08",
 "questionBankCategory": "GENERATED",
 "origin": "GENERATED",
-"generationSource": "Multiple choice made from an identification samplex question"
+"generationSource": "Multiple choice made from an identification samplex question",
+"fromIdentYear": "Batch 2026"
 }
 ],
 "Ovulation induction: clomiphene, letrozole, gonadotropins and OHSS": [
@@ -48829,7 +49115,8 @@
 "fromIdent": "SCSS-S4-GONADAL-ID-D10",
 "questionBankCategory": "GENERATED",
 "origin": "GENERATED",
-"generationSource": "Multiple choice made from an identification samplex question"
+"generationSource": "Multiple choice made from an identification samplex question",
+"fromIdentYear": "Batch 2026"
 },
 {
 "id": "GEN-PHARMA-IDMC-SF26-P1812-RECALL2009-R037",
@@ -48856,7 +49143,8 @@
 "fromIdent": "SF26-P1812-RECALL2009-R037",
 "questionBankCategory": "GENERATED",
 "origin": "GENERATED",
-"generationSource": "Multiple choice made from an identification samplex question"
+"generationSource": "Multiple choice made from an identification samplex question",
+"fromIdentYear": "Batch 2011"
 }
 ],
 "GnRH agonists and antagonists: pulsatile vs continuous, puberty, prostate": [
@@ -48943,7 +49231,8 @@
 "fromIdent": "SCSS-S4-GONADAL-ID-B09",
 "questionBankCategory": "GENERATED",
 "origin": "GENERATED",
-"generationSource": "Multiple choice made from an identification samplex question"
+"generationSource": "Multiple choice made from an identification samplex question",
+"fromIdentYear": "Batch 2026"
 }
 ],
 "Hyperprolactinemia: bromocriptine and cabergoline": [
@@ -49001,7 +49290,8 @@
 "fromIdent": "SCSS-S4-GONADAL-ID-A09",
 "questionBankCategory": "GENERATED",
 "origin": "GENERATED",
-"generationSource": "Multiple choice made from an identification samplex question"
+"generationSource": "Multiple choice made from an identification samplex question",
+"fromIdentYear": "Batch 2026"
 },
 {
 "id": "GEN-PHARMA-IDMC-SCSS-HISTGONDEV-P2026-SECTION-C-Q01A",
@@ -49028,7 +49318,8 @@
 "fromIdent": "SCSS-HISTGONDEV-P2026-SECTION_C-Q01A",
 "questionBankCategory": "GENERATED",
 "origin": "GENERATED",
-"generationSource": "Multiple choice made from an identification samplex question"
+"generationSource": "Multiple choice made from an identification samplex question",
+"fromIdentYear": "Batch 2013"
 }
 ],
 "Androgens: uses, hCG testing and adverse effects": [
@@ -49145,7 +49436,8 @@
 "fromIdent": "SCSS-S4-GONADAL-ID-B08",
 "questionBankCategory": "GENERATED",
 "origin": "GENERATED",
-"generationSource": "Multiple choice made from an identification samplex question"
+"generationSource": "Multiple choice made from an identification samplex question",
+"fromIdentYear": "Batch 2026"
 }
 ],
 "Antiandrogens and 5-alpha reductase inhibitors: BPH, prostate cancer, hirsutism": [
@@ -49291,7 +49583,8 @@
 "fromIdent": "SCSS-S4-GONADAL-ID-A06",
 "questionBankCategory": "GENERATED",
 "origin": "GENERATED",
-"generationSource": "Multiple choice made from an identification samplex question"
+"generationSource": "Multiple choice made from an identification samplex question",
+"fromIdentYear": "Batch 2026"
 }
 ],
 "Antiprogestins: mifepristone and ulipristal": [
@@ -49468,7 +49761,8 @@
 "fromIdent": "SCSS-S4-GONADAL-ID-B07",
 "questionBankCategory": "GENERATED",
 "origin": "GENERATED",
-"generationSource": "Multiple choice made from an identification samplex question"
+"generationSource": "Multiple choice made from an identification samplex question",
+"fromIdentYear": "Batch 2026"
 },
 {
 "id": "GEN-PHARMA-IDMC-SCSS-S4-GONADAL-ID-C06",
@@ -49495,7 +49789,8 @@
 "fromIdent": "SCSS-S4-GONADAL-ID-C06",
 "questionBankCategory": "GENERATED",
 "origin": "GENERATED",
-"generationSource": "Multiple choice made from an identification samplex question"
+"generationSource": "Multiple choice made from an identification samplex question",
+"fromIdentYear": "Batch 2026"
 },
 {
 "id": "GEN-PHARMA-IDMC-SCSS-S5-2023RECALL-P1464-Q116",
@@ -49522,7 +49817,8 @@
 "fromIdent": "SCSS-S5-2023RECALL-P1464-Q116",
 "questionBankCategory": "GENERATED",
 "origin": "GENERATED",
-"generationSource": "Multiple choice made from an identification samplex question"
+"generationSource": "Multiple choice made from an identification samplex question",
+"fromIdentYear": "Batch 2025"
 }
 ],
 "Uterotonics: oxytocin, carbetocin and ergot alkaloids": [
@@ -49639,7 +49935,8 @@
 "fromIdent": "SF26-P1813-RECALL2009-R060",
 "questionBankCategory": "GENERATED",
 "origin": "GENERATED",
-"generationSource": "Multiple choice made from an identification samplex question"
+"generationSource": "Multiple choice made from an identification samplex question",
+"fromIdentYear": "Batch 2011"
 }
 ],
 "Prostaglandins in obstetrics: dinoprostone, misoprostol, alprostadil": [
@@ -50358,7 +50655,8 @@
 "fromIdent": "SF26-P1812-RECALL2009-R028",
 "questionBankCategory": "GENERATED",
 "origin": "GENERATED",
-"generationSource": "Multiple choice made from an identification samplex question"
+"generationSource": "Multiple choice made from an identification samplex question",
+"fromIdentYear": "Batch 2011"
 }
 ],
 "Retinoids and thalidomide": [
@@ -52100,7 +52398,8 @@
 "fromIdent": "SCSS-HISTTOX-P2034-SECTION_D-Q04A",
 "questionBankCategory": "GENERATED",
 "origin": "GENERATED",
-"generationSource": "Multiple choice made from an identification samplex question"
+"generationSource": "Multiple choice made from an identification samplex question",
+"fromIdentYear": "Batch 2013"
 },
 {
 "id": "GEN-PHARMA-IDMC-SCSS-2011SHIFT4TOX-P2037-SECTION-D-Q05-REVIEWONLY",
@@ -52127,7 +52426,8 @@
 "fromIdent": "SCSS-2011SHIFT4TOX-P2037-SECTION_D-Q05-REVIEWONLY",
 "questionBankCategory": "GENERATED",
 "origin": "GENERATED",
-"generationSource": "Multiple choice made from an identification samplex question"
+"generationSource": "Multiple choice made from an identification samplex question",
+"fromIdentYear": "Batch 2016"
 }
 ],
 "Salicylate poisoning: acid-base effects and alkaline diuresis": [
@@ -52419,7 +52719,8 @@
 "fromIdent": "SCSS-S4-TOX-Q05",
 "questionBankCategory": "GENERATED",
 "origin": "GENERATED",
-"generationSource": "Multiple choice made from an identification samplex question"
+"generationSource": "Multiple choice made from an identification samplex question",
+"fromIdentYear": "Batch 2026"
 }
 ],
 "Sedative, alcohol and opioid overdose: flumazenil, naloxone, fomepizole": [
@@ -52536,7 +52837,8 @@
 "fromIdent": "SCSS-S4-TOX-Q01",
 "questionBankCategory": "GENERATED",
 "origin": "GENERATED",
-"generationSource": "Multiple choice made from an identification samplex question"
+"generationSource": "Multiple choice made from an identification samplex question",
+"fromIdentYear": "Batch 2026"
 },
 {
 "id": "GEN-PHARMA-IDMC-SCSS-S4-TOX-Q04",
@@ -52563,7 +52865,8 @@
 "fromIdent": "SCSS-S4-TOX-Q04",
 "questionBankCategory": "GENERATED",
 "origin": "GENERATED",
-"generationSource": "Multiple choice made from an identification samplex question"
+"generationSource": "Multiple choice made from an identification samplex question",
+"fromIdentYear": "Batch 2026"
 },
 {
 "id": "GEN-PHARMA-IDMC-SCSS-HISTTOX-P2033-SECTION-C-Q05A",
@@ -52590,7 +52893,8 @@
 "fromIdent": "SCSS-HISTTOX-P2033-SECTION_C-Q05A",
 "questionBankCategory": "GENERATED",
 "origin": "GENERATED",
-"generationSource": "Multiple choice made from an identification samplex question"
+"generationSource": "Multiple choice made from an identification samplex question",
+"fromIdentYear": "Batch 2013"
 },
 {
 "id": "GEN-PHARMA-IDMC-SCSS-2011SHIFT4TOX-P2037-SECTION-C-Q04-REVIEWONLY",
@@ -52617,7 +52921,8 @@
 "fromIdent": "SCSS-2011SHIFT4TOX-P2037-SECTION_C-Q04-REVIEWONLY",
 "questionBankCategory": "GENERATED",
 "origin": "GENERATED",
-"generationSource": "Multiple choice made from an identification samplex question"
+"generationSource": "Multiple choice made from an identification samplex question",
+"fromIdentYear": "Batch 2016"
 },
 {
 "id": "GEN-PHARMA-IDMC-SCSS-2011SHIFT4TOX-P2037-SECTION-D-Q06-REVIEWONLY",
@@ -52644,7 +52949,8 @@
 "fromIdent": "SCSS-2011SHIFT4TOX-P2037-SECTION_D-Q06-REVIEWONLY",
 "questionBankCategory": "GENERATED",
 "origin": "GENERATED",
-"generationSource": "Multiple choice made from an identification samplex question"
+"generationSource": "Multiple choice made from an identification samplex question",
+"fromIdentYear": "Batch 2016"
 },
 {
 "id": "GEN-PHARMA-IDMC-SCSS-4SHIFT-TOXICOLOGY-QUIZ-P1064-Q04-SOURCEONLY",
@@ -52671,7 +52977,8 @@
 "fromIdent": "SCSS-4SHIFT-TOXICOLOGY-QUIZ-P1064-Q04-SOURCEONLY",
 "questionBankCategory": "GENERATED",
 "origin": "GENERATED",
-"generationSource": "Multiple choice made from an identification samplex question"
+"generationSource": "Multiple choice made from an identification samplex question",
+"fromIdentYear": "Batch 2026"
 }
 ],
 "Cyanide and carbon monoxide: hypoxia, hydroxocobalamin, thiosulfate, oxygen": [
@@ -52787,7 +53094,8 @@
 "fromIdent": "SCSS-2011SHIFT4TOX-P2037-SECTION_A-Q04B-REVIEWONLY",
 "questionBankCategory": "GENERATED",
 "origin": "GENERATED",
-"generationSource": "Multiple choice made from an identification samplex question"
+"generationSource": "Multiple choice made from an identification samplex question",
+"fromIdentYear": "Batch 2016"
 }
 ],
 "Lead poisoning: heme synthesis and chelation": [
