@@ -1345,9 +1345,16 @@
   }
   function homeShow(code) {
     if (!homeBox) return;
+    // A later explicit lesson route or subject selection must supersede this pending default load.
+    var box = homeBox, gen = box._lnGen = (box._lnGen || 0) + 1;
+    function live() { return box === homeBox && box.isConnected && box._lnGen === gen; }
     try { localStorage.setItem('bmsomHomeSubj', code); } catch (e) {}
-    if (/^Y3:/.test(code)) { openPage(code, '', '', false, homeBox); return; }
-    getIdx(code).then(function (idx) { return new Promise(function (res) { cloudLoad(code, function () { res(idx); }); }); }).then(function (idx) {
+    if (/^Y3:/.test(code)) { openPage(code, '', '', false, box); return; }
+    getIdx(code).then(function (idx) {
+      if (!live()) return null;
+      return new Promise(function (res) { cloudLoad(code, function () { res(idx); }); });
+    }).then(function (idx) {
+      if (!idx || !live()) return;
       var les = idx.lessons || {}, ids = Object.keys(les), slug = '';
       if (ids.length) {
         var all = [], last = '';
@@ -1356,7 +1363,7 @@
         if (last && last.split('+').every(function (s1) { return all.indexOf(s1) >= 0; })) slug = last;
         else slug = ids.map(function (k) { return les[k]; }).sort(function (a, b) { return (a.shifting || 9) - (b.shifting || 9); })[0].slug;
       }
-      openPage(code, slug, '', false, homeBox);
+      openPage(code, slug, '', false, box);
     });
   }
   function syncHomeList() {
