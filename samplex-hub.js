@@ -232,7 +232,7 @@
     '#sxHub .sxSq{position:relative}#sxHub .sxSq.s-y29::before,#sxHub .sxSq.s-y28::before{content:"";position:absolute;left:-1px;right:-1px;top:-1px;height:4px;border-radius:3px 3px 0 0;background:#e8590c}#sxHub .sxSq.s-y28::before{background:#1098ad}#sxHub .sxSq.s-y29.s-y28::before{background:linear-gradient(90deg,#e8590c 50%,#1098ad 50%)}#sxHub .sxSq.s-emp::after{content:"\\1F4CC";position:absolute;top:-9px;right:-7px;font-size:11px;line-height:1;pointer-events:none}',
     '#sxHub .sxHyC{display:inline-flex;gap:3px;flex:none;align-items:center}#sxHub .sxHyC b,#sxHub .sxOlKey b{display:inline-block;min-width:1.9em;text-align:center;font:700 10px/16px Arial,Helvetica,sans-serif;border-radius:8px;color:#fff;padding:0 4px}#sxHub .sxHyC b.s-29,#sxHub .sxOlKey b.s-29{background:#e8590c}#sxHub .sxHyC b.s-28,#sxHub .sxOlKey b.s-28{background:#1098ad}#sxHub .sxHyC b.s-emp,#sxHub .sxOlKey b.s-emp{background:none;min-width:0;padding:0;font-size:12px}#sxHub .sxClName .sxHyC{margin-left:8px;vertical-align:2px}#sxHub .sxClKey{display:flex;flex-wrap:wrap;gap:4px 12px;margin:-3px 0 9px;font:600 11px Arial,Helvetica,sans-serif;color:var(--mute)}#sxHub .sxClKey i{display:inline-block;width:14px;height:4px;border-radius:2px;margin-right:5px;vertical-align:middle}',
     '#sxHub .sxTag.s-y29{background:#e8590c;border-color:#e8590c;color:#fff}#sxHub .sxTag.s-y28{background:#1098ad;border-color:#1098ad;color:#fff}#sxHub .sxTag.s-emp{color:#b02a5b;border-color:#f0b3c8;background:#fdeef3}body.darkMode #sxHub .sxTag.s-emp{color:#ffb3cf;background:#3a1f2a;border-color:#7a3a55}#sxHub .sxEmpN{margin:12px 0 4px;padding:10px 12px;border:1px solid #f0b3c8;border-left:4px solid #d6336c;border-radius:6px;background:#fdf3f7;font-size:13.5px;color:var(--ink)}body.darkMode #sxHub .sxEmpN{background:#2d1a22;border-color:#7a3a55;border-left-color:#e0608f}#sxHub .sxEmpN ul{margin:6px 0 0;padding-left:18px}#sxHub .sxEmpN small{color:var(--mute);font-weight:700}',
-    '#sxHub .sxSq.s-gen{border-color:#9b6bd6;background:rgba(155,107,214,.18);color:#7c4dbd;border-style:dashed}body.darkMode #sxHub .sxSq.s-gen{color:#c9a6ff}#sxHub .sxSq.s-gen.s-ok{background:#2f855a;border-color:#b48cf0;color:#fff;border-style:solid}#sxHub .sxSq.s-gen.s-bad{background:#c2414b;border-color:#b48cf0;color:#fff;border-style:solid}#sxHub .sxGenTxt{color:#9b6bd6;font-weight:700}body.darkMode #sxHub .sxGenTxt{color:#c9a6ff}#sxHub .sxGenRow{display:flex;flex-wrap:wrap;align-items:center;gap:6px 10px;margin:0 0 9px;font-size:12px;color:var(--mute)}#sxHub .sxGenBtn.s-on{border-color:#9b6bd6;color:#9b6bd6}body.darkMode #sxHub .sxGenBtn.s-on{color:#c9a6ff}',
+    '#sxHub .sxSq.s-gen{border-color:#9b6bd6;background:rgba(155,107,214,.18);color:#7c4dbd;border-style:dashed}body.darkMode #sxHub .sxSq.s-gen{color:#c9a6ff}#sxHub .sxSq.s-gen.s-idmc{border-color:#1f9e8f;background:rgba(31,158,143,.16);color:#127566;border-style:dotted;border-width:2px}body.darkMode #sxHub .sxSq.s-gen.s-idmc{color:#6fe0cf}#sxHub .sxSq.s-gen.s-idmc.s-ok{background:#2f855a;border-color:#4fd1bf;color:#fff;border-style:solid}#sxHub .sxSq.s-gen.s-idmc.s-bad{background:#c2414b;border-color:#4fd1bf;color:#fff;border-style:solid}#sxHub .sxSq.s-gen.s-ok{background:#2f855a;border-color:#b48cf0;color:#fff;border-style:solid}#sxHub .sxSq.s-gen.s-bad{background:#c2414b;border-color:#b48cf0;color:#fff;border-style:solid}#sxHub .sxGenTxt{color:#9b6bd6;font-weight:700}body.darkMode #sxHub .sxGenTxt{color:#c9a6ff}#sxHub .sxGenRow{display:flex;flex-wrap:wrap;align-items:center;gap:6px 10px;margin:0 0 9px;font-size:12px;color:var(--mute)}#sxHub .sxGenBtn.s-on{border-color:#9b6bd6;color:#9b6bd6}body.darkMode #sxHub .sxGenBtn.s-on{color:#c9a6ff}',
     '#sxHub .sxLegend{margin:12px 0 4px;background:var(--p);border:1px solid var(--line);border-radius:6px;padding:11px 13px;font-size:12.5px;color:var(--mute);display:grid;gap:5px}',
     '#sxHub .sxLegend kbd{font:700 11.5px Arial,sans-serif;border:1px solid var(--line);border-bottom-width:2px;border-radius:3px;padding:1px 6px;color:var(--ink);background:var(--p2)}',
     '#sxHub strong{font-weight:700;color:var(--ink)}#sxHub u{text-underline-offset:3px}',
@@ -1142,7 +1142,7 @@
      questions, live in samplex-generated/<SUBJECT>.json, apart from the
      question banks. They appear only in SBR mode, only when the student turns
      them on, and after that concept's samplex questions. */
-  var GEN_FILE_VER = '5', GENF = {};
+  var GEN_FILE_VER = '6', GENF = {};
   function genLoad(subj, done) {
     var f = GENF[subj];
     if (f && f.data !== undefined) return done(f.data);
@@ -1216,6 +1216,7 @@
               var q = prep(raw, 1e6 + n++, subj);
               q.gen = true; q.cl = c; q.dg = q.id; q.ry = -1; q.rs = null; q.rc = '';
               q.yr = '✨ Generated'; q.ex = 'Patterned on samplex'; q.exRaw = ''; q.sf = 'Generated'; q.src = 'Generated';
+              if (raw.fromIdent) { q.idmc = true; q.yr = '🧩 From identification'; q.ex = 'Made from an identification question'; }
               gen.push(q);
             });
           });
@@ -1399,7 +1400,7 @@
     for (var j = from; j <= to; j++) {
       var r = visibleRecorded(view[j]);
       var qy = sxBatchYrs(view[j]), qe = sxEmp(view[j]);
-      dots += '<button class="sxSq' + (view[j].gen ? ' s-gen' : '') + (qy[2029] ? ' s-y29' : '') + (qy[2028] ? ' s-y28' : '') + (qe ? ' s-emp' : '') + (r ? (r.ok ? ' s-ok' : ' s-bad') : '') + (j === idx ? ' s-cur' : '') + '" data-i="' + j + '" aria-label="Question ' + (j - from + 1) + ' of this concept' + (view[j].gen ? ', generated' : '') + (qy[2029] ? ', batch 2029 samplex' : '') + (qy[2028] ? ', batch 2028 samplex' : '') + (qe ? ', lecture emphasis' : '') + '" title="' + (qy[2029] ? 'Batch 2029 samplex · ' : '') + (qy[2028] ? 'Batch 2028 samplex · ' : '') + (qe ? 'Lecture emphasis · ' : '') + 'Question ' + (j - from + 1) + '">' + (j - from + 1) + '</button>';
+      dots += '<button class="sxSq' + (view[j].gen ? ' s-gen' : '') + (view[j].idmc ? ' s-idmc' : '') + (qy[2029] ? ' s-y29' : '') + (qy[2028] ? ' s-y28' : '') + (qe ? ' s-emp' : '') + (r ? (r.ok ? ' s-ok' : ' s-bad') : '') + (j === idx ? ' s-cur' : '') + '" data-i="' + j + '" aria-label="Question ' + (j - from + 1) + ' of this concept' + (view[j].idmc ? ', multiple choice made from an identification question' : view[j].gen ? ', generated' : '') + (qy[2029] ? ', batch 2029 samplex' : '') + (qy[2028] ? ', batch 2028 samplex' : '') + (qe ? ', lecture emphasis' : '') + '" title="' + (qy[2029] ? 'Batch 2029 samplex · ' : '') + (qy[2028] ? 'Batch 2028 samplex · ' : '') + (qe ? 'Lecture emphasis · ' : '') + 'Question ' + (j - from + 1) + '">' + (j - from + 1) + '</button>';
     }
     var nGen = 0; for (var g2 = from; g2 <= to; g2++) if (view[g2].gen) nGen++;
     var crBox = crHtml(c, from, to), curE = null;
@@ -3465,7 +3466,7 @@
     var from = gridPage * GRID_PAGE, to = Math.min(view.length, from + GRID_PAGE);
     sxPaint(g, view.slice(from, to).map(function (q, k) {
       var i = from + k, x = visibleRecorded(q);
-      return '<button class="sxSq ' + (q.gen ? 's-gen ' : '') + (x ? (x.ok ? 's-ok' : 's-bad') : '') + (S.star[q.id] ? ' s-st' : '') + (flagOn(q.id) ? ' s-fl' : '') + (i === idx ? ' s-cur' : '') + '" data-i="' + i + '" title="' + esc(q.yr + ' · ' + q.tp + sxRepeatGridLabel(q, SUBJ)) + '">' + (i + 1) + '</button>';
+      return '<button class="sxSq ' + (q.gen ? 's-gen ' : '') + (q.idmc ? 's-idmc ' : '') + (x ? (x.ok ? 's-ok' : 's-bad') : '') + (S.star[q.id] ? ' s-st' : '') + (flagOn(q.id) ? ' s-fl' : '') + (i === idx ? ' s-cur' : '') + '" data-i="' + i + '" title="' + esc(q.yr + ' · ' + q.tp + sxRepeatGridLabel(q, SUBJ)) + '">' + (i + 1) + '</button>';
     }).join(''));
     var gp = $('#sxGpage');
     if (gp) gp.innerHTML = pages > 1
