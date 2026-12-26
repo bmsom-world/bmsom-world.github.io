@@ -33055,6 +33055,64 @@
 "bookTitle": "",
 "bookEdition": "",
 "bookChapter": ""
+},
+{
+"id": "PHA-GEN-20261226-AVS-001",
+"subject": "PHARMA",
+"topic": "Antivirals",
+"lectureLabel": "Antivirals",
+"questionType": "MCQ",
+"stem": "An adult kidney transplant recipient is receiving cyclosporine when the clinical team selects letermovir. Which medication review finding is specifically supported by letermovir prescribing information?",
+"choices": {
+"A": "Cyclosporine can increase letermovir exposure, requiring a reduced letermovir dose",
+"B": "Cyclosporine eliminates letermovir absorption, making a higher dose mandatory",
+"C": "Cyclosporine has no relevant effect on letermovir exposure",
+"D": "Letermovir must routinely be replaced by an influenza neuraminidase inhibitor"
+},
+"correctAnswer": "A",
+"correctAnswerText": "Cyclosporine can increase letermovir exposure, requiring a reduced letermovir dose",
+"rationale": "Cyclosporine can increase letermovir exposure, in part through inhibition of relevant uptake transporters; the PREVYMIS label specifies a reduction of the adult letermovir dose when used with cyclosporine. Both drugs and other concomitant medications require specialist interaction review. This is a labeled interaction distinction, not a patient-specific dose instruction.",
+"choiceRationales": {
+"A": "The labeled cyclosporine interaction increases letermovir exposure and requires dose adjustment.",
+"B": "The direction of effect is increased exposure rather than eliminated absorption.",
+"C": "This is a clinically important labeled interaction.",
+"D": "Influenza agents do not substitute for CMV-targeted therapy."
+},
+"questionBankCategory": "GENERATED",
+"origin": "GENERATED",
+"generationSource": "Independently authored original adult study practice. Verified public clinical reference: https://dailymed.nlm.nih.gov/dailymed/drugInfo.cfm?setid=1b49df80-be4f-47e0-a0b7-123f3e69395b",
+"bookTitle": "",
+"bookEdition": "",
+"bookChapter": ""
+},
+{
+"id": "PHA-GEN-20261226-AVS-004",
+"subject": "PHARMA",
+"topic": "Antivirals",
+"lectureLabel": "Antivirals",
+"questionType": "MCQ",
+"stem": "An adult with CMV disease is being considered for parenteral cidofovir by a specialist. Medication reconciliation shows ongoing intravenous gentamicin. Which pharmacologic safety issue should be addressed before initiating cidofovir?",
+"choices": {
+"A": "Gentamicin prevents all cidofovir renal toxicity",
+"B": "Both drugs should always be coadministered to prevent viral resistance",
+"C": "The combination is contraindicated because of additive inhibition of viral terminase",
+"D": "Concomitant nephrotoxic therapy is a contraindication to cidofovir because renal injury is a major dose-limiting toxicity"
+},
+"correctAnswer": "D",
+"correctAnswerText": "Concomitant nephrotoxic therapy is a contraindication to cidofovir because renal injury is a major dose-limiting toxicity",
+"rationale": "The parenteral cidofovir label contraindicates use in patients receiving other nephrotoxic agents, explicitly including intravenous aminoglycosides such as gentamicin. Proximal tubular injury and renal impairment are major dose-limiting toxicities. The specialist should reconcile this conflict and select a safe plan rather than proceed with combined treatment.",
+"choiceRationales": {
+"A": "Gentamicin is nephrotoxic and does not protect the kidney against cidofovir.",
+"B": "There is no indication to combine these drugs routinely for antiviral resistance.",
+"C": "Cidofovir primarily affects viral DNA polymerase; the contraindication is renal toxicity, not terminase inhibition.",
+"D": "The label explicitly contraindicates concurrent nephrotoxic agents including intravenous aminoglycosides."
+},
+"questionBankCategory": "GENERATED",
+"origin": "GENERATED",
+"generationSource": "Independently authored original adult study practice. Verified public clinical reference: https://dailymed.nlm.nih.gov/dailymed/drugInfo.cfm?setid=56541229-8c1a-4550-8951-2415ed08e7e9",
+"bookTitle": "",
+"bookEdition": "",
+"bookChapter": ""
 }
 ],
 "Influenza drugs: neuraminidase inhibitors, M2 blockers, baloxavir": [
@@ -33567,6 +33625,35 @@
 "bookEdition": "16e",
 "bookChapter": "Ch. 49 Antiviral Agents",
 "highYieldBatch": true
+},
+{
+"id": "PHA-GEN-20261226-AVS-003",
+"subject": "PHARMA",
+"topic": "Antivirals",
+"lectureLabel": "Antivirals",
+"questionType": "MCQ",
+"stem": "An adult treated with tenofovir alafenamide for chronic hepatitis B considers stopping medication after several months of viral suppression. Which labeled safety concern is most directly relevant to this decision?",
+"choices": {
+"A": "Immediate permanent immunity against hepatitis B after discontinuation",
+"B": "No follow-up is necessary once viral replication is suppressed",
+"C": "Severe acute exacerbation of hepatitis B can occur after stopping treatment",
+"D": "Discontinuation reliably prevents all future hepatic inflammation"
+},
+"correctAnswer": "C",
+"correctAnswerText": "Severe acute exacerbation of hepatitis B can occur after stopping treatment",
+"rationale": "Tenofovir alafenamide suppresses HBV replication but discontinuation may precipitate a severe acute HBV exacerbation. Its boxed warning calls for close follow-up after discontinuation and appropriate clinical management. Stopping treatment should be planned with the treating team rather than inferred from suppression alone.",
+"choiceRationales": {
+"A": "Suppression does not establish permanent immunity or eradication.",
+"B": "The product warning calls for continued follow-up after discontinuation.",
+"C": "Potential severe post-treatment HBV exacerbation is explicitly boxed-warned.",
+"D": "Stopping can worsen rather than reliably prevent hepatic inflammation."
+},
+"questionBankCategory": "GENERATED",
+"origin": "GENERATED",
+"generationSource": "Independently authored original adult study practice. Verified public clinical reference: https://dailymed.nlm.nih.gov/dailymed/drugInfo.cfm?setid=72e6b33c-0351-4070-9172-eeaa186c01d2",
+"bookTitle": "",
+"bookEdition": "",
+"bookChapter": ""
 }
 ],
 "Hepatitis C direct-acting antivirals and interferon": [
@@ -33683,6 +33770,35 @@
 "questionBankCategory": "GENERATED",
 "origin": "GENERATED",
 "generationSource": "Independently authored original study practice. Clinical verification: https://dailymed.nlm.nih.gov/dailymed/drugInfo.cfm?setid=7f30631a-ee3b-4cfe-866b-964df3f0a44f",
+"bookTitle": "",
+"bookEdition": "",
+"bookChapter": ""
+},
+{
+"id": "PHA-GEN-20261226-AVS-002",
+"subject": "PHARMA",
+"topic": "Antivirals",
+"lectureLabel": "Antivirals",
+"questionType": "MCQ",
+"stem": "An adult with chronic hepatitis C is being evaluated for glecaprevir/pibrentasvir. The patient currently appears clinically compensated but previously had an episode of ascites due to hepatic decompensation. Which feature of the prescribing information is most relevant?",
+"choices": {
+"A": "Prior decompensation does not matter if the patient has no current ascites",
+"B": "Any prior hepatic decompensation is a contraindication to this regimen",
+"C": "The regimen is contraindicated solely because the patient has ever had a kidney stone",
+"D": "The combination must be used for all cirrhosis regardless of hepatic reserve"
+},
+"correctAnswer": "B",
+"correctAnswerText": "Any prior hepatic decompensation is a contraindication to this regimen",
+"rationale": "Glecaprevir/pibrentasvir is contraindicated in moderate or severe hepatic impairment and in patients with any history of prior hepatic decompensation, even when presently compensated. Increased drug exposure and reports of hepatic decompensation/failure underpin the warning. The treating hepatology team should select an appropriate alternative regimen.",
+"choiceRationales": {
+"A": "Past decompensation remains relevant even if clinical signs have resolved.",
+"B": "The product label explicitly contraindicates this history.",
+"C": "A kidney stone history alone is not the specified contraindication.",
+"D": "Regimen selection must account for hepatic function and decompensation history."
+},
+"questionBankCategory": "GENERATED",
+"origin": "GENERATED",
+"generationSource": "Independently authored original adult study practice. Verified public clinical reference: https://dailymed.nlm.nih.gov/dailymed/drugInfo.cfm?setid=7bf99777-0401-9095-8645-16c6e907fcc0",
 "bookTitle": "",
 "bookEdition": "",
 "bookChapter": ""
