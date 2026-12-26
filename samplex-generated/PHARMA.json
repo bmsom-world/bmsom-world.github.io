@@ -43510,6 +43510,35 @@
 "bookTitle": "Katzung's Basic & Clinical Pharmacology",
 "bookEdition": "16e",
 "bookChapter": "Ch. 58 Management of the Poisoned Patient"
+},
+{
+"id": "PHA-GEN-20261226-TOXS-003",
+"subject": "PHARMA",
+"topic": "Toxicology",
+"lectureLabel": "Toxicology",
+"questionType": "MCQ",
+"stem": "An adult is hospitalized with accidental medication poisoning. A clinical toxicologist considers multiple-dose activated charcoal to enhance elimination, but the patient has confirmed mechanical bowel obstruction. The airway is already protected. What is the most appropriate interpretation?",
+"choices": {
+"A": "A protected airway eliminates all gastrointestinal contraindications",
+"B": "Intestinal obstruction is a separate contraindication to multiple-dose activated charcoal",
+"C": "Routine cathartic use makes charcoal safe despite obstruction",
+"D": "Multiple-dose charcoal is mandatory if the toxicant can bind it"
+},
+"correctAnswer": "B",
+"correctAnswerText": "Intestinal obstruction is a separate contraindication to multiple-dose activated charcoal",
+"rationale": "Multiple-dose activated charcoal is a selective intervention, not routine treatment. Intestinal obstruction is a contraindication, independent of the airway requirement. Bowel complications and aspiration risk must be considered by the treating toxicology team; routine cathartics do not remove this contraindication.",
+"choiceRationales": {
+"A": "Airway protection addresses aspiration risk but cannot resolve mechanical obstruction.",
+"B": "A mechanical obstruction is a recognized contraindication even with a protected airway.",
+"C": "Cathartics are not an established workaround for an obstructed bowel.",
+"D": "Drug binding alone does not justify multiple-dose treatment; clinical indications and contraindications govern use."
+},
+"questionBankCategory": "GENERATED",
+"origin": "GENERATED",
+"generationSource": "Independently authored original adult study practice. Verified public clinical references: https://pubmed.ncbi.nlm.nih.gov/10584586/; https://pubmed.ncbi.nlm.nih.gov/41906697/",
+"bookTitle": "",
+"bookEdition": "",
+"bookChapter": ""
 }
 ],
 "Toxidromes and first steps in the poisoned patient": [
@@ -43851,6 +43880,35 @@
 "questionBankCategory": "GENERATED",
 "origin": "GENERATED",
 "generationSource": "Independently authored original study practice. Clinical verification: https://cdn.jamanetwork.com/article-minimal/2808062",
+"bookTitle": "",
+"bookEdition": "",
+"bookChapter": ""
+},
+{
+"id": "PHA-GEN-20261226-TOXS-001",
+"subject": "PHARMA",
+"topic": "Toxicology",
+"lectureLabel": "Toxicology",
+"questionType": "MCQ",
+"stem": "During intravenous acetylcysteine therapy for accidental acetaminophen poisoning, an adult develops isolated urticaria without hypotension, respiratory symptoms, or airway swelling. The infusion is temporarily interrupted, symptoms are treated and resolve. The toxicology team confirms ongoing antidote treatment remains indicated. Which approach is consistent with the prescribing information?",
+"choices": {
+"A": "Under medical observation, consider carefully restarting the infusion after symptom resolution",
+"B": "Permanently stop all antidote therapy for any isolated rash",
+"C": "Replace acetylcysteine with an opioid antagonist",
+"D": "Continue the prior infusion without assessing any recurrent symptoms"
+},
+"correctAnswer": "A",
+"correctAnswerText": "Under medical observation, consider carefully restarting the infusion after symptom resolution",
+"rationale": "Less-severe infusion reactions can be managed according to severity with temporary interruption and appropriate treatment. After acute symptoms resolve, the label permits careful supervised restart when indicated. Recurrence or increasing severity warrants discontinuation and an alternative management plan; serious hypersensitivity requires immediate emergency treatment.",
+"choiceRationales": {
+"A": "Careful clinician-supervised restart after resolution is an option under labeled guidance.",
+"B": "An isolated, resolved reaction does not automatically require permanent cessation when therapy is still indicated.",
+"C": "An opioid antagonist does not treat acetaminophen hepatotoxicity.",
+"D": "Any recurrence or worsening must prompt reassessment; it should not be ignored."
+},
+"questionBankCategory": "GENERATED",
+"origin": "GENERATED",
+"generationSource": "Independently authored original adult study practice. Verified public clinical references: https://dailymed.nlm.nih.gov/dailymed/drugInfo.cfm?setid=f811ddfc-d7c1-4637-ae81-80c38a77cb80",
 "bookTitle": "",
 "bookEdition": "",
 "bookChapter": ""
@@ -44388,6 +44446,35 @@
 "bookEdition": "16e",
 "bookChapter": "Ch. 57–58 Toxicology",
 "highYieldBatch": true
+},
+{
+"id": "PHA-GEN-20261226-TOXS-002",
+"subject": "PHARMA",
+"topic": "Toxicology",
+"lectureLabel": "Toxicology",
+"questionType": "MCQ",
+"stem": "A toxicologist determines that an adult with lead intoxication requires a parenteral EDTA-based chelator. During medication reconciliation, the pharmacist notes that two formulations have similar names. Which product is appropriate for this specific lead-chelation order?",
+"choices": {
+"A": "Edetate disodium without calcium",
+"B": "Deferoxamine mesylate",
+"C": "Edetate calcium disodium",
+"D": "Digoxin immune Fab"
+},
+"correctAnswer": "C",
+"correctAnswerText": "Edetate calcium disodium",
+"rationale": "Edetate calcium disodium (CaNa₂EDTA) is the indicated EDTA formulation for lead chelation. Edetate disodium without calcium is not interchangeable; it can dangerously lower circulating calcium. Actual chelation choice depends on severity and specialist assessment.",
+"choiceRationales": {
+"A": "Plain edetate disodium is a different product and must not be substituted for the calcium disodium lead chelator.",
+"B": "Deferoxamine is an iron chelator rather than an EDTA formulation used for lead.",
+"C": "The calcium disodium formulation is specifically indicated for lead intoxication.",
+"D": "Digoxin immune Fab binds digoxin and is unrelated to lead chelation."
+},
+"questionBankCategory": "GENERATED",
+"origin": "GENERATED",
+"generationSource": "Independently authored original adult study practice. Verified public clinical references: https://dailymed.nlm.nih.gov/dailymed/drugInfo.cfm?setid=710a2c8c-3620-4f6f-b8fc-fb19ab9e9f22; https://stacks.cdc.gov/view/cdc/61565",
+"bookTitle": "",
+"bookEdition": "",
+"bookChapter": ""
 }
 ],
 "Mercury and arsenic poisoning": [
@@ -44565,6 +44652,35 @@
 "bookTitle": "Katzung's Basic & Clinical Pharmacology",
 "bookEdition": "16e",
 "bookChapter": "Ch. 57 Heavy Metal Intoxication & Chelators"
+},
+{
+"id": "PHA-GEN-20261226-TOXS-004",
+"subject": "PHARMA",
+"topic": "Toxicology",
+"lectureLabel": "Toxicology",
+"questionType": "MCQ",
+"stem": "An adult with acute iron intoxication is under specialist care. Intravenous deferoxamine is selected, and a medication safety review checks the proposed administration order. Which instruction is consistent with its prescribing information?",
+"choices": {
+"A": "Administer as a rapid undiluted intravenous bolus",
+"B": "Give the infusion without cardiorespiratory monitoring",
+"C": "Substitute a different chelator whenever intravenous treatment is selected",
+"D": "Use a controlled intravenous infusion and monitor for hypotension and hypersensitivity"
+},
+"correctAnswer": "D",
+"correctAnswerText": "Use a controlled intravenous infusion and monitor for hypotension and hypersensitivity",
+"rationale": "Intravenous deferoxamine requires controlled administration according to the selected product and clinical protocol. Rapid administration is associated with hypotension and hypersensitivity; the team monitors hemodynamics and other treatment-related adverse effects. This is an administration-safety distinction, not a universal recommendation for the intravenous route.",
+"choiceRationales": {
+"A": "Rapid bolus administration is not appropriate and risks hemodynamic and hypersensitivity reactions.",
+"B": "Monitoring is needed, particularly when treatment is intravenous.",
+"C": "Route selection does not itself warrant automatic drug substitution.",
+"D": "Controlled infusion and monitoring are supported by the label."
+},
+"questionBankCategory": "GENERATED",
+"origin": "GENERATED",
+"generationSource": "Independently authored original adult study practice. Verified public clinical references: https://dailymed.nlm.nih.gov/dailymed/drugInfo.cfm?setid=a7174843-5965-49fc-b842-f7eff7b48bbc",
+"bookTitle": "",
+"bookEdition": "",
+"bookChapter": ""
 }
 ],
 "Caustics, iodine, hydrocarbons and household or environmental exposures": [
