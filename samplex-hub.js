@@ -2918,7 +2918,7 @@
     view.forEach(function (q) { var x = visibleRecorded(q); if (x) { done++; if (x.ok) ok++; } });
     var at = nextOpen(), n = view.length, qs = function (k) { return k.toLocaleString() + ' question' + (k === 1 ? '' : 's'); };
     var miss = idsCount('mistakes'), left = idsCount('unfinished'), due = idsCount('dues'), where = S.mode ? MODE_NAME[S.mode] + ' · ' : '';
-    var picked = [].concat(S.f.tp, S.f.as, S.f.yr, S.f.sh, S.f.ty, S.f.src, S.f.sf, S.f.more);
+    var picked = [].concat(S.tab === 'sbr' ? [] : S.f.tp, S.f.as, S.f.yr, S.tab === 'sbr' ? [] : S.f.sh, S.f.ty, S.f.src, S.f.sf, S.f.more);
     var h = '<div class="sxAsk"><h3>' + (at < 0 ? 'Round finished: ' + ok + ' of ' + n + ' correct' : done ? 'Continue or start a new round?' : 'Ready to start?') + '</h3>' +
       '<p>' + esc(where + (picked.length ? picked.slice(0, 2).join(', ') + (picked.length > 2 ? ' +' + (picked.length - 2) + ' more' : '') : 'All lessons') + ' · ' + done.toLocaleString() + ' of ' + qs(n) + ' answered' + (done ? ' · ' + Math.round(100 * ok / done) + '% correct' : '')) + '</p><div class="sxAskGo">';
     if (at >= 0) h += askBtn('go', done ? '▶ Continue' : '▶ Start', done ? 'Question ' + (at + 1).toLocaleString() + ' of ' + n.toLocaleString() : qs(n), true);
@@ -2956,8 +2956,11 @@
     }
     if (skip !== 'as' && f.as.length && f.as.indexOf(q.as) < 0) return false;
     if (skip !== 'yr' && f.yr.length && f.yr.indexOf(q.yr) < 0) return false;
-    if (skip !== 'sh' && f.sh.length && f.sh.indexOf(q.sh) < 0) return false;
-    if (skip !== 'tp' && f.tp.length && f.tp.indexOf(q.tp) < 0) return false;
+    /* SBR has no Lesson or Shift row: its side list already groups lessons
+       under their shifting, so a choice made on another tab is ignored here. */
+    var sbNoLs = S.tab === 'sbr';
+    if (!sbNoLs && skip !== 'sh' && f.sh.length && f.sh.indexOf(q.sh) < 0) return false;
+    if (!sbNoLs && skip !== 'tp' && f.tp.length && f.tp.indexOf(q.tp) < 0) return false;
     if (skip !== 'ty' && f.ty.length && f.ty.indexOf(q.ty) < 0) return false;
     if (skip !== 'src' && f.src.length && f.src.indexOf(q.src) < 0) return false;
     if (skip !== 'sf' && f.sf.length && f.sf.indexOf(q.sf) < 0) return false;
@@ -3204,7 +3207,7 @@
     var box = $('#sxFilters'), btn = $('#sxFiltToggle'), n = $('#sxFiltN');
     if (!box || !btn) return;
     var on = 0;
-    Object.keys(S.f).forEach(function (k) { if (S.f[k] && S.f[k].length) on += S.f[k].length; });
+    Object.keys(S.f).forEach(function (k) { if (S.tab === 'sbr' && (k === 'tp' || k === 'sh')) return; if (S.f[k] && S.f[k].length) on += S.f[k].length; });
     if (S.qx) on++;
     var empty = !box.innerHTML.trim();
     btn.parentNode.hidden = empty;
@@ -3222,7 +3225,7 @@
       sf: chipRow('Source file', 'sf', SFO),
       rc: S.tab === 'rep' ? chipRow('Asked in', 'rc', ['4+ batches', '3 batches', '2 batches']) : ''
     };
-    var order = S.tab === 'rep' ? ['rc', 'yr', 'sh', 'tp', 'ty', 'sf', 'src'] : S.tab === 'sbr' ? ['tp', 'yr', 'sh', 'ty', 'sf', 'src'] : S.tab === 'type' ? ['ty', 'yr', 'sh', 'tp', 'sf', 'src'] : S.tab === 'case' ? ['yr', 'sh', 'tp', 'sf', 'src'] : S.tab === 'exam' ? ['yr', 'as', 'sh', 'ty', 'sf', 'src'] : ['yr', 'sh', 'tp', 'ty', 'sf', 'src'];
+    var order = S.tab === 'rep' ? ['rc', 'yr', 'sh', 'tp', 'ty', 'sf', 'src'] : S.tab === 'sbr' ? ['yr', 'ty', 'sf', 'src'] : S.tab === 'type' ? ['ty', 'yr', 'sh', 'tp', 'sf', 'src'] : S.tab === 'case' ? ['yr', 'sh', 'tp', 'sf', 'src'] : S.tab === 'exam' ? ['yr', 'as', 'sh', 'ty', 'sf', 'src'] : ['yr', 'sh', 'tp', 'ty', 'sf', 'src'];
     var focused = document.activeElement && document.activeElement.id;
     if (S.tab === 'stats') $('#sxFilters').innerHTML = chipRow('Lesson', 'tp', TPO) + chipRow('Batch', 'yr', YRO);
     else if (S.tab === 'trend') $('#sxFilters').innerHTML = chipRow('Batch', 'yr', YRO) + chipRow('Shift', 'sh', SHO) + chipRow('Exam', 'as', EXO) + chipRow('Source file', 'sf', SFO) + searchRow();
