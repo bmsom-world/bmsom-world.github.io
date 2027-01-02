@@ -224,6 +224,7 @@
     '#sxHub .sxQ,#sxHub .sxWhy,#sxHub .sxXp,#sxHub .sxRat{text-align:justify;text-justify:inter-word;-webkit-hyphens:auto;hyphens:auto}',
     '#sxHub .sxNav{display:flex;align-items:center;justify-content:space-between;gap:10px;margin-top:14px;position:relative;z-index:16;transform:translateY(var(--bm-nav-y,0px));background:var(--p);border:1px solid var(--line);border-radius:8px;padding:8px 10px max(8px,env(safe-area-inset-bottom,0px));box-sizing:border-box}',
     '#sxHub .sxNav[data-bm-docked]{box-shadow:0 -5px 16px rgba(0,0,0,.28)}',
+    '#sxHub .sxClNav .sxNav{flex:1 1 100%;margin-top:2px;transform:none;padding:6px 8px;background:var(--p)}',
     '#sxHub .sxNb{border:1px solid var(--blue2);background:var(--blue2);color:#fff;border-radius:4px;padding:9px 18px;font-weight:700;min-height:42px}',
     '#sxHub .sxNb:hover:not(:disabled){filter:brightness(1.1)}',
     '#sxHub .sxNb:disabled{opacity:.35;cursor:default}',
@@ -1861,6 +1862,15 @@
     sideRaf = 0;
     var nav = document.querySelector('#sxCard .sxNav');
     if (!nav || !nav.getClientRects().length) return;
+    /* Jan 3 (Peaches): "Make the prev / next under the prev / next concept as
+       a fixed panel". In SBR the question Prev / Next row sits in the concept
+       panel, right under Previous concept / Next concept, and stays put. */
+    var clNav = document.querySelector('#sxCard .sxClNav');
+    if (clNav) {
+      if (nav.parentElement !== clNav) clNav.appendChild(nav);
+      nav.style.removeProperty('--bm-nav-y'); nav.removeAttribute('data-bm-docked');
+      return;
+    }
     var main = nav.closest('.sxSbMain') || nav.parentElement;
     if (!main) return;
     var vv = window.visualViewport, edge = window.innerHeight, visibleTop = 0;
