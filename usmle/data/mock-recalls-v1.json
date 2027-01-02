@@ -37225,6 +37225,486 @@
    },
    "provenance": "Independently authored original BMSOM study item; not an official or recalled exam question",
    "created": "2027-01-02"
+  },
+  {
+   "id": "mrc-1557",
+   "edition": "MOCK-RECALLS",
+   "item": 1557,
+   "discipline": "Hematology",
+   "topic": "Factor V Leiden impaired proteolytic inactivation",
+   "stem": "A 27-year-old woman develops a proximal deep venous thrombosis after an uncomplicated ankle fracture. Her father had recurrent venous thromboses. An assay shows that adding activated protein C to her plasma produces less prolongation of clotting time than expected. Which molecular change best explains this finding?",
+   "choices": {
+    "A": "Reduced factor IX binding to VIIIa",
+    "B": "Resistance of factor Va to cleavage",
+    "C": "Increased antithrombin affinity for heparin",
+    "D": "Reduced fibrinogen binding to platelets"
+   },
+   "key": "B",
+   "rationale": "The **<u>Factor V Leiden</u>** variant impairs cleavage of activated factor V by activated protein C, prolonging prothrombinase activity.",
+   "perChoice": {
+    "A": "This would impair intrinsic tenase activity rather than cause activated protein C resistance.",
+    "B": "Correct. Factor Va persists as a procoagulant cofactor when its inactivation is impaired.",
+    "C": "Enhanced antithrombin activity would tend to inhibit coagulation.",
+    "D": "This would impair platelet aggregation, not the response to activated protein C."
+   },
+   "provenance": "Independently authored original BMSOM study item; not an official or recalled exam question",
+   "created": "2027-01-03"
+  },
+  {
+   "id": "mrc-1558",
+   "edition": "MOCK-RECALLS",
+   "item": 1558,
+   "discipline": "Hematology",
+   "topic": "Alpha globin gene deletion fetal gamma chain tetramers",
+   "stem": "A fetus with severe anemia and generalized edema is found to have deletion of all four alpha-globin genes. Analysis of the predominant hemoglobin shows that it has unusually high oxygen affinity. Which chain composition is most likely?",
+   "choices": {
+    "A": "α₂β₂",
+    "B": "α₂γ₂",
+    "C": "β₄",
+    "D": "γ₄"
+   },
+   "key": "D",
+   "rationale": "With no alpha chains available during fetal life, excess gamma chains form **<u>hemoglobin Bart (γ₄)</u>**, which delivers oxygen poorly to tissues.",
+   "perChoice": {
+    "A": "This is normal adult hemoglobin A.",
+    "B": "This is normal fetal hemoglobin F and requires alpha chains.",
+    "C": "Beta tetramers form hemoglobin H, predominating after the fetal-to-adult globin transition.",
+    "D": "Correct. Gamma tetramers accumulate in severe fetal alpha-thalassemia."
+   },
+   "provenance": "Independently authored original BMSOM study item; not an official or recalled exam question",
+   "created": "2027-01-03"
+  },
+  {
+   "id": "mrc-1559",
+   "edition": "MOCK-RECALLS",
+   "item": 1559,
+   "discipline": "Hematology",
+   "topic": "Cold agglutinin complement opsonization hepatic red cell clearance",
+   "stem": "During winter, a patient develops episodic anemia and acrocyanosis. Direct antiglobulin testing is strongly positive for C3 but negative for IgG. In an experimental assay the cold-reactive antibody dissociates from erythrocytes on warming to 37°C, leaving complement fragments on their membranes. Which mechanism most directly accounts for the predominant red cell loss?",
+   "choices": {
+    "A": "Hepatic macrophage uptake of complement-coated cells",
+    "B": "Splenic uptake of IgG-coated cells",
+    "C": "Osmotic rupture from defective spectrin",
+    "D": "Impaired marrow erythroid DNA synthesis"
+   },
+   "key": "A",
+   "rationale": "In typical cold agglutinin disease, IgM activates complement in cooler peripheral vessels. After warming, IgM may dissociate, but C3b remains, marking erythrocytes for **<u>mainly hepatic extravascular clearance</u>**.",
+   "perChoice": {
+    "A": "Correct. Liver macrophages recognize complement-opsonized erythrocytes.",
+    "B": "This is typical of warm IgG autoimmune hemolysis.",
+    "C": "Spectrin defects affect membrane stability independently of complement coating.",
+    "D": "Impaired DNA synthesis causes ineffective erythropoiesis, not this complement-mediated loss."
+   },
+   "provenance": "Independently authored original BMSOM study item; not an official or recalled exam question",
+   "created": "2027-01-03"
+  },
+  {
+   "id": "mrc-1560",
+   "edition": "MOCK-RECALLS",
+   "item": 1560,
+   "discipline": "Hematology",
+   "topic": "Diamond Blackfan anemia ribosomal biogenesis defect",
+   "stem": "A 4-month-old infant has pallor, a triphalangeal thumb, macrocytic anemia, and a markedly reduced reticulocyte count. Leukocyte and platelet counts are normal. Bone marrow shows a paucity of erythroid precursors. Which cellular process is most commonly disrupted in the underlying inherited disorder?",
+   "choices": {
+    "A": "Lysosomal glycogen breakdown",
+    "B": "Mitochondrial heme export",
+    "C": "Ribosomal subunit biogenesis",
+    "D": "Erythrocyte chloride exchange"
+   },
+   "key": "C",
+   "rationale": "**<u>Diamond–Blackfan anemia</u>** is commonly associated with pathogenic ribosomal protein variants that impair ribosome biogenesis and selectively compromise erythropoiesis.",
+   "perChoice": {
+    "A": "Defective lysosomal glycogen breakdown causes Pompe disease.",
+    "B": "Heme-related disorders can cause anemia, but do not explain this classic congenital erythroid aplasia.",
+    "C": "Correct. Ribosomal protein insufficiency causes a characteristic congenital pure red cell aplasia.",
+    "D": "Chloride exchange occurs in mature erythrocytes and does not explain the absent precursors."
+   },
+   "provenance": "Independently authored original BMSOM study item; not an official or recalled exam question",
+   "created": "2027-01-03"
+  },
+  {
+   "id": "mrc-1561",
+   "edition": "MOCK-RECALLS",
+   "item": 1561,
+   "discipline": "Genetics",
+   "topic": "Fanconi anemia interstrand DNA crosslink repair",
+   "stem": "A 9-year-old child with short stature, café-au-lait macules and an abnormal radius develops pancytopenia. Cultured lymphocytes show markedly increased chromosomal breakage after exposure to a DNA interstrand cross-linking agent. Which process is defective?",
+   "choices": {
+    "A": "Mismatch recognition after replication",
+    "B": "Removal of ultraviolet pyrimidine dimers",
+    "C": "Repair of DNA interstrand cross-links",
+    "D": "Correction of deaminated cytosine bases"
+   },
+   "key": "C",
+   "rationale": "Fanconi anemia results from disruption of the **<u>DNA interstrand cross-link repair pathway</u>**, predisposing to marrow failure and malignancy.",
+   "perChoice": {
+    "A": "Mismatch repair defects are associated with microsatellite instability.",
+    "B": "Nucleotide excision repair defects cause marked ultraviolet sensitivity.",
+    "C": "Correct. The excessive chromosome breakage after cross-link exposure is characteristic of defective Fanconi pathway function.",
+    "D": "Base excision repair removes damaged individual bases."
+   },
+   "provenance": "Independently authored original BMSOM study item; not an official or recalled exam question",
+   "created": "2027-01-03"
+  },
+  {
+   "id": "mrc-1562",
+   "edition": "MOCK-RECALLS",
+   "item": 1562,
+   "discipline": "Hematology",
+   "topic": "Dehydrated hereditary stomatocytosis PIEZO1 cation leak",
+   "stem": "A young adult has lifelong mild hemolytic anemia and an increased mean corpuscular hemoglobin concentration. Erythrocytes show excessive potassium loss, and genetic studies identify a gain-of-function variant in a mechanically activated ion channel. Which protein is most likely affected?",
+   "choices": {
+    "A": "PIEZO1",
+    "B": "Aquaporin-2",
+    "C": "CFTR",
+    "D": "Connexin-43"
+   },
+   "key": "A",
+   "rationale": "Gain-of-function **<u>PIEZO1</u>** variants can cause dehydrated hereditary stomatocytosis through abnormal erythrocyte cation permeability and water loss.",
+   "perChoice": {
+    "A": "Correct. PIEZO1 is a mechanosensitive cation channel involved in this form of hereditary xerocytosis.",
+    "B": "Aquaporin-2 regulates water permeability in renal collecting ducts.",
+    "C": "CFTR is an epithelial chloride and bicarbonate channel.",
+    "D": "Connexin-43 forms gap junctions between cells."
+   },
+   "provenance": "Independently authored original BMSOM study item; not an official or recalled exam question",
+   "created": "2027-01-03"
+  },
+  {
+   "id": "mrc-1563",
+   "edition": "MOCK-RECALLS",
+   "item": 1563,
+   "discipline": "Hematology",
+   "topic": "Lymphoplasmacytic lymphoma IgM mediated serum hyperviscosity",
+   "stem": "A 68-year-old man reports blurred vision, headaches and recurrent epistaxis. Funduscopic examination shows engorged retinal veins, and serum contains a large monoclonal immunoglobulin. Marrow biopsy reveals lymphocytes with plasmacytic differentiation. Which secreted protein most directly accounts for the increased serum viscosity?",
+   "choices": {
+    "A": "Monoclonal IgE",
+    "B": "Free lambda light chain",
+    "C": "Monoclonal IgA",
+    "D": "Pentameric IgM"
+   },
+   "key": "D",
+   "rationale": "Waldenström macroglobulinemia is lymphoplasmacytic lymphoma with **<u>monoclonal IgM</u>** secretion; the large pentameric protein can markedly increase serum viscosity.",
+   "perChoice": {
+    "A": "IgE is present at low serum concentrations and is not characteristic of this disorder.",
+    "B": "Free light chains are smaller and are more strongly associated with renal deposition or cast injury.",
+    "C": "IgA can contribute to hyperviscosity in plasma cell disorders, but the classic lymphoplasmacytic phenotype points to IgM.",
+    "D": "Correct. The pentameric IgM paraprotein is characteristic of Waldenström macroglobulinemia."
+   },
+   "provenance": "Independently authored original BMSOM study item; not an official or recalled exam question",
+   "created": "2027-01-03"
+  },
+  {
+   "id": "mrc-1564",
+   "edition": "MOCK-RECALLS",
+   "item": 1564,
+   "discipline": "Hematology",
+   "topic": "Chronic lymphocytic leukemia aberrant CD5 CD23 B cell phenotype",
+   "stem": "A 72-year-old woman has persistent absolute lymphocytosis. The smear shows many small mature-appearing lymphocytes and disrupted cells. Flow cytometry identifies a clonal CD19-positive population with faint surface immunoglobulin. Which additional phenotype most strongly supports chronic lymphocytic leukemia?",
+   "choices": {
+    "A": "CD10 and BCL6",
+    "B": "CD5 and CD23",
+    "C": "CD15 and CD30",
+    "D": "CD14 and CD64"
+   },
+   "key": "B",
+   "rationale": "Typical CLL cells coexpress B-cell markers with **<u>CD5 and CD23</u>** and usually show weak surface immunoglobulin expression.",
+   "perChoice": {
+    "A": "CD10 and BCL6 support germinal-center differentiation.",
+    "B": "Correct. Aberrant CD5 together with CD23 is a characteristic CLL immunophenotype.",
+    "C": "CD15 and CD30 are associated with classic Hodgkin lymphoma.",
+    "D": "CD14 and CD64 are monocyte-lineage markers."
+   },
+   "provenance": "Independently authored original BMSOM study item; not an official or recalled exam question",
+   "created": "2027-01-03"
+  },
+  {
+   "id": "mrc-1565",
+   "edition": "MOCK-RECALLS",
+   "item": 1565,
+   "discipline": "Hematology",
+   "topic": "Terminal deoxynucleotidyl transferase precursor lymphoid marker",
+   "stem": "A 14-year-old boy develops dyspnea and has a large anterior mediastinal mass. Biopsy reveals blasts expressing cytoplasmic CD3. A nuclear enzyme is detected that adds nucleotides to DNA during antigen-receptor diversification. Which enzyme is this?",
+   "choices": {
+    "A": "Terminal deoxynucleotidyl transferase",
+    "B": "Activation-induced cytidine deaminase",
+    "C": "DNA ligase IV",
+    "D": "Telomerase reverse transcriptase"
+   },
+   "key": "A",
+   "rationale": "**<u>Terminal deoxynucleotidyl transferase (TdT)</u>** adds nontemplated nucleotides at recombination junctions in immature lymphocytes and is a marker of lymphoblastic neoplasms.",
+   "perChoice": {
+    "A": "Correct. TdT supports an immature lymphoid phenotype and is responsible for nontemplated nucleotide addition.",
+    "B": "AID initiates somatic hypermutation and class switching in activated mature B cells.",
+    "C": "DNA ligase IV seals DNA breaks in nonhomologous end joining rather than adding nontemplated nucleotides.",
+    "D": "Telomerase extends chromosome ends, not antigen-receptor rearrangement junctions."
+   },
+   "provenance": "Independently authored original BMSOM study item; not an official or recalled exam question",
+   "created": "2027-01-03"
+  },
+  {
+   "id": "mrc-1566",
+   "edition": "MOCK-RECALLS",
+   "item": 1566,
+   "discipline": "Microbiology",
+   "topic": "HTLV1 Tax signaling adult T cell leukemia lymphoma",
+   "stem": "A 58-year-old man from a region where an enveloped retrovirus is endemic develops generalized lymphadenopathy, hypercalcemia and abnormal CD4-positive lymphocytes with multilobulated nuclei. The viral genome is integrated into host DNA, and viral Tax activity promotes transcriptional signaling. Which virus is most likely involved?",
+   "choices": {
+    "A": "Epstein–Barr virus",
+    "B": "Human herpesvirus 8",
+    "C": "Human T-lymphotropic virus 1",
+    "D": "Human immunodeficiency virus 2"
+   },
+   "key": "C",
+   "rationale": "**<u>HTLV-1</u>** infection is associated with adult T-cell leukemia/lymphoma; viral regulatory proteins, including Tax and HBZ, contribute to oncogenic signaling.",
+   "perChoice": {
+    "A": "EBV is associated with several B-cell and other lymphoid malignancies but is not a retrovirus.",
+    "B": "HHV-8 is associated with Kaposi sarcoma and primary effusion lymphoma.",
+    "C": "Correct. HTLV-1 is the characteristic etiologic retrovirus of adult T-cell leukemia/lymphoma.",
+    "D": "HIV-2 causes immunodeficiency but is not the characteristic cause of this neoplasm."
+   },
+   "provenance": "Independently authored original BMSOM study item; not an official or recalled exam question",
+   "created": "2027-01-03"
+  },
+  {
+   "id": "mrc-1567",
+   "edition": "MOCK-RECALLS",
+   "item": 1567,
+   "discipline": "Hematology",
+   "topic": "Primary myelofibrosis reactive marrow stromal fibrosis",
+   "stem": "A 66-year-old patient with early satiety and splenomegaly has anemia and circulating nucleated erythrocytes. Several red cells have a teardrop shape. Marrow aspiration is unsuccessful, and biopsy shows atypical megakaryocytes amid dense reticulin fibrosis. Which cells are chiefly responsible for depositing the fibrous matrix?",
+   "choices": {
+    "A": "Clonal mature erythrocytes",
+    "B": "Circulating mature neutrophils",
+    "C": "Neoplastic megakaryocytes",
+    "D": "Reactive marrow fibroblasts"
+   },
+   "key": "D",
+   "rationale": "In primary myelofibrosis, abnormal hematopoietic cells release profibrotic signals that stimulate **<u>reactive marrow fibroblasts</u>** to produce excess extracellular matrix.",
+   "perChoice": {
+    "A": "Mature erythrocytes cannot synthesize extracellular matrix.",
+    "B": "Circulating neutrophils are not the principal matrix-depositing cells.",
+    "C": "Aberrant megakaryocytes produce fibrogenic cytokines but are not the main matrix-producing population.",
+    "D": "Correct. Reactive fibroblasts respond to signals such as TGF-β by depositing reticulin and collagen."
+   },
+   "provenance": "Independently authored original BMSOM study item; not an official or recalled exam question",
+   "created": "2027-01-03"
+  },
+  {
+   "id": "mrc-1568",
+   "edition": "MOCK-RECALLS",
+   "item": 1568,
+   "discipline": "Hematology",
+   "topic": "MYH9 related giant platelet disorder nonmuscle myosin",
+   "stem": "A teenager has chronic thrombocytopenia, giant platelets, and pale blue inclusions in neutrophils. Several family members have sensorineural hearing loss and kidney disease. Which cellular protein is most likely abnormal?",
+   "choices": {
+    "A": "Platelet glycoprotein IIb",
+    "B": "Nonmuscle myosin heavy chain IIA",
+    "C": "Erythrocyte ankyrin",
+    "D": "Neutrophil myeloperoxidase"
+   },
+   "key": "B",
+   "rationale": "MYH9-related disease is caused by variants in **<u>nonmuscle myosin heavy chain IIA</u>** and can produce macrothrombocytopenia, leukocyte inclusions, hearing loss and renal disease.",
+   "perChoice": {
+    "A": "Glycoprotein IIb defects cause Glanzmann thrombasthenia without this multisystem phenotype.",
+    "B": "Correct. MYH9 encodes nonmuscle myosin IIA, accounting for the inherited platelet and leukocyte abnormalities.",
+    "C": "Ankyrin defects are associated with hereditary spherocytosis.",
+    "D": "Myeloperoxidase deficiency affects oxidative microbial killing, not platelet size."
+   },
+   "provenance": "Independently authored original BMSOM study item; not an official or recalled exam question",
+   "created": "2027-01-03"
+  },
+  {
+   "id": "mrc-1569",
+   "edition": "MOCK-RECALLS",
+   "item": 1569,
+   "discipline": "Histology",
+   "topic": "Pelger Huet inherited lamin B receptor hyposegmentation",
+   "stem": "A healthy adult undergoes routine blood testing. Most neutrophils have bilobed nuclei with dense mature chromatin, but leukocyte counts and antimicrobial function are normal. The same finding is present in several relatives. Which protein is most likely affected?",
+   "choices": {
+    "A": "Nuclear lamin B receptor",
+    "B": "Myeloperoxidase",
+    "C": "CD18 integrin",
+    "D": "NADPH oxidase gp91phox"
+   },
+   "key": "A",
+   "rationale": "Inherited Pelger–Huët anomaly is associated with **<u>lamin B receptor</u>** variants and characteristic neutrophil nuclear hyposegmentation.",
+   "perChoice": {
+    "A": "Correct. The lamin B receptor is involved in nuclear architecture and normal granulocyte nuclear segmentation.",
+    "B": "Myeloperoxidase catalyzes formation of hypochlorous acid during the respiratory burst.",
+    "C": "CD18 deficiency impairs leukocyte adhesion and migration.",
+    "D": "gp91phox deficiency impairs generation of reactive oxygen species."
+   },
+   "provenance": "Independently authored original BMSOM study item; not an official or recalled exam question",
+   "created": "2027-01-03"
+  },
+  {
+   "id": "mrc-1570",
+   "edition": "MOCK-RECALLS",
+   "item": 1570,
+   "discipline": "Hematology",
+   "topic": "Leukemoid reaction neutrophil alkaline phosphatase activity",
+   "stem": "A patient with severe bacterial pneumonia has a leukocyte count of 45,000/mm³, with bands and metamyelocytes. An earlier complete blood count was normal. A second patient with untreated chronic myeloid leukemia has a similar leukocyte count. Which cytochemical result would classically favor a reactive leukemoid response in the first patient?",
+   "choices": {
+    "A": "Reduced leukocyte alkaline phosphatase activity",
+    "B": "Absent myeloperoxidase in mature neutrophils",
+    "C": "Increased leukocyte alkaline phosphatase activity",
+    "D": "Increased terminal deoxynucleotidyl transferase activity"
+   },
+   "key": "C",
+   "rationale": "The classic **<u>leukocyte alkaline phosphatase score</u>** is elevated in reactive neutrophilia and often low in untreated CML; molecular testing establishes CML when suspected.",
+   "perChoice": {
+    "A": "Low leukocyte alkaline phosphatase classically favors untreated CML.",
+    "B": "Mature reactive neutrophils generally retain myeloperoxidase.",
+    "C": "Correct. Reactive neutrophilia typically has elevated leukocyte alkaline phosphatase activity.",
+    "D": "TdT is a marker of immature lymphoid precursors, not reactive mature neutrophils."
+   },
+   "provenance": "Independently authored original BMSOM study item; not an official or recalled exam question",
+   "created": "2027-01-03"
+  },
+  {
+   "id": "mrc-1571",
+   "edition": "MOCK-RECALLS",
+   "item": 1571,
+   "discipline": "Hematology",
+   "topic": "Mutant calreticulin MPL thrombopoietin receptor activation",
+   "stem": "A patient with persistent thrombocytosis has increased mature megakaryocytes in marrow and no BCR::ABL1 fusion. Sequencing reveals a frameshift in CALR. In a cell model, the mutant protein drives proliferation by activating a cytokine receptor on megakaryocytic precursors. Which receptor is involved?",
+   "choices": {
+    "A": "Erythropoietin receptor",
+    "B": "Granulocyte CSF receptor",
+    "C": "Interleukin-7 receptor",
+    "D": "Thrombopoietin receptor"
+   },
+   "key": "D",
+   "rationale": "Pathogenic CALR variants in myeloproliferative neoplasms aberrantly activate the **<u>thrombopoietin receptor (MPL)</u>**, stimulating downstream JAK–STAT signaling.",
+   "perChoice": {
+    "A": "The erythropoietin receptor mainly supports erythroid development.",
+    "B": "G-CSF receptor signaling supports granulocyte production.",
+    "C": "Interleukin-7 signaling supports lymphocyte development.",
+    "D": "Correct. Mutant calreticulin interacts with MPL and promotes ligand-independent signaling."
+   },
+   "provenance": "Independently authored original BMSOM study item; not an official or recalled exam question",
+   "created": "2027-01-03"
+  },
+  {
+   "id": "mrc-1572",
+   "edition": "MOCK-RECALLS",
+   "item": 1572,
+   "discipline": "Hematology",
+   "topic": "Lupus anticoagulant prolongs phospholipid dependent clotting assays",
+   "stem": "A patient with recurrent pregnancy loss and a previous deep venous thrombosis has an unexpectedly prolonged aPTT. Mixing with normal plasma does not correct the result, and adding excess phospholipid to a confirmatory test shortens the clotting time. What best explains the prolonged laboratory result?",
+   "choices": {
+    "A": "Isolated factor VIII deficiency",
+    "B": "Antibodies interfering with phospholipid-dependent reactions",
+    "C": "Reduced hepatic fibrinogen synthesis",
+    "D": "Excess circulating tissue plasminogen activator"
+   },
+   "key": "B",
+   "rationale": "**<u>Lupus anticoagulant</u>** interferes with phospholipid-dependent coagulation assays in vitro despite its association with thrombosis in vivo.",
+   "perChoice": {
+    "A": "A factor deficiency generally corrects with normal plasma in a mixing study.",
+    "B": "Correct. Phospholipid-dependent inhibition and its reversal by added phospholipid support lupus anticoagulant.",
+    "C": "Low fibrinogen can impair clot formation but would not produce this characteristic phospholipid dependence.",
+    "D": "Increased fibrinolysis does not explain phospholipid-dependent inhibition in the assay."
+   },
+   "provenance": "Independently authored original BMSOM study item; not an official or recalled exam question",
+   "created": "2027-01-03"
+  },
+  {
+   "id": "mrc-1573",
+   "edition": "MOCK-RECALLS",
+   "item": 1573,
+   "discipline": "Physiology",
+   "topic": "Transfusion associated circulatory overload hydrostatic pulmonary edema",
+   "stem": "An older adult with impaired left ventricular function develops dyspnea, elevated jugular venous pressure and pulmonary opacities during transfusion. Blood pressure is elevated, and the serum natriuretic peptide concentration rises from baseline. Which mechanism most directly produces the pulmonary edema?",
+   "choices": {
+    "A": "Reduced plasma colloid osmotic pressure",
+    "B": "Increased endothelial permeability",
+    "C": "Elevated pulmonary capillary hydrostatic pressure",
+    "D": "Obstructed pulmonary lymphatic drainage"
+   },
+   "key": "C",
+   "rationale": "**<u>Transfusion-associated circulatory overload</u>** raises left atrial and pulmonary venous pressures, increasing hydrostatic filtration into the lung interstitium and alveoli.",
+   "perChoice": {
+    "A": "Hypoalbuminemia can cause edema but does not explain acute volume-related pressure elevation.",
+    "B": "A permeability mechanism is more typical of transfusion-related acute lung injury.",
+    "C": "Correct. Pulmonary capillary pressure rises when left-sided filling pressures increase.",
+    "D": "Obstructed lymphatic drainage is not the primary mechanism in circulatory overload."
+   },
+   "provenance": "Independently authored original BMSOM study item; not an official or recalled exam question",
+   "created": "2027-01-03"
+  },
+  {
+   "id": "mrc-1574",
+   "edition": "MOCK-RECALLS",
+   "item": 1574,
+   "discipline": "Immunology",
+   "topic": "Anti IgA associated anaphylactic transfusion reaction",
+   "stem": "A patient with recurrent sinus infections has profoundly deficient serum immunoglobulin A. Shortly after receipt of a plasma-containing blood component, the patient develops urticaria, wheezing and hypotension without evidence of hemolysis. Which donor constituent is the most likely antigen responsible for this reaction?",
+   "choices": {
+    "A": "Donor immunoglobulin A",
+    "B": "Donor erythrocyte spectrin",
+    "C": "Donor platelet factor 4",
+    "D": "Donor complement component C9"
+   },
+   "key": "A",
+   "rationale": "In a subset of severely IgA-deficient patients with anti-IgA antibodies, exposure to **<u>donor IgA</u>** can trigger severe allergic transfusion reactions.",
+   "perChoice": {
+    "A": "Correct. Donor plasma IgA can be recognized by anti-IgA antibodies in susceptible recipients.",
+    "B": "Spectrin is an intracellular erythrocyte cytoskeletal protein and is not implicated here.",
+    "C": "PF4 contributes to immune heparin-induced thrombocytopenia, not this anti-IgA reaction.",
+    "D": "C9 forms part of the complement membrane attack complex and is not the specified antigen."
+   },
+   "provenance": "Independently authored original BMSOM study item; not an official or recalled exam question",
+   "created": "2027-01-03"
+  },
+  {
+   "id": "mrc-1575",
+   "edition": "MOCK-RECALLS",
+   "item": 1575,
+   "discipline": "Biostatistics",
+   "topic": "Friedman test related ordinal measurements multiple conditions",
+   "stem": "Investigators ask the same 30 participants to rate discomfort on a 7-point ordinal scale after each of three different experimental stimuli. Stimulus order is randomized. The investigators wish to compare ratings across all three related conditions without assuming normality. Which statistical test is most appropriate?",
+   "choices": {
+    "A": "Kruskal–Wallis test",
+    "B": "Mann–Whitney U test",
+    "C": "McNemar test",
+    "D": "Friedman test"
+   },
+   "key": "D",
+   "rationale": "The **<u>Friedman test</u>** is a rank-based nonparametric procedure for comparing three or more related measurements.",
+   "perChoice": {
+    "A": "Kruskal–Wallis compares independent groups.",
+    "B": "Mann–Whitney compares two independent groups.",
+    "C": "McNemar compares paired binary responses.",
+    "D": "Correct. Friedman accounts for related observations using within-participant ranks."
+   },
+   "provenance": "Independently authored original BMSOM study item; not an official or recalled exam question",
+   "created": "2027-01-03"
+  },
+  {
+   "id": "mrc-1576",
+   "edition": "MOCK-RECALLS",
+   "item": 1576,
+   "discipline": "Behavioral Science",
+   "topic": "Mere exposure effect repetition increases affective preference",
+   "stem": "In an experiment, volunteers briefly see a sequence of unfamiliar abstract symbols several times. Later, they rate new and previously presented symbols for pleasantness. Participants favor the previously presented symbols even though they cannot reliably identify them as familiar. Which phenomenon best explains the result?",
+   "choices": {
+    "A": "Negative reinforcement",
+    "B": "Mere exposure effect",
+    "C": "Cognitive dissonance",
+    "D": "Observational learning"
+   },
+   "key": "B",
+   "rationale": "The **<u>mere exposure effect</u>** describes increased liking of stimuli after repeated exposure, even without explicit recognition or reinforcement.",
+   "perChoice": {
+    "A": "Negative reinforcement strengthens behavior by removing an aversive consequence.",
+    "B": "Correct. Repeated exposure alone can increase positive evaluation.",
+    "C": "Cognitive dissonance arises from inconsistent beliefs, decisions or behavior.",
+    "D": "Observational learning involves acquiring behavior or information by watching others."
+   },
+   "provenance": "Independently authored original BMSOM study item; not an official or recalled exam question",
+   "created": "2027-01-03"
   }
  ]
 }
