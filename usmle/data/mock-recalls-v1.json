@@ -39145,6 +39145,486 @@
    },
    "provenance": "Independently authored original BMSOM study item; not an official or recalled exam question",
    "created": "2027-01-03"
+  },
+  {
+   "id": "mrc-1637",
+   "edition": "MOCK-RECALLS",
+   "item": 1637,
+   "discipline": "Anatomy",
+   "topic": "Zenker diverticulum Killian dehiscence hypopharyngeal weakness",
+   "stem": "A 70-year-old patient reports regurgitation of undigested food and halitosis. A contrast study demonstrates a posterior hypopharyngeal pouch immediately above the upper esophageal sphincter. Through which muscular interval does this pouch protrude?",
+   "choices": {
+    "A": "Between the middle and superior pharyngeal constrictors",
+    "B": "Between the two parts of the inferior pharyngeal constrictor",
+    "C": "Between the diaphragm and distal esophageal sphincter",
+    "D": "Between the thyrohyoid and sternothyroid muscles"
+   },
+   "key": "B",
+   "rationale": "A Zenker diverticulum protrudes through **<u>Killian dehiscence</u>**, a weak area between the thyropharyngeal and cricopharyngeal parts of the inferior pharyngeal constrictor.",
+   "perChoice": {
+    "A": "This is not the characteristic hypopharyngeal site.",
+    "B": "Correct. The interval between thyropharyngeus and cricopharyngeus is Killian dehiscence.",
+    "C": "The diaphragmatic hiatus is at the distal esophagus.",
+    "D": "These infrahyoid muscles are not the posterior pharyngeal wall defect."
+   },
+   "provenance": "Independently authored original BMSOM study item; not an official or recalled exam question",
+   "created": "2027-01-03"
+  },
+  {
+   "id": "mrc-1638",
+   "edition": "MOCK-RECALLS",
+   "item": 1638,
+   "discipline": "Pathology",
+   "topic": "Boerhaave syndrome transmural esophageal rupture",
+   "stem": "After an episode of forceful vomiting, a patient experiences severe chest pain and develops mediastinal air and a left pleural effusion. Contrast imaging shows leakage from the distal esophagus into surrounding tissues. Which tissue injury is present?",
+   "choices": {
+    "A": "Superficial mucosal tear at the gastroesophageal junction",
+    "B": "Intramural hematoma without perforation",
+    "C": "Submucosal venous dilation",
+    "D": "Full-thickness disruption of the esophageal wall"
+   },
+   "key": "D",
+   "rationale": "**<u>Boerhaave syndrome</u>** is spontaneous transmural esophageal rupture following a sharp rise in intraluminal pressure, often during vomiting.",
+   "perChoice": {
+    "A": "A Mallory–Weiss tear is typically limited to the mucosa or submucosa and causes bleeding rather than free mediastinal leakage.",
+    "B": "An intramural hematoma does not create the observed free perforation.",
+    "C": "Venous dilation describes varices.",
+    "D": "Correct. The full-thickness rupture accounts for contrast extravasation and mediastinal air."
+   },
+   "provenance": "Independently authored original BMSOM study item; not an official or recalled exam question",
+   "created": "2027-01-03"
+  },
+  {
+   "id": "mrc-1639",
+   "edition": "MOCK-RECALLS",
+   "item": 1639,
+   "discipline": "Physiology",
+   "topic": "Autoimmune atrophic gastritis compensatory hypergastrinemia",
+   "stem": "An adult has autoimmune destruction of gastric body and fundus parietal cells. Gastric acid output is markedly reduced, and circulating gastrin is elevated. Which normal regulatory relationship best explains the increase in gastrin?",
+   "choices": {
+    "A": "Loss of acid-dependent inhibition of antral gastrin release",
+    "B": "Loss of secretin-mediated pancreatic bicarbonate secretion",
+    "C": "Increased inhibition of enterochromaffin-like cells by gastrin",
+    "D": "Reduced hepatic conversion of pepsinogen to pepsin"
+   },
+   "key": "A",
+   "rationale": "**<u>Achlorhydria from autoimmune oxyntic atrophy</u>** removes acid-dependent negative feedback on gastrin secretion, normally mediated in part by antral somatostatin.",
+   "perChoice": {
+    "A": "Correct. Reduced luminal acidity removes the feedback that restrains G-cell gastrin secretion.",
+    "B": "Secretin-dependent pancreatic bicarbonate secretion is not the mechanism of this feedback.",
+    "C": "Gastrin stimulates rather than inhibits enterochromaffin-like cells.",
+    "D": "Pepsinogen is activated in the acidic stomach, not by the liver."
+   },
+   "provenance": "Independently authored original BMSOM study item; not an official or recalled exam question",
+   "created": "2027-01-03"
+  },
+  {
+   "id": "mrc-1640",
+   "edition": "MOCK-RECALLS",
+   "item": 1640,
+   "discipline": "Microbiology",
+   "topic": "Helicobacter pylori CagA type IV secretion into epithelium",
+   "stem": "A strain of a curved gram-negative bacterium isolated from the gastric mucosa delivers an effector protein into epithelial cells. The effector becomes tyrosine phosphorylated and perturbs growth signaling and cell polarity. Which bacterial protein is most associated with this process?",
+   "choices": {
+    "A": "Shiga toxin",
+    "B": "VacA",
+    "C": "CagA",
+    "D": "Pertussis toxin"
+   },
+   "key": "C",
+   "rationale": "**<u>CagA</u>** is a Helicobacter pylori virulence effector delivered through a type IV secretion system that can alter epithelial signaling and is associated with increased gastric cancer risk.",
+   "perChoice": {
+    "A": "Shiga toxin inhibits the 60S ribosomal subunit.",
+    "B": "VacA causes vacuolation and has distinct cellular effects; it is not the injected CagA effector.",
+    "C": "Correct. CagA is translocated into gastric epithelial cells and perturbs intracellular signaling.",
+    "D": "Pertussis toxin ADP-ribosylates Gi proteins."
+   },
+   "provenance": "Independently authored original BMSOM study item; not an official or recalled exam question",
+   "created": "2027-01-03"
+  },
+  {
+   "id": "mrc-1641",
+   "edition": "MOCK-RECALLS",
+   "item": 1641,
+   "discipline": "Pathology",
+   "topic": "Gastrointestinal stromal tumor KIT receptor constitutive signaling",
+   "stem": "A gastric subepithelial mass is removed from a patient with intermittent gastrointestinal bleeding. The neoplastic spindle cells express DOG1 and arise in the muscular wall. Sequencing finds an activating mutation in a receptor tyrosine kinase that normally responds to stem cell factor. Which receptor is affected?",
+   "choices": {
+    "A": "RET",
+    "B": "KIT",
+    "C": "PD-1",
+    "D": "EGFR"
+   },
+   "key": "B",
+   "rationale": "**<u>Gastrointestinal stromal tumors (GISTs)</u>** frequently harbor activating KIT mutations, with constitutive receptor tyrosine kinase signaling. A subset have PDGFRA alterations.",
+   "perChoice": {
+    "A": "RET alterations occur in other malignancies, including medullary thyroid carcinoma.",
+    "B": "Correct. KIT (CD117) activation is a characteristic driver of GIST.",
+    "C": "PD-1 is an inhibitory immune checkpoint receptor.",
+    "D": "EGFR alterations drive a subset of epithelial carcinomas but are not the usual GIST driver."
+   },
+   "provenance": "Independently authored original BMSOM study item; not an official or recalled exam question",
+   "created": "2027-01-03"
+  },
+  {
+   "id": "mrc-1642",
+   "edition": "MOCK-RECALLS",
+   "item": 1642,
+   "discipline": "Pathology",
+   "topic": "Infantile hypertrophic pyloric stenosis muscular wall hypertrophy",
+   "stem": "A 5-week-old infant develops progressively forceful nonbilious vomiting shortly after feeding and remains hungry afterward. Ultrasonography shows an elongated, narrowed pyloric canal with increased wall thickness. Which structural abnormality accounts for the obstruction?",
+   "choices": {
+    "A": "Mucosal villous atrophy",
+    "B": "Extrinsic compression by a vascular ring",
+    "C": "Atresia of the proximal jejunal lumen",
+    "D": "Hypertrophy of pyloric circular smooth muscle"
+   },
+   "key": "D",
+   "rationale": "**<u>Infantile hypertrophic pyloric stenosis</u>** results from thickening of pyloric smooth muscle, narrowing gastric outflow proximal to the entry of bile into the duodenum.",
+   "perChoice": {
+    "A": "Villous atrophy causes malabsorption, not pyloric obstruction.",
+    "B": "Vascular rings usually compress the trachea and/or esophagus.",
+    "C": "Jejunal obstruction is distal to the pylorus and usually produces bilious vomiting.",
+    "D": "Correct. Hypertrophy of the pyloric muscular layer explains the narrowed canal and nonbilious vomiting."
+   },
+   "provenance": "Independently authored original BMSOM study item; not an official or recalled exam question",
+   "created": "2027-01-03"
+  },
+  {
+   "id": "mrc-1643",
+   "edition": "MOCK-RECALLS",
+   "item": 1643,
+   "discipline": "Embryology",
+   "topic": "Hirschsprung disease absent rectoanal inhibitory reflex",
+   "stem": "An infant has a history of delayed passage of meconium and persistent severe constipation. Anorectal manometry measures pressure at the internal anal sphincter while a small balloon distends the rectum. Which response is characteristically absent in congenital distal aganglionosis?",
+   "choices": {
+    "A": "Reflex relaxation of the internal anal sphincter",
+    "B": "Voluntary contraction of the external anal sphincter",
+    "C": "Rectal wall stretch during balloon inflation",
+    "D": "Somatic sensation from perianal skin"
+   },
+   "key": "A",
+   "rationale": "In Hirschsprung disease, absent distal enteric ganglia prevent the normal **<u>rectoanal inhibitory reflex</u>**, in which rectal distension relaxes the internal anal sphincter.",
+   "perChoice": {
+    "A": "Correct. Distension normally induces enteric inhibitory signaling that relaxes the internal sphincter.",
+    "B": "External sphincter contraction is mediated by somatic pudendal pathways.",
+    "C": "Distension is the initiating physical stimulus and is not the missing reflex.",
+    "D": "Perianal cutaneous sensation is not dependent on the distal bowel enteric ganglia."
+   },
+   "provenance": "Independently authored original BMSOM study item; not an official or recalled exam question",
+   "created": "2027-01-03"
+  },
+  {
+   "id": "mrc-1644",
+   "edition": "MOCK-RECALLS",
+   "item": 1644,
+   "discipline": "Embryology",
+   "topic": "Annular pancreas ventral pancreatic bud abnormal migration",
+   "stem": "A newborn has bilious vomiting and radiographic evidence of narrowing in the second part of the duodenum. Surgery reveals a ring of pancreatic tissue encircling the narrowed segment rather than intrinsic mucosal atresia. Which embryologic abnormality best explains the condition?",
+   "choices": {
+    "A": "Persistence of the omphalomesenteric duct",
+    "B": "Failure of the hepatic diverticulum to branch",
+    "C": "Abnormal migration of ventral pancreatic tissue",
+    "D": "Persistence of the dorsal mesogastrium"
+   },
+   "key": "C",
+   "rationale": "An **<u>annular pancreas</u>** results from abnormal development and migration of ventral pancreatic tissue around the duodenum.",
+   "perChoice": {
+    "A": "Persistence of the omphalomesenteric duct can produce an ileal diverticulum or fistula.",
+    "B": "The hepatic diverticulum develops into the liver and biliary system.",
+    "C": "Correct. Aberrant ventral pancreatic tissue can encircle the second duodenal segment.",
+    "D": "The dorsal mesogastrium participates in formation of stomach-associated mesenteries."
+   },
+   "provenance": "Independently authored original BMSOM study item; not an official or recalled exam question",
+   "created": "2027-01-03"
+  },
+  {
+   "id": "mrc-1645",
+   "edition": "MOCK-RECALLS",
+   "item": 1645,
+   "discipline": "Pathology",
+   "topic": "Crohn disease transmural inflammation fistula formation",
+   "stem": "A patient with episodic abdominal pain, diarrhea and weight loss develops a tract connecting the terminal ileum to the urinary bladder. Resected bowel shows discontinuous inflamed segments and deep fissures. Which histologic feature most directly permits the fistula to form?",
+   "choices": {
+    "A": "Inflammation limited to superficial crypt epithelium",
+    "B": "Inflammation extending through the bowel wall",
+    "C": "Subepithelial collagen band thickening",
+    "D": "Villous blunting without deep ulceration"
+   },
+   "key": "B",
+   "rationale": "Crohn disease causes patchy **<u>transmural inflammation</u>** that may produce deep fissures, strictures, abscesses and fistulous tracts into adjacent organs.",
+   "perChoice": {
+    "A": "Superficial mucosal disease alone is less likely to extend into adjacent organs.",
+    "B": "Correct. Transmural inflammation can penetrate all bowel wall layers and generate fistulas.",
+    "C": "A thickened collagen band is characteristic of collagenous colitis.",
+    "D": "Villous blunting alone causes malabsorption and does not explain fistula formation."
+   },
+   "provenance": "Independently authored original BMSOM study item; not an official or recalled exam question",
+   "created": "2027-01-03"
+  },
+  {
+   "id": "mrc-1646",
+   "edition": "MOCK-RECALLS",
+   "item": 1646,
+   "discipline": "Pathology",
+   "topic": "Ulcerative colitis inflammatory pseudopolyp mucosal regeneration",
+   "stem": "A patient with longstanding continuous colonic inflammation undergoes colonoscopy. Numerous irregular islands of residual elevated mucosa are surrounded by broad shallow ulcerations. Biopsy of an island shows inflamed but non-neoplastic regenerating mucosa. Which lesion is present?",
+   "choices": {
+    "A": "Tubular adenoma",
+    "B": "Juvenile hamartomatous polyp",
+    "C": "Sessile serrated lesion",
+    "D": "Inflammatory pseudopolyp"
+   },
+   "key": "D",
+   "rationale": "**<u>Inflammatory pseudopolyps</u>** form when residual or regenerating mucosa projects between ulcers in chronic inflammatory bowel disease.",
+   "perChoice": {
+    "A": "Tubular adenomas contain dysplastic neoplastic epithelium.",
+    "B": "Juvenile polyps contain cystically dilated glands in expanded lamina propria.",
+    "C": "Sessile serrated lesions show characteristic distorted serrated crypts.",
+    "D": "Correct. Regenerating residual mucosal islands amid ulceration are inflammatory pseudopolyps."
+   },
+   "provenance": "Independently authored original BMSOM study item; not an official or recalled exam question",
+   "created": "2027-01-03"
+  },
+  {
+   "id": "mrc-1647",
+   "edition": "MOCK-RECALLS",
+   "item": 1647,
+   "discipline": "Immunology",
+   "topic": "Refractory celiac disease enteropathy associated T cell lymphoma",
+   "stem": "A patient with longstanding celiac disease develops worsening abdominal pain, weight loss and a small-bowel ulcerated mass despite a strict gluten-free diet. Biopsy shows a destructive population expressing CD3 with cytotoxic granule proteins. Which malignancy is most strongly associated with this clinical setting?",
+   "choices": {
+    "A": "Enteropathy-associated T-cell lymphoma",
+    "B": "Follicular lymphoma",
+    "C": "Mucosa-associated lymphoid tissue lymphoma",
+    "D": "Diffuse large B-cell lymphoma"
+   },
+   "key": "A",
+   "rationale": "**<u>Enteropathy-associated T-cell lymphoma</u>** is an aggressive intestinal T-cell malignancy associated with celiac disease, particularly refractory celiac disease.",
+   "perChoice": {
+    "A": "Correct. The intestinal cytotoxic T-cell phenotype and celiac association support this lymphoma.",
+    "B": "Follicular lymphoma derives from germinal-center B cells.",
+    "C": "MALT lymphoma is generally a mature B-cell neoplasm.",
+    "D": "Diffuse large B-cell lymphoma is a B-cell malignancy and does not have the specified T-cell phenotype."
+   },
+   "provenance": "Independently authored original BMSOM study item; not an official or recalled exam question",
+   "created": "2027-01-03"
+  },
+  {
+   "id": "mrc-1648",
+   "edition": "MOCK-RECALLS",
+   "item": 1648,
+   "discipline": "Genetics",
+   "topic": "Lynch syndrome MSH2 loss destabilizes MSH6 heterodimer partner",
+   "stem": "A patient with multiple relatives affected by early colorectal cancer has a tumor with microsatellite instability. Immunohistochemistry reveals absent MSH2 protein but preserved MLH1 and PMS2. Loss of MSH2 commonly destabilizes which mismatch repair partner, causing its concurrent loss on staining?",
+   "choices": {
+    "A": "MLH3",
+    "B": "PMS1",
+    "C": "MSH6",
+    "D": "DNA polymerase ε"
+   },
+   "key": "C",
+   "rationale": "The mismatch repair protein **<u>MSH2 forms the MutSα heterodimer with MSH6</u>**; loss of MSH2 commonly results in concurrent loss of MSH6 protein expression.",
+   "perChoice": {
+    "A": "MLH3 has other roles in mismatch repair and meiosis but is not MSH2's usual co-lost partner in clinical staining.",
+    "B": "PMS1 associates with MLH1 in a different complex.",
+    "C": "Correct. MSH6 stability often depends on MSH2.",
+    "D": "DNA polymerase ε participates in replication but is not the MSH2 heterodimer partner."
+   },
+   "provenance": "Independently authored original BMSOM study item; not an official or recalled exam question",
+   "created": "2027-01-03"
+  },
+  {
+   "id": "mrc-1649",
+   "edition": "MOCK-RECALLS",
+   "item": 1649,
+   "discipline": "Genetics",
+   "topic": "Serrated colorectal pathway BRAF mutation CpG island methylation",
+   "stem": "A flat proximal-colon serrated lesion is analyzed as part of a molecular study. DNA testing shows widespread promoter CpG methylation and an activating mutation of a kinase directly downstream of RAS. Which gene is frequently mutated in this pathway?",
+   "choices": {
+    "A": "SMAD4",
+    "B": "BRAF",
+    "C": "RB1",
+    "D": "CDH1"
+   },
+   "key": "B",
+   "rationale": "The serrated colorectal neoplasia pathway commonly involves **<u>activating BRAF variants</u>** and a CpG island methylator phenotype; methylation of mismatch repair genes can contribute to microsatellite instability.",
+   "perChoice": {
+    "A": "SMAD4 participates in TGF-β signaling and is altered in other colorectal progression pathways.",
+    "B": "Correct. BRAF encodes a kinase downstream of RAS and is frequently altered in the serrated pathway.",
+    "C": "RB1 regulates G1/S cell-cycle progression.",
+    "D": "CDH1 encodes E-cadherin and is linked to diffuse gastric cancer predisposition."
+   },
+   "provenance": "Independently authored original BMSOM study item; not an official or recalled exam question",
+   "created": "2027-01-03"
+  },
+  {
+   "id": "mrc-1650",
+   "edition": "MOCK-RECALLS",
+   "item": 1650,
+   "discipline": "Biochemistry",
+   "topic": "Rotor syndrome OATP1B1 OATP1B3 impaired hepatic bilirubin reuptake",
+   "stem": "An otherwise healthy adult has longstanding mild conjugated hyperbilirubinemia with normal liver enzymes. A liver biopsy has no dark pigment. Genetic testing shows loss of two hepatic sinusoidal organic anion uptake transporters. Which mechanism accounts for this disorder?",
+   "choices": {
+    "A": "Impaired bilirubin conjugation by UGT1A1",
+    "B": "Impaired bile salt export by ABCB11",
+    "C": "Increased erythrocyte heme degradation",
+    "D": "Impaired hepatocyte uptake of conjugated bilirubin"
+   },
+   "key": "D",
+   "rationale": "**<u>Rotor syndrome</u>** is caused by combined deficiency of OATP1B1 and OATP1B3, impairing hepatic uptake and storage/reuptake of conjugated bilirubin, without the characteristic dark pigmentation of Dubin–Johnson syndrome.",
+   "perChoice": {
+    "A": "UGT1A1 deficiency primarily causes unconjugated hyperbilirubinemia.",
+    "B": "ABCB11 deficiency produces a bile acid transport cholestasis.",
+    "C": "Increased heme breakdown causes unconjugated hyperbilirubinemia.",
+    "D": "Correct. Defective OATP-mediated hepatic uptake of conjugated bilirubin causes Rotor syndrome."
+   },
+   "provenance": "Independently authored original BMSOM study item; not an official or recalled exam question",
+   "created": "2027-01-03"
+  },
+  {
+   "id": "mrc-1651",
+   "edition": "MOCK-RECALLS",
+   "item": 1651,
+   "discipline": "Pathology",
+   "topic": "Budd Chiari syndrome hepatic venous outflow obstruction",
+   "stem": "A patient with a myeloproliferative disorder develops painful hepatomegaly and ascites. Imaging shows heterogeneous hepatic enhancement and enlargement of the caudate lobe; the portal vein and hepatic artery remain patent. Biopsy demonstrates marked sinusoidal congestion. Thrombosis of which vessels most likely accounts for the findings?",
+   "choices": {
+    "A": "Hepatic veins",
+    "B": "Portal vein branches",
+    "C": "Hepatic arteries",
+    "D": "Intrahepatic bile ducts"
+   },
+   "key": "A",
+   "rationale": "**<u>Budd–Chiari syndrome</u>** is hepatic venous outflow obstruction that commonly involves hepatic vein thrombosis and causes sinusoidal congestion, hepatomegaly and ascites.",
+   "perChoice": {
+    "A": "Correct. Obstruction of hepatic veins prevents drainage from the liver.",
+    "B": "Portal vein obstruction impairs inflow rather than hepatic venous outflow.",
+    "C": "Hepatic artery obstruction compromises arterial inflow.",
+    "D": "Bile duct obstruction causes cholestasis rather than vascular outflow obstruction."
+   },
+   "provenance": "Independently authored original BMSOM study item; not an official or recalled exam question",
+   "created": "2027-01-03"
+  },
+  {
+   "id": "mrc-1652",
+   "edition": "MOCK-RECALLS",
+   "item": 1652,
+   "discipline": "Pathology",
+   "topic": "Biliary atresia extrahepatic bile duct obliteration neonatal cholestasis",
+   "stem": "A 6-week-old infant has persistent jaundice, dark urine, pale stools, and predominantly conjugated hyperbilirubinemia. A liver biopsy shows portal edema and fibrosis with bile ductular proliferation and bile plugs. Operative cholangiography demonstrates an obliterated extrahepatic biliary tree. Which diagnosis is most consistent?",
+   "choices": {
+    "A": "Physiologic neonatal jaundice",
+    "B": "Gilbert syndrome",
+    "C": "Biliary atresia",
+    "D": "Hereditary spherocytosis"
+   },
+   "key": "C",
+   "rationale": "**<u>Biliary atresia</u>** is an obliterative cholangiopathy of infancy causing obstructive cholestasis, pale stools, conjugated hyperbilirubinemia, and progressive biliary fibrosis.",
+   "perChoice": {
+    "A": "Physiologic neonatal jaundice is typically unconjugated and transient.",
+    "B": "Gilbert syndrome causes mild unconjugated hyperbilirubinemia.",
+    "C": "Correct. Extrahepatic duct obliteration and obstructive neonatal cholestasis are characteristic.",
+    "D": "Hereditary spherocytosis causes hemolysis with predominantly unconjugated bilirubin elevation."
+   },
+   "provenance": "Independently authored original BMSOM study item; not an official or recalled exam question",
+   "created": "2027-01-03"
+  },
+  {
+   "id": "mrc-1653",
+   "edition": "MOCK-RECALLS",
+   "item": 1653,
+   "discipline": "Genetics",
+   "topic": "Hereditary pancreatitis PRSS1 premature trypsin activation",
+   "stem": "A child experiences recurrent attacks of acute pancreatitis. Several relatives in successive generations have similar episodes. Sequencing identifies a gain-of-function variant in cationic trypsinogen that reduces its degradation after premature activation. Which gene is affected?",
+   "choices": {
+    "A": "CFTR",
+    "B": "PRSS1",
+    "C": "SPINK1",
+    "D": "ABCB4"
+   },
+   "key": "B",
+   "rationale": "Autosomal dominant hereditary pancreatitis is classically associated with gain-of-function **<u>PRSS1</u>** variants that favor inappropriate intrapancreatic trypsin activity.",
+   "perChoice": {
+    "A": "CFTR variants can predispose to pancreatitis through impaired ductal secretion.",
+    "B": "Correct. PRSS1 encodes cationic trypsinogen.",
+    "C": "SPINK1 encodes a pancreatic trypsin inhibitor; loss of its protective activity can predispose to pancreatitis.",
+    "D": "ABCB4 is a canalicular phospholipid transporter associated with biliary disorders."
+   },
+   "provenance": "Independently authored original BMSOM study item; not an official or recalled exam question",
+   "created": "2027-01-03"
+  },
+  {
+   "id": "mrc-1654",
+   "edition": "MOCK-RECALLS",
+   "item": 1654,
+   "discipline": "Pathology",
+   "topic": "Intraductal papillary mucinous neoplasm connection to pancreatic ducts",
+   "stem": "An older patient has a cystic pancreatic lesion with dilation of the main pancreatic duct. Imaging reveals communication between the lesion and ductal system. Histology shows intraductal papillary proliferation of mucin-producing epithelium without ovarian-type stroma. Which neoplasm fits these findings?",
+   "choices": {
+    "A": "Serous cystadenoma",
+    "B": "Mucinous cystic neoplasm",
+    "C": "Solid pseudopapillary neoplasm",
+    "D": "Intraductal papillary mucinous neoplasm"
+   },
+   "key": "D",
+   "rationale": "**<u>Intraductal papillary mucinous neoplasms (IPMNs)</u>** arise in and communicate with pancreatic ducts and consist of mucin-producing neoplastic epithelium.",
+   "perChoice": {
+    "A": "Serous cystadenomas have clear glycogen-rich epithelium and usually lack duct communication.",
+    "B": "Mucinous cystic neoplasms characteristically have ovarian-type stroma and generally do not communicate with the ductal system.",
+    "C": "Solid pseudopapillary neoplasms have different solid and pseudopapillary architecture.",
+    "D": "Correct. Duct communication and intraductal papillary mucinous growth support IPMN."
+   },
+   "provenance": "Independently authored original BMSOM study item; not an official or recalled exam question",
+   "created": "2027-01-03"
+  },
+  {
+   "id": "mrc-1655",
+   "edition": "MOCK-RECALLS",
+   "item": 1655,
+   "discipline": "Biostatistics",
+   "topic": "Log rank test time to event comparison censored observations",
+   "stem": "Investigators follow two randomized treatment groups for five years. The endpoint is time to recurrence; several participants remain recurrence-free at the end of observation and others are lost to follow-up. Which test is commonly used to compare the groups' unadjusted survival distributions accounting for right-censoring?",
+   "choices": {
+    "A": "Log-rank test",
+    "B": "Paired t test",
+    "C": "McNemar test",
+    "D": "Pearson correlation"
+   },
+   "key": "A",
+   "rationale": "The **<u>log-rank test</u>** compares observed and expected events across follow-up between groups and accommodates right-censored survival data under relevant assumptions.",
+   "perChoice": {
+    "A": "Correct. The log-rank test is a standard unadjusted comparison of survival curves.",
+    "B": "A paired t test compares mean within-subject differences.",
+    "C": "McNemar evaluates paired binary outcomes without incorporating event times.",
+    "D": "Pearson correlation assesses linear association between quantitative variables."
+   },
+   "provenance": "Independently authored original BMSOM study item; not an official or recalled exam question",
+   "created": "2027-01-03"
+  },
+  {
+   "id": "mrc-1656",
+   "edition": "MOCK-RECALLS",
+   "item": 1656,
+   "discipline": "Behavioral Science",
+   "topic": "Learned helplessness prior uncontrollable outcomes later passivity",
+   "stem": "In a laboratory task, participants initially experience an unpleasant stimulus that cannot be stopped by any action. When a second task provides a reliable means of terminating the stimulus, some participants make few attempts to use it despite understanding the available controls. Which phenomenon best explains this behavior?",
+   "choices": {
+    "A": "Stimulus generalization",
+    "B": "Positive punishment",
+    "C": "Learned helplessness",
+    "D": "Operant extinction"
+   },
+   "key": "C",
+   "rationale": "**<u>Learned helplessness</u>** describes reduced attempts to control later outcomes after repeated exposure to uncontrollable aversive events.",
+   "perChoice": {
+    "A": "Stimulus generalization involves responses extending to similar stimuli, not inaction after uncontrollability.",
+    "B": "Positive punishment reduces a behavior by adding an aversive consequence contingent on that behavior.",
+    "C": "Correct. Prior uncontrollable events can reduce subsequent attempts to exert control.",
+    "D": "Operant extinction concerns discontinuation of reinforcement for a previously reinforced response."
+   },
+   "provenance": "Independently authored original BMSOM study item; not an official or recalled exam question",
+   "created": "2027-01-03"
   }
  ]
 }
