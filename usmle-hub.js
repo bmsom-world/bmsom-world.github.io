@@ -2765,7 +2765,7 @@
   var NB={
     Mock:{name:'NBMSOM',code:'NBMSOM_PRIVATE',file:'nbmsom-mock-v1.json',bank:'mock-practice',edition:'NBMSOM',re:/^nbm-\d{3,6}$/,pre:'NBMSOM-',label:'NBMSOM mock practice',sub:' questions · 1 mock assessment · Unofficial NBME-style practice'},
     Mix:{name:'Mixed set',code:'USMLE_MIXED',mix:true,label:'Mixed set'},
-    Recall:{name:'Mock Recalls',code:'MOCK_RECALLS_PUBLIC',file:'mock-recalls-v1.json',bank:'mock-recalls',edition:'MOCK-RECALLS',re:/^mrc-\d{3,6}$/,pre:'MOCKREC-',label:'Mock recalls',sub:' questions · Original recall-style practice, not real exam items'}
+    Recall:{name:'Mock Recalls',code:'MOCK_RECALLS_PUBLIC',file:'mock-recalls-v1.json',bank:'mock-recalls',edition:'MOCK-RECALLS',re:/^mrc-\d{3,6}$/,pre:'MOCKREC-',label:'Mock recalls',sub:' questions · Source-linked study reconstructions, not authenticated exam items'}
   };
   function nbBank(){return mounted&&NB[mounted.activeBank]||null;}
   function nbActive(){return !!nbBank();}
@@ -2914,11 +2914,10 @@
       }
       function pump(){while(alive()&&!failed&&active<3&&next<total){var offset=next;next+=pageSize;fetchPage(offset,0);}}
       if(recall){
-        Promise.all([
-          fetch('/usmle/data/'+nb.file,{credentials:'omit',cache:'no-store',redirect:'error',referrerPolicy:'no-referrer'}).then(function(r){if(!r.ok)throw Error('Original mock practice unavailable');return r.json();}),
-          fetch('/usmle/data/mock-recalls-figures-v1.json',{credentials:'omit',cache:'no-store',redirect:'error',referrerPolicy:'no-referrer'}).then(function(r){if(!r.ok)throw Error('Exhibits unavailable');return r.json();}).then(function(doc){if(!doc||doc.version!==1||!doc.items||typeof doc.items!=='object')throw Error('Malformed exhibits');return doc;}).catch(function(){figureWarning=true;return {items:{}};})
-        ]).then(function(docs){
-          if(!alive())return;base=nbMap(docs[0],nb);visuals=docs[1].items;corrections=docs[1].displayCorrections&&typeof docs[1].displayCorrections==='object'?docs[1].displayCorrections:{};fetchPage(0,0);
+        // Recall bank uses the existing source-audited feed only. Do not load
+        // unrelated original practice questions from the legacy static bank.
+        fetch('/usmle/data/mock-recalls-figures-v1.json',{credentials:'omit',cache:'no-store',redirect:'error',referrerPolicy:'no-referrer'}).then(function(r){if(!r.ok)throw Error('Exhibits unavailable');return r.json();}).then(function(doc){if(!doc||doc.version!==1||!doc.items||typeof doc.items!=='object')throw Error('Malformed exhibits');return doc;}).catch(function(){figureWarning=true;return {items:{}};}).then(function(doc){
+          if(!alive())return;visuals=doc.items;corrections=doc.displayCorrections&&typeof doc.displayCorrections==='object'?doc.displayCorrections:{};fetchPage(0,0);
         }).catch(fail);
       }else{
         fetch('/usmle/data/nbmsom-figures-v1.json',{credentials:'omit',cache:'no-store',redirect:'error',referrerPolicy:'no-referrer'}).then(function(r){if(!r.ok)throw Error('Exhibits unavailable');return r.json();}).then(function(doc){if(!doc||doc.version!==1||doc.bank!=='nbmsom-public-complete'||!doc.items||typeof doc.items!=='object')throw Error('Malformed exhibits');return doc;}).catch(function(){figureWarning=true;return {items:{}};}).then(function(data){if(!alive())return;visuals=data.items;corrections=data.displayCorrections&&typeof data.displayCorrections==='object'?data.displayCorrections:{};
@@ -2939,7 +2938,7 @@
       var combined=res.items,total=res.total,figureWarning=res.figureWarning;
       SUBJ=nb.code;m.subj=SUBJ;loadState();usResetView();restoreUsmleView=false;loading=false;
       show(SUBJ,combined,false);
-      $('#usSub').textContent=recall?combined.length.toLocaleString()+' Mock Recalls questions · '+total.toLocaleString()+' imported practice reconstructions + '+res.base.toLocaleString()+' original mock questions · All available'+(figureWarning?' · Figures temporarily unavailable; reload to retry':''):total.toLocaleString()+' / '+total.toLocaleString()+' NBMSOM questions · All imported questions available · Practice bank'+(figureWarning?' · Figures temporarily unavailable; reload to retry':'');
+      $('#usSub').textContent=recall?combined.length.toLocaleString()+' Mock Recalls questions · '+total.toLocaleString()+' source-linked practice reconstructions · All available'+(figureWarning?' · Figures temporarily unavailable; reload to retry':''):total.toLocaleString()+' / '+total.toLocaleString()+' NBMSOM questions · All imported questions available · Practice bank'+(figureWarning?' · Figures temporarily unavailable; reload to retry':'');
     },function(e){
       if(!current())return;loading=false;
       if(e&&e.feed){nbStatus('The '+nb.name+' question feed is unavailable. Try again.',true);return;}
