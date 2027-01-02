@@ -38185,6 +38185,486 @@
    },
    "provenance": "Independently authored original BMSOM study item; not an official or recalled exam question",
    "created": "2027-01-03"
+  },
+  {
+   "id": "mrc-1597",
+   "edition": "MOCK-RECALLS",
+   "item": 1597,
+   "discipline": "Endocrinology",
+   "topic": "Pseudohypoparathyroidism renal PTH signaling resistance",
+   "stem": "A 15-year-old girl has intermittent carpopedal spasms, shortened fourth metacarpals, and round facial features. Serum calcium is low, phosphate is high, and intact parathyroid hormone is markedly elevated. Kidney function is normal. Which abnormality most directly explains the laboratory results?",
+   "choices": {
+    "A": "Excess renal vitamin D activation",
+    "B": "Reduced parathyroid calcium sensing",
+    "C": "Increased renal phosphate filtration",
+    "D": "Impaired target-organ response to PTH"
+   },
+   "key": "D",
+   "rationale": "**<u>Pseudohypoparathyroidism</u>** involves resistance to parathyroid hormone signaling, often involving GNAS-related mechanisms, leading to hypocalcemia, hyperphosphatemia and elevated PTH.",
+   "perChoice": {
+    "A": "Increased vitamin D activation would tend to raise serum calcium.",
+    "B": "Reduced sensing can increase PTH but does not itself explain phosphate retention despite high PTH.",
+    "C": "Increased phosphate filtration alone would not account for high serum phosphate.",
+    "D": "Correct. Impaired renal response prevents appropriate phosphaturia and vitamin D activation."
+   },
+   "provenance": "Independently authored original BMSOM study item; not an official or recalled exam question",
+   "created": "2027-01-03"
+  },
+  {
+   "id": "mrc-1598",
+   "edition": "MOCK-RECALLS",
+   "item": 1598,
+   "discipline": "Genetics",
+   "topic": "MEN1 tumor suppressor menin",
+   "stem": "A 36-year-old patient is evaluated for recurrent hypercalcemia. Imaging reveals a pituitary adenoma, and a pancreatic neuroendocrine tumor is subsequently identified. A parent has similar findings. Which tumor suppressor protein is most likely affected?",
+   "choices": {
+    "A": "Menin",
+    "B": "Neurofibromin",
+    "C": "Merlin",
+    "D": "Patched-1"
+   },
+   "key": "A",
+   "rationale": "**<u>Multiple endocrine neoplasia type 1</u>** is a hereditary tumor predisposition syndrome caused by loss-of-function variants in MEN1, encoding menin.",
+   "perChoice": {
+    "A": "Correct. Menin loss predisposes to parathyroid, pituitary and pancreatic neuroendocrine tumors.",
+    "B": "Neurofibromin regulates Ras signaling in neurofibromatosis type 1.",
+    "C": "Merlin is encoded by NF2 and is associated with schwannomas.",
+    "D": "Patched-1 is a hedgehog pathway regulator associated with basal cell nevus syndrome."
+   },
+   "provenance": "Independently authored original BMSOM study item; not an official or recalled exam question",
+   "created": "2027-01-03"
+  },
+  {
+   "id": "mrc-1599",
+   "edition": "MOCK-RECALLS",
+   "item": 1599,
+   "discipline": "Genetics",
+   "topic": "MEN2 gain of function RET tyrosine kinase",
+   "stem": "A 29-year-old patient with a thyroid neuroendocrine malignancy is found to have an adrenal medullary tumor. Several relatives have had similar endocrine tumors. Which genetic alteration is most characteristic of the underlying inherited syndrome?",
+   "choices": {
+    "A": "Inactivating mutation of APC",
+    "B": "Biallelic loss of mismatch repair",
+    "C": "Activating mutation of RET",
+    "D": "Expansion of a CAG repeat"
+   },
+   "key": "C",
+   "rationale": "Multiple endocrine neoplasia type 2 results from **<u>activating germline variants in RET</u>**, a receptor tyrosine kinase.",
+   "perChoice": {
+    "A": "APC loss predisposes to familial adenomatous polyposis.",
+    "B": "Mismatch repair deficiency predisposes to Lynch syndrome.",
+    "C": "Correct. Activating RET variants predispose to medullary thyroid carcinoma and pheochromocytoma.",
+    "D": "CAG repeat expansion is associated with disorders such as Huntington disease."
+   },
+   "provenance": "Independently authored original BMSOM study item; not an official or recalled exam question",
+   "created": "2027-01-03"
+  },
+  {
+   "id": "mrc-1600",
+   "edition": "MOCK-RECALLS",
+   "item": 1600,
+   "discipline": "Pathology",
+   "topic": "Medullary thyroid carcinoma calcitonin derived amyloid",
+   "stem": "A thyroid nodule contains nests of spindle-shaped neuroendocrine cells in a stroma that stains with Congo red and exhibits apple-green birefringence. Which secreted peptide is the precursor of the local amyloid deposits?",
+   "choices": {
+    "A": "Thyroglobulin",
+    "B": "Calcitonin",
+    "C": "Parathyroid hormone",
+    "D": "Thyroid-stimulating hormone"
+   },
+   "key": "B",
+   "rationale": "Medullary thyroid carcinoma arises from parafollicular C cells; **<u>calcitonin-derived amyloid</u>** can accumulate in the tumor stroma.",
+   "perChoice": {
+    "A": "Thyroglobulin is produced by thyroid follicular cells.",
+    "B": "Correct. Calcitonin-related peptide material forms the characteristic stromal amyloid.",
+    "C": "Parathyroid hormone is secreted by parathyroid chief cells.",
+    "D": "TSH is produced by the anterior pituitary."
+   },
+   "provenance": "Independently authored original BMSOM study item; not an official or recalled exam question",
+   "created": "2027-01-03"
+  },
+  {
+   "id": "mrc-1601",
+   "edition": "MOCK-RECALLS",
+   "item": 1601,
+   "discipline": "Endocrinology",
+   "topic": "Pheochromocytoma continuous intratumoral catecholamine metabolism",
+   "stem": "A patient has episodic palpitations, diaphoresis and hypertension. Plasma catecholamine measurements fluctuate markedly between episodes, whereas O-methylated catecholamine metabolites remain elevated. Which cellular process best explains the persistence of these metabolites?",
+   "choices": {
+    "A": "Renal conversion of cortisol to cortisone",
+    "B": "Conjugation of bilirubin by hepatocytes",
+    "C": "Degradation of serotonin by platelets",
+    "D": "Continuous intracellular catecholamine O-methylation"
+   },
+   "key": "D",
+   "rationale": "In pheochromocytoma, catecholamines undergo **<u>continuous intratumoral metabolism</u>** by catechol-O-methyltransferase, producing metanephrines even when catecholamine secretion is episodic.",
+   "perChoice": {
+    "A": "Cortisol metabolism does not generate catecholamine metabolites.",
+    "B": "Bilirubin conjugation is unrelated to catecholamine metabolism.",
+    "C": "Serotonin metabolism produces different metabolites, such as 5-HIAA.",
+    "D": "Correct. Continuous O-methylation explains why metanephrines may remain elevated between secretory episodes."
+   },
+   "provenance": "Independently authored original BMSOM study item; not an official or recalled exam question",
+   "created": "2027-01-03"
+  },
+  {
+   "id": "mrc-1602",
+   "edition": "MOCK-RECALLS",
+   "item": 1602,
+   "discipline": "Biochemistry",
+   "topic": "Adrenal medullary PNMT induction by cortical cortisol",
+   "stem": "In an isolated adrenal tissue preparation, cells expressing phenylethanolamine N-methyltransferase are exposed to a hormone normally delivered at high concentration through the adrenal corticomedullary circulation. Enzyme expression rises and norepinephrine conversion to epinephrine increases. Which hormone produced this effect?",
+   "choices": {
+    "A": "Aldosterone",
+    "B": "Cortisol",
+    "C": "Glucagon",
+    "D": "Thyroxine"
+   },
+   "key": "B",
+   "rationale": "High local glucocorticoid concentrations from the adrenal cortex induce **<u>phenylethanolamine N-methyltransferase (PNMT)</u>**, promoting epinephrine synthesis in chromaffin cells.",
+   "perChoice": {
+    "A": "Aldosterone regulates sodium balance rather than being the principal PNMT-inducing hormone.",
+    "B": "Correct. Cortisol induces PNMT and contributes to adrenal medullary epinephrine production.",
+    "C": "Glucagon regulates hepatic fuel mobilization.",
+    "D": "Thyroxine regulates metabolic gene expression but is not the characteristic corticomedullary inducer."
+   },
+   "provenance": "Independently authored original BMSOM study item; not an official or recalled exam question",
+   "created": "2027-01-03"
+  },
+  {
+   "id": "mrc-1603",
+   "edition": "MOCK-RECALLS",
+   "item": 1603,
+   "discipline": "Pathology",
+   "topic": "Glucagonoma necrolytic migratory erythema",
+   "stem": "A 57-year-old man develops weight loss, new hyperglycemia, and recurrent erythematous plaques with superficial blistering and erosions around his groin and lower abdomen. Imaging reveals a pancreatic neuroendocrine tumor. Which peptide is most likely elevated?",
+   "choices": {
+    "A": "Glucagon",
+    "B": "Insulin",
+    "C": "Secretin",
+    "D": "Gastrin"
+   },
+   "key": "A",
+   "rationale": "**<u>Glucagon-secreting</u>** pancreatic alpha-cell tumors can cause hyperglycemia, weight loss and necrolytic migratory erythema.",
+   "perChoice": {
+    "A": "Correct. Glucagon excess produces the characteristic metabolic and cutaneous presentation.",
+    "B": "An insulin-secreting tumor produces hypoglycemia rather than hyperglycemia.",
+    "C": "Secretin stimulates pancreatic bicarbonate secretion and is not the hallmark of this syndrome.",
+    "D": "Gastrin excess produces acid hypersecretion and recurrent peptic ulceration."
+   },
+   "provenance": "Independently authored original BMSOM study item; not an official or recalled exam question",
+   "created": "2027-01-03"
+  },
+  {
+   "id": "mrc-1604",
+   "edition": "MOCK-RECALLS",
+   "item": 1604,
+   "discipline": "Endocrinology",
+   "topic": "VIPoma intestinal chloride secretion cAMP",
+   "stem": "A 49-year-old patient has profuse watery diarrhea that continues during fasting, profound hypokalemia and low gastric acid secretion. A pancreatic neuroendocrine tumor secretes a peptide that stimulates intestinal epithelial chloride secretion. Which intracellular messenger principally mediates this effect?",
+   "choices": {
+    "A": "Diacylglycerol",
+    "B": "Cyclic GMP",
+    "C": "Cyclic AMP",
+    "D": "Intracellular nitric oxide"
+   },
+   "key": "C",
+   "rationale": "Vasoactive intestinal peptide increases intestinal secretory activity predominantly via **<u>Gs-dependent adenylyl cyclase activation</u>** and increased cyclic AMP.",
+   "perChoice": {
+    "A": "Diacylglycerol is generated downstream of phospholipase C activation.",
+    "B": "cGMP mediates some other secretory signals, such as heat-stable enterotoxin signaling.",
+    "C": "Correct. VIP receptors activate Gs and increase cAMP-dependent electrolyte and water secretion.",
+    "D": "Nitric oxide is a diffusible signal, not the principal VIP second messenger in this context."
+   },
+   "provenance": "Independently authored original BMSOM study item; not an official or recalled exam question",
+   "created": "2027-01-03"
+  },
+  {
+   "id": "mrc-1605",
+   "edition": "MOCK-RECALLS",
+   "item": 1605,
+   "discipline": "Pathology",
+   "topic": "Somatostatinoma inhibition gallbladder contraction pancreatic enzyme output",
+   "stem": "A patient with a pancreatic neuroendocrine tumor has hyperglycemia, gallstones and steatorrhea. The secreted peptide suppresses several gastrointestinal hormones and pancreatic islet hormones. Which peptide best accounts for this constellation?",
+   "choices": {
+    "A": "Gastrin",
+    "B": "Somatostatin",
+    "C": "Glucagon",
+    "D": "Motilin"
+   },
+   "key": "B",
+   "rationale": "**<u>Somatostatinoma</u>** may cause diabetes, gallstones and steatorrhea by suppressing insulin, cholecystokinin-related gallbladder contraction and pancreatic exocrine secretion.",
+   "perChoice": {
+    "A": "Gastrin primarily stimulates acid secretion.",
+    "B": "Correct. Somatostatin broadly inhibits gastrointestinal and pancreatic secretory functions.",
+    "C": "Glucagon causes hyperglycemia and may cause characteristic skin changes.",
+    "D": "Motilin stimulates migrating motor complexes during fasting."
+   },
+   "provenance": "Independently authored original BMSOM study item; not an official or recalled exam question",
+   "created": "2027-01-03"
+  },
+  {
+   "id": "mrc-1606",
+   "edition": "MOCK-RECALLS",
+   "item": 1606,
+   "discipline": "Endocrinology",
+   "topic": "Gastrinoma secretin paradoxical gastrin response",
+   "stem": "A patient has recurring duodenal ulcers and diarrhea despite treatment. Fasting gastrin is elevated, and gastric pH is low. During an experimental diagnostic stimulation test, a gastrointestinal peptide paradoxically increases gastrin release. Which peptide was administered?",
+   "choices": {
+    "A": "Cholecystokinin",
+    "B": "Motilin",
+    "C": "Ghrelin",
+    "D": "Secretin"
+   },
+   "key": "D",
+   "rationale": "**<u>Gastrinoma</u>** cells may paradoxically release gastrin after secretin administration, whereas secretin generally inhibits normal gastric acid and gastrin responses.",
+   "perChoice": {
+    "A": "Cholecystokinin stimulates pancreatic enzyme secretion and gallbladder contraction.",
+    "B": "Motilin regulates fasting intestinal motility.",
+    "C": "Ghrelin is an orexigenic signal.",
+    "D": "Correct. Secretin can provoke a paradoxical gastrin rise in Zollinger–Ellison syndrome."
+   },
+   "provenance": "Independently authored original BMSOM study item; not an official or recalled exam question",
+   "created": "2027-01-03"
+  },
+  {
+   "id": "mrc-1607",
+   "edition": "MOCK-RECALLS",
+   "item": 1607,
+   "discipline": "Endocrinology",
+   "topic": "Severe postpartum hemorrhage anterior pituitary ischemic necrosis",
+   "stem": "A 32-year-old woman experienced severe hemorrhage during delivery. Several months later she reports inability to lactate, amenorrhea and persistent fatigue. Laboratory testing shows low concentrations of multiple anterior pituitary hormones. Which structure was most directly damaged?",
+   "choices": {
+    "A": "Anterior pituitary",
+    "B": "Posterior pituitary",
+    "C": "Suprachiasmatic nucleus",
+    "D": "Pineal gland"
+   },
+   "key": "A",
+   "rationale": "**<u>Sheehan syndrome</u>** is ischemic injury to the anterior pituitary after severe postpartum hemorrhage, producing variable deficiencies of prolactin, gonadotropins, ACTH and TSH.",
+   "perChoice": {
+    "A": "Correct. Enlargement during pregnancy and dependence on portal blood flow leave the anterior pituitary susceptible to ischemia.",
+    "B": "Posterior pituitary injury more often manifests as impaired vasopressin release.",
+    "C": "The suprachiasmatic nucleus regulates circadian rhythms.",
+    "D": "The pineal gland secretes melatonin."
+   },
+   "provenance": "Independently authored original BMSOM study item; not an official or recalled exam question",
+   "created": "2027-01-03"
+  },
+  {
+   "id": "mrc-1608",
+   "edition": "MOCK-RECALLS",
+   "item": 1608,
+   "discipline": "Anatomy",
+   "topic": "Anterior pituitary hypophyseal portal perfusion",
+   "stem": "A patient undergoes resection of a lesion involving the pituitary stalk. Blood flow through the primary capillary plexus in the median eminence is disrupted, limiting delivery of hypothalamic releasing hormones to the anterior pituitary. Which arterial branches normally give rise to this plexus?",
+   "choices": {
+    "A": "Inferior hypophyseal arteries",
+    "B": "Posterior communicating arteries",
+    "C": "Superior hypophyseal arteries",
+    "D": "Anterior choroidal arteries"
+   },
+   "key": "C",
+   "rationale": "The **<u>superior hypophyseal arteries</u>** supply the median eminence and primary portal capillary plexus that delivers hypothalamic signals to anterior pituitary cells.",
+   "perChoice": {
+    "A": "Inferior hypophyseal arteries primarily supply the posterior pituitary.",
+    "B": "Posterior communicating arteries connect internal carotid and posterior cerebral circulations.",
+    "C": "Correct. Superior hypophyseal arteries supply the primary capillary plexus of the hypophyseal portal system.",
+    "D": "Anterior choroidal arteries supply portions of the internal capsule and other deep structures."
+   },
+   "provenance": "Independently authored original BMSOM study item; not an official or recalled exam question",
+   "created": "2027-01-03"
+  },
+  {
+   "id": "mrc-1609",
+   "edition": "MOCK-RECALLS",
+   "item": 1609,
+   "discipline": "Pathology",
+   "topic": "Hashimoto thyroiditis autoantibody thyroid peroxidase",
+   "stem": "A patient presents with fatigue, constipation, and a painless firm goiter. Free thyroxine is low and TSH is elevated. Biopsy shows lymphocytic infiltration with germinal centers and oncocytic follicular cells. Which antigen is a characteristic target of circulating autoantibodies in this disorder?",
+   "choices": {
+    "A": "Sodium-potassium ATPase",
+    "B": "Thyroid peroxidase",
+    "C": "TSH β subunit",
+    "D": "Calcitonin receptor"
+   },
+   "key": "B",
+   "rationale": "Hashimoto thyroiditis is associated with antibodies to **<u>thyroid peroxidase</u>** and thyroglobulin, as well as immune-mediated destruction of thyroid follicular tissue.",
+   "perChoice": {
+    "A": "This membrane pump is not the characteristic antigen in autoimmune thyroiditis.",
+    "B": "Correct. Thyroid peroxidase is a major autoantigen in Hashimoto thyroiditis.",
+    "C": "TSH β is produced in the pituitary and is not the typical target.",
+    "D": "Calcitonin receptors are not a characteristic target in Hashimoto thyroiditis."
+   },
+   "provenance": "Independently authored original BMSOM study item; not an official or recalled exam question",
+   "created": "2027-01-03"
+  },
+  {
+   "id": "mrc-1610",
+   "edition": "MOCK-RECALLS",
+   "item": 1610,
+   "discipline": "Pathology",
+   "topic": "Riedel thyroiditis invasive fibrosing thyroid lesion",
+   "stem": "A 56-year-old woman has a hard, fixed thyroid gland and progressive compressive symptoms. Biopsy reveals dense fibrosis replacing thyroid tissue and extending into adjacent soft tissue. There is no malignant epithelial proliferation. Which diagnosis is most consistent with these findings?",
+   "choices": {
+    "A": "Subacute granulomatous thyroiditis",
+    "B": "Follicular thyroid adenoma",
+    "C": "Graves disease",
+    "D": "Riedel thyroiditis"
+   },
+   "key": "D",
+   "rationale": "**<u>Riedel thyroiditis</u>** is an uncommon fibroinflammatory disorder characterized by extensive thyroid fibrosis that may extend beyond the gland.",
+   "perChoice": {
+    "A": "Subacute granulomatous thyroiditis typically shows granulomas and giant cells around disrupted follicles.",
+    "B": "A follicular adenoma is an encapsulated neoplasm without extensive infiltrative fibrosis.",
+    "C": "Graves disease exhibits diffuse follicular hyperplasia.",
+    "D": "Correct. Riedel thyroiditis produces a hard gland with invasive fibrosis and compressive symptoms."
+   },
+   "provenance": "Independently authored original BMSOM study item; not an official or recalled exam question",
+   "created": "2027-01-03"
+  },
+  {
+   "id": "mrc-1611",
+   "edition": "MOCK-RECALLS",
+   "item": 1611,
+   "discipline": "Pathology",
+   "topic": "Follicular thyroid carcinoma requires capsular or vascular invasion",
+   "stem": "A thyroid lobectomy specimen contains an encapsulated lesion composed of uniform follicles. Fine-needle aspiration could not distinguish a follicular adenoma from a follicular carcinoma. Which histologic observation establishes a diagnosis of carcinoma in this setting?",
+   "choices": {
+    "A": "Invasion through the tumor capsule",
+    "B": "Colloid within the tumor follicles",
+    "C": "Uniform follicular epithelial nuclei",
+    "D": "A thin intact fibrous capsule"
+   },
+   "key": "A",
+   "rationale": "Distinguishing follicular thyroid carcinoma from adenoma requires demonstrating **<u>capsular and/or vascular invasion</u>**, features not reliably assessed in aspiration cytology.",
+   "perChoice": {
+    "A": "Correct. Definite capsular invasion is a diagnostic feature of follicular thyroid carcinoma.",
+    "B": "Colloid may be found in benign and malignant follicular lesions.",
+    "C": "Uniform nuclei do not establish malignancy.",
+    "D": "An intact capsule without invasion supports a benign follicular adenoma."
+   },
+   "provenance": "Independently authored original BMSOM study item; not an official or recalled exam question",
+   "created": "2027-01-03"
+  },
+  {
+   "id": "mrc-1612",
+   "edition": "MOCK-RECALLS",
+   "item": 1612,
+   "discipline": "Endocrinology",
+   "topic": "Acute Wolff Chaikoff effect iodine transient organification inhibition",
+   "stem": "A euthyroid volunteer receives a large iodide load during a physiology experiment. Thyroid hormone synthesis transiently falls even before circulating thyroid-stimulating hormone changes. Which step is acutely suppressed by excess iodide?",
+   "choices": {
+    "A": "Thyroglobulin gene transcription",
+    "B": "TSH receptor binding",
+    "C": "Iodide organification on thyroglobulin",
+    "D": "Peripheral T3 receptor binding"
+   },
+   "key": "C",
+   "rationale": "The acute **<u>Wolff–Chaikoff effect</u>** is transient suppression of thyroid iodide organification and hormone synthesis in response to excess iodide.",
+   "perChoice": {
+    "A": "This is not the primary immediate effect.",
+    "B": "Excess iodide does not principally act by preventing TSH binding.",
+    "C": "Correct. Acute high intrathyroidal iodide suppresses organification.",
+    "D": "Peripheral thyroid hormone receptor binding is not the main affected step."
+   },
+   "provenance": "Independently authored original BMSOM study item; not an official or recalled exam question",
+   "created": "2027-01-03"
+  },
+  {
+   "id": "mrc-1613",
+   "edition": "MOCK-RECALLS",
+   "item": 1613,
+   "discipline": "Pharmacology",
+   "topic": "DPP4 inhibition prolongs endogenous incretin activity",
+   "stem": "An experimental oral agent lowers postprandial glucose by reducing cleavage of endogenous gut peptides that amplify glucose-dependent insulin secretion. It does not directly bind the insulin receptor. Which enzyme is inhibited?",
+   "choices": {
+    "A": "Adenosine deaminase",
+    "B": "Dipeptidyl peptidase-4",
+    "C": "HMG-CoA reductase",
+    "D": "Pancreatic lipase"
+   },
+   "key": "B",
+   "rationale": "**<u>Dipeptidyl peptidase-4</u>** rapidly inactivates incretins such as GLP-1 and GIP. DPP-4 inhibition prolongs their activity.",
+   "perChoice": {
+    "A": "Adenosine deaminase participates in purine metabolism.",
+    "B": "Correct. DPP-4 degrades incretin peptides; its inhibition increases active incretin levels.",
+    "C": "HMG-CoA reductase is involved in cholesterol synthesis.",
+    "D": "Pancreatic lipase hydrolyzes dietary triglycerides."
+   },
+   "provenance": "Independently authored original BMSOM study item; not an official or recalled exam question",
+   "created": "2027-01-03"
+  },
+  {
+   "id": "mrc-1614",
+   "edition": "MOCK-RECALLS",
+   "item": 1614,
+   "discipline": "Endocrinology",
+   "topic": "Euglycemic hyperinsulinemic clamp glucose disposal measurement",
+   "stem": "Two groups of volunteers receive the same constant insulin infusion while variable glucose infusions maintain identical normal plasma glucose concentrations. Endogenous glucose production is suppressed in both groups. Group 1 requires a larger glucose infusion rate to maintain euglycemia. What does this indicate?",
+   "choices": {
+    "A": "Greater insulin resistance in group 1",
+    "B": "Greater glucagon secretion in group 1",
+    "C": "Reduced glucose uptake in group 1",
+    "D": "Greater insulin-mediated glucose disposal in group 1"
+   },
+   "key": "D",
+   "rationale": "Under controlled hyperinsulinemic euglycemic clamp conditions, a **<u>higher glucose infusion rate</u>** reflects greater insulin-mediated glucose disposal when endogenous glucose production is suppressed.",
+   "perChoice": {
+    "A": "Greater resistance would generally require less infused glucose at a fixed insulin concentration.",
+    "B": "Endogenous hepatic glucose production is suppressed in this experiment.",
+    "C": "Reduced uptake would require less replacement glucose.",
+    "D": "Correct. Higher glucose infusion is needed to match greater insulin-stimulated glucose utilization."
+   },
+   "provenance": "Independently authored original BMSOM study item; not an official or recalled exam question",
+   "created": "2027-01-03"
+  },
+  {
+   "id": "mrc-1615",
+   "edition": "MOCK-RECALLS",
+   "item": 1615,
+   "discipline": "Biostatistics",
+   "topic": "Youden J index diagnostic threshold comparison",
+   "stem": "Investigators compare two thresholds for a diagnostic test. At threshold 1, sensitivity is 85% and specificity is 75%. At threshold 2, sensitivity is 70% and specificity is 90%. What is the Youden J index at threshold 1?",
+   "choices": {
+    "A": "0.60",
+    "B": "0.75",
+    "C": "0.85",
+    "D": "1.60"
+   },
+   "key": "A",
+   "rationale": "**<u>Youden J</u>** = sensitivity + specificity − 1. At threshold 1, J = 0.85 + 0.75 − 1 = 0.60.",
+   "perChoice": {
+    "A": "Correct. The sum of sensitivity and specificity minus one is 0.60.",
+    "B": "This is specificity alone.",
+    "C": "This is sensitivity alone.",
+    "D": "This is the sum before subtracting one."
+   },
+   "provenance": "Independently authored original BMSOM study item; not an official or recalled exam question",
+   "created": "2027-01-03"
+  },
+  {
+   "id": "mrc-1616",
+   "edition": "MOCK-RECALLS",
+   "item": 1616,
+   "discipline": "Behavioral Science",
+   "topic": "Retrieval practice testing effect long term retention",
+   "stem": "Medical students study unfamiliar factual material for equal durations. One group rereads the material, while a second group repeatedly recalls it from memory and receives corrective feedback. A week later the second group performs better on a delayed assessment. Which learning principle most directly explains the advantage?",
+   "choices": {
+    "A": "Classical extinction",
+    "B": "Retroactive interference",
+    "C": "Testing effect",
+    "D": "Stimulus generalization"
+   },
+   "key": "C",
+   "rationale": "The **<u>testing effect</u>** describes improved long-term retention after actively retrieving information, compared with restudying alone.",
+   "perChoice": {
+    "A": "Extinction involves reduction of a learned response when reinforcement or pairing is removed.",
+    "B": "Retroactive interference occurs when later learning disrupts older memories.",
+    "C": "Correct. Retrieval practice strengthens later access to information.",
+    "D": "Generalization occurs when a learned response extends to similar stimuli."
+   },
+   "provenance": "Independently authored original BMSOM study item; not an official or recalled exam question",
+   "created": "2027-01-03"
   }
  ]
 }
