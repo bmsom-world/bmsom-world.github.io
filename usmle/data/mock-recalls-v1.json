@@ -37705,6 +37705,486 @@
    },
    "provenance": "Independently authored original BMSOM study item; not an official or recalled exam question",
    "created": "2027-01-03"
+  },
+  {
+   "id": "mrc-1577",
+   "edition": "MOCK-RECALLS",
+   "item": 1577,
+   "discipline": "Genetics",
+   "topic": "X-linked Alport syndrome type IV collagen alpha5 chain",
+   "stem": "A 15-year-old boy is evaluated for persistent microscopic hematuria and progressive sensorineural hearing impairment. His maternal uncle required dialysis at age 32. Electron microscopy of a kidney biopsy shows alternating thick and thin regions of the glomerular basement membrane with lamellation. Which protein is most likely abnormal?",
+   "choices": {
+    "A": "Type III collagen",
+    "B": "Type IV collagen α5 chain",
+    "C": "Type I collagen α1 chain",
+    "D": "Type VII collagen"
+   },
+   "key": "B",
+   "rationale": "**<u>X-linked Alport syndrome</u>** is caused by pathogenic variants in COL4A5, which encodes the α5 chain of type IV collagen in basement membranes.",
+   "perChoice": {
+    "A": "Type III collagen contributes to reticular fibers and vessel walls.",
+    "B": "Correct. COL4A5 variants explain the X-linked inheritance and the renal and auditory findings.",
+    "C": "Type I collagen is a major component of bone and tendon.",
+    "D": "Type VII collagen forms anchoring fibrils at the dermal–epidermal junction."
+   },
+   "provenance": "Independently authored original BMSOM study item; not an official or recalled exam question",
+   "created": "2027-01-03"
+  },
+  {
+   "id": "mrc-1578",
+   "edition": "MOCK-RECALLS",
+   "item": 1578,
+   "discipline": "Immunology",
+   "topic": "Anti-GBM autoantibodies against type IV collagen alpha3 NC1 domain",
+   "stem": "A 24-year-old man presents with hemoptysis, rapidly increasing creatinine, and erythrocyte casts. Immunofluorescence of a kidney biopsy shows smooth linear IgG along glomerular capillary walls. Which antigen is most commonly targeted by the pathogenic autoantibody?",
+   "choices": {
+    "A": "Proteinase 3",
+    "B": "Myeloperoxidase",
+    "C": "The α3 chain of type IV collagen",
+    "D": "Phospholipase A2 receptor"
+   },
+   "key": "C",
+   "rationale": "**<u>Anti-glomerular basement membrane disease</u>** is caused by autoantibodies against the noncollagenous domain of the α3 chain of type IV collagen, expressed in glomerular and alveolar basement membranes.",
+   "perChoice": {
+    "A": "Proteinase 3 is a target of c-ANCA in granulomatosis with polyangiitis.",
+    "B": "Myeloperoxidase is a target of p-ANCA in several small-vessel vasculitides.",
+    "C": "Correct. This shared basement membrane antigen explains pulmonary and renal involvement with linear IgG deposition.",
+    "D": "PLA2R is a target of autoantibodies in many cases of primary membranous nephropathy."
+   },
+   "provenance": "Independently authored original BMSOM study item; not an official or recalled exam question",
+   "created": "2027-01-03"
+  },
+  {
+   "id": "mrc-1579",
+   "edition": "MOCK-RECALLS",
+   "item": 1579,
+   "discipline": "Pathology",
+   "topic": "PLA2R autoantigen podocyte membranous nephropathy",
+   "stem": "A 52-year-old man develops nephrotic-range proteinuria. Kidney biopsy shows diffuse capillary wall thickening, granular IgG4 staining, and subepithelial electron-dense deposits. No infection, malignancy or medication trigger is identified. Which podocyte antigen is most commonly targeted in this setting?",
+   "choices": {
+    "A": "Phospholipase A2 receptor",
+    "B": "Proteinase 3",
+    "C": "Complement component C1q",
+    "D": "Type I collagen"
+   },
+   "key": "A",
+   "rationale": "Antibodies directed against the **<u>M-type phospholipase A2 receptor (PLA2R)</u>** on podocytes account for many cases of primary membranous nephropathy.",
+   "perChoice": {
+    "A": "Correct. Anti-PLA2R antibodies are associated with this pattern of primary membranous nephropathy.",
+    "B": "Proteinase 3 is associated with pauci-immune vasculitis.",
+    "C": "C1q participates in immune-complex complement activation but is not the typical target antigen in primary PLA2R-associated nephropathy.",
+    "D": "Type I collagen is an interstitial matrix protein rather than the characteristic podocyte antigen."
+   },
+   "provenance": "Independently authored original BMSOM study item; not an official or recalled exam question",
+   "created": "2027-01-03"
+  },
+  {
+   "id": "mrc-1580",
+   "edition": "MOCK-RECALLS",
+   "item": 1580,
+   "discipline": "Genetics",
+   "topic": "APOL1 risk alleles and focal segmental glomerulosclerosis",
+   "stem": "A 30-year-old man has heavy proteinuria and segmental sclerosis in sampled glomeruli. Genetic counseling identifies two kidney-disease-associated alleles that are more frequent in populations with ancestry from regions of sub-Saharan Africa. Which gene is most likely involved?",
+   "choices": {
+    "A": "UMOD",
+    "B": "PKHD1",
+    "C": "HNF1B",
+    "D": "APOL1"
+   },
+   "key": "D",
+   "rationale": "Two **<u>APOL1 kidney-risk alleles</u>** confer increased susceptibility to several forms of kidney disease, including focal segmental glomerulosclerosis; penetrance is incomplete.",
+   "perChoice": {
+    "A": "UMOD variants cause an autosomal dominant tubulointerstitial disorder.",
+    "B": "PKHD1 is associated with autosomal recessive polycystic kidney disease.",
+    "C": "HNF1B variants are associated with renal developmental abnormalities and diabetes.",
+    "D": "Correct. APOL1 risk variants are associated with increased risk of FSGS and other kidney phenotypes."
+   },
+   "provenance": "Independently authored original BMSOM study item; not an official or recalled exam question",
+   "created": "2027-01-03"
+  },
+  {
+   "id": "mrc-1581",
+   "edition": "MOCK-RECALLS",
+   "item": 1581,
+   "discipline": "Immunology",
+   "topic": "C3 nephritic factor stabilizes alternative pathway C3 convertase",
+   "stem": "A patient has persistent hypocomplementemia involving C3 with normal C4. Kidney biopsy shows dominant glomerular C3 deposition. Serum incubation studies show an immunoglobulin that binds the assembled C3bBb complex and prevents its normal decay. Which autoantibody is most consistent with this finding?",
+   "choices": {
+    "A": "Anti-myeloperoxidase antibody",
+    "B": "C3 nephritic factor",
+    "C": "Anti-phospholipase A2 receptor antibody",
+    "D": "Anti-glomerular basement membrane antibody"
+   },
+   "key": "B",
+   "rationale": "**<u>C3 nephritic factor</u>** stabilizes the alternative pathway C3 convertase (C3bBb), causing persistent complement activation and C3 consumption.",
+   "perChoice": {
+    "A": "Anti-myeloperoxidase antibodies are associated with pauci-immune vasculitis.",
+    "B": "Correct. C3 nephritic factor stabilizes the alternative pathway C3 convertase.",
+    "C": "Anti-PLA2R is associated with membranous nephropathy.",
+    "D": "Anti-GBM antibodies recognize basement membrane type IV collagen."
+   },
+   "provenance": "Independently authored original BMSOM study item; not an official or recalled exam question",
+   "created": "2027-01-03"
+  },
+  {
+   "id": "mrc-1582",
+   "edition": "MOCK-RECALLS",
+   "item": 1582,
+   "discipline": "Genetics",
+   "topic": "Dent disease CLCN5 proximal tubular endosomal dysfunction",
+   "stem": "A 12-year-old boy has nephrocalcinosis, hypercalciuria and persistent low-molecular-weight proteinuria despite normal serum albumin. A maternal uncle had early-onset chronic kidney disease. Patient-derived proximal tubular cells show impaired endosomal trafficking. Which inherited transporter abnormality best explains these findings?",
+   "choices": {
+    "A": "Cystic fibrosis transmembrane conductance regulator",
+    "B": "Aquaporin-2",
+    "C": "Na+/K+-ATPase α1 subunit",
+    "D": "ClC-5 chloride/proton exchanger"
+   },
+   "key": "D",
+   "rationale": "Dent disease type 1 results from CLCN5 variants affecting the **<u>ClC-5 endosomal chloride/proton exchanger</u>**, disrupting proximal tubular handling of filtered low-molecular-weight proteins.",
+   "perChoice": {
+    "A": "CFTR regulates chloride and bicarbonate movement in other epithelia.",
+    "B": "Aquaporin-2 mediates vasopressin-dependent water reabsorption.",
+    "C": "The sodium pump is important throughout the nephron but is not the specific inherited defect here.",
+    "D": "Correct. ClC-5 dysfunction impairs endosomal trafficking and proximal protein reabsorption."
+   },
+   "provenance": "Independently authored original BMSOM study item; not an official or recalled exam question",
+   "created": "2027-01-03"
+  },
+  {
+   "id": "mrc-1583",
+   "edition": "MOCK-RECALLS",
+   "item": 1583,
+   "discipline": "Biochemistry",
+   "topic": "Nephropathic cystinosis lysosomal cystine export failure",
+   "stem": "A toddler has poor growth, polyuria, phosphate wasting, and glucosuria despite normal blood glucose. Slit-lamp examination shows refractile corneal crystals. The accumulated substrate is found predominantly within lysosomes. Which transport defect causes this disorder?",
+   "choices": {
+    "A": "Cystine export from lysosomes",
+    "B": "Cystine uptake across intestinal apical membranes",
+    "C": "Cystine export from mitochondria",
+    "D": "Cysteine transport into peroxisomes"
+   },
+   "key": "A",
+   "rationale": "Nephropathic cystinosis is caused by loss of **<u>cystinosin (CTNS)</u>**, impairing lysosomal cystine export and producing crystal accumulation with proximal tubulopathy.",
+   "perChoice": {
+    "A": "Correct. Cystine accumulates in lysosomes when cystinosin is deficient.",
+    "B": "Defective renal and intestinal dibasic amino acid transport causes cystinuria, not this multisystem lysosomal disease.",
+    "C": "Mitochondrial cystine transport is not the implicated defect.",
+    "D": "Peroxisomal cysteine transport does not explain lysosomal deposition."
+   },
+   "provenance": "Independently authored original BMSOM study item; not an official or recalled exam question",
+   "created": "2027-01-03"
+  },
+  {
+   "id": "mrc-1584",
+   "edition": "MOCK-RECALLS",
+   "item": 1584,
+   "discipline": "Biochemistry",
+   "topic": "Lowe syndrome OCRL phosphatidylinositol phosphate metabolism",
+   "stem": "A male infant has congenital cataracts, hypotonia and generalized proximal tubular solute wasting. Testing identifies an X-linked variant affecting an inositol polyphosphate 5-phosphatase. Which cellular substrate belongs to the relevant signaling lipid family?",
+   "choices": {
+    "A": "Sphingomyelin",
+    "B": "Phosphatidylcholine",
+    "C": "Phosphatidylinositol 4,5-bisphosphate",
+    "D": "Cardiolipin"
+   },
+   "key": "C",
+   "rationale": "Lowe oculocerebrorenal syndrome is caused by pathogenic **<u>OCRL</u>** variants affecting a phosphoinositide 5-phosphatase that acts on phosphatidylinositol 4,5-bisphosphate.",
+   "perChoice": {
+    "A": "Sphingomyelin is a substrate of sphingomyelinases.",
+    "B": "Phosphatidylcholine is an abundant membrane phospholipid but lacks the characteristic inositol phosphate head group.",
+    "C": "Correct. PI(4,5)P₂ is a major substrate of the OCRL phosphatase.",
+    "D": "Cardiolipin is found primarily in the inner mitochondrial membrane."
+   },
+   "provenance": "Independently authored original BMSOM study item; not an official or recalled exam question",
+   "created": "2027-01-03"
+  },
+  {
+   "id": "mrc-1585",
+   "edition": "MOCK-RECALLS",
+   "item": 1585,
+   "discipline": "Renal Physiology",
+   "topic": "ROMK potassium recycling supports thick ascending limb NKCC2",
+   "stem": "A child has hypokalemic metabolic alkalosis, elevated renin activity and urinary salt wasting. In isolated thick ascending limb cells, NKCC2 abundance and intrinsic activity are normal, but its transport rate falls because potassium concentration in the tubular lumen is low. Which compensatory epithelial transport process most directly restores substrate availability for NKCC2?",
+   "choices": {
+    "A": "Basolateral chloride movement into interstitium",
+    "B": "Apical potassium recycling into tubular fluid",
+    "C": "Apical water absorption into tubular cells",
+    "D": "Basolateral potassium secretion into interstitium"
+   },
+   "key": "B",
+   "rationale": "**<u>ROMK</u>** recycles potassium into the thick ascending limb lumen, maintaining luminal potassium for NKCC2 and contributing to the lumen-positive voltage.",
+   "perChoice": {
+    "A": "Basolateral chloride exit supports salt absorption but does not supply luminal potassium.",
+    "B": "Correct. ROMK-mediated recycling returns potassium to tubular fluid where NKCC2 can reuse it.",
+    "C": "The thick ascending limb is normally poorly permeable to water.",
+    "D": "Potassium movement toward the interstitium does not replenish tubular potassium."
+   },
+   "provenance": "Independently authored original BMSOM study item; not an official or recalled exam question",
+   "created": "2027-01-03"
+  },
+  {
+   "id": "mrc-1586",
+   "edition": "MOCK-RECALLS",
+   "item": 1586,
+   "discipline": "Renal Physiology",
+   "topic": "Gitelman syndrome hypocalciuria distinguishes distal salt wasting",
+   "stem": "A 19-year-old patient with muscle cramps has normal blood pressure, hypokalemic metabolic alkalosis, and hypomagnesemia. Testing confirms salt wasting due to a distal convoluted tubule transport defect. Which additional laboratory finding is most characteristic?",
+   "choices": {
+    "A": "Hypercalciuria",
+    "B": "Hyperkalemia",
+    "C": "Hyperphosphatemia",
+    "D": "Hypocalciuria"
+   },
+   "key": "D",
+   "rationale": "**<u>Gitelman syndrome</u>** is a distal convoluted tubule salt-wasting disorder associated with hypokalemic alkalosis, hypomagnesemia and reduced urinary calcium excretion.",
+   "perChoice": {
+    "A": "Hypercalciuria is more characteristic of many thick ascending limb salt-wasting disorders.",
+    "B": "Potassium wasting leads to hypokalemia.",
+    "C": "Hyperphosphatemia is not a characteristic feature.",
+    "D": "Correct. Hypocalciuria is a classic distinguishing feature of Gitelman syndrome."
+   },
+   "provenance": "Independently authored original BMSOM study item; not an official or recalled exam question",
+   "created": "2027-01-03"
+  },
+  {
+   "id": "mrc-1587",
+   "edition": "MOCK-RECALLS",
+   "item": 1587,
+   "discipline": "Renal Physiology",
+   "topic": "Liddle syndrome impaired ENaC ubiquitination and internalization",
+   "stem": "A 16-year-old boy has hypertension, hypokalemia and metabolic alkalosis. Plasma renin activity and aldosterone are both suppressed. A variant deletes a regulatory motif in a collecting-duct sodium-channel subunit. What is the resulting cellular effect?",
+   "choices": {
+    "A": "Increased channel abundance at the apical membrane",
+    "B": "Increased mineralocorticoid receptor degradation",
+    "C": "Decreased basolateral sodium pump activity",
+    "D": "Decreased apical potassium channel conductance"
+   },
+   "key": "A",
+   "rationale": "In **<u>Liddle syndrome</u>**, impaired NEDD4-2-mediated ubiquitination and internalization of ENaC increases apical sodium channel abundance and sodium reabsorption independently of aldosterone.",
+   "perChoice": {
+    "A": "Correct. Excess surface ENaC activity produces sodium retention and enhances distal potassium secretion.",
+    "B": "Altered mineralocorticoid receptor degradation is not the defining channel defect.",
+    "C": "Reduced sodium pump activity would oppose sodium reabsorption.",
+    "D": "Reduced potassium secretion would favor hyperkalemia rather than hypokalemia."
+   },
+   "provenance": "Independently authored original BMSOM study item; not an official or recalled exam question",
+   "created": "2027-01-03"
+  },
+  {
+   "id": "mrc-1588",
+   "edition": "MOCK-RECALLS",
+   "item": 1588,
+   "discipline": "Clinical Chemistry",
+   "topic": "Cystatin C filtration marker reduced muscle mass",
+   "stem": "A patient with severe skeletal muscle wasting has a serum creatinine concentration within the laboratory reference range despite concern for impaired filtration. The clinician requests a filtration marker produced by nucleated cells that is less dependent on muscle mass. Which substance fits this description?",
+   "choices": {
+    "A": "Creatine kinase",
+    "B": "Blood urea nitrogen",
+    "C": "Cystatin C",
+    "D": "Serum myoglobin"
+   },
+   "key": "C",
+   "rationale": "**<u>Cystatin C</u>** is an endogenous low-molecular-weight protein produced by nucleated cells and filtered at the glomerulus; its concentration is less affected by muscle mass than creatinine.",
+   "perChoice": {
+    "A": "Creatine kinase is a muscle injury marker.",
+    "B": "Urea concentration is influenced by protein intake, catabolism and tubular reabsorption.",
+    "C": "Correct. Cystatin C provides an alternative estimate of filtration, although non-GFR factors can also influence it.",
+    "D": "Myoglobin reflects muscle injury and is not a routine filtration marker."
+   },
+   "provenance": "Independently authored original BMSOM study item; not an official or recalled exam question",
+   "created": "2027-01-03"
+  },
+  {
+   "id": "mrc-1589",
+   "edition": "MOCK-RECALLS",
+   "item": 1589,
+   "discipline": "Renal Physiology",
+   "topic": "Fractional excretion of urea calculation",
+   "stem": "A researcher collects simultaneous blood and urine specimens during a renal physiology study. Serum urea nitrogen is 30 mg/dL, urine urea nitrogen is 240 mg/dL, serum creatinine is 2 mg/dL, and urine creatinine is 80 mg/dL. What is the fractional excretion of urea?",
+   "choices": {
+    "A": "5%",
+    "B": "20%",
+    "C": "40%",
+    "D": "80%"
+   },
+   "key": "B",
+   "rationale": "**<u>Fractional excretion of urea</u>** = (urine urea × plasma creatinine)/(plasma urea × urine creatinine) × 100 = (240 × 2)/(30 × 80) × 100 = 20%.",
+   "perChoice": {
+    "A": "This is not the result of the clearance ratio.",
+    "B": "Correct. The calculated ratio is 0.20, or 20%.",
+    "C": "This doubles the calculated value.",
+    "D": "This is not the ratio of urea clearance to creatinine clearance."
+   },
+   "provenance": "Independently authored original BMSOM study item; not an official or recalled exam question",
+   "created": "2027-01-03"
+  },
+  {
+   "id": "mrc-1590",
+   "edition": "MOCK-RECALLS",
+   "item": 1590,
+   "discipline": "Embryology",
+   "topic": "Horseshoe kidney ascent arrested by inferior mesenteric artery",
+   "stem": "Imaging in a child with recurrent urinary infections shows renal tissue fused at the lower poles across the midline. Both kidneys lie lower than usual. During embryonic ascent, which structure typically limits further upward migration of the fused renal isthmus?",
+   "choices": {
+    "A": "Celiac trunk",
+    "B": "Superior mesenteric artery",
+    "C": "Common iliac bifurcation",
+    "D": "Inferior mesenteric artery"
+   },
+   "key": "D",
+   "rationale": "Fusion of the lower poles produces a horseshoe kidney, whose ascent is typically limited when the isthmus encounters the **<u>inferior mesenteric artery</u>**.",
+   "perChoice": {
+    "A": "The celiac trunk arises too superiorly to be the characteristic obstacle.",
+    "B": "The superior mesenteric artery is not the usual site of arrest.",
+    "C": "The iliac vessels are near the initial pelvic position but are not the characteristic limiting vessel.",
+    "D": "Correct. The inferior mesenteric artery classically arrests ascent of the fused kidney."
+   },
+   "provenance": "Independently authored original BMSOM study item; not an official or recalled exam question",
+   "created": "2027-01-03"
+  },
+  {
+   "id": "mrc-1591",
+   "edition": "MOCK-RECALLS",
+   "item": 1591,
+   "discipline": "Genetics",
+   "topic": "ADPKD polycystin primary cilium signaling",
+   "stem": "A 41-year-old patient with hypertension has multiple bilateral renal cysts and hepatic cysts. A parent has similar disease. The causal variant affects a protein complex associated with primary cilia and membrane signaling in renal epithelial cells. Which proteins form the relevant complex?",
+   "choices": {
+    "A": "Polycystin-1 and polycystin-2",
+    "B": "Nephrin and podocin",
+    "C": "Spectrin and ankyrin",
+    "D": "Desmoglein-1 and desmocollin-1"
+   },
+   "key": "A",
+   "rationale": "Autosomal dominant polycystic kidney disease most commonly involves PKD1 or PKD2 variants; their products, **<u>polycystin-1 and polycystin-2</u>**, participate in ciliary and membrane signaling.",
+   "perChoice": {
+    "A": "Correct. Polycystins are the proteins implicated in the common dominant polycystic kidney disorders.",
+    "B": "Nephrin and podocin are slit diaphragm proteins.",
+    "C": "Spectrin and ankyrin support the erythrocyte membrane skeleton.",
+    "D": "Desmogleins and desmocollins are desmosomal adhesion proteins."
+   },
+   "provenance": "Independently authored original BMSOM study item; not an official or recalled exam question",
+   "created": "2027-01-03"
+  },
+  {
+   "id": "mrc-1592",
+   "edition": "MOCK-RECALLS",
+   "item": 1592,
+   "discipline": "Pathology",
+   "topic": "Autosomal recessive polycystic kidney disease collecting duct dilation",
+   "stem": "A newborn with severe respiratory insufficiency has bilaterally enlarged kidneys. Histologic examination demonstrates elongated, radially oriented cystic spaces, and the liver shows congenital hepatic fibrosis. Which renal structures are primarily dilated?",
+   "choices": {
+    "A": "Glomerular capillary loops",
+    "B": "Proximal convoluted tubules",
+    "C": "Collecting ducts",
+    "D": "Renal pelvic calyces"
+   },
+   "key": "C",
+   "rationale": "Autosomal recessive polycystic kidney disease, associated with PKHD1 variants, produces **<u>fusiform dilation of collecting ducts</u>** and congenital hepatic fibrosis.",
+   "perChoice": {
+    "A": "Glomerular capillary loops do not produce this radial cyst pattern.",
+    "B": "Proximal tubules are not the main site of dilation in ARPKD.",
+    "C": "Correct. Elongated collecting duct dilations produce the characteristic radial architecture.",
+    "D": "Dilated calyces suggest hydronephrosis rather than this microscopic ductal abnormality."
+   },
+   "provenance": "Independently authored original BMSOM study item; not an official or recalled exam question",
+   "created": "2027-01-03"
+  },
+  {
+   "id": "mrc-1593",
+   "edition": "MOCK-RECALLS",
+   "item": 1593,
+   "discipline": "Pathology",
+   "topic": "Renal angiomyolipoma tuberous sclerosis mTOR pathway",
+   "stem": "A 25-year-old woman with facial angiofibromas and a history of seizures has a renal lesion containing mature fat, thick-walled vessels and smooth muscle. Loss of a tumor suppressor complex in this syndrome leads to increased activity of which signaling kinase complex?",
+   "choices": {
+    "A": "JAK2 tyrosine kinase",
+    "B": "mTOR complex 1",
+    "C": "Protein kinase A",
+    "D": "Glycogen synthase kinase 3β"
+   },
+   "key": "B",
+   "rationale": "Tuberous sclerosis complex results from loss of TSC1 or TSC2 function, removing restraint on Rheb-dependent **<u>mTORC1 signaling</u>**. Renal angiomyolipomas are a characteristic finding.",
+   "perChoice": {
+    "A": "JAK2 mediates cytokine and growth factor signaling but is not the complex directly deregulated by TSC1/TSC2 loss.",
+    "B": "Correct. mTORC1 becomes inappropriately activated when hamartin–tuberin restraint on Rheb is lost.",
+    "C": "Protein kinase A is activated by cyclic AMP.",
+    "D": "GSK3β participates in multiple signaling pathways but is not the direct effector of TSC loss."
+   },
+   "provenance": "Independently authored original BMSOM study item; not an official or recalled exam question",
+   "created": "2027-01-03"
+  },
+  {
+   "id": "mrc-1594",
+   "edition": "MOCK-RECALLS",
+   "item": 1594,
+   "discipline": "Pathology",
+   "topic": "Wilms tumor triphasic blastemal epithelial stromal histology",
+   "stem": "A 4-year-old child is found to have a large unilateral renal mass. Nephrectomy specimen contains primitive small blue cells, abortive tubule formation and regions of spindle-cell stroma. Which tumor best fits this combination?",
+   "choices": {
+    "A": "Renal oncocytoma",
+    "B": "Clear cell sarcoma of the kidney",
+    "C": "Renal angiomyolipoma",
+    "D": "Nephroblastoma"
+   },
+   "key": "D",
+   "rationale": "**<u>Wilms tumor (nephroblastoma)</u>** classically contains blastemal, epithelial and stromal elements that resemble developing kidney tissue.",
+   "perChoice": {
+    "A": "Oncocytoma consists of cells with abundant mitochondria-rich eosinophilic cytoplasm.",
+    "B": "Clear cell sarcoma has a distinct stromal morphology and does not classically show this triphasic pattern.",
+    "C": "Angiomyolipoma contains mature fat, smooth muscle and vessels.",
+    "D": "Correct. Nephroblastoma classically demonstrates the three described cellular elements."
+   },
+   "provenance": "Independently authored original BMSOM study item; not an official or recalled exam question",
+   "created": "2027-01-03"
+  },
+  {
+   "id": "mrc-1595",
+   "edition": "MOCK-RECALLS",
+   "item": 1595,
+   "discipline": "Biostatistics",
+   "topic": "Spectrum bias diagnostic accuracy across disease severity",
+   "stem": "A diagnostic antibody assay is validated in patients with severe, biopsy-confirmed disease and healthy volunteers. When introduced into a primary-care clinic, its sensitivity is lower among patients with earlier or milder manifestations. Which limitation of the original validation study best explains this difference?",
+   "choices": {
+    "A": "Spectrum bias",
+    "B": "Lead-time bias",
+    "C": "Recall bias",
+    "D": "Immortal time bias"
+   },
+   "key": "A",
+   "rationale": "**<u>Spectrum bias</u>** (or spectrum effects) occurs when diagnostic test performance varies with the mix of disease severity and patient characteristics; an extreme case-control sample may not represent routine practice.",
+   "perChoice": {
+    "A": "Correct. Selecting severe cases and healthy controls can overestimate performance in real-world patients with heterogeneous presentations.",
+    "B": "Lead-time bias affects survival measured from earlier detection.",
+    "C": "Recall bias concerns differential reporting of past exposures.",
+    "D": "Immortal time bias arises from misclassifying time during which an outcome cannot occur."
+   },
+   "provenance": "Independently authored original BMSOM study item; not an official or recalled exam question",
+   "created": "2027-01-03"
+  },
+  {
+   "id": "mrc-1596",
+   "edition": "MOCK-RECALLS",
+   "item": 1596,
+   "discipline": "Behavioral Science",
+   "topic": "Demand characteristics participant behavior inferred study expectation",
+   "stem": "Volunteers in an experiment are told that a new beverage may help concentration. Some infer that the investigators expect them to perform well and deliberately increase their effort on the cognitive task, independent of the beverage's pharmacologic effect. Which methodological phenomenon is most directly illustrated?",
+   "choices": {
+    "A": "Observer-expectancy effect",
+    "B": "Regression to the mean",
+    "C": "Demand characteristics",
+    "D": "Social facilitation"
+   },
+   "key": "C",
+   "rationale": "**<u>Demand characteristics</u>** are cues that permit participants to infer a study's intended hypothesis and change their behavior accordingly.",
+   "perChoice": {
+    "A": "Observer expectancy involves investigators influencing observations or participant behavior through their own expectations.",
+    "B": "Regression to the mean is a statistical tendency for extreme measurements to become less extreme on repeat testing.",
+    "C": "Correct. Participants infer the study's hypothesis and alter their performance.",
+    "D": "Social facilitation describes changes in performance due to the presence of others."
+   },
+   "provenance": "Independently authored original BMSOM study item; not an official or recalled exam question",
+   "created": "2027-01-03"
   }
  ]
 }
