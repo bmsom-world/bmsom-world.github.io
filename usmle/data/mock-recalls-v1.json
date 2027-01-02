@@ -41065,6 +41065,486 @@
    },
    "provenance": "Independently authored original BMSOM study item; not an official or recalled exam question",
    "created": "2027-01-03"
+  },
+  {
+   "id": "mrc-1717",
+   "edition": "MOCK-RECALLS",
+   "item": 1717,
+   "discipline": "Microbiology",
+   "topic": "Acute hepatitis B serologic window IgM anti HBc",
+   "stem": "A patient recovering from acute viral hepatitis has undetectable hepatitis B surface antigen and no detectable antibody to surface antigen. Aminotransferases are falling, but clinical suspicion for a recent hepatitis B infection remains high. Which serologic finding is most useful in this transitional interval?",
+   "choices": {
+    "A": "IgG antibody to hepatitis A virus",
+    "B": "IgM antibody to hepatitis B core antigen",
+    "C": "Antibody to hepatitis B surface antigen",
+    "D": "Antibody to hepatitis C envelope protein"
+   },
+   "key": "B",
+   "rationale": "During the hepatitis B serologic window, HBsAg has disappeared and anti-HBs may not yet be detectable. **<u>IgM anti-HBc</u>** supports recent acute HBV infection.",
+   "perChoice": {
+    "A": "Hepatitis A IgG usually indicates prior exposure or vaccination.",
+    "B": "Correct. IgM anti-HBc is the characteristic marker of recent hepatitis B infection during the window period.",
+    "C": "Anti-HBs has not yet become detectable in the stated interval.",
+    "D": "Hepatitis C antibodies do not diagnose recent hepatitis B infection."
+   },
+   "provenance": "Independently authored original BMSOM study item; not an official or recalled exam question",
+   "created": "2027-01-03"
+  },
+  {
+   "id": "mrc-1718",
+   "edition": "MOCK-RECALLS",
+   "item": 1718,
+   "discipline": "Microbiology",
+   "topic": "Hepatitis E severe acute disease during pregnancy",
+   "stem": "A pregnant traveler develops jaundice and marked aminotransferase elevation after consuming untreated water during an outbreak of enterically transmitted hepatitis. Several pregnant patients in the outbreak have rapidly progressive hepatic failure. Which virus is classically associated with disproportionately severe illness in pregnancy in such outbreaks?",
+   "choices": {
+    "A": "Hepatitis B virus",
+    "B": "Hepatitis C virus",
+    "C": "Hepatitis D virus",
+    "D": "Hepatitis E virus"
+   },
+   "key": "D",
+   "rationale": "Waterborne **<u>hepatitis E</u>**, particularly outbreaks involving genotype 1, is associated with increased risk of severe acute hepatitis during pregnancy.",
+   "perChoice": {
+    "A": "HBV is primarily spread by blood and body fluids.",
+    "B": "HCV is predominantly bloodborne.",
+    "C": "HDV requires concurrent HBV infection and is not typically spread in waterborne outbreaks.",
+    "D": "Correct. HEV spreads enterically and severe outcomes in pregnancy are a recognized association."
+   },
+   "provenance": "Independently authored original BMSOM study item; not an official or recalled exam question",
+   "created": "2027-01-03"
+  },
+  {
+   "id": "mrc-1719",
+   "edition": "MOCK-RECALLS",
+   "item": 1719,
+   "discipline": "Microbiology",
+   "topic": "High risk HPV E6 promotes p53 degradation",
+   "stem": "Cervical epithelial cells infected by a high-risk human papillomavirus express two viral regulatory proteins that promote inappropriate proliferation. One recruits a cellular ubiquitin ligase to facilitate degradation of a DNA damage checkpoint regulator. Which cellular protein is degraded through the E6-dependent mechanism?",
+   "choices": {
+    "A": "p53",
+    "B": "RB",
+    "C": "β-catenin",
+    "D": "CDK4"
+   },
+   "key": "A",
+   "rationale": "High-risk **<u>HPV E6</u>** associates with the cellular ubiquitin ligase E6AP and promotes degradation of p53, impairing cell-cycle arrest and apoptosis after DNA damage.",
+   "perChoice": {
+    "A": "Correct. E6-mediated p53 degradation diminishes DNA damage checkpoint responses.",
+    "B": "HPV E7 classically disrupts RB-mediated cell-cycle restraint.",
+    "C": "β-catenin participates in Wnt signaling and is regulated by other pathways.",
+    "D": "CDK4 promotes G1 progression and is not the principal target degraded by E6."
+   },
+   "provenance": "Independently authored original BMSOM study item; not an official or recalled exam question",
+   "created": "2027-01-03"
+  },
+  {
+   "id": "mrc-1720",
+   "edition": "MOCK-RECALLS",
+   "item": 1720,
+   "discipline": "Microbiology",
+   "topic": "HIV gp41 fusion viral and host membranes",
+   "stem": "In an HIV entry experiment, virions attach normally to CD4 and a chemokine coreceptor. A peptide inhibitor arrests the subsequent conformational rearrangement needed to bring the viral and cellular membranes together. Which viral protein mediates the arrested step?",
+   "choices": {
+    "A": "p24 capsid",
+    "B": "gp120 envelope protein",
+    "C": "gp41 envelope protein",
+    "D": "Nef accessory protein"
+   },
+   "key": "C",
+   "rationale": "**<u>HIV gp41</u>** undergoes conformational changes after receptor binding that bring the viral envelope and host membrane together and facilitate fusion.",
+   "perChoice": {
+    "A": "p24 is a major capsid structural protein.",
+    "B": "gp120 binds CD4 and coreceptor molecules before fusion.",
+    "C": "Correct. gp41 mediates membrane fusion following receptor engagement.",
+    "D": "Nef modifies host cell signaling and surface protein expression but does not directly catalyze membrane fusion."
+   },
+   "provenance": "Independently authored original BMSOM study item; not an official or recalled exam question",
+   "created": "2027-01-03"
+  },
+  {
+   "id": "mrc-1721",
+   "edition": "MOCK-RECALLS",
+   "item": 1721,
+   "discipline": "Microbiology",
+   "topic": "BK polyomavirus nephropathy renal transplant tubular inclusions",
+   "stem": "A kidney transplant recipient has a progressive rise in creatinine. Urinary cytology reveals enlarged epithelial cells with basophilic intranuclear inclusions. A biopsy shows viral cytopathic changes in renal tubular epithelial cells and polyomavirus large T antigen staining. Which virus is most likely?",
+   "choices": {
+    "A": "JC polyomavirus",
+    "B": "BK polyomavirus",
+    "C": "Epstein–Barr virus",
+    "D": "Parvovirus B19"
+   },
+   "key": "B",
+   "rationale": "**<u>BK polyomavirus</u>** reactivation can cause renal allograft nephropathy with intranuclear viral inclusions in tubular cells; infected epithelial cells may appear as urinary decoy cells.",
+   "perChoice": {
+    "A": "JC polyomavirus is classically associated with progressive multifocal leukoencephalopathy.",
+    "B": "Correct. BK virus has renal and urothelial tropism and may injure kidney allografts.",
+    "C": "EBV is associated with post-transplant lymphoproliferative disorders rather than this typical tubular polyomavirus cytopathy.",
+    "D": "Parvovirus B19 has tropism for erythroid precursors."
+   },
+   "provenance": "Independently authored original BMSOM study item; not an official or recalled exam question",
+   "created": "2027-01-03"
+  },
+  {
+   "id": "mrc-1722",
+   "edition": "MOCK-RECALLS",
+   "item": 1722,
+   "discipline": "Microbiology",
+   "topic": "Subacute sclerosing panencephalitis persistent measles virus",
+   "stem": "Several years after recovery from a childhood exanthem, an adolescent develops progressive cognitive decline, myoclonic jerks and worsening neurologic function. Testing reveals a high concentration of virus-specific antibodies in cerebrospinal fluid against a paramyxovirus. Persistent infection with which virus causes this delayed neurologic disorder?",
+   "choices": {
+    "A": "Measles virus",
+    "B": "Mumps virus",
+    "C": "Respiratory syncytial virus",
+    "D": "Human parainfluenza virus"
+   },
+   "key": "A",
+   "rationale": "**<u>Subacute sclerosing panencephalitis</u>** is a rare progressive neurologic complication of persistent abnormal measles virus infection, occurring years after the primary illness.",
+   "perChoice": {
+    "A": "Correct. Persistent measles virus infection is the cause of this delayed syndrome.",
+    "B": "Mumps may cause acute aseptic meningitis or encephalitis but not classic SSPE.",
+    "C": "RSV predominantly causes respiratory disease.",
+    "D": "Parainfluenza viruses commonly cause respiratory illness such as croup."
+   },
+   "provenance": "Independently authored original BMSOM study item; not an official or recalled exam question",
+   "created": "2027-01-03"
+  },
+  {
+   "id": "mrc-1723",
+   "edition": "MOCK-RECALLS",
+   "item": 1723,
+   "discipline": "Microbiology",
+   "topic": "Congenital rubella syndrome fetal infection timing malformations",
+   "stem": "An infant has bilateral cataracts, sensorineural hearing impairment and a continuous cardiac murmur caused by a patent ductus arteriosus. The mother recalls a mild febrile rash with posterior auricular lymphadenopathy early in pregnancy. Which maternal infection best explains the infant's findings?",
+   "choices": {
+    "A": "Hepatitis A virus",
+    "B": "Herpes simplex virus type 2",
+    "C": "Human parvovirus B19",
+    "D": "Rubella virus"
+   },
+   "key": "D",
+   "rationale": "**<u>Congenital rubella syndrome</u>** classically includes sensorineural hearing impairment, ocular abnormalities such as cataracts, and congenital heart disease including patent ductus arteriosus.",
+   "perChoice": {
+    "A": "Hepatitis A does not typically cause this congenital malformation pattern.",
+    "B": "Congenital HSV may injure skin, eyes, and the nervous system but is not the classic cause of this triad.",
+    "C": "Parvovirus B19 can cause fetal anemia and hydrops.",
+    "D": "Correct. Rubella infection early in pregnancy can disrupt organ development and produce the described triad."
+   },
+   "provenance": "Independently authored original BMSOM study item; not an official or recalled exam question",
+   "created": "2027-01-03"
+  },
+  {
+   "id": "mrc-1724",
+   "edition": "MOCK-RECALLS",
+   "item": 1724,
+   "discipline": "Microbiology",
+   "topic": "Congenital cytomegalovirus periventricular calcifications",
+   "stem": "A newborn with microcephaly, petechiae and hepatosplenomegaly has sensorineural hearing loss. Cranial imaging shows calcifications concentrated around the lateral ventricles. Which congenital infection is most characteristic?",
+   "choices": {
+    "A": "Toxoplasma gondii",
+    "B": "Rubella virus",
+    "C": "Cytomegalovirus",
+    "D": "Treponema pallidum"
+   },
+   "key": "C",
+   "rationale": "**<u>Congenital CMV infection</u>** may cause microcephaly, periventricular calcifications, sensorineural hearing loss, and systemic findings such as petechiae and hepatosplenomegaly.",
+   "perChoice": {
+    "A": "Congenital toxoplasmosis often produces hydrocephalus, chorioretinitis and more diffusely distributed intracranial calcifications.",
+    "B": "Rubella is classically associated with cataracts, hearing loss and cardiac malformations.",
+    "C": "Correct. Periventricular calcifications and hearing impairment are characteristic of congenital CMV.",
+    "D": "Congenital syphilis may cause rash and bone abnormalities but not this classic imaging pattern."
+   },
+   "provenance": "Independently authored original BMSOM study item; not an official or recalled exam question",
+   "created": "2027-01-03"
+  },
+  {
+   "id": "mrc-1725",
+   "edition": "MOCK-RECALLS",
+   "item": 1725,
+   "discipline": "Microbiology",
+   "topic": "Rabies encephalitis Negri neuronal cytoplasmic inclusions",
+   "stem": "A neuropathology specimen from a patient with rapidly progressive encephalitis after an infected animal bite is examined. The suspected virus is an enveloped negative-sense RNA virus with a characteristic bullet-shaped virion. Which histologic finding is classically associated with the infection?",
+   "choices": {
+    "A": "Intranuclear eosinophilic inclusions with chromatin margination",
+    "B": "Eosinophilic cytoplasmic inclusions in hippocampal neurons",
+    "C": "Perinuclear cytoplasmic inclusions in oligodendrocytes",
+    "D": "Large basophilic intranuclear inclusions in renal tubular cells"
+   },
+   "key": "B",
+   "rationale": "**<u>Negri bodies</u>** are eosinophilic intracytoplasmic inclusions associated with rabies infection, classically found in hippocampal or cerebellar neurons, although their absence does not exclude infection.",
+   "perChoice": {
+    "A": "Cowdry type A intranuclear inclusions are associated with herpesviruses.",
+    "B": "Correct. Negri bodies are classically eosinophilic neuronal cytoplasmic inclusions in rabies.",
+    "C": "Polyomavirus-associated CNS cytopathy typically involves intranuclear changes in affected oligodendrocytes.",
+    "D": "BK virus nephropathy may produce intranuclear inclusions in renal tubular epithelium."
+   },
+   "provenance": "Independently authored original BMSOM study item; not an official or recalled exam question",
+   "created": "2027-01-03"
+  },
+  {
+   "id": "mrc-1726",
+   "edition": "MOCK-RECALLS",
+   "item": 1726,
+   "discipline": "Microbiology",
+   "topic": "Histoplasma small intracellular narrow budding yeast macrophages",
+   "stem": "A person develops fever and pulmonary symptoms after exploring an old cave inhabited by bats. A lymph node biopsy shows macrophages containing numerous tiny oval yeast forms with narrow-based budding. Which fungal pathogen is most likely?",
+   "choices": {
+    "A": "Histoplasma capsulatum",
+    "B": "Blastomyces dermatitidis",
+    "C": "Coccidioides species",
+    "D": "Mucorales"
+   },
+   "key": "A",
+   "rationale": "**<u>Histoplasma capsulatum</u>** is a dimorphic fungus associated with soil enriched by bird or bat droppings; tissue forms include small intracellular yeasts within macrophages.",
+   "perChoice": {
+    "A": "Correct. Small intracellular budding yeasts in macrophages support histoplasmosis.",
+    "B": "Blastomyces typically produces larger thick-walled broad-based budding yeasts.",
+    "C": "Coccidioides produces spherules containing endospores in tissue.",
+    "D": "Mucorales form broad pauciseptate hyphae rather than tiny intracellular yeasts."
+   },
+   "provenance": "Independently authored original BMSOM study item; not an official or recalled exam question",
+   "created": "2027-01-03"
+  },
+  {
+   "id": "mrc-1727",
+   "edition": "MOCK-RECALLS",
+   "item": 1727,
+   "discipline": "Microbiology",
+   "topic": "Coccidioides tissue spherules endospores",
+   "stem": "A patient develops fever, cough and arthralgia after travel in a dry desert region. A lung tissue sample reveals large round structures containing numerous internal endospores, without budding yeast forms. Which organism produces this tissue morphology?",
+   "choices": {
+    "A": "Histoplasma capsulatum",
+    "B": "Cryptococcus neoformans",
+    "C": "Paracoccidioides species",
+    "D": "Coccidioides species"
+   },
+   "key": "D",
+   "rationale": "Coccidioides species produce distinctive large **<u>spherules containing endospores</u>** in human tissues, unlike the budding yeast forms of many other dimorphic fungi.",
+   "perChoice": {
+    "A": "Histoplasma produces small intracellular yeasts.",
+    "B": "Cryptococcus produces encapsulated budding yeasts.",
+    "C": "Paracoccidioides commonly exhibits multiple buds surrounding a mother cell.",
+    "D": "Correct. Spherules with endospores are characteristic of Coccidioides."
+   },
+   "provenance": "Independently authored original BMSOM study item; not an official or recalled exam question",
+   "created": "2027-01-03"
+  },
+  {
+   "id": "mrc-1728",
+   "edition": "MOCK-RECALLS",
+   "item": 1728,
+   "discipline": "Microbiology",
+   "topic": "Blastomyces broad based budding thick walled yeast",
+   "stem": "A patient living near a freshwater wooded region develops chronic pulmonary symptoms and verrucous skin lesions. Biopsy shows a suppurative granulomatous reaction and large thick-walled yeast cells with a single broad attachment between mother and daughter cells. Which fungus is most consistent?",
+   "choices": {
+    "A": "Sporothrix schenckii",
+    "B": "Candida albicans",
+    "C": "Blastomyces dermatitidis complex",
+    "D": "Histoplasma capsulatum"
+   },
+   "key": "C",
+   "rationale": "Blastomyces species characteristically appear as thick-walled yeasts with **<u>broad-based budding</u>** and can disseminate from pulmonary infection to skin and other organs.",
+   "perChoice": {
+    "A": "Sporothrix may show cigar-shaped yeasts and commonly causes lymphocutaneous infection.",
+    "B": "Candida may form budding yeast and pseudohyphae, but not this characteristic thick-walled broad-based pattern.",
+    "C": "Correct. Broad-based budding and pulmonary-cutaneous disease are characteristic of blastomycosis.",
+    "D": "Histoplasma yeast forms are smaller and often intracellular."
+   },
+   "provenance": "Independently authored original BMSOM study item; not an official or recalled exam question",
+   "created": "2027-01-03"
+  },
+  {
+   "id": "mrc-1729",
+   "edition": "MOCK-RECALLS",
+   "item": 1729,
+   "discipline": "Microbiology",
+   "topic": "Malassezia tinea versicolor short hyphae clustered yeast",
+   "stem": "A patient has multiple finely scaling hypopigmented and hyperpigmented patches on the upper trunk. Potassium hydroxide microscopy reveals clusters of round yeast cells mixed with short curved hyphal elements. Which organism is most likely?",
+   "choices": {
+    "A": "Trichophyton rubrum",
+    "B": "Malassezia species",
+    "C": "Microsporum canis",
+    "D": "Epidermophyton floccosum"
+   },
+   "key": "B",
+   "rationale": "**<u>Pityriasis versicolor</u>** is caused by Malassezia, a lipid-dependent yeast that may produce clustered yeasts with short hyphae on KOH preparation.",
+   "perChoice": {
+    "A": "Trichophyton typically produces septate hyphae in dermatophyte infections.",
+    "B": "Correct. Malassezia produces the characteristic mixture of round yeast clusters and short hyphae.",
+    "C": "Microsporum causes dermatophytosis, often affecting hair or skin.",
+    "D": "Epidermophyton causes dermatophyte infection rather than this yeast-associated pigmentary condition."
+   },
+   "provenance": "Independently authored original BMSOM study item; not an official or recalled exam question",
+   "created": "2027-01-03"
+  },
+  {
+   "id": "mrc-1730",
+   "edition": "MOCK-RECALLS",
+   "item": 1730,
+   "discipline": "Microbiology",
+   "topic": "Trypanosoma cruzi intracellular amastigotes chronic cardiomyopathy",
+   "stem": "A person who lived in rural South America develops dilated cardiomyopathy and severe esophageal motility dysfunction years after an endemic parasitic infection. Myocardial tissue contains intracellular nests of organisms with a nucleus and a small kinetoplast. Which parasite is most likely responsible?",
+   "choices": {
+    "A": "Trypanosoma cruzi",
+    "B": "Trypanosoma brucei",
+    "C": "Leishmania donovani",
+    "D": "Plasmodium falciparum"
+   },
+   "key": "A",
+   "rationale": "Chagas disease is caused by **<u>Trypanosoma cruzi</u>**; intracellular amastigotes infect tissues including myocardium, and chronic disease may include cardiomyopathy and gastrointestinal dysmotility.",
+   "perChoice": {
+    "A": "Correct. T. cruzi causes the described cardiac and gastrointestinal manifestations.",
+    "B": "T. brucei causes African trypanosomiasis with extracellular forms.",
+    "C": "L. donovani primarily infects reticuloendothelial macrophages in visceral leishmaniasis.",
+    "D": "P. falciparum primarily infects hepatocytes and erythrocytes."
+   },
+   "provenance": "Independently authored original BMSOM study item; not an official or recalled exam question",
+   "created": "2027-01-03"
+  },
+  {
+   "id": "mrc-1731",
+   "edition": "MOCK-RECALLS",
+   "item": 1731,
+   "discipline": "Microbiology",
+   "topic": "Echinococcus granulosus hydatid cyst daughter cysts",
+   "stem": "An adult who grew up in a sheep-raising community is found to have a multiloculated hepatic cyst containing internal daughter cysts. Examination of cyst material in a controlled laboratory setting reveals protoscolices and hooklets. Which organism causes this lesion?",
+   "choices": {
+    "A": "Taenia saginata",
+    "B": "Enterobius vermicularis",
+    "C": "Fasciola hepatica",
+    "D": "Echinococcus granulosus complex"
+   },
+   "key": "D",
+   "rationale": "Cystic echinococcosis is caused by **<u>Echinococcus granulosus</u>** sensu lato and can produce hydatid cysts containing daughter cysts, protoscolices, and hydatid sand.",
+   "perChoice": {
+    "A": "T. saginata causes intestinal tapeworm infection after ingestion of beef cysticerci.",
+    "B": "Enterobius causes pinworm infection.",
+    "C": "Fasciola is a liver fluke whose adult forms inhabit biliary passages.",
+    "D": "Correct. Echinococcus produces hydatid cysts in intermediate hosts, commonly in the liver."
+   },
+   "provenance": "Independently authored original BMSOM study item; not an official or recalled exam question",
+   "created": "2027-01-03"
+  },
+  {
+   "id": "mrc-1732",
+   "edition": "MOCK-RECALLS",
+   "item": 1732,
+   "discipline": "Microbiology",
+   "topic": "Paragonimus pulmonary fluke operculated eggs in sputum",
+   "stem": "A patient develops chronic cough and blood-streaked sputum after repeatedly eating inadequately cooked freshwater crabs. Sputum examination reveals thick-shelled operculated eggs. Which parasite is the most likely cause?",
+   "choices": {
+    "A": "Clonorchis sinensis",
+    "B": "Schistosoma mansoni",
+    "C": "Paragonimus species",
+    "D": "Diphyllobothrium species"
+   },
+   "key": "C",
+   "rationale": "**<u>Paragonimiasis</u>** is acquired by ingesting metacercariae in undercooked freshwater crustaceans; adult lung flukes may produce operculated eggs detectable in sputum or swallowed into stool.",
+   "perChoice": {
+    "A": "Clonorchis is acquired from freshwater fish and typically resides in bile ducts.",
+    "B": "Schistosoma enters through skin as cercariae and produces nonoperculated eggs.",
+    "C": "Correct. Paragonimus is a pulmonary fluke associated with ingestion of freshwater crustaceans.",
+    "D": "Diphyllobothrium is a fish tapeworm causing intestinal infection."
+   },
+   "provenance": "Independently authored original BMSOM study item; not an official or recalled exam question",
+   "created": "2027-01-03"
+  },
+  {
+   "id": "mrc-1733",
+   "edition": "MOCK-RECALLS",
+   "item": 1733,
+   "discipline": "Microbiology",
+   "topic": "Naegleria fowleri primary amoebic meningoencephalitis olfactory route",
+   "stem": "A previously healthy adolescent develops rapidly progressive meningoencephalitis shortly after swimming in warm freshwater. Fresh cerebrospinal fluid microscopy demonstrates motile amoeboid trophozoites. Which parasite is most consistent with this acute presentation?",
+   "choices": {
+    "A": "Acanthamoeba species",
+    "B": "Naegleria fowleri",
+    "C": "Entamoeba histolytica",
+    "D": "Giardia duodenalis"
+   },
+   "key": "B",
+   "rationale": "**<u>Naegleria fowleri</u>** can cause fulminant primary amoebic meningoencephalitis following exposure of the nasal passages to contaminated warm freshwater.",
+   "perChoice": {
+    "A": "Acanthamoeba more commonly causes keratitis or subacute granulomatous amoebic encephalitis.",
+    "B": "Correct. N. fowleri is the characteristic organism associated with acute primary amoebic meningoencephalitis.",
+    "C": "E. histolytica typically causes invasive colitis and liver abscesses.",
+    "D": "Giardia causes noninvasive intestinal infection."
+   },
+   "provenance": "Independently authored original BMSOM study item; not an official or recalled exam question",
+   "created": "2027-01-03"
+  },
+  {
+   "id": "mrc-1734",
+   "edition": "MOCK-RECALLS",
+   "item": 1734,
+   "discipline": "Microbiology",
+   "topic": "Enterobius vermicularis perianal adhesive tape egg diagnosis",
+   "stem": "A school-aged child has severe nocturnal perianal itching but repeated routine stool ova-and-parasite examinations are negative. The clinician suspects a helminth whose gravid females deposit eggs on perianal skin. Which organism best explains this diagnostic finding?",
+   "choices": {
+    "A": "Ascaris lumbricoides",
+    "B": "Trichuris trichiura",
+    "C": "Ancylostoma duodenale",
+    "D": "Enterobius vermicularis"
+   },
+   "key": "D",
+   "rationale": "**<u>Enterobius vermicularis</u>** deposits eggs on perianal skin, typically at night, so an adhesive tape specimen is more appropriate for egg detection than routine stool microscopy.",
+   "perChoice": {
+    "A": "Ascaris eggs are commonly detected in feces in established adult intestinal infection.",
+    "B": "Trichuris eggs are shed in feces.",
+    "C": "Hookworm eggs are typically passed in stool.",
+    "D": "Correct. Enterobius females migrate to perianal skin and deposit eggs there."
+   },
+   "provenance": "Independently authored original BMSOM study item; not an official or recalled exam question",
+   "created": "2027-01-03"
+  },
+  {
+   "id": "mrc-1735",
+   "edition": "MOCK-RECALLS",
+   "item": 1735,
+   "discipline": "Biostatistics",
+   "topic": "Per protocol analysis exclusion nonadherent randomized participants",
+   "stem": "A randomized trial assigns patients to two interventions. For one secondary analysis, investigators exclude participants who stopped their assigned intervention or crossed over to the other arm. Which analytical approach is most consistent with this strategy?",
+   "choices": {
+    "A": "Per-protocol analysis",
+    "B": "Intention-to-treat analysis",
+    "C": "Case-control analysis",
+    "D": "Sensitivity-specificity analysis"
+   },
+   "key": "A",
+   "rationale": "**<u>Per-protocol analysis</u>** includes participants who adhere to the study protocol according to prespecified criteria; unlike intention-to-treat analysis, exclusions can introduce selection bias and compromise the original randomized comparison.",
+   "perChoice": {
+    "A": "Correct. Per-protocol analysis restricts analysis based on adherence to the protocol.",
+    "B": "Intention-to-treat retains participants in their assigned groups regardless of adherence.",
+    "C": "Case-control studies select participants with and without an outcome.",
+    "D": "Sensitivity and specificity characterize diagnostic test performance, not trial adherence handling."
+   },
+   "provenance": "Independently authored original BMSOM study item; not an official or recalled exam question",
+   "created": "2027-01-03"
+  },
+  {
+   "id": "mrc-1736",
+   "edition": "MOCK-RECALLS",
+   "item": 1736,
+   "discipline": "Behavioral Science",
+   "topic": "Hindsight bias outcome knowledge perceived predictability",
+   "stem": "After an unexpected clinical outcome becomes known, a team member insists that they had always considered the eventual outcome obvious, despite contemporaneous notes showing considerable uncertainty. Which cognitive bias best explains this retrospective overestimation of predictability?",
+   "choices": {
+    "A": "Anchoring bias",
+    "B": "Optimism bias",
+    "C": "Hindsight bias",
+    "D": "Availability heuristic"
+   },
+   "key": "C",
+   "rationale": "**<u>Hindsight bias</u>** is the tendency to perceive a known outcome as more predictable or inevitable than it appeared before the event occurred.",
+   "perChoice": {
+    "A": "Anchoring involves excessive reliance on an initial piece of information.",
+    "B": "Optimism bias involves underestimating personal risk of adverse outcomes.",
+    "C": "Correct. Knowing the result distorts recall of the uncertainty that existed beforehand.",
+    "D": "Availability involves judging probability by the ease of recalling relevant examples."
+   },
+   "provenance": "Independently authored original BMSOM study item; not an official or recalled exam question",
+   "created": "2027-01-03"
   }
  ]
 }
