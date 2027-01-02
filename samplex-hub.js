@@ -1948,7 +1948,10 @@
       S.cra[cid] = { k: rec.k, t: act ? act.t : 0, logged: true };
       act = S.cra[cid];
     }
-    var past = list.length ? '<div class="sxCrPast"><b>Your rounds:</b> ' + list.map(function (x, i) {
+    /* Jan 3 (Peaches): "remove the round count here it piles up": the rounds are still
+       recorded, but the list of round chips is no longer shown on the concept card. */
+    var past = '';
+    if (false) past = list.length ? '<div class="sxCrPast"><b>Your rounds:</b> ' + list.map(function (x, i) {
       return '<span class="sxCrR' + (x.ok >= x.n ? ' s-ok' : '') + '">' + (i + 1) + '. ' + (x.k === 'm' ? 'Mistakes ' + (x.rok || 0) + '/' + (x.rn || 0) + ' fixed' : x.ok + '/' + x.n) + '</span>';
     }).join('') + '</div>' : '';
     if (!(n && done >= n)) return past;
@@ -5738,8 +5741,8 @@ function comparisonBoxes(parts, neutralFace) {
      Undone when the hub closes. */
   function sxBleed() {
     var hub = document.getElementById('sxHub');
-    var PROPS = ['max-width','width','margin-left','margin-right','margin-top','padding-left','padding-right','padding-top','border-left','border-right','border-top','border-radius','box-shadow'];
-    var VALS = ['none','auto','0','0','0','0','0','0','0','0','0','0','none'];
+    var PROPS = ['max-width','margin-left','margin-right','margin-top','padding-left','padding-right','padding-top','border-left','border-right','border-top','border-radius','box-shadow'];
+    var VALS = ['none','0','0','0','0','0','0','0','0','0','0','none'];
     document.querySelectorAll('.sxBleed').forEach(function (e) {
       if (hub && e.contains(hub)) return;
       e.classList.remove('sxBleed');
@@ -5754,7 +5757,8 @@ function comparisonBoxes(parts, neutralFace) {
       if (el !== hub) {
         el.classList.add('sxBleed');
         /* inline and important, so no page rule (even one with an id) can win */
-        PROPS.forEach(function (p, i) { if (el === document.body && p === 'width') return; el.style.setProperty(p, VALS[i], 'important'); });
+        PROPS.forEach(function (p, i) { el.style.setProperty(p, VALS[i], 'important'); });
+        if (el.style.width === 'auto') el.style.removeProperty('width');
       }
       if (el === document.body) break;
       for (var sb = el.previousElementSibling; sb; sb = sb.previousElementSibling) {
@@ -5766,7 +5770,7 @@ function comparisonBoxes(parts, neutralFace) {
         sb.classList.add('sxBleedHide'); sb.style.setProperty('display', 'none', 'important');
       }
     }
-    hub.style.setProperty('margin-left', '0', 'important'); hub.style.setProperty('margin-right', '0', 'important'); hub.style.setProperty('max-width', 'none', 'important');
+    hub.style.setProperty('margin-left', '0', 'important'); hub.style.setProperty('margin-right', '0', 'important'); hub.style.setProperty('max-width', '100%', 'important'); hub.style.setProperty('min-width', '0', 'important'); hub.style.setProperty('box-sizing', 'border-box', 'important');
   }
   function all(resumeTopic) {
     try { sxBleed(); } catch (e) {}
