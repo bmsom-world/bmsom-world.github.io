@@ -40585,6 +40585,486 @@
    },
    "provenance": "Independently authored original BMSOM study item; not an official or recalled exam question",
    "created": "2027-01-03"
+  },
+  {
+   "id": "mrc-1697",
+   "edition": "MOCK-RECALLS",
+   "item": 1697,
+   "discipline": "Microbiology",
+   "topic": "Poststreptococcal glomerulonephritis anti DNase B after skin infection",
+   "stem": "A 7-year-old develops periorbital edema and dark urine three weeks after impetigo. Serum complement C3 is reduced, and urine microscopy shows erythrocyte casts. Antistreptolysin O titer is not elevated. Which additional serologic marker best supports a recent group A streptococcal skin infection?",
+   "choices": {
+    "A": "Anti-DNase B",
+    "B": "Anti-double-stranded DNA",
+    "C": "Antimitochondrial antibody",
+    "D": "Anticentromere antibody"
+   },
+   "key": "A",
+   "rationale": "**<u>Anti-DNase B</u>** is useful for documenting recent group A streptococcal infection, particularly following skin infections in which the antistreptolysin O response may be weak.",
+   "perChoice": {
+    "A": "Correct. A rise in anti-DNase B supports recent streptococcal exposure after impetigo.",
+    "B": "Anti-dsDNA is associated with systemic lupus erythematosus.",
+    "C": "Antimitochondrial antibodies are associated with primary biliary cholangitis.",
+    "D": "Anticentromere antibodies are associated with limited cutaneous systemic sclerosis."
+   },
+   "provenance": "Independently authored original BMSOM study item; not an official or recalled exam question",
+   "created": "2027-01-03"
+  },
+  {
+   "id": "mrc-1698",
+   "edition": "MOCK-RECALLS",
+   "item": 1698,
+   "discipline": "Microbiology",
+   "topic": "Group B streptococcus CAMP synergistic hemolysis",
+   "stem": "A neonatal blood culture grows catalase-negative gram-positive cocci in chains. On blood agar, enhanced arrowhead-shaped hemolysis appears where the isolate is streaked perpendicular to a beta-lysin-producing Staphylococcus aureus strain. Which organism is most consistent with this result?",
+   "choices": {
+    "A": "Streptococcus pneumoniae",
+    "B": "Streptococcus agalactiae",
+    "C": "Enterococcus faecium",
+    "D": "Streptococcus pyogenes"
+   },
+   "key": "B",
+   "rationale": "**<u>Group B Streptococcus (Streptococcus agalactiae)</u>** produces CAMP factor, which synergizes with staphylococcal beta-lysin to produce enhanced hemolysis.",
+   "perChoice": {
+    "A": "Pneumococcus is typically alpha-hemolytic and optochin-sensitive.",
+    "B": "Correct. S. agalactiae is characteristically CAMP-positive.",
+    "C": "Enterococci are identified by other biochemical characteristics, such as bile-esculin hydrolysis.",
+    "D": "S. pyogenes is group A streptococcus and is not characteristically CAMP-positive."
+   },
+   "provenance": "Independently authored original BMSOM study item; not an official or recalled exam question",
+   "created": "2027-01-03"
+  },
+  {
+   "id": "mrc-1699",
+   "edition": "MOCK-RECALLS",
+   "item": 1699,
+   "discipline": "Microbiology",
+   "topic": "Staphylococcus saprophyticus novobiocin resistance urinary pathogen",
+   "stem": "A young adult has dysuria and urinary frequency. Urine culture yields catalase-positive, coagulase-negative gram-positive cocci. The organism grows around a novobiocin disk under standard susceptibility testing conditions. Which species best fits?",
+   "choices": {
+    "A": "Staphylococcus epidermidis",
+    "B": "Staphylococcus aureus",
+    "C": "Streptococcus agalactiae",
+    "D": "Staphylococcus saprophyticus"
+   },
+   "key": "D",
+   "rationale": "**<u>Staphylococcus saprophyticus</u>** is a coagulase-negative staphylococcus associated with uncomplicated cystitis and is classically novobiocin-resistant.",
+   "perChoice": {
+    "A": "S. epidermidis is generally novobiocin-susceptible.",
+    "B": "S. aureus is usually coagulase-positive.",
+    "C": "S. agalactiae is catalase-negative and forms chains.",
+    "D": "Correct. The urine isolate's coagulase-negative, novobiocin-resistant phenotype supports S. saprophyticus."
+   },
+   "provenance": "Independently authored original BMSOM study item; not an official or recalled exam question",
+   "created": "2027-01-03"
+  },
+  {
+   "id": "mrc-1700",
+   "edition": "MOCK-RECALLS",
+   "item": 1700,
+   "discipline": "Microbiology",
+   "topic": "Streptococcus gallolyticus bacteremia association colorectal neoplasia",
+   "stem": "An older adult has subacute infective endocarditis. Multiple blood cultures grow Streptococcus gallolyticus, formerly classified within the S. bovis group. This organism's association with which additional condition is particularly important?",
+   "choices": {
+    "A": "Renal angiomyolipoma",
+    "B": "Cervical squamous dysplasia",
+    "C": "Colorectal neoplasia",
+    "D": "Benign thyroid nodules"
+   },
+   "key": "C",
+   "rationale": "**<u>S. gallolyticus bacteremia and endocarditis</u>** are associated with colorectal adenomas and carcinomas.",
+   "perChoice": {
+    "A": "Renal angiomyolipoma is associated with tuberous sclerosis complex.",
+    "B": "Cervical dysplasia is often associated with high-risk HPV infection.",
+    "C": "Correct. Colorectal neoplasia is the characteristic association with S. gallolyticus bacteremia.",
+    "D": "Thyroid nodules are not a recognized characteristic association."
+   },
+   "provenance": "Independently authored original BMSOM study item; not an official or recalled exam question",
+   "created": "2027-01-03"
+  },
+  {
+   "id": "mrc-1701",
+   "edition": "MOCK-RECALLS",
+   "item": 1701,
+   "discipline": "Microbiology",
+   "topic": "Actinomyces cervicofacial infection sulfur granules anaerobic branching rods",
+   "stem": "A patient develops a slowly progressive firm mandibular mass after dental extraction. Several sinus tracts drain material containing yellow granules. Microscopic examination reveals filamentous branching gram-positive bacteria that grow anaerobically and are not acid-fast. Which organism is most likely?",
+   "choices": {
+    "A": "Nocardia asteroides complex",
+    "B": "Actinomyces israelii",
+    "C": "Mycobacterium marinum",
+    "D": "Corynebacterium diphtheriae"
+   },
+   "key": "B",
+   "rationale": "**<u>Actinomycosis</u>** is a chronic invasive infection caused by anaerobic or microaerophilic branching gram-positive bacteria, often producing draining sinus tracts with sulfur granules.",
+   "perChoice": {
+    "A": "Nocardia is aerobic and may be weakly acid-fast.",
+    "B": "Correct. Actinomyces is a characteristic cause of cervicofacial infection after disruption of oral mucosa.",
+    "C": "M. marinum causes skin infections associated with aquatic exposure.",
+    "D": "C. diphtheriae is a pleomorphic gram-positive rod but does not cause this branching anaerobic infection."
+   },
+   "provenance": "Independently authored original BMSOM study item; not an official or recalled exam question",
+   "created": "2027-01-03"
+  },
+  {
+   "id": "mrc-1702",
+   "edition": "MOCK-RECALLS",
+   "item": 1702,
+   "discipline": "Microbiology",
+   "topic": "Nocardiosis aerobic weakly acid fast branching filaments",
+   "stem": "A transplant recipient develops a cavitary pulmonary lesion and a brain abscess. Respiratory specimens contain branching filamentous gram-positive bacteria that retain stain on a modified acid-fast preparation. Which organism is most consistent?",
+   "choices": {
+    "A": "Nocardia species",
+    "B": "Actinomyces species",
+    "C": "Pneumocystis jirovecii",
+    "D": "Streptomyces griseus"
+   },
+   "key": "A",
+   "rationale": "**<u>Nocardia</u>** are aerobic branching filamentous gram-positive bacteria that may be weakly acid-fast because of cell wall mycolic acids and can disseminate to the central nervous system.",
+   "perChoice": {
+    "A": "Correct. Pulmonary and cerebral nocardiosis are characteristic opportunistic infections in immunocompromised hosts.",
+    "B": "Actinomyces are usually anaerobic and non-acid-fast.",
+    "C": "Pneumocystis is a fungus and does not form acid-fast bacterial filaments.",
+    "D": "Streptomyces are filamentous bacteria but are not the usual weakly acid-fast opportunistic pathogen in this vignette."
+   },
+   "provenance": "Independently authored original BMSOM study item; not an official or recalled exam question",
+   "created": "2027-01-03"
+  },
+  {
+   "id": "mrc-1703",
+   "edition": "MOCK-RECALLS",
+   "item": 1703,
+   "discipline": "Microbiology",
+   "topic": "Pasteurella multocida rapid soft tissue infection after cat bite",
+   "stem": "A patient presents with rapidly developing pain, swelling and erythema around a cat bite sustained the previous day. Wound culture yields an oxidase-positive, nonmotile gram-negative coccobacillus. Which pathogen best fits the exposure and laboratory findings?",
+   "choices": {
+    "A": "Eikenella corrodens",
+    "B": "Bacteroides fragilis",
+    "C": "Bartonella henselae",
+    "D": "Pasteurella multocida"
+   },
+   "key": "D",
+   "rationale": "**<u>Pasteurella multocida</u>** is a gram-negative coccobacillus found in the oral flora of cats and dogs and commonly causes rapidly developing bite-wound infections.",
+   "perChoice": {
+    "A": "Eikenella is associated particularly with human oral flora and human bite wounds.",
+    "B": "B. fragilis is an anaerobe associated most commonly with intra-abdominal and polymicrobial infections.",
+    "C": "Bartonella henselae is associated with cat-scratch disease, often regional lymphadenopathy rather than rapid acute bite-wound cellulitis.",
+    "D": "Correct. Pasteurella is the characteristic rapidly growing cat-bite pathogen."
+   },
+   "provenance": "Independently authored original BMSOM study item; not an official or recalled exam question",
+   "created": "2027-01-03"
+  },
+  {
+   "id": "mrc-1704",
+   "edition": "MOCK-RECALLS",
+   "item": 1704,
+   "discipline": "Microbiology",
+   "topic": "Capnocytophaga canimorsus fulminant sepsis asplenia dog exposure",
+   "stem": "A person with a remote splenectomy develops fever, shock and purpuric skin lesions after a dog scratches his arm. Blood cultures eventually grow slow-growing fusiform gram-negative rods requiring enriched conditions. Which organism is particularly associated with severe infection after canine exposure in asplenic patients?",
+   "choices": {
+    "A": "Francisella tularensis",
+    "B": "Vibrio vulnificus",
+    "C": "Capnocytophaga canimorsus",
+    "D": "Legionella pneumophila"
+   },
+   "key": "C",
+   "rationale": "**<u>Capnocytophaga canimorsus</u>** is part of canine oral flora and may cause fulminant sepsis, especially in patients with asplenia or other risk factors.",
+   "perChoice": {
+    "A": "Francisella is associated with tick and animal exposures, notably rabbits, and often causes ulceroglandular disease.",
+    "B": "V. vulnificus is associated with marine exposure and raw seafood.",
+    "C": "Correct. C. canimorsus is the characteristic canine-associated pathogen in severe asplenic infection.",
+    "D": "Legionella is associated with aerosolized water sources and primarily causes pneumonia."
+   },
+   "provenance": "Independently authored original BMSOM study item; not an official or recalled exam question",
+   "created": "2027-01-03"
+  },
+  {
+   "id": "mrc-1705",
+   "edition": "MOCK-RECALLS",
+   "item": 1705,
+   "discipline": "Microbiology",
+   "topic": "Bartonella bacillary angiomatosis vascular proliferation immunocompromise",
+   "stem": "A patient with advanced HIV infection develops multiple friable red-purple skin nodules. Biopsy shows lobular capillary proliferation with neutrophilic inflammation and clusters of bacilli highlighted by silver staining. Which organism is most likely responsible?",
+   "choices": {
+    "A": "Rickettsia rickettsii",
+    "B": "Bartonella henselae",
+    "C": "Kaposi sarcoma-associated herpesvirus",
+    "D": "Treponema pallidum"
+   },
+   "key": "B",
+   "rationale": "**<u>Bacillary angiomatosis</u>** is an angioproliferative infection associated with Bartonella henselae or Bartonella quintana, particularly in immunocompromised hosts.",
+   "perChoice": {
+    "A": "R. rickettsii infects endothelium but causes a vasculitic systemic illness rather than these bacillary angiomatous nodules.",
+    "B": "Correct. Bartonella infection produces vascular proliferation with organisms demonstrable by silver staining.",
+    "C": "HHV-8 causes Kaposi sarcoma but would not produce silver-staining bacterial aggregates.",
+    "D": "T. pallidum causes syphilis and does not characteristically produce bacillary angiomatosis."
+   },
+   "provenance": "Independently authored original BMSOM study item; not an official or recalled exam question",
+   "created": "2027-01-03"
+  },
+  {
+   "id": "mrc-1706",
+   "edition": "MOCK-RECALLS",
+   "item": 1706,
+   "discipline": "Microbiology",
+   "topic": "Anaplasma phagocytophilum granulocyte morulae",
+   "stem": "A patient develops fever, headache, leukopenia and thrombocytopenia after a tick bite. Peripheral blood microscopy shows intracytoplasmic clusters of organisms within neutrophils. Which pathogen most characteristically produces these morulae in granulocytes?",
+   "choices": {
+    "A": "Anaplasma phagocytophilum",
+    "B": "Ehrlichia chaffeensis",
+    "C": "Babesia microti",
+    "D": "Borrelia burgdorferi"
+   },
+   "key": "A",
+   "rationale": "**<u>Anaplasma phagocytophilum</u>** infects granulocytes and may produce intracytoplasmic bacterial clusters known as morulae.",
+   "perChoice": {
+    "A": "Correct. Anaplasma preferentially infects granulocytes in human granulocytic anaplasmosis.",
+    "B": "E. chaffeensis primarily infects monocytes.",
+    "C": "Babesia infects erythrocytes.",
+    "D": "Borrelia is an extracellular spirochete."
+   },
+   "provenance": "Independently authored original BMSOM study item; not an official or recalled exam question",
+   "created": "2027-01-03"
+  },
+  {
+   "id": "mrc-1707",
+   "edition": "MOCK-RECALLS",
+   "item": 1707,
+   "discipline": "Microbiology",
+   "topic": "Rocky Mountain spotted fever endothelial infection vasculitis",
+   "stem": "A patient develops high fever, severe headache and a rash involving wrists, ankles, palms and soles after a tick exposure. Skin biopsy shows small-vessel injury and perivascular inflammation. Which host cell population is the principal target of the responsible rickettsial pathogen?",
+   "choices": {
+    "A": "Alveolar type II pneumocytes",
+    "B": "Erythrocytes",
+    "C": "Hepatic stellate cells",
+    "D": "Vascular endothelial cells"
+   },
+   "key": "D",
+   "rationale": "**<u>Rickettsia rickettsii</u>** infects vascular endothelial cells, producing systemic vasculitis with increased vascular permeability and tissue injury.",
+   "perChoice": {
+    "A": "Alveolar pneumocytes are not the organism's principal target.",
+    "B": "Erythrocytes are targeted by parasites such as Babesia.",
+    "C": "Hepatic stellate cells are involved in fibrogenesis, not rickettsial tropism.",
+    "D": "Correct. Endothelial infection directly accounts for small-vessel inflammation and vascular leakage."
+   },
+   "provenance": "Independently authored original BMSOM study item; not an official or recalled exam question",
+   "created": "2027-01-03"
+  },
+  {
+   "id": "mrc-1708",
+   "edition": "MOCK-RECALLS",
+   "item": 1708,
+   "discipline": "Microbiology",
+   "topic": "Relapsing fever Borrelia variable major protein antigenic switching",
+   "stem": "A patient has several episodes of high fever separated by symptom-free intervals. Spirochetes are detected in blood during febrile episodes. Antibodies clear the predominant organism population, but a later isolate displays different variable major surface proteins. Which process enables recurrent spirochetemia?",
+   "choices": {
+    "A": "Formation of bacterial endospores",
+    "B": "Acquisition of a polysaccharide capsule by phagocytosis",
+    "C": "Antigenic variation of surface lipoproteins",
+    "D": "Conversion into an obligate intracellular form"
+   },
+   "key": "C",
+   "rationale": "Relapsing fever Borrelia evade antibody-mediated clearance by **<u>switching variable major surface antigens</u>**, allowing antigenically distinct populations to reappear in blood.",
+   "perChoice": {
+    "A": "Borrelia do not generate endospores.",
+    "B": "The recurrent waves reflect altered antigen expression, not acquisition of a capsule through phagocytosis.",
+    "C": "Correct. Antigenic switching allows new variants to escape the immune response to earlier variants.",
+    "D": "Relapsing fever spirochetes do not require conversion into an obligate intracellular state."
+   },
+   "provenance": "Independently authored original BMSOM study item; not an official or recalled exam question",
+   "created": "2027-01-03"
+  },
+  {
+   "id": "mrc-1709",
+   "edition": "MOCK-RECALLS",
+   "item": 1709,
+   "discipline": "Microbiology",
+   "topic": "Syphilis nontreponemal RPR cardiolipin antigen recognition",
+   "stem": "A serum specimen from a patient being evaluated for syphilis reacts in a rapid plasma reagin assay. The test uses a lipid antigen preparation rather than purified Treponema pallidum proteins. Which component is central to the reagent's antigenic target?",
+   "choices": {
+    "A": "Cardiolipin",
+    "B": "Mycolic acid",
+    "C": "Lipoteichoic acid",
+    "D": "Polyribosylribitol phosphate"
+   },
+   "key": "A",
+   "rationale": "Nontreponemal assays such as RPR detect reagin antibodies against a **<u>cardiolipin-containing lipid antigen mixture</u>**; reactive results require interpretation with treponemal testing.",
+   "perChoice": {
+    "A": "Correct. Cardiolipin is a central antigen component of nontreponemal test reagents.",
+    "B": "Mycolic acids are associated with mycobacterial cell walls.",
+    "C": "Lipoteichoic acids are components of many gram-positive bacteria.",
+    "D": "Polyribosylribitol phosphate is a capsular antigen of Haemophilus influenzae type b."
+   },
+   "provenance": "Independently authored original BMSOM study item; not an official or recalled exam question",
+   "created": "2027-01-03"
+  },
+  {
+   "id": "mrc-1710",
+   "edition": "MOCK-RECALLS",
+   "item": 1710,
+   "discipline": "Microbiology",
+   "topic": "Leptospirosis severe icteric Weil disease renal hepatic involvement",
+   "stem": "After floodwater exposure, a patient develops fever, severe calf pain and conjunctival suffusion. Several days later jaundice and acute kidney injury appear. Which organism is the most likely cause?",
+   "choices": {
+    "A": "Borrelia recurrentis",
+    "B": "Leptospira interrogans complex",
+    "C": "Treponema pallidum",
+    "D": "Campylobacter jejuni"
+   },
+   "key": "B",
+   "rationale": "**<u>Severe leptospirosis (Weil disease)</u>** may cause jaundice, renal dysfunction and hemorrhagic manifestations after exposure to water contaminated with infected animal urine.",
+   "perChoice": {
+    "A": "B. recurrentis causes relapsing fever.",
+    "B": "Correct. Leptospira causes the characteristic water-associated febrile illness with conjunctival suffusion and renal-hepatic involvement.",
+    "C": "T. pallidum causes syphilis, not this waterborne syndrome.",
+    "D": "C. jejuni typically causes acute inflammatory diarrhea."
+   },
+   "provenance": "Independently authored original BMSOM study item; not an official or recalled exam question",
+   "created": "2027-01-03"
+  },
+  {
+   "id": "mrc-1711",
+   "edition": "MOCK-RECALLS",
+   "item": 1711,
+   "discipline": "Microbiology",
+   "topic": "ETEC heat stable toxin guanylyl cyclase C cGMP",
+   "stem": "A traveler develops watery diarrhea without blood or fecal leukocytes. A bacterial peptide toxin isolated from the stool activates a receptor on intestinal epithelial cells that increases intracellular cyclic GMP. Which enzyme-associated receptor is the toxin's direct target?",
+   "choices": {
+    "A": "Adenylyl cyclase-associated Gs receptor",
+    "B": "Membrane phospholipase C",
+    "C": "Soluble nitric oxide-sensitive guanylyl cyclase",
+    "D": "Membrane guanylyl cyclase C"
+   },
+   "key": "D",
+   "rationale": "Enterotoxigenic E. coli heat-stable toxin STa activates intestinal **<u>guanylyl cyclase C</u>**, raising cGMP and promoting electrolyte and water secretion.",
+   "perChoice": {
+    "A": "Heat-labile ETEC toxin acts through Gs-dependent adenylyl cyclase signaling.",
+    "B": "Phospholipase C generates IP3 and diacylglycerol, not cGMP.",
+    "C": "Soluble guanylyl cyclase responds to nitric oxide rather than STa.",
+    "D": "Correct. Guanylyl cyclase C is the apical intestinal receptor for STa."
+   },
+   "provenance": "Independently authored original BMSOM study item; not an official or recalled exam question",
+   "created": "2027-01-03"
+  },
+  {
+   "id": "mrc-1712",
+   "edition": "MOCK-RECALLS",
+   "item": 1712,
+   "discipline": "Microbiology",
+   "topic": "Shiga toxin 28S rRNA depurination inhibition protein synthesis",
+   "stem": "A child develops bloody diarrhea followed by thrombocytopenia, hemolytic anemia and acute kidney injury. An isolated bacterial toxin removes an adenine base from a conserved region of ribosomal RNA in susceptible endothelial cells. Which host structure is directly inactivated?",
+   "choices": {
+    "A": "40S ribosomal subunit",
+    "B": "Mitochondrial ATP synthase",
+    "C": "60S ribosomal subunit",
+    "D": "Nuclear DNA polymerase"
+   },
+   "key": "C",
+   "rationale": "Shiga toxin and related Shiga-like toxins depurinate **<u>28S rRNA in the 60S ribosomal subunit</u>**, inhibiting protein synthesis and injuring susceptible endothelium.",
+   "perChoice": {
+    "A": "The target is the large, not small, eukaryotic ribosomal subunit.",
+    "B": "ATP synthase produces ATP in mitochondria and is not the toxin target.",
+    "C": "Correct. The 60S subunit contains 28S rRNA targeted by Shiga toxin.",
+    "D": "The toxin does not principally inhibit nuclear DNA replication."
+   },
+   "provenance": "Independently authored original BMSOM study item; not an official or recalled exam question",
+   "created": "2027-01-03"
+  },
+  {
+   "id": "mrc-1713",
+   "edition": "MOCK-RECALLS",
+   "item": 1713,
+   "discipline": "Microbiology",
+   "topic": "Yersinia enterocolitica terminal ileitis mesenteric adenitis",
+   "stem": "A child develops fever, diarrhea and right lower quadrant pain after eating undercooked pork. Surgery reveals prominent mesenteric lymph nodes and inflammation of the terminal ileum, with no primary appendiceal inflammation. A stool isolate is a gram-negative organism capable of growth at refrigeration temperatures. Which pathogen is most likely?",
+   "choices": {
+    "A": "Yersinia enterocolitica",
+    "B": "Vibrio parahaemolyticus",
+    "C": "Shigella sonnei",
+    "D": "Helicobacter pylori"
+   },
+   "key": "A",
+   "rationale": "**<u>Yersinia enterocolitica</u>** is associated with pork exposure, terminal ileitis and mesenteric adenitis that may mimic appendicitis; it can grow at low temperatures.",
+   "perChoice": {
+    "A": "Correct. Y. enterocolitica fits the exposure and pseudoappendicitis presentation.",
+    "B": "V. parahaemolyticus is associated with seafood-related gastroenteritis.",
+    "C": "Shigella commonly causes inflammatory colitis with dysentery.",
+    "D": "H. pylori colonizes the stomach and causes gastritis."
+   },
+   "provenance": "Independently authored original BMSOM study item; not an official or recalled exam question",
+   "created": "2027-01-03"
+  },
+  {
+   "id": "mrc-1714",
+   "edition": "MOCK-RECALLS",
+   "item": 1714,
+   "discipline": "Microbiology",
+   "topic": "Vibrio vulnificus invasive infection cirrhosis raw oysters",
+   "stem": "A patient with chronic liver disease develops fever, shock and hemorrhagic bullae after consuming raw oysters. Blood culture yields a curved oxidase-positive gram-negative rod. Which species is particularly associated with this severe bloodstream infection?",
+   "choices": {
+    "A": "Vibrio cholerae O1",
+    "B": "Vibrio vulnificus",
+    "C": "Campylobacter jejuni",
+    "D": "Pseudomonas aeruginosa"
+   },
+   "key": "B",
+   "rationale": "**<u>Vibrio vulnificus</u>** can produce rapidly progressive septicemia with bullous skin lesions after raw seafood exposure, with increased risk in patients with chronic liver disease.",
+   "perChoice": {
+    "A": "V. cholerae typically produces secretory diarrhea mediated by cholera toxin.",
+    "B": "Correct. V. vulnificus is strongly associated with severe invasive disease after raw oyster exposure.",
+    "C": "C. jejuni commonly causes enteritis rather than this marine-associated septicemic syndrome.",
+    "D": "Pseudomonas causes many opportunistic infections but is not the classic raw-oyster-associated vibrio."
+   },
+   "provenance": "Independently authored original BMSOM study item; not an official or recalled exam question",
+   "created": "2027-01-03"
+  },
+  {
+   "id": "mrc-1715",
+   "edition": "MOCK-RECALLS",
+   "item": 1715,
+   "discipline": "Immunology",
+   "topic": "Interferon gamma release assay TB ESAT6 CFP10 BCG distinction",
+   "stem": "A previously BCG-vaccinated healthcare worker has a blood assay measuring T-cell interferon-γ release when stimulated with ESAT-6 and CFP-10 peptides. Why does prior BCG vaccination generally not cause the same assay response as infection with Mycobacterium tuberculosis?",
+   "choices": {
+    "A": "BCG selectively eliminates circulating T lymphocytes",
+    "B": "BCG induces only IgE antibodies against mycobacteria",
+    "C": "BCG prevents memory T-cell formation",
+    "D": "The relevant antigens are absent from BCG strains"
+   },
+   "key": "D",
+   "rationale": "Common interferon-γ release assays use antigens such as **<u>ESAT-6 and CFP-10</u>**, which are absent from BCG strains, improving specificity for M. tuberculosis infection compared with tuberculin testing in vaccinated individuals.",
+   "perChoice": {
+    "A": "BCG does not eliminate T lymphocytes.",
+    "B": "BCG induces cell-mediated immunity, not exclusively IgE.",
+    "C": "BCG can induce immunologic memory.",
+    "D": "Correct. The assay antigens are encoded in a genomic region absent from BCG vaccine strains."
+   },
+   "provenance": "Independently authored original BMSOM study item; not an official or recalled exam question",
+   "created": "2027-01-03"
+  },
+  {
+   "id": "mrc-1716",
+   "edition": "MOCK-RECALLS",
+   "item": 1716,
+   "discipline": "Behavioral Science",
+   "topic": "Illusion of control belief personal actions influence chance outcome",
+   "stem": "Participants choose lottery numbers in one study condition and are assigned random numbers in another. They know the drawing is random, but those allowed to choose predict greater odds of winning and value their tickets more highly. Which cognitive bias is illustrated?",
+   "choices": {
+    "A": "Fundamental attribution error",
+    "B": "Availability heuristic",
+    "C": "Illusion of control",
+    "D": "Confirmation bias"
+   },
+   "key": "C",
+   "rationale": "**<u>Illusion of control</u>** is the tendency to overestimate one's influence over outcomes determined largely by chance.",
+   "perChoice": {
+    "A": "Fundamental attribution error involves overemphasizing personal traits when interpreting other people's actions.",
+    "B": "Availability concerns estimating frequency based on ease of recalling examples.",
+    "C": "Correct. Selecting numbers creates an exaggerated perception of influence over a random drawing.",
+    "D": "Confirmation bias involves preferentially seeking or interpreting evidence supporting existing beliefs."
+   },
+   "provenance": "Independently authored original BMSOM study item; not an official or recalled exam question",
+   "created": "2027-01-03"
   }
  ]
 }
