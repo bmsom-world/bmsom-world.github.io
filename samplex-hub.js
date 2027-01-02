@@ -1912,6 +1912,18 @@
      clears the concept's answers; a mistakes-only round clears just the
      questions whose latest answer was wrong. Older attempts stay in history. */
   function crState() { S.cr = S.cr || {}; S.cra = S.cra || {}; }
+  /* Jan 3 (Peaches): "Wheres the dues button". Due is worked out from the
+     same questions as the dates under the concept, so the button shows
+     whenever those dates are red. */
+  function crDue(from, to) {
+    var E = { n: 0 };
+    for (var j = from; j <= to; j++) {
+      var x = view[j], rx = visibleRecorded(x), lrx = latestRecorded(x), lat = lrx && Number(lrx.at || 0);
+      E.n++; if (rx && !rx.ok) E.bad = (E.bad || 0) + 1;
+      if (lat > 0) { if (!E.last || lat > E.last) E.last = lat; (E.days || (E.days = {}))[new Date(lat).toDateString()] = 1; }
+    }
+    return srsDue(E);
+  }
   function crHtml(c, from, to) {
     crState();
     var n = 0, done = 0, ok = 0, bad = 0;
@@ -1938,7 +1950,7 @@
       '<div class="sxCrGo">' + (bad ? '<button type="button" class="sxBtn s-main" data-crmis="' + esc(cid) + '">❌ Mistakes only (' + bad + ')</button>' : '') +
       (hasV && (bad || vLeft) ? '<button type="button" class="sxBtn s-vmx" data-crmv="' + esc(cid) + '" title="Your mistakes again plus the next variation of every other question">' + (bad ? '❌ + 🔁 Variations' : '🔁 Next variations') + '</button>' : '') +
       '<button type="button" class="sxBtn" data-crnew="' + esc(cid) + '">🔁 New round</button>' +
-      (dueConcepts().some(function (x) { return x.id === cid; }) ? '<button type="button" class="sxBtn s-due" data-crdue="' + esc(cid) + '" title="This concept is due: go over its questions again">📆 Dues (' + n + ')</button>' : '') + '</div></div>';
+      (crDue(from, to) ? '<button type="button" class="sxBtn s-due" data-crdue="' + esc(cid) + '" title="This concept is due: go over its questions again">📆 Dues (' + n + ')</button>' : '') + '</div></div>';
   }
   /* mode: false = new round, true = mistakes only (the same version you got
      wrong), 'mv' = mistakes plus the next variation of every other question. */
