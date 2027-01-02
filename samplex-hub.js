@@ -5738,20 +5738,35 @@ function comparisonBoxes(parts, neutralFace) {
      Undone when the hub closes. */
   function sxBleed() {
     var hub = document.getElementById('sxHub');
-    document.querySelectorAll('.sxBleed').forEach(function (e) { if (!hub || !e.contains(hub)) e.classList.remove('sxBleed'); });
-    document.querySelectorAll('.sxBleedHide').forEach(function (e) { if (!hub || !e.parentElement || !e.parentElement.contains(hub)) e.classList.remove('sxBleedHide'); });
+    var PROPS = ['max-width','width','margin-left','margin-right','margin-top','padding-left','padding-right','padding-top','border-left','border-right','border-top','border-radius','box-shadow'];
+    var VALS = ['none','auto','0','0','0','0','0','0','0','0','0','0','none'];
+    document.querySelectorAll('.sxBleed').forEach(function (e) {
+      if (hub && e.contains(hub)) return;
+      e.classList.remove('sxBleed');
+      PROPS.forEach(function (p) { e.style.removeProperty(p); });
+    });
+    document.querySelectorAll('.sxBleedHide').forEach(function (e) {
+      if (hub && e.parentElement && e.parentElement.contains(hub)) return;
+      e.classList.remove('sxBleedHide'); e.style.removeProperty('display');
+    });
     if (!hub) return;
-    for (var el = hub; el && el !== document.body && el !== document.documentElement; el = el.parentElement) {
-      if (el !== hub) el.classList.add('sxBleed');
+    for (var el = hub; el && el !== document.documentElement; el = el.parentElement) {
+      if (el !== hub) {
+        el.classList.add('sxBleed');
+        /* inline and important, so no page rule (even one with an id) can win */
+        PROPS.forEach(function (p, i) { if (el === document.body && p === 'width') return; el.style.setProperty(p, VALS[i], 'important'); });
+      }
+      if (el === document.body) break;
       for (var sb = el.previousElementSibling; sb; sb = sb.previousElementSibling) {
         if (sb.classList.contains('sxBleedHide')) continue;
         var tn = sb.tagName; if (tn === 'SCRIPT' || tn === 'STYLE' || tn === 'LINK' || tn === 'META') continue;
         var cs = getComputedStyle(sb); if (cs.position === 'fixed' || cs.position === 'absolute' || cs.display === 'none') continue;
         if ((sb.innerText || '').trim()) continue;
         if (sb.querySelector('img,video,canvas,iframe,input,select,textarea,button,svg')) continue;
-        sb.classList.add('sxBleedHide');
+        sb.classList.add('sxBleedHide'); sb.style.setProperty('display', 'none', 'important');
       }
     }
+    hub.style.setProperty('margin-left', '0', 'important'); hub.style.setProperty('margin-right', '0', 'important'); hub.style.setProperty('max-width', 'none', 'important');
   }
   function all(resumeTopic) {
     try { sxBleed(); } catch (e) {}
