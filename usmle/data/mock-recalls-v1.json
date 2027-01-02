@@ -40105,6 +40105,486 @@
    },
    "provenance": "Independently authored original BMSOM study item; not an official or recalled exam question",
    "created": "2027-01-03"
+  },
+  {
+   "id": "mrc-1677",
+   "edition": "MOCK-RECALLS",
+   "item": 1677,
+   "discipline": "Genetics",
+   "topic": "Achondroplasia FGFR3 gain of function growth plate inhibition",
+   "stem": "A newborn has disproportionately short proximal limbs, a large head, frontal bossing and normal trunk length. Genetic testing reveals a variant that increases inhibitory receptor signaling in proliferating growth plate chondrocytes. Which gene is most likely affected?",
+   "choices": {
+    "A": "FGFR3",
+    "B": "COL1A1",
+    "C": "FBN1",
+    "D": "PAX3"
+   },
+   "key": "A",
+   "rationale": "Achondroplasia results from **<u>gain-of-function FGFR3 variants</u>** that inhibit proliferative chondrocyte activity and impair endochondral bone growth.",
+   "perChoice": {
+    "A": "Correct. Increased FGFR3 signaling suppresses growth plate chondrocyte proliferation.",
+    "B": "COL1A1 variants cause disorders such as osteogenesis imperfecta.",
+    "C": "FBN1 is associated with Marfan syndrome.",
+    "D": "PAX3 variants are associated with Waardenburg syndrome."
+   },
+   "provenance": "Independently authored original BMSOM study item; not an official or recalled exam question",
+   "created": "2027-01-03"
+  },
+  {
+   "id": "mrc-1678",
+   "edition": "MOCK-RECALLS",
+   "item": 1678,
+   "discipline": "Genetics",
+   "topic": "Vascular Ehlers Danlos syndrome type III collagen",
+   "stem": "A 26-year-old with translucent skin, easy bruising and a family history of spontaneous arterial rupture is found to have an inherited disorder of vessel wall connective tissue. Which fibrillar collagen is most directly affected?",
+   "choices": {
+    "A": "Type II collagen",
+    "B": "Type III collagen",
+    "C": "Type IV collagen",
+    "D": "Type VII collagen"
+   },
+   "key": "B",
+   "rationale": "Vascular Ehlers–Danlos syndrome is typically caused by pathogenic **<u>COL3A1 variants</u>**, compromising type III collagen in arterial walls and hollow organs.",
+   "perChoice": {
+    "A": "Type II collagen is a major structural component of cartilage.",
+    "B": "Correct. Type III collagen contributes to vascular and hollow organ integrity.",
+    "C": "Type IV collagen forms basement membrane networks.",
+    "D": "Type VII collagen forms anchoring fibrils beneath stratified epithelia."
+   },
+   "provenance": "Independently authored original BMSOM study item; not an official or recalled exam question",
+   "created": "2027-01-03"
+  },
+  {
+   "id": "mrc-1679",
+   "edition": "MOCK-RECALLS",
+   "item": 1679,
+   "discipline": "Genetics",
+   "topic": "Cleidocranial dysplasia RUNX2 osteoblast differentiation",
+   "stem": "A child has persistently open cranial fontanelles, multiple unerupted supernumerary teeth and hypoplastic clavicles that permit unusually close approximation of the shoulders anteriorly. Which transcription factor required for normal osteoblast differentiation is most likely affected?",
+   "choices": {
+    "A": "SOX9",
+    "B": "PAX6",
+    "C": "MYOD1",
+    "D": "RUNX2"
+   },
+   "key": "D",
+   "rationale": "Cleidocranial dysplasia results from pathogenic variants in **<u>RUNX2</u>**, an essential regulator of osteoblast differentiation and skeletal development.",
+   "perChoice": {
+    "A": "SOX9 is critical for chondrocyte differentiation.",
+    "B": "PAX6 is involved in eye and neural development.",
+    "C": "MYOD1 promotes skeletal muscle differentiation.",
+    "D": "Correct. RUNX2 deficiency impairs osteoblast differentiation and produces characteristic clavicular, cranial and dental abnormalities."
+   },
+   "provenance": "Independently authored original BMSOM study item; not an official or recalled exam question",
+   "created": "2027-01-03"
+  },
+  {
+   "id": "mrc-1680",
+   "edition": "MOCK-RECALLS",
+   "item": 1680,
+   "discipline": "Biochemistry",
+   "topic": "Carbonic anhydrase II deficiency osteopetrosis renal tubular acidosis",
+   "stem": "A child has diffuse skeletal sclerosis, short stature and persistent normal-anion-gap metabolic acidosis. Osteoclasts are present but unable to generate adequate protons for bone resorption; renal tubular acid–base handling is also impaired. Which enzyme deficiency explains this combination?",
+   "choices": {
+    "A": "Alkaline phosphatase",
+    "B": "Pyruvate carboxylase",
+    "C": "Carbonic anhydrase II",
+    "D": "Lysyl oxidase"
+   },
+   "key": "C",
+   "rationale": "**<u>Carbonic anhydrase II deficiency</u>** impairs proton generation in osteoclasts and renal tubular acid–base regulation, causing osteopetrosis with renal tubular acidosis.",
+   "perChoice": {
+    "A": "Alkaline phosphatase deficiency causes hypophosphatasia and defective mineralization.",
+    "B": "Pyruvate carboxylase deficiency causes metabolic abnormalities but not this specific combined phenotype.",
+    "C": "Correct. Carbonic anhydrase II catalyzes reversible hydration of carbon dioxide, supplying protons for osteoclast and renal function.",
+    "D": "Lysyl oxidase participates in extracellular collagen and elastin cross-linking."
+   },
+   "provenance": "Independently authored original BMSOM study item; not an official or recalled exam question",
+   "created": "2027-01-03"
+  },
+  {
+   "id": "mrc-1681",
+   "edition": "MOCK-RECALLS",
+   "item": 1681,
+   "discipline": "Pathology",
+   "topic": "Paget disease bone mosaic lamellar remodeling",
+   "stem": "A 68-year-old patient reports gradual enlargement of the skull and hearing difficulty. Serum alkaline phosphatase is markedly elevated, with normal calcium and phosphate. Bone biopsy shows thickened irregular trabeculae separated by prominent cement lines creating a jigsaw-like appearance. Which disorder is most likely?",
+   "choices": {
+    "A": "Osteomalacia",
+    "B": "Paget disease of bone",
+    "C": "Osteoporosis",
+    "D": "Osteogenesis imperfecta"
+   },
+   "key": "B",
+   "rationale": "**<u>Paget disease of bone</u>** involves disorganized episodes of excessive resorption and formation, producing structurally abnormal mosaic lamellar bone and elevated bone-specific alkaline phosphatase.",
+   "perChoice": {
+    "A": "Osteomalacia shows excess inadequately mineralized osteoid.",
+    "B": "Correct. Mosaic lamellar bone with prominent reversal lines is characteristic of Paget disease.",
+    "C": "Osteoporosis reduces bone mass without this characteristic disorganized remodeling pattern.",
+    "D": "Osteogenesis imperfecta is a hereditary collagen-related fragility disorder."
+   },
+   "provenance": "Independently authored original BMSOM study item; not an official or recalled exam question",
+   "created": "2027-01-03"
+  },
+  {
+   "id": "mrc-1682",
+   "edition": "MOCK-RECALLS",
+   "item": 1682,
+   "discipline": "Genetics",
+   "topic": "Ewing sarcoma EWSR1 FLI1 fusion transcription factor",
+   "stem": "A 12-year-old boy has pain and swelling around the diaphysis of his femur. Imaging shows an aggressive permeative lesion with layered periosteal reaction. Biopsy reveals uniform small round blue cells expressing CD99. Which molecular alteration is most characteristic?",
+   "choices": {
+    "A": "EWSR1::FLI1 fusion",
+    "B": "BCR::ABL1 fusion",
+    "C": "PML::RARA fusion",
+    "D": "TMPRSS2::ERG fusion"
+   },
+   "key": "A",
+   "rationale": "Ewing sarcoma commonly harbors the t(11;22) rearrangement producing **<u>EWSR1::FLI1</u>**, an aberrant transcriptional regulator.",
+   "perChoice": {
+    "A": "Correct. This fusion is the most common molecular hallmark of Ewing sarcoma.",
+    "B": "BCR::ABL1 drives chronic myeloid leukemia and some acute lymphoblastic leukemias.",
+    "C": "PML::RARA is characteristic of acute promyelocytic leukemia.",
+    "D": "TMPRSS2::ERG is associated with a subset of prostate adenocarcinomas."
+   },
+   "provenance": "Independently authored original BMSOM study item; not an official or recalled exam question",
+   "created": "2027-01-03"
+  },
+  {
+   "id": "mrc-1683",
+   "edition": "MOCK-RECALLS",
+   "item": 1683,
+   "discipline": "Pathology",
+   "topic": "Central conventional chondrosarcoma permeative malignant cartilage growth",
+   "stem": "A 58-year-old patient has persistent pelvic pain. A destructive intramedullary mass contains ring-and-arc calcifications. Histology shows lobules of atypical cartilage with hypercellularity and entrapment of preexisting bony trabeculae. Which tumor is most likely?",
+   "choices": {
+    "A": "Osteoid osteoma",
+    "B": "Ewing sarcoma",
+    "C": "Osteochondroma",
+    "D": "Chondrosarcoma"
+   },
+   "key": "D",
+   "rationale": "**<u>Conventional chondrosarcoma</u>** produces malignant cartilage, often with ring-and-arc matrix mineralization and permeative entrapment of preexisting bone.",
+   "perChoice": {
+    "A": "Osteoid osteoma is a small osteoid-producing nidus, frequently with nocturnal pain.",
+    "B": "Ewing sarcoma consists of small round malignant cells without cartilaginous matrix.",
+    "C": "Osteochondroma is an exophytic cartilage-capped lesion with continuity of cortex and marrow.",
+    "D": "Correct. Chondrosarcoma shows malignant cartilaginous matrix and infiltrative growth."
+   },
+   "provenance": "Independently authored original BMSOM study item; not an official or recalled exam question",
+   "created": "2027-01-03"
+  },
+  {
+   "id": "mrc-1684",
+   "edition": "MOCK-RECALLS",
+   "item": 1684,
+   "discipline": "Pathology",
+   "topic": "Giant cell tumor bone H3F3A mutant stromal cells",
+   "stem": "A 31-year-old patient has a lytic lesion at the distal femoral epiphysis extending to the subarticular bone. Histology shows numerous evenly distributed osteoclast-like multinucleated cells among mononuclear stromal cells. Sequencing reveals an H3F3A variant in which cellular population?",
+   "choices": {
+    "A": "Reactive osteoclast-like giant cells",
+    "B": "Endothelial cells lining vascular channels",
+    "C": "Neoplastic mononuclear stromal cells",
+    "D": "Mature chondrocytes in a cartilage cap"
+   },
+   "key": "C",
+   "rationale": "In giant cell tumor of bone, **<u>H3F3A mutations</u>** are found in the neoplastic mononuclear stromal population, which recruits reactive osteoclast-like giant cells.",
+   "perChoice": {
+    "A": "The giant cells are typically recruited reactive osteoclastic cells rather than the neoplastic population.",
+    "B": "Endothelial cells are not the principal neoplastic component.",
+    "C": "Correct. The mutated mononuclear stromal cells drive the tumor and osteoclast recruitment.",
+    "D": "A cartilage cap is characteristic of osteochondroma, not giant cell tumor."
+   },
+   "provenance": "Independently authored original BMSOM study item; not an official or recalled exam question",
+   "created": "2027-01-03"
+  },
+  {
+   "id": "mrc-1685",
+   "edition": "MOCK-RECALLS",
+   "item": 1685,
+   "discipline": "Pathology",
+   "topic": "Aneurysmal bone cyst blood filled spaces lacking endothelial lining",
+   "stem": "A 14-year-old girl has an expansile metaphyseal bone lesion with fluid–fluid levels on MRI. Curettage shows blood-filled spaces separated by fibrous septa containing reactive bone and multinucleated giant cells. The spaces lack an endothelial lining. Which lesion is most likely?",
+   "choices": {
+    "A": "Cavernous hemangioma",
+    "B": "Aneurysmal bone cyst",
+    "C": "Simple unicameral bone cyst",
+    "D": "Fibrous dysplasia"
+   },
+   "key": "B",
+   "rationale": "**<u>Aneurysmal bone cyst</u>** contains blood-filled nonendothelial-lined spaces separated by fibrous septa with giant cells and reactive bone.",
+   "perChoice": {
+    "A": "Hemangioma contains true endothelial-lined vascular channels.",
+    "B": "Correct. Nonendothelial-lined blood-filled spaces and fluid–fluid levels are typical of aneurysmal bone cyst.",
+    "C": "A simple bone cyst usually contains serous fluid in a single cavity and has a different architecture.",
+    "D": "Fibrous dysplasia shows irregular woven bone trabeculae in fibrous stroma."
+   },
+   "provenance": "Independently authored original BMSOM study item; not an official or recalled exam question",
+   "created": "2027-01-03"
+  },
+  {
+   "id": "mrc-1686",
+   "edition": "MOCK-RECALLS",
+   "item": 1686,
+   "discipline": "Pathology",
+   "topic": "Chronic osteomyelitis sequestrum devitalized cortical bone",
+   "stem": "A patient with chronic draining sinus tracts after a remote open fracture has imaging showing a dense fragment of necrotic bone separated from the surrounding living cortex. New reactive bone has formed around the infected region. What is the detached necrotic fragment called?",
+   "choices": {
+    "A": "Sequestrum",
+    "B": "Involucrum",
+    "C": "Cloaca",
+    "D": "Osteophyte"
+   },
+   "key": "A",
+   "rationale": "A **<u>sequestrum</u>** is a fragment of devitalized bone separated from viable bone, classically seen in chronic osteomyelitis.",
+   "perChoice": {
+    "A": "Correct. Sequestrum is the detached necrotic bone fragment.",
+    "B": "An involucrum is the surrounding shell of newly formed reactive bone.",
+    "C": "A cloaca is an opening through which material can drain from the infected site.",
+    "D": "An osteophyte is a bony projection often associated with degenerative joint disease."
+   },
+   "provenance": "Independently authored original BMSOM study item; not an official or recalled exam question",
+   "created": "2027-01-03"
+  },
+  {
+   "id": "mrc-1687",
+   "edition": "MOCK-RECALLS",
+   "item": 1687,
+   "discipline": "Immunology",
+   "topic": "Reactive arthritis sterile inflammatory arthritis after gastrointestinal infection",
+   "stem": "A young adult develops asymmetric knee and ankle arthritis and painful enthesitis three weeks after a self-limited diarrheal illness. Synovial fluid shows inflammatory leukocytes but routine bacterial cultures are negative. Which pathophysiologic process best explains the joint disease?",
+   "choices": {
+    "A": "Direct bacterial proliferation within synovial fluid",
+    "B": "Deposition of calcium pyrophosphate crystals",
+    "C": "Autoantibodies against type IV collagen",
+    "D": "Postinfectious immune-mediated joint inflammation"
+   },
+   "key": "D",
+   "rationale": "**<u>Reactive arthritis</u>** is an inflammatory spondyloarthritis developing after certain gastrointestinal or genitourinary infections, without conventional cultivable organisms in the affected joint.",
+   "perChoice": {
+    "A": "Direct bacterial proliferation is typical of septic arthritis.",
+    "B": "Calcium pyrophosphate deposition causes crystal-induced arthritis.",
+    "C": "Antibodies against type IV collagen cause anti-GBM disease.",
+    "D": "Correct. The temporally related infection and sterile inflammatory joint findings support reactive arthritis."
+   },
+   "provenance": "Independently authored original BMSOM study item; not an official or recalled exam question",
+   "created": "2027-01-03"
+  },
+  {
+   "id": "mrc-1688",
+   "edition": "MOCK-RECALLS",
+   "item": 1688,
+   "discipline": "Immunology",
+   "topic": "Axial spondyloarthritis HLA B27 association",
+   "stem": "A 24-year-old man has chronic low back stiffness that worsens with rest and improves with movement. Imaging shows bilateral sacroiliitis, and he has had an episode of anterior uveitis. Which HLA allele is most strongly associated with this clinical phenotype?",
+   "choices": {
+    "A": "HLA-DR3",
+    "B": "HLA-DQ2",
+    "C": "HLA-B27",
+    "D": "HLA-DR4"
+   },
+   "key": "C",
+   "rationale": "**<u>HLA-B27</u>** is strongly associated with axial spondyloarthritis, including ankylosing spondylitis, although it is neither necessary nor sufficient for diagnosis.",
+   "perChoice": {
+    "A": "HLA-DR3 is associated with several autoimmune disorders, including autoimmune endocrine diseases.",
+    "B": "HLA-DQ2 is associated with celiac disease.",
+    "C": "Correct. HLA-B27 is the characteristic association in axial spondyloarthritis.",
+    "D": "HLA-DR4 is associated with rheumatoid arthritis."
+   },
+   "provenance": "Independently authored original BMSOM study item; not an official or recalled exam question",
+   "created": "2027-01-03"
+  },
+  {
+   "id": "mrc-1689",
+   "edition": "MOCK-RECALLS",
+   "item": 1689,
+   "discipline": "Pathology",
+   "topic": "Gout monosodium urate polarized light negative birefringence",
+   "stem": "A patient with recurrent attacks of abrupt first metatarsophalangeal joint pain has synovial fluid examined using compensated polarized light. Numerous slender needle-shaped crystals appear yellow when aligned parallel to the slow axis of the compensator. Which substance forms these crystals?",
+   "choices": {
+    "A": "Monosodium urate",
+    "B": "Calcium pyrophosphate",
+    "C": "Basic calcium phosphate",
+    "D": "Calcium oxalate"
+   },
+   "key": "A",
+   "rationale": "Gout is caused by **<u>monosodium urate crystal deposition</u>**; crystals are typically needle-shaped and strongly negatively birefringent under compensated polarized light.",
+   "perChoice": {
+    "A": "Correct. Needle-shaped, negatively birefringent crystals are characteristic of monosodium urate.",
+    "B": "Calcium pyrophosphate crystals are often rhomboid and weakly positively birefringent.",
+    "C": "Basic calcium phosphate crystals are usually too small for routine polarized light identification.",
+    "D": "Calcium oxalate crystals have a different morphology and are not the classic gout crystals."
+   },
+   "provenance": "Independently authored original BMSOM study item; not an official or recalled exam question",
+   "created": "2027-01-03"
+  },
+  {
+   "id": "mrc-1690",
+   "edition": "MOCK-RECALLS",
+   "item": 1690,
+   "discipline": "Genetics",
+   "topic": "Becker muscular dystrophy in-frame dystrophin deletion residual function",
+   "stem": "Two brothers have an inherited dystrophinopathy. Compared with severe childhood-onset disease caused by a frameshift deletion, their variant produces a shorter dystrophin protein retaining partial function, with later-onset weakness. Which mutation type best accounts for the milder phenotype?",
+   "choices": {
+    "A": "Nonsense variant causing absence of protein",
+    "B": "In-frame coding deletion",
+    "C": "Promoter deletion preventing transcription",
+    "D": "Frameshift followed immediately by a stop codon"
+   },
+   "key": "B",
+   "rationale": "Becker muscular dystrophy often results from **<u>in-frame DMD deletions</u>** that produce an internally shortened but partially functional dystrophin protein.",
+   "perChoice": {
+    "A": "A premature stop causing complete protein loss generally leads to more severe dystrophin deficiency.",
+    "B": "Correct. An in-frame deletion maintains the remaining reading frame and may preserve partial dystrophin function.",
+    "C": "Failure of transcription would prevent protein production.",
+    "D": "A frameshift with an early stop is more consistent with complete loss of dystrophin."
+   },
+   "provenance": "Independently authored original BMSOM study item; not an official or recalled exam question",
+   "created": "2027-01-03"
+  },
+  {
+   "id": "mrc-1691",
+   "edition": "MOCK-RECALLS",
+   "item": 1691,
+   "discipline": "Genetics",
+   "topic": "Myotonic dystrophy type 1 CTG repeat toxic RNA",
+   "stem": "A 32-year-old patient has difficulty releasing a firm handshake, distal muscle weakness, early cataracts and cardiac conduction abnormalities. Symptoms occurred at a younger age than in the affected parent. Which molecular abnormality is most characteristic?",
+   "choices": {
+    "A": "CAG expansion in HTT",
+    "B": "CGG expansion in FMR1",
+    "C": "GAA expansion in FXN",
+    "D": "CTG expansion in DMPK"
+   },
+   "key": "D",
+   "rationale": "Myotonic dystrophy type 1 is caused by a **<u>CTG repeat expansion in the DMPK gene</u>**, producing toxic RNA effects on splicing and anticipation in affected families.",
+   "perChoice": {
+    "A": "HTT CAG expansion causes Huntington disease.",
+    "B": "FMR1 CGG expansion causes fragile X syndrome.",
+    "C": "FXN GAA expansion causes Friedreich ataxia.",
+    "D": "Correct. DMPK CTG expansion causes myotonic dystrophy type 1."
+   },
+   "provenance": "Independently authored original BMSOM study item; not an official or recalled exam question",
+   "created": "2027-01-03"
+  },
+  {
+   "id": "mrc-1692",
+   "edition": "MOCK-RECALLS",
+   "item": 1692,
+   "discipline": "Pathology",
+   "topic": "Dermatomyositis perifascicular atrophy inflammatory microangiopathy",
+   "stem": "A 47-year-old woman develops symmetric proximal muscle weakness, violaceous eyelid discoloration and papules over the knuckles. Creatine kinase is elevated. Which pattern is most characteristic on skeletal muscle biopsy?",
+   "choices": {
+    "A": "Diffuse endomysial fat replacement without inflammation",
+    "B": "Necrotizing granulomas centered on motor endplates",
+    "C": "Perifascicular muscle fiber atrophy",
+    "D": "Rimmed vacuoles with predominantly distal weakness"
+   },
+   "key": "C",
+   "rationale": "Dermatomyositis classically shows **<u>perifascicular atrophy</u>**, often with perivascular and perimysial inflammation and features of microvascular injury.",
+   "perChoice": {
+    "A": "Fat replacement occurs in some chronic myopathies but is not the characteristic inflammatory pattern.",
+    "B": "Necrotizing granulomas at motor endplates are not typical.",
+    "C": "Correct. Perifascicular atrophy is a classic biopsy feature of dermatomyositis.",
+    "D": "Rimmed vacuoles are associated with inclusion body myositis."
+   },
+   "provenance": "Independently authored original BMSOM study item; not an official or recalled exam question",
+   "created": "2027-01-03"
+  },
+  {
+   "id": "mrc-1693",
+   "edition": "MOCK-RECALLS",
+   "item": 1693,
+   "discipline": "Pathology",
+   "topic": "Inclusion body myositis rimmed vacuoles and endomysial inflammation",
+   "stem": "A 68-year-old man develops slowly progressive difficulty climbing stairs and gripping objects, with prominent weakness of finger flexors and knee extensors. Muscle biopsy shows endomysial inflammatory cells, degenerating myofibers and basophilic rimmed vacuoles. Which diagnosis best fits?",
+   "choices": {
+    "A": "Inclusion body myositis",
+    "B": "Dermatomyositis",
+    "C": "Myasthenia gravis",
+    "D": "Steroid-induced myopathy"
+   },
+   "key": "A",
+   "rationale": "**<u>Inclusion body myositis</u>** often presents in older adults with progressive quadriceps and finger-flexor weakness and a biopsy showing endomysial inflammation and rimmed vacuoles.",
+   "perChoice": {
+    "A": "Correct. The age, distribution of weakness and rimmed vacuoles are characteristic.",
+    "B": "Dermatomyositis primarily causes proximal weakness with characteristic skin and perifascicular changes.",
+    "C": "Myasthenia gravis causes fluctuating fatigability due to neuromuscular transmission dysfunction.",
+    "D": "Steroid myopathy often shows type II fiber atrophy without this inflammatory vacuolar pattern."
+   },
+   "provenance": "Independently authored original BMSOM study item; not an official or recalled exam question",
+   "created": "2027-01-03"
+  },
+  {
+   "id": "mrc-1694",
+   "edition": "MOCK-RECALLS",
+   "item": 1694,
+   "discipline": "Microbiology",
+   "topic": "Sickle cell osteomyelitis Salmonella association",
+   "stem": "An adolescent with sickle cell disease develops fever and persistent focal tibial pain. MRI and bone culture sampling are consistent with bacterial osteomyelitis. Which organism is classically associated with osteomyelitis in this underlying condition, in addition to common pathogens such as Staphylococcus aureus?",
+   "choices": {
+    "A": "Bordetella pertussis",
+    "B": "Salmonella species",
+    "C": "Neisseria meningitidis",
+    "D": "Helicobacter pylori"
+   },
+   "key": "B",
+   "rationale": "Sickle cell disease is classically associated with osteomyelitis due to **<u>Salmonella species</u>**; Staphylococcus aureus also remains an important cause.",
+   "perChoice": {
+    "A": "B. pertussis causes a respiratory infection.",
+    "B": "Correct. Salmonella is a classic pathogen associated with osteomyelitis in sickle cell disease.",
+    "C": "N. meningitidis causes meningitis and bloodstream infection rather than this characteristic association.",
+    "D": "H. pylori colonizes the gastric mucosa."
+   },
+   "provenance": "Independently authored original BMSOM study item; not an official or recalled exam question",
+   "created": "2027-01-03"
+  },
+  {
+   "id": "mrc-1695",
+   "edition": "MOCK-RECALLS",
+   "item": 1695,
+   "discipline": "Biostatistics",
+   "topic": "Incidence rate difference attributable excess events per person time",
+   "stem": "A cohort study reports 45 incident cases during 1,500 person-years among exposed participants and 30 cases during 3,000 person-years among unexposed participants. What is the incidence rate difference, expressed as excess cases per 1,000 person-years?",
+   "choices": {
+    "A": "10",
+    "B": "15",
+    "C": "30",
+    "D": "20"
+   },
+   "key": "D",
+   "rationale": "**<u>Incidence rate difference</u>** = 45/1500 − 30/3000 = 0.03 − 0.01 = 0.02 cases per person-year, equivalent to 20 excess cases per 1,000 person-years.",
+   "perChoice": {
+    "A": "Ten per 1,000 person-years is the unexposed incidence rate.",
+    "B": "This is not the difference after accounting for each group's person-time.",
+    "C": "Thirty per 1,000 person-years is the exposed incidence rate.",
+    "D": "Correct. Subtracting 10 from 30 gives 20 excess cases per 1,000 person-years."
+   },
+   "provenance": "Independently authored original BMSOM study item; not an official or recalled exam question",
+   "created": "2027-01-03"
+  },
+  {
+   "id": "mrc-1696",
+   "edition": "MOCK-RECALLS",
+   "item": 1696,
+   "discipline": "Behavioral Science",
+   "topic": "Stereotype threat performance anxiety from negative group stereotype",
+   "stem": "Before an examination, one group of students is reminded of a negative stereotype about the performance of their social group on the tested skill. Compared with otherwise similar students who receive neutral instructions, they perform worse despite comparable prior preparation. Which phenomenon best explains this difference?",
+   "choices": {
+    "A": "Social loafing",
+    "B": "Fundamental attribution error",
+    "C": "Stereotype threat",
+    "D": "False consensus effect"
+   },
+   "key": "C",
+   "rationale": "**<u>Stereotype threat</u>** describes performance impairment that can occur when individuals fear confirming a negative stereotype about a group to which they belong.",
+   "perChoice": {
+    "A": "Social loafing refers to reduced individual effort on collective tasks.",
+    "B": "Fundamental attribution error concerns overemphasis on personal traits when explaining others' behavior.",
+    "C": "Correct. Concern about confirming a negative group stereotype can impair performance.",
+    "D": "False consensus is overestimation of how widely one's own views are shared."
+   },
+   "provenance": "Independently authored original BMSOM study item; not an official or recalled exam question",
+   "created": "2027-01-03"
   }
  ]
 }
