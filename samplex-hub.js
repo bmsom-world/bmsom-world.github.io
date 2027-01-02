@@ -311,7 +311,8 @@
     '@media(max-width:640px){#sxHub .sxRings{grid-template-columns:1fr}#sxHub .sxStatGrid{grid-template-columns:1fr}}',
     '#sxHub .sxSwap{display:inline-flex;align-items:center;gap:8px;margin-top:10px;font-size:12px;font-weight:700;letter-spacing:.04em;text-transform:uppercase;color:var(--dim)}',
     '#sxHub .sxSwap select{font:inherit;font-size:13px;text-transform:none;letter-spacing:0;padding:6px 10px;border-radius:4px;border:1px solid var(--line);background:var(--p2);color:var(--ink);max-width:260px}',
-    '#sxHub .sxCl{border-radius:12px;padding:14px 16px}#sxHub .sxClName{font-size:17px;margin:6px 0 10px}#sxHub .sxClProg{margin:0 0 4px}#sxHub .sxClDots{gap:6px}#sxHub .sxClDots .sxSq{border-radius:7px;height:34px;line-height:32px}#sxHub .sxClNav{margin-top:12px}#sxHub .sxClBtns{gap:8px}#sxHub .sxClBtns .sxBtn{min-height:40px;border-radius:8px;background:transparent;color:var(--ink)}#sxHub .sxClBtns .sxBtn:not(:disabled):hover{border-color:var(--blue);color:var(--blue)}#sxHub .sxClBtns .sxBtn:disabled{opacity:.35}#sxHub .sxTags{gap:6px 6px;margin:2px 0 14px}#sxHub .sxTag{border-radius:6px;padding:5px 9px}#sxHub .sxTagAct{display:inline-flex;gap:6px;margin-left:auto;flex:0 0 auto}#sxHub .sxTagAct .sxStar,#sxHub .sxTagAct .sxFlag{margin:0;border-radius:6px;padding:6px 11px;white-space:nowrap}#sxHub .sxSbSide .sxOlT{overflow-wrap:break-word;word-break:normal;-webkit-hyphens:manual;hyphens:manual}#sxHub .sxOlLes{flex-wrap:wrap}#sxHub .sxOlLes>.sxOlT{flex:1 1 8em;min-width:min-content}#sxHub .sxOpt{border-radius:10px}'
+    '#sxHub .sxCl{border-radius:12px;padding:14px 16px}#sxHub .sxClName{font-size:17px;margin:6px 0 10px}#sxHub .sxClProg{margin:0 0 4px}#sxHub .sxClDots{gap:6px}#sxHub .sxClDots .sxSq{border-radius:7px;height:34px;line-height:32px}#sxHub .sxClNav{margin-top:12px}#sxHub .sxClBtns{gap:8px}#sxHub .sxClBtns .sxBtn{min-height:40px;border-radius:8px;background:transparent;color:var(--ink)}#sxHub .sxClBtns .sxBtn:not(:disabled):hover{border-color:var(--blue);color:var(--blue)}#sxHub .sxClBtns .sxBtn:disabled{opacity:.35}#sxHub .sxTags{gap:6px 6px;margin:2px 0 14px}#sxHub .sxTag{border-radius:6px;padding:5px 9px}#sxHub .sxTagAct{display:inline-flex;gap:6px;margin-left:auto;flex:0 0 auto}#sxHub .sxTagAct .sxStar,#sxHub .sxTagAct .sxFlag{margin:0;border-radius:6px;padding:6px 11px;white-space:nowrap}#sxHub .sxSbSide .sxOlT{overflow-wrap:break-word;word-break:normal;-webkit-hyphens:manual;hyphens:manual}#sxHub .sxOlLes{flex-wrap:wrap}#sxHub .sxOlLes>.sxOlT{flex:1 1 8em;min-width:min-content}#sxHub .sxOpt{border-radius:10px}',
+    '.sxBleed{max-width:none!important;margin-left:0!important;margin-right:0!important;margin-top:0!important;padding-left:0!important;padding-right:0!important;padding-top:0!important;border-left:0!important;border-right:0!important;border-top:0!important;border-radius:0!important;box-shadow:none!important}body.sxBleed,html .sxBleed>#sxHub{margin-top:0!important}.sxBleedHide{display:none!important}#sxHub{padding:6px 6px 0;box-sizing:border-box;width:100%}@media(min-width:700px){#sxHub{padding:8px 10px 0}}'
   ].join('\n');
   var style = document.createElement('style');
   style.id = 'sxHubStyle';
@@ -1582,7 +1583,7 @@
   /* Dec 30: variations for SBR mode live in samplex-variations/<SUBJECT>.json:
      items maps a samplex question id to its written variations, and link maps
      a generated question id to the samplex question it varies. */
-  var VAR_FILE_VER = '35', VARF = {};
+  var VAR_FILE_VER = '36', VARF = {};
   function varLoad(subj, done) {
     var f = VARF[subj];
     if (f && f.data !== undefined) return done(f.data);
@@ -5731,7 +5732,29 @@ function comparisonBoxes(parts, neutralFace) {
     cancelTopicResume();
     return view.some(function (item) { return item.tp === r.topic && !visibleRecorded(item); }) ? r.topic : null;
   }
+  /* Jan 3 (Peaches): "Can u expand the hub to be the whole website and not have
+     those space margins". Every box around the hub loses its side margins,
+     padding, width cap and frame, and blank spacer boxes above it are hidden.
+     Undone when the hub closes. */
+  function sxBleed() {
+    var hub = document.getElementById('sxHub');
+    document.querySelectorAll('.sxBleed').forEach(function (e) { if (!hub || !e.contains(hub)) e.classList.remove('sxBleed'); });
+    document.querySelectorAll('.sxBleedHide').forEach(function (e) { if (!hub || !e.parentElement || !e.parentElement.contains(hub)) e.classList.remove('sxBleedHide'); });
+    if (!hub) return;
+    for (var el = hub; el && el !== document.body && el !== document.documentElement; el = el.parentElement) {
+      if (el !== hub) el.classList.add('sxBleed');
+      for (var sb = el.previousElementSibling; sb; sb = sb.previousElementSibling) {
+        if (sb.classList.contains('sxBleedHide')) continue;
+        var tn = sb.tagName; if (tn === 'SCRIPT' || tn === 'STYLE' || tn === 'LINK' || tn === 'META') continue;
+        var cs = getComputedStyle(sb); if (cs.position === 'fixed' || cs.position === 'absolute' || cs.display === 'none') continue;
+        if ((sb.innerText || '').trim()) continue;
+        if (sb.querySelector('img,video,canvas,iframe,input,select,textarea,button,svg')) continue;
+        sb.classList.add('sxBleedHide');
+      }
+    }
+  }
   function all(resumeTopic) {
+    try { sxBleed(); } catch (e) {}
     var previousId = view[idx] && view[idx].id;
     gridPage = -1;
     computeView();
@@ -5971,6 +5994,7 @@ function comparisonBoxes(parts, neutralFace) {
     var sec = shell();
     var head = $('.studyPanelHeader', panel);
     if (head) head.after(sec); else panel.insertBefore(sec, panel.firstChild);
+    try { sxBleed(); } catch (e) {}
     mounted = { subj: SUBJ, sec: sec };
     fillHub(SUBJ);
   }
@@ -6109,6 +6133,7 @@ function comparisonBoxes(parts, neutralFace) {
     persistActive();
     ++loadGeneration; loading = false;
     if (mounted.sec && mounted.sec.parentNode) mounted.sec.remove();
+    try { sxBleed(); } catch (e) {}
     if (homeMounted === mounted) homeMounted = null;
     mounted = null; D = []; view = [];
   }
@@ -6197,6 +6222,7 @@ function comparisonBoxes(parts, neutralFace) {
     var sec = shell();
     sec.classList.add('sxHubHome');
     if (y3) slot.after(sec); else grid.parentElement.insertBefore(sec, grid);
+    try { sxBleed(); } catch (e) {}
     mounted = { subj: SUBJ, sec: sec, home: true };
     homeMounted = mounted;
     fillHub(SUBJ);
