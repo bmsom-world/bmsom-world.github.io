@@ -1583,7 +1583,7 @@
   /* Dec 30: variations for SBR mode live in samplex-variations/<SUBJECT>.json:
      items maps a samplex question id to its written variations, and link maps
      a generated question id to the samplex question it varies. */
-  var VAR_FILE_VER = '59', VARF = {};
+  var VAR_FILE_VER = '60', VARF = {};
   function varLoad(subj, done) {
     var f = VARF[subj];
     if (f && f.data !== undefined) return done(f.data);
