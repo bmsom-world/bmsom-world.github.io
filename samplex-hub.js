@@ -310,7 +310,8 @@
     '@media(max-width:640px){#sxHub .sxRep{grid-template-columns:34px 1fr}#sxHub .sxRepY,#sxHub .sxRepL{display:none}#sxHub .sxBarsWide li{grid-template-columns:1fr 84px 42px}#sxHub .sxBarsWide li .sxBarN:last-child{display:none}}',
     '@media(max-width:640px){#sxHub .sxRings{grid-template-columns:1fr}#sxHub .sxStatGrid{grid-template-columns:1fr}}',
     '#sxHub .sxSwap{display:inline-flex;align-items:center;gap:8px;margin-top:10px;font-size:12px;font-weight:700;letter-spacing:.04em;text-transform:uppercase;color:var(--dim)}',
-    '#sxHub .sxSwap select{font:inherit;font-size:13px;text-transform:none;letter-spacing:0;padding:6px 10px;border-radius:4px;border:1px solid var(--line);background:var(--p2);color:var(--ink);max-width:260px}'
+    '#sxHub .sxSwap select{font:inherit;font-size:13px;text-transform:none;letter-spacing:0;padding:6px 10px;border-radius:4px;border:1px solid var(--line);background:var(--p2);color:var(--ink);max-width:260px}',
+    '#sxHub #sxCard .sxNav,#sxHub #sxCard .sxNav.lnNavPin{position:relative!important;top:auto!important;bottom:auto!important;transform:none!important;display:flex;align-items:center;gap:10px;margin:16px 0 4px!important;padding:10px!important;border:1px solid var(--line)!important;border-radius:10px!important;background:var(--p2)!important;box-shadow:none!important;width:auto!important;z-index:auto}#sxHub #sxCard .sxNav .sxNb{flex:1 1 0;min-width:0;min-height:44px!important;padding:10px 16px!important;font-size:14px!important;font-weight:800;border-radius:8px;letter-spacing:.01em}#sxHub #sxCard .sxNav .sxNb:disabled{opacity:.35}#sxHub #sxCard .sxNav .sxCtr{flex:0 0 auto;font-size:12px;font-weight:700;color:var(--mute);text-align:center}#sxHub #sxCard .sxNav .sxCtr:empty{display:none}#sxHub #sxCard .lnNavPh{display:none}#sxHub .sxCl{border-radius:12px;padding:14px 16px}#sxHub .sxClName{font-size:17px;margin:6px 0 10px}#sxHub .sxClProg{margin:0 0 4px}#sxHub .sxClDots{gap:6px}#sxHub .sxClDots .sxSq{border-radius:7px;height:34px;line-height:32px}#sxHub .sxClNav{margin-top:12px}#sxHub .sxClBtns{gap:8px}#sxHub .sxClBtns .sxBtn{min-height:40px;border-radius:8px;background:transparent;color:var(--ink)}#sxHub .sxClBtns .sxBtn:not(:disabled):hover{border-color:var(--blue);color:var(--blue)}#sxHub .sxClBtns .sxBtn:disabled{opacity:.35}#sxHub .sxTags{gap:6px 6px;margin:2px 0 14px}#sxHub .sxTag{border-radius:6px;padding:5px 9px}#sxHub .sxTagAct{display:inline-flex;gap:6px;margin-left:auto;flex:0 0 auto}#sxHub .sxTagAct .sxStar,#sxHub .sxTagAct .sxFlag{margin:0;border-radius:6px;padding:6px 11px;white-space:nowrap}#sxHub .sxSbSide .sxOlT{overflow-wrap:break-word;word-break:normal;-webkit-hyphens:manual;hyphens:manual}#sxHub .sxOpt{border-radius:10px}'
   ].join('\n');
   var style = document.createElement('style');
   style.id = 'sxHubStyle';
@@ -1863,14 +1864,12 @@
     var nav = document.querySelector('#sxCard .sxNav');
     if (!nav || !nav.getClientRects().length) return;
     /* Jan 3 (Peaches): "Make the prev / next under the prev / next concept as
-       a fixed panel". In SBR the question Prev / Next row sits in the concept
-       panel, right under Previous concept / Next concept, and stays put. */
-    var clNav = document.querySelector('#sxCard .sxClNav');
-    if (clNav) {
-      if (nav.parentElement !== clNav) clNav.appendChild(nav);
-      nav.style.removeProperty('--bm-nav-y'); nav.removeAttribute('data-bm-docked');
-      return;
-    }
+       a fixed panel" (superseded below). */
+    /* Jan 3, later (Peaches): "Put it back under the question but as a fixed
+       panel". The row stays under the answer choices, in place: it is never
+       moved, docked or made to follow the screen. */
+    nav.style.removeProperty('--bm-nav-y'); nav.removeAttribute('data-bm-docked');
+    return;
     var main = nav.closest('.sxSbMain') || nav.parentElement;
     if (!main) return;
     var vv = window.visualViewport, edge = window.innerHeight, visibleTop = 0;
@@ -4973,8 +4972,8 @@
   function sxprRender(el, g) {
     var m = g.m;
     var html = (S.tab === 'sbr' ? sbBar(m) + vmRow(m) : '') + '<div class="sxTags">' + sxYearTags(m, SUBJ) + '<span class="sxTag">' + esc(m.tp) + '</span>' +
-      '<button class="sxStar ' + (S.star[m.id] ? 's-on' : '') + '" id="sxStarBtn" aria-pressed="' + !!S.star[m.id] + '">' + (S.star[m.id] ? '\u2605 Starred' : '\u2606 Star') + '</button>' +
-      '<button class="sxFlag ' + (flagOn(m.id) ? 's-on' : '') + '" id="sxFlagBtn" aria-pressed="' + flagOn(m.id) + '" title="COTE: mark this slide for fixing">' + (flagOn(m.id) ? '\u2691 COTE \u2713' : '\u2691 COTE') + '</button></div>' +
+      '<span class="sxTagAct"><button class="sxStar ' + (S.star[m.id] ? 's-on' : '') + '" id="sxStarBtn" aria-pressed="' + !!S.star[m.id] + '">' + (S.star[m.id] ? '\u2605 Starred' : '\u2606 Star') + '</button>' +
+      '<button class="sxFlag ' + (flagOn(m.id) ? 's-on' : '') + '" id="sxFlagBtn" aria-pressed="' + flagOn(m.id) + '" title="COTE: mark this slide for fixing">' + (flagOn(m.id) ? '\u2691 COTE \u2713' : '\u2691 COTE') + '</button></span></div>' +
       (flagEdit === m.id && flagOn(m.id) ? '<div class="sxFlagBox"><label for="sxFlagNote">COTE. What looks wrong? (optional)</label><textarea id="sxFlagNote" maxlength="300" placeholder="Wrong key, typo, picture, rationale\u2026">' + esc(S.fl[m.id].n || '') + '</textarea><div class="sxFlagAct"><button class="sxBtn" id="sxFlagSave">Save</button><button class="sxBtn" id="sxFlagDel">Remove flag</button></div></div>' : flagOn(m.id) ? '<p class="sxFlagShow">\u2691 COTE' + (S.fl[m.id].n ? ': ' + esc(S.fl[m.id].n) : '') + '</p>' : '') +
       '<section class="sxPr" aria-label="Lab pracs slide">' + sxprCol(m, 'main') + sxprCol(g.s, 'side') + '</section>';
     html += padHtml(m);
@@ -5593,8 +5592,8 @@ function comparisonBoxes(parts, neutralFace) {
       (q.ex && q.as && q.as !== q.tp ? '<span class="sxTag" title="' + esc(q.exRaw || q.ex) + '">' + esc(q.as) + '</span>' : '') +
       (!q.gen && q.sf && q.sf !== 'Source not recorded' && q.sf.toLowerCase() !== String(q.ex || '').toLowerCase() ? '<span class="sxTag s-sf" title="Source file: ' + esc(String(q.raw.sourceTitle || q.sf)) + '">\uD83D\uDCC4 ' + esc(q.sf.length > 38 ? q.sf.slice(0, 36) + '…' : q.sf) + '</span>' : '') +
       (q.hy ? '<span class="sxTag s-hy">★ High-yield</span>' : '') +
-      '<button class="sxStar ' + (S.star[q.id] ? 's-on' : '') + '" id="sxStarBtn" aria-pressed="' + !!S.star[q.id] + '">' + (S.star[q.id] ? '★ Starred' : '☆ Star') + '</button>' +
-      '<button class="sxFlag ' + (flagOn(q.id) ? 's-on' : '') + '" id="sxFlagBtn" aria-pressed="' + flagOn(q.id) + '" title="COTE: mark this question for fixing">' + (flagOn(q.id) ? '⚑ COTE ✓' : '⚑ COTE') + '</button></div>' +
+      '<span class="sxTagAct"><button class="sxStar ' + (S.star[q.id] ? 's-on' : '') + '" id="sxStarBtn" aria-pressed="' + !!S.star[q.id] + '">' + (S.star[q.id] ? '★ Starred' : '☆ Star') + '</button>' +
+      '<button class="sxFlag ' + (flagOn(q.id) ? 's-on' : '') + '" id="sxFlagBtn" aria-pressed="' + flagOn(q.id) + '" title="COTE: mark this question for fixing">' + (flagOn(q.id) ? '⚑ COTE ✓' : '⚑ COTE') + '</button></span></div>' +
       (flagEdit === q.id && flagOn(q.id) ? '<div class="sxFlagBox"><label for="sxFlagNote">COTE. What looks wrong? (optional)</label>' +
         '<textarea id="sxFlagNote" maxlength="300" placeholder="Wrong key, typo, missing text, rationale…">' + esc(S.fl[q.id].n || '') + '</textarea>' +
         '<div class="sxFlagAct"><button class="sxBtn" id="sxFlagSave">Save</button><button class="sxBtn" id="sxFlagDel">Remove flag</button></div></div>'
