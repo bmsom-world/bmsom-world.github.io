@@ -39625,6 +39625,486 @@
    },
    "provenance": "Independently authored original BMSOM study item; not an official or recalled exam question",
    "created": "2027-01-03"
+  },
+  {
+   "id": "mrc-1657",
+   "edition": "MOCK-RECALLS",
+   "item": 1657,
+   "discipline": "Pathology",
+   "topic": "Arrhythmogenic cardiomyopathy desmosomal adhesion defect",
+   "stem": "A 21-year-old athlete has recurrent episodes of palpitations and presyncope. Cardiac imaging reveals regional right ventricular wall motion abnormalities. A myocardial biopsy shows fibrofatty replacement of myocardium, and genetic testing identifies a variant in plakophilin-2. Which cellular structure is primarily affected?",
+   "choices": {
+    "A": "Gap junction channel",
+    "B": "Desmosome",
+    "C": "Focal adhesion",
+    "D": "Nuclear pore complex"
+   },
+   "key": "B",
+   "rationale": "Arrhythmogenic cardiomyopathy frequently involves **<u>desmosomal protein variants</u>** that impair cardiomyocyte adhesion and promote fibrofatty myocardial replacement and arrhythmia.",
+   "perChoice": {
+    "A": "Gap junctions mediate electrical coupling but plakophilin-2 is a desmosomal protein.",
+    "B": "Correct. Desmosomes mechanically link adjacent cardiomyocytes at intercalated disks.",
+    "C": "Focal adhesions attach cells to extracellular matrix rather than directly linking adjacent cells.",
+    "D": "Nuclear pore complexes regulate nucleocytoplasmic transport."
+   },
+   "provenance": "Independently authored original BMSOM study item; not an official or recalled exam question",
+   "created": "2027-01-03"
+  },
+  {
+   "id": "mrc-1658",
+   "edition": "MOCK-RECALLS",
+   "item": 1658,
+   "discipline": "Genetics",
+   "topic": "Hypertrophic cardiomyopathy MYBPC3 sarcomere protein",
+   "stem": "A 17-year-old has exertional syncope and a family history of sudden cardiac death. Echocardiography shows asymmetric septal hypertrophy with dynamic outflow obstruction, and histology shows myocyte disarray. Which inherited protein abnormality is a frequent cause?",
+   "choices": {
+    "A": "Dystrophin",
+    "B": "Fibrillin-1",
+    "C": "Laminin α2",
+    "D": "Myosin-binding protein C"
+   },
+   "key": "D",
+   "rationale": "Familial hypertrophic cardiomyopathy is often caused by pathogenic **<u>sarcomeric protein variants</u>**, including MYBPC3 encoding cardiac myosin-binding protein C.",
+   "perChoice": {
+    "A": "Dystrophin deficiency causes muscular dystrophy and can produce dilated cardiomyopathy.",
+    "B": "Fibrillin-1 defects cause Marfan syndrome and aortopathy.",
+    "C": "Laminin α2 deficiency causes congenital muscular dystrophy.",
+    "D": "Correct. MYBPC3 is a frequent causal gene in sarcomeric hypertrophic cardiomyopathy."
+   },
+   "provenance": "Independently authored original BMSOM study item; not an official or recalled exam question",
+   "created": "2027-01-03"
+  },
+  {
+   "id": "mrc-1659",
+   "edition": "MOCK-RECALLS",
+   "item": 1659,
+   "discipline": "Pathology",
+   "topic": "Stress cardiomyopathy transient ventricular apical dysfunction",
+   "stem": "A postmenopausal woman develops acute chest discomfort after a major emotional stressor. Cardiac imaging shows marked apical and midventricular hypokinesia, but angiography shows no obstructive epicardial coronary lesion. Ventricular function returns nearly to normal after several weeks. Which process is most characteristic?",
+   "choices": {
+    "A": "Transient stress-related myocardial stunning",
+    "B": "Chronic replacement fibrosis after repeated transmural infarction",
+    "C": "Genetic progressive myocardial storage",
+    "D": "Fixed left ventricular outflow obstruction"
+   },
+   "key": "A",
+   "rationale": "**<u>Takotsubo (stress) cardiomyopathy</u>** involves transient regional ventricular dysfunction, often following a physical or emotional stressor, with catecholamine-related myocardial stunning among proposed mechanisms.",
+   "perChoice": {
+    "A": "Correct. Reversible myocardial dysfunction without a corresponding obstructive coronary lesion is characteristic.",
+    "B": "Replacement fibrosis would not usually recover so markedly over weeks.",
+    "C": "A genetic storage disease typically causes persistent rather than abrupt transient dysfunction.",
+    "D": "A fixed mechanical obstruction does not explain this reversible wall-motion pattern."
+   },
+   "provenance": "Independently authored original BMSOM study item; not an official or recalled exam question",
+   "created": "2027-01-03"
+  },
+  {
+   "id": "mrc-1660",
+   "edition": "MOCK-RECALLS",
+   "item": 1660,
+   "discipline": "Physiology",
+   "topic": "Constrictive pericarditis Kussmaul sign impaired right ventricular filling",
+   "stem": "A patient with chronic pericardial calcification has elevated jugular venous pressure that rises during inspiration. A rigid pericardial envelope limits expansion of the ventricles. Which mechanism explains this abnormal jugular venous response?",
+   "choices": {
+    "A": "Increased right ventricular compliance during inspiration",
+    "B": "Reduced systemic venous return during inspiration",
+    "C": "Failure of the right ventricle to accommodate increased venous return",
+    "D": "Excess transmission of negative intrathoracic pressure to the right atrium"
+   },
+   "key": "C",
+   "rationale": "**<u>Kussmaul sign</u>** is a paradoxical rise or failure of jugular venous pressure to fall during inspiration when the right ventricle cannot accommodate the normal inspiratory increase in systemic venous return.",
+   "perChoice": {
+    "A": "Increased compliance would facilitate accommodation of venous return.",
+    "B": "Systemic venous return ordinarily increases during spontaneous inspiration.",
+    "C": "Correct. Restricted ventricular expansion raises systemic venous pressure as incoming blood cannot be accommodated.",
+    "D": "Normal pressure transmission would tend to lower right atrial pressure rather than produce the described rise."
+   },
+   "provenance": "Independently authored original BMSOM study item; not an official or recalled exam question",
+   "created": "2027-01-03"
+  },
+  {
+   "id": "mrc-1661",
+   "edition": "MOCK-RECALLS",
+   "item": 1661,
+   "discipline": "Pathology",
+   "topic": "Acute pericarditis diffuse ST elevation PR depression",
+   "stem": "A young adult has sharp chest discomfort after a viral illness. The pain worsens with deep inspiration and improves when sitting forward. Examination reveals a scratchy precordial sound. Which electrocardiographic pattern is most characteristic of the underlying inflammation?",
+   "choices": {
+    "A": "Localized ST elevation limited to contiguous inferior leads",
+    "B": "Diffuse ST elevation with PR depression",
+    "C": "Isolated delta waves and short PR interval",
+    "D": "Persistent prominent U waves"
+   },
+   "key": "B",
+   "rationale": "Acute pericarditis may cause **<u>diffuse ST-segment elevation and PR-segment depression</u>** due to superficial myocardial and atrial inflammatory currents.",
+   "perChoice": {
+    "A": "Territorial ST elevation suggests a regional myocardial injury pattern.",
+    "B": "Correct. Diffuse ST elevation with PR depression is a classic early pericarditis pattern.",
+    "C": "Delta waves suggest ventricular pre-excitation.",
+    "D": "Prominent U waves may occur with hypokalemia."
+   },
+   "provenance": "Independently authored original BMSOM study item; not an official or recalled exam question",
+   "created": "2027-01-03"
+  },
+  {
+   "id": "mrc-1662",
+   "edition": "MOCK-RECALLS",
+   "item": 1662,
+   "discipline": "Pathology",
+   "topic": "Postinfarction ventricular septal rupture intracardiac left to right shunt",
+   "stem": "Three days after a large anterior myocardial infarction, a patient develops sudden hypotension and a new harsh holosystolic murmur at the lower left sternal border. Right-heart catheterization reveals a substantial rise in oxygen saturation from the right atrium to the right ventricle. Which complication explains the findings?",
+   "choices": {
+    "A": "Posteromedial papillary muscle rupture",
+    "B": "Free wall rupture into the pericardium",
+    "C": "Acute left ventricular aneurysm",
+    "D": "Interventricular septal rupture"
+   },
+   "key": "D",
+   "rationale": "Acute postinfarction **<u>ventricular septal rupture</u>** creates a left-to-right shunt across the septum, producing a harsh murmur, right ventricular oxygen step-up and hemodynamic compromise.",
+   "perChoice": {
+    "A": "Papillary muscle rupture causes acute mitral regurgitation without an RV oxygen step-up.",
+    "B": "Free wall rupture causes hemopericardium and tamponade.",
+    "C": "A ventricular aneurysm does not by itself produce intracardiac oxygen step-up.",
+    "D": "Correct. A septal defect allows oxygenated left ventricular blood to enter the right ventricle."
+   },
+   "provenance": "Independently authored original BMSOM study item; not an official or recalled exam question",
+   "created": "2027-01-03"
+  },
+  {
+   "id": "mrc-1663",
+   "edition": "MOCK-RECALLS",
+   "item": 1663,
+   "discipline": "Anatomy",
+   "topic": "Coronary arterial dominance origin posterior interventricular branch",
+   "stem": "Coronary angiography in a volunteer shows that the posterior interventricular artery originates from the left circumflex artery. The right coronary artery supplies the right ventricular free wall but does not extend to the posterior interventricular groove. How is this circulation classified?",
+   "choices": {
+    "A": "Left-dominant coronary circulation",
+    "B": "Right-dominant coronary circulation",
+    "C": "Balanced systemic circulation",
+    "D": "Single coronary ostium anatomy"
+   },
+   "key": "A",
+   "rationale": "**<u>Coronary dominance</u>** is defined principally by the coronary origin of the posterior descending (posterior interventricular) artery; origin from the left circumflex establishes left dominance.",
+   "perChoice": {
+    "A": "Correct. The left circumflex supplies the posterior interventricular branch in left dominance.",
+    "B": "Right dominance requires origin from the right coronary artery.",
+    "C": "Systemic circulation terminology does not define coronary artery dominance.",
+    "D": "A single ostium cannot be inferred from the described branching pattern."
+   },
+   "provenance": "Independently authored original BMSOM study item; not an official or recalled exam question",
+   "created": "2027-01-03"
+  },
+  {
+   "id": "mrc-1664",
+   "edition": "MOCK-RECALLS",
+   "item": 1664,
+   "discipline": "Anatomy",
+   "topic": "Aortic coarctation intercostal arterial collaterals inferior rib notching",
+   "stem": "A 19-year-old has upper-extremity hypertension and diminished femoral pulses. Imaging shows a discrete aortic narrowing distal to the left subclavian artery and notching of the inferior margins of several ribs. Enlargement of which vessels most directly produces the rib changes?",
+   "choices": {
+    "A": "Anterior spinal arteries",
+    "B": "Internal carotid arteries",
+    "C": "Posterior intercostal arteries",
+    "D": "Pulmonary bronchial veins"
+   },
+   "key": "C",
+   "rationale": "In chronic postductal aortic coarctation, collateral blood flow through **<u>enlarged intercostal arteries</u>** may erode the inferior rib margins, producing characteristic rib notching.",
+   "perChoice": {
+    "A": "Anterior spinal arteries do not course along the costal grooves.",
+    "B": "Internal carotid arteries supply the brain.",
+    "C": "Correct. Enlarged posterior intercostal arteries course along inferior rib margins as part of collateral pathways.",
+    "D": "Bronchial veins are not the cause of this systemic collateral finding."
+   },
+   "provenance": "Independently authored original BMSOM study item; not an official or recalled exam question",
+   "created": "2027-01-03"
+  },
+  {
+   "id": "mrc-1665",
+   "edition": "MOCK-RECALLS",
+   "item": 1665,
+   "discipline": "Physiology",
+   "topic": "Ventricular preexcitation accessory atrioventricular connection",
+   "stem": "A patient with episodic supraventricular tachycardia has a short PR interval and a slurred initial upstroke of the QRS complex during sinus rhythm. What anatomic feature most directly accounts for early ventricular activation?",
+   "choices": {
+    "A": "Dual atrioventricular nodal pathways",
+    "B": "Accessory atrioventricular myocardial pathway",
+    "C": "Ectopic atrial pacemaker focus",
+    "D": "Accelerated His-Purkinje conduction"
+   },
+   "key": "B",
+   "rationale": "Wolff–Parkinson–White pre-excitation involves an **<u>accessory atrioventricular pathway</u>** that bypasses normal AV nodal delay and activates part of the ventricle prematurely.",
+   "perChoice": {
+    "A": "Dual AV nodal pathways can support AV nodal reentry but generally do not cause a delta wave during sinus rhythm.",
+    "B": "Correct. An accessory muscular connection bypasses AV nodal delay.",
+    "C": "Another sinoatrial pacemaker does not explain the short PR and delta wave pattern.",
+    "D": "Faster conduction after the AV node does not explain early ventricular activation before normal AV passage."
+   },
+   "provenance": "Independently authored original BMSOM study item; not an official or recalled exam question",
+   "created": "2027-01-03"
+  },
+  {
+   "id": "mrc-1666",
+   "edition": "MOCK-RECALLS",
+   "item": 1666,
+   "discipline": "Physiology",
+   "topic": "KCNH2 long QT syndrome rapid delayed rectifier current",
+   "stem": "A 19-year-old with recurrent syncope has a prolonged QT interval. Sequencing identifies a loss-of-function variant in KCNH2. Patch-clamp studies confirm a reduction in an outward ventricular current during repolarization. Which current is primarily affected?",
+   "choices": {
+    "A": "Fast inward sodium current",
+    "B": "L-type inward calcium current",
+    "C": "Hyperpolarization-activated inward current",
+    "D": "Rapid delayed rectifier potassium current"
+   },
+   "key": "D",
+   "rationale": "KCNH2 encodes hERG channels responsible for the **<u>rapid delayed rectifier potassium current (IKr)</u>**; reduced IKr delays ventricular repolarization and prolongs QT.",
+   "perChoice": {
+    "A": "Fast inward sodium current initiates rapid depolarization in ventricular myocytes.",
+    "B": "L-type calcium current contributes to the plateau phase.",
+    "C": "The hyperpolarization-activated funny current contributes to pacemaker activity.",
+    "D": "Correct. The hERG channel carries IKr, an important outward repolarizing current."
+   },
+   "provenance": "Independently authored original BMSOM study item; not an official or recalled exam question",
+   "created": "2027-01-03"
+  },
+  {
+   "id": "mrc-1667",
+   "edition": "MOCK-RECALLS",
+   "item": 1667,
+   "discipline": "Pathology",
+   "topic": "Primary ciliary dyskinesia axonemal dynein motor defect",
+   "stem": "A teenager has chronic productive cough, recurrent sinus infections and situs inversus. Electron microscopy of respiratory epithelial cilia shows absent structures normally projecting from peripheral microtubule doublets that generate sliding force. Which structures are defective?",
+   "choices": {
+    "A": "Dynein arms",
+    "B": "Actin stress fibers",
+    "C": "Kinesin vesicle adaptors",
+    "D": "Clathrin coats"
+   },
+   "key": "A",
+   "rationale": "Primary ciliary dyskinesia can result from **<u>axonemal dynein arm defects</u>**, impairing motile cilia and embryonic nodal ciliary function.",
+   "perChoice": {
+    "A": "Correct. Dynein arms generate ATP-dependent microtubule sliding in motile cilia.",
+    "B": "Actin stress fibers generate tension in the actin cytoskeleton rather than motile ciliary bending.",
+    "C": "Kinesins participate in intracellular transport but are not the missing axonemal dynein arms.",
+    "D": "Clathrin forms coats on endocytic vesicles."
+   },
+   "provenance": "Independently authored original BMSOM study item; not an official or recalled exam question",
+   "created": "2027-01-03"
+  },
+  {
+   "id": "mrc-1668",
+   "edition": "MOCK-RECALLS",
+   "item": 1668,
+   "discipline": "Pathology",
+   "topic": "Small cell lung carcinoma neuroendocrine differentiation",
+   "stem": "A heavy smoker has a central pulmonary mass and extensive hilar lymphadenopathy. Biopsy shows sheets of small cells with scant cytoplasm, nuclear molding, numerous mitoses and necrosis. Which immunohistochemical marker best supports neuroendocrine differentiation?",
+   "choices": {
+    "A": "Desmin",
+    "B": "S100",
+    "C": "Synaptophysin",
+    "D": "HepPar-1"
+   },
+   "key": "C",
+   "rationale": "**<u>Small cell lung carcinoma</u>** is a high-grade neuroendocrine carcinoma; markers such as synaptophysin, chromogranin, and INSM1 support neuroendocrine differentiation.",
+   "perChoice": {
+    "A": "Desmin supports muscle differentiation.",
+    "B": "S100 is expressed in melanocytic and neural-related lineages among others.",
+    "C": "Correct. Synaptophysin is a membrane protein of neurosecretory vesicles and supports neuroendocrine differentiation.",
+    "D": "HepPar-1 supports hepatocellular differentiation."
+   },
+   "provenance": "Independently authored original BMSOM study item; not an official or recalled exam question",
+   "created": "2027-01-03"
+  },
+  {
+   "id": "mrc-1669",
+   "edition": "MOCK-RECALLS",
+   "item": 1669,
+   "discipline": "Pathology",
+   "topic": "Malignant mesothelioma BAP1 tumor suppressor loss nuclear staining",
+   "stem": "A patient with prior occupational asbestos exposure develops diffuse pleural thickening and recurrent effusions. A mesothelial proliferation is biopsied. Loss of nuclear expression of which tumor suppressor protein supports a malignant rather than reactive mesothelial process?",
+   "choices": {
+    "A": "E-cadherin",
+    "B": "BAP1",
+    "C": "Myogenin",
+    "D": "Thyroglobulin"
+   },
+   "key": "B",
+   "rationale": "**<u>Loss of nuclear BAP1 expression</u>** is a useful marker supporting malignant mesothelioma in an appropriately characterized mesothelial proliferation, although retained staining does not exclude malignancy.",
+   "perChoice": {
+    "A": "E-cadherin is an epithelial adhesion molecule, not the characteristic discriminator here.",
+    "B": "Correct. BAP1 loss supports malignant mesothelial proliferation.",
+    "C": "Myogenin is a skeletal muscle differentiation marker.",
+    "D": "Thyroglobulin supports thyroid follicular cell lineage."
+   },
+   "provenance": "Independently authored original BMSOM study item; not an official or recalled exam question",
+   "created": "2027-01-03"
+  },
+  {
+   "id": "mrc-1670",
+   "edition": "MOCK-RECALLS",
+   "item": 1670,
+   "discipline": "Pathology",
+   "topic": "Silicosis upper lobe whorled collagen nodules",
+   "stem": "A worker who cuts engineered stone develops progressive dyspnea. Chest imaging shows upper-lobe nodular opacities and calcification around the rims of hilar lymph nodes. Lung biopsy shows concentrically arranged collagenous nodules containing birefringent mineral particles. Which exposure is most likely responsible?",
+   "choices": {
+    "A": "Cotton dust",
+    "B": "Mold-contaminated hay dust",
+    "C": "Asbestos fibers",
+    "D": "Crystalline silica"
+   },
+   "key": "D",
+   "rationale": "**<u>Silicosis</u>** follows inhalation of crystalline silica and produces upper-lobe-predominant fibrotic nodules with whorled collagen; eggshell hilar node calcification can occur.",
+   "perChoice": {
+    "A": "Cotton dust can produce byssinosis rather than silicotic nodules.",
+    "B": "Mold-contaminated hay exposure is associated with hypersensitivity pneumonitis rather than mineral-containing silicotic nodules.",
+    "C": "Asbestos classically causes lower-zone interstitial fibrosis and pleural plaques.",
+    "D": "Correct. Crystalline silica is the characteristic exposure in silicosis."
+   },
+   "provenance": "Independently authored original BMSOM study item; not an official or recalled exam question",
+   "created": "2027-01-03"
+  },
+  {
+   "id": "mrc-1671",
+   "edition": "MOCK-RECALLS",
+   "item": 1671,
+   "discipline": "Immunology",
+   "topic": "Chronic beryllium disease CD4 T cell granulomatous response",
+   "stem": "A worker in aerospace component manufacturing develops chronic dyspnea and bilateral hilar adenopathy. Lung biopsy demonstrates noncaseating granulomas. A blood lymphocyte proliferation assay demonstrates a strong response to beryllium salts. Which immune mechanism predominates?",
+   "choices": {
+    "A": "Antigen-specific T-cell-mediated delayed hypersensitivity",
+    "B": "IgE-mediated immediate mast-cell degranulation",
+    "C": "Antibody-dependent destruction of alveolar erythrocytes",
+    "D": "Circulating immune-complex deposition alone"
+   },
+   "key": "A",
+   "rationale": "Chronic beryllium disease reflects beryllium sensitization with a **<u>CD4 T-cell-mediated delayed hypersensitivity</u>** response and granulomatous lung inflammation.",
+   "perChoice": {
+    "A": "Correct. Antigen-specific cellular immunity explains the lymphocyte proliferation and granulomas.",
+    "B": "IgE-mediated allergy produces immediate mast-cell responses rather than this chronic granulomatous process.",
+    "C": "Antibody-dependent erythrocyte destruction does not explain beryllium-specific proliferation.",
+    "D": "Immune complexes alone are not the predominant mechanism of chronic beryllium granulomas."
+   },
+   "provenance": "Independently authored original BMSOM study item; not an official or recalled exam question",
+   "created": "2027-01-03"
+  },
+  {
+   "id": "mrc-1672",
+   "edition": "MOCK-RECALLS",
+   "item": 1672,
+   "discipline": "Pathology",
+   "topic": "Hypersensitivity pneumonitis inhaled organic antigen bronchiolocentric inflammation",
+   "stem": "A bird breeder develops repeated episodes of cough and fever after cleaning an aviary. High-resolution CT demonstrates centrilobular ground-glass nodules and mosaic attenuation. Biopsy shows lymphocytic bronchiolocentric interstitial inflammation with poorly formed granulomas. Which diagnosis best fits?",
+   "choices": {
+    "A": "Usual interstitial pneumonia",
+    "B": "Pulmonary alveolar proteinosis",
+    "C": "Hypersensitivity pneumonitis",
+    "D": "Centrilobular emphysema"
+   },
+   "key": "C",
+   "rationale": "**<u>Hypersensitivity pneumonitis</u>** is an immune-mediated reaction to inhaled antigens, with characteristic small-airway-centered lymphocytic inflammation and often poorly formed granulomas.",
+   "perChoice": {
+    "A": "UIP is characterized by patchy subpleural fibrosis, architectural distortion and fibroblastic foci.",
+    "B": "Alveolar proteinosis features accumulation of surfactant-rich material in alveoli.",
+    "C": "Correct. The antigen exposure and bronchiolocentric inflammatory pathology support hypersensitivity pneumonitis.",
+    "D": "Emphysema produces permanent airspace enlargement with destruction of alveolar walls."
+   },
+   "provenance": "Independently authored original BMSOM study item; not an official or recalled exam question",
+   "created": "2027-01-03"
+  },
+  {
+   "id": "mrc-1673",
+   "edition": "MOCK-RECALLS",
+   "item": 1673,
+   "discipline": "Immunology",
+   "topic": "Autoimmune pulmonary alveolar proteinosis GM-CSF neutralization",
+   "stem": "An adult develops progressive dyspnea and diffuse ground-glass lung opacities with superimposed septal thickening. Bronchoalveolar lavage yields milky fluid containing abundant PAS-positive surfactant material. Autoantibodies inhibit a cytokine needed for normal alveolar macrophage maturation and surfactant clearance. Which cytokine is affected?",
+   "choices": {
+    "A": "Interleukin-2",
+    "B": "GM-CSF",
+    "C": "Interleukin-4",
+    "D": "Interferon-γ"
+   },
+   "key": "B",
+   "rationale": "Autoimmune pulmonary alveolar proteinosis is commonly caused by **<u>neutralizing antibodies to GM-CSF</u>**, impairing alveolar macrophage function and surfactant clearance.",
+   "perChoice": {
+    "A": "IL-2 promotes T-cell proliferation and regulatory T-cell maintenance.",
+    "B": "Correct. GM-CSF signaling is crucial for normal alveolar macrophage maturation and surfactant handling.",
+    "C": "IL-4 contributes to type 2 immune differentiation.",
+    "D": "Interferon-γ activates macrophages but is not the characteristic neutralized cytokine in autoimmune PAP."
+   },
+   "provenance": "Independently authored original BMSOM study item; not an official or recalled exam question",
+   "created": "2027-01-03"
+  },
+  {
+   "id": "mrc-1674",
+   "edition": "MOCK-RECALLS",
+   "item": 1674,
+   "discipline": "Pathology",
+   "topic": "Asthma Charcot Leyden crystals eosinophil galectin 10",
+   "stem": "Sputum from a patient with recurrent episodes of wheezing contains mucus plugs and slender bipyramidal crystalline structures. Chemical analysis identifies galectin-10 derived from eosinophils. A cytology report identifies which structure?",
+   "choices": {
+    "A": "Curschmann spirals",
+    "B": "Ferruginous bodies",
+    "C": "Psammoma bodies",
+    "D": "Charcot–Leyden crystals"
+   },
+   "key": "D",
+   "rationale": "**<u>Charcot–Leyden crystals</u>** are composed principally of eosinophil-derived galectin-10 and may be found in eosinophil-rich respiratory secretions.",
+   "perChoice": {
+    "A": "Curschmann spirals are coiled mucus casts rather than bipyramidal protein crystals.",
+    "B": "Ferruginous bodies are iron-coated inhaled fibers.",
+    "C": "Psammoma bodies are concentrically laminated calcifications.",
+    "D": "Correct. The bipyramidal eosinophil-associated crystals are Charcot–Leyden crystals."
+   },
+   "provenance": "Independently authored original BMSOM study item; not an official or recalled exam question",
+   "created": "2027-01-03"
+  },
+  {
+   "id": "mrc-1675",
+   "edition": "MOCK-RECALLS",
+   "item": 1675,
+   "discipline": "Biostatistics",
+   "topic": "Cox proportional hazards assumption time constant hazard ratio",
+   "stem": "A researcher uses a Cox proportional hazards model to compare recurrence between two treatment groups. Examination of the data suggests that the treatment is protective early in follow-up but associated with increased hazard later. Which model assumption is most directly challenged?",
+   "choices": {
+    "A": "Proportionality of hazards across time",
+    "B": "Normal distribution of each observed survival time",
+    "C": "Equal number of censored observations in both groups",
+    "D": "Equal baseline hazards for all participants regardless of covariates"
+   },
+   "key": "A",
+   "rationale": "The **<u>proportional hazards assumption</u>** requires the modeled hazard ratio between groups to be constant over time, absent specified time-varying effects.",
+   "perChoice": {
+    "A": "Correct. An effect that changes direction over follow-up violates a constant hazard ratio assumption.",
+    "B": "The Cox model does not require survival times to be normally distributed.",
+    "C": "Censoring counts need not be equal; appropriate censoring assumptions are required.",
+    "D": "The unspecified baseline hazard is scaled according to covariate effects, rather than all participants having identical hazards."
+   },
+   "provenance": "Independently authored original BMSOM study item; not an official or recalled exam question",
+   "created": "2027-01-03"
+  },
+  {
+   "id": "mrc-1676",
+   "edition": "MOCK-RECALLS",
+   "item": 1676,
+   "discipline": "Behavioral Science",
+   "topic": "Bystander effect diffusion of responsibility",
+   "stem": "In a simulation, a participant is exposed to a person who appears to need assistance. When alone, most participants quickly offer help. When several passive observers are also present, intervention is delayed despite similar perceived severity. Which mechanism best explains the delay?",
+   "choices": {
+    "A": "Operant reinforcement",
+    "B": "State-dependent memory",
+    "C": "Diffusion of responsibility",
+    "D": "Cognitive rehearsal"
+   },
+   "key": "C",
+   "rationale": "**<u>Diffusion of responsibility</u>** is a mechanism contributing to the bystander effect: the presence of other people can reduce each individual's perceived personal obligation to act.",
+   "perChoice": {
+    "A": "Operant reinforcement changes behavior through its consequences but does not specifically explain this social-context effect.",
+    "B": "State-dependent memory concerns retrieval in a similar internal state.",
+    "C": "Correct. The perceived responsibility to intervene is distributed among observers.",
+    "D": "Cognitive rehearsal involves mental practice of information or actions."
+   },
+   "provenance": "Independently authored original BMSOM study item; not an official or recalled exam question",
+   "created": "2027-01-03"
   }
  ]
 }
