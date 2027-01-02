@@ -38665,6 +38665,486 @@
    },
    "provenance": "Independently authored original BMSOM study item; not an official or recalled exam question",
    "created": "2027-01-03"
+  },
+  {
+   "id": "mrc-1617",
+   "edition": "MOCK-RECALLS",
+   "item": 1617,
+   "discipline": "Embryology",
+   "topic": "Kallmann syndrome GnRH neuron migration from olfactory placode",
+   "stem": "A 17-year-old boy has delayed puberty, very small testes, low testosterone, and low serum LH and FSH. He reports being unable to smell since early childhood. Failure of which developmental process best explains the combined findings?",
+   "choices": {
+    "A": "Migration of GnRH neurons toward the hypothalamus",
+    "B": "Migration of enteric neural crest cells into bowel",
+    "C": "Regression of the paramesonephric ducts",
+    "D": "Differentiation of adrenal cortical mesoderm"
+   },
+   "key": "A",
+   "rationale": "**<u>Kallmann syndrome</u>** involves impaired development of the olfactory system and migration of GnRH-producing neurons from the olfactory placode region toward the hypothalamus.",
+   "perChoice": {
+    "A": "Correct. GnRH neuron migration defects lead to hypogonadotropic hypogonadism together with anosmia.",
+    "B": "Enteric neural crest failure causes Hirschsprung disease.",
+    "C": "Paramesonephric duct regression is mediated by anti-Müllerian hormone.",
+    "D": "Adrenal cortical development is not the mechanism of anosmia with gonadotropin deficiency."
+   },
+   "provenance": "Independently authored original BMSOM study item; not an official or recalled exam question",
+   "created": "2027-01-03"
+  },
+  {
+   "id": "mrc-1618",
+   "edition": "MOCK-RECALLS",
+   "item": 1618,
+   "discipline": "Embryology",
+   "topic": "Mullerian agenesis preserved ovarian endocrine function",
+   "stem": "A 16-year-old girl is evaluated for primary amenorrhea. Breast development and pubic hair are normal. Imaging shows absence of the uterus and upper vagina but normal ovaries; the karyotype is 46,XX. Which embryonic structures failed to develop normally?",
+   "choices": {
+    "A": "Mesonephric tubules",
+    "B": "Paramesonephric ducts",
+    "C": "Genital tubercle",
+    "D": "Urogenital sinus"
+   },
+   "key": "B",
+   "rationale": "**<u>Müllerian agenesis (Mayer–Rokitansky–Küster–Hauser syndrome)</u>** results from abnormal paramesonephric duct development. Ovaries develop from gonadal ridges and primordial germ cells, so endocrine function is generally preserved.",
+   "perChoice": {
+    "A": "Mesonephric structures contribute to the male duct system and remnants.",
+    "B": "Correct. Paramesonephric ducts form the uterus, uterine tubes and a portion of the vagina.",
+    "C": "The genital tubercle forms external genital structures.",
+    "D": "The urogenital sinus contributes to the lower vagina, not the uterus."
+   },
+   "provenance": "Independently authored original BMSOM study item; not an official or recalled exam question",
+   "created": "2027-01-03"
+  },
+  {
+   "id": "mrc-1619",
+   "edition": "MOCK-RECALLS",
+   "item": 1619,
+   "discipline": "Endocrinology",
+   "topic": "CYP17A1 deficiency mineralocorticoid precursors and low sex steroids",
+   "stem": "A 16-year-old adolescent with a 46,XY karyotype has female external genitalia and absent pubertal development. Blood pressure is elevated and serum potassium is low. Steroid profiling shows low androgens and high 11-deoxycorticosterone. Which enzyme is deficient?",
+   "choices": {
+    "A": "21-hydroxylase",
+    "B": "11β-hydroxylase",
+    "C": "Aromatase",
+    "D": "17α-hydroxylase"
+   },
+   "key": "D",
+   "rationale": "**<u>17α-hydroxylase deficiency (CYP17A1)</u>** reduces cortisol and sex steroid synthesis while increasing mineralocorticoid precursors such as 11-deoxycorticosterone.",
+   "perChoice": {
+    "A": "21-hydroxylase deficiency generally increases androgen precursors and may cause salt wasting.",
+    "B": "11β-hydroxylase deficiency increases DOC but also increases androgen production.",
+    "C": "Aromatase deficiency impairs estrogen production and leads to androgen excess, not DOC excess.",
+    "D": "Correct. CYP17A1 deficiency explains hypertension, hypokalemia and deficient sex steroid production."
+   },
+   "provenance": "Independently authored original BMSOM study item; not an official or recalled exam question",
+   "created": "2027-01-03"
+  },
+  {
+   "id": "mrc-1620",
+   "edition": "MOCK-RECALLS",
+   "item": 1620,
+   "discipline": "Genetics",
+   "topic": "Turner syndrome SHOX haploinsufficiency short stature",
+   "stem": "A 13-year-old girl with short stature, a broad chest and a history of neonatal lymphedema has a 45,X karyotype. A gene in the pseudoautosomal region normally escapes X-inactivation. Reduced dosage of which gene contributes to her short stature?",
+   "choices": {
+    "A": "SRY",
+    "B": "FMR1",
+    "C": "SHOX",
+    "D": "MECP2"
+   },
+   "key": "C",
+   "rationale": "**<u>SHOX haploinsufficiency</u>** contributes to short stature in Turner syndrome because the gene normally has two functional copies in the pseudoautosomal regions.",
+   "perChoice": {
+    "A": "SRY normally initiates testis differentiation.",
+    "B": "FMR1 repeat expansion causes fragile X syndrome.",
+    "C": "Correct. SHOX is a dosage-sensitive regulator of skeletal growth.",
+    "D": "MECP2 variants are associated with Rett syndrome."
+   },
+   "provenance": "Independently authored original BMSOM study item; not an official or recalled exam question",
+   "created": "2027-01-03"
+  },
+  {
+   "id": "mrc-1621",
+   "edition": "MOCK-RECALLS",
+   "item": 1621,
+   "discipline": "Endocrinology",
+   "topic": "Klinefelter syndrome seminiferous tubule hyalinization",
+   "stem": "A tall 24-year-old man has infertility, gynecomastia, small firm testes, low testosterone, and elevated serum LH and FSH. Cytogenetics shows an extra X chromosome. Which histologic finding is expected in his testes?",
+   "choices": {
+    "A": "Increased number of mature spermatids",
+    "B": "Hyalinized seminiferous tubules",
+    "C": "Diffuse granulomatous orchitis",
+    "D": "Suppurative destruction of epididymis"
+   },
+   "key": "B",
+   "rationale": "**<u>Klinefelter syndrome (usually 47,XXY)</u>** commonly causes seminiferous tubular degeneration and hyalinization with impaired spermatogenesis and primary testicular failure.",
+   "perChoice": {
+    "A": "Spermatogenesis is markedly impaired rather than increased.",
+    "B": "Correct. Tubular hyalinization and germ-cell loss are characteristic.",
+    "C": "Granulomatous orchitis is an inflammatory disorder, not the defining chromosomal change.",
+    "D": "Suppurative epididymal injury is not characteristic of Klinefelter syndrome."
+   },
+   "provenance": "Independently authored original BMSOM study item; not an official or recalled exam question",
+   "created": "2027-01-03"
+  },
+  {
+   "id": "mrc-1622",
+   "edition": "MOCK-RECALLS",
+   "item": 1622,
+   "discipline": "Pathology",
+   "topic": "Postpubertal testicular germ cell tumor chromosome 12p gain",
+   "stem": "A 27-year-old man undergoes orchiectomy for a testicular neoplasm containing both embryonal carcinoma and seminomatous components. The adjacent tubules contain germ cell neoplasia in situ. Cytogenetics of the invasive tumor identifies an isochromosome. Which increased chromosomal region is characteristic of postpubertal germ cell tumors?",
+   "choices": {
+    "A": "Short arm of chromosome 12",
+    "B": "Long arm of chromosome 22",
+    "C": "Short arm of chromosome 17",
+    "D": "Long arm of chromosome 5"
+   },
+   "key": "A",
+   "rationale": "Gain of **<u>chromosome 12p</u>**, frequently via an isochromosome 12p, is a characteristic genetic change in postpubertal-type testicular germ cell tumors.",
+   "perChoice": {
+    "A": "Correct. Increased 12p copy number is a characteristic finding in these invasive germ cell tumors.",
+    "B": "22q alterations are associated with several other neoplasms but are not the hallmark here.",
+    "C": "17p contains TP53, but gain of 17p is not the characteristic cytogenetic alteration.",
+    "D": "5q contains genes such as APC and is not the characteristic gained region."
+   },
+   "provenance": "Independently authored original BMSOM study item; not an official or recalled exam question",
+   "created": "2027-01-03"
+  },
+  {
+   "id": "mrc-1623",
+   "edition": "MOCK-RECALLS",
+   "item": 1623,
+   "discipline": "Pathology",
+   "topic": "Yolk sac tumor Schiller Duval bodies AFP secretion",
+   "stem": "A 2-year-old boy has a painless testicular mass. Histology demonstrates a central capillary surrounded by malignant cells within a space lined by tumor cells. Which serum marker is most likely elevated?",
+   "choices": {
+    "A": "Calcitonin",
+    "B": "Carcinoembryonic antigen",
+    "C": "Prostate-specific antigen",
+    "D": "Alpha-fetoprotein"
+   },
+   "key": "D",
+   "rationale": "Yolk sac tumor is the most common testicular germ cell tumor in young children; Schiller–Duval bodies and elevated **<u>alpha-fetoprotein</u>** are characteristic.",
+   "perChoice": {
+    "A": "Calcitonin is associated with medullary thyroid carcinoma.",
+    "B": "CEA is associated with various epithelial neoplasms.",
+    "C": "PSA is produced by prostatic epithelium.",
+    "D": "Correct. AFP is produced by yolk sac tumor cells."
+   },
+   "provenance": "Independently authored original BMSOM study item; not an official or recalled exam question",
+   "created": "2027-01-03"
+  },
+  {
+   "id": "mrc-1624",
+   "edition": "MOCK-RECALLS",
+   "item": 1624,
+   "discipline": "Pathology",
+   "topic": "Gestational choriocarcinoma trophoblastic proliferation without chorionic villi",
+   "stem": "A patient develops persistent uterine bleeding several months after pregnancy. Serum hCG is markedly elevated. A uterine mass is hemorrhagic and necrotic and contains malignant cytotrophoblasts and syncytiotrophoblasts without identifiable chorionic villi. Which diagnosis is most likely?",
+   "choices": {
+    "A": "Complete hydatidiform mole",
+    "B": "Placental site nodule",
+    "C": "Choriocarcinoma",
+    "D": "Invasive mole"
+   },
+   "key": "C",
+   "rationale": "**<u>Gestational choriocarcinoma</u>** is a malignant trophoblastic tumor composed of cytotrophoblastic and syncytiotrophoblastic elements without chorionic villi.",
+   "perChoice": {
+    "A": "Complete mole contains hydropic chorionic villi with trophoblastic proliferation.",
+    "B": "Placental site nodules are typically benign residual trophoblastic lesions.",
+    "C": "Correct. Choriocarcinoma has malignant trophoblast, hemorrhage and absent chorionic villi.",
+    "D": "An invasive mole has molar chorionic villi that invade the myometrium."
+   },
+   "provenance": "Independently authored original BMSOM study item; not an official or recalled exam question",
+   "created": "2027-01-03"
+  },
+  {
+   "id": "mrc-1625",
+   "edition": "MOCK-RECALLS",
+   "item": 1625,
+   "discipline": "Genetics",
+   "topic": "Partial hydatidiform mole diandric triploidy",
+   "stem": "Products of conception obtained after early pregnancy loss show a mixture of normal and enlarged scalloped chorionic villi with focal trophoblastic proliferation. Fetal tissue is present, and p57 immunostaining is retained. Which chromosomal mechanism is most typical?",
+   "choices": {
+    "A": "Maternal-only haploidy",
+    "B": "Two paternal sets and one maternal set",
+    "C": "Two maternal sets and no paternal set",
+    "D": "Paternal-only diploidy"
+   },
+   "key": "B",
+   "rationale": "Partial hydatidiform moles most commonly arise from **<u>diandric triploidy</u>**, with two paternal chromosome sets and one maternal set.",
+   "perChoice": {
+    "A": "A haploid maternal-only conceptus is not the typical partial mole.",
+    "B": "Correct. Diandric triploidy permits maternal p57 expression and may permit fetal tissue formation.",
+    "C": "A maternal-only diploid genome does not produce the characteristic diandric molar pathology.",
+    "D": "Androgenetic diploidy is characteristic of most complete moles and generally lacks maternal p57 expression."
+   },
+   "provenance": "Independently authored original BMSOM study item; not an official or recalled exam question",
+   "created": "2027-01-03"
+  },
+  {
+   "id": "mrc-1626",
+   "edition": "MOCK-RECALLS",
+   "item": 1626,
+   "discipline": "Pathology",
+   "topic": "High grade serous tubo ovarian carcinoma distal tubal precursor",
+   "stem": "A 62-year-old woman has advanced pelvic high-grade serous carcinoma. Extensive examination of the fallopian tubes reveals a small lesion with severely atypical secretory epithelial cells, loss of polarity, and aberrant p53 staining. Which anatomic site commonly harbors this precursor?",
+   "choices": {
+    "A": "Fimbrial end of the fallopian tube",
+    "B": "Endocervical transformation zone",
+    "C": "Ovarian corpus luteum",
+    "D": "Posterior vaginal fornix"
+   },
+   "key": "A",
+   "rationale": "**<u>Serous tubal intraepithelial carcinoma (STIC)</u>**, frequently located at the distal fallopian tube fimbria, is a recognized precursor of many high-grade serous tubo-ovarian carcinomas.",
+   "perChoice": {
+    "A": "Correct. The fimbrial epithelium is a common site of STIC.",
+    "B": "The cervical transformation zone is associated with HPV-related squamous precursors.",
+    "C": "The corpus luteum is not the usual epithelial precursor site.",
+    "D": "The vaginal fornix is not the characteristic origin."
+   },
+   "provenance": "Independently authored original BMSOM study item; not an official or recalled exam question",
+   "created": "2027-01-03"
+  },
+  {
+   "id": "mrc-1627",
+   "edition": "MOCK-RECALLS",
+   "item": 1627,
+   "discipline": "Pathology",
+   "topic": "Endometrioid endometrial carcinoma PTEN PI3K signaling",
+   "stem": "A patient with obesity and a history of chronic anovulation is diagnosed with endometrioid endometrial carcinoma. Tumor sequencing demonstrates loss of a lipid phosphatase that normally opposes PI3K-mediated accumulation of phosphatidylinositol 3,4,5-trisphosphate. Which gene is affected?",
+   "choices": {
+    "A": "RB1",
+    "B": "APC",
+    "C": "VHL",
+    "D": "PTEN"
+   },
+   "key": "D",
+   "rationale": "**<u>PTEN loss</u>** is common in endometrioid endometrial carcinoma. Its lipid phosphatase activity normally antagonizes PI3K–AKT signaling by dephosphorylating PIP3.",
+   "perChoice": {
+    "A": "RB1 regulates the G1/S cell-cycle checkpoint.",
+    "B": "APC regulates β-catenin degradation in Wnt signaling.",
+    "C": "VHL participates in oxygen-dependent HIF degradation.",
+    "D": "Correct. PTEN is the lipid phosphatase that opposes PI3K signaling."
+   },
+   "provenance": "Independently authored original BMSOM study item; not an official or recalled exam question",
+   "created": "2027-01-03"
+  },
+  {
+   "id": "mrc-1628",
+   "edition": "MOCK-RECALLS",
+   "item": 1628,
+   "discipline": "Pathology",
+   "topic": "Uterine leiomyoma red degeneration hemorrhagic infarction",
+   "stem": "A pregnant patient with previously documented uterine fibroids develops sudden localized pelvic pain. Imaging identifies a preexisting intramural mass with new central hemorrhagic changes and reduced perfusion. Histology after subsequent removal shows hemorrhagic infarction of otherwise bland smooth muscle. Which process best describes this complication?",
+   "choices": {
+    "A": "Hyaline degeneration",
+    "B": "Myxoid degeneration",
+    "C": "Red degeneration",
+    "D": "Sarcomatous transformation"
+   },
+   "key": "C",
+   "rationale": "**<u>Red degeneration</u>** of a leiomyoma is hemorrhagic infarction, classically associated with pregnancy and acute pain.",
+   "perChoice": {
+    "A": "Hyaline degeneration is characterized by homogeneous eosinophilic material rather than acute hemorrhagic infarction.",
+    "B": "Myxoid change features abundant mucoid extracellular material.",
+    "C": "Correct. Red degeneration involves hemorrhagic ischemic injury within a leiomyoma.",
+    "D": "Hemorrhagic infarction in a bland leiomyoma does not by itself establish sarcoma."
+   },
+   "provenance": "Independently authored original BMSOM study item; not an official or recalled exam question",
+   "created": "2027-01-03"
+  },
+  {
+   "id": "mrc-1629",
+   "edition": "MOCK-RECALLS",
+   "item": 1629,
+   "discipline": "Pathology",
+   "topic": "Adenomyosis endometrial glands stroma within myometrium",
+   "stem": "A multiparous 43-year-old woman has progressively painful heavy menstruation and a symmetrically enlarged tender uterus. No discrete mass is present. A hysterectomy specimen shows poorly demarcated small foci of endometrial glands and stroma deep within thickened uterine muscle. Which diagnosis is most likely?",
+   "choices": {
+    "A": "Adenomyosis",
+    "B": "Endometrial polyp",
+    "C": "Endometriosis of the ovary",
+    "D": "Endometrial hyperplasia"
+   },
+   "key": "A",
+   "rationale": "**<u>Adenomyosis</u>** consists of endometrial glands and stroma within the myometrium, often with surrounding smooth muscle hypertrophy and diffuse uterine enlargement.",
+   "perChoice": {
+    "A": "Correct. Myometrial endometrial tissue explains the diffuse enlargement and painful bleeding.",
+    "B": "A polyp is a localized projection into the uterine cavity.",
+    "C": "Ovarian endometriosis occurs outside the uterine myometrium.",
+    "D": "Endometrial hyperplasia is increased gland proliferation within the endometrium."
+   },
+   "provenance": "Independently authored original BMSOM study item; not an official or recalled exam question",
+   "created": "2027-01-03"
+  },
+  {
+   "id": "mrc-1630",
+   "edition": "MOCK-RECALLS",
+   "item": 1630,
+   "discipline": "Pathology",
+   "topic": "Placenta accreta spectrum absent decidual interface",
+   "stem": "A pregnant patient with a previous cesarean delivery has a low anterior placenta. At delivery, the placenta cannot be separated normally from the uterine wall. Histologic examination shows chorionic villi directly apposed to superficial myometrium with deficient intervening maternal tissue. Which component is abnormally absent at this interface?",
+   "choices": {
+    "A": "Amnion",
+    "B": "Decidua basalis",
+    "C": "Chorionic plate",
+    "D": "Syncytiotrophoblast"
+   },
+   "key": "B",
+   "rationale": "**<u>Placenta accreta spectrum</u>** involves abnormal placental adherence or invasion due in part to deficient decidualization at the implantation site, often over a uterine scar.",
+   "perChoice": {
+    "A": "Amnion lines the fetal surface and is not the maternal implantation interface.",
+    "B": "Correct. Deficient decidua basalis allows chorionic villi to adhere directly to myometrium.",
+    "C": "The chorionic plate is on the fetal side of the placenta.",
+    "D": "Syncytiotrophoblast is a fetal trophoblastic layer rather than the missing maternal decidua."
+   },
+   "provenance": "Independently authored original BMSOM study item; not an official or recalled exam question",
+   "created": "2027-01-03"
+  },
+  {
+   "id": "mrc-1631",
+   "edition": "MOCK-RECALLS",
+   "item": 1631,
+   "discipline": "Anatomy",
+   "topic": "Vasa previa unsupported fetal vessels in membranes",
+   "stem": "Immediately after rupture of membranes during labor, vaginal bleeding occurs and the fetal heart rate falls abruptly. The pregnant patient's blood pressure is unchanged. Placental examination later identifies unprotected vessels crossing the membranes over the internal cervical os. The blood lost most directly originated from which circulation?",
+   "choices": {
+    "A": "Maternal uterine artery branches",
+    "B": "Maternal intervillous blood",
+    "C": "Maternal cervical venous plexus",
+    "D": "Fetal umbilical vessel branches"
+   },
+   "key": "D",
+   "rationale": "**<u>Vasa previa</u>** involves fetal vessels coursing through membranes without the protection of placental tissue or Wharton jelly; rupture can produce rapid fetal blood loss.",
+   "perChoice": {
+    "A": "Maternal uterine arterial bleeding does not explain the exposed fetal vessels.",
+    "B": "Intervillous maternal blood is a different placental compartment.",
+    "C": "Maternal cervical veins are not the vessels crossing the membranes.",
+    "D": "Correct. Unsupported fetal umbilical vessel branches can rupture at membrane rupture."
+   },
+   "provenance": "Independently authored original BMSOM study item; not an official or recalled exam question",
+   "created": "2027-01-03"
+  },
+  {
+   "id": "mrc-1632",
+   "edition": "MOCK-RECALLS",
+   "item": 1632,
+   "discipline": "Embryology",
+   "topic": "Umbilical artery distal segment medial umbilical ligament",
+   "stem": "In an adult anatomy specimen, a pair of fibrous structures extends from the internal iliac arterial region toward the umbilicus along the inner surface of the anterior abdominal wall, forming folds lateral to the median umbilical fold. Which fetal vessels gave rise to these structures?",
+   "choices": {
+    "A": "Umbilical veins",
+    "B": "Vitelline veins",
+    "C": "Umbilical arteries",
+    "D": "Cardinal veins"
+   },
+   "key": "C",
+   "rationale": "The distal portions of the umbilical arteries obliterate after birth to form the **<u>medial umbilical ligaments</u>**. Proximal portions contribute to the superior vesical arteries.",
+   "perChoice": {
+    "A": "The left umbilical vein becomes the ligamentum teres hepatis.",
+    "B": "Vitelline veins contribute to portal venous structures.",
+    "C": "Correct. Obliterated distal umbilical arteries form the paired medial umbilical ligaments.",
+    "D": "Cardinal veins contribute to systemic venous structures."
+   },
+   "provenance": "Independently authored original BMSOM study item; not an official or recalled exam question",
+   "created": "2027-01-03"
+  },
+  {
+   "id": "mrc-1633",
+   "edition": "MOCK-RECALLS",
+   "item": 1633,
+   "discipline": "Reproductive Physiology",
+   "topic": "Epididymal sperm maturation acquisition progressive motility",
+   "stem": "In an animal study, sperm are sampled from the rete testis and from the distal epididymis. Both sets are morphologically mature, but only the distal epididymal samples show robust progressive motility under suitable conditions. Which reproductive process normally occurs during passage through the epididymis?",
+   "choices": {
+    "A": "Completion of meiotic division II",
+    "B": "Acquisition of progressive motility",
+    "C": "Fusion of sperm and oocyte plasma membranes",
+    "D": "Formation of haploid spermatids"
+   },
+   "key": "B",
+   "rationale": "Spermatozoa undergo **<u>post-testicular maturation</u>** during passage through the epididymis, including acquisition of progressive motility potential and functional membrane changes.",
+   "perChoice": {
+    "A": "Meiosis II occurs in spermatocytes within seminiferous tubules.",
+    "B": "Correct. Epididymal maturation develops the capacity for progressive motility and fertilization-related functions.",
+    "C": "Gamete membrane fusion occurs at fertilization.",
+    "D": "Haploid spermatids arise from meiosis in the testis."
+   },
+   "provenance": "Independently authored original BMSOM study item; not an official or recalled exam question",
+   "created": "2027-01-03"
+  },
+  {
+   "id": "mrc-1634",
+   "edition": "MOCK-RECALLS",
+   "item": 1634,
+   "discipline": "Embryology",
+   "topic": "Hypospadias failure urethral fold fusion",
+   "stem": "A newborn boy has an ectopic urethral opening on the ventral surface of the penile shaft. The dorsal penile surface is normally formed. Which embryologic process most directly failed?",
+   "choices": {
+    "A": "Migration of the testes into the scrotum",
+    "B": "Separation of the cloaca by the urorectal septum",
+    "C": "Fusion of the labioscrotal swellings",
+    "D": "Fusion of the urethral folds"
+   },
+   "key": "D",
+   "rationale": "**<u>Hypospadias</u>** results from incomplete formation of the ventral penile urethra, classically due to incomplete fusion of the urethral folds.",
+   "perChoice": {
+    "A": "Failure of testicular descent causes cryptorchidism.",
+    "B": "Abnormal cloacal separation causes anorectal or urogenital malformations.",
+    "C": "Labioscrotal swellings form the scrotum in typical male development.",
+    "D": "Correct. Incomplete ventral urethral fold fusion can leave the urethral meatus on the ventral shaft."
+   },
+   "provenance": "Independently authored original BMSOM study item; not an official or recalled exam question",
+   "created": "2027-01-03"
+  },
+  {
+   "id": "mrc-1635",
+   "edition": "MOCK-RECALLS",
+   "item": 1635,
+   "discipline": "Biostatistics",
+   "topic": "Length time bias screening preferential detection slower disease",
+   "stem": "A population-based cancer screening program detects a disproportionate number of tumors with indolent growth. More aggressive tumors frequently become symptomatic between scheduled screening examinations. The improved survival among screen-detected cases may therefore overestimate screening benefit. Which bias explains preferential detection of the slow-growing tumors?",
+   "choices": {
+    "A": "Length-time bias",
+    "B": "Recall bias",
+    "C": "Verification bias",
+    "D": "Observer bias"
+   },
+   "key": "A",
+   "rationale": "**<u>Length-time bias</u>** arises because slowly progressing disease has a longer detectable preclinical interval, making it more likely to be identified during periodic screening.",
+   "perChoice": {
+    "A": "Correct. Longer preclinical duration preferentially increases the chance of screen detection.",
+    "B": "Recall bias reflects differential recall of prior information.",
+    "C": "Verification bias occurs when reference-standard confirmation depends on index test results or other factors.",
+    "D": "Observer bias concerns systematic differences in measurement or assessment."
+   },
+   "provenance": "Independently authored original BMSOM study item; not an official or recalled exam question",
+   "created": "2027-01-03"
+  },
+  {
+   "id": "mrc-1636",
+   "edition": "MOCK-RECALLS",
+   "item": 1636,
+   "discipline": "Behavioral Science",
+   "topic": "Spacing effect distributed learning versus massed practice",
+   "stem": "Two groups of students spend identical total time studying an unfamiliar topic. One group studies all material in a single session, while the other reviews the same material across several days. The distributed group retains more information when tested several weeks later. Which principle best explains the result?",
+   "choices": {
+    "A": "Stimulus discrimination",
+    "B": "Negative reinforcement",
+    "C": "Spacing effect",
+    "D": "State-dependent memory"
+   },
+   "key": "C",
+   "rationale": "The **<u>spacing effect</u>** describes improved long-term retention when learning sessions are distributed over time rather than massed into one session.",
+   "perChoice": {
+    "A": "Stimulus discrimination is differential responding to distinct stimuli.",
+    "B": "Negative reinforcement increases behavior by removing an aversive outcome.",
+    "C": "Correct. Distributed practice enhances long-term retention compared with massed practice.",
+    "D": "State-dependent memory relies on similarity between internal states during learning and retrieval."
+   },
+   "provenance": "Independently authored original BMSOM study item; not an official or recalled exam question",
+   "created": "2027-01-03"
   }
  ]
 }
