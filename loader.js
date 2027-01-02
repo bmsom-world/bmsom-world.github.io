@@ -52,7 +52,7 @@
       '<script src="/lesson-notes.js?v=115-sbr" defer><\/script>' +
       '<script src="/year3-hub.js?v=13" defer><\/script>' +
       '<script src="/bmsom-study-tips.js?v=3" defer><\/script>' +
-      '<script src="/usmle-hub.js?v=566-sbr" defer><\/script>' +
+      '<script src="/usmle-hub.js?v=567-sbr" defer><\/script>' +
       '<script src="/grade-hub.js?v=7" defer><\/script>' +
       '<script src="/practice-bank.js?v=2" defer><\/script>' +
       '<script src="/notes-reader.js?v=7" defer><\/script>' +
