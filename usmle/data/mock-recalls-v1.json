@@ -41545,6 +41545,486 @@
    },
    "provenance": "Independently authored original BMSOM study item; not an official or recalled exam question",
    "created": "2027-01-03"
+  },
+  {
+   "id": "mrc-1737",
+   "edition": "MOCK-RECALLS",
+   "item": 1737,
+   "discipline": "Pharmacology",
+   "topic": "Vancomycin resistance D Ala D Lac substitution",
+   "stem": "A clinical Enterococcus isolate synthesizes a modified peptidoglycan precursor following exposure to a glycopeptide antibiotic. The terminal D-alanine is replaced by D-lactate. This change most directly reduces binding of which antibiotic?",
+   "choices": {
+    "A": "Cefazolin",
+    "B": "Gentamicin",
+    "C": "Vancomycin",
+    "D": "Azithromycin"
+   },
+   "key": "C",
+   "rationale": "**<u>Vancomycin</u>** binds D-Ala-D-Ala termini of peptidoglycan precursors; substitution with D-Ala-D-Lac markedly reduces binding affinity and causes resistance.",
+   "perChoice": {
+    "A": "Cefazolin inhibits penicillin-binding proteins rather than recognizing the D-Ala-D-Ala terminus.",
+    "B": "Gentamicin targets the bacterial 30S ribosomal subunit.",
+    "C": "Correct. Replacing D-Ala-D-Ala with D-Ala-D-Lac reduces vancomycin binding.",
+    "D": "Azithromycin inhibits the bacterial 50S ribosomal subunit."
+   },
+   "provenance": "Independently authored original BMSOM study item; not an official or recalled exam question",
+   "created": "2027-01-03"
+  },
+  {
+   "id": "mrc-1738",
+   "edition": "MOCK-RECALLS",
+   "item": 1738,
+   "discipline": "Pharmacology",
+   "topic": "Aztreonam monobactam selective gram negative aerobic spectrum",
+   "stem": "A purified beta-lactam compound inhibits bacterial transpeptidation and is structurally composed of a single unfused beta-lactam ring. In susceptibility testing it acts against susceptible aerobic gram-negative bacteria but lacks meaningful activity against gram-positive bacteria and anaerobes. Which drug fits?",
+   "choices": {
+    "A": "Aztreonam",
+    "B": "Meropenem",
+    "C": "Ampicillin",
+    "D": "Cefazolin"
+   },
+   "key": "A",
+   "rationale": "**<u>Aztreonam</u>** is a monobactam antibiotic with activity primarily against susceptible aerobic gram-negative organisms, through inhibition of penicillin-binding proteins.",
+   "perChoice": {
+    "A": "Correct. Aztreonam is the classic clinically used monobactam.",
+    "B": "Meropenem is a carbapenem with broad bacterial activity.",
+    "C": "Ampicillin is an aminopenicillin active against some gram-positive and gram-negative organisms.",
+    "D": "Cefazolin is a first-generation cephalosporin with substantial gram-positive activity."
+   },
+   "provenance": "Independently authored original BMSOM study item; not an official or recalled exam question",
+   "created": "2027-01-03"
+  },
+  {
+   "id": "mrc-1739",
+   "edition": "MOCK-RECALLS",
+   "item": 1739,
+   "discipline": "Pharmacology",
+   "topic": "Linezolid inhibition bacterial translation initiation complex",
+   "stem": "In a bacterial cell-free translation assay, an antibiotic binds 23S rRNA within the 50S subunit. Formation of the functional 70S initiation complex is prevented before peptide elongation begins. Which drug produces this characteristic effect?",
+   "choices": {
+    "A": "Doxycycline",
+    "B": "Ciprofloxacin",
+    "C": "Clindamycin",
+    "D": "Linezolid"
+   },
+   "key": "D",
+   "rationale": "**<u>Linezolid</u>** is an oxazolidinone that binds bacterial 23S rRNA and inhibits formation of the functional translation initiation complex.",
+   "perChoice": {
+    "A": "Doxycycline interferes with aminoacyl-tRNA binding to the 30S subunit.",
+    "B": "Ciprofloxacin inhibits bacterial DNA gyrase and topoisomerase IV.",
+    "C": "Clindamycin affects 50S-mediated peptide elongation and translocation.",
+    "D": "Correct. Linezolid inhibits formation of the 70S initiation complex."
+   },
+   "provenance": "Independently authored original BMSOM study item; not an official or recalled exam question",
+   "created": "2027-01-03"
+  },
+  {
+   "id": "mrc-1740",
+   "edition": "MOCK-RECALLS",
+   "item": 1740,
+   "discipline": "Pharmacology",
+   "topic": "Trimethoprim collecting duct ENaC inhibition hyperkalemia",
+   "stem": "After initiation of a folate pathway-inhibiting antimicrobial, a patient develops hyperkalemia despite stable glomerular filtration and normal aldosterone concentrations. In a collecting duct preparation, the drug directly reduces electrogenic sodium entry across principal-cell apical membranes. Which antimicrobial has this effect?",
+   "choices": {
+    "A": "Sulfamethoxazole",
+    "B": "Trimethoprim",
+    "C": "Doxycycline",
+    "D": "Clindamycin"
+   },
+   "key": "B",
+   "rationale": "**<u>Trimethoprim</u>** can inhibit epithelial sodium channels in distal nephron principal cells in an amiloride-like manner, reducing the lumen-negative potential that favors potassium secretion.",
+   "perChoice": {
+    "A": "Sulfamethoxazole inhibits bacterial dihydropteroate synthase rather than causing the characteristic ENaC blockade.",
+    "B": "Correct. Trimethoprim reduces distal sodium entry and thereby diminishes potassium secretion.",
+    "C": "Doxycycline inhibits bacterial 30S protein synthesis.",
+    "D": "Clindamycin inhibits bacterial 50S protein synthesis."
+   },
+   "provenance": "Independently authored original BMSOM study item; not an official or recalled exam question",
+   "created": "2027-01-03"
+  },
+  {
+   "id": "mrc-1741",
+   "edition": "MOCK-RECALLS",
+   "item": 1741,
+   "discipline": "Pharmacology",
+   "topic": "Chloramphenicol idiosyncratic aplastic anemia marrow toxicity",
+   "stem": "A historical pharmacovigilance analysis identifies rare severe aplastic anemia arising after exposure to an antibiotic that inhibits bacterial peptidyl transferase. The reaction can occur unpredictably and is distinct from dose-dependent reversible marrow suppression. Which drug is implicated?",
+   "choices": {
+    "A": "Clarithromycin",
+    "B": "Chloramphenicol",
+    "C": "Doxycycline",
+    "D": "Cefepime"
+   },
+   "key": "B",
+   "rationale": "**<u>Chloramphenicol</u>** inhibits bacterial peptidyl transferase and is associated with rare idiosyncratic, potentially severe aplastic anemia, distinct from reversible dose-related marrow suppression.",
+   "perChoice": {
+    "A": "Clarithromycin is a macrolide and is not the classic drug associated with this idiosyncratic severe marrow toxicity.",
+    "B": "Correct. Chloramphenicol is the classic antimicrobial associated with unpredictable aplastic anemia.",
+    "C": "Doxycycline is a tetracycline associated with other adverse effects.",
+    "D": "Cefepime is a cephalosporin and is not characteristically associated with this specific toxicity."
+   },
+   "provenance": "Independently authored original BMSOM study item; not an official or recalled exam question",
+   "created": "2027-01-03"
+  },
+  {
+   "id": "mrc-1742",
+   "edition": "MOCK-RECALLS",
+   "item": 1742,
+   "discipline": "Pharmacology",
+   "topic": "Metronidazole reductive activation DNA radical injury anaerobes",
+   "stem": "An antimicrobial has little effect on an aerobic bacterial culture but damages DNA in a susceptible obligate anaerobe. In the anaerobic organism, reduction of a nitro group generates reactive intermediates that disrupt DNA. Which drug is most consistent?",
+   "choices": {
+    "A": "Metronidazole",
+    "B": "Aztreonam",
+    "C": "Ethambutol",
+    "D": "Amikacin"
+   },
+   "key": "A",
+   "rationale": "**<u>Metronidazole</u>** undergoes reductive activation in susceptible anaerobic organisms, generating reactive intermediates that damage DNA.",
+   "perChoice": {
+    "A": "Correct. Metronidazole requires reductive activation and produces DNA injury.",
+    "B": "Aztreonam inhibits cell wall transpeptidation in susceptible aerobic gram-negative bacteria.",
+    "C": "Ethambutol inhibits mycobacterial cell wall arabinan synthesis.",
+    "D": "Amikacin inhibits protein synthesis at the 30S subunit."
+   },
+   "provenance": "Independently authored original BMSOM study item; not an official or recalled exam question",
+   "created": "2027-01-03"
+  },
+  {
+   "id": "mrc-1743",
+   "edition": "MOCK-RECALLS",
+   "item": 1743,
+   "discipline": "Pharmacology",
+   "topic": "Pyrazinamide activation pyrazinamidase pncA resistance",
+   "stem": "A Mycobacterium tuberculosis isolate is resistant to pyrazinamide. Sequencing reveals an inactivating pncA variant, reducing conversion of the drug into pyrazinoic acid. Which bacterial enzyme is defective?",
+   "choices": {
+    "A": "KatG catalase-peroxidase",
+    "B": "DNA-dependent RNA polymerase",
+    "C": "Arabinofuranosyl transferase",
+    "D": "Pyrazinamidase"
+   },
+   "key": "D",
+   "rationale": "**<u>Pyrazinamide</u>** is a prodrug converted to pyrazinoic acid by mycobacterial pyrazinamidase encoded by pncA; loss of this activity is a major resistance mechanism.",
+   "perChoice": {
+    "A": "KatG activates isoniazid, not pyrazinamide.",
+    "B": "RNA polymerase is a rifamycin target.",
+    "C": "Arabinofuranosyl transferases are ethambutol targets.",
+    "D": "Correct. Pyrazinamidase activates pyrazinamide through conversion to pyrazinoic acid."
+   },
+   "provenance": "Independently authored original BMSOM study item; not an official or recalled exam question",
+   "created": "2027-01-03"
+  },
+  {
+   "id": "mrc-1744",
+   "edition": "MOCK-RECALLS",
+   "item": 1744,
+   "discipline": "Pharmacology",
+   "topic": "Ethambutol arabinosyl transferase mycobacterial cell wall inhibition",
+   "stem": "A compound inhibits enzymes encoded by the mycobacterial emb genes. Treated organisms show impaired synthesis of arabinogalactan and related arabinan-containing cell wall structures. Which antitubercular drug has this mechanism?",
+   "choices": {
+    "A": "Rifampin",
+    "B": "Ethambutol",
+    "C": "Bedaquiline",
+    "D": "Pyrazinamide"
+   },
+   "key": "B",
+   "rationale": "**<u>Ethambutol</u>** inhibits mycobacterial arabinosyl transferases involved in arabinogalactan synthesis and cell wall assembly.",
+   "perChoice": {
+    "A": "Rifampin inhibits DNA-dependent RNA polymerase.",
+    "B": "Correct. Ethambutol inhibits arabinosyl transferases.",
+    "C": "Bedaquiline inhibits mycobacterial ATP synthase.",
+    "D": "Pyrazinamide is activated to pyrazinoic acid and has different effects."
+   },
+   "provenance": "Independently authored original BMSOM study item; not an official or recalled exam question",
+   "created": "2027-01-03"
+  },
+  {
+   "id": "mrc-1745",
+   "edition": "MOCK-RECALLS",
+   "item": 1745,
+   "discipline": "Pharmacology",
+   "topic": "Bedaquiline mycobacterial ATP synthase inhibition",
+   "stem": "In a cultured mycobacterial preparation, an antimicrobial binds the c subunit of a membrane enzyme complex, blocks proton-driven rotary catalysis, and reduces bacterial ATP levels. Which drug produces this effect?",
+   "choices": {
+    "A": "Isoniazid",
+    "B": "Rifabutin",
+    "C": "Bedaquiline",
+    "D": "Ethambutol"
+   },
+   "key": "C",
+   "rationale": "**<u>Bedaquiline</u>** inhibits mycobacterial ATP synthase, disrupting the organism's energy production.",
+   "perChoice": {
+    "A": "Isoniazid inhibits mycolic acid synthesis after activation.",
+    "B": "Rifabutin inhibits bacterial RNA polymerase.",
+    "C": "Correct. Bedaquiline inhibits mycobacterial ATP synthase, including its rotor-associated machinery.",
+    "D": "Ethambutol inhibits arabinosyl transferases."
+   },
+   "provenance": "Independently authored original BMSOM study item; not an official or recalled exam question",
+   "created": "2027-01-03"
+  },
+  {
+   "id": "mrc-1746",
+   "edition": "MOCK-RECALLS",
+   "item": 1746,
+   "discipline": "Pharmacology",
+   "topic": "Amphotericin B ergosterol membrane permeabilization",
+   "stem": "A polyene antifungal binds a sterol in a fungal membrane. Membrane permeability to ions rises rapidly, and intracellular potassium falls. Which drug acts through this characteristic sterol-dependent membrane disruption?",
+   "choices": {
+    "A": "Amphotericin B",
+    "B": "Caspofungin",
+    "C": "Fluconazole",
+    "D": "Griseofulvin"
+   },
+   "key": "A",
+   "rationale": "**<u>Amphotericin B</u>** binds fungal ergosterol and disrupts membrane integrity, including formation of ion-permeable assemblies.",
+   "perChoice": {
+    "A": "Correct. Amphotericin B binds ergosterol and promotes leakage of intracellular ions.",
+    "B": "Caspofungin inhibits fungal beta-1,3-glucan synthesis.",
+    "C": "Fluconazole inhibits lanosterol 14-alpha-demethylase.",
+    "D": "Griseofulvin disrupts fungal mitotic spindle function."
+   },
+   "provenance": "Independently authored original BMSOM study item; not an official or recalled exam question",
+   "created": "2027-01-03"
+  },
+  {
+   "id": "mrc-1747",
+   "edition": "MOCK-RECALLS",
+   "item": 1747,
+   "discipline": "Pharmacology",
+   "topic": "Griseofulvin fungal mitotic spindle disruption keratin association",
+   "stem": "A dermatophyte culture exposed to an antifungal accumulates abnormal mitotic figures after interference with microtubule function. The drug also concentrates in newly formed keratin precursor cells in the host. Which drug has this mechanism?",
+   "choices": {
+    "A": "Terbinafine",
+    "B": "Flucytosine",
+    "C": "Itraconazole",
+    "D": "Griseofulvin"
+   },
+   "key": "D",
+   "rationale": "**<u>Griseofulvin</u>** disrupts fungal microtubule and mitotic spindle function and associates with newly formed keratin, making the new keratin relatively resistant to fungal invasion.",
+   "perChoice": {
+    "A": "Terbinafine inhibits squalene epoxidase.",
+    "B": "Flucytosine is converted to fluorinated pyrimidine metabolites within susceptible fungi.",
+    "C": "Itraconazole inhibits fungal sterol synthesis.",
+    "D": "Correct. Griseofulvin interferes with mitosis and is associated with keratin deposition."
+   },
+   "provenance": "Independently authored original BMSOM study item; not an official or recalled exam question",
+   "created": "2027-01-03"
+  },
+  {
+   "id": "mrc-1748",
+   "edition": "MOCK-RECALLS",
+   "item": 1748,
+   "discipline": "Pharmacology",
+   "topic": "Acyclovir HSV thymidine kinase selective initial phosphorylation",
+   "stem": "An HSV isolate has lost expression of viral thymidine kinase. In infected cells, an antiviral guanosine analogue fails to undergo its initial phosphorylation and loses activity against the isolate. Which drug is most directly affected by this resistance mechanism?",
+   "choices": {
+    "A": "Foscarnet",
+    "B": "Acyclovir",
+    "C": "Oseltamivir",
+    "D": "Ribavirin"
+   },
+   "key": "B",
+   "rationale": "**<u>Acyclovir</u>** is initially phosphorylated by HSV thymidine kinase, followed by host kinases; its activated triphosphate inhibits viral DNA polymerase and terminates DNA chains.",
+   "perChoice": {
+    "A": "Foscarnet directly inhibits viral polymerases without requiring phosphorylation.",
+    "B": "Correct. Acyclovir requires viral thymidine kinase for its initial activation.",
+    "C": "Oseltamivir inhibits influenza neuraminidase.",
+    "D": "Ribavirin has different activation requirements and antiviral mechanisms."
+   },
+   "provenance": "Independently authored original BMSOM study item; not an official or recalled exam question",
+   "created": "2027-01-03"
+  },
+  {
+   "id": "mrc-1749",
+   "edition": "MOCK-RECALLS",
+   "item": 1749,
+   "discipline": "Pharmacology",
+   "topic": "Foscarnet direct pyrophosphate binding DNA polymerase",
+   "stem": "A cytomegalovirus isolate has a kinase defect that prevents activation of an antiviral nucleoside analogue. A second agent inhibits viral DNA polymerase by interacting directly with its pyrophosphate-binding site without requiring intracellular phosphorylation. Which agent has this mechanism?",
+   "choices": {
+    "A": "Ganciclovir",
+    "B": "Valacyclovir",
+    "C": "Foscarnet",
+    "D": "Famciclovir"
+   },
+   "key": "C",
+   "rationale": "**<u>Foscarnet</u>** is a pyrophosphate analogue that directly inhibits viral DNA polymerase and HIV reverse transcriptase without metabolic phosphorylation.",
+   "perChoice": {
+    "A": "Ganciclovir requires phosphorylation for activation.",
+    "B": "Valacyclovir is converted to acyclovir, which requires viral thymidine kinase in susceptible HSV.",
+    "C": "Correct. Foscarnet directly binds the pyrophosphate site and bypasses kinase-dependent activation.",
+    "D": "Famciclovir is converted to penciclovir, which requires phosphorylation."
+   },
+   "provenance": "Independently authored original BMSOM study item; not an official or recalled exam question",
+   "created": "2027-01-03"
+  },
+  {
+   "id": "mrc-1750",
+   "edition": "MOCK-RECALLS",
+   "item": 1750,
+   "discipline": "Pharmacology",
+   "topic": "Sofosbuvir HCV NS5B RNA dependent RNA polymerase nucleotide analogue",
+   "stem": "A nucleotide analogue is converted into an active triphosphate inside hepatocytes and incorporated during hepatitis C viral RNA synthesis. Further RNA elongation is inhibited. Which viral enzyme is the direct pharmacologic target of sofosbuvir?",
+   "choices": {
+    "A": "NS5B RNA-dependent RNA polymerase",
+    "B": "NS3/4A protease",
+    "C": "NS5A regulatory protein",
+    "D": "Host DNA topoisomerase II"
+   },
+   "key": "A",
+   "rationale": "**<u>Sofosbuvir</u>** is a nucleotide analogue inhibitor of the hepatitis C NS5B RNA-dependent RNA polymerase and impairs viral RNA elongation.",
+   "perChoice": {
+    "A": "Correct. NS5B synthesizes HCV RNA and is the direct target of the activated nucleotide analogue.",
+    "B": "NS3/4A protease cleaves the HCV polyprotein and is targeted by a different drug class.",
+    "C": "NS5A contributes to viral replication complex function but is not the polymerase targeted by sofosbuvir.",
+    "D": "Host DNA topoisomerase II is not the HCV RNA replication enzyme."
+   },
+   "provenance": "Independently authored original BMSOM study item; not an official or recalled exam question",
+   "created": "2027-01-03"
+  },
+  {
+   "id": "mrc-1751",
+   "edition": "MOCK-RECALLS",
+   "item": 1751,
+   "discipline": "Pharmacology",
+   "topic": "Abacavir HLA B5701 hypersensitivity pharmacogenetics",
+   "stem": "A physician reviews pharmacogenetic screening before prescribing a nucleoside reverse transcriptase inhibitor. A particular HLA allele predicts an increased risk of a severe multiorgan hypersensitivity reaction to the drug. Which agent is associated with HLA-B*57:01?",
+   "choices": {
+    "A": "Tenofovir",
+    "B": "Zidovudine",
+    "C": "Lamivudine",
+    "D": "Abacavir"
+   },
+   "key": "D",
+   "rationale": "**<u>Abacavir</u>** hypersensitivity is strongly associated with HLA-B*57:01; interaction with this HLA molecule alters the presented peptide repertoire and can provoke T-cell responses.",
+   "perChoice": {
+    "A": "Tenofovir is associated with different adverse-effect considerations, not this specific HLA association.",
+    "B": "Zidovudine can cause marrow suppression and mitochondrial toxicity.",
+    "C": "Lamivudine is not the characteristic medication linked to this HLA-associated reaction.",
+    "D": "Correct. Abacavir hypersensitivity risk is strongly linked to HLA-B*57:01."
+   },
+   "provenance": "Independently authored original BMSOM study item; not an official or recalled exam question",
+   "created": "2027-01-03"
+  },
+  {
+   "id": "mrc-1752",
+   "edition": "MOCK-RECALLS",
+   "item": 1752,
+   "discipline": "Pharmacology",
+   "topic": "Atovaquone antimalarial cytochrome bc1 mitochondrial electron transport",
+   "stem": "An antiprotozoal compound inhibits electron transport in susceptible Plasmodium mitochondria. Biochemical analysis identifies binding to the cytochrome bc1 complex, disrupting mitochondrial membrane potential and pyrimidine synthesis. Which drug has this mechanism?",
+   "choices": {
+    "A": "Chloroquine",
+    "B": "Atovaquone",
+    "C": "Primaquine",
+    "D": "Pyrimethamine"
+   },
+   "key": "B",
+   "rationale": "**<u>Atovaquone</u>** inhibits parasite mitochondrial cytochrome bc1 complex function, disrupting electron transport and processes dependent on mitochondrial function.",
+   "perChoice": {
+    "A": "Chloroquine interferes with heme detoxification in susceptible parasites.",
+    "B": "Correct. Atovaquone targets cytochrome bc1 and mitochondrial electron transport.",
+    "C": "Primaquine has activity against hepatic hypnozoites and distinct oxidative mechanisms.",
+    "D": "Pyrimethamine inhibits parasite dihydrofolate reductase."
+   },
+   "provenance": "Independently authored original BMSOM study item; not an official or recalled exam question",
+   "created": "2027-01-03"
+  },
+  {
+   "id": "mrc-1753",
+   "edition": "MOCK-RECALLS",
+   "item": 1753,
+   "discipline": "Pharmacology",
+   "topic": "Albendazole helminth beta tubulin microtubule inhibition",
+   "stem": "A nematode exposed to an antiparasitic agent develops impaired formation of cytoplasmic microtubules and reduced glucose uptake. The compound binds parasite β-tubulin with greater affinity than mammalian tubulin. Which drug produces this effect?",
+   "choices": {
+    "A": "Praziquantel",
+    "B": "Ivermectin",
+    "C": "Albendazole",
+    "D": "Pyrantel"
+   },
+   "key": "C",
+   "rationale": "**<u>Albendazole</u>** is a benzimidazole that binds parasite β-tubulin, inhibits microtubule polymerization and disrupts nutrient uptake.",
+   "perChoice": {
+    "A": "Praziquantel increases calcium permeability and causes parasite muscle contraction.",
+    "B": "Ivermectin acts primarily on invertebrate glutamate-gated chloride channels.",
+    "C": "Correct. Albendazole interferes with helminth microtubules by binding β-tubulin.",
+    "D": "Pyrantel acts as a depolarizing neuromuscular blocking agent in susceptible worms."
+   },
+   "provenance": "Independently authored original BMSOM study item; not an official or recalled exam question",
+   "created": "2027-01-03"
+  },
+  {
+   "id": "mrc-1754",
+   "edition": "MOCK-RECALLS",
+   "item": 1754,
+   "discipline": "Pharmacology",
+   "topic": "Ivermectin glutamate gated chloride channel hyperpolarization",
+   "stem": "An antiparasitic compound binds a ligand-gated chloride channel present in invertebrate nerve and muscle cells. Chloride conductance increases, making membrane depolarization more difficult and producing paralysis. Which drug has this characteristic mechanism?",
+   "choices": {
+    "A": "Ivermectin",
+    "B": "Praziquantel",
+    "C": "Diethylcarbamazine",
+    "D": "Mebendazole"
+   },
+   "key": "A",
+   "rationale": "**<u>Ivermectin</u>** activates invertebrate glutamate-gated chloride channels, increasing chloride permeability and producing neuromuscular inhibition in susceptible parasites.",
+   "perChoice": {
+    "A": "Correct. Ivermectin acts through glutamate-gated chloride channels in susceptible invertebrates.",
+    "B": "Praziquantel increases calcium permeability.",
+    "C": "Diethylcarbamazine alters microfilariae and host-mediated clearance through different mechanisms.",
+    "D": "Mebendazole interferes with helminth microtubule polymerization."
+   },
+   "provenance": "Independently authored original BMSOM study item; not an official or recalled exam question",
+   "created": "2027-01-03"
+  },
+  {
+   "id": "mrc-1755",
+   "edition": "MOCK-RECALLS",
+   "item": 1755,
+   "discipline": "Biostatistics",
+   "topic": "Permutation test empirical null distribution label exchangeability",
+   "stem": "A small randomized experiment compares a continuous outcome between two groups. Instead of assuming a normal sampling distribution, the investigator repeatedly reassigns group labels according to possible random allocations and recalculates the group-mean difference. The observed difference is compared with this distribution. Which statistical method is being used?",
+   "choices": {
+    "A": "Parametric paired t test",
+    "B": "Bootstrap resampling with replacement",
+    "C": "Pearson correlation",
+    "D": "Permutation test"
+   },
+   "key": "D",
+   "rationale": "A **<u>permutation test</u>** constructs an empirical null distribution by relabeling observations under an appropriate exchangeability or randomization assumption and comparing the observed statistic with that distribution.",
+   "perChoice": {
+    "A": "A paired t test uses within-pair differences and a t distribution under its assumptions.",
+    "B": "Bootstrap methods generally resample observations with replacement rather than simply permuting group labels.",
+    "C": "Pearson correlation assesses linear association.",
+    "D": "Correct. Permutation testing uses rearranged labels or treatment assignments to approximate or compute the null distribution."
+   },
+   "provenance": "Independently authored original BMSOM study item; not an official or recalled exam question",
+   "created": "2027-01-03"
+  },
+  {
+   "id": "mrc-1756",
+   "edition": "MOCK-RECALLS",
+   "item": 1756,
+   "discipline": "Behavioral Science",
+   "topic": "Optimism bias perceived personal risk lower than comparable peers",
+   "stem": "A survey finds that participants acknowledge a certain adverse event is common in their age group, yet most estimate their own risk to be much lower than that of otherwise similar peers, without evidence of different risk factors. Which bias best explains the discrepancy?",
+   "choices": {
+    "A": "Social desirability bias",
+    "B": "Attentional blink",
+    "C": "Optimism bias",
+    "D": "Loss aversion"
+   },
+   "key": "C",
+   "rationale": "**<u>Optimism bias</u>** is the tendency to underestimate one's relative likelihood of unfavorable events or overestimate the likelihood of favorable events.",
+   "perChoice": {
+    "A": "Social desirability bias reflects responding in ways perceived as socially acceptable.",
+    "B": "Attentional blink is a transient difficulty detecting a second rapidly presented stimulus.",
+    "C": "Correct. Unrealistic comparative optimism explains underestimation of personal risk relative to similar others.",
+    "D": "Loss aversion concerns disproportionate valuation of losses relative to gains."
+   },
+   "provenance": "Independently authored original BMSOM study item; not an official or recalled exam question",
+   "created": "2027-01-03"
   }
  ]
 }
