@@ -311,7 +311,7 @@
     '@media(max-width:640px){#sxHub .sxRings{grid-template-columns:1fr}#sxHub .sxStatGrid{grid-template-columns:1fr}}',
     '#sxHub .sxSwap{display:inline-flex;align-items:center;gap:8px;margin-top:10px;font-size:12px;font-weight:700;letter-spacing:.04em;text-transform:uppercase;color:var(--dim)}',
     '#sxHub .sxSwap select{font:inherit;font-size:13px;text-transform:none;letter-spacing:0;padding:6px 10px;border-radius:4px;border:1px solid var(--line);background:var(--p2);color:var(--ink);max-width:260px}',
-    '#sxHub #sxCard .sxNav,#sxHub #sxCard .sxNav.lnNavPin{position:relative!important;top:auto!important;bottom:auto!important;transform:none!important;display:flex;align-items:center;gap:10px;margin:16px 0 4px!important;padding:10px!important;border:1px solid var(--line)!important;border-radius:10px!important;background:var(--p2)!important;box-shadow:none!important;width:auto!important;z-index:auto}#sxHub #sxCard .sxNav .sxNb{flex:1 1 0;min-width:0;min-height:44px!important;padding:10px 16px!important;font-size:14px!important;font-weight:800;border-radius:8px;letter-spacing:.01em}#sxHub #sxCard .sxNav .sxNb:disabled{opacity:.35}#sxHub #sxCard .sxNav .sxCtr{flex:0 0 auto;font-size:12px;font-weight:700;color:var(--mute);text-align:center}#sxHub #sxCard .sxNav .sxCtr:empty{display:none}#sxHub #sxCard .lnNavPh{display:none}#sxHub .sxCl{border-radius:12px;padding:14px 16px}#sxHub .sxClName{font-size:17px;margin:6px 0 10px}#sxHub .sxClProg{margin:0 0 4px}#sxHub .sxClDots{gap:6px}#sxHub .sxClDots .sxSq{border-radius:7px;height:34px;line-height:32px}#sxHub .sxClNav{margin-top:12px}#sxHub .sxClBtns{gap:8px}#sxHub .sxClBtns .sxBtn{min-height:40px;border-radius:8px;background:transparent;color:var(--ink)}#sxHub .sxClBtns .sxBtn:not(:disabled):hover{border-color:var(--blue);color:var(--blue)}#sxHub .sxClBtns .sxBtn:disabled{opacity:.35}#sxHub .sxTags{gap:6px 6px;margin:2px 0 14px}#sxHub .sxTag{border-radius:6px;padding:5px 9px}#sxHub .sxTagAct{display:inline-flex;gap:6px;margin-left:auto;flex:0 0 auto}#sxHub .sxTagAct .sxStar,#sxHub .sxTagAct .sxFlag{margin:0;border-radius:6px;padding:6px 11px;white-space:nowrap}#sxHub .sxSbSide .sxOlT{overflow-wrap:break-word;word-break:normal;-webkit-hyphens:manual;hyphens:manual}#sxHub .sxOlLes{flex-wrap:wrap}#sxHub .sxOlLes>.sxOlT{flex:1 1 8em;min-width:min-content}#sxHub .sxOpt{border-radius:10px}'
+    '#sxHub .sxCl{border-radius:12px;padding:14px 16px}#sxHub .sxClName{font-size:17px;margin:6px 0 10px}#sxHub .sxClProg{margin:0 0 4px}#sxHub .sxClDots{gap:6px}#sxHub .sxClDots .sxSq{border-radius:7px;height:34px;line-height:32px}#sxHub .sxClNav{margin-top:12px}#sxHub .sxClBtns{gap:8px}#sxHub .sxClBtns .sxBtn{min-height:40px;border-radius:8px;background:transparent;color:var(--ink)}#sxHub .sxClBtns .sxBtn:not(:disabled):hover{border-color:var(--blue);color:var(--blue)}#sxHub .sxClBtns .sxBtn:disabled{opacity:.35}#sxHub .sxTags{gap:6px 6px;margin:2px 0 14px}#sxHub .sxTag{border-radius:6px;padding:5px 9px}#sxHub .sxTagAct{display:inline-flex;gap:6px;margin-left:auto;flex:0 0 auto}#sxHub .sxTagAct .sxStar,#sxHub .sxTagAct .sxFlag{margin:0;border-radius:6px;padding:6px 11px;white-space:nowrap}#sxHub .sxSbSide .sxOlT{overflow-wrap:break-word;word-break:normal;-webkit-hyphens:manual;hyphens:manual}#sxHub .sxOlLes{flex-wrap:wrap}#sxHub .sxOlLes>.sxOlT{flex:1 1 8em;min-width:min-content}#sxHub .sxOpt{border-radius:10px}'
   ].join('\n');
   var style = document.createElement('style');
   style.id = 'sxHubStyle';
@@ -1865,11 +1865,9 @@
     if (!nav || !nav.getClientRects().length) return;
     /* Jan 3 (Peaches): "Make the prev / next under the prev / next concept as
        a fixed panel" (superseded below). */
-    /* Jan 3, later (Peaches): "Put it back under the question but as a fixed
-       panel". The row stays under the answer choices, in place: it is never
-       moved, docked or made to follow the screen. */
-    nav.style.removeProperty('--bm-nav-y'); nav.removeAttribute('data-bm-docked');
-    return;
+    /* Jan 3, latest (Peaches): "Make the prev next buttons smaller like before and
+       make it follow me at the bottom again": the original small bar, docked to the
+       bottom of the screen, is back. */
     var main = nav.closest('.sxSbMain') || nav.parentElement;
     if (!main) return;
     var vv = window.visualViewport, edge = window.innerHeight, visibleTop = 0;

@@ -1780,9 +1780,6 @@
     document.querySelectorAll('#sxHub .sxNav, #lnHome .lnxNav').forEach(function (nav) {
       /* the copy at the bottom of the Lessons and concepts list moves with that list: never pin or float it */
       if (nav.classList.contains('sxNavSide')) return;
-      /* Jan 3 (Peaches): "Put it back under the question but as a fixed panel": the Samplex
-         Prev / Next row stays in place under the question, so it is never pinned or floated */
-      if (nav.closest('#sxHub')) { if (nav.classList.contains('lnNavPin')) nav.classList.remove('lnNavPin'); return; }
       var card = nav.parentElement; if (!card) return;
       if (nav.offsetParent) freeSticky(nav);
       var ph = nav.previousElementSibling;
